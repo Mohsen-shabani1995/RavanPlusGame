@@ -1,0 +1,10 @@
+from pathlib import Path
+p=Path('prototypes/phase-01-foundation/src/PhaseThreePanels.tsx')
+s=p.read_text(encoding='utf-8')
+s=s.replace(" const choose=(i:number)=>", " const attempt=row.currentEncounter?save.attempts.find(a=>a.encounter===row.currentEncounter):undefined;\n const choose=(i:number)=>")
+s=s.replace('{update&&row.currentEncounter&&', '{attempt&&<details><summary>گفت‌وگوی ثبت‌شده این جلسه</summary>{attempt.answers.map(a=><article className="p3-note-section" key={a.turnId}><p><b>{client}:</b> {a.cue}</p><p><b>شما:</b> {a.text}</p><p><b>{client}:</b> {a.response}</p></article>)}</details>}{update&&row.currentEncounter&&')
+s=s.replace('<div className="p3-library-body">','<div className={`p3-library-body ${cases[id]?\'\':\'p3-library-archive\'}`}>')
+p.write_text(s,encoding='utf-8')
+p=Path('prototypes/phase-01-foundation/scripts/export-phase-three-round224.cjs')
+s=p.read_text(encoding='utf-8').replace("responseWithoutCurrentPlan:'پاسخ بدون توافق جاری'", "responseWithoutCurrentPlan:'پاسخ بدون توافق جاری',reasonWithoutPriorPlan:'بازخورد شاخه بدون برنامه قبلی',reasonWithoutCurrentPlan:'بازخورد شاخه بدون توافق جاری'")
+p.write_text(s,encoding='utf-8')
