@@ -1,0 +1,44 @@
+{
+  "round": 226,
+  "checks": [
+    {
+      "chapter": 7,
+      "base": "docs/game-design/phase-7-adult-individual/continuations/PHASE7-LEGACY-TRANSITION-CONTACTS-V1.md",
+      "reply_layer": "docs/game-design/phase-7-adult-individual/continuations/P7-CONTINUATION-REPLIES-R226.md",
+      "base_nodes": 48,
+      "reply_nodes": 48,
+      "reply_choices": 144,
+      "missing": [],
+      "extra": [],
+      "duplicate_reply_ids": false,
+      "status": "pass"
+    },
+    {
+      "chapter": 8,
+      "base": "docs/game-design/phase-8-adult-individual/continuations/PHASE8-CARRYOVER-EPISODES-V1.md",
+      "reply_layer": "docs/game-design/phase-8-adult-individual/continuations/P8-CONTINUATION-REPLIES-R226.md",
+      "base_nodes": 42,
+      "reply_nodes": 42,
+      "reply_choices": 126,
+      "missing": [],
+      "extra": [],
+      "duplicate_reply_ids": false,
+      "status": "pass"
+    },
+    {
+      "chapter": 9,
+      "base": "docs/game-design/phase-9-adult-individual/continuations/PHASE9-CARRYOVER-EPISODES-V1.md",
+      "reply_layer": "docs/game-design/phase-9-adult-individual/continuations/P9-CONTINUATION-REPLIES-R226.md",
+      "base_nodes": 42,
+      "reply_nodes": 42,
+      "reply_choices": 126,
+      "missing": [],
+      "extra": [],
+      "duplicate_reply_ids": false,
+      "status": "pass"
+    }
+  ],
+  "new_broken_links": [],
+  "test_scope": "structural node coverage/link checks only; not clinical validation or executable gameplay; semantic reading is in coverage/report",
+  "status": "pass"
+}
