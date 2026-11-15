@@ -1,0 +1,151 @@
+{
+  "schema_version": "1.0.0",
+  "workflow_id": "MAHDIAR-TWO-PASS-CONTENT-REVIEW-146",
+  "created_date": "2026-09-21",
+  "authority": "docs/technical-decisions-mahdiar/sessions/2026-09-21-CONTENT-COMPLETION-THEN-FULL-MOHSEN-REVIEW.md",
+  "current_pass": "A_CONTENT_COMPLETION",
+  "passes": {
+    "A": "in_progress",
+    "B": "not_started",
+    "C": "not_started"
+  },
+  "audit145_counts_as_joint_review": false,
+  "development_authorized": false,
+  "chapters": [
+    {
+      "phase": 1,
+      "content_completion_against_new_gate": "pass_a_reconciled_authored_complete_external_review_and_runtime_debt",
+      "joint_review_status": "not_started",
+      "review_session_refs": ["docs/discovery/mohsen/sessions/2026-09-21-ROUND-154-PHASE1-2-GATE-RECONCILIATION.md"],
+      "decision_trace_rows": [],
+      "unresolved_questions": [],
+      "canonical_entry": "docs/game-design/stages/STAGE-SPECIFICATION.md"
+    },
+    {
+      "phase": 2,
+      "content_completion_against_new_gate": "pass_a_reconciled_authored_complete_external_review_and_runtime_debt",
+      "joint_review_status": "not_started",
+      "review_session_refs": ["docs/discovery/mohsen/sessions/2026-09-21-ROUND-154-PHASE1-2-GATE-RECONCILIATION.md"],
+      "decision_trace_rows": [],
+      "unresolved_questions": [],
+      "canonical_entry": "docs/game-design/phase-2-adult-individual/README.md"
+    },
+    {
+      "phase": 3,
+      "content_completion_against_new_gate": "pass_a_reconciled_authored_complete_external_review_and_runtime_debt",
+      "joint_review_status": "not_started",
+      "review_session_refs": ["docs/discovery/mohsen/sessions/2026-09-21-ROUND-155-PHASE3-4-GATE-RECONCILIATION.md"],
+      "decision_trace_rows": [],
+      "unresolved_questions": [],
+      "canonical_entry": "docs/game-design/phase-3-adult-individual/README.md"
+    },
+    {
+      "phase": 4,
+      "content_completion_against_new_gate": "pass_a_reconciled_authored_complete_external_review_and_runtime_debt",
+      "joint_review_status": "not_started",
+      "review_session_refs": ["docs/discovery/mohsen/sessions/2026-09-21-ROUND-155-PHASE3-4-GATE-RECONCILIATION.md"],
+      "decision_trace_rows": [],
+      "unresolved_questions": [],
+      "canonical_entry": "docs/game-design/phase-4-adult-individual/README.md"
+    },
+    {
+      "phase": 5,
+      "content_completion_against_new_gate": "not_yet_reconciled",
+      "joint_review_status": "not_started",
+      "review_session_refs": [],
+      "decision_trace_rows": [],
+      "unresolved_questions": [],
+      "canonical_entry": "docs/game-design/phase-5-adult-individual/README.md"
+    },
+    {
+      "phase": 6,
+      "content_completion_against_new_gate": "not_yet_reconciled",
+      "joint_review_status": "not_started",
+      "review_session_refs": [],
+      "decision_trace_rows": [],
+      "unresolved_questions": [],
+      "canonical_entry": "docs/game-design/phase-6-adult-individual/README.md"
+    },
+    {
+      "phase": 7,
+      "content_completion_against_new_gate": "not_yet_reconciled",
+      "joint_review_status": "not_started",
+      "review_session_refs": [],
+      "decision_trace_rows": [],
+      "unresolved_questions": [],
+      "canonical_entry": "docs/game-design/phase-7-adult-individual/README.md"
+    },
+    {
+      "phase": 8,
+      "content_completion_against_new_gate": "not_yet_reconciled",
+      "joint_review_status": "not_started",
+      "review_session_refs": [],
+      "decision_trace_rows": [],
+      "unresolved_questions": [],
+      "canonical_entry": "docs/game-design/phase-8-adult-individual/README.md"
+    },
+    {
+      "phase": 9,
+      "content_completion_against_new_gate": "not_yet_reconciled",
+      "joint_review_status": "not_started",
+      "review_session_refs": [],
+      "decision_trace_rows": [],
+      "unresolved_questions": [],
+      "canonical_entry": "docs/game-design/phase-9-adult-individual/README.md"
+    },
+    {
+      "phase": 10,
+      "content_completion_against_new_gate": "not_yet_reconciled",
+      "joint_review_status": "not_started",
+      "review_session_refs": [],
+      "decision_trace_rows": [],
+      "unresolved_questions": [],
+      "canonical_entry": "docs/game-design/phase-10-adult-individual/README.md"
+    },
+    {
+      "phase": 11,
+      "content_completion_against_new_gate": "legacy_case_bindings_authored_scientific_and_runtime_debt_remain",
+      "joint_review_status": "not_started",
+      "review_session_refs": ["docs/discovery/mohsen/sessions/2026-09-21-ROUND-148-PHASE11-LEGACY-CASE-BINDINGS.md"],
+      "decision_trace_rows": [],
+      "unresolved_questions": [],
+      "canonical_entry": "docs/game-design/phase-11-adult-individual/README.md"
+    },
+    {
+      "phase": 12,
+      "content_completion_against_new_gate": "phase12_dialogue_calendar_method_dose_receipt_contract_and_priority_instrument_audit_authored_sad_exact_tool_independent_review_and_runtime_debt_remain",
+      "joint_review_status": "not_started",
+      "review_session_refs": ["docs/discovery/mohsen/sessions/2026-09-21-ROUND-147-PHASE12-BRANCHES-AND-CALENDAR-COMPLETION.md","docs/discovery/mohsen/sessions/2026-09-21-ROUND-150-ROZHAN-NIMA-SCIENTIFIC-CONTRACT.md","docs/discovery/mohsen/sessions/2026-09-21-ROUND-151-EXACT-INSTRUMENT-AUDIT.md","docs/discovery/mohsen/sessions/2026-09-21-ROUND-152-ROZHAN-NIMA-RECEIPT-MAP.md"],
+      "decision_trace_rows": [],
+      "unresolved_questions": [],
+      "canonical_entry": "docs/game-design/phase-12-adult-individual/README.md"
+    }
+  ],
+  "shared_systems_review_status": "assessment_exact_version_audit_round153_authored_release_signoff_open",
+  "shared_system_review_rows": [
+    {
+      "system": "assessment_and_psychometrics",
+      "pass": "A_CONTENT_COMPLETION",
+      "status": "priority_phase1_10_files_audited_no_release_enabled_instrument",
+      "evidence": "docs/content/scientific/assessments/PHASE1-10-EXACT-INSTRUMENT-AUDIT-ROUND153-V1.md",
+      "remaining_work": "exact selected-version manifest, translation and rights mapping, scoring and missing fixtures, independent psychometric/clinical review; all authored fallbacks remain playable"
+    }
+  ],
+  "decision_row_required_fields": [
+    "decision_id",
+    "phase_or_shared_system",
+    "scene_or_topic",
+    "question_or_gap",
+    "prior_source_if_any",
+    "mohsen_answer_or_explicit_deferral",
+    "answer_kind_verbatim_or_summary",
+    "source_session_and_date",
+    "approval_status",
+    "canonical_document_and_section",
+    "cross_phase_effects",
+    "acceptance_refs",
+    "technical_dependencies",
+    "remaining_work"
+  ],
+  "note": "Empty review rows mean review not performed, not zero missing decisions. Preserve existing authoring/approval evidence; no bulk reset. Stage-specific and shared-system findings must be populated during the future joint review."
+}

@@ -1,0 +1,564 @@
+{
+  "package_id": "P10-AUTHORED-ROUND125I",
+  "document_role": "authoring_index_not_executable_runtime",
+  "status": "draft_for_consolidated_review",
+  "case_bibles": [
+    "cases/P10-NEW-01-POUYAN-CASE-BIBLE-V1.md"
+  ],
+  "source_audit": "../roadmap/adult-career/research/SOURCE-AUDIT-ROUND-125I-PHASE9-10.md",
+  "encounters": [
+    {
+      "id": "P10-W1-POU-01",
+      "case_id": "P10-NEW-01",
+      "contact": 1,
+      "week": 1,
+      "predecessor": null,
+      "entry_gate": "actual_prior_state_current_need_consent_published_scope_and_team_readiness",
+      "planned_contact_minutes": 60,
+      "planned_method_minutes": null,
+      "received_minutes": null,
+      "document": "sessions/POUYAN-CONTACTS-01-12-V1.md",
+      "nodes": [
+        {
+          "id": "POU01-N1",
+          "choice_ids": [
+            "POU01-N1-A",
+            "POU01-N1-B",
+            "POU01-N1-C"
+          ]
+        },
+        {
+          "id": "POU01-N2",
+          "choice_ids": [
+            "POU01-N2-A",
+            "POU01-N2-B",
+            "POU01-N2-C"
+          ]
+        },
+        {
+          "id": "POU01-N3",
+          "choice_ids": [
+            "POU01-N3-A",
+            "POU01-N3-B",
+            "POU01-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P10-W2-POU-02",
+      "case_id": "P10-NEW-01",
+      "contact": 2,
+      "week": 2,
+      "predecessor": "P10-W1-POU-01",
+      "entry_gate": "actual_prior_state_current_need_consent_published_scope_and_team_readiness",
+      "planned_contact_minutes": 60,
+      "planned_method_minutes": null,
+      "received_minutes": null,
+      "document": "sessions/POUYAN-CONTACTS-01-12-V1.md",
+      "nodes": [
+        {
+          "id": "POU02-N1",
+          "choice_ids": [
+            "POU02-N1-A",
+            "POU02-N1-B",
+            "POU02-N1-C"
+          ]
+        },
+        {
+          "id": "POU02-N2",
+          "choice_ids": [
+            "POU02-N2-A",
+            "POU02-N2-B",
+            "POU02-N2-C"
+          ]
+        },
+        {
+          "id": "POU02-N3",
+          "choice_ids": [
+            "POU02-N3-A",
+            "POU02-N3-B",
+            "POU02-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P10-W3-POU-03",
+      "case_id": "P10-NEW-01",
+      "contact": 3,
+      "week": 3,
+      "predecessor": "P10-W2-POU-02",
+      "entry_gate": "actual_prior_state_current_need_consent_published_scope_and_team_readiness",
+      "planned_contact_minutes": 60,
+      "planned_method_minutes": null,
+      "received_minutes": null,
+      "document": "sessions/POUYAN-CONTACTS-01-12-V1.md",
+      "nodes": [
+        {
+          "id": "POU03-N1",
+          "choice_ids": [
+            "POU03-N1-A",
+            "POU03-N1-B",
+            "POU03-N1-C"
+          ]
+        },
+        {
+          "id": "POU03-N2",
+          "choice_ids": [
+            "POU03-N2-A",
+            "POU03-N2-B",
+            "POU03-N2-C"
+          ]
+        },
+        {
+          "id": "POU03-N3",
+          "choice_ids": [
+            "POU03-N3-A",
+            "POU03-N3-B",
+            "POU03-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P10-W4-POU-04",
+      "case_id": "P10-NEW-01",
+      "contact": 4,
+      "week": 4,
+      "predecessor": "P10-W3-POU-03",
+      "entry_gate": "actual_prior_state_current_need_consent_published_scope_and_team_readiness",
+      "planned_contact_minutes": 60,
+      "planned_method_minutes": null,
+      "received_minutes": null,
+      "document": "sessions/POUYAN-CONTACTS-01-12-V1.md",
+      "nodes": [
+        {
+          "id": "POU04-N1",
+          "choice_ids": [
+            "POU04-N1-A",
+            "POU04-N1-B",
+            "POU04-N1-C"
+          ]
+        },
+        {
+          "id": "POU04-N2",
+          "choice_ids": [
+            "POU04-N2-A",
+            "POU04-N2-B",
+            "POU04-N2-C"
+          ]
+        },
+        {
+          "id": "POU04-N3",
+          "choice_ids": [
+            "POU04-N3-A",
+            "POU04-N3-B",
+            "POU04-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P10-W5-POU-05",
+      "case_id": "P10-NEW-01",
+      "contact": 5,
+      "week": 5,
+      "predecessor": "P10-W4-POU-04",
+      "entry_gate": "actual_prior_state_current_need_consent_published_scope_and_team_readiness",
+      "planned_contact_minutes": 45,
+      "planned_method_minutes": null,
+      "received_minutes": null,
+      "document": "sessions/POUYAN-CONTACTS-01-12-V1.md",
+      "nodes": [
+        {
+          "id": "POU05-N1",
+          "choice_ids": [
+            "POU05-N1-A",
+            "POU05-N1-B",
+            "POU05-N1-C"
+          ]
+        },
+        {
+          "id": "POU05-N2",
+          "choice_ids": [
+            "POU05-N2-A",
+            "POU05-N2-B",
+            "POU05-N2-C"
+          ]
+        },
+        {
+          "id": "POU05-N3",
+          "choice_ids": [
+            "POU05-N3-A",
+            "POU05-N3-B",
+            "POU05-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P10-W6-POU-06",
+      "case_id": "P10-NEW-01",
+      "contact": 6,
+      "week": 6,
+      "predecessor": "P10-W5-POU-05",
+      "entry_gate": "actual_prior_state_current_need_consent_published_scope_and_team_readiness",
+      "planned_contact_minutes": 45,
+      "planned_method_minutes": null,
+      "received_minutes": null,
+      "document": "sessions/POUYAN-CONTACTS-01-12-V1.md",
+      "nodes": [
+        {
+          "id": "POU06-N1",
+          "choice_ids": [
+            "POU06-N1-A",
+            "POU06-N1-B",
+            "POU06-N1-C"
+          ]
+        },
+        {
+          "id": "POU06-N2",
+          "choice_ids": [
+            "POU06-N2-A",
+            "POU06-N2-B",
+            "POU06-N2-C"
+          ]
+        },
+        {
+          "id": "POU06-N3",
+          "choice_ids": [
+            "POU06-N3-A",
+            "POU06-N3-B",
+            "POU06-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P10-W7-POU-07",
+      "case_id": "P10-NEW-01",
+      "contact": 7,
+      "week": 7,
+      "predecessor": "P10-W6-POU-06",
+      "entry_gate": "actual_prior_state_current_need_consent_published_scope_and_team_readiness",
+      "planned_contact_minutes": 45,
+      "planned_method_minutes": null,
+      "received_minutes": null,
+      "document": "sessions/POUYAN-CONTACTS-01-12-V1.md",
+      "nodes": [
+        {
+          "id": "POU07-N1",
+          "choice_ids": [
+            "POU07-N1-A",
+            "POU07-N1-B",
+            "POU07-N1-C"
+          ]
+        },
+        {
+          "id": "POU07-N2",
+          "choice_ids": [
+            "POU07-N2-A",
+            "POU07-N2-B",
+            "POU07-N2-C"
+          ]
+        },
+        {
+          "id": "POU07-N3",
+          "choice_ids": [
+            "POU07-N3-A",
+            "POU07-N3-B",
+            "POU07-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P10-W8-POU-08",
+      "case_id": "P10-NEW-01",
+      "contact": 8,
+      "week": 8,
+      "predecessor": "P10-W7-POU-07",
+      "entry_gate": "actual_prior_state_current_need_consent_published_scope_and_team_readiness",
+      "planned_contact_minutes": 45,
+      "planned_method_minutes": null,
+      "received_minutes": null,
+      "document": "sessions/POUYAN-CONTACTS-01-12-V1.md",
+      "nodes": [
+        {
+          "id": "POU08-N1",
+          "choice_ids": [
+            "POU08-N1-A",
+            "POU08-N1-B",
+            "POU08-N1-C"
+          ]
+        },
+        {
+          "id": "POU08-N2",
+          "choice_ids": [
+            "POU08-N2-A",
+            "POU08-N2-B",
+            "POU08-N2-C"
+          ]
+        },
+        {
+          "id": "POU08-N3",
+          "choice_ids": [
+            "POU08-N3-A",
+            "POU08-N3-B",
+            "POU08-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P10-W9-POU-09",
+      "case_id": "P10-NEW-01",
+      "contact": 9,
+      "week": 9,
+      "predecessor": "P10-W8-POU-08",
+      "entry_gate": "actual_prior_state_current_need_consent_published_scope_and_team_readiness",
+      "planned_contact_minutes": 45,
+      "planned_method_minutes": null,
+      "received_minutes": null,
+      "document": "sessions/POUYAN-CONTACTS-01-12-V1.md",
+      "nodes": [
+        {
+          "id": "POU09-N1",
+          "choice_ids": [
+            "POU09-N1-A",
+            "POU09-N1-B",
+            "POU09-N1-C"
+          ]
+        },
+        {
+          "id": "POU09-N2",
+          "choice_ids": [
+            "POU09-N2-A",
+            "POU09-N2-B",
+            "POU09-N2-C"
+          ]
+        },
+        {
+          "id": "POU09-N3",
+          "choice_ids": [
+            "POU09-N3-A",
+            "POU09-N3-B",
+            "POU09-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P10-W10-POU-10",
+      "case_id": "P10-NEW-01",
+      "contact": 10,
+      "week": 10,
+      "predecessor": "P10-W9-POU-09",
+      "entry_gate": "actual_prior_state_current_need_consent_published_scope_and_team_readiness",
+      "planned_contact_minutes": 45,
+      "planned_method_minutes": null,
+      "received_minutes": null,
+      "document": "sessions/POUYAN-CONTACTS-01-12-V1.md",
+      "nodes": [
+        {
+          "id": "POU10-N1",
+          "choice_ids": [
+            "POU10-N1-A",
+            "POU10-N1-B",
+            "POU10-N1-C"
+          ]
+        },
+        {
+          "id": "POU10-N2",
+          "choice_ids": [
+            "POU10-N2-A",
+            "POU10-N2-B",
+            "POU10-N2-C"
+          ]
+        },
+        {
+          "id": "POU10-N3",
+          "choice_ids": [
+            "POU10-N3-A",
+            "POU10-N3-B",
+            "POU10-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P10-W11-POU-11",
+      "case_id": "P10-NEW-01",
+      "contact": 11,
+      "week": 11,
+      "predecessor": "P10-W10-POU-10",
+      "entry_gate": "actual_prior_state_current_need_consent_published_scope_and_team_readiness",
+      "planned_contact_minutes": 45,
+      "planned_method_minutes": null,
+      "received_minutes": null,
+      "document": "sessions/POUYAN-CONTACTS-01-12-V1.md",
+      "nodes": [
+        {
+          "id": "POU11-N1",
+          "choice_ids": [
+            "POU11-N1-A",
+            "POU11-N1-B",
+            "POU11-N1-C"
+          ]
+        },
+        {
+          "id": "POU11-N2",
+          "choice_ids": [
+            "POU11-N2-A",
+            "POU11-N2-B",
+            "POU11-N2-C"
+          ]
+        },
+        {
+          "id": "POU11-N3",
+          "choice_ids": [
+            "POU11-N3-A",
+            "POU11-N3-B",
+            "POU11-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P10-W12-POU-12",
+      "case_id": "P10-NEW-01",
+      "contact": 12,
+      "week": 12,
+      "predecessor": "P10-W11-POU-11",
+      "entry_gate": "actual_prior_state_current_need_consent_published_scope_and_team_readiness",
+      "planned_contact_minutes": 60,
+      "planned_method_minutes": null,
+      "received_minutes": null,
+      "document": "sessions/POUYAN-CONTACTS-01-12-V1.md",
+      "nodes": [
+        {
+          "id": "POU12-N1",
+          "choice_ids": [
+            "POU12-N1-A",
+            "POU12-N1-B",
+            "POU12-N1-C"
+          ]
+        },
+        {
+          "id": "POU12-N2",
+          "choice_ids": [
+            "POU12-N2-A",
+            "POU12-N2-B",
+            "POU12-N2-C"
+          ]
+        },
+        {
+          "id": "POU12-N3",
+          "choice_ids": [
+            "POU12-N3-A",
+            "POU12-N3-B",
+            "POU12-N3-C"
+          ]
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "P10-EDU-01",
+      "node_id": "P10E01-N1",
+      "choice_ids": [
+        "P10E01-N1-A",
+        "P10E01-N1-B",
+        "P10E01-N1-C"
+      ],
+      "document": "learning/FREE-LEARNING-SCRIPTS-V1.md",
+      "mandatory_price": 0,
+      "clinical_competence_from_completion_alone": false
+    },
+    {
+      "id": "P10-EDU-02",
+      "node_id": "P10E02-N1",
+      "choice_ids": [
+        "P10E02-N1-A",
+        "P10E02-N1-B",
+        "P10E02-N1-C"
+      ],
+      "document": "learning/FREE-LEARNING-SCRIPTS-V1.md",
+      "mandatory_price": 0,
+      "clinical_competence_from_completion_alone": false
+    },
+    {
+      "id": "P10-EDU-03",
+      "node_id": "P10E03-N1",
+      "choice_ids": [
+        "P10E03-N1-A",
+        "P10E03-N1-B",
+        "P10E03-N1-C"
+      ],
+      "document": "learning/FREE-LEARNING-SCRIPTS-V1.md",
+      "mandatory_price": 0,
+      "clinical_competence_from_completion_alone": false
+    },
+    {
+      "id": "P10-EDU-04",
+      "node_id": "P10E04-N1",
+      "choice_ids": [
+        "P10E04-N1-A",
+        "P10E04-N1-B",
+        "P10E04-N1-C"
+      ],
+      "document": "learning/FREE-LEARNING-SCRIPTS-V1.md",
+      "mandatory_price": 0,
+      "clinical_competence_from_completion_alone": false
+    },
+    {
+      "id": "P10-EDU-05",
+      "node_id": "P10E05-N1",
+      "choice_ids": [
+        "P10E05-N1-A",
+        "P10E05-N1-B",
+        "P10E05-N1-C"
+      ],
+      "document": "learning/FREE-LEARNING-SCRIPTS-V1.md",
+      "mandatory_price": 0,
+      "clinical_competence_from_completion_alone": false
+    },
+    {
+      "id": "P10-EDU-06",
+      "node_id": "P10E06-N1",
+      "choice_ids": [
+        "P10E06-N1-A",
+        "P10E06-N1-B",
+        "P10E06-N1-C"
+      ],
+      "document": "learning/FREE-LEARNING-SCRIPTS-V1.md",
+      "mandatory_price": 0,
+      "clinical_competence_from_completion_alone": false
+    }
+  ],
+  "counts": {
+    "authored_encounters": 12,
+    "clinical_nodes": 36,
+    "clinical_choices": 108,
+    "full_lessons": 6,
+    "learning_nodes": 6,
+    "learning_choices": 18
+  },
+  "remaining": [
+    "full_method_manual_dose_and_service_validation",
+    "old_case_continuations",
+    "full_calendar_capacity_and_real_time_pacing",
+    "weekly_supervision_and_monthly_review_scenes",
+    "career_events_and_workshops",
+    "clinical_validation",
+    "exact_version_instrument_release",
+    "runtime_and_playtest"
+  ],
+  "ai": {
+    "authored": "truth_choices_disclosure_safety_consent_receipts_rubric_rewards",
+    "local_candidate": "confirmed_non_safety_intent_or_note_from_disclosed_facts",
+    "cloud": "not_required"
+  }
+}

@@ -1,0 +1,18 @@
+# مرحله 6 — بسته محتوایی بزرگسال
+
+پیش‌نویس125-E؛ دو Case Bible و متن همه16تماس تازه با48گره/144انتخاب، شش آموزش کامل با6گره/18انتخاب، برنامه سنجش و کارگاه عمومی با3صحنه/9گره/27انتخاب نوشته شده‌اند. ادامه‌های مرحله5/تقویم یکپارچه، سوپرویژن‌های هفتگی/ماهانه و پارامترهای مالی کارگاه هنوز کامل نیستند. [برنامه کار زنده](../../00-project/AUTONOMOUS-PHASE5-10-PROGRESS.md) میزان واقعی پوشش را نشان می‌دهد؛ clinical validation/ساخت بازی انجام نشده.
+
+1. [ساختار کلان](PHASE6-MACRO-STRUCTURE-V1.md)
+2. [ورود، نامه و ظرفیت](PHASE6-ENTRY-CAPACITY-AND-CARE-CONTRACT-V1.md)
+3. [منابع صفحه‌دار و کنترل متن قدیمی](research/SOURCE-AUDIT-ROUND-125D-PHASE6.md)
+4. [دو پرونده نازنین/بهرام](cases/README.md)
+5. [چهار تماس آغازین](sessions/INITIAL-FOUR-CONTACTS-V1.md)
+6. [شش آموزش رایگان](learning/FREE-LEARNING-SCRIPTS-V1.md)
+7. [سنجش، آزمون و فرم تألیفی](assessments/ASSESSMENT-AND-TOOL-PLAN-V1.md)
+8. [رجیستری پوشش واقعی و باقی‌مانده](PHASE6-AUTHORING-REGISTRY.json)
+9. [نازنین3تا10](sessions/NAZANIN-CONTACTS-03-10-V1.md)
+10. [بهرام3تا6](sessions/BAHRAM-CONTACTS-03-06-V1.md)
+11. [کارگاه: آماده‌سازی، متن اجرا، پاسخ مخاطب و اصلاح](workshops/FIRST-PUBLIC-WORKSHOP-SCENES-V1.md)
+12. [منابع و حدود اقتباس125-E](research/SOURCE-AUDIT-ROUND-125E-PHASE6.md)
+
+تصمیم تازه هویت/قوس برای مرور تجمیعی محسن محفوظ است؛ نامزد، پیش‌نویس، تأیید محتوایی، اعتبارسنجی و runtime یک وضعیت نیستند.
