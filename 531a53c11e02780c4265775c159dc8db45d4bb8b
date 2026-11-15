@@ -1,0 +1,6 @@
+// Run once before adding R230 overlays. This archives already-spoken content.
+const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm');
+const {stripTypeScriptTypes}=require('node:module');
+const root=path.resolve(__dirname,'../../src'),cache=new Map(),context=vm.createContext({console,structuredClone});
+function mod(file){file=path.resolve(root,file);if(!file.endsWith('.ts'))file+='.ts';if(cache.has(file))return cache.get(file);const m=new vm.SourceTextModule(stripTypeScriptTypes(fs.readFileSync(file,'utf8'),{mode:'transform'}),{identifier:file,context});cache.set(file,m);return m;}
+(async()=>{const m=mod('phaseThreeData.ts');await m.link((id,p)=>mod(path.resolve(path.dirname(p.identifier),id)));await m.evaluate();const file=path.join(root,'phaseThreeClinicalR226.ts');if(fs.existsSync(file))throw Error('Do not overwrite the historical archive');const text='// Immutable authored R226 encounter snapshot, captured before R230.\n// Never revise historical words, branching, choice IDs or scoring here.\nimport type { P3Encounter } from "./phaseThreeTypes";\nexport const p3ClinicalR226: P3Encounter[] = '+JSON.stringify(m.namespace.phaseThreeEncounters,null,2)+';\n';fs.writeFileSync(file,text);console.log({file,count:m.namespace.phaseThreeEncounters.length,bytes:Buffer.byteLength(text)});})().catch(e=>{console.error(e);process.exitCode=1;});
