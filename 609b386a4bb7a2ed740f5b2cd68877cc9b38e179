@@ -1,0 +1,132 @@
+{
+  "status": "superseded by conditional sensitivity",
+  "notice": "No forecast. No time period. No assumed conversion or costs.",
+  "priceToman": 500000,
+  "conditionalExamples": [
+    {
+      "buyers": 100,
+      "revenuesByCourses": [
+        {
+          "coursesPerBuyer": 1,
+          "revenueToman": 50000000
+        },
+        {
+          "coursesPerBuyer": 2,
+          "revenueToman": 100000000
+        },
+        {
+          "coursesPerBuyer": 3,
+          "revenueToman": 150000000
+        },
+        {
+          "coursesPerBuyer": 5,
+          "revenueToman": 250000000
+        },
+        {
+          "coursesPerBuyer": 10,
+          "revenueToman": 500000000
+        }
+      ]
+    },
+    {
+      "buyers": 500,
+      "revenuesByCourses": [
+        {
+          "coursesPerBuyer": 1,
+          "revenueToman": 250000000
+        },
+        {
+          "coursesPerBuyer": 2,
+          "revenueToman": 500000000
+        },
+        {
+          "coursesPerBuyer": 3,
+          "revenueToman": 750000000
+        },
+        {
+          "coursesPerBuyer": 5,
+          "revenueToman": 1250000000
+        },
+        {
+          "coursesPerBuyer": 10,
+          "revenueToman": 2500000000
+        }
+      ]
+    },
+    {
+      "buyers": 1000,
+      "revenuesByCourses": [
+        {
+          "coursesPerBuyer": 1,
+          "revenueToman": 500000000
+        },
+        {
+          "coursesPerBuyer": 2,
+          "revenueToman": 1000000000
+        },
+        {
+          "coursesPerBuyer": 3,
+          "revenueToman": 1500000000
+        },
+        {
+          "coursesPerBuyer": 5,
+          "revenueToman": 2500000000
+        },
+        {
+          "coursesPerBuyer": 10,
+          "revenueToman": 5000000000
+        }
+      ]
+    },
+    {
+      "buyers": 2000,
+      "revenuesByCourses": [
+        {
+          "coursesPerBuyer": 1,
+          "revenueToman": 1000000000
+        },
+        {
+          "coursesPerBuyer": 2,
+          "revenueToman": 2000000000
+        },
+        {
+          "coursesPerBuyer": 3,
+          "revenueToman": 3000000000
+        },
+        {
+          "coursesPerBuyer": 5,
+          "revenueToman": 5000000000
+        },
+        {
+          "coursesPerBuyer": 10,
+          "revenueToman": 10000000000
+        }
+      ]
+    },
+    {
+      "buyers": 5000,
+      "revenuesByCourses": [
+        {
+          "coursesPerBuyer": 1,
+          "revenueToman": 2500000000
+        },
+        {
+          "coursesPerBuyer": 2,
+          "revenueToman": 5000000000
+        },
+        {
+          "coursesPerBuyer": 3,
+          "revenueToman": 7500000000
+        },
+        {
+          "coursesPerBuyer": 5,
+          "revenueToman": 12500000000
+        },
+        {
+          "coursesPerBuyer": 10,
+          "revenueToman": 25000000000
+        }
+      ]
+    }
+  ]
+}

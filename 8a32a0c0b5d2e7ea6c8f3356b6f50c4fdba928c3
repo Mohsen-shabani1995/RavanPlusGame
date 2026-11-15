@@ -1,0 +1,275 @@
+{
+  "model": "conditional sales arithmetic; no forecast",
+  "date": "2026-09-29",
+  "engine": "@oai/artifact-tool",
+  "checksPassed": 44,
+  "checks": [
+    {
+      "name": "blank buyers and basket remain incomplete",
+      "actual": "اطلاعات ناقص",
+      "expected": "اطلاعات ناقص",
+      "passed": true
+    },
+    {
+      "name": "blank monthly period remains incomplete",
+      "actual": "اطلاعات ناقص",
+      "expected": "اطلاعات ناقص",
+      "passed": true
+    },
+    {
+      "name": "1000 buyers times 2 at floor price",
+      "actual": 1000000000,
+      "expected": 1000000000,
+      "passed": true
+    },
+    {
+      "name": "price input propagation",
+      "actual": 1200000000,
+      "expected": 1200000000,
+      "passed": true
+    },
+    {
+      "name": "sensitivity price propagation",
+      "actual": 1800000000,
+      "expected": 1800000000,
+      "passed": true
+    },
+    {
+      "name": "below floor rejected",
+      "actual": "کمتر از کف قیمت",
+      "expected": "کمتر از کف قیمت",
+      "passed": true
+    },
+    {
+      "name": "below floor sensitivity blocked",
+      "actual": "قیمت نامعتبر",
+      "expected": "قیمت نامعتبر",
+      "passed": true
+    },
+    {
+      "name": "explicit zero buyers is zero revenue",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "fractional buyer rejected",
+      "actual": "ورودی نامعتبر",
+      "expected": "ورودی نامعتبر",
+      "passed": true
+    },
+    {
+      "name": "fractional average basket allowed",
+      "actual": 75000000,
+      "expected": 75000000,
+      "passed": true
+    },
+    {
+      "name": "zero average purchase rejected",
+      "actual": "ورودی نامعتبر",
+      "expected": "ورودی نامعتبر",
+      "passed": true
+    },
+    {
+      "name": "explicit monthly zero is zero revenue",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "partial monthly period incomplete",
+      "actual": "اطلاعات ناقص",
+      "expected": "اطلاعات ناقص",
+      "passed": true
+    },
+    {
+      "name": "complete period units",
+      "actual": 78,
+      "expected": 78,
+      "passed": true
+    },
+    {
+      "name": "complete period revenue",
+      "actual": 39000000,
+      "expected": 39000000,
+      "passed": true
+    },
+    {
+      "name": "negative monthly unit rejected",
+      "actual": "ورودی نامعتبر",
+      "expected": "ورودی نامعتبر",
+      "passed": true
+    },
+    {
+      "name": "invalid month blocks total",
+      "actual": "اطلاعات ناقص",
+      "expected": "اطلاعات ناقص",
+      "passed": true
+    },
+    {
+      "name": "sensitivity 100 x 1",
+      "actual": 50000000,
+      "expected": 50000000,
+      "passed": true
+    },
+    {
+      "name": "sensitivity 100 x 2",
+      "actual": 100000000,
+      "expected": 100000000,
+      "passed": true
+    },
+    {
+      "name": "sensitivity 100 x 3",
+      "actual": 150000000,
+      "expected": 150000000,
+      "passed": true
+    },
+    {
+      "name": "sensitivity 100 x 5",
+      "actual": 250000000,
+      "expected": 250000000,
+      "passed": true
+    },
+    {
+      "name": "sensitivity 100 x 10",
+      "actual": 500000000,
+      "expected": 500000000,
+      "passed": true
+    },
+    {
+      "name": "sensitivity 500 x 1",
+      "actual": 250000000,
+      "expected": 250000000,
+      "passed": true
+    },
+    {
+      "name": "sensitivity 500 x 2",
+      "actual": 500000000,
+      "expected": 500000000,
+      "passed": true
+    },
+    {
+      "name": "sensitivity 500 x 3",
+      "actual": 750000000,
+      "expected": 750000000,
+      "passed": true
+    },
+    {
+      "name": "sensitivity 500 x 5",
+      "actual": 1250000000,
+      "expected": 1250000000,
+      "passed": true
+    },
+    {
+      "name": "sensitivity 500 x 10",
+      "actual": 2500000000,
+      "expected": 2500000000,
+      "passed": true
+    },
+    {
+      "name": "sensitivity 1000 x 1",
+      "actual": 500000000,
+      "expected": 500000000,
+      "passed": true
+    },
+    {
+      "name": "sensitivity 1000 x 2",
+      "actual": 1000000000,
+      "expected": 1000000000,
+      "passed": true
+    },
+    {
+      "name": "sensitivity 1000 x 3",
+      "actual": 1500000000,
+      "expected": 1500000000,
+      "passed": true
+    },
+    {
+      "name": "sensitivity 1000 x 5",
+      "actual": 2500000000,
+      "expected": 2500000000,
+      "passed": true
+    },
+    {
+      "name": "sensitivity 1000 x 10",
+      "actual": 5000000000,
+      "expected": 5000000000,
+      "passed": true
+    },
+    {
+      "name": "sensitivity 2000 x 1",
+      "actual": 1000000000,
+      "expected": 1000000000,
+      "passed": true
+    },
+    {
+      "name": "sensitivity 2000 x 2",
+      "actual": 2000000000,
+      "expected": 2000000000,
+      "passed": true
+    },
+    {
+      "name": "sensitivity 2000 x 3",
+      "actual": 3000000000,
+      "expected": 3000000000,
+      "passed": true
+    },
+    {
+      "name": "sensitivity 2000 x 5",
+      "actual": 5000000000,
+      "expected": 5000000000,
+      "passed": true
+    },
+    {
+      "name": "sensitivity 2000 x 10",
+      "actual": 10000000000,
+      "expected": 10000000000,
+      "passed": true
+    },
+    {
+      "name": "sensitivity 5000 x 1",
+      "actual": 2500000000,
+      "expected": 2500000000,
+      "passed": true
+    },
+    {
+      "name": "sensitivity 5000 x 2",
+      "actual": 5000000000,
+      "expected": 5000000000,
+      "passed": true
+    },
+    {
+      "name": "sensitivity 5000 x 3",
+      "actual": 7500000000,
+      "expected": 7500000000,
+      "passed": true
+    },
+    {
+      "name": "sensitivity 5000 x 5",
+      "actual": 12500000000,
+      "expected": 12500000000,
+      "passed": true
+    },
+    {
+      "name": "sensitivity 5000 x 10",
+      "actual": 25000000000,
+      "expected": 25000000000,
+      "passed": true
+    },
+    {
+      "name": "restored calculator blank",
+      "actual": "اطلاعات ناقص",
+      "expected": "اطلاعات ناقص",
+      "passed": true
+    },
+    {
+      "name": "restored monthly blank",
+      "actual": "اطلاعات ناقص",
+      "expected": "اطلاعات ناقص",
+      "passed": true
+    }
+  ],
+  "formulaErrors": 0,
+  "nativeExcelOpened": false,
+  "inputsRestoredBlank": true
+}
