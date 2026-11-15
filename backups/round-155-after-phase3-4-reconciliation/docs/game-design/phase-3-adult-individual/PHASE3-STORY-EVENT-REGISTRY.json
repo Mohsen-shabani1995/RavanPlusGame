@@ -1,0 +1,20 @@
+{
+  "package_id": "RPG-P3-STORY-EVENTS-ROUND109",
+  "schema_version": "1.0",
+  "status": "content_authored_under_mohsen_explicit_delegation_runtime_pending",
+  "events": [
+    {"id":"P3-STG-02","day":4,"type":"referral_packet_receipt","nodes":["REFPKT-01"]},
+    {"id":"P3-STG-03","day":5,"type":"mahin_no_show_and_outreach","nodes":["MAH-NO1","MAH-NO2","MAH-NO3"]},
+    {"id":"P3-BUFFER","day":26,"type":"conditional_recovery_slot","nodes":["BUFFER-01"]}
+  ],
+  "nodes": [
+    {"id":"REFPKT-01","kind":"referral_receipt_review","choices":["REFPKT-01-P","REFPKT-01-C","REFPKT-01-N"]},
+    {"id":"MAH-NO1","kind":"no_show_record","choices":["MAH-NO1-P","MAH-NO1-C","MAH-NO1-N"]},
+    {"id":"MAH-NO2","kind":"consent_bounded_outreach","choices":["MAH-NO2-P","MAH-NO2-C","MAH-NO2-N"]},
+    {"id":"MAH-NO3","kind":"continuity_owner","choices":["MAH-NO3-P","MAH-NO3-C","MAH-NO3-N"]},
+    {"id":"BUFFER-01","kind":"conditional_recovery_decision","choices":["BUFFER-01-P","BUFFER-01-C","BUFFER-01-N"]}
+  ],
+  "unscored_scene_events": ["P3-STG-00","P3-STG-01","P3-STG-05"],
+  "rules": {"no_fabricated_session":true,"no_income_from_non_encounter":true,"unknown_reason_remains_unknown":true,"contact_requires_consent_scope":true},
+  "counts": {"choice_bearing_events":3,"nodes":5,"choices":15,"unscored_scene_events":3}
+}

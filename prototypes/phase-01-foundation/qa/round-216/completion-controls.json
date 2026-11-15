@@ -1,0 +1,19 @@
+{
+  "task": "Repair phase-two dialogue adjacency and case-specific supervision",
+  "controls": {
+    "root_causes_removed": true,
+    "all_twenty_authored_chains_reviewed": true,
+    "runtime_browser_playthrough_passed": true,
+    "archived_text_not_regraded_as_new": true,
+    "direct_review_preserves_previous_story": true,
+    "current_state_and_source_trace_updated": true,
+    "backup_hashes_verified": 107
+  },
+  "limits": [
+    "not independent clinical validation",
+    "not all combinations of branches",
+    "not production release",
+    "not timed user study"
+  ],
+  "stop_rule": "Requested correction and evidence complete; no unrelated feature expansion."
+}

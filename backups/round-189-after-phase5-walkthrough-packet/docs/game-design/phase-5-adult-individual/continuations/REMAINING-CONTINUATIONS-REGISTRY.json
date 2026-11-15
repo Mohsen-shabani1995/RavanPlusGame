@@ -1,0 +1,748 @@
+{
+  "package_id": "P5-REMAINING-CONTINUATIONS-ROUND125C",
+  "document_role": "authoring_index_not_executable_runtime",
+  "status": "draft_for_consolidated_review_independent_clinical_validation_pending",
+  "source_audit": "../research/SOURCE-AUDIT-ROUND-125C-REMAINING-CONTINUATIONS.md",
+  "contract": "CONTINUATION-CONTRACT-V1.md",
+  "encounters": [
+    {
+      "encounter_id": "P5-W1-HAM-05",
+      "case_id": "P4-NEW-01",
+      "contact_number_if_all_predecessors_attended": 5,
+      "number_rule": "last_actually_received_contact_plus_1_only_after_continuity_check",
+      "predecessor": "P4-HAM-04",
+      "predecessor_rule": "declared_predecessor_or_explicit_replanned_path_no_hidden_contact",
+      "week": 1,
+      "day": 2,
+      "conditional_checkin": false,
+      "entry_rule": "valid_owner_due_consent_current_status_and_preread",
+      "planned_contact_minutes": 50,
+      "planned_method_minutes": 25,
+      "received_minutes": null,
+      "document": "HAMID-CONTACTS-05-07-V1.md",
+      "preread_required": true,
+      "medical_dependency_gate": null,
+      "nodes": [
+        {
+          "node_id": "HAM5-N1",
+          "choice_ids": [
+            "HAM5-N1-A",
+            "HAM5-N1-B",
+            "HAM5-N1-C"
+          ]
+        },
+        {
+          "node_id": "HAM5-N2",
+          "choice_ids": [
+            "HAM5-N2-A",
+            "HAM5-N2-B",
+            "HAM5-N2-C"
+          ]
+        },
+        {
+          "node_id": "HAM5-N3",
+          "choice_ids": [
+            "HAM5-N3-A",
+            "HAM5-N3-B",
+            "HAM5-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "encounter_id": "P5-W2-HAM-06",
+      "case_id": "P4-NEW-01",
+      "contact_number_if_all_predecessors_attended": 6,
+      "number_rule": "last_actually_received_contact_plus_1_only_after_continuity_check",
+      "predecessor": "P5-W1-HAM-05",
+      "predecessor_rule": "declared_predecessor_or_explicit_replanned_path_no_hidden_contact",
+      "week": 2,
+      "day": 9,
+      "conditional_checkin": false,
+      "entry_rule": "valid_owner_due_consent_current_status_and_preread",
+      "planned_contact_minutes": 50,
+      "planned_method_minutes": 30,
+      "received_minutes": null,
+      "document": "HAMID-CONTACTS-05-07-V1.md",
+      "preread_required": true,
+      "medical_dependency_gate": null,
+      "nodes": [
+        {
+          "node_id": "HAM6-N1",
+          "choice_ids": [
+            "HAM6-N1-A",
+            "HAM6-N1-B",
+            "HAM6-N1-C"
+          ]
+        },
+        {
+          "node_id": "HAM6-N2",
+          "choice_ids": [
+            "HAM6-N2-A",
+            "HAM6-N2-B",
+            "HAM6-N2-C"
+          ]
+        },
+        {
+          "node_id": "HAM6-N3",
+          "choice_ids": [
+            "HAM6-N3-A",
+            "HAM6-N3-B",
+            "HAM6-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "encounter_id": "P5-W3-HAM-07",
+      "case_id": "P4-NEW-01",
+      "contact_number_if_all_predecessors_attended": 7,
+      "number_rule": "last_actually_received_contact_plus_1_only_after_continuity_check",
+      "predecessor": "P5-W2-HAM-06",
+      "predecessor_rule": "declared_predecessor_or_explicit_replanned_path_no_hidden_contact",
+      "week": 3,
+      "day": 16,
+      "conditional_checkin": false,
+      "entry_rule": "valid_owner_due_consent_current_status_and_preread",
+      "planned_contact_minutes": 50,
+      "planned_method_minutes": 20,
+      "received_minutes": null,
+      "document": "HAMID-CONTACTS-05-07-V1.md",
+      "preread_required": true,
+      "medical_dependency_gate": null,
+      "nodes": [
+        {
+          "node_id": "HAM7-N1",
+          "choice_ids": [
+            "HAM7-N1-A",
+            "HAM7-N1-B",
+            "HAM7-N1-C"
+          ]
+        },
+        {
+          "node_id": "HAM7-N2",
+          "choice_ids": [
+            "HAM7-N2-A",
+            "HAM7-N2-B",
+            "HAM7-N2-C"
+          ]
+        },
+        {
+          "node_id": "HAM7-N3",
+          "choice_ids": [
+            "HAM7-N3-A",
+            "HAM7-N3-B",
+            "HAM7-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "encounter_id": "P5-W1-MAR-05",
+      "case_id": "P4-NEW-02",
+      "contact_number_if_all_predecessors_attended": 5,
+      "number_rule": "last_actually_received_contact_plus_1_only_after_continuity_check",
+      "predecessor": "P4-MAR-04",
+      "predecessor_rule": "declared_predecessor_or_explicit_replanned_path_no_hidden_contact",
+      "week": 1,
+      "day": 2,
+      "conditional_checkin": false,
+      "entry_rule": "valid_owner_due_consent_current_status_and_preread",
+      "planned_contact_minutes": 45,
+      "planned_method_minutes": 25,
+      "received_minutes": null,
+      "document": "MARYAM-CONTACTS-05-07-V1.md",
+      "preread_required": true,
+      "medical_dependency_gate": null,
+      "nodes": [
+        {
+          "node_id": "MAR5-N1",
+          "choice_ids": [
+            "MAR5-N1-A",
+            "MAR5-N1-B",
+            "MAR5-N1-C"
+          ]
+        },
+        {
+          "node_id": "MAR5-N2",
+          "choice_ids": [
+            "MAR5-N2-A",
+            "MAR5-N2-B",
+            "MAR5-N2-C"
+          ]
+        },
+        {
+          "node_id": "MAR5-N3",
+          "choice_ids": [
+            "MAR5-N3-A",
+            "MAR5-N3-B",
+            "MAR5-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "encounter_id": "P5-W2-MAR-06",
+      "case_id": "P4-NEW-02",
+      "contact_number_if_all_predecessors_attended": 6,
+      "number_rule": "last_actually_received_contact_plus_1_only_after_continuity_check",
+      "predecessor": "P5-W1-MAR-05",
+      "predecessor_rule": "declared_predecessor_or_explicit_replanned_path_no_hidden_contact",
+      "week": 2,
+      "day": 10,
+      "conditional_checkin": false,
+      "entry_rule": "valid_owner_due_consent_current_status_and_preread",
+      "planned_contact_minutes": 45,
+      "planned_method_minutes": 25,
+      "received_minutes": null,
+      "document": "MARYAM-CONTACTS-05-07-V1.md",
+      "preread_required": true,
+      "medical_dependency_gate": null,
+      "nodes": [
+        {
+          "node_id": "MAR6-N1",
+          "choice_ids": [
+            "MAR6-N1-A",
+            "MAR6-N1-B",
+            "MAR6-N1-C"
+          ]
+        },
+        {
+          "node_id": "MAR6-N2",
+          "choice_ids": [
+            "MAR6-N2-A",
+            "MAR6-N2-B",
+            "MAR6-N2-C"
+          ]
+        },
+        {
+          "node_id": "MAR6-N3",
+          "choice_ids": [
+            "MAR6-N3-A",
+            "MAR6-N3-B",
+            "MAR6-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "encounter_id": "P5-W4-MAR-07",
+      "case_id": "P4-NEW-02",
+      "contact_number_if_all_predecessors_attended": 7,
+      "number_rule": "last_actually_received_contact_plus_1_only_after_continuity_check",
+      "predecessor": "P5-W2-MAR-06",
+      "predecessor_rule": "declared_predecessor_or_explicit_replanned_path_no_hidden_contact",
+      "week": 4,
+      "day": 23,
+      "conditional_checkin": false,
+      "entry_rule": "valid_owner_due_consent_current_status_and_preread",
+      "planned_contact_minutes": 45,
+      "planned_method_minutes": 20,
+      "received_minutes": null,
+      "document": "MARYAM-CONTACTS-05-07-V1.md",
+      "preread_required": true,
+      "medical_dependency_gate": null,
+      "nodes": [
+        {
+          "node_id": "MAR7-N1",
+          "choice_ids": [
+            "MAR7-N1-A",
+            "MAR7-N1-B",
+            "MAR7-N1-C"
+          ]
+        },
+        {
+          "node_id": "MAR7-N2",
+          "choice_ids": [
+            "MAR7-N2-A",
+            "MAR7-N2-B",
+            "MAR7-N2-C"
+          ]
+        },
+        {
+          "node_id": "MAR7-N3",
+          "choice_ids": [
+            "MAR7-N3-A",
+            "MAR7-N3-B",
+            "MAR7-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "encounter_id": "P5-W1-NEG-07",
+      "case_id": "P3-NEW-02",
+      "contact_number_if_all_predecessors_attended": 7,
+      "number_rule": "last_actually_received_contact_plus_1_only_after_continuity_check",
+      "predecessor": "P4-W8-NEG-06",
+      "predecessor_rule": "declared_predecessor_or_explicit_replanned_path_no_hidden_contact",
+      "week": 1,
+      "day": 3,
+      "conditional_checkin": false,
+      "entry_rule": "valid_owner_due_consent_current_status_and_preread",
+      "planned_contact_minutes": 60,
+      "planned_method_minutes": 25,
+      "received_minutes": null,
+      "document": "NEGAR-CONTACTS-07-08-V1.md",
+      "preread_required": true,
+      "medical_dependency_gate": "current_medical_response_or_followup_only",
+      "nodes": [
+        {
+          "node_id": "NEG7-N1",
+          "choice_ids": [
+            "NEG7-N1-A",
+            "NEG7-N1-B",
+            "NEG7-N1-C"
+          ]
+        },
+        {
+          "node_id": "NEG7-N2",
+          "choice_ids": [
+            "NEG7-N2-A",
+            "NEG7-N2-B",
+            "NEG7-N2-C"
+          ]
+        },
+        {
+          "node_id": "NEG7-N3",
+          "choice_ids": [
+            "NEG7-N3-A",
+            "NEG7-N3-B",
+            "NEG7-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "encounter_id": "P5-W3-NEG-08",
+      "case_id": "P3-NEW-02",
+      "contact_number_if_all_predecessors_attended": 8,
+      "number_rule": "last_actually_received_contact_plus_1_only_after_continuity_check",
+      "predecessor": "P5-W1-NEG-07",
+      "predecessor_rule": "declared_predecessor_or_explicit_replanned_path_no_hidden_contact",
+      "week": 3,
+      "day": 17,
+      "conditional_checkin": false,
+      "entry_rule": "valid_owner_due_consent_current_status_and_preread",
+      "planned_contact_minutes": 60,
+      "planned_method_minutes": 25,
+      "received_minutes": null,
+      "document": "NEGAR-CONTACTS-07-08-V1.md",
+      "preread_required": true,
+      "medical_dependency_gate": "current_medical_response_or_followup_only",
+      "nodes": [
+        {
+          "node_id": "NEG8-N1",
+          "choice_ids": [
+            "NEG8-N1-A",
+            "NEG8-N1-B",
+            "NEG8-N1-C"
+          ]
+        },
+        {
+          "node_id": "NEG8-N2",
+          "choice_ids": [
+            "NEG8-N2-A",
+            "NEG8-N2-B",
+            "NEG8-N2-C"
+          ]
+        },
+        {
+          "node_id": "NEG8-N3",
+          "choice_ids": [
+            "NEG8-N3-A",
+            "NEG8-N3-B",
+            "NEG8-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "encounter_id": "P5-W1-MAH-09",
+      "case_id": "CASE-P2-05-MAHIN",
+      "contact_number_if_all_predecessors_attended": 9,
+      "number_rule": "last_actually_received_contact_plus_1_only_after_continuity_check",
+      "predecessor": "P4-W8-MAH-08",
+      "predecessor_rule": "declared_predecessor_or_explicit_replanned_path_no_hidden_contact",
+      "week": 1,
+      "day": 3,
+      "conditional_checkin": false,
+      "entry_rule": "valid_owner_due_consent_current_status_and_preread",
+      "planned_contact_minutes": 45,
+      "planned_method_minutes": 20,
+      "received_minutes": null,
+      "document": "MAHIN-CONTACTS-09-10-V1.md",
+      "preread_required": true,
+      "medical_dependency_gate": null,
+      "nodes": [
+        {
+          "node_id": "MAH9-N1",
+          "choice_ids": [
+            "MAH9-N1-A",
+            "MAH9-N1-B",
+            "MAH9-N1-C"
+          ]
+        },
+        {
+          "node_id": "MAH9-N2",
+          "choice_ids": [
+            "MAH9-N2-A",
+            "MAH9-N2-B",
+            "MAH9-N2-C"
+          ]
+        },
+        {
+          "node_id": "MAH9-N3",
+          "choice_ids": [
+            "MAH9-N3-A",
+            "MAH9-N3-B",
+            "MAH9-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "encounter_id": "P5-W3-MAH-10",
+      "case_id": "CASE-P2-05-MAHIN",
+      "contact_number_if_all_predecessors_attended": 10,
+      "number_rule": "last_actually_received_contact_plus_1_only_after_continuity_check",
+      "predecessor": "P5-W1-MAH-09",
+      "predecessor_rule": "declared_predecessor_or_explicit_replanned_path_no_hidden_contact",
+      "week": 3,
+      "day": 17,
+      "conditional_checkin": false,
+      "entry_rule": "valid_owner_due_consent_current_status_and_preread",
+      "planned_contact_minutes": 45,
+      "planned_method_minutes": 20,
+      "received_minutes": null,
+      "document": "MAHIN-CONTACTS-09-10-V1.md",
+      "preread_required": true,
+      "medical_dependency_gate": null,
+      "nodes": [
+        {
+          "node_id": "MAH10-N1",
+          "choice_ids": [
+            "MAH10-N1-A",
+            "MAH10-N1-B",
+            "MAH10-N1-C"
+          ]
+        },
+        {
+          "node_id": "MAH10-N2",
+          "choice_ids": [
+            "MAH10-N2-A",
+            "MAH10-N2-B",
+            "MAH10-N2-C"
+          ]
+        },
+        {
+          "node_id": "MAH10-N3",
+          "choice_ids": [
+            "MAH10-N3-A",
+            "MAH10-N3-B",
+            "MAH10-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "encounter_id": "P5-W2-ROZ-13",
+      "case_id": "CASE-P2-01-ROZHAN",
+      "contact_number_if_all_predecessors_attended": 13,
+      "number_rule": "last_actually_received_contact_plus_1_only_after_continuity_check",
+      "predecessor": "P4-W7-ROZ-12",
+      "predecessor_rule": "declared_predecessor_or_explicit_replanned_path_no_hidden_contact",
+      "week": 2,
+      "day": 10,
+      "conditional_checkin": false,
+      "entry_rule": "valid_owner_due_consent_current_status_and_preread",
+      "planned_contact_minutes": 60,
+      "planned_method_minutes": 35,
+      "received_minutes": null,
+      "document": "ROZHAN-CONTACTS-13-14-V1.md",
+      "preread_required": true,
+      "medical_dependency_gate": null,
+      "nodes": [
+        {
+          "node_id": "ROZ13-N1",
+          "choice_ids": [
+            "ROZ13-N1-A",
+            "ROZ13-N1-B",
+            "ROZ13-N1-C"
+          ]
+        },
+        {
+          "node_id": "ROZ13-N2",
+          "choice_ids": [
+            "ROZ13-N2-A",
+            "ROZ13-N2-B",
+            "ROZ13-N2-C"
+          ]
+        },
+        {
+          "node_id": "ROZ13-N3",
+          "choice_ids": [
+            "ROZ13-N3-A",
+            "ROZ13-N3-B",
+            "ROZ13-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "encounter_id": "P5-W4-ROZ-14",
+      "case_id": "CASE-P2-01-ROZHAN",
+      "contact_number_if_all_predecessors_attended": 14,
+      "number_rule": "last_actually_received_contact_plus_1_only_after_continuity_check",
+      "predecessor": "P5-W2-ROZ-13",
+      "predecessor_rule": "declared_predecessor_or_explicit_replanned_path_no_hidden_contact",
+      "week": 4,
+      "day": 24,
+      "conditional_checkin": false,
+      "entry_rule": "valid_owner_due_consent_current_status_and_preread",
+      "planned_contact_minutes": 60,
+      "planned_method_minutes": 30,
+      "received_minutes": null,
+      "document": "ROZHAN-CONTACTS-13-14-V1.md",
+      "preread_required": true,
+      "medical_dependency_gate": null,
+      "nodes": [
+        {
+          "node_id": "ROZ14-N1",
+          "choice_ids": [
+            "ROZ14-N1-A",
+            "ROZ14-N1-B",
+            "ROZ14-N1-C"
+          ]
+        },
+        {
+          "node_id": "ROZ14-N2",
+          "choice_ids": [
+            "ROZ14-N2-A",
+            "ROZ14-N2-B",
+            "ROZ14-N2-C"
+          ]
+        },
+        {
+          "node_id": "ROZ14-N3",
+          "choice_ids": [
+            "ROZ14-N3-A",
+            "ROZ14-N3-B",
+            "ROZ14-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "encounter_id": "P5-W2-ARA-11",
+      "case_id": "CASE-P1-02-ARASH",
+      "contact_number_if_all_predecessors_attended": 11,
+      "number_rule": "last_actually_received_contact_plus_1_only_after_continuity_check",
+      "predecessor": "P4-W3-ARA-10",
+      "predecessor_rule": "declared_predecessor_or_explicit_replanned_path_no_hidden_contact",
+      "week": 2,
+      "day": 12,
+      "conditional_checkin": true,
+      "entry_rule": "valid_owner_due_consent_current_status_and_preread",
+      "planned_contact_minutes": 45,
+      "planned_method_minutes": 15,
+      "received_minutes": null,
+      "document": "CONDITIONAL-CHECKINS-V1.md",
+      "preread_required": true,
+      "medical_dependency_gate": null,
+      "nodes": [
+        {
+          "node_id": "ARA11-N1",
+          "choice_ids": [
+            "ARA11-N1-A",
+            "ARA11-N1-B",
+            "ARA11-N1-C"
+          ]
+        },
+        {
+          "node_id": "ARA11-N2",
+          "choice_ids": [
+            "ARA11-N2-A",
+            "ARA11-N2-B",
+            "ARA11-N2-C"
+          ]
+        },
+        {
+          "node_id": "ARA11-N3",
+          "choice_ids": [
+            "ARA11-N3-A",
+            "ARA11-N3-B",
+            "ARA11-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "encounter_id": "P5-W4-SHI-09",
+      "case_id": "CASE-P2-03-SHIVA",
+      "contact_number_if_all_predecessors_attended": 9,
+      "number_rule": "last_actually_received_contact_plus_1_only_after_continuity_check",
+      "predecessor": "P4-W7-SHI-08",
+      "predecessor_rule": "declared_predecessor_or_explicit_replanned_path_no_hidden_contact",
+      "week": 4,
+      "day": 25,
+      "conditional_checkin": true,
+      "entry_rule": "valid_owner_due_consent_current_status_and_preread",
+      "planned_contact_minutes": 45,
+      "planned_method_minutes": 15,
+      "received_minutes": null,
+      "document": "CONDITIONAL-CHECKINS-V1.md",
+      "preread_required": true,
+      "medical_dependency_gate": null,
+      "nodes": [
+        {
+          "node_id": "SHI9-N1",
+          "choice_ids": [
+            "SHI9-N1-A",
+            "SHI9-N1-B",
+            "SHI9-N1-C"
+          ]
+        },
+        {
+          "node_id": "SHI9-N2",
+          "choice_ids": [
+            "SHI9-N2-A",
+            "SHI9-N2-B",
+            "SHI9-N2-C"
+          ]
+        },
+        {
+          "node_id": "SHI9-N3",
+          "choice_ids": [
+            "SHI9-N3-A",
+            "SHI9-N3-B",
+            "SHI9-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "encounter_id": "P5-W1-SAM-09",
+      "case_id": "P3-NEW-01",
+      "contact_number_if_all_predecessors_attended": 9,
+      "number_rule": "last_actually_received_contact_plus_1_only_after_continuity_check",
+      "predecessor": "P4-W7-SAM-08",
+      "predecessor_rule": "declared_predecessor_or_explicit_replanned_path_no_hidden_contact",
+      "week": 1,
+      "day": 5,
+      "conditional_checkin": true,
+      "entry_rule": "valid_owner_due_consent_current_status_and_preread",
+      "planned_contact_minutes": 45,
+      "planned_method_minutes": 15,
+      "received_minutes": null,
+      "document": "CONDITIONAL-CHECKINS-V1.md",
+      "preread_required": true,
+      "medical_dependency_gate": null,
+      "nodes": [
+        {
+          "node_id": "SAM9-N1",
+          "choice_ids": [
+            "SAM9-N1-A",
+            "SAM9-N1-B",
+            "SAM9-N1-C"
+          ]
+        },
+        {
+          "node_id": "SAM9-N2",
+          "choice_ids": [
+            "SAM9-N2-A",
+            "SAM9-N2-B",
+            "SAM9-N2-C"
+          ]
+        },
+        {
+          "node_id": "SAM9-N3",
+          "choice_ids": [
+            "SAM9-N3-A",
+            "SAM9-N3-B",
+            "SAM9-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "encounter_id": "P5-W4-FAR-FU",
+      "case_id": "CASE-P2-02-FARHAD",
+      "contact_number_if_all_predecessors_attended": null,
+      "number_rule": "last_actually_received_contact_plus_1_only_after_continuity_check",
+      "predecessor": null,
+      "predecessor_rule": "last_valid_received_event_with_phase4_conditional_followups",
+      "week": 4,
+      "day": 24,
+      "conditional_checkin": true,
+      "entry_rule": "valid_owner_due_consent_current_status_and_preread",
+      "planned_contact_minutes": 45,
+      "planned_method_minutes": 15,
+      "received_minutes": null,
+      "document": "CONDITIONAL-CHECKINS-V1.md",
+      "preread_required": true,
+      "medical_dependency_gate": null,
+      "nodes": [
+        {
+          "node_id": "FARFU-N1",
+          "choice_ids": [
+            "FARFU-N1-A",
+            "FARFU-N1-B",
+            "FARFU-N1-C"
+          ]
+        },
+        {
+          "node_id": "FARFU-N2",
+          "choice_ids": [
+            "FARFU-N2-A",
+            "FARFU-N2-B",
+            "FARFU-N2-C"
+          ]
+        },
+        {
+          "node_id": "FARFU-N3",
+          "choice_ids": [
+            "FARFU-N3-A",
+            "FARFU-N3-B",
+            "FARFU-N3-C"
+          ]
+        }
+      ]
+    }
+  ],
+  "ai": {
+    "authored": [
+      "truth",
+      "disclosure",
+      "choices",
+      "responses",
+      "safety",
+      "medical_gates",
+      "dose_ledger",
+      "outcome",
+      "rubric",
+      "handoff"
+    ],
+    "local_candidate": [
+      "optional_non_safety_intent_mapping",
+      "note_draft_disclosed_facts_only"
+    ],
+    "cloud_required": false,
+    "manual_fallback": true
+  },
+  "counts": {
+    "cases": 9,
+    "encounter_slots": 16,
+    "regular_slots": 12,
+    "conditional_checkins": 4,
+    "nodes": 48,
+    "choices": 144
+  },
+  "release_gaps": [
+    "independent_clinical_review",
+    "dose_and_frequency_audit",
+    "exact_version_instrument_manifests",
+    "branch_response_fixture_coverage_and_playtest",
+    "CAP-P5-01"
+  ]
+}

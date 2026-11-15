@@ -1,0 +1,14 @@
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+import { stripTypeScriptTypes } from 'node:module';
+const js = stripTypeScriptTypes(fs.readFileSync('src/saveSupport.ts','utf8'));
+const data = new Map(); let fail = false;
+Object.defineProperty(globalThis,'localStorage',{value:{getItem:k=>data.get(k)??null,setItem:(k,v)=>{if(fail)throw Error('quota');data.set(k,v)},removeItem:k=>data.delete(k)}});
+const api=await import('data:text/javascript;base64,'+Buffer.from(js).toString('base64'));
+api.archiveCurrentStory(); assert.equal(api.previousStories().length,0);
+const raw=JSON.stringify({version:2,state:{step:'character',resumeDraft:{fullName:'Test'},probationAttempts:[]}});
+data.set(api.SAVE_KEY,raw);api.archiveCurrentStory();assert.equal(api.previousStories()[0].raw,raw);assert.equal(data.get(api.SAVE_KEY),raw);
+api.archiveCurrentStory();assert.equal(api.previousStories().length,1);
+data.set(api.SAVE_KEY,raw+' '); fail=true;assert.throws(()=>api.archiveCurrentStory());assert.equal(data.get(api.SAVE_KEY),raw+' ');fail=false;
+data.set('ravanplus-previous-stories-v1','broken');assert.throws(()=>api.archiveCurrentStory());assert.equal(data.get(api.SAVE_KEY),raw+' ');
+console.log('PASS: no-save, exact archive, unchanged active save, deduplication, quota failure, malformed archive');

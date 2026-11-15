@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0.0",
+  "ledger_id": "P10-ENTRY-CONTINUITY-ROUND142",
+  "status": "authored_logical_contract_independent_review_pending",
+  "source": "../phase-9-adult-individual/PHASE9-ENTRY-EXIT-REWARD-HANDOFF-CONTRACT-V1.md",
+  "entry_gate": "phase9_atomic_exit_snapshot_present_critical_actions_owned_and_capacity_checked",
+  "execution_rule": "run_only_when_actual_phase9_exit_state_due_current_need_consent_scope_capacity_and_safety_match",
+  "allowed_incoming_states": [
+    "active_targeted",
+    "active_shared_care",
+    "spaced_review",
+    "planned_end_with_return_plan",
+    "consult_or_transfer_pending",
+    "transferred_with_receipt",
+    "disengaged_outcome_unknown"
+  ],
+  "route_by_state": {
+    "active_targeted": "schedule_case_specific_episode_when_due",
+    "active_shared_care": "review_current_team_state_and_player_role_before_contact",
+    "spaced_review": "schedule_only_at_due_or_valid_new_need",
+    "planned_end_with_return_plan": "do_not_reopen_without_valid_return_trigger",
+    "consult_or_transfer_pending": "coordinate_until_receipt_with_interim_owner",
+    "transferred_with_receipt": "no_player_contact_without_new_referral_and_consent",
+    "disengaged_outcome_unknown": "no_clinical_outcome_inference_attempt_contact_only_when_authorized_and_proportionate"
+  },
+  "core_cases": [
+    {
+      "case_id": "P9-NEW-01",
+      "name": "امیررضا نادری",
+      "phase9_last_authored": "P9-W12-AMI-12",
+      "phase10_route": "P10-W1-AMI-13_only_from_actual_AMI12_state",
+      "authored_contacts": 12,
+      "must_not_assume": "contact12_received_improvement_or_continuation"
+    },
+    {
+      "case_id": "P10-NEW-01",
+      "name": "پویان رستگار",
+      "admission": "capacity_scope_current_need_consent_published_team_plan_and_safety_readiness",
+      "authored_contacts": 12,
+      "scope": "assessment_collaborative_formulation_team_plan_and_structured_support_not_full_specialist_protocol",
+      "next_phase_route": "continue_to_phase11_only_from_actual_contact12_state"
+    }
+  ],
+  "possible_carryovers": [
+    {"case_id":"P3-NEW-01","name":"سامان","phase9_last_authored":"P9-W1-SAM-14","phase10_specific_content":"P10-W1-SAM-15_if_prevention_review_due_or_current_need","must_not_assume":"past_safety_state_is_current"},
+    {"case_id":"P7-NEW-01","name":"سروش بهنام","phase9_last_authored":"P9-W2-SOU-10","phase10_specific_content":"P10-W2-SOU-11_if_shared_care_due_or_transfer_pending","must_not_assume":"specialist_diagnosis_medication_or_stability"},
+    {"case_id":"P5-NEW-01","name":"کیارش","phase9_last_authored":"P9-W3-KIA-13","phase10_specific_content":"P10-W3-KIA-14_if_active_due_or_consult_pending","must_not_assume":"bdd_treatment_complete_or_appearance_change"},
+    {"case_id":"CASE-P2-05-MAHIN","name":"مهین","phase9_last_authored":"P9-W3-MAHIN-15","phase10_specific_content":"P10-W3-MAHIN-16_if_valid_return_or_active_goal","must_not_assume":"dropout_cause_or_family_report_truth"},
+    {"case_id":"P5-NEW-02","name":"لاله","phase9_last_authored":"P9-W4-LAL-13","phase10_specific_content":"P10-W4-LAL-14_if_active_or_step_up_due","must_not_assume":"treatment_resistance_or_medication_result"},
+    {"case_id":"P6-NEW-01","name":"نازنین مرادی","phase9_last_authored":"P9-W5-NAZ-17","phase10_specific_content":"P10-W5-NAZ-18_if_targeted_continue_or_valid_return","must_not_assume":"relapse_or_need_for_more_treatment"},
+    {"case_id":"P3-REF-01","name":"نیما","phase9_last_authored":"P9-W6-NIM-23","phase10_specific_content":"P10-W6-NIM-24_if_erp_path_active_due_or_completion_audit","must_not_assume":"erp_completion_from_contact_count"},
+    {"case_id":"P4-NEW-01","name":"حمید","phase9_last_authored":"P9-W7-HAM-14","phase10_specific_content":"P10-W7-HAM-15_if_active_due_or_valid_return","must_not_assume":"pain_zero_or_medical_clearance"},
+    {"case_id":"P8-NEW-01","name":"مهسا کاویانی","phase9_last_authored":"P9-W7-MAHSA-07","phase10_specific_content":"P10-W7-MAHSA-08_if_goal_active_or_end_review_due","must_not_assume":"eight_contacts_equal_protocol_or_completion"},
+    {"case_id":"P4-NEW-02","name":"مریم","phase9_last_authored":"P9-W8-MAR-13","phase10_specific_content":"P10-W8-MAR-14_if_spaced_due_or_valid_return","must_not_assume":"relapse_or_disorder_from_high_standards"},
+    {"case_id":"P3-NEW-02","name":"نگار","phase9_last_authored":"P9-W9-NEG-14","phase10_specific_content":"P10-W9-NEG-15_if_active_due_and_medical_state_reviewed","must_not_assume":"medical_result_or_anxiety_only"},
+    {"case_id":"CASE-P2-01-ROZHAN","name":"روژان","phase9_last_authored":"P9-W10-ROZ-22","phase10_specific_content":"P10-W10-ROZ-23_if_active_due_or_completion_audit","must_not_assume":"protocol_completion_without_manual_dose_fidelity_outcome"},
+    {"case_id":"CASE-P2-02-FARHAD","name":"فرهاد","phase9_last_authored":"P9-W11-FAR-FU6","phase10_specific_content":"P10-W11-FAR-FU7_if_consult_or_role_review_due","must_not_assume":"consult_received_or_medical_resolution"},
+    {"case_id":"P6-NEW-02","name":"بهرام نوری","phase9_last_authored":"P9-W12-BAH-09","phase10_specific_content":"P10-W12-BAH-10_if_support_due_or_valid_return","must_not_assume":"grief_pathology_or_protocol_completion"}
+  ],
+  "counts": {
+    "core_encounters": 24,
+    "conditional_carryover_encounters": 14,
+    "carryover_nodes": 42,
+    "carryover_choices": 126,
+    "carryover_contact_minutes_max": 675,
+    "carryover_planned_method_minutes_max": 220
+  },
+  "invariants": [
+    "conditional_episode_is_not_mandatory_contact",
+    "chapter_change_does_not_reset_case_assessment_or_safety_state",
+    "pouyan_contacts_do_not_equal_full_DBT_or_MBT",
+    "contact_count_does_not_create_completion",
+    "new_case_capacity_does_not_force_discharge",
+    "transfer_requires_consent_destination_acceptance_and_receipt",
+    "safety_and_medical_routes_override_calendar",
+    "commercial_or_external_content_does_not_change_clinical_state"
+  ],
+  "release_debt": [
+    "independent_clinical_safety_privacy_review",
+    "exact_version_instrument_mapping",
+    "specialist_method_team_dose_fidelity_review",
+    "runtime_capacity_persistence_and_timing_playtest"
+  ],
+  "ai_route": {
+    "base": "AUTHORED",
+    "local_optional": "draft_summary_from_player_selected_allowed_facts_with_confirmation",
+    "cloud_required": false,
+    "ai_must_not_decide": ["safety_gate","diagnosis","specialist_method_eligibility","completion","transfer_acceptance","final_reward"]
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "audit_id": "ROUND180-ASSESSMENT-VERSION-RECONCILIATION",
+  "generated_at": "2026-09-21T04:09:43.225Z",
+  "scope": "workspace_manifest_evidence_and_scoring_core_fixture_consistency_only",
+  "status": "passed_structural_and_scoring_core_checks_only",
+  "counts": {
+    "instruments": 15,
+    "priority_rows": 6,
+    "release_enabled": 0,
+    "source_fingerprints": 19,
+    "round179_fixture_instruments": 5,
+    "round179_fixtures": 21,
+    "executable_scoring_core_fixtures": 9,
+    "blocking_fixtures": 12,
+    "round180_delta_instruments": 3,
+    "round180_delta_fixtures": 12,
+    "round180_delta_executable_scoring_core_fixtures": 4,
+    "round180_delta_blocking_fixtures": 8
+  },
+  "checks": {
+    "unique_manifest_ids": true,
+    "no_instrument_release_enabled": true,
+    "fallbacks_present": true,
+    "source_hashes_match_recorded_audit_evidence": true,
+    "portable_kb_locators": true,
+    "authority_and_fixture_refs_exist": true,
+    "scoring_core_fixture_math_matches_expected": true,
+    "unresolved_boundaries_have_blocking_fixtures": true
+  },
+  "errors": [],
+  "evidence": [
+    {
+      "file": "docs/content/scientific/assessments/ASSESSMENT-RELEASE-MANIFEST-V1.json",
+      "bytes": 26896,
+      "sha256": "D838DDD54E6CFB79A47057F799D059C6D1812B2FF2A3DE8702573D863E14D555"
+    },
+    {
+      "file": "docs/content/scientific/assessments/ASSESSMENT-EXECUTABLE-PACKAGE-V1.md",
+      "bytes": 12519,
+      "sha256": "C17D277BCAAF539B015B045E7E6152DEB92B48DBFB8B6299E062D0AE86A70680"
+    },
+    {
+      "file": "docs/content/scientific/assessments/ASSESSMENT-SCORING-AND-FIXTURE-CONTRACT-V1.md",
+      "bytes": 9054,
+      "sha256": "1FD2BE9C9B0843E9DA3271CEF6110CB16A5A953DF84F329B23B5011C214A7D27"
+    },
+    {
+      "file": "docs/content/scientific/assessments/MOHSEN-INSTRUMENT-REVIEW-SHEET-V1.md",
+      "bytes": 7124,
+      "sha256": "E4BE4D143903C768963B0BA1AFC14621D13F72E1314095AB3150A5ABFC2C3C5F"
+    },
+    {
+      "file": "docs/content/scientific/assessments/ROUND179-EXACT-FORM-SCORING-PAIRING-V1.md",
+      "bytes": 10135,
+      "sha256": "9287C5543C4612A6214CF0A8B20419A30A8FAED50D30CA4C57FE2EBEB4A67F98"
+    },
+    {
+      "file": "docs/content/scientific/assessments/ROUND179-EXACT-PAIRING-EVIDENCE-V1.json",
+      "bytes": 5323,
+      "sha256": "7AB8B60B8BFFA4A752455ECC99F2A9511A88D5F5E0DA12172691B8CFE8593976"
+    },
+    {
+      "file": "docs/content/scientific/assessments/ROUND179-SCORING-FIXTURES-V1.json",
+      "bytes": 8323,
+      "sha256": "DD8C7AFE212D3C6D8A7974F0C503AACC2229F15864C82EEDC59A9461DABC17CB"
+    },
+    {
+      "file": "docs/content/scientific/assessments/ROUND180-REMAINING-INSTRUMENT-VERSION-RECONCILIATION-V1.md",
+      "bytes": 9848,
+      "sha256": "40CE7FA080325406ADFED28D44FA31BFE447ABEC10BBC777FF3EDD9960EEA60A"
+    },
+    {
+      "file": "docs/content/scientific/assessments/ROUND180-VERSION-RECONCILIATION-EVIDENCE-V1.json",
+      "bytes": 7980,
+      "sha256": "0654BA5DA842B0D34D7AD657457463A38947E14D8E13CFA6F5A947166BD8E0DF"
+    },
+    {
+      "file": "docs/content/scientific/assessments/ROUND180-SCORING-FIXTURE-DELTA-V1.json",
+      "bytes": 5390,
+      "sha256": "C3C58F30FFE21B439BFCE8D9F5B088AF8213A4B7232CAE88F302853E773D23BD"
+    }
+  ],
+  "limitations": [
+    "No source item text copied or clinically validated.",
+    "No external knowledge-base file read or changed by this script.",
+    "Hash inventory consistency does not prove translation validity, matched publication rights or clinical appropriateness.",
+    "Only normalized scoring-core arithmetic and blocking guards were tested; no game runtime or patient encounter was executed.",
+    "All named instruments remain release-disabled pending the manifest gates."
+  ]
+}

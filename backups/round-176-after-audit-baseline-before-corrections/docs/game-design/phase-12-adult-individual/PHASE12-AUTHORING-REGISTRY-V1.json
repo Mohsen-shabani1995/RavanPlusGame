@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.1.0",
+  "registry_id": "P12-AUTHORING-ROUND147",
+  "status": "pass_a_reconciled_authored_complete_external_review_and_runtime_debt",
+  "audit_revision": "round147-2026-09-21",
+  "count_semantics": "nodes and choices are written authored branches; counts do not prove runtime execution or clinical validation",
+  "clinical_encounters": [
+    {"id":"P12-W1-ROZ-FINAL","week":1,"case_id":"CASE-P2-01-ROZHAN","case_ref":"ROZHAN","document":"clinical/PHASE12-FINAL-CLINICAL-ENCOUNTERS-V1.md","contact_minutes":60,"method_minutes":null,"nodes":["ROZF-N1","ROZF-N2","ROZF-N3"]},
+    {"id":"P12-W1-NIM-FINAL","week":1,"case_id":"P3-REF-01","case_ref":"NIMA","document":"clinical/PHASE12-FINAL-CLINICAL-ENCOUNTERS-V1.md","contact_minutes":60,"method_minutes":null,"nodes":["NIMF-N1","NIMF-N2","NIMF-N3"]},
+    {"id":"P12-W2-AMI-31","week":2,"case_id":"P9-NEW-01","case_ref":"AMIRREZA","document":"clinical/PHASE12-FINAL-CLINICAL-ENCOUNTERS-V1.md","external_predecessor":"P11-W12-AMI-30","contact_minutes":45,"method_minutes":null,"nodes":["AMI31-N1","AMI31-N2","AMI31-N3"]},
+    {"id":"P12-W2-MAH-09","week":2,"case_id":"P8-NEW-01","case_ref":"MAHSA","document":"clinical/PHASE12-FINAL-CLINICAL-ENCOUNTERS-V1.md","contact_minutes":45,"method_minutes":null,"nodes":["MAH09-N1","MAH09-N2","MAH09-N3"]},
+    {"id":"P12-W3-POU-19","week":3,"case_id":"P10-NEW-01","case_ref":"POUYAN","document":"clinical/PHASE12-FINAL-CLINICAL-ENCOUNTERS-V1.md","external_predecessor":"P11-W11-POU-18","contact_minutes":45,"method_minutes":null,"nodes":["POU19-N1","POU19-N2","POU19-N3"]},
+    {"id":"P12-W3-SOU-12","week":3,"case_id":"P7-NEW-01","case_ref":"SOROUSH","document":"clinical/PHASE12-FINAL-CLINICAL-ENCOUNTERS-V1.md","contact_minutes":45,"method_minutes":null,"nodes":["SOU12-N1","SOU12-N2","SOU12-N3"]}
+  ],
+  "continuity_events": [
+    {"id":"P12-W3-TRANSFER-CHECK","type":"non_therapy_continuity_review"},
+    {"id":"P12-W3-ELH-UNKNOWN-REVIEW","type":"non_therapy_disengagement_review"}
+  ],
+  "story_scenes": [
+    "P12-OPEN-HOME",
+    "P12-RESUME-COMPARE",
+    "P12-EVIDENCE-SELECTION",
+    "P12-SUP-FINAL-N1",
+    "P12-SUP-FINAL-N2",
+    "P12-SUP-FINAL-N3",
+    "P12-REPORT-AND-LETTER",
+    "P12-RECAP-12",
+    "P12-ENDING-CHOICE",
+    "P12-GROUP-STILL",
+    "P12-CREDITS",
+    "P12-POSTGAME-MAP"
+  ],
+  "counts": {
+    "clinical_encounters_max": 6,
+    "clinical_nodes": 18,
+    "clinical_choices": 54,
+    "clinical_contact_minutes_max": 300,
+    "planned_method_minutes_max": null,
+    "continuity_events_nonclinical": 2,
+    "story_scenes": 12,
+    "recap_frames": 12,
+    "ending_routes_equal": 3,
+    "future_track_placeholders": 3
+  },
+  "authored_counts": {"explicit_clinical_choice_rows":18,"explicit_clinical_choice_cells":54,"defined_patient_reply_and_transition_fixture_classes":8,"runtime_executed_fixtures":0},
+  "routing": {
+    "AUTHORED": ["facts", "eligibility", "outcomes", "safety", "rewards", "letters_base", "ending_routes", "migration_gates"],
+    "LOCAL_candidate": ["note_draft_from_allowed_facts", "report_summary_from_evidence_ids"],
+    "CLOUD": [],
+    "fallback": "complete_authored_card_path_without_runtime_inference"
+  },
+  "remaining": [
+    "independent_clinical_safety_privacy_review",
+    "rozhan_nima_independent_completion_review_and_runtime_receipts",
+    "amirreza_method_and_dose_review",
+    "exact_version_instrument_release",
+    "local_policy_and_legal_review",
+    "asset_manifest_and_rtl_accessibility",
+    "technical_storage_migration_and_update_decisions_by_mahdiar",
+    "runtime_and_playtest"
+  ]
+}

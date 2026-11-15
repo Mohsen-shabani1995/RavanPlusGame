@@ -1,0 +1,28 @@
+{
+  "schema_version":"1.0.0",
+  "ledger_id":"P11-ENTRY-ROUND143",
+  "status":"authored_logical_contract_review_pending",
+  "source":"../phase-10-adult-individual/PHASE10-ENTRY-EXIT-REWARD-HANDOFF-CONTRACT-V1.md",
+  "entry_gate":"phase10_atomic_snapshot_present_critical_actions_owned_capacity_and_readiness_review_available",
+  "route_by_state":{
+    "active_targeted":"case_specific_or_active_targeted_template_when_due",
+    "active_team_supported_continuation":"pouyan_case_specific_contact_when_due",
+    "active_revised_plan_to_P11":"amirreza_case_specific_contact_when_due",
+    "active_shared_care":"shared_care_template_with_receipt",
+    "spaced_review":"schedule_only_when_due_or_valid_return",
+    "planned_end_with_return_plan":"planned_end_template_no_automatic_reopening",
+    "consult_or_transfer_pending":"transfer_template_with_interim_owner",
+    "transferred_with_receipt":"no_player_contact_without_new_referral_and_consent",
+    "disengaged_outcome_unknown":"no_outcome_inference_policy_limited_outreach_only",
+    "SAFE_OR_MEDICAL_PATH_ACTIVE":"override_calendar_and_use_published_route"
+  },
+  "named_routes":[
+    {"case_id":"P10-NEW-01","name":"پویان رستگار","content":"sessions/POUYAN-13-18-AND-AMIRREZA-25-30-V1.md","max_contacts":6,"condition":"actual_POU12_state_active_due_team_scope_and_consent"},
+    {"case_id":"P9-NEW-01","name":"امیررضا نادری","content":"sessions/POUYAN-13-18-AND-AMIRREZA-25-30-V1.md","max_contacts":6,"condition":"actual_AMI24_state_active_due_goal_and_consent"},
+    {"case_id":"P11-NEW-01","name":"الهام نیک‌فر","content":"sessions/ELHAM-CONTACTS-01-04-AND-DISENGAGEMENT-V1.md","actual_contacts_in_base_branch":4,"administrative_events":3,"condition":"capacity_scope_consent_MED_SAFE_readiness"}
+  ],
+  "legacy_case_rule":"all_other_phase10_exit_records_use_authored_state_template_plus_existing_case_specific_method_safety_and_tool_contract; no new clinical fact is generated",
+  "capacity":{"clinical_encounters_per_week_max":3,"clinical_encounters_per_story_day_max":2,"new_admission_defers_when_due_care_exceeds_capacity":true},
+  "invariants":["chapter_change_does_not_reset_case","no_show_is_not_received_treatment","outreach_does_not_create_clinical_outcome","full_caseload_is_not_required","business_path_does_not_override_due_care","purchase_does_not_unlock_competence","transfer_requires_receipt"],
+  "ai":{"base":"AUTHORED","local_optional":"confirmed_note_or_plan_draft_from_allowed_facts","cloud_required":false,"must_not_decide":["safety","medical_gate","outreach_count","diagnosis","completion","transfer","readiness","reward"]}
+}

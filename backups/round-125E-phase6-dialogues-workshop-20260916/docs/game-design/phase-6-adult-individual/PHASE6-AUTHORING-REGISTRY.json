@@ -1,0 +1,826 @@
+{
+  "package_id": "P6-AUTHORED-ROUND125E",
+  "document_role": "authoring_index_not_executable_runtime",
+  "status": "draft_for_consolidated_review",
+  "case_bibles": [
+    "cases/P6-NEW-01-NAZANIN-CASE-BIBLE-V1.md",
+    "cases/P6-NEW-02-BAHRAM-CASE-BIBLE-V1.md"
+  ],
+  "source_audit": "research/SOURCE-AUDIT-ROUND-125E-PHASE6.md",
+  "encounters": [
+    {
+      "id": "P6-W3-NAZ-01",
+      "case_id": "P6-NEW-01",
+      "contact": 1,
+      "week": 3,
+      "predecessor": null,
+      "entry_gate": "capacity_and_current_status_valid",
+      "planned_contact_minutes": 60,
+      "planned_method_minutes": 0,
+      "received_minutes": null,
+      "document": "sessions/INITIAL-FOUR-CONTACTS-V1.md",
+      "nodes": [
+        {
+          "id": "NAZ01-N1",
+          "choice_ids": [
+            "NAZ01-N1-A",
+            "NAZ01-N1-B",
+            "NAZ01-N1-C"
+          ]
+        },
+        {
+          "id": "NAZ01-N2",
+          "choice_ids": [
+            "NAZ01-N2-A",
+            "NAZ01-N2-B",
+            "NAZ01-N2-C"
+          ]
+        },
+        {
+          "id": "NAZ01-N3",
+          "choice_ids": [
+            "NAZ01-N3-A",
+            "NAZ01-N3-B",
+            "NAZ01-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P6-W4-NAZ-02",
+      "case_id": "P6-NEW-01",
+      "contact": 2,
+      "week": 4,
+      "predecessor": "P6-W3-NAZ-01",
+      "entry_gate": "capacity_and_current_status_valid",
+      "planned_contact_minutes": 60,
+      "planned_method_minutes": 30,
+      "received_minutes": null,
+      "document": "sessions/INITIAL-FOUR-CONTACTS-V1.md",
+      "nodes": [
+        {
+          "id": "NAZ02-N1",
+          "choice_ids": [
+            "NAZ02-N1-A",
+            "NAZ02-N1-B",
+            "NAZ02-N1-C"
+          ]
+        },
+        {
+          "id": "NAZ02-N2",
+          "choice_ids": [
+            "NAZ02-N2-A",
+            "NAZ02-N2-B",
+            "NAZ02-N2-C"
+          ]
+        },
+        {
+          "id": "NAZ02-N3",
+          "choice_ids": [
+            "NAZ02-N3-A",
+            "NAZ02-N3-B",
+            "NAZ02-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P6-W5-BAH-01",
+      "case_id": "P6-NEW-02",
+      "contact": 1,
+      "week": 5,
+      "predecessor": null,
+      "entry_gate": "capacity_and_current_status_valid",
+      "planned_contact_minutes": 60,
+      "planned_method_minutes": 0,
+      "received_minutes": null,
+      "document": "sessions/INITIAL-FOUR-CONTACTS-V1.md",
+      "nodes": [
+        {
+          "id": "BAH01-N1",
+          "choice_ids": [
+            "BAH01-N1-A",
+            "BAH01-N1-B",
+            "BAH01-N1-C"
+          ]
+        },
+        {
+          "id": "BAH01-N2",
+          "choice_ids": [
+            "BAH01-N2-A",
+            "BAH01-N2-B",
+            "BAH01-N2-C"
+          ]
+        },
+        {
+          "id": "BAH01-N3",
+          "choice_ids": [
+            "BAH01-N3-A",
+            "BAH01-N3-B",
+            "BAH01-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P6-W6-BAH-02",
+      "case_id": "P6-NEW-02",
+      "contact": 2,
+      "week": 6,
+      "predecessor": "P6-W5-BAH-01",
+      "entry_gate": "capacity_and_current_status_valid",
+      "planned_contact_minutes": 45,
+      "planned_method_minutes": 20,
+      "received_minutes": null,
+      "document": "sessions/INITIAL-FOUR-CONTACTS-V1.md",
+      "nodes": [
+        {
+          "id": "BAH02-N1",
+          "choice_ids": [
+            "BAH02-N1-A",
+            "BAH02-N1-B",
+            "BAH02-N1-C"
+          ]
+        },
+        {
+          "id": "BAH02-N2",
+          "choice_ids": [
+            "BAH02-N2-A",
+            "BAH02-N2-B",
+            "BAH02-N2-C"
+          ]
+        },
+        {
+          "id": "BAH02-N3",
+          "choice_ids": [
+            "BAH02-N3-A",
+            "BAH02-N3-B",
+            "BAH02-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P6-W5-NAZ-03",
+      "case_id": "P6-NEW-01",
+      "contact": 3,
+      "week": 5,
+      "predecessor": "P6-W4-NAZ-02",
+      "entry_gate": "prior_actual_contact_and_current_status_valid",
+      "planned_contact_minutes": 60,
+      "planned_method_minutes": 45,
+      "received_minutes": null,
+      "document": "sessions/NAZANIN-CONTACTS-03-10-V1.md",
+      "nodes": [
+        {
+          "id": "NAZ03-N1",
+          "choice_ids": [
+            "NAZ03-N1-A",
+            "NAZ03-N1-B",
+            "NAZ03-N1-C"
+          ]
+        },
+        {
+          "id": "NAZ03-N2",
+          "choice_ids": [
+            "NAZ03-N2-A",
+            "NAZ03-N2-B",
+            "NAZ03-N2-C"
+          ]
+        },
+        {
+          "id": "NAZ03-N3",
+          "choice_ids": [
+            "NAZ03-N3-A",
+            "NAZ03-N3-B",
+            "NAZ03-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P6-W6-NAZ-04",
+      "case_id": "P6-NEW-01",
+      "contact": 4,
+      "week": 6,
+      "predecessor": "P6-W5-NAZ-03",
+      "entry_gate": "prior_actual_contact_and_current_status_valid",
+      "planned_contact_minutes": 60,
+      "planned_method_minutes": 45,
+      "received_minutes": null,
+      "document": "sessions/NAZANIN-CONTACTS-03-10-V1.md",
+      "nodes": [
+        {
+          "id": "NAZ04-N1",
+          "choice_ids": [
+            "NAZ04-N1-A",
+            "NAZ04-N1-B",
+            "NAZ04-N1-C"
+          ]
+        },
+        {
+          "id": "NAZ04-N2",
+          "choice_ids": [
+            "NAZ04-N2-A",
+            "NAZ04-N2-B",
+            "NAZ04-N2-C"
+          ]
+        },
+        {
+          "id": "NAZ04-N3",
+          "choice_ids": [
+            "NAZ04-N3-A",
+            "NAZ04-N3-B",
+            "NAZ04-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P6-W7-NAZ-05",
+      "case_id": "P6-NEW-01",
+      "contact": 5,
+      "week": 7,
+      "predecessor": "P6-W6-NAZ-04",
+      "entry_gate": "prior_actual_contact_and_current_status_valid",
+      "planned_contact_minutes": 60,
+      "planned_method_minutes": 45,
+      "received_minutes": null,
+      "document": "sessions/NAZANIN-CONTACTS-03-10-V1.md",
+      "nodes": [
+        {
+          "id": "NAZ05-N1",
+          "choice_ids": [
+            "NAZ05-N1-A",
+            "NAZ05-N1-B",
+            "NAZ05-N1-C"
+          ]
+        },
+        {
+          "id": "NAZ05-N2",
+          "choice_ids": [
+            "NAZ05-N2-A",
+            "NAZ05-N2-B",
+            "NAZ05-N2-C"
+          ]
+        },
+        {
+          "id": "NAZ05-N3",
+          "choice_ids": [
+            "NAZ05-N3-A",
+            "NAZ05-N3-B",
+            "NAZ05-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P6-W8-NAZ-06",
+      "case_id": "P6-NEW-01",
+      "contact": 6,
+      "week": 8,
+      "predecessor": "P6-W7-NAZ-05",
+      "entry_gate": "prior_actual_contact_and_current_status_valid",
+      "planned_contact_minutes": 60,
+      "planned_method_minutes": 45,
+      "received_minutes": null,
+      "document": "sessions/NAZANIN-CONTACTS-03-10-V1.md",
+      "nodes": [
+        {
+          "id": "NAZ06-N1",
+          "choice_ids": [
+            "NAZ06-N1-A",
+            "NAZ06-N1-B",
+            "NAZ06-N1-C"
+          ]
+        },
+        {
+          "id": "NAZ06-N2",
+          "choice_ids": [
+            "NAZ06-N2-A",
+            "NAZ06-N2-B",
+            "NAZ06-N2-C"
+          ]
+        },
+        {
+          "id": "NAZ06-N3",
+          "choice_ids": [
+            "NAZ06-N3-A",
+            "NAZ06-N3-B",
+            "NAZ06-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P6-W9-NAZ-07",
+      "case_id": "P6-NEW-01",
+      "contact": 7,
+      "week": 9,
+      "predecessor": "P6-W8-NAZ-06",
+      "entry_gate": "prior_actual_contact_and_current_status_valid",
+      "planned_contact_minutes": 60,
+      "planned_method_minutes": 45,
+      "received_minutes": null,
+      "document": "sessions/NAZANIN-CONTACTS-03-10-V1.md",
+      "nodes": [
+        {
+          "id": "NAZ07-N1",
+          "choice_ids": [
+            "NAZ07-N1-A",
+            "NAZ07-N1-B",
+            "NAZ07-N1-C"
+          ]
+        },
+        {
+          "id": "NAZ07-N2",
+          "choice_ids": [
+            "NAZ07-N2-A",
+            "NAZ07-N2-B",
+            "NAZ07-N2-C"
+          ]
+        },
+        {
+          "id": "NAZ07-N3",
+          "choice_ids": [
+            "NAZ07-N3-A",
+            "NAZ07-N3-B",
+            "NAZ07-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P6-W10-NAZ-08",
+      "case_id": "P6-NEW-01",
+      "contact": 8,
+      "week": 10,
+      "predecessor": "P6-W9-NAZ-07",
+      "entry_gate": "prior_actual_contact_and_current_status_valid",
+      "planned_contact_minutes": 60,
+      "planned_method_minutes": 45,
+      "received_minutes": null,
+      "document": "sessions/NAZANIN-CONTACTS-03-10-V1.md",
+      "nodes": [
+        {
+          "id": "NAZ08-N1",
+          "choice_ids": [
+            "NAZ08-N1-A",
+            "NAZ08-N1-B",
+            "NAZ08-N1-C"
+          ]
+        },
+        {
+          "id": "NAZ08-N2",
+          "choice_ids": [
+            "NAZ08-N2-A",
+            "NAZ08-N2-B",
+            "NAZ08-N2-C"
+          ]
+        },
+        {
+          "id": "NAZ08-N3",
+          "choice_ids": [
+            "NAZ08-N3-A",
+            "NAZ08-N3-B",
+            "NAZ08-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P6-W11-NAZ-09",
+      "case_id": "P6-NEW-01",
+      "contact": 9,
+      "week": 11,
+      "predecessor": "P6-W10-NAZ-08",
+      "entry_gate": "prior_actual_contact_and_current_status_valid",
+      "planned_contact_minutes": 60,
+      "planned_method_minutes": 45,
+      "received_minutes": null,
+      "document": "sessions/NAZANIN-CONTACTS-03-10-V1.md",
+      "nodes": [
+        {
+          "id": "NAZ09-N1",
+          "choice_ids": [
+            "NAZ09-N1-A",
+            "NAZ09-N1-B",
+            "NAZ09-N1-C"
+          ]
+        },
+        {
+          "id": "NAZ09-N2",
+          "choice_ids": [
+            "NAZ09-N2-A",
+            "NAZ09-N2-B",
+            "NAZ09-N2-C"
+          ]
+        },
+        {
+          "id": "NAZ09-N3",
+          "choice_ids": [
+            "NAZ09-N3-A",
+            "NAZ09-N3-B",
+            "NAZ09-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P6-W12-NAZ-10",
+      "case_id": "P6-NEW-01",
+      "contact": 10,
+      "week": 12,
+      "predecessor": "P6-W11-NAZ-09",
+      "entry_gate": "prior_actual_contact_and_current_status_valid",
+      "planned_contact_minutes": 60,
+      "planned_method_minutes": 45,
+      "received_minutes": null,
+      "document": "sessions/NAZANIN-CONTACTS-03-10-V1.md",
+      "nodes": [
+        {
+          "id": "NAZ10-N1",
+          "choice_ids": [
+            "NAZ10-N1-A",
+            "NAZ10-N1-B",
+            "NAZ10-N1-C"
+          ]
+        },
+        {
+          "id": "NAZ10-N2",
+          "choice_ids": [
+            "NAZ10-N2-A",
+            "NAZ10-N2-B",
+            "NAZ10-N2-C"
+          ]
+        },
+        {
+          "id": "NAZ10-N3",
+          "choice_ids": [
+            "NAZ10-N3-A",
+            "NAZ10-N3-B",
+            "NAZ10-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P6-W7-BAH-03",
+      "case_id": "P6-NEW-02",
+      "contact": 3,
+      "week": 7,
+      "predecessor": "P6-W6-BAH-02",
+      "entry_gate": "prior_actual_contact_and_current_status_valid",
+      "planned_contact_minutes": 45,
+      "planned_method_minutes": 20,
+      "received_minutes": null,
+      "document": "sessions/BAHRAM-CONTACTS-03-06-V1.md",
+      "nodes": [
+        {
+          "id": "BAH03-N1",
+          "choice_ids": [
+            "BAH03-N1-A",
+            "BAH03-N1-B",
+            "BAH03-N1-C"
+          ]
+        },
+        {
+          "id": "BAH03-N2",
+          "choice_ids": [
+            "BAH03-N2-A",
+            "BAH03-N2-B",
+            "BAH03-N2-C"
+          ]
+        },
+        {
+          "id": "BAH03-N3",
+          "choice_ids": [
+            "BAH03-N3-A",
+            "BAH03-N3-B",
+            "BAH03-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P6-W9-BAH-04",
+      "case_id": "P6-NEW-02",
+      "contact": 4,
+      "week": 9,
+      "predecessor": "P6-W7-BAH-03",
+      "entry_gate": "prior_actual_contact_and_current_status_valid",
+      "planned_contact_minutes": 45,
+      "planned_method_minutes": 20,
+      "received_minutes": null,
+      "document": "sessions/BAHRAM-CONTACTS-03-06-V1.md",
+      "nodes": [
+        {
+          "id": "BAH04-N1",
+          "choice_ids": [
+            "BAH04-N1-A",
+            "BAH04-N1-B",
+            "BAH04-N1-C"
+          ]
+        },
+        {
+          "id": "BAH04-N2",
+          "choice_ids": [
+            "BAH04-N2-A",
+            "BAH04-N2-B",
+            "BAH04-N2-C"
+          ]
+        },
+        {
+          "id": "BAH04-N3",
+          "choice_ids": [
+            "BAH04-N3-A",
+            "BAH04-N3-B",
+            "BAH04-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P6-W11-BAH-05",
+      "case_id": "P6-NEW-02",
+      "contact": 5,
+      "week": 11,
+      "predecessor": "P6-W9-BAH-04",
+      "entry_gate": "prior_actual_contact_and_current_status_valid",
+      "planned_contact_minutes": 45,
+      "planned_method_minutes": 20,
+      "received_minutes": null,
+      "document": "sessions/BAHRAM-CONTACTS-03-06-V1.md",
+      "nodes": [
+        {
+          "id": "BAH05-N1",
+          "choice_ids": [
+            "BAH05-N1-A",
+            "BAH05-N1-B",
+            "BAH05-N1-C"
+          ]
+        },
+        {
+          "id": "BAH05-N2",
+          "choice_ids": [
+            "BAH05-N2-A",
+            "BAH05-N2-B",
+            "BAH05-N2-C"
+          ]
+        },
+        {
+          "id": "BAH05-N3",
+          "choice_ids": [
+            "BAH05-N3-A",
+            "BAH05-N3-B",
+            "BAH05-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P6-W12-BAH-06",
+      "case_id": "P6-NEW-02",
+      "contact": 6,
+      "week": 12,
+      "predecessor": "P6-W11-BAH-05",
+      "entry_gate": "prior_actual_contact_and_current_status_valid",
+      "planned_contact_minutes": 45,
+      "planned_method_minutes": 15,
+      "received_minutes": null,
+      "document": "sessions/BAHRAM-CONTACTS-03-06-V1.md",
+      "nodes": [
+        {
+          "id": "BAH06-N1",
+          "choice_ids": [
+            "BAH06-N1-A",
+            "BAH06-N1-B",
+            "BAH06-N1-C"
+          ]
+        },
+        {
+          "id": "BAH06-N2",
+          "choice_ids": [
+            "BAH06-N2-A",
+            "BAH06-N2-B",
+            "BAH06-N2-C"
+          ]
+        },
+        {
+          "id": "BAH06-N3",
+          "choice_ids": [
+            "BAH06-N3-A",
+            "BAH06-N3-B",
+            "BAH06-N3-C"
+          ]
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "P6-EDU-01",
+      "node_id": "P6E01-N1",
+      "choice_ids": [
+        "P6E01-N1-A",
+        "P6E01-N1-B",
+        "P6E01-N1-C"
+      ],
+      "document": "learning/FREE-LEARNING-SCRIPTS-V1.md",
+      "mandatory_price": 0,
+      "clinical_competence_from_completion_alone": false
+    },
+    {
+      "id": "P6-EDU-02",
+      "node_id": "P6E02-N1",
+      "choice_ids": [
+        "P6E02-N1-A",
+        "P6E02-N1-B",
+        "P6E02-N1-C"
+      ],
+      "document": "learning/FREE-LEARNING-SCRIPTS-V1.md",
+      "mandatory_price": 0,
+      "clinical_competence_from_completion_alone": false
+    },
+    {
+      "id": "P6-EDU-03",
+      "node_id": "P6E03-N1",
+      "choice_ids": [
+        "P6E03-N1-A",
+        "P6E03-N1-B",
+        "P6E03-N1-C"
+      ],
+      "document": "learning/FREE-LEARNING-SCRIPTS-V1.md",
+      "mandatory_price": 0,
+      "clinical_competence_from_completion_alone": false
+    },
+    {
+      "id": "P6-EDU-04",
+      "node_id": "P6E04-N1",
+      "choice_ids": [
+        "P6E04-N1-A",
+        "P6E04-N1-B",
+        "P6E04-N1-C"
+      ],
+      "document": "learning/FREE-LEARNING-SCRIPTS-V1.md",
+      "mandatory_price": 0,
+      "clinical_competence_from_completion_alone": false
+    },
+    {
+      "id": "P6-EDU-05",
+      "node_id": "P6E05-N1",
+      "choice_ids": [
+        "P6E05-N1-A",
+        "P6E05-N1-B",
+        "P6E05-N1-C"
+      ],
+      "document": "learning/FREE-LEARNING-SCRIPTS-V1.md",
+      "mandatory_price": 0,
+      "clinical_competence_from_completion_alone": false
+    },
+    {
+      "id": "P6-EDU-06",
+      "node_id": "P6E06-N1",
+      "choice_ids": [
+        "P6E06-N1-A",
+        "P6E06-N1-B",
+        "P6E06-N1-C"
+      ],
+      "document": "learning/FREE-LEARNING-SCRIPTS-V1.md",
+      "mandatory_price": 0,
+      "clinical_competence_from_completion_alone": false
+    }
+  ],
+  "counts": {
+    "case_bibles": 2,
+    "authored_encounters": 16,
+    "clinical_nodes": 48,
+    "clinical_choices": 144,
+    "full_lessons": 6,
+    "learning_nodes": 6,
+    "learning_choices": 18,
+    "workshop_scenes": 3,
+    "workshop_nodes": 9,
+    "workshop_choices": 27
+  },
+  "remaining": {
+    "planned_new_encounters_without_full_text": 0,
+    "continuation_calendar_and_dialogues": "not_yet_authored_for_phase6",
+    "weekly_supervision_scripts": 12,
+    "monthly_review_sections": 3,
+    "workshop_full_scene_pack": "authored_not_validated_or_playtested",
+    "runtime_and_clinical_validation": "not_done",
+    "workshop_financial_parameters": "pending_existing_economy_policy"
+  },
+  "ai": {
+    "authored": [
+      "truth",
+      "dialogues",
+      "responses",
+      "learning",
+      "gates",
+      "rewards",
+      "safety",
+      "medical",
+      "outcomes"
+    ],
+    "local_candidate": [
+      "optional_non_safety_intent_mapping",
+      "note_or_presentation_draft_disclosed_facts_only"
+    ],
+    "cloud_required": false,
+    "manual_fallback": true
+  },
+  "workshop_scenes": [
+    {
+      "id": "P6-WS-PREP",
+      "document": "workshops/FIRST-PUBLIC-WORKSHOP-SCENES-V1.md",
+      "nodes": [
+        {
+          "id": "P6WSP-N1",
+          "choice_ids": [
+            "P6WSP-N1-A",
+            "P6WSP-N1-B",
+            "P6WSP-N1-C"
+          ]
+        },
+        {
+          "id": "P6WSP-N2",
+          "choice_ids": [
+            "P6WSP-N2-A",
+            "P6WSP-N2-B",
+            "P6WSP-N2-C"
+          ]
+        },
+        {
+          "id": "P6WSP-N3",
+          "choice_ids": [
+            "P6WSP-N3-A",
+            "P6WSP-N3-B",
+            "P6WSP-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P6-WS-LIVE",
+      "document": "workshops/FIRST-PUBLIC-WORKSHOP-SCENES-V1.md",
+      "nodes": [
+        {
+          "id": "P6WSL-N1",
+          "choice_ids": [
+            "P6WSL-N1-A",
+            "P6WSL-N1-B",
+            "P6WSL-N1-C"
+          ]
+        },
+        {
+          "id": "P6WSL-N2",
+          "choice_ids": [
+            "P6WSL-N2-A",
+            "P6WSL-N2-B",
+            "P6WSL-N2-C"
+          ]
+        },
+        {
+          "id": "P6WSL-N3",
+          "choice_ids": [
+            "P6WSL-N3-A",
+            "P6WSL-N3-B",
+            "P6WSL-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P6-WS-REVIEW",
+      "document": "workshops/FIRST-PUBLIC-WORKSHOP-SCENES-V1.md",
+      "nodes": [
+        {
+          "id": "P6WSR-N1",
+          "choice_ids": [
+            "P6WSR-N1-A",
+            "P6WSR-N1-B",
+            "P6WSR-N1-C"
+          ]
+        },
+        {
+          "id": "P6WSR-N2",
+          "choice_ids": [
+            "P6WSR-N2-A",
+            "P6WSR-N2-B",
+            "P6WSR-N2-C"
+          ]
+        },
+        {
+          "id": "P6WSR-N3",
+          "choice_ids": [
+            "P6WSR-N3-A",
+            "P6WSR-N3-B",
+            "P6WSR-N3-C"
+          ]
+        }
+      ]
+    }
+  ]
+}

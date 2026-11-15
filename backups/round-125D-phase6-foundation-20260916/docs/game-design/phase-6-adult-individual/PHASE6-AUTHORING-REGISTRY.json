@@ -1,0 +1,274 @@
+{
+  "package_id": "P6-AUTHORED-ROUND125D",
+  "document_role": "authoring_index_not_executable_runtime",
+  "status": "draft_for_consolidated_review",
+  "case_bibles": [
+    "cases/P6-NEW-01-NAZANIN-CASE-BIBLE-V1.md",
+    "cases/P6-NEW-02-BAHRAM-CASE-BIBLE-V1.md"
+  ],
+  "source_audit": "research/SOURCE-AUDIT-ROUND-125D-PHASE6.md",
+  "encounters": [
+    {
+      "id": "P6-W3-NAZ-01",
+      "case_id": "P6-NEW-01",
+      "contact": 1,
+      "week": 3,
+      "predecessor": null,
+      "entry_gate": "capacity_and_current_status_valid",
+      "planned_contact_minutes": 60,
+      "planned_method_minutes": 0,
+      "received_minutes": null,
+      "document": "sessions/INITIAL-FOUR-CONTACTS-V1.md",
+      "nodes": [
+        {
+          "id": "NAZ01-N1",
+          "choice_ids": [
+            "NAZ01-N1-A",
+            "NAZ01-N1-B",
+            "NAZ01-N1-C"
+          ]
+        },
+        {
+          "id": "NAZ01-N2",
+          "choice_ids": [
+            "NAZ01-N2-A",
+            "NAZ01-N2-B",
+            "NAZ01-N2-C"
+          ]
+        },
+        {
+          "id": "NAZ01-N3",
+          "choice_ids": [
+            "NAZ01-N3-A",
+            "NAZ01-N3-B",
+            "NAZ01-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P6-W4-NAZ-02",
+      "case_id": "P6-NEW-01",
+      "contact": 2,
+      "week": 4,
+      "predecessor": "P6-W3-NAZ-01",
+      "entry_gate": "capacity_and_current_status_valid",
+      "planned_contact_minutes": 60,
+      "planned_method_minutes": 30,
+      "received_minutes": null,
+      "document": "sessions/INITIAL-FOUR-CONTACTS-V1.md",
+      "nodes": [
+        {
+          "id": "NAZ02-N1",
+          "choice_ids": [
+            "NAZ02-N1-A",
+            "NAZ02-N1-B",
+            "NAZ02-N1-C"
+          ]
+        },
+        {
+          "id": "NAZ02-N2",
+          "choice_ids": [
+            "NAZ02-N2-A",
+            "NAZ02-N2-B",
+            "NAZ02-N2-C"
+          ]
+        },
+        {
+          "id": "NAZ02-N3",
+          "choice_ids": [
+            "NAZ02-N3-A",
+            "NAZ02-N3-B",
+            "NAZ02-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P6-W5-BAH-01",
+      "case_id": "P6-NEW-02",
+      "contact": 1,
+      "week": 5,
+      "predecessor": null,
+      "entry_gate": "capacity_and_current_status_valid",
+      "planned_contact_minutes": 60,
+      "planned_method_minutes": 0,
+      "received_minutes": null,
+      "document": "sessions/INITIAL-FOUR-CONTACTS-V1.md",
+      "nodes": [
+        {
+          "id": "BAH01-N1",
+          "choice_ids": [
+            "BAH01-N1-A",
+            "BAH01-N1-B",
+            "BAH01-N1-C"
+          ]
+        },
+        {
+          "id": "BAH01-N2",
+          "choice_ids": [
+            "BAH01-N2-A",
+            "BAH01-N2-B",
+            "BAH01-N2-C"
+          ]
+        },
+        {
+          "id": "BAH01-N3",
+          "choice_ids": [
+            "BAH01-N3-A",
+            "BAH01-N3-B",
+            "BAH01-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P6-W6-BAH-02",
+      "case_id": "P6-NEW-02",
+      "contact": 2,
+      "week": 6,
+      "predecessor": "P6-W5-BAH-01",
+      "entry_gate": "capacity_and_current_status_valid",
+      "planned_contact_minutes": 45,
+      "planned_method_minutes": 20,
+      "received_minutes": null,
+      "document": "sessions/INITIAL-FOUR-CONTACTS-V1.md",
+      "nodes": [
+        {
+          "id": "BAH02-N1",
+          "choice_ids": [
+            "BAH02-N1-A",
+            "BAH02-N1-B",
+            "BAH02-N1-C"
+          ]
+        },
+        {
+          "id": "BAH02-N2",
+          "choice_ids": [
+            "BAH02-N2-A",
+            "BAH02-N2-B",
+            "BAH02-N2-C"
+          ]
+        },
+        {
+          "id": "BAH02-N3",
+          "choice_ids": [
+            "BAH02-N3-A",
+            "BAH02-N3-B",
+            "BAH02-N3-C"
+          ]
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "P6-EDU-01",
+      "node_id": "P6E01-N1",
+      "choice_ids": [
+        "P6E01-N1-A",
+        "P6E01-N1-B",
+        "P6E01-N1-C"
+      ],
+      "document": "learning/FREE-LEARNING-SCRIPTS-V1.md",
+      "mandatory_price": 0,
+      "clinical_competence_from_completion_alone": false
+    },
+    {
+      "id": "P6-EDU-02",
+      "node_id": "P6E02-N1",
+      "choice_ids": [
+        "P6E02-N1-A",
+        "P6E02-N1-B",
+        "P6E02-N1-C"
+      ],
+      "document": "learning/FREE-LEARNING-SCRIPTS-V1.md",
+      "mandatory_price": 0,
+      "clinical_competence_from_completion_alone": false
+    },
+    {
+      "id": "P6-EDU-03",
+      "node_id": "P6E03-N1",
+      "choice_ids": [
+        "P6E03-N1-A",
+        "P6E03-N1-B",
+        "P6E03-N1-C"
+      ],
+      "document": "learning/FREE-LEARNING-SCRIPTS-V1.md",
+      "mandatory_price": 0,
+      "clinical_competence_from_completion_alone": false
+    },
+    {
+      "id": "P6-EDU-04",
+      "node_id": "P6E04-N1",
+      "choice_ids": [
+        "P6E04-N1-A",
+        "P6E04-N1-B",
+        "P6E04-N1-C"
+      ],
+      "document": "learning/FREE-LEARNING-SCRIPTS-V1.md",
+      "mandatory_price": 0,
+      "clinical_competence_from_completion_alone": false
+    },
+    {
+      "id": "P6-EDU-05",
+      "node_id": "P6E05-N1",
+      "choice_ids": [
+        "P6E05-N1-A",
+        "P6E05-N1-B",
+        "P6E05-N1-C"
+      ],
+      "document": "learning/FREE-LEARNING-SCRIPTS-V1.md",
+      "mandatory_price": 0,
+      "clinical_competence_from_completion_alone": false
+    },
+    {
+      "id": "P6-EDU-06",
+      "node_id": "P6E06-N1",
+      "choice_ids": [
+        "P6E06-N1-A",
+        "P6E06-N1-B",
+        "P6E06-N1-C"
+      ],
+      "document": "learning/FREE-LEARNING-SCRIPTS-V1.md",
+      "mandatory_price": 0,
+      "clinical_competence_from_completion_alone": false
+    }
+  ],
+  "counts": {
+    "case_bibles": 2,
+    "authored_encounters": 4,
+    "clinical_nodes": 12,
+    "clinical_choices": 36,
+    "full_lessons": 6,
+    "learning_nodes": 6,
+    "learning_choices": 18
+  },
+  "remaining": {
+    "planned_new_encounters_without_full_text": 12,
+    "continuation_calendar_and_dialogues": "not_yet_authored_for_phase6",
+    "weekly_supervision_scripts": 12,
+    "monthly_review_sections": 3,
+    "workshop_full_scene_pack": "not_yet_authored",
+    "runtime_and_clinical_validation": "not_done"
+  },
+  "ai": {
+    "authored": [
+      "truth",
+      "dialogues",
+      "responses",
+      "learning",
+      "gates",
+      "rewards",
+      "safety",
+      "medical",
+      "outcomes"
+    ],
+    "local_candidate": [
+      "optional_non_safety_intent_mapping",
+      "note_or_presentation_draft_disclosed_facts_only"
+    ],
+    "cloud_required": false,
+    "manual_fallback": true
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0.0",
+  "registry_id": "P6-LEGACY-CONTINUATION-ROUND132",
+  "status": "authored_content_runtime_and_independent_clinical_review_pending",
+  "calendar": "PHASE6-INTEGRATED-12-WEEK-CALENDAR-V2.md",
+  "common_gate": "actual_predecessor_current_need_consent_safety_medical_and_capacity_valid",
+  "documents": {
+    "A": "continuations/LEGACY-REMAINING-CONTACTS-A-V1.md",
+    "B": "continuations/LEGACY-REMAINING-CONTACTS-B-V1.md",
+    "C": "continuations/LEGACY-REMAINING-CONTACTS-C-V1.md"
+  },
+  "encounters": [
+    {"id":"P6-W3-KIA-06","case_id":"P5-NEW-01","contact":6,"week":3,"predecessor":"P6-W1-KIA-05","minutes":60,"method_minutes_max":40,"document":"A","nodes":["KIA06-N1","KIA06-N2","KIA06-N3"]},
+    {"id":"P6-W5-KIA-07","case_id":"P5-NEW-01","contact":7,"week":5,"predecessor":"P6-W3-KIA-06","minutes":60,"method_minutes_max":40,"document":"A","nodes":["KIA07-N1","KIA07-N2","KIA07-N3"]},
+    {"id":"P6-W8-KIA-08","case_id":"P5-NEW-01","contact":8,"week":8,"predecessor":"P6-W5-KIA-07","minutes":50,"method_minutes_max":30,"document":"A","nodes":["KIA08-N1","KIA08-N2","KIA08-N3"]},
+    {"id":"P6-W11-KIA-09","case_id":"P5-NEW-01","contact":9,"week":11,"predecessor":"P6-W8-KIA-08","minutes":60,"method_minutes_max":25,"document":"A","nodes":["KIA09-N1","KIA09-N2","KIA09-N3"]},
+    {"id":"P6-W3-LAL-06","case_id":"P5-NEW-02","contact":6,"week":3,"predecessor":"P6-W1-LAL-05","minutes":50,"method_minutes_max":35,"document":"A","nodes":["LAL06-N1","LAL06-N2","LAL06-N3"]},
+    {"id":"P6-W6-LAL-07","case_id":"P5-NEW-02","contact":7,"week":6,"predecessor":"P6-W3-LAL-06","minutes":50,"method_minutes_max":35,"document":"A","nodes":["LAL07-N1","LAL07-N2","LAL07-N3"]},
+    {"id":"P6-W9-LAL-08","case_id":"P5-NEW-02","contact":8,"week":9,"predecessor":"P6-W6-LAL-07","minutes":60,"method_minutes_max":30,"document":"A","nodes":["LAL08-N1","LAL08-N2","LAL08-N3"]},
+    {"id":"P6-W12-LAL-09","case_id":"P5-NEW-02","contact":9,"week":12,"predecessor":"P6-W9-LAL-08","minutes":50,"method_minutes_max":25,"document":"A","nodes":["LAL09-N1","LAL09-N2","LAL09-N3"]},
+    {"id":"P6-W3-NIM-18","case_id":"P3-REF-01","contact":18,"week":3,"predecessor":"P6-W1-NIM-17","minutes":60,"method_minutes_max":35,"document":"A","nodes":["NIM18-N1","NIM18-N2","NIM18-N3"]},
+    {"id":"P6-W6-NIM-19","case_id":"P3-REF-01","contact":19,"week":6,"predecessor":"P6-W3-NIM-18","minutes":60,"method_minutes_max":40,"document":"A","nodes":["NIM19-N1","NIM19-N2","NIM19-N3"]},
+    {"id":"P6-W10-NIM-20","case_id":"P3-REF-01","contact":20,"week":10,"predecessor":"P6-W6-NIM-19","minutes":60,"method_minutes_max":20,"document":"A","nodes":["NIM20-N1","NIM20-N2","NIM20-N3"]},
+    {"id":"P6-W2-PAR-16","case_id":"P3-REF-02","contact":16,"week":2,"predecessor":"P6-W1-PAR-15","minutes":50,"method_minutes_max":0,"document":"A","nodes":["PAR16-N1","PAR16-N2","PAR16-N3"]},
+    {"id":"P6-W4-PAR-17","case_id":"P3-REF-02","contact":17,"week":4,"predecessor":"P6-W2-PAR-16","minutes":45,"method_minutes_max":0,"document":"A","nodes":["PAR17-N1","PAR17-N2","PAR17-N3"]},
+    {"id":"P6-W6-PAR-18","case_id":"P3-REF-02","contact":18,"week":6,"predecessor":"P6-W4-PAR-17","minutes":45,"method_minutes_max":0,"document":"A","nodes":["PAR18-N1","PAR18-N2","PAR18-N3"]},
+    {"id":"P6-W3-HAM-09","case_id":"P4-NEW-01","contact":9,"week":3,"predecessor":"P6-W1-HAM-08","minutes":50,"method_minutes_max":30,"document":"B","nodes":["HAM09-N1","HAM09-N2","HAM09-N3"]},
+    {"id":"P6-W6-HAM-10","case_id":"P4-NEW-01","contact":10,"week":6,"predecessor":"P6-W3-HAM-09","minutes":50,"method_minutes_max":30,"document":"B","nodes":["HAM10-N1","HAM10-N2","HAM10-N3"]},
+    {"id":"P6-W10-HAM-11","case_id":"P4-NEW-01","contact":11,"week":10,"predecessor":"P6-W6-HAM-10","minutes":50,"method_minutes_max":20,"document":"B","nodes":["HAM11-N1","HAM11-N2","HAM11-N3"]},
+    {"id":"P6-W4-MAR-09","case_id":"P4-NEW-02","contact":9,"week":4,"predecessor":"P6-W1-MAR-08","minutes":45,"method_minutes_max":30,"document":"B","nodes":["MAR09-N1","MAR09-N2","MAR09-N3"]},
+    {"id":"P6-W8-MAR-10","case_id":"P4-NEW-02","contact":10,"week":8,"predecessor":"P6-W4-MAR-09","minutes":50,"method_minutes_max":25,"document":"B","nodes":["MAR10-N1","MAR10-N2","MAR10-N3"]},
+    {"id":"P6-W3-NEG-10","case_id":"P3-NEW-02","contact":10,"week":3,"predecessor":"P6-W1-NEG-09","minutes":60,"method_minutes_max":30,"document":"B","nodes":["NEG10-N1","NEG10-N2","NEG10-N3"]},
+    {"id":"P6-W7-NEG-11","case_id":"P3-NEW-02","contact":11,"week":7,"predecessor":"P6-W3-NEG-10","minutes":60,"method_minutes_max":30,"document":"B","nodes":["NEG11-N1","NEG11-N2","NEG11-N3"]},
+    {"id":"P6-W4-ROZ-16","case_id":"CASE-P2-01-ROZHAN","contact":16,"week":4,"predecessor":"P6-W1-ROZ-15","minutes":60,"method_minutes_max":35,"document":"B","nodes":["ROZ16-N1","ROZ16-N2","ROZ16-N3"]},
+    {"id":"P6-W8-ROZ-17","case_id":"CASE-P2-01-ROZHAN","contact":17,"week":8,"predecessor":"P6-W4-ROZ-16","minutes":60,"method_minutes_max":35,"document":"B","nodes":["ROZ17-N1","ROZ17-N2","ROZ17-N3"]},
+    {"id":"P6-W12-ROZ-18","case_id":"CASE-P2-01-ROZHAN","contact":18,"week":12,"predecessor":"P6-W8-ROZ-17","minutes":60,"method_minutes_max":20,"document":"B","nodes":["ROZ18-N1","ROZ18-N2","ROZ18-N3"]},
+    {"id":"P6-W6-MAH-12","case_id":"CASE-P2-05-MAHIN","contact":12,"week":6,"predecessor":"P6-W2-MAH-11","minutes":45,"method_minutes_max":20,"conditional":true,"document":"C","nodes":["MAH12-N1","MAH12-N2","MAH12-N3"]},
+    {"id":"P6-W7-SAM-11","case_id":"P3-NEW-01","contact":11,"week":7,"predecessor":"P6-W2-SAM-10","minutes":45,"method_minutes_max":15,"conditional":true,"document":"C","nodes":["SAM11-N1","SAM11-N2","SAM11-N3"]},
+    {"id":"P6-W4-FAR-FU2","case_id":"CASE-P2-02-FARHAD","contact":"actual_plus_one","week":4,"predecessor":"P6-DUE-FAR-FU","minutes":50,"method_minutes_max":30,"conditional":true,"document":"C","nodes":["FARFU2-N1","FARFU2-N2","FARFU2-N3"]},
+    {"id":"P6-W8-FAR-FU3","case_id":"CASE-P2-02-FARHAD","contact":"actual_plus_one","week":8,"predecessor":"P6-W4-FAR-FU2","minutes":45,"method_minutes_max":15,"conditional":true,"document":"C","nodes":["FARFU3-N1","FARFU3-N2","FARFU3-N3"]}
+  ],
+  "counts": {
+    "encounters": 28,
+    "nodes": 84,
+    "choices": 252,
+    "planned_contact_minutes": 1490,
+    "planned_method_minutes_max": 720
+  },
+  "ai_route": {
+    "base": "AUTHORED",
+    "local_optional": "note_or_handoff_draft_from_allowed_current_case_facts_with_player_confirmation",
+    "cloud_required": false,
+    "model_may_not_create": ["clinical_fact", "diagnosis", "safety_score", "medical_receipt", "consent", "performed_component", "attendance", "outcome", "reward"]
+  }
+}

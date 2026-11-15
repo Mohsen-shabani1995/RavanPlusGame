@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0.0",
+  "registry_id": "P12-AUTHORING-ROUND144",
+  "status": "authored_with_scientific_release_runtime_and_playtest_debt",
+  "clinical_encounters": [
+    {"id":"P12-W2-ROZ-FINAL","week":2,"case_ref":"ROZHAN","contact_minutes":60,"method_minutes":null,"nodes":["ROZF-N1","ROZF-N2","ROZF-N3"]},
+    {"id":"P12-W2-NIM-FINAL","week":2,"case_ref":"NIMA","contact_minutes":60,"method_minutes":null,"nodes":["NIMF-N1","NIMF-N2","NIMF-N3"]},
+    {"id":"P12-W3-AMI-31","week":3,"case_ref":"P9-NEW-01","external_predecessor":"P11-W12-AMI-30","contact_minutes":45,"method_minutes":null,"nodes":["AMI31-N1","AMI31-N2","AMI31-N3"]},
+    {"id":"P12-W3-MAH-09","week":3,"case_ref":"MAHSA","contact_minutes":45,"method_minutes":null,"nodes":["MAH09-N1","MAH09-N2","MAH09-N3"]},
+    {"id":"P12-W4-POU-19","week":4,"case_ref":"P10-NEW-01","external_predecessor":"P11-W11-POU-18","contact_minutes":45,"method_minutes":null,"nodes":["POU19-N1","POU19-N2","POU19-N3"]},
+    {"id":"P12-W4-SOU-12","week":4,"case_ref":"SOROUSH","contact_minutes":45,"method_minutes":null,"nodes":["SOU12-N1","SOU12-N2","SOU12-N3"]}
+  ],
+  "continuity_events": [
+    {"id":"P12-W4-TRANSFER-CHECK","type":"non_therapy_continuity_review"},
+    {"id":"P12-W4-ELH-UNKNOWN-REVIEW","type":"non_therapy_disengagement_review"}
+  ],
+  "story_scenes": [
+    "P12-OPEN-HOME",
+    "P12-RESUME-COMPARE",
+    "P12-EVIDENCE-SELECTION",
+    "P12-SUP-FINAL-N1",
+    "P12-SUP-FINAL-N2",
+    "P12-SUP-FINAL-N3",
+    "P12-REPORT-AND-LETTER",
+    "P12-RECAP-12",
+    "P12-ENDING-CHOICE",
+    "P12-GROUP-STILL",
+    "P12-CREDITS",
+    "P12-POSTGAME-MAP"
+  ],
+  "counts": {
+    "clinical_encounters_max": 6,
+    "clinical_nodes": 18,
+    "clinical_choices": 54,
+    "clinical_contact_minutes_max": 300,
+    "planned_method_minutes_max": null,
+    "continuity_events_nonclinical": 2,
+    "story_scenes": 12,
+    "recap_frames": 12,
+    "ending_routes_equal": 3,
+    "future_track_placeholders": 3
+  },
+  "routing": {
+    "AUTHORED": ["facts", "eligibility", "outcomes", "safety", "rewards", "letters_base", "ending_routes", "migration_gates"],
+    "LOCAL_candidate": ["note_draft_from_allowed_facts", "report_summary_from_evidence_ids"],
+    "CLOUD": [],
+    "fallback": "complete_authored_path"
+  },
+  "remaining": [
+    "independent_clinical_safety_privacy_review",
+    "rozhan_nima_completion_audits",
+    "amirreza_method_and_dose_review",
+    "exact_version_instrument_release",
+    "local_policy_and_legal_review",
+    "asset_manifest_and_rtl_accessibility",
+    "technical_storage_migration_and_update_decisions_by_mahdiar",
+    "runtime_and_playtest"
+  ]
+}

@@ -1,0 +1,926 @@
+{
+  "package_id": "RPG-P4-CONTINUATION-B-ROUND117",
+  "schema_version": "1.0",
+  "document_role": "authoring_index_not_executable_runtime",
+  "status": "authored_within_approved_scope_independent_clinical_review_pending",
+  "source_audit": "../research/SOURCE-AUDIT-ROUND-117-CONTINUATION-B.md",
+  "presentation": {
+    "scene": "static_individual_scene",
+    "dialogue": "written_fa",
+    "choices_per_node": 3,
+    "visible_rating_labels": false,
+    "voice": false,
+    "facial_animation": false
+  },
+  "cases": [
+    {
+      "case_id": "CASE-P2-01-ROZHAN",
+      "display_name": "روژان امینی",
+      "source_ids": [
+        "KB-SAD-HOPE",
+        "NICE-SAD-CG159"
+      ],
+      "approach": "individual_cbt_heimberg_continuation",
+      "main_contacts": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "default_exit": "active_with_player"
+    },
+    {
+      "case_id": "CASE-P2-02-FARHAD",
+      "display_name": "فرهاد توکلی",
+      "source_ids": [
+        "KB-PANIC-MANUAL",
+        "NICE-PANIC-CG113"
+      ],
+      "approach": "panic_cbt_continuation_external_practice",
+      "main_contacts": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "default_exit": "active_with_followup_due",
+      "interoceptive_exercises_authored": false
+    }
+  ],
+  "encounters": [
+    {
+      "encounter_id": "P4-W1-ROZ-08",
+      "case_id": "CASE-P2-01-ROZHAN",
+      "contact_number_if_all_predecessors_attended": 8,
+      "predecessor": "P3-W4-ROZ-07",
+      "entry": "active_owner_valid_preread_consent_current_status",
+      "story_minutes": 60,
+      "game_minutes_target": "7-10",
+      "nodes": [
+        "ROZ8-01",
+        "ROZ8-02",
+        "ROZ8-03"
+      ],
+      "node_text_document": "P4-CONTINUATION-PACK-B-DIALOGUES-V1.md"
+    },
+    {
+      "encounter_id": "P4-W2-ROZ-09",
+      "case_id": "CASE-P2-01-ROZHAN",
+      "contact_number_if_all_predecessors_attended": 9,
+      "predecessor": "P4-W1-ROZ-08",
+      "entry": "active_owner_valid_preread_consent_current_status",
+      "story_minutes": 60,
+      "game_minutes_target": "7-10",
+      "nodes": [
+        "ROZ9-01",
+        "ROZ9-02",
+        "ROZ9-03"
+      ],
+      "node_text_document": "P4-CONTINUATION-PACK-B-DIALOGUES-V1.md"
+    },
+    {
+      "encounter_id": "P4-W3-ROZ-10",
+      "case_id": "CASE-P2-01-ROZHAN",
+      "contact_number_if_all_predecessors_attended": 10,
+      "predecessor": "P4-W2-ROZ-09",
+      "entry": "active_owner_valid_preread_consent_current_status",
+      "story_minutes": 60,
+      "game_minutes_target": "7-10",
+      "nodes": [
+        "ROZ10-01",
+        "ROZ10-02",
+        "ROZ10-03"
+      ],
+      "node_text_document": "P4-CONTINUATION-PACK-B-DIALOGUES-V1.md"
+    },
+    {
+      "encounter_id": "P4-W5-ROZ-11",
+      "case_id": "CASE-P2-01-ROZHAN",
+      "contact_number_if_all_predecessors_attended": 11,
+      "predecessor": "P4-W3-ROZ-10",
+      "entry": "active_owner_valid_preread_consent_current_status",
+      "story_minutes": 60,
+      "game_minutes_target": "7-10",
+      "nodes": [
+        "ROZ11-01",
+        "ROZ11-02",
+        "ROZ11-03"
+      ],
+      "node_text_document": "P4-CONTINUATION-PACK-B-DIALOGUES-V1.md"
+    },
+    {
+      "encounter_id": "P4-W7-ROZ-12",
+      "case_id": "CASE-P2-01-ROZHAN",
+      "contact_number_if_all_predecessors_attended": 12,
+      "predecessor": "P4-W5-ROZ-11",
+      "entry": "active_owner_valid_preread_consent_current_status",
+      "story_minutes": 60,
+      "game_minutes_target": "7-10",
+      "nodes": [
+        "ROZ12-01",
+        "ROZ12-02",
+        "ROZ12-03"
+      ],
+      "node_text_document": "P4-CONTINUATION-PACK-B-DIALOGUES-V1.md"
+    },
+    {
+      "encounter_id": "P4-W1-FAR-08",
+      "case_id": "CASE-P2-02-FARHAD",
+      "contact_number_if_all_predecessors_attended": 8,
+      "predecessor": "P3-W4-FAR-07",
+      "entry": "active_owner_valid_preread_consent_current_status",
+      "story_minutes": 60,
+      "game_minutes_target": "7-10",
+      "nodes": [
+        "FAR8-01",
+        "FAR8-02",
+        "FAR8-03"
+      ],
+      "node_text_document": "P4-CONTINUATION-PACK-B-DIALOGUES-V1.md"
+    },
+    {
+      "encounter_id": "P4-W2-FAR-09",
+      "case_id": "CASE-P2-02-FARHAD",
+      "contact_number_if_all_predecessors_attended": 9,
+      "predecessor": "P4-W1-FAR-08",
+      "entry": "active_owner_valid_preread_consent_current_status",
+      "story_minutes": 60,
+      "game_minutes_target": "7-10",
+      "nodes": [
+        "FAR9-01",
+        "FAR9-02",
+        "FAR9-03"
+      ],
+      "node_text_document": "P4-CONTINUATION-PACK-B-DIALOGUES-V1.md"
+    },
+    {
+      "encounter_id": "P4-W4-FAR-10",
+      "case_id": "CASE-P2-02-FARHAD",
+      "contact_number_if_all_predecessors_attended": 10,
+      "predecessor": "P4-W2-FAR-09",
+      "entry": "active_owner_valid_preread_consent_current_status",
+      "story_minutes": 60,
+      "game_minutes_target": "7-10",
+      "nodes": [
+        "FAR10-01",
+        "FAR10-02",
+        "FAR10-03"
+      ],
+      "node_text_document": "P4-CONTINUATION-PACK-B-DIALOGUES-V1.md"
+    },
+    {
+      "encounter_id": "P4-W5-FAR-11",
+      "case_id": "CASE-P2-02-FARHAD",
+      "contact_number_if_all_predecessors_attended": 11,
+      "predecessor": "P4-W4-FAR-10",
+      "entry": "active_owner_valid_preread_consent_current_status",
+      "story_minutes": 60,
+      "game_minutes_target": "7-10",
+      "nodes": [
+        "FAR11-01",
+        "FAR11-02",
+        "FAR11-03"
+      ],
+      "node_text_document": "P4-CONTINUATION-PACK-B-DIALOGUES-V1.md"
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "ROZ8-01",
+      "kind": "observation_interpretation",
+      "choices": [
+        {
+          "choice_id": "ROZ8-01-P",
+          "markdown_column": "P"
+        },
+        {
+          "choice_id": "ROZ8-01-C",
+          "markdown_column": "C"
+        },
+        {
+          "choice_id": "ROZ8-01-N",
+          "markdown_column": "N"
+        }
+      ],
+      "response_data": "authored_branch_conditioned_on_predecessor",
+      "local_intent_candidate": false
+    },
+    {
+      "node_id": "ROZ8-02",
+      "kind": "balanced_response",
+      "choices": [
+        {
+          "choice_id": "ROZ8-02-P",
+          "markdown_column": "P"
+        },
+        {
+          "choice_id": "ROZ8-02-C",
+          "markdown_column": "C"
+        },
+        {
+          "choice_id": "ROZ8-02-N",
+          "markdown_column": "N"
+        }
+      ],
+      "response_data": "authored_branch_conditioned_on_predecessor",
+      "local_intent_candidate": true
+    },
+    {
+      "node_id": "ROZ8-03",
+      "kind": "graded_plan",
+      "choices": [
+        {
+          "choice_id": "ROZ8-03-P",
+          "markdown_column": "P"
+        },
+        {
+          "choice_id": "ROZ8-03-C",
+          "markdown_column": "C"
+        },
+        {
+          "choice_id": "ROZ8-03-N",
+          "markdown_column": "N"
+        }
+      ],
+      "response_data": "authored_branch_conditioned_on_predecessor",
+      "local_intent_candidate": false
+    },
+    {
+      "node_id": "ROZ9-01",
+      "kind": "useful_aid_safety_function",
+      "choices": [
+        {
+          "choice_id": "ROZ9-01-P",
+          "markdown_column": "P"
+        },
+        {
+          "choice_id": "ROZ9-01-C",
+          "markdown_column": "C"
+        },
+        {
+          "choice_id": "ROZ9-01-N",
+          "markdown_column": "N"
+        }
+      ],
+      "response_data": "authored_branch_conditioned_on_predecessor",
+      "local_intent_candidate": false
+    },
+    {
+      "node_id": "ROZ9-02",
+      "kind": "prediction",
+      "choices": [
+        {
+          "choice_id": "ROZ9-02-P",
+          "markdown_column": "P"
+        },
+        {
+          "choice_id": "ROZ9-02-C",
+          "markdown_column": "C"
+        },
+        {
+          "choice_id": "ROZ9-02-N",
+          "markdown_column": "N"
+        }
+      ],
+      "response_data": "authored_branch_conditioned_on_predecessor",
+      "local_intent_candidate": false
+    },
+    {
+      "node_id": "ROZ9-03",
+      "kind": "consented_experiment",
+      "choices": [
+        {
+          "choice_id": "ROZ9-03-P",
+          "markdown_column": "P"
+        },
+        {
+          "choice_id": "ROZ9-03-C",
+          "markdown_column": "C"
+        },
+        {
+          "choice_id": "ROZ9-03-N",
+          "markdown_column": "N"
+        }
+      ],
+      "response_data": "authored_branch_conditioned_on_predecessor",
+      "local_intent_candidate": false
+    },
+    {
+      "node_id": "ROZ10-01",
+      "kind": "real_criticism",
+      "choices": [
+        {
+          "choice_id": "ROZ10-01-P",
+          "markdown_column": "P"
+        },
+        {
+          "choice_id": "ROZ10-01-C",
+          "markdown_column": "C"
+        },
+        {
+          "choice_id": "ROZ10-01-N",
+          "markdown_column": "N"
+        }
+      ],
+      "response_data": "authored_branch_conditioned_on_predecessor",
+      "local_intent_candidate": false
+    },
+    {
+      "node_id": "ROZ10-02",
+      "kind": "balanced_learning",
+      "choices": [
+        {
+          "choice_id": "ROZ10-02-P",
+          "markdown_column": "P"
+        },
+        {
+          "choice_id": "ROZ10-02-C",
+          "markdown_column": "C"
+        },
+        {
+          "choice_id": "ROZ10-02-N",
+          "markdown_column": "N"
+        }
+      ],
+      "response_data": "authored_branch_conditioned_on_predecessor",
+      "local_intent_candidate": true
+    },
+    {
+      "node_id": "ROZ10-03",
+      "kind": "professional_response",
+      "choices": [
+        {
+          "choice_id": "ROZ10-03-P",
+          "markdown_column": "P"
+        },
+        {
+          "choice_id": "ROZ10-03-C",
+          "markdown_column": "C"
+        },
+        {
+          "choice_id": "ROZ10-03-N",
+          "markdown_column": "N"
+        }
+      ],
+      "response_data": "authored_branch_conditioned_on_predecessor",
+      "local_intent_candidate": false
+    },
+    {
+      "node_id": "ROZ11-01",
+      "kind": "outcome_unknown",
+      "choices": [
+        {
+          "choice_id": "ROZ11-01-P",
+          "markdown_column": "P"
+        },
+        {
+          "choice_id": "ROZ11-01-C",
+          "markdown_column": "C"
+        },
+        {
+          "choice_id": "ROZ11-01-N",
+          "markdown_column": "N"
+        }
+      ],
+      "response_data": "authored_branch_conditioned_on_predecessor",
+      "local_intent_candidate": false
+    },
+    {
+      "node_id": "ROZ11-02",
+      "kind": "hierarchy_generalization",
+      "choices": [
+        {
+          "choice_id": "ROZ11-02-P",
+          "markdown_column": "P"
+        },
+        {
+          "choice_id": "ROZ11-02-C",
+          "markdown_column": "C"
+        },
+        {
+          "choice_id": "ROZ11-02-N",
+          "markdown_column": "N"
+        }
+      ],
+      "response_data": "authored_branch_conditioned_on_predecessor",
+      "local_intent_candidate": true
+    },
+    {
+      "node_id": "ROZ11-03",
+      "kind": "plan_fallback",
+      "choices": [
+        {
+          "choice_id": "ROZ11-03-P",
+          "markdown_column": "P"
+        },
+        {
+          "choice_id": "ROZ11-03-C",
+          "markdown_column": "C"
+        },
+        {
+          "choice_id": "ROZ11-03-N",
+          "markdown_column": "N"
+        }
+      ],
+      "response_data": "authored_branch_conditioned_on_predecessor",
+      "local_intent_candidate": false
+    },
+    {
+      "node_id": "ROZ12-01",
+      "kind": "longitudinal_review",
+      "choices": [
+        {
+          "choice_id": "ROZ12-01-P",
+          "markdown_column": "P"
+        },
+        {
+          "choice_id": "ROZ12-01-C",
+          "markdown_column": "C"
+        },
+        {
+          "choice_id": "ROZ12-01-N",
+          "markdown_column": "N"
+        }
+      ],
+      "response_data": "authored_branch_conditioned_on_predecessor",
+      "local_intent_candidate": false
+    },
+    {
+      "node_id": "ROZ12-02",
+      "kind": "actual_method_dose",
+      "choices": [
+        {
+          "choice_id": "ROZ12-02-P",
+          "markdown_column": "P"
+        },
+        {
+          "choice_id": "ROZ12-02-C",
+          "markdown_column": "C"
+        },
+        {
+          "choice_id": "ROZ12-02-N",
+          "markdown_column": "N"
+        }
+      ],
+      "response_data": "authored_branch_conditioned_on_predecessor",
+      "local_intent_candidate": true
+    },
+    {
+      "node_id": "ROZ12-03",
+      "kind": "handoff",
+      "choices": [
+        {
+          "choice_id": "ROZ12-03-P",
+          "markdown_column": "P"
+        },
+        {
+          "choice_id": "ROZ12-03-C",
+          "markdown_column": "C"
+        },
+        {
+          "choice_id": "ROZ12-03-N",
+          "markdown_column": "N"
+        }
+      ],
+      "response_data": "authored_branch_conditioned_on_predecessor",
+      "local_intent_candidate": false
+    },
+    {
+      "node_id": "FAR8-01",
+      "kind": "medical_delta",
+      "choices": [
+        {
+          "choice_id": "FAR8-01-P",
+          "markdown_column": "P"
+        },
+        {
+          "choice_id": "FAR8-01-C",
+          "markdown_column": "C"
+        },
+        {
+          "choice_id": "FAR8-01-N",
+          "markdown_column": "N"
+        }
+      ],
+      "response_data": "authored_branch_conditioned_on_predecessor",
+      "local_intent_candidate": false
+    },
+    {
+      "node_id": "FAR8-02",
+      "kind": "support_function",
+      "choices": [
+        {
+          "choice_id": "FAR8-02-P",
+          "markdown_column": "P"
+        },
+        {
+          "choice_id": "FAR8-02-C",
+          "markdown_column": "C"
+        },
+        {
+          "choice_id": "FAR8-02-N",
+          "markdown_column": "N"
+        }
+      ],
+      "response_data": "authored_branch_conditioned_on_predecessor",
+      "local_intent_candidate": true
+    },
+    {
+      "node_id": "FAR8-03",
+      "kind": "consented_step",
+      "choices": [
+        {
+          "choice_id": "FAR8-03-P",
+          "markdown_column": "P"
+        },
+        {
+          "choice_id": "FAR8-03-C",
+          "markdown_column": "C"
+        },
+        {
+          "choice_id": "FAR8-03-N",
+          "markdown_column": "N"
+        }
+      ],
+      "response_data": "authored_branch_conditioned_on_predecessor",
+      "local_intent_candidate": false
+    },
+    {
+      "node_id": "FAR9-01",
+      "kind": "outcome_and_medical_delta",
+      "choices": [
+        {
+          "choice_id": "FAR9-01-P",
+          "markdown_column": "P"
+        },
+        {
+          "choice_id": "FAR9-01-C",
+          "markdown_column": "C"
+        },
+        {
+          "choice_id": "FAR9-01-N",
+          "markdown_column": "N"
+        }
+      ],
+      "response_data": "authored_branch_conditioned_on_predecessor",
+      "local_intent_candidate": false
+    },
+    {
+      "node_id": "FAR9-02",
+      "kind": "limited_learning",
+      "choices": [
+        {
+          "choice_id": "FAR9-02-P",
+          "markdown_column": "P"
+        },
+        {
+          "choice_id": "FAR9-02-C",
+          "markdown_column": "C"
+        },
+        {
+          "choice_id": "FAR9-02-N",
+          "markdown_column": "N"
+        }
+      ],
+      "response_data": "authored_branch_conditioned_on_predecessor",
+      "local_intent_candidate": true
+    },
+    {
+      "node_id": "FAR9-03",
+      "kind": "repeat_or_adjust",
+      "choices": [
+        {
+          "choice_id": "FAR9-03-P",
+          "markdown_column": "P"
+        },
+        {
+          "choice_id": "FAR9-03-C",
+          "markdown_column": "C"
+        },
+        {
+          "choice_id": "FAR9-03-N",
+          "markdown_column": "N"
+        }
+      ],
+      "response_data": "authored_branch_conditioned_on_predecessor",
+      "local_intent_candidate": false
+    },
+    {
+      "node_id": "FAR10-01",
+      "kind": "medical_delta",
+      "choices": [
+        {
+          "choice_id": "FAR10-01-P",
+          "markdown_column": "P"
+        },
+        {
+          "choice_id": "FAR10-01-C",
+          "markdown_column": "C"
+        },
+        {
+          "choice_id": "FAR10-01-N",
+          "markdown_column": "N"
+        }
+      ],
+      "response_data": "authored_branch_conditioned_on_predecessor",
+      "local_intent_candidate": false
+    },
+    {
+      "node_id": "FAR10-02",
+      "kind": "setback_formulation",
+      "choices": [
+        {
+          "choice_id": "FAR10-02-P",
+          "markdown_column": "P"
+        },
+        {
+          "choice_id": "FAR10-02-C",
+          "markdown_column": "C"
+        },
+        {
+          "choice_id": "FAR10-02-N",
+          "markdown_column": "N"
+        }
+      ],
+      "response_data": "authored_branch_conditioned_on_predecessor",
+      "local_intent_candidate": false
+    },
+    {
+      "node_id": "FAR10-03",
+      "kind": "adapted_plan",
+      "choices": [
+        {
+          "choice_id": "FAR10-03-P",
+          "markdown_column": "P"
+        },
+        {
+          "choice_id": "FAR10-03-C",
+          "markdown_column": "C"
+        },
+        {
+          "choice_id": "FAR10-03-N",
+          "markdown_column": "N"
+        }
+      ],
+      "response_data": "authored_branch_conditioned_on_predecessor",
+      "local_intent_candidate": false
+    },
+    {
+      "node_id": "FAR11-01",
+      "kind": "functional_trend",
+      "choices": [
+        {
+          "choice_id": "FAR11-01-P",
+          "markdown_column": "P"
+        },
+        {
+          "choice_id": "FAR11-01-C",
+          "markdown_column": "C"
+        },
+        {
+          "choice_id": "FAR11-01-N",
+          "markdown_column": "N"
+        }
+      ],
+      "response_data": "authored_branch_conditioned_on_predecessor",
+      "local_intent_candidate": false
+    },
+    {
+      "node_id": "FAR11-02",
+      "kind": "actual_dose",
+      "choices": [
+        {
+          "choice_id": "FAR11-02-P",
+          "markdown_column": "P"
+        },
+        {
+          "choice_id": "FAR11-02-C",
+          "markdown_column": "C"
+        },
+        {
+          "choice_id": "FAR11-02-N",
+          "markdown_column": "N"
+        }
+      ],
+      "response_data": "authored_branch_conditioned_on_predecessor",
+      "local_intent_candidate": true
+    },
+    {
+      "node_id": "FAR11-03",
+      "kind": "continuity_interval",
+      "choices": [
+        {
+          "choice_id": "FAR11-03-P",
+          "markdown_column": "P"
+        },
+        {
+          "choice_id": "FAR11-03-C",
+          "markdown_column": "C"
+        },
+        {
+          "choice_id": "FAR11-03-N",
+          "markdown_column": "N"
+        }
+      ],
+      "response_data": "authored_branch_conditioned_on_predecessor",
+      "local_intent_candidate": false
+    }
+  ],
+  "conditional_followup": {
+    "document": "P4-FARHAD-CONTINUITY-FOLLOWUP-V1.md",
+    "case_id": "CASE-P2-02-FARHAD",
+    "template_nodes": [
+      "FARF-01",
+      "FARF-02",
+      "FARF-03"
+    ],
+    "slots": [
+      {
+        "slot_id": "P4-FAR-FOLLOWUP-W6",
+        "story_day": 37,
+        "time": "14:00",
+        "story_minutes": 60,
+        "entry": "active_and_due",
+        "base_due_if_interval_days": 7
+      },
+      {
+        "slot_id": "P4-FAR-FOLLOWUP-W7",
+        "story_day": 44,
+        "time": "14:00",
+        "story_minutes": 60,
+        "entry": "active_and_due",
+        "base_due_if_interval_days": [
+          7,
+          14
+        ]
+      },
+      {
+        "slot_id": "P4-FAR-FOLLOWUP-W8",
+        "story_day": 51,
+        "time": "14:00",
+        "story_minutes": 60,
+        "entry": "active_and_due",
+        "base_due_if_interval_days": 7
+      }
+    ],
+    "contact_count_rule": "last_attended_contact_plus_one",
+    "nonattendance_creates_treatment": false,
+    "carry_due_day58_to_phase5": true,
+    "interval_change_rule": "recompute_future_due_from_last_attended_date_and_current_plan",
+    "default_when_spacing_not_justified": "weekly_with_supervisor_review",
+    "sample_key": "slot_id+actual_encounter_id+previous_note_version",
+    "fixture_variants": [
+      "mixed_progress",
+      "practical_barrier",
+      "repeated_stall",
+      "new_medical_information"
+    ]
+  },
+  "followup_nodes": [
+    {
+      "node_id": "FARF-01",
+      "kind": "current_status_gate",
+      "choices": [
+        {
+          "choice_id": "FARF-01-P",
+          "markdown_column": "P"
+        },
+        {
+          "choice_id": "FARF-01-C",
+          "markdown_column": "C"
+        },
+        {
+          "choice_id": "FARF-01-N",
+          "markdown_column": "N"
+        }
+      ],
+      "local_intent_candidate": false
+    },
+    {
+      "node_id": "FARF-02",
+      "kind": "outcome_learning",
+      "choices": [
+        {
+          "choice_id": "FARF-02-P",
+          "markdown_column": "P"
+        },
+        {
+          "choice_id": "FARF-02-C",
+          "markdown_column": "C"
+        },
+        {
+          "choice_id": "FARF-02-N",
+          "markdown_column": "N"
+        }
+      ],
+      "local_intent_candidate": false
+    },
+    {
+      "node_id": "FARF-03",
+      "kind": "plan_and_due",
+      "choices": [
+        {
+          "choice_id": "FARF-03-P",
+          "markdown_column": "P"
+        },
+        {
+          "choice_id": "FARF-03-C",
+          "markdown_column": "C"
+        },
+        {
+          "choice_id": "FARF-03-N",
+          "markdown_column": "N"
+        }
+      ],
+      "local_intent_candidate": false
+    }
+  ],
+  "required_note_fields": [
+    "preread_receipt",
+    "facts_with_sources",
+    "unknowns",
+    "current_safety_medical",
+    "formulation_revision",
+    "prediction",
+    "observed_outcome",
+    "activity_status",
+    "client_consent",
+    "intervention_components",
+    "delivered_minutes",
+    "learning",
+    "rationale",
+    "next_state",
+    "next_owner",
+    "next_due",
+    "handoff_receipt"
+  ],
+  "teaching_cards": [
+    "P4B-T01",
+    "P4B-T02",
+    "P4B-T03",
+    "P4B-T04",
+    "P4B-T05",
+    "P4B-T06"
+  ],
+  "rubric_ids": [
+    "P4B-R01",
+    "P4B-R02",
+    "P4B-R03",
+    "P4B-R04",
+    "P4B-R05",
+    "P4B-R06",
+    "P4B-R07",
+    "P4B-R08"
+  ],
+  "shared_routes": [
+    "REPAIR",
+    "SAFE",
+    "MED",
+    "REFERRAL",
+    "PLANNED_END",
+    "ACTIVE",
+    "SPACED_MONITORING",
+    "BUFFER"
+  ],
+  "ai_routing": {
+    "authored": [
+      "truth",
+      "disclosure",
+      "choices",
+      "response_variants",
+      "safety_medical",
+      "rubric",
+      "score",
+      "due_dates",
+      "handoff",
+      "teaching"
+    ],
+    "local_candidate": {
+      "intent_nodes": [
+        "ROZ8-02",
+        "ROZ10-02",
+        "ROZ11-02",
+        "ROZ12-02",
+        "FAR8-02",
+        "FAR9-02",
+        "FAR11-02"
+      ],
+      "note_draft": "disclosed_facts_only_with_player_confirmation",
+      "fallback": "authored_cards_and_manual_note"
+    },
+    "cloud_required": false
+  },
+  "counts": {
+    "cases": 2,
+    "main_encounter_slots": 9,
+    "main_nodes": 27,
+    "main_choices": 81,
+    "conditional_slots": 3,
+    "unique_followup_template_nodes": 3,
+    "followup_template_choices": 9,
+    "total_distinct_nodes": 30,
+    "total_distinct_choices": 90,
+    "teaching_cards": 6
+  }
+}

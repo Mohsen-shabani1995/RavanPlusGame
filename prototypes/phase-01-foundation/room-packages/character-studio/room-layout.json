@@ -1,0 +1,85 @@
+{
+  "schema": "game-room.layout.v1",
+  "roomId": "rp-p1-char-studio",
+  "units": "meters",
+  "surfaces": [
+    {
+      "id": "floor",
+      "kind": "floor",
+      "dimensionsMeters": [6.6, 0.12, 5.0],
+      "location": [0.0, -0.06, 0.0],
+      "rotationDegrees": [0, 0, 0],
+      "material": {"baseColor": [0.68, 0.7, 0.69, 1], "metallic": 0, "roughness": 0.9}
+    },
+    {
+      "id": "back-wall",
+      "kind": "wall",
+      "dimensionsMeters": [6.6, 3.2, 0.2],
+      "location": [0.0, 1.6, -2.4],
+      "rotationDegrees": [0, 0, 0],
+      "material": {"baseColor": [0.9, 0.88, 0.84, 1], "metallic": 0, "roughness": 0.94}
+    },
+    {
+      "id": "left-wall",
+      "kind": "wall",
+      "dimensionsMeters": [0.2, 3.2, 5.0],
+      "location": [-3.2, 1.6, 0.0],
+      "rotationDegrees": [0, 0, 0],
+      "material": {"baseColor": [0.86, 0.84, 0.8, 1], "metallic": 0, "roughness": 0.94}
+    },
+    {
+      "id": "right-wall-north",
+      "kind": "wall",
+      "dimensionsMeters": [0.2, 3.2, 1.25],
+      "location": [3.2, 1.6, -1.875],
+      "rotationDegrees": [0, 0, 0],
+      "material": {"baseColor": [0.86, 0.84, 0.8, 1], "metallic": 0, "roughness": 0.94}
+    },
+    {
+      "id": "right-wall-south",
+      "kind": "wall",
+      "dimensionsMeters": [0.2, 3.2, 1.35],
+      "location": [3.2, 1.6, 1.825],
+      "rotationDegrees": [0, 0, 0],
+      "material": {"baseColor": [0.86, 0.84, 0.8, 1], "metallic": 0, "roughness": 0.94}
+    },
+    {
+      "id": "ceiling",
+      "kind": "ceiling",
+      "dimensionsMeters": [6.6, 0.14, 5.0],
+      "location": [0.0, 3.13, 0.0],
+      "rotationDegrees": [0, 0, 0],
+      "material": {"baseColor": [0.94, 0.93, 0.9, 1], "metallic": 0, "roughness": 0.92}
+    },
+    {
+      "id": "avatar-platform",
+      "kind": "platform",
+      "dimensionsMeters": [4.1, 0.12, 4.1],
+      "location": [0.0, 0.06, 0.0],
+      "rotationDegrees": [0, 0, 0],
+      "material": {"baseColor": [0.76, 0.74, 0.69, 1], "metallic": 0, "roughness": 0.78}
+    },
+    {
+      "id": "left-light-fin",
+      "kind": "beam",
+      "dimensionsMeters": [0.08, 2.9, 1.4],
+      "location": [-2.8, 1.65, -1.75],
+      "rotationDegrees": [0, 14.3, 0],
+      "material": {"baseColor": [0.09, 0.2, 0.32, 1], "metallic": 0.12, "roughness": 0.48}
+    },
+    {
+      "id": "right-light-fin",
+      "kind": "beam",
+      "dimensionsMeters": [0.08, 2.9, 1.4],
+      "location": [2.8, 1.65, -1.75],
+      "rotationDegrees": [0, -14.3, 0],
+      "material": {"baseColor": [0.73, 0.55, 0.27, 1], "metallic": 0.45, "roughness": 0.4}
+    }
+  ],
+  "instances": [],
+  "productionCamera": {
+    "location": [0.0, 1.55, 5.3],
+    "target": [0.0, 1.35, 0.0],
+    "verticalFovDegrees": 38
+  }
+}

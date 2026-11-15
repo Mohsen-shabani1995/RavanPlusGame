@@ -1,0 +1,10 @@
+import { useState } from 'react';
+import { useGameStore } from './state/useGameStore';
+import { shuffledIndices } from './clinicalRuntime';
+export interface RepairItem { id: string; client: string; session: number; title: string; selected: string; alternatives: string[]; preferred: number; critical: boolean }
+export function RemediationPanel({ items }: { items: RepairItem[] }) {
+  const repaired = useGameStore(s => s.desk.remediation); const change = useGameStore(s => s.changeDesk);
+  const [orders] = useState(() => Object.fromEntries(items.map(item => [item.id, shuffledIndices(item.alternatives.length)])));
+  const [feedback, setFeedback] = useState<Record<string, string>>({});
+  return <section className="remediation-panel"><h2>از بازخورد به اصلاح تصمیم</h2><p>تصمیم اولیه در کارنامه باقی می‌ماند؛ اصلاح نشان می‌دهد از بازخورد استفاده کرده‌ای. این تمرین تشخیص صلاحیت حرفه‌ای یا نمره‌گذاری متن آزاد نیست.</p>{!items.length && <p>در انتخاب‌های ثبت‌شده این اجرا، مورد نیازمند اصلاح پیدا نشد.</p>}{items.map(item => <details key={item.id} className="desk-card"><summary>{item.client} · جلسه {item.session} · {item.title} {item.critical ? '· مرور ضروری' : ''} {repaired[item.id] ? '· اصلاح ثبت شد' : ''}</summary><p>انتخاب اولیه: {item.selected}</p><p>اگر دوباره در همین موقعیت باشی، کدام پاسخ را انتخاب می‌کنی؟</p><div className="career-choices">{(orders[item.id] ?? item.alternatives.map((_, i) => i)).map(i => <button key={i} disabled={!!repaired[item.id]} onClick={() => { if (i === item.preferred) { change(d => ({ ...d, remediation: { ...d.remediation, [item.id]: item.alternatives[i] } })); setFeedback(f => ({ ...f, [item.id]: 'دکتر شعبانی: این پاسخ به موقعیت و حدود نقش نزدیک‌تر است. در جلسه بعد هم آن را به کار ببر.' })); } else setFeedback(f => ({ ...f, [item.id]: 'این پاسخ هنوز نیاز به اصلاح دارد. به پاسخ مراجع، حدود نقش و اطلاعات نامعلوم توجه کن.' })); }}>{item.alternatives[i]}</button>)}</div><p role="status">{feedback[item.id]}</p>{repaired[item.id] && <p>پاسخ اصلاحی ثبت‌شده: {repaired[item.id]}</p>}</details>)}</section>;
+}

@@ -1,0 +1,3654 @@
+{
+  "audit_id": "ROUND176-TARGETED-AUTHORED-CONTENT",
+  "generated_at": "2026-09-21T02:37:10.738Z",
+  "status": "passed_structural_checks_only",
+  "scope": "Existing P6/P11/P12 authored rows, literal responses, registries, daily bindings and selected progress path references.",
+  "limits": [
+    "No game runtime or player-flow execution.",
+    "No clinical, psychometric, legal, or primary-source validation.",
+    "No new Mohsen approval inferred.",
+    "No knowledge-base file read or write.",
+    "Conditional template rows do not create encounters or clinical dose."
+  ],
+  "expected_scope_counts_not_observations": {
+    "p6_conditional_clinical_nodes": 84,
+    "p6_patient_response_cells": 252,
+    "p11_clinical_nodes": 48,
+    "p11_patient_response_cells": 144,
+    "p11_nonclinical_outreach_nodes": 9,
+    "p11_conditional_legacy_template_nodes": 18,
+    "p11_supervision_nodes": 12,
+    "p11_learning_nodes": 6,
+    "p11_career_nodes": 9,
+    "p11_workshop_nodes": 2,
+    "p12_clinical_nodes": 18,
+    "p12_patient_response_cells": 54,
+    "p12_nonclinical_continuity_nodes": 2,
+    "p12_nonclinical_continuity_choice_cells": 6,
+    "p12_weekly_1_to_3_supervision_nodes": 9,
+    "daily_content_items": 72
+  },
+  "checks": [
+    {
+      "name": "p6_remaining_ABC_literal_patient_replies",
+      "ok": true,
+      "expected": {
+        "nodes": 84,
+        "cells": 252
+      },
+      "observed": {
+        "nodes": 84,
+        "cells": 252
+      },
+      "type": "inline",
+      "registry_nodes": 84,
+      "evidence": [
+        {
+          "id": "KIA06-N1",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-A-V1.md",
+          "line": 34,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "KIA06-N2",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-A-V1.md",
+          "line": 35,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "KIA06-N3",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-A-V1.md",
+          "line": 36,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "KIA07-N1",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-A-V1.md",
+          "line": 46,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "KIA07-N2",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-A-V1.md",
+          "line": 47,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "KIA07-N3",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-A-V1.md",
+          "line": 48,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "KIA08-N1",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-A-V1.md",
+          "line": 56,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "KIA08-N2",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-A-V1.md",
+          "line": 57,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "KIA08-N3",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-A-V1.md",
+          "line": 58,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "KIA09-N1",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-A-V1.md",
+          "line": 66,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "KIA09-N2",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-A-V1.md",
+          "line": 67,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "KIA09-N3",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-A-V1.md",
+          "line": 68,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "LAL06-N1",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-A-V1.md",
+          "line": 80,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "LAL06-N2",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-A-V1.md",
+          "line": 81,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "LAL06-N3",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-A-V1.md",
+          "line": 82,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "LAL07-N1",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-A-V1.md",
+          "line": 90,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "LAL07-N2",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-A-V1.md",
+          "line": 91,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "LAL07-N3",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-A-V1.md",
+          "line": 92,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "LAL08-N1",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-A-V1.md",
+          "line": 100,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "LAL08-N2",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-A-V1.md",
+          "line": 101,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "LAL08-N3",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-A-V1.md",
+          "line": 102,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "LAL09-N1",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-A-V1.md",
+          "line": 110,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "LAL09-N2",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-A-V1.md",
+          "line": 111,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "LAL09-N3",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-A-V1.md",
+          "line": 112,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "NIM18-N1",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-A-V1.md",
+          "line": 122,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "NIM18-N2",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-A-V1.md",
+          "line": 123,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "NIM18-N3",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-A-V1.md",
+          "line": 124,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "NIM19-N1",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-A-V1.md",
+          "line": 132,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "NIM19-N2",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-A-V1.md",
+          "line": 133,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "NIM19-N3",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-A-V1.md",
+          "line": 134,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "NIM20-N1",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-A-V1.md",
+          "line": 142,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "NIM20-N2",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-A-V1.md",
+          "line": 143,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "NIM20-N3",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-A-V1.md",
+          "line": 144,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "PAR16-N1",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-A-V1.md",
+          "line": 156,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "PAR16-N2",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-A-V1.md",
+          "line": 157,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "PAR16-N3",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-A-V1.md",
+          "line": 158,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "PAR17-N1",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-A-V1.md",
+          "line": 166,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "PAR17-N2",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-A-V1.md",
+          "line": 167,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "PAR17-N3",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-A-V1.md",
+          "line": 168,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "PAR18-N1",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-A-V1.md",
+          "line": 176,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "PAR18-N2",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-A-V1.md",
+          "line": 177,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "PAR18-N3",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-A-V1.md",
+          "line": 178,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "HAM09-N1",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-B-V1.md",
+          "line": 28,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "HAM09-N2",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-B-V1.md",
+          "line": 29,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "HAM09-N3",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-B-V1.md",
+          "line": 30,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "HAM10-N1",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-B-V1.md",
+          "line": 38,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "HAM10-N2",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-B-V1.md",
+          "line": 39,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "HAM10-N3",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-B-V1.md",
+          "line": 40,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "HAM11-N1",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-B-V1.md",
+          "line": 48,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "HAM11-N2",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-B-V1.md",
+          "line": 49,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "HAM11-N3",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-B-V1.md",
+          "line": 50,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "MAR09-N1",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-B-V1.md",
+          "line": 60,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "MAR09-N2",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-B-V1.md",
+          "line": 61,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "MAR09-N3",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-B-V1.md",
+          "line": 62,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "MAR10-N1",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-B-V1.md",
+          "line": 70,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "MAR10-N2",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-B-V1.md",
+          "line": 71,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "MAR10-N3",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-B-V1.md",
+          "line": 72,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "NEG10-N1",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-B-V1.md",
+          "line": 84,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "NEG10-N2",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-B-V1.md",
+          "line": 85,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "NEG10-N3",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-B-V1.md",
+          "line": 86,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "NEG11-N1",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-B-V1.md",
+          "line": 94,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "NEG11-N2",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-B-V1.md",
+          "line": 95,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "NEG11-N3",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-B-V1.md",
+          "line": 96,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "ROZ16-N1",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-B-V1.md",
+          "line": 106,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "ROZ16-N2",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-B-V1.md",
+          "line": 107,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "ROZ16-N3",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-B-V1.md",
+          "line": 108,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "ROZ17-N1",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-B-V1.md",
+          "line": 116,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "ROZ17-N2",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-B-V1.md",
+          "line": 117,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "ROZ17-N3",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-B-V1.md",
+          "line": 118,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "ROZ18-N1",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-B-V1.md",
+          "line": 126,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "ROZ18-N2",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-B-V1.md",
+          "line": 127,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "ROZ18-N3",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-B-V1.md",
+          "line": 128,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "MAH12-N1",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-C-V1.md",
+          "line": 23,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "MAH12-N2",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-C-V1.md",
+          "line": 24,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "MAH12-N3",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-C-V1.md",
+          "line": 25,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "SAM11-N1",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-C-V1.md",
+          "line": 39,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "SAM11-N2",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-C-V1.md",
+          "line": 40,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "SAM11-N3",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-C-V1.md",
+          "line": 41,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "FARFU2-N1",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-C-V1.md",
+          "line": 57,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "FARFU2-N2",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-C-V1.md",
+          "line": 58,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "FARFU2-N3",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-C-V1.md",
+          "line": 59,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "FARFU3-N1",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-C-V1.md",
+          "line": 71,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "FARFU3-N2",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-C-V1.md",
+          "line": 72,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "FARFU3-N3",
+          "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-C-V1.md",
+          "line": 73,
+          "cells": 3,
+          "valid_cells": 3
+        }
+      ],
+      "errors": []
+    },
+    {
+      "name": "p6_registered_encounter_distribution",
+      "ok": true,
+      "expected": [
+        14,
+        10,
+        4
+      ],
+      "observed": [
+        14,
+        10,
+        4
+      ],
+      "errors": []
+    },
+    {
+      "name": "p11_clinical_authored_choices",
+      "ok": true,
+      "expected": {
+        "nodes": 48,
+        "cells": 144
+      },
+      "observed": {
+        "nodes": 48,
+        "cells": 144
+      },
+      "type": "choice",
+      "registry_nodes": 48,
+      "evidence": [
+        {
+          "id": "ELH01-N1",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-CONTACTS-01-04-AND-DISENGAGEMENT-V1.md",
+          "line": 15,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "ELH01-N2",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-CONTACTS-01-04-AND-DISENGAGEMENT-V1.md",
+          "line": 16,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "ELH01-N3",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-CONTACTS-01-04-AND-DISENGAGEMENT-V1.md",
+          "line": 17,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "ELH02-N1",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-CONTACTS-01-04-AND-DISENGAGEMENT-V1.md",
+          "line": 27,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "ELH02-N2",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-CONTACTS-01-04-AND-DISENGAGEMENT-V1.md",
+          "line": 28,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "ELH02-N3",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-CONTACTS-01-04-AND-DISENGAGEMENT-V1.md",
+          "line": 29,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "ELH03-N1",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-CONTACTS-01-04-AND-DISENGAGEMENT-V1.md",
+          "line": 39,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "ELH03-N2",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-CONTACTS-01-04-AND-DISENGAGEMENT-V1.md",
+          "line": 40,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "ELH03-N3",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-CONTACTS-01-04-AND-DISENGAGEMENT-V1.md",
+          "line": 41,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "ELH04-N1",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-CONTACTS-01-04-AND-DISENGAGEMENT-V1.md",
+          "line": 51,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "ELH04-N2",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-CONTACTS-01-04-AND-DISENGAGEMENT-V1.md",
+          "line": 52,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "ELH04-N3",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-CONTACTS-01-04-AND-DISENGAGEMENT-V1.md",
+          "line": 53,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "POU13-N1",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/POUYAN-13-18-AND-AMIRREZA-25-30-V1.md",
+          "line": 13,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "POU13-N2",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/POUYAN-13-18-AND-AMIRREZA-25-30-V1.md",
+          "line": 14,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "POU13-N3",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/POUYAN-13-18-AND-AMIRREZA-25-30-V1.md",
+          "line": 15,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "POU14-N1",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/POUYAN-13-18-AND-AMIRREZA-25-30-V1.md",
+          "line": 21,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "POU14-N2",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/POUYAN-13-18-AND-AMIRREZA-25-30-V1.md",
+          "line": 22,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "POU14-N3",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/POUYAN-13-18-AND-AMIRREZA-25-30-V1.md",
+          "line": 23,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "POU15-N1",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/POUYAN-13-18-AND-AMIRREZA-25-30-V1.md",
+          "line": 29,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "POU15-N2",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/POUYAN-13-18-AND-AMIRREZA-25-30-V1.md",
+          "line": 30,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "POU15-N3",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/POUYAN-13-18-AND-AMIRREZA-25-30-V1.md",
+          "line": 31,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "POU16-N1",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/POUYAN-13-18-AND-AMIRREZA-25-30-V1.md",
+          "line": 37,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "POU16-N2",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/POUYAN-13-18-AND-AMIRREZA-25-30-V1.md",
+          "line": 38,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "POU16-N3",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/POUYAN-13-18-AND-AMIRREZA-25-30-V1.md",
+          "line": 39,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "POU17-N1",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/POUYAN-13-18-AND-AMIRREZA-25-30-V1.md",
+          "line": 45,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "POU17-N2",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/POUYAN-13-18-AND-AMIRREZA-25-30-V1.md",
+          "line": 46,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "POU17-N3",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/POUYAN-13-18-AND-AMIRREZA-25-30-V1.md",
+          "line": 47,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "POU18-N1",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/POUYAN-13-18-AND-AMIRREZA-25-30-V1.md",
+          "line": 53,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "POU18-N2",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/POUYAN-13-18-AND-AMIRREZA-25-30-V1.md",
+          "line": 54,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "POU18-N3",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/POUYAN-13-18-AND-AMIRREZA-25-30-V1.md",
+          "line": 55,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "AMI25-N1",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/POUYAN-13-18-AND-AMIRREZA-25-30-V1.md",
+          "line": 61,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "AMI25-N2",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/POUYAN-13-18-AND-AMIRREZA-25-30-V1.md",
+          "line": 62,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "AMI25-N3",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/POUYAN-13-18-AND-AMIRREZA-25-30-V1.md",
+          "line": 63,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "AMI26-N1",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/POUYAN-13-18-AND-AMIRREZA-25-30-V1.md",
+          "line": 69,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "AMI26-N2",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/POUYAN-13-18-AND-AMIRREZA-25-30-V1.md",
+          "line": 70,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "AMI26-N3",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/POUYAN-13-18-AND-AMIRREZA-25-30-V1.md",
+          "line": 71,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "AMI27-N1",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/POUYAN-13-18-AND-AMIRREZA-25-30-V1.md",
+          "line": 77,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "AMI27-N2",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/POUYAN-13-18-AND-AMIRREZA-25-30-V1.md",
+          "line": 78,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "AMI27-N3",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/POUYAN-13-18-AND-AMIRREZA-25-30-V1.md",
+          "line": 79,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "AMI28-N1",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/POUYAN-13-18-AND-AMIRREZA-25-30-V1.md",
+          "line": 85,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "AMI28-N2",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/POUYAN-13-18-AND-AMIRREZA-25-30-V1.md",
+          "line": 86,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "AMI28-N3",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/POUYAN-13-18-AND-AMIRREZA-25-30-V1.md",
+          "line": 87,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "AMI29-N1",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/POUYAN-13-18-AND-AMIRREZA-25-30-V1.md",
+          "line": 93,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "AMI29-N2",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/POUYAN-13-18-AND-AMIRREZA-25-30-V1.md",
+          "line": 94,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "AMI29-N3",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/POUYAN-13-18-AND-AMIRREZA-25-30-V1.md",
+          "line": 95,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "AMI30-N1",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/POUYAN-13-18-AND-AMIRREZA-25-30-V1.md",
+          "line": 101,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "AMI30-N2",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/POUYAN-13-18-AND-AMIRREZA-25-30-V1.md",
+          "line": 102,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "AMI30-N3",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/POUYAN-13-18-AND-AMIRREZA-25-30-V1.md",
+          "line": 103,
+          "cells": 3,
+          "valid_cells": 3
+        }
+      ],
+      "errors": []
+    },
+    {
+      "name": "p11_clinical_literal_patient_reply_layer",
+      "ok": true,
+      "expected": {
+        "nodes": 48,
+        "cells": 144
+      },
+      "observed": {
+        "nodes": 48,
+        "cells": 144
+      },
+      "type": "reply",
+      "registry_nodes": 48,
+      "evidence": [
+        {
+          "id": "ELH01-N1",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-REPLY-AND-OUTREACH-FEEDBACK-V1.md",
+          "line": 17,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "ELH01-N2",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-REPLY-AND-OUTREACH-FEEDBACK-V1.md",
+          "line": 18,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "ELH01-N3",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-REPLY-AND-OUTREACH-FEEDBACK-V1.md",
+          "line": 19,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "ELH02-N1",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-REPLY-AND-OUTREACH-FEEDBACK-V1.md",
+          "line": 20,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "ELH02-N2",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-REPLY-AND-OUTREACH-FEEDBACK-V1.md",
+          "line": 21,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "ELH02-N3",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-REPLY-AND-OUTREACH-FEEDBACK-V1.md",
+          "line": 22,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "ELH03-N1",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-REPLY-AND-OUTREACH-FEEDBACK-V1.md",
+          "line": 23,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "ELH03-N2",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-REPLY-AND-OUTREACH-FEEDBACK-V1.md",
+          "line": 24,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "ELH03-N3",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-REPLY-AND-OUTREACH-FEEDBACK-V1.md",
+          "line": 25,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "ELH04-N1",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-REPLY-AND-OUTREACH-FEEDBACK-V1.md",
+          "line": 26,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "ELH04-N2",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-REPLY-AND-OUTREACH-FEEDBACK-V1.md",
+          "line": 27,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "ELH04-N3",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-REPLY-AND-OUTREACH-FEEDBACK-V1.md",
+          "line": 28,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "POU13-N1",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+          "line": 36,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "POU13-N2",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+          "line": 37,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "POU13-N3",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+          "line": 38,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "POU14-N1",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+          "line": 39,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "POU14-N2",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+          "line": 40,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "POU14-N3",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+          "line": 41,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "POU15-N1",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+          "line": 42,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "POU15-N2",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+          "line": 43,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "POU15-N3",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+          "line": 44,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "POU16-N1",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+          "line": 45,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "POU16-N2",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+          "line": 46,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "POU16-N3",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+          "line": 47,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "POU17-N1",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+          "line": 48,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "POU17-N2",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+          "line": 49,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "POU17-N3",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+          "line": 50,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "POU18-N1",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+          "line": 51,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "POU18-N2",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+          "line": 52,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "POU18-N3",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+          "line": 53,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "AMI25-N1",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+          "line": 59,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "AMI25-N2",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+          "line": 60,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "AMI25-N3",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+          "line": 61,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "AMI26-N1",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+          "line": 62,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "AMI26-N2",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+          "line": 63,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "AMI26-N3",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+          "line": 64,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "AMI27-N1",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+          "line": 65,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "AMI27-N2",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+          "line": 66,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "AMI27-N3",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+          "line": 67,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "AMI28-N1",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+          "line": 68,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "AMI28-N2",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+          "line": 69,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "AMI28-N3",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+          "line": 70,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "AMI29-N1",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+          "line": 71,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "AMI29-N2",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+          "line": 72,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "AMI29-N3",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+          "line": 73,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "AMI30-N1",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+          "line": 74,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "AMI30-N2",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+          "line": 75,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "AMI30-N3",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+          "line": 76,
+          "cells": 3,
+          "valid_cells": 3
+        }
+      ],
+      "errors": []
+    },
+    {
+      "name": "p11_nonclinical_outreach_choices",
+      "ok": true,
+      "expected": {
+        "nodes": 9,
+        "cells": 27
+      },
+      "observed": {
+        "nodes": 9,
+        "cells": 27
+      },
+      "type": "choice",
+      "registry_nodes": 9,
+      "evidence": [
+        {
+          "id": "ELHM1-N1",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-CONTACTS-01-04-AND-DISENGAGEMENT-V1.md",
+          "line": 63,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "ELHM1-N2",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-CONTACTS-01-04-AND-DISENGAGEMENT-V1.md",
+          "line": 64,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "ELHM1-N3",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-CONTACTS-01-04-AND-DISENGAGEMENT-V1.md",
+          "line": 65,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "ELHO2-N1",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-CONTACTS-01-04-AND-DISENGAGEMENT-V1.md",
+          "line": 73,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "ELHO2-N2",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-CONTACTS-01-04-AND-DISENGAGEMENT-V1.md",
+          "line": 74,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "ELHO2-N3",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-CONTACTS-01-04-AND-DISENGAGEMENT-V1.md",
+          "line": 75,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "ELHU-N1",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-CONTACTS-01-04-AND-DISENGAGEMENT-V1.md",
+          "line": 81,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "ELHU-N2",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-CONTACTS-01-04-AND-DISENGAGEMENT-V1.md",
+          "line": 82,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "ELHU-N3",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-CONTACTS-01-04-AND-DISENGAGEMENT-V1.md",
+          "line": 83,
+          "cells": 3,
+          "valid_cells": 3
+        }
+      ],
+      "errors": []
+    },
+    {
+      "name": "p11_nonclinical_outreach_feedback_not_patient_speech",
+      "ok": true,
+      "expected": {
+        "nodes": 9,
+        "cells": 27
+      },
+      "observed": {
+        "nodes": 9,
+        "cells": 27
+      },
+      "type": "reply",
+      "registry_nodes": 9,
+      "evidence": [
+        {
+          "id": "ELHM1-N1",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-REPLY-AND-OUTREACH-FEEDBACK-V1.md",
+          "line": 38,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "ELHM1-N2",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-REPLY-AND-OUTREACH-FEEDBACK-V1.md",
+          "line": 39,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "ELHM1-N3",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-REPLY-AND-OUTREACH-FEEDBACK-V1.md",
+          "line": 40,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "ELHO2-N1",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-REPLY-AND-OUTREACH-FEEDBACK-V1.md",
+          "line": 41,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "ELHO2-N2",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-REPLY-AND-OUTREACH-FEEDBACK-V1.md",
+          "line": 42,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "ELHO2-N3",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-REPLY-AND-OUTREACH-FEEDBACK-V1.md",
+          "line": 43,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "ELHU-N1",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-REPLY-AND-OUTREACH-FEEDBACK-V1.md",
+          "line": 44,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "ELHU-N2",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-REPLY-AND-OUTREACH-FEEDBACK-V1.md",
+          "line": 45,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "ELHU-N3",
+          "file": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-REPLY-AND-OUTREACH-FEEDBACK-V1.md",
+          "line": 46,
+          "cells": 3,
+          "valid_cells": 3
+        }
+      ],
+      "errors": []
+    },
+    {
+      "name": "p11_legacy_conditional_templates",
+      "ok": true,
+      "expected": {
+        "nodes": 18,
+        "cells": 54
+      },
+      "observed": {
+        "nodes": 18,
+        "cells": 54
+      },
+      "type": "inline",
+      "registry_nodes": 18,
+      "evidence": [
+        {
+          "id": "P11-TPL-ACTIVE-N1",
+          "file": "docs/game-design/phase-11-adult-individual/continuity/PHASE11-LEGACY-TEMPLATE-DIALOGUE-V1.md",
+          "line": 23,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "P11-TPL-ACTIVE-N2",
+          "file": "docs/game-design/phase-11-adult-individual/continuity/PHASE11-LEGACY-TEMPLATE-DIALOGUE-V1.md",
+          "line": 24,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "P11-TPL-ACTIVE-N3",
+          "file": "docs/game-design/phase-11-adult-individual/continuity/PHASE11-LEGACY-TEMPLATE-DIALOGUE-V1.md",
+          "line": 25,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "P11-TPL-SHARED-N1",
+          "file": "docs/game-design/phase-11-adult-individual/continuity/PHASE11-LEGACY-TEMPLATE-DIALOGUE-V1.md",
+          "line": 33,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "P11-TPL-SHARED-N2",
+          "file": "docs/game-design/phase-11-adult-individual/continuity/PHASE11-LEGACY-TEMPLATE-DIALOGUE-V1.md",
+          "line": 34,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "P11-TPL-SHARED-N3",
+          "file": "docs/game-design/phase-11-adult-individual/continuity/PHASE11-LEGACY-TEMPLATE-DIALOGUE-V1.md",
+          "line": 35,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "P11-TPL-SPACED-N1",
+          "file": "docs/game-design/phase-11-adult-individual/continuity/PHASE11-LEGACY-TEMPLATE-DIALOGUE-V1.md",
+          "line": 43,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "P11-TPL-SPACED-N2",
+          "file": "docs/game-design/phase-11-adult-individual/continuity/PHASE11-LEGACY-TEMPLATE-DIALOGUE-V1.md",
+          "line": 44,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "P11-TPL-SPACED-N3",
+          "file": "docs/game-design/phase-11-adult-individual/continuity/PHASE11-LEGACY-TEMPLATE-DIALOGUE-V1.md",
+          "line": 45,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "P11-TPL-END-N1",
+          "file": "docs/game-design/phase-11-adult-individual/continuity/PHASE11-LEGACY-TEMPLATE-DIALOGUE-V1.md",
+          "line": 53,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "P11-TPL-END-N2",
+          "file": "docs/game-design/phase-11-adult-individual/continuity/PHASE11-LEGACY-TEMPLATE-DIALOGUE-V1.md",
+          "line": 54,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "P11-TPL-END-N3",
+          "file": "docs/game-design/phase-11-adult-individual/continuity/PHASE11-LEGACY-TEMPLATE-DIALOGUE-V1.md",
+          "line": 55,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "P11-TPL-TRANSFER-N1",
+          "file": "docs/game-design/phase-11-adult-individual/continuity/PHASE11-LEGACY-TEMPLATE-DIALOGUE-V1.md",
+          "line": 63,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "P11-TPL-TRANSFER-N2",
+          "file": "docs/game-design/phase-11-adult-individual/continuity/PHASE11-LEGACY-TEMPLATE-DIALOGUE-V1.md",
+          "line": 64,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "P11-TPL-TRANSFER-N3",
+          "file": "docs/game-design/phase-11-adult-individual/continuity/PHASE11-LEGACY-TEMPLATE-DIALOGUE-V1.md",
+          "line": 65,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "P11-TPL-UNKNOWN-N1",
+          "file": "docs/game-design/phase-11-adult-individual/continuity/PHASE11-LEGACY-TEMPLATE-DIALOGUE-V1.md",
+          "line": 73,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "P11-TPL-UNKNOWN-N2",
+          "file": "docs/game-design/phase-11-adult-individual/continuity/PHASE11-LEGACY-TEMPLATE-DIALOGUE-V1.md",
+          "line": 74,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "P11-TPL-UNKNOWN-N3",
+          "file": "docs/game-design/phase-11-adult-individual/continuity/PHASE11-LEGACY-TEMPLATE-DIALOGUE-V1.md",
+          "line": 75,
+          "cells": 3,
+          "valid_cells": 3
+        }
+      ],
+      "errors": []
+    },
+    {
+      "name": "p11_supervision",
+      "ok": true,
+      "expected": {
+        "nodes": 12,
+        "cells": 36
+      },
+      "observed": {
+        "nodes": 12,
+        "cells": 36
+      },
+      "type": "inline",
+      "registry_nodes": 12,
+      "evidence": [
+        {
+          "id": "P11S01-N1",
+          "file": "docs/game-design/phase-11-adult-individual/supervision/WEEKLY-SUPERVISION-AND-MONTHLY-REVIEWS-V1.md",
+          "line": 9,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "P11S02-N1",
+          "file": "docs/game-design/phase-11-adult-individual/supervision/WEEKLY-SUPERVISION-AND-MONTHLY-REVIEWS-V1.md",
+          "line": 10,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "P11S03-N1",
+          "file": "docs/game-design/phase-11-adult-individual/supervision/WEEKLY-SUPERVISION-AND-MONTHLY-REVIEWS-V1.md",
+          "line": 11,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "P11S04-N1",
+          "file": "docs/game-design/phase-11-adult-individual/supervision/WEEKLY-SUPERVISION-AND-MONTHLY-REVIEWS-V1.md",
+          "line": 12,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "P11S05-N1",
+          "file": "docs/game-design/phase-11-adult-individual/supervision/WEEKLY-SUPERVISION-AND-MONTHLY-REVIEWS-V1.md",
+          "line": 13,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "P11S06-N1",
+          "file": "docs/game-design/phase-11-adult-individual/supervision/WEEKLY-SUPERVISION-AND-MONTHLY-REVIEWS-V1.md",
+          "line": 14,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "P11S07-N1",
+          "file": "docs/game-design/phase-11-adult-individual/supervision/WEEKLY-SUPERVISION-AND-MONTHLY-REVIEWS-V1.md",
+          "line": 15,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "P11S08-N1",
+          "file": "docs/game-design/phase-11-adult-individual/supervision/WEEKLY-SUPERVISION-AND-MONTHLY-REVIEWS-V1.md",
+          "line": 16,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "P11S09-N1",
+          "file": "docs/game-design/phase-11-adult-individual/supervision/WEEKLY-SUPERVISION-AND-MONTHLY-REVIEWS-V1.md",
+          "line": 17,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "P11S10-N1",
+          "file": "docs/game-design/phase-11-adult-individual/supervision/WEEKLY-SUPERVISION-AND-MONTHLY-REVIEWS-V1.md",
+          "line": 18,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "P11S11-N1",
+          "file": "docs/game-design/phase-11-adult-individual/supervision/WEEKLY-SUPERVISION-AND-MONTHLY-REVIEWS-V1.md",
+          "line": 19,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "P11S12-N1",
+          "file": "docs/game-design/phase-11-adult-individual/supervision/WEEKLY-SUPERVISION-AND-MONTHLY-REVIEWS-V1.md",
+          "line": 20,
+          "cells": 3,
+          "valid_cells": 3
+        }
+      ],
+      "errors": []
+    },
+    {
+      "name": "p11_lessons",
+      "ok": true,
+      "expected": {
+        "nodes": 6,
+        "cells": 18
+      },
+      "observed": {
+        "nodes": 6,
+        "cells": 18
+      },
+      "type": "inline",
+      "registry_nodes": 6,
+      "evidence": [
+        {
+          "id": "P11E01-N1",
+          "file": "docs/game-design/phase-11-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+          "line": 24,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "P11E02-N1",
+          "file": "docs/game-design/phase-11-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+          "line": 32,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "P11E03-N1",
+          "file": "docs/game-design/phase-11-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+          "line": 40,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "P11E04-N1",
+          "file": "docs/game-design/phase-11-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+          "line": 48,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "P11E05-N1",
+          "file": "docs/game-design/phase-11-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+          "line": 56,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "P11E06-N1",
+          "file": "docs/game-design/phase-11-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+          "line": 64,
+          "cells": 3,
+          "valid_cells": 3
+        }
+      ],
+      "errors": []
+    },
+    {
+      "name": "p11_career",
+      "ok": true,
+      "expected": {
+        "nodes": 9,
+        "cells": 27
+      },
+      "observed": {
+        "nodes": 9,
+        "cells": 27
+      },
+      "type": "inline",
+      "registry_nodes": 9,
+      "evidence": [
+        {
+          "id": "P11C01-N1",
+          "file": "docs/game-design/phase-11-adult-individual/career/PROFESSIONAL-READINESS-AND-EQUAL-PATHS-V1.md",
+          "line": 79,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "P11C02-N1",
+          "file": "docs/game-design/phase-11-adult-individual/career/PROFESSIONAL-READINESS-AND-EQUAL-PATHS-V1.md",
+          "line": 80,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "P11C03-N1",
+          "file": "docs/game-design/phase-11-adult-individual/career/PROFESSIONAL-READINESS-AND-EQUAL-PATHS-V1.md",
+          "line": 81,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "P11C04-N1",
+          "file": "docs/game-design/phase-11-adult-individual/career/PROFESSIONAL-READINESS-AND-EQUAL-PATHS-V1.md",
+          "line": 82,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "P11C05-N1",
+          "file": "docs/game-design/phase-11-adult-individual/career/PROFESSIONAL-READINESS-AND-EQUAL-PATHS-V1.md",
+          "line": 83,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "P11C06-N1",
+          "file": "docs/game-design/phase-11-adult-individual/career/PROFESSIONAL-READINESS-AND-EQUAL-PATHS-V1.md",
+          "line": 84,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "P11C07-N1",
+          "file": "docs/game-design/phase-11-adult-individual/career/PROFESSIONAL-READINESS-AND-EQUAL-PATHS-V1.md",
+          "line": 85,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "P11C08-N1",
+          "file": "docs/game-design/phase-11-adult-individual/career/PROFESSIONAL-READINESS-AND-EQUAL-PATHS-V1.md",
+          "line": 86,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "P11C09-N1",
+          "file": "docs/game-design/phase-11-adult-individual/career/PROFESSIONAL-READINESS-AND-EQUAL-PATHS-V1.md",
+          "line": 87,
+          "cells": 3,
+          "valid_cells": 3
+        }
+      ],
+      "errors": []
+    },
+    {
+      "name": "p11_workshops",
+      "ok": true,
+      "expected": {
+        "nodes": 2,
+        "cells": 6
+      },
+      "observed": {
+        "nodes": 2,
+        "cells": 6
+      },
+      "type": "nonclinical_authored",
+      "evidence": [
+        {
+          "id": "P11-WORKSHOP-PREP",
+          "node": "P11W01-N1",
+          "file": "docs/game-design/phase-11-adult-individual/career/PROFESSIONAL-READINESS-AND-EQUAL-PATHS-V1.md",
+          "line": 107,
+          "valid_cells": 3
+        },
+        {
+          "id": "P11-WORKSHOP-DELIVERY",
+          "node": "P11W02-N1",
+          "file": "docs/game-design/phase-11-adult-individual/career/PROFESSIONAL-READINESS-AND-EQUAL-PATHS-V1.md",
+          "line": 115,
+          "valid_cells": 3
+        }
+      ],
+      "errors": []
+    },
+    {
+      "name": "p12_clinical_literal_patient_replies",
+      "ok": true,
+      "expected": {
+        "nodes": 18,
+        "cells": 54
+      },
+      "observed": {
+        "nodes": 18,
+        "cells": 54
+      },
+      "type": "inline",
+      "registry_nodes": 18,
+      "evidence": [
+        {
+          "id": "ROZF-N1",
+          "file": "docs/game-design/phase-12-adult-individual/clinical/PHASE12-FINAL-CLINICAL-ENCOUNTERS-V1.md",
+          "line": 31,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "ROZF-N2",
+          "file": "docs/game-design/phase-12-adult-individual/clinical/PHASE12-FINAL-CLINICAL-ENCOUNTERS-V1.md",
+          "line": 32,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "ROZF-N3",
+          "file": "docs/game-design/phase-12-adult-individual/clinical/PHASE12-FINAL-CLINICAL-ENCOUNTERS-V1.md",
+          "line": 33,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "NIMF-N1",
+          "file": "docs/game-design/phase-12-adult-individual/clinical/PHASE12-FINAL-CLINICAL-ENCOUNTERS-V1.md",
+          "line": 43,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "NIMF-N2",
+          "file": "docs/game-design/phase-12-adult-individual/clinical/PHASE12-FINAL-CLINICAL-ENCOUNTERS-V1.md",
+          "line": 44,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "NIMF-N3",
+          "file": "docs/game-design/phase-12-adult-individual/clinical/PHASE12-FINAL-CLINICAL-ENCOUNTERS-V1.md",
+          "line": 45,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "AMI31-N1",
+          "file": "docs/game-design/phase-12-adult-individual/clinical/PHASE12-FINAL-CLINICAL-ENCOUNTERS-V1.md",
+          "line": 55,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "AMI31-N2",
+          "file": "docs/game-design/phase-12-adult-individual/clinical/PHASE12-FINAL-CLINICAL-ENCOUNTERS-V1.md",
+          "line": 56,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "AMI31-N3",
+          "file": "docs/game-design/phase-12-adult-individual/clinical/PHASE12-FINAL-CLINICAL-ENCOUNTERS-V1.md",
+          "line": 57,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "MAH09-N1",
+          "file": "docs/game-design/phase-12-adult-individual/clinical/PHASE12-FINAL-CLINICAL-ENCOUNTERS-V1.md",
+          "line": 67,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "MAH09-N2",
+          "file": "docs/game-design/phase-12-adult-individual/clinical/PHASE12-FINAL-CLINICAL-ENCOUNTERS-V1.md",
+          "line": 68,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "MAH09-N3",
+          "file": "docs/game-design/phase-12-adult-individual/clinical/PHASE12-FINAL-CLINICAL-ENCOUNTERS-V1.md",
+          "line": 69,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "POU19-N1",
+          "file": "docs/game-design/phase-12-adult-individual/clinical/PHASE12-FINAL-CLINICAL-ENCOUNTERS-V1.md",
+          "line": 79,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "POU19-N2",
+          "file": "docs/game-design/phase-12-adult-individual/clinical/PHASE12-FINAL-CLINICAL-ENCOUNTERS-V1.md",
+          "line": 80,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "POU19-N3",
+          "file": "docs/game-design/phase-12-adult-individual/clinical/PHASE12-FINAL-CLINICAL-ENCOUNTERS-V1.md",
+          "line": 81,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "SOU12-N1",
+          "file": "docs/game-design/phase-12-adult-individual/clinical/PHASE12-FINAL-CLINICAL-ENCOUNTERS-V1.md",
+          "line": 91,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "SOU12-N2",
+          "file": "docs/game-design/phase-12-adult-individual/clinical/PHASE12-FINAL-CLINICAL-ENCOUNTERS-V1.md",
+          "line": 92,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "SOU12-N3",
+          "file": "docs/game-design/phase-12-adult-individual/clinical/PHASE12-FINAL-CLINICAL-ENCOUNTERS-V1.md",
+          "line": 93,
+          "cells": 3,
+          "valid_cells": 3
+        }
+      ],
+      "errors": []
+    },
+    {
+      "name": "p12_nonclinical_continuity_supervisor_replies",
+      "ok": true,
+      "expected": {
+        "nodes": 2,
+        "cells": 6
+      },
+      "observed": {
+        "nodes": 2,
+        "cells": 6
+      },
+      "type": "inline",
+      "registry_nodes": 2,
+      "evidence": [
+        {
+          "id": "P12-TRANSFER-N1",
+          "file": "docs/game-design/phase-12-adult-individual/clinical/PHASE12-FINAL-CLINICAL-ENCOUNTERS-V1.md",
+          "line": 109,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "P12-ELH-UNKNOWN-N1",
+          "file": "docs/game-design/phase-12-adult-individual/clinical/PHASE12-FINAL-CLINICAL-ENCOUNTERS-V1.md",
+          "line": 119,
+          "cells": 3,
+          "valid_cells": 3
+        }
+      ],
+      "errors": []
+    },
+    {
+      "name": "p12_weekly_supervision_1_to_3",
+      "ok": true,
+      "expected": {
+        "nodes": 9,
+        "cells": 27
+      },
+      "observed": {
+        "nodes": 9,
+        "cells": 27
+      },
+      "type": "inline",
+      "registry_nodes": 9,
+      "evidence": [
+        {
+          "id": "P12S01-N1",
+          "file": "docs/game-design/phase-12-adult-individual/supervision/WEEKLY-SUPERVISION-01-03-V1.md",
+          "line": 19,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "P12S01-N2",
+          "file": "docs/game-design/phase-12-adult-individual/supervision/WEEKLY-SUPERVISION-01-03-V1.md",
+          "line": 20,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "P12S01-N3",
+          "file": "docs/game-design/phase-12-adult-individual/supervision/WEEKLY-SUPERVISION-01-03-V1.md",
+          "line": 21,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "P12S02-N1",
+          "file": "docs/game-design/phase-12-adult-individual/supervision/WEEKLY-SUPERVISION-01-03-V1.md",
+          "line": 31,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "P12S02-N2",
+          "file": "docs/game-design/phase-12-adult-individual/supervision/WEEKLY-SUPERVISION-01-03-V1.md",
+          "line": 32,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "P12S02-N3",
+          "file": "docs/game-design/phase-12-adult-individual/supervision/WEEKLY-SUPERVISION-01-03-V1.md",
+          "line": 33,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "P12S03-N1",
+          "file": "docs/game-design/phase-12-adult-individual/supervision/WEEKLY-SUPERVISION-01-03-V1.md",
+          "line": 43,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "P12S03-N2",
+          "file": "docs/game-design/phase-12-adult-individual/supervision/WEEKLY-SUPERVISION-01-03-V1.md",
+          "line": 44,
+          "cells": 3,
+          "valid_cells": 3
+        },
+        {
+          "id": "P12S03-N3",
+          "file": "docs/game-design/phase-12-adult-individual/supervision/WEEKLY-SUPERVISION-01-03-V1.md",
+          "line": 45,
+          "cells": 3,
+          "valid_cells": 3
+        }
+      ],
+      "errors": []
+    },
+    {
+      "name": "p12_final_supervision_error_or_prevention_branches",
+      "ok": true,
+      "expected": {
+        "nodes": 3,
+        "choices_with_reply": 12,
+        "no_error_branch": true
+      },
+      "observed": {
+        "nodes": 3,
+        "choices_with_reply": 12,
+        "no_error_branch": true
+      },
+      "evidence": [
+        {
+          "id": "P12-SUP-FINAL-N1",
+          "file": "docs/game-design/phase-12-adult-individual/ending/PHASE12-FINAL-SUPERVISION-AND-LETTERS-V1.md",
+          "lines": [
+            31,
+            32,
+            33
+          ],
+          "valid_choices": 3
+        },
+        {
+          "id": "P12-SUP-FINAL-N2",
+          "file": "docs/game-design/phase-12-adult-individual/ending/PHASE12-FINAL-SUPERVISION-AND-LETTERS-V1.md",
+          "lines": [
+            41,
+            42,
+            43,
+            49,
+            50,
+            51
+          ],
+          "valid_choices": 6
+        },
+        {
+          "id": "P12-SUP-FINAL-N3",
+          "file": "docs/game-design/phase-12-adult-individual/ending/PHASE12-FINAL-SUPERVISION-AND-LETTERS-V1.md",
+          "lines": [
+            59,
+            60,
+            61
+          ],
+          "valid_choices": 3
+        }
+      ],
+      "errors": []
+    },
+    {
+      "name": "p12_ending_registry_and_text_order",
+      "ok": true,
+      "expected": [
+        "P12-EVIDENCE-SELECTION",
+        "P12-SUP-FINAL-N1",
+        "P12-SUP-FINAL-N2",
+        "P12-SUP-FINAL-N3",
+        "P12-ENDING-CHOICE",
+        "P12-REPORT-AND-LETTER",
+        "P12-RECAP-12",
+        "P12-GROUP-STILL",
+        "P12-CREDITS",
+        "P12-POSTGAME-MAP"
+      ],
+      "observed": [
+        "P12-EVIDENCE-SELECTION",
+        "P12-SUP-FINAL-N1",
+        "P12-SUP-FINAL-N2",
+        "P12-SUP-FINAL-N3",
+        "P12-ENDING-CHOICE",
+        "P12-REPORT-AND-LETTER",
+        "P12-RECAP-12",
+        "P12-GROUP-STILL",
+        "P12-CREDITS",
+        "P12-POSTGAME-MAP"
+      ],
+      "errors": []
+    },
+    {
+      "name": "daily_bank_bindings_and_actual_choice_templates",
+      "ok": true,
+      "expected": {
+        "bank": 72,
+        "bindings": 72,
+        "sources": 22,
+        "modes": {
+          "PRIVATE": 9,
+          "PUBLIC": 60,
+          "SPECIAL": 3
+        },
+        "title_options": 2,
+        "cta_options": 4
+      },
+      "observed": {
+        "bank": 72,
+        "bindings": 72,
+        "sources": 22,
+        "modes": {
+          "PRIVATE": 9,
+          "PUBLIC": 60,
+          "SPECIAL": 3
+        },
+        "title_options": 2,
+        "cta_options": 4
+      },
+      "evidence": [
+        {
+          "id": "P1-DAILY-DRAFT-01",
+          "mode": "PRIVATE",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 90,
+          "sourcePath": "docs/game-design/stages/STG-02-resume/INTRODUCTION-COPY-AND-AUTHORED-INTENTS-V1.md",
+          "source_unit": "معرفی",
+          "reading_gate": "DAILY-READ-P1-DAILY-DRAFT-01",
+          "title_node": "P1-DAILY-DRAFT-01-TITLE",
+          "cta_node": "P1-DAILY-DRAFT-01-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P1-DAILY-DRAFT-02",
+          "mode": "PRIVATE",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 91,
+          "sourcePath": "docs/game-design/stages/STG-02-resume/PROFESSIONAL-SKILL-CLAIMS.md",
+          "source_unit": "مهارت",
+          "reading_gate": "DAILY-READ-P1-DAILY-DRAFT-02",
+          "title_node": "P1-DAILY-DRAFT-02-TITLE",
+          "cta_node": "P1-DAILY-DRAFT-02-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P1-DAILY-DRAFT-03",
+          "mode": "PRIVATE",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 92,
+          "sourcePath": "docs/game-design/phase-4-adult-individual/story/MAHIN-HUSBAND-CONFIDENTIALITY-SCENE-V1.md",
+          "source_unit": "محرمانگی",
+          "reading_gate": "DAILY-READ-P1-DAILY-DRAFT-03",
+          "title_node": "P1-DAILY-DRAFT-03-TITLE",
+          "cta_node": "P1-DAILY-DRAFT-03-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P2-DAILY-DRAFT-01",
+          "mode": "PRIVATE",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 93,
+          "sourcePath": "docs/game-design/phase-2-adult-individual/complete-pack/LEARNING-LABS.md",
+          "source_unit": "LAB01",
+          "reading_gate": "DAILY-READ-P2-DAILY-DRAFT-01",
+          "title_node": "P2-DAILY-DRAFT-01-TITLE",
+          "cta_node": "P2-DAILY-DRAFT-01-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P2-DAILY-DRAFT-02",
+          "mode": "PRIVATE",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 94,
+          "sourcePath": "docs/game-design/phase-2-adult-individual/complete-pack/LEARNING-LABS.md",
+          "source_unit": "LAB03",
+          "reading_gate": "DAILY-READ-P2-DAILY-DRAFT-02",
+          "title_node": "P2-DAILY-DRAFT-02-TITLE",
+          "cta_node": "P2-DAILY-DRAFT-02-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P2-DAILY-DRAFT-03",
+          "mode": "PRIVATE",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 95,
+          "sourcePath": "docs/game-design/phase-2-adult-individual/complete-pack/LEARNING-LABS.md",
+          "source_unit": "LAB07",
+          "reading_gate": "DAILY-READ-P2-DAILY-DRAFT-03",
+          "title_node": "P2-DAILY-DRAFT-03-TITLE",
+          "cta_node": "P2-DAILY-DRAFT-03-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P3-DAILY-DRAFT-01",
+          "mode": "PRIVATE",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 96,
+          "sourcePath": "docs/game-design/phase-3-adult-individual/PHASE3-NON-ENCOUNTER-STORY-EVENTS-V1.md",
+          "source_unit": "P3-STG-05",
+          "reading_gate": "DAILY-READ-P3-DAILY-DRAFT-01",
+          "title_node": "P3-DAILY-DRAFT-01-TITLE",
+          "cta_node": "P3-DAILY-DRAFT-01-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P3-DAILY-DRAFT-02",
+          "mode": "PRIVATE",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 97,
+          "sourcePath": "docs/game-design/phase-3-adult-individual/PHASE3-LEARNING-AND-ASSESSMENT-GATES-V1.md",
+          "source_unit": "P3-LAB-06",
+          "reading_gate": "DAILY-READ-P3-DAILY-DRAFT-02",
+          "title_node": "P3-DAILY-DRAFT-02-TITLE",
+          "cta_node": "P3-DAILY-DRAFT-02-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P3-DAILY-DRAFT-03",
+          "mode": "PRIVATE",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 98,
+          "sourcePath": "docs/game-design/phase-6-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+          "source_unit": "P6-EDU-05",
+          "reading_gate": "DAILY-READ-P3-DAILY-DRAFT-03",
+          "title_node": "P3-DAILY-DRAFT-03-TITLE",
+          "cta_node": "P3-DAILY-DRAFT-03-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P4-DAILY-01",
+          "mode": "SPECIAL",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 99,
+          "sourcePath": "docs/game-design/phase-4-adult-individual/content/P4-PROFESSIONAL-POST-01-CHRONIC-PAIN-V1.md",
+          "source_unit": "P4-CONTENT-PAIN-01",
+          "reading_gate": "DAILY-READ-P4-DAILY-01",
+          "title_node": "P4-DAILY-01-TITLE",
+          "cta_node": "P4-DAILY-01-CTA",
+          "special_event": "P4-CONTENT-PAIN-01"
+        },
+        {
+          "id": "P4-DAILY-02",
+          "mode": "SPECIAL",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 100,
+          "sourcePath": "docs/game-design/phase-4-adult-individual/content/P4-PROFESSIONAL-POST-02-PERFECTIONISM-V1.md",
+          "source_unit": "P4-CONTENT-PERFECTIONISM-02",
+          "reading_gate": "DAILY-READ-P4-DAILY-02",
+          "title_node": "P4-DAILY-02-TITLE",
+          "cta_node": "P4-DAILY-02-CTA",
+          "special_event": "P4-CONTENT-PERFECTIONISM-02"
+        },
+        {
+          "id": "P4-DAILY-03",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 101,
+          "sourcePath": "docs/game-design/phase-2-adult-individual/complete-pack/LEARNING-LABS.md",
+          "source_unit": "LAB01",
+          "reading_gate": "DAILY-READ-P4-DAILY-03",
+          "title_node": "P4-DAILY-03-TITLE",
+          "cta_node": "P4-DAILY-03-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P4-DAILY-04",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 102,
+          "sourcePath": "docs/game-design/phase-4-adult-individual/PHASE4-ENTRY-CONTINUITY-AND-CAPACITY-V1.md",
+          "source_unit": "P4-FREE-NEED-04",
+          "reading_gate": "DAILY-READ-P4-DAILY-04",
+          "title_node": "P4-DAILY-04-TITLE",
+          "cta_node": "P4-DAILY-04-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P4-DAILY-05",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 103,
+          "sourcePath": "docs/game-design/phase-4-adult-individual/PHASE4-ENTRY-CONTINUITY-AND-CAPACITY-V1.md",
+          "source_unit": "P4-FREE-NEED-03",
+          "reading_gate": "DAILY-READ-P4-DAILY-05",
+          "title_node": "P4-DAILY-05-TITLE",
+          "cta_node": "P4-DAILY-05-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P4-DAILY-06",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 104,
+          "sourcePath": "docs/game-design/phase-3-adult-individual/PHASE3-LEARNING-AND-ASSESSMENT-GATES-V1.md",
+          "source_unit": "P3-LAB-02",
+          "reading_gate": "DAILY-READ-P4-DAILY-06",
+          "title_node": "P4-DAILY-06-TITLE",
+          "cta_node": "P4-DAILY-06-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P4-DAILY-07",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 105,
+          "sourcePath": "docs/game-design/phase-3-adult-individual/PHASE3-LEARNING-AND-ASSESSMENT-GATES-V1.md",
+          "source_unit": "P3-LAB-05",
+          "reading_gate": "DAILY-READ-P4-DAILY-07",
+          "title_node": "P4-DAILY-07-TITLE",
+          "cta_node": "P4-DAILY-07-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P5-DAILY-01",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 106,
+          "sourcePath": "docs/game-design/phase-5-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+          "source_unit": "P5-LAB-01",
+          "reading_gate": "DAILY-READ-P5-DAILY-01",
+          "title_node": "P5-DAILY-01-TITLE",
+          "cta_node": "P5-DAILY-01-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P5-DAILY-02",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 107,
+          "sourcePath": "docs/game-design/phase-5-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+          "source_unit": "P5-LAB-03",
+          "reading_gate": "DAILY-READ-P5-DAILY-02",
+          "title_node": "P5-DAILY-02-TITLE",
+          "cta_node": "P5-DAILY-02-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P5-DAILY-03",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 108,
+          "sourcePath": "docs/game-design/phase-5-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+          "source_unit": "P5-LAB-04",
+          "reading_gate": "DAILY-READ-P5-DAILY-03",
+          "title_node": "P5-DAILY-03-TITLE",
+          "cta_node": "P5-DAILY-03-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P5-DAILY-04",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 109,
+          "sourcePath": "docs/game-design/phase-5-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+          "source_unit": "P5-LAB-05",
+          "reading_gate": "DAILY-READ-P5-DAILY-04",
+          "title_node": "P5-DAILY-04-TITLE",
+          "cta_node": "P5-DAILY-04-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P5-DAILY-05",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 110,
+          "sourcePath": "docs/game-design/phase-2-adult-individual/complete-pack/LEARNING-LABS.md",
+          "source_unit": "LAB07",
+          "reading_gate": "DAILY-READ-P5-DAILY-05",
+          "title_node": "P5-DAILY-05-TITLE",
+          "cta_node": "P5-DAILY-05-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P5-DAILY-06",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 111,
+          "sourcePath": "docs/game-design/phase-5-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+          "source_unit": "P5-LAB-02",
+          "reading_gate": "DAILY-READ-P5-DAILY-06",
+          "title_node": "P5-DAILY-06-TITLE",
+          "cta_node": "P5-DAILY-06-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P5-DAILY-07",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 112,
+          "sourcePath": "docs/game-design/phase-5-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+          "source_unit": "P5-LAB-06",
+          "reading_gate": "DAILY-READ-P5-DAILY-07",
+          "title_node": "P5-DAILY-07-TITLE",
+          "cta_node": "P5-DAILY-07-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P6-DAILY-01",
+          "mode": "SPECIAL",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 113,
+          "sourcePath": "docs/game-design/phase-6-adult-individual/content/P6-PROFESSIONAL-POST-01-WORRY-TO-WEBINAR-V1.md",
+          "source_unit": "P6-CONTENT-WORRY-01",
+          "reading_gate": "DAILY-READ-P6-DAILY-01",
+          "title_node": "P6-DAILY-01-TITLE",
+          "cta_node": "P6-DAILY-01-CTA",
+          "special_event": "P6-CONTENT-WORRY-01"
+        },
+        {
+          "id": "P6-DAILY-02",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 114,
+          "sourcePath": "docs/game-design/phase-6-adult-individual/content/P6-PROFESSIONAL-POST-01-WORRY-TO-WEBINAR-V1.md",
+          "source_unit": "متن نهایی",
+          "reading_gate": "DAILY-READ-P6-DAILY-02",
+          "title_node": "P6-DAILY-02-TITLE",
+          "cta_node": "P6-DAILY-02-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P6-DAILY-03",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 115,
+          "sourcePath": "docs/game-design/phase-6-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+          "source_unit": "P6-EDU-01",
+          "reading_gate": "DAILY-READ-P6-DAILY-03",
+          "title_node": "P6-DAILY-03-TITLE",
+          "cta_node": "P6-DAILY-03-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P6-DAILY-04",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 116,
+          "sourcePath": "docs/game-design/phase-6-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+          "source_unit": "P6-EDU-05",
+          "reading_gate": "DAILY-READ-P6-DAILY-04",
+          "title_node": "P6-DAILY-04-TITLE",
+          "cta_node": "P6-DAILY-04-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P6-DAILY-05",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 117,
+          "sourcePath": "docs/game-design/phase-6-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+          "source_unit": "P6-EDU-03",
+          "reading_gate": "DAILY-READ-P6-DAILY-05",
+          "title_node": "P6-DAILY-05-TITLE",
+          "cta_node": "P6-DAILY-05-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P6-DAILY-06",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 118,
+          "sourcePath": "docs/game-design/phase-6-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+          "source_unit": "P6-EDU-04",
+          "reading_gate": "DAILY-READ-P6-DAILY-06",
+          "title_node": "P6-DAILY-06-TITLE",
+          "cta_node": "P6-DAILY-06-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P6-DAILY-07",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 119,
+          "sourcePath": "docs/game-design/phase-5-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+          "source_unit": "P5-LAB-06",
+          "reading_gate": "DAILY-READ-P6-DAILY-07",
+          "title_node": "P6-DAILY-07-TITLE",
+          "cta_node": "P6-DAILY-07-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P7-DAILY-01",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 120,
+          "sourcePath": "docs/game-design/phase-7-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+          "source_unit": "P7-EDU-02",
+          "reading_gate": "DAILY-READ-P7-DAILY-01",
+          "title_node": "P7-DAILY-01-TITLE",
+          "cta_node": "P7-DAILY-01-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P7-DAILY-02",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 121,
+          "sourcePath": "docs/game-design/phase-7-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+          "source_unit": "P7-EDU-02",
+          "reading_gate": "DAILY-READ-P7-DAILY-02",
+          "title_node": "P7-DAILY-02-TITLE",
+          "cta_node": "P7-DAILY-02-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P7-DAILY-03",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 122,
+          "sourcePath": "docs/game-design/phase-7-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+          "source_unit": "P7-EDU-02",
+          "reading_gate": "DAILY-READ-P7-DAILY-03",
+          "title_node": "P7-DAILY-03-TITLE",
+          "cta_node": "P7-DAILY-03-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P7-DAILY-04",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 123,
+          "sourcePath": "docs/game-design/phase-7-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+          "source_unit": "P7-EDU-03",
+          "reading_gate": "DAILY-READ-P7-DAILY-04",
+          "title_node": "P7-DAILY-04-TITLE",
+          "cta_node": "P7-DAILY-04-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P7-DAILY-05",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 124,
+          "sourcePath": "docs/game-design/phase-6-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+          "source_unit": "P6-EDU-05",
+          "reading_gate": "DAILY-READ-P7-DAILY-05",
+          "title_node": "P7-DAILY-05-TITLE",
+          "cta_node": "P7-DAILY-05-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P7-DAILY-06",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 125,
+          "sourcePath": "docs/game-design/phase-7-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+          "source_unit": "P7-EDU-01",
+          "reading_gate": "DAILY-READ-P7-DAILY-06",
+          "title_node": "P7-DAILY-06-TITLE",
+          "cta_node": "P7-DAILY-06-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P7-DAILY-07",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 126,
+          "sourcePath": "docs/game-design/phase-5-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+          "source_unit": "P5-LAB-05",
+          "reading_gate": "DAILY-READ-P7-DAILY-07",
+          "title_node": "P7-DAILY-07-TITLE",
+          "cta_node": "P7-DAILY-07-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P8-DAILY-01",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 127,
+          "sourcePath": "docs/game-design/phase-8-adult-individual/cases/P8-NEW-01-MAHSA-CASE-BIBLE-V1.md",
+          "source_unit": "افتراق و صورت‌بندی",
+          "reading_gate": "DAILY-READ-P8-DAILY-01",
+          "title_node": "P8-DAILY-01-TITLE",
+          "cta_node": "P8-DAILY-01-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P8-DAILY-02",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 128,
+          "sourcePath": "docs/game-design/phase-8-adult-individual/cases/P8-NEW-01-MAHSA-CASE-BIBLE-V1.md",
+          "source_unit": "افتراق و صورت‌بندی",
+          "reading_gate": "DAILY-READ-P8-DAILY-02",
+          "title_node": "P8-DAILY-02-TITLE",
+          "cta_node": "P8-DAILY-02-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P8-DAILY-03",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 129,
+          "sourcePath": "docs/game-design/phase-2-adult-individual/complete-pack/LEARNING-LABS.md",
+          "source_unit": "LAB04",
+          "reading_gate": "DAILY-READ-P8-DAILY-03",
+          "title_node": "P8-DAILY-03-TITLE",
+          "cta_node": "P8-DAILY-03-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P8-DAILY-04",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 130,
+          "sourcePath": "docs/game-design/phase-7-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+          "source_unit": "P7-EDU-05",
+          "reading_gate": "DAILY-READ-P8-DAILY-04",
+          "title_node": "P8-DAILY-04-TITLE",
+          "cta_node": "P8-DAILY-04-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P8-DAILY-05",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 131,
+          "sourcePath": "docs/game-design/phase-8-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+          "source_unit": "P8-EDU-02",
+          "reading_gate": "DAILY-READ-P8-DAILY-05",
+          "title_node": "P8-DAILY-05-TITLE",
+          "cta_node": "P8-DAILY-05-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P8-DAILY-06",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 132,
+          "sourcePath": "docs/game-design/phase-7-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+          "source_unit": "P7-EDU-05",
+          "reading_gate": "DAILY-READ-P8-DAILY-06",
+          "title_node": "P8-DAILY-06-TITLE",
+          "cta_node": "P8-DAILY-06-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P8-DAILY-07",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 133,
+          "sourcePath": "docs/game-design/phase-8-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+          "source_unit": "P8-EDU-06",
+          "reading_gate": "DAILY-READ-P8-DAILY-07",
+          "title_node": "P8-DAILY-07-TITLE",
+          "cta_node": "P8-DAILY-07-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P9-DAILY-01",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 134,
+          "sourcePath": "docs/game-design/phase-9-adult-individual/cases/P9-NEW-01-AMIRREZA-CASE-BIBLE-V1.md",
+          "source_unit": "افتراق و صورت‌بندی کاری",
+          "reading_gate": "DAILY-READ-P9-DAILY-01",
+          "title_node": "P9-DAILY-01-TITLE",
+          "cta_node": "P9-DAILY-01-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P9-DAILY-02",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 135,
+          "sourcePath": "docs/game-design/phase-9-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+          "source_unit": "P9-EDU-01",
+          "reading_gate": "DAILY-READ-P9-DAILY-02",
+          "title_node": "P9-DAILY-02-TITLE",
+          "cta_node": "P9-DAILY-02-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P9-DAILY-03",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 136,
+          "sourcePath": "docs/game-design/phase-9-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+          "source_unit": "P9-EDU-01",
+          "reading_gate": "DAILY-READ-P9-DAILY-03",
+          "title_node": "P9-DAILY-03-TITLE",
+          "cta_node": "P9-DAILY-03-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P9-DAILY-04",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 137,
+          "sourcePath": "docs/game-design/phase-9-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+          "source_unit": "P9-EDU-02",
+          "reading_gate": "DAILY-READ-P9-DAILY-04",
+          "title_node": "P9-DAILY-04-TITLE",
+          "cta_node": "P9-DAILY-04-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P9-DAILY-05",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 138,
+          "sourcePath": "docs/game-design/phase-9-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+          "source_unit": "P9-EDU-01",
+          "reading_gate": "DAILY-READ-P9-DAILY-05",
+          "title_node": "P9-DAILY-05-TITLE",
+          "cta_node": "P9-DAILY-05-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P9-DAILY-06",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 139,
+          "sourcePath": "docs/game-design/phase-9-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+          "source_unit": "P9-EDU-06",
+          "reading_gate": "DAILY-READ-P9-DAILY-06",
+          "title_node": "P9-DAILY-06-TITLE",
+          "cta_node": "P9-DAILY-06-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P9-DAILY-07",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 140,
+          "sourcePath": "docs/game-design/phase-9-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+          "source_unit": "P9-EDU-06",
+          "reading_gate": "DAILY-READ-P9-DAILY-07",
+          "title_node": "P9-DAILY-07-TITLE",
+          "cta_node": "P9-DAILY-07-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P10-DAILY-01",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 141,
+          "sourcePath": "docs/game-design/phase-10-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+          "source_unit": "P10-EDU-02",
+          "reading_gate": "DAILY-READ-P10-DAILY-01",
+          "title_node": "P10-DAILY-01-TITLE",
+          "cta_node": "P10-DAILY-01-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P10-DAILY-02",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 142,
+          "sourcePath": "docs/game-design/phase-10-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+          "source_unit": "P10-EDU-05",
+          "reading_gate": "DAILY-READ-P10-DAILY-02",
+          "title_node": "P10-DAILY-02-TITLE",
+          "cta_node": "P10-DAILY-02-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P10-DAILY-03",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 143,
+          "sourcePath": "docs/game-design/phase-9-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+          "source_unit": "P9-EDU-03",
+          "reading_gate": "DAILY-READ-P10-DAILY-03",
+          "title_node": "P10-DAILY-03-TITLE",
+          "cta_node": "P10-DAILY-03-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P10-DAILY-04",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 144,
+          "sourcePath": "docs/game-design/phase-10-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+          "source_unit": "P10-EDU-01",
+          "reading_gate": "DAILY-READ-P10-DAILY-04",
+          "title_node": "P10-DAILY-04-TITLE",
+          "cta_node": "P10-DAILY-04-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P10-DAILY-05",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 145,
+          "sourcePath": "docs/game-design/phase-10-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+          "source_unit": "P10-EDU-03",
+          "reading_gate": "DAILY-READ-P10-DAILY-05",
+          "title_node": "P10-DAILY-05-TITLE",
+          "cta_node": "P10-DAILY-05-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P10-DAILY-06",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 146,
+          "sourcePath": "docs/game-design/phase-10-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+          "source_unit": "P10-EDU-06",
+          "reading_gate": "DAILY-READ-P10-DAILY-06",
+          "title_node": "P10-DAILY-06-TITLE",
+          "cta_node": "P10-DAILY-06-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P10-DAILY-07",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 147,
+          "sourcePath": "docs/game-design/phase-10-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+          "source_unit": "P10-EDU-05",
+          "reading_gate": "DAILY-READ-P10-DAILY-07",
+          "title_node": "P10-DAILY-07-TITLE",
+          "cta_node": "P10-DAILY-07-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P11-DAILY-01",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 148,
+          "sourcePath": "docs/game-design/phase-11-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+          "source_unit": "P11-EDU-06",
+          "reading_gate": "DAILY-READ-P11-DAILY-01",
+          "title_node": "P11-DAILY-01-TITLE",
+          "cta_node": "P11-DAILY-01-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P11-DAILY-02",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 149,
+          "sourcePath": "docs/game-design/phase-11-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+          "source_unit": "P11-EDU-03",
+          "reading_gate": "DAILY-READ-P11-DAILY-02",
+          "title_node": "P11-DAILY-02-TITLE",
+          "cta_node": "P11-DAILY-02-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P11-DAILY-03",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 150,
+          "sourcePath": "docs/game-design/phase-11-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+          "source_unit": "P11-EDU-03",
+          "reading_gate": "DAILY-READ-P11-DAILY-03",
+          "title_node": "P11-DAILY-03-TITLE",
+          "cta_node": "P11-DAILY-03-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P11-DAILY-04",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 151,
+          "sourcePath": "docs/game-design/phase-9-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+          "source_unit": "P9-EDU-06",
+          "reading_gate": "DAILY-READ-P11-DAILY-04",
+          "title_node": "P11-DAILY-04-TITLE",
+          "cta_node": "P11-DAILY-04-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P11-DAILY-05",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 152,
+          "sourcePath": "docs/game-design/phase-11-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+          "source_unit": "P11-EDU-01",
+          "reading_gate": "DAILY-READ-P11-DAILY-05",
+          "title_node": "P11-DAILY-05-TITLE",
+          "cta_node": "P11-DAILY-05-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P11-DAILY-06",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 153,
+          "sourcePath": "docs/game-design/phase-11-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+          "source_unit": "P11-EDU-04",
+          "reading_gate": "DAILY-READ-P11-DAILY-06",
+          "title_node": "P11-DAILY-06-TITLE",
+          "cta_node": "P11-DAILY-06-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P11-DAILY-07",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 154,
+          "sourcePath": "docs/game-design/phase-11-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+          "source_unit": "P11-EDU-06",
+          "reading_gate": "DAILY-READ-P11-DAILY-07",
+          "title_node": "P11-DAILY-07-TITLE",
+          "cta_node": "P11-DAILY-07-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P12-DAILY-01",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 155,
+          "sourcePath": "docs/game-design/phase-12-adult-individual/ending/PHASE12-FINAL-SUPERVISION-AND-LETTERS-V1.md",
+          "source_unit": "پنج کارت شواهد",
+          "reading_gate": "DAILY-READ-P12-DAILY-01",
+          "title_node": "P12-DAILY-01-TITLE",
+          "cta_node": "P12-DAILY-01-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P12-DAILY-02",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 156,
+          "sourcePath": "docs/game-design/phase-12-adult-individual/PHASE12-CLINICAL-OUTCOME-PORTFOLIO-V1.md",
+          "source_unit": "ممیزی صلاحیت",
+          "reading_gate": "DAILY-READ-P12-DAILY-02",
+          "title_node": "P12-DAILY-02-TITLE",
+          "cta_node": "P12-DAILY-02-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P12-DAILY-03",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 157,
+          "sourcePath": "docs/game-design/phase-2-adult-individual/complete-pack/LEARNING-LABS.md",
+          "source_unit": "LAB06",
+          "reading_gate": "DAILY-READ-P12-DAILY-03",
+          "title_node": "P12-DAILY-03-TITLE",
+          "cta_node": "P12-DAILY-03-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P12-DAILY-04",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 158,
+          "sourcePath": "docs/game-design/phase-12-adult-individual/PHASE12-CLINICAL-OUTCOME-PORTFOLIO-V1.md",
+          "source_unit": "طراحی قطع مراجعه با پیامد نامعلوم",
+          "reading_gate": "DAILY-READ-P12-DAILY-04",
+          "title_node": "P12-DAILY-04-TITLE",
+          "cta_node": "P12-DAILY-04-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P12-DAILY-05",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 159,
+          "sourcePath": "docs/game-design/phase-10-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+          "source_unit": "P10-EDU-06",
+          "reading_gate": "DAILY-READ-P12-DAILY-05",
+          "title_node": "P12-DAILY-05-TITLE",
+          "cta_node": "P12-DAILY-05-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P12-DAILY-06",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 160,
+          "sourcePath": "docs/game-design/phase-10-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+          "source_unit": "P10-EDU-03",
+          "reading_gate": "DAILY-READ-P12-DAILY-06",
+          "title_node": "P12-DAILY-06-TITLE",
+          "cta_node": "P12-DAILY-06-CTA",
+          "special_event": null
+        },
+        {
+          "id": "P12-DAILY-07",
+          "mode": "PUBLIC",
+          "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+          "line": 161,
+          "sourcePath": "docs/game-design/phase-12-adult-individual/ending/PHASE12-THREE-EQUAL-ENDINGS-V1.md",
+          "source_unit": "اصل مشترک",
+          "reading_gate": "DAILY-READ-P12-DAILY-07",
+          "title_node": "P12-DAILY-07-TITLE",
+          "cta_node": "P12-DAILY-07-CTA",
+          "special_event": null
+        }
+      ],
+      "source_semantics": "internal authoring references and sections only; not primary-source or clinical validation",
+      "errors": []
+    },
+    {
+      "name": "progress_canonical_and_acceptance_path_refs",
+      "ok": true,
+      "expected": true,
+      "observed": true,
+      "reference_count": 34,
+      "evidence": [
+        {
+          "key": "canonical_document_and_section",
+          "sourcePath": "docs/game-design/stages/STG-01-character-creation/OVERVIEW.md",
+          "exists": true
+        },
+        {
+          "key": "acceptance_refs",
+          "sourcePath": "docs/game-design/stages/STG-01-character-creation/ACCEPTANCE.md",
+          "exists": true
+        },
+        {
+          "key": "canonical_document_and_section",
+          "sourcePath": "docs/game-design/stages/STG-02-resume/OVERVIEW.md",
+          "exists": true
+        },
+        {
+          "key": "acceptance_refs",
+          "sourcePath": "docs/game-design/stages/STG-02-resume/ACCEPTANCE.md",
+          "exists": true
+        },
+        {
+          "key": "canonical_document_and_section",
+          "sourcePath": "docs/game-design/stages/STG-03-clinic-applications/OVERVIEW.md",
+          "exists": true
+        },
+        {
+          "key": "acceptance_refs",
+          "sourcePath": "docs/game-design/stages/STG-03-clinic-applications/ACCEPTANCE.md",
+          "exists": true
+        },
+        {
+          "key": "canonical_document_and_section",
+          "sourcePath": "docs/game-design/stages/STG-04-interview/DIALOGUE-DRAFT.md",
+          "exists": true
+        },
+        {
+          "key": "acceptance_refs",
+          "sourcePath": "docs/game-design/stages/STG-04-interview/ACCEPTANCE.md",
+          "exists": true
+        },
+        {
+          "key": "canonical_document_and_section",
+          "sourcePath": "docs/game-design/stages/STG-07-readiness-review/SIMULATION-CARDS.md",
+          "exists": true
+        },
+        {
+          "key": "acceptance_refs",
+          "sourcePath": "docs/game-design/stages/STG-07-readiness-review/ACCEPTANCE.md",
+          "exists": true
+        },
+        {
+          "key": "canonical_document_and_section",
+          "sourcePath": "docs/game-design/stages/STG-02-resume/FIELD-CATALOG.md",
+          "exists": true
+        },
+        {
+          "key": "acceptance_refs",
+          "sourcePath": "docs/game-design/stages/STG-02-resume/ACCEPTANCE.md",
+          "exists": true
+        },
+        {
+          "key": "canonical_document_and_section",
+          "sourcePath": "docs/game-design/systems/DAILY-PROFESSIONAL-SOCIAL-ROUTINE-V1.md",
+          "exists": true
+        },
+        {
+          "key": "acceptance_refs",
+          "sourcePath": "docs/game-design/systems/DAILY-PROFESSIONAL-SOCIAL-ROUTINE-V1.md",
+          "exists": true
+        },
+        {
+          "key": "canonical_document_and_section",
+          "sourcePath": "docs/game-design/phase-3-adult-individual/README.md",
+          "exists": true
+        },
+        {
+          "key": "acceptance_refs",
+          "sourcePath": "docs/game-design/phase-3-adult-individual/PHASE3-CONTENT-COMPLETENESS-AUDIT-V1.md",
+          "exists": true
+        },
+        {
+          "key": "canonical_document_and_section",
+          "sourcePath": "docs/game-design/phase-4-adult-individual/README.md",
+          "exists": true
+        },
+        {
+          "key": "acceptance_refs",
+          "sourcePath": "docs/game-design/phase-4-adult-individual/PHASE4-CONTENT-COMPLETENESS-AUDIT-V1.md",
+          "exists": true
+        },
+        {
+          "key": "canonical_document_and_section",
+          "sourcePath": "docs/game-design/phase-5-adult-individual/README.md",
+          "exists": true
+        },
+        {
+          "key": "acceptance_refs",
+          "sourcePath": "docs/game-design/phase-5-adult-individual/PHASE5-CLOSURE-AUDIT-125D.md",
+          "exists": true
+        },
+        {
+          "key": "canonical_document_and_section",
+          "sourcePath": "docs/game-design/phase-6-adult-individual/README.md",
+          "exists": true
+        },
+        {
+          "key": "acceptance_refs",
+          "sourcePath": "docs/00-project/PHASE5-6-COMPLETION-GATE-RECONCILIATION-ROUND156.md",
+          "exists": true
+        },
+        {
+          "key": "canonical_document_and_section",
+          "sourcePath": "docs/game-design/phase-7-adult-individual/README.md",
+          "exists": true
+        },
+        {
+          "key": "acceptance_refs",
+          "sourcePath": "docs/00-project/PHASE7-8-COMPLETION-GATE-RECONCILIATION-ROUND157.md",
+          "exists": true
+        },
+        {
+          "key": "canonical_document_and_section",
+          "sourcePath": "docs/game-design/phase-8-adult-individual/README.md",
+          "exists": true
+        },
+        {
+          "key": "acceptance_refs",
+          "sourcePath": "docs/game-design/phase-8-adult-individual/PHASE8-WORKSPACE-CHOICE-AND-TRANSFER-CONTRACT-V1.md",
+          "exists": true
+        },
+        {
+          "key": "canonical_document_and_section",
+          "sourcePath": "docs/game-design/phase-9-adult-individual/README.md",
+          "exists": true
+        },
+        {
+          "key": "acceptance_refs",
+          "sourcePath": "docs/game-design/phase-9-adult-individual/PHASE9-INTEGRATION-AUDIT-V1.md",
+          "exists": true
+        },
+        {
+          "key": "canonical_document_and_section",
+          "sourcePath": "docs/game-design/phase-10-adult-individual/README.md",
+          "exists": true
+        },
+        {
+          "key": "acceptance_refs",
+          "sourcePath": "docs/game-design/phase-10-adult-individual/PHASE10-INTEGRATION-AUDIT-V1.md",
+          "exists": true
+        },
+        {
+          "key": "canonical_document_and_section",
+          "sourcePath": "docs/game-design/phase-11-adult-individual/README.md",
+          "exists": true
+        },
+        {
+          "key": "acceptance_refs",
+          "sourcePath": "docs/game-design/phase-11-adult-individual/PHASE11-INTEGRATION-AUDIT-V1.md",
+          "exists": true
+        },
+        {
+          "key": "canonical_document_and_section",
+          "sourcePath": "docs/game-design/phase-12-adult-individual/README.md",
+          "exists": true
+        },
+        {
+          "key": "acceptance_refs",
+          "sourcePath": "docs/game-design/phase-12-adult-individual/PHASE12-INTEGRATION-AUDIT-V1.md",
+          "exists": true
+        }
+      ],
+      "note": "Path targets checked; section semantics and Mohsen signoff are not inferred.",
+      "errors": []
+    }
+  ],
+  "findings": [],
+  "full_campaign": {
+    "status": "passed",
+    "command": "node tools/audit_full_campaign.mjs (without --write)",
+    "exit_code": 0,
+    "summary": {
+      "files": 1018,
+      "markdown": 956,
+      "json": 55,
+      "json_errors": 0,
+      "link_errors": 0,
+      "checks": [
+        {
+          "name": "all_document_links",
+          "exit_code": 0
+        },
+        {
+          "name": "phase5_rows",
+          "exit_code": 0
+        },
+        {
+          "name": "phase6_rows",
+          "exit_code": 0
+        },
+        {
+          "name": "phase7_rows",
+          "exit_code": 0
+        },
+        {
+          "name": "phase8_rows",
+          "exit_code": 0
+        },
+        {
+          "name": "phase9_rows",
+          "exit_code": 0
+        },
+        {
+          "name": "phase10_rows",
+          "exit_code": 0
+        },
+        {
+          "name": "phase5_to_10_inventory",
+          "exit_code": 0
+        }
+      ],
+      "phases5to10": [
+        {
+          "phase": 5,
+          "encounters": 32
+        },
+        {
+          "phase": 6,
+          "encounters": 55
+        },
+        {
+          "phase": 7,
+          "encounters": 27
+        },
+        {
+          "phase": 8,
+          "encounters": 19
+        },
+        {
+          "phase": 9,
+          "encounters": 26
+        },
+        {
+          "phase": 10,
+          "encounters": 38
+        }
+      ],
+      "totals5to10": {
+        "encounters": 197,
+        "clinical_nodes": 591,
+        "clinical_choices": 1773,
+        "distinct_cases_in_scope": 19,
+        "planned_contact_minutes": 10350,
+        "known_planned_component_minutes": 3745
+      },
+      "exactDialogue": [
+        {
+          "phase": 11,
+          "encounters": 16,
+          "declared_nodes": 48,
+          "explicit_three_choice_rows": 48,
+          "explicit_choice_cells": 144,
+          "meaning": "text_cells_only_not_branch_execution_or_full_patient_dialogue",
+          "missing_choice_rows": 0
+        },
+        {
+          "phase": 12,
+          "encounters": 6,
+          "declared_nodes": 18,
+          "explicit_three_choice_rows": 18,
+          "explicit_choice_cells": 54,
+          "meaning": "text_cells_only_not_branch_execution_or_full_patient_dialogue",
+          "missing_choice_rows": 0
+        }
+      ],
+      "caseAliasProblems": [],
+      "caseContinuity": {
+        "present": true,
+        "count": 25,
+        "errors": []
+      },
+      "marketing_items": 4
+    },
+    "stderr": null,
+    "error": null
+  },
+  "inspected_sources": [
+    {
+      "file": "docs/game-design/phase-6-adult-individual/PHASE6-LEGACY-CONTINUATION-REGISTRY-V2.json",
+      "sha256": "374692417a5c8417ed9fa543eb6ad4b797686db00789258e3053ed2e7b08b31a",
+      "bytes": 6653
+    },
+    {
+      "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-A-V1.md",
+      "sha256": "2ebe8de572c147616d0f9ebc9ad575c87088094dddb16c04238d95d034f0e12b",
+      "bytes": 33098
+    },
+    {
+      "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-B-V1.md",
+      "sha256": "cf7ce087a0f68c062c2ae511762415ae444fca32cd941da92994b826fb2cc1a6",
+      "bytes": 22599
+    },
+    {
+      "file": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-C-V1.md",
+      "sha256": "11193ce537e6b72cd0e226746bab175493b66d3c08ab1f025e1afcbe26654210",
+      "bytes": 18743
+    },
+    {
+      "file": "docs/game-design/phase-11-adult-individual/PHASE11-AUTHORING-REGISTRY-V1.json",
+      "sha256": "e6ab45dfc9dd36ebdcbbc66932feee240243f0d86c0ef8273830f9b876b7b95e",
+      "bytes": 6913
+    },
+    {
+      "file": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-CONTACTS-01-04-AND-DISENGAGEMENT-V1.md",
+      "sha256": "f9dfc97079d0efada49bb93ab7e3205d8ce119aa20183348329617460ab6e780",
+      "bytes": 10651
+    },
+    {
+      "file": "docs/game-design/phase-11-adult-individual/sessions/POUYAN-13-18-AND-AMIRREZA-25-30-V1.md",
+      "sha256": "00f3426af76000dd7131deebf1ddd12bb95c011b6d2725dbefbf5b3c6b7b573e",
+      "bytes": 11763
+    },
+    {
+      "file": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+      "sha256": "2679acd6ff6020a71b8a7a41749042244ce6e24c0da8cce28b6740ce9dd13526",
+      "bytes": 17663
+    },
+    {
+      "file": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-REPLY-AND-OUTREACH-FEEDBACK-V1.md",
+      "sha256": "ec8fcd7418c8d8a4f96be71aebbcb79f260fa2d79d07243c85d787c3a1d43a1c",
+      "bytes": 12171
+    },
+    {
+      "file": "docs/game-design/phase-11-adult-individual/continuity/PHASE11-LEGACY-TEMPLATE-DIALOGUE-V1.md",
+      "sha256": "d3485493aba8fb2b24e8952f227f042631ede2b5855581f085caa41d7b0c8e1d",
+      "bytes": 16710
+    },
+    {
+      "file": "docs/game-design/phase-11-adult-individual/supervision/WEEKLY-SUPERVISION-AND-MONTHLY-REVIEWS-V1.md",
+      "sha256": "23a9a48265c90ac48ee4fca35ed5620fef78fd33c2079f517d20d3526d607874",
+      "bytes": 11498
+    },
+    {
+      "file": "docs/game-design/phase-11-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+      "sha256": "c47c94a15a07e7258b5eab7a4e2b422ad36e740a4e7eb2ea0fb27b63b06712d6",
+      "bytes": 10150
+    },
+    {
+      "file": "docs/game-design/phase-11-adult-individual/career/PROFESSIONAL-READINESS-AND-EQUAL-PATHS-V1.md",
+      "sha256": "0f24a0868140f53dcf9c932a420d7f2a7bca6ee5f5cda1d6994d3342e56e10f3",
+      "bytes": 20312
+    },
+    {
+      "file": "docs/game-design/phase-12-adult-individual/PHASE12-AUTHORING-REGISTRY-V1.json",
+      "sha256": "3d8cea7b9e5a458e39780313907454b57b9ab9c271831cf3f32e54ef50ebe0f9",
+      "bytes": 4655
+    },
+    {
+      "file": "docs/game-design/phase-12-adult-individual/clinical/PHASE12-FINAL-CLINICAL-ENCOUNTERS-V1.md",
+      "sha256": "221d8d7c9fd32b0bd5b9381146287e7aa4edae4406a979885c5f7e5257684842",
+      "bytes": 32301
+    },
+    {
+      "file": "docs/game-design/phase-12-adult-individual/supervision/WEEKLY-SUPERVISION-01-03-V1.md",
+      "sha256": "7331c749961cf68cf3861925d9aefe40890224d1de6f49eeb6deb2c304ab11ca",
+      "bytes": 14579
+    },
+    {
+      "file": "docs/game-design/phase-12-adult-individual/ending/PHASE12-FINAL-SUPERVISION-AND-LETTERS-V1.md",
+      "sha256": "26b842da6007425ad0097efc9e6a8b3c67478c307ab7168b5ea0f5ca14bc95e7",
+      "bytes": 17098
+    },
+    {
+      "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BINDINGS-V1.md",
+      "sha256": "bfcc525f8f6d374ebf64ee439329818999d8fea004d5435fafdadebd4df296bf",
+      "bytes": 24071
+    },
+    {
+      "file": "docs/game-design/stages/STG-02-resume/INTRODUCTION-COPY-AND-AUTHORED-INTENTS-V1.md",
+      "sha256": "89f8b27a21f9ece9fe2e1ce379f350f2b9e0d4d31f60e67acd2756aabaa6225c",
+      "bytes": 7515
+    },
+    {
+      "file": "docs/game-design/stages/STG-02-resume/PROFESSIONAL-SKILL-CLAIMS.md",
+      "sha256": "fbd7763459e8756c60fa8550ad4628315b2149e07fae9a609275c1a001955889",
+      "bytes": 7975
+    },
+    {
+      "file": "docs/game-design/phase-4-adult-individual/story/MAHIN-HUSBAND-CONFIDENTIALITY-SCENE-V1.md",
+      "sha256": "bde70990e80c74ee70d873248bdd2311cf81c3247c83387a4a177b770bb6c8bd",
+      "bytes": 14666
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/LEARNING-LABS.md",
+      "sha256": "5ac86649ac30d7fdbdd43f5dd89f5055dcabacbb5e2059ea159ca5463de3bfbe",
+      "bytes": 11557
+    },
+    {
+      "file": "docs/game-design/phase-3-adult-individual/PHASE3-LEARNING-AND-ASSESSMENT-GATES-V1.md",
+      "sha256": "7cfe51d3531984754e919329df2f8d926b0bf4fe3c980befaa499d6020a8db3d",
+      "bytes": 6219
+    },
+    {
+      "file": "docs/game-design/phase-3-adult-individual/PHASE3-NON-ENCOUNTER-STORY-EVENTS-V1.md",
+      "sha256": "caf8de27e195b484faee283a83df3b237de7ffb9a15a46e18441820e3b400ed7",
+      "bytes": 8400
+    },
+    {
+      "file": "docs/game-design/phase-4-adult-individual/PHASE4-ENTRY-CONTINUITY-AND-CAPACITY-V1.md",
+      "sha256": "a0b53e619eca2cf26a49ee21c77174a5e83a2f554e9cd1a4b08333ff6f228646",
+      "bytes": 15176
+    },
+    {
+      "file": "docs/game-design/phase-4-adult-individual/content/P4-PROFESSIONAL-POST-01-CHRONIC-PAIN-V1.md",
+      "sha256": "944b82adf32e58e6708757e627b73c6ecec43e77befc62416df0a1fa0da36107",
+      "bytes": 15296
+    },
+    {
+      "file": "docs/game-design/phase-4-adult-individual/content/P4-PROFESSIONAL-POST-02-PERFECTIONISM-V1.md",
+      "sha256": "c06b222cdfc3a5818498e32672a05f922985434312f4a5c936d4cd3ba5bbefdb",
+      "bytes": 20138
+    },
+    {
+      "file": "docs/game-design/phase-5-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+      "sha256": "cac48ac1e68813712612f99810b48c959e6501d0c728ff73bfcdbbcbd52033fd",
+      "bytes": 12527
+    },
+    {
+      "file": "docs/game-design/phase-6-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+      "sha256": "08a5fcc56fd9b72310bdfa186a4ee467e6bddcdaf31d38c59b3f13425717e506",
+      "bytes": 12025
+    },
+    {
+      "file": "docs/game-design/phase-6-adult-individual/content/P6-PROFESSIONAL-POST-01-WORRY-TO-WEBINAR-V1.md",
+      "sha256": "9a6dd0caa46acab803417d90f2088465ff59a44b48314c8eb0fd80b46e7d50de",
+      "bytes": 18291
+    },
+    {
+      "file": "docs/game-design/phase-7-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+      "sha256": "444454e29426146935cdf923e5a4ec28c6f367f2ff232196a409d3065c8e85d1",
+      "bytes": 11045
+    },
+    {
+      "file": "docs/game-design/phase-8-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+      "sha256": "0ecd692141723b2e181368c47fe7b19b1f6e061a007ef6ac9d7344636b9173a8",
+      "bytes": 9687
+    },
+    {
+      "file": "docs/game-design/phase-8-adult-individual/cases/P8-NEW-01-MAHSA-CASE-BIBLE-V1.md",
+      "sha256": "d692aa5e6de2cba9612bdc989699ab62844894abce20db5350a34f54ac6f9171",
+      "bytes": 10759
+    },
+    {
+      "file": "docs/game-design/phase-9-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+      "sha256": "ea1d78789c4c147dd222d6f9728b9f43c291e1abe7c63676f3da93f3aeb0a9dd",
+      "bytes": 11586
+    },
+    {
+      "file": "docs/game-design/phase-9-adult-individual/cases/P9-NEW-01-AMIRREZA-CASE-BIBLE-V1.md",
+      "sha256": "496cf67d61c74728a62fe213a328b364f12901f3def6a54e9d28b681b45dbe7c",
+      "bytes": 12368
+    },
+    {
+      "file": "docs/game-design/phase-10-adult-individual/learning/FREE-LEARNING-SCRIPTS-V1.md",
+      "sha256": "bc4c2b886cb28b9e159a968a988aa14d983815a72af048a90ddaf57ca3218cff",
+      "bytes": 9646
+    },
+    {
+      "file": "docs/game-design/phase-12-adult-individual/PHASE12-CLINICAL-OUTCOME-PORTFOLIO-V1.md",
+      "sha256": "4ffe913cfffa8a6123fe0f92009ac2012ecb1f16815c1e2fc003ec519b8d1b57",
+      "bytes": 10218
+    },
+    {
+      "file": "docs/game-design/phase-12-adult-individual/ending/PHASE12-THREE-EQUAL-ENDINGS-V1.md",
+      "sha256": "3669bba16bb46108ae3469a969bbb367b734a42dcb457d95d9f93729ea8bb337",
+      "bytes": 4321
+    },
+    {
+      "file": "docs/game-design/systems/DAILY-PROFESSIONAL-CONTENT-BANK-V1.md",
+      "sha256": "e3c7b83bda83d9097aeeeb001b3c380fa61cd52582f6182c640ff02f8712e76a",
+      "bytes": 21533
+    },
+    {
+      "file": "docs/00-project/CONTENT-REVIEW-PROGRESS-V1.json",
+      "sha256": "7d82166c5b72ca604ab0e3a9ca9e2f4f39bed7f2f7cbc4cc36ff1fa324242502",
+      "bytes": 37726
+    }
+  ]
+}

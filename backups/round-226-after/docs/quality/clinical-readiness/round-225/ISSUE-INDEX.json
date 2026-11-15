@@ -1,0 +1,88 @@
+{
+  "round": 225,
+  "date": "2026-11-14",
+  "status": "initial_scientific_readiness_audit_with_targeted_samples",
+  "all_dialogue_branches_reviewed": false,
+  "clinical_validation_complete": false,
+  "runtime_changed_in_this_round": false,
+  "knowledge_base_policy": "read_only",
+  "finding_sets": [
+    {
+      "file": "CHAPTERS-01-04.md",
+      "ids": "C225-01..08",
+      "count": 8,
+      "scope": "Case bibles and targeted dialogue/code/source review, chapters 1–4"
+    },
+    {
+      "file": "CASE-NIMA-REVIEW.md",
+      "ids": "N225-01..05",
+      "count": 5,
+      "scope": "Detailed acceptance criteria; overlaps early chapter findings"
+    },
+    {
+      "file": "CHAPTERS-05-12.findings.json",
+      "count": 10,
+      "scope": "Case bibles and targeted authored dialogue/continuity samples, chapters 5–12"
+    },
+    {
+      "file": "RECORDS-SUPERVISION-AND-LEARNING.md",
+      "ids": "RSL-01..12",
+      "count": 12,
+      "scope": "Records, supervision, learning and SAM1 pure-logic path"
+    }
+  ],
+  "counts_are_not_additive": true,
+  "count_note": "Finding sets overlap. Counts do not measure clinical validity or exhaustive coverage.",
+  "repair_priority_groups": [
+    {
+      "order": 1,
+      "references": [
+        "RSL-12"
+      ],
+      "topic": "Current safety assessment/support branch; no assumption of imminent risk"
+    },
+    {
+      "order": 2,
+      "references": [
+        "RSL-01",
+        "RSL-02",
+        "RSL-03",
+        "RSL-04",
+        "RSL-05",
+        "RSL-06",
+        "RSL-07",
+        "RSL-09"
+      ],
+      "topic": "Clinical summary, cross-chapter supervision and unresolved learning actions"
+    },
+    {
+      "order": 3,
+      "references": [
+        "N225-01..05",
+        "C225-02",
+        "C225-03",
+        "C225-04"
+      ],
+      "topic": "Observed treatment progression, dose and limited-goal closure"
+    },
+    {
+      "order": 4,
+      "references": [
+        "CHAPTERS-05-12.findings.json"
+      ],
+      "topic": "Authored continuity contradictions and incomplete diagnostic/method/service evidence"
+    },
+    {
+      "order": 5,
+      "references": [
+        "C225-01",
+        "C225-08",
+        "EXPERT-REVIEW-PACKET.md"
+      ],
+      "topic": "Complete case mappings, exact assessment versions and independent review/pilot"
+    }
+  ],
+  "next_verification": "VERIFICATION.json",
+  "source_registry": "SOURCE-REGISTER.md",
+  "decision_trace": "docs/discovery/mohsen/sessions/2026-11-14-ROUND-225-SCIENTIFIC-READINESS-PRIORITY.md"
+}

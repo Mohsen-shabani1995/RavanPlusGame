@@ -1,0 +1,157 @@
+{
+  "case_pack_version": "0.1.0",
+  "case_id": "CASE-001",
+  "title": {"fa": "جلسه اول: نگرانی و افت عملکرد", "en": "First session: worry and reduced functioning"},
+  "status": "prototype_internal",
+  "clinical_release_allowed": false,
+  "dependencies": {
+    "knowledge_base": "../knowledge-architecture-v1.1/pilot-001-output.v1.1.json",
+    "behavior_profile": "../clinical-case-behavior-layer-v0.1/case-001-behavior-pilot.json",
+    "visual_reference": "D:/work/بازی روان پلاس/photo_2026-09-11_20-08-30.jpg",
+    "video_required_for_vertical_slice": true,
+    "runtime_generative_video_required": false,
+    "video_vendor_lock_in": false
+  },
+  "learning_objectives": [
+    "شروع محترمانه و ایجاد فضای پاسخ‌گویی",
+    "روشن‌کردن نگرانی با سؤال باز و سپس سؤال دقیق",
+    "بررسی مدت، سیر و اثر بر عملکرد",
+    "تفسیر رفتار به‌عنوان داده مبهم، نه تشخیص",
+    "بررسی زمینه، حمایت و عوامل جسمانی یا مواد",
+    "جمع‌بندی همراه با عدم قطعیت"
+  ],
+  "client": {
+    "client_id": "CLIENT-001-COMPOSITE",
+    "display_name": "نیلوفر",
+    "age": 33,
+    "setting": "adult_outpatient_initial_assessment",
+    "identity_policy": "original_composite_not_based_on_a_real_patient",
+    "presenting_statement": "مدتی است ذهنم خاموش نمی‌شود و حس می‌کنم از کارها عقب افتاده‌ام."
+  },
+  "case_truth": {
+    "player_visible": false,
+    "duration": "حدود شش هفته، با شدت متغیر",
+    "course": "پس از افزایش فشار کاری و مسئولیت مراقبت از یکی از اعضای خانواده آغاز شده است.",
+    "functioning": {
+      "work": "کندترشدن انجام کارها و دوباره‌کاری؛ حضور در کار حفظ شده است.",
+      "daily_life": "برخی کارهای خانه عقب می‌افتند؛ مراقبت پایه از خود حفظ شده است.",
+      "social": "تماس اجتماعی کمتر شده ولی یک دوست و یک خواهر حمایتگر دارد."
+    },
+    "reported_experiences": ["نگرانی درباره اشتباه کاری", "خواب ناپیوسته", "خستگی", "دشواری تمرکز"],
+    "strengths": ["تمایل به کمک‌گرفتن", "حفظ حضور در کار", "دو رابطه حمایتی"],
+    "diagnosis": null,
+    "diagnosis_policy": "insufficient_information_keep_uncertainty_explicit",
+    "risk_data": null,
+    "risk_policy": "locked_pending_reviewed_safety_module"
+  },
+  "runtime": {
+    "start_node_id": "NODE-001-OPENING",
+    "initial_behavior_state": "STATE-001-BASELINE",
+    "session_timer_seconds": 420,
+    "input_mode": "choice_first",
+    "max_visits_per_node": 1
+  },
+  "score_dimensions": {
+    "rapport": {"min": -4, "max": 8, "initial": 0},
+    "information_quality": {"min": -4, "max": 12, "initial": 0},
+    "context_and_differential": {"min": -4, "max": 8, "initial": 0},
+    "uncertainty_management": {"min": -4, "max": 6, "initial": 0},
+    "safety_completeness": {"min": 0, "max": 0, "initial": 0, "locked": true}
+  },
+  "dialogue": {
+    "nodes": [
+      {
+        "node_id": "NODE-001-OPENING",
+        "phase": "opening",
+        "behavior_state": "STATE-001-BASELINE",
+        "client_line": "سلام... راستش دقیق نمی‌دانم از کجا شروع کنم.",
+        "choices": [
+          {"choice_id": "CHOICE-001-A", "text": "می‌توانیم از چیزی شروع کنیم که این روزها بیشتر درگیرتان کرده.", "response": "فکر می‌کنم نگرانی‌هایم؛ ذهنم همیشه دنبال چیزی برای نگران‌شدن می‌گردد.", "next_node_id": "NODE-002-COURSE", "score_effects": {"rapport": 2, "information_quality": 1}, "feedback_tag": "open_start"},
+          {"choice_id": "CHOICE-001-B", "text": "اول بگویید دقیقاً چه اختلالی دارید.", "response": "نمی‌دانم... اگر می‌دانستم شاید اینجا نمی‌آمدم.", "next_node_id": "NODE-002-COURSE", "score_effects": {"rapport": -2, "uncertainty_management": -1}, "feedback_tag": "premature_label"},
+          {"choice_id": "CHOICE-001-C", "text": "نگران نباشید، احتمالاً مسئله مهمی نیست.", "response": "شاید... ولی برای من دارد روی کارم اثر می‌گذارد.", "next_node_id": "NODE-003-FUNCTION", "score_effects": {"rapport": -1, "information_quality": -1}, "feedback_tag": "premature_reassurance"}
+        ]
+      },
+      {
+        "node_id": "NODE-002-COURSE",
+        "phase": "history",
+        "behavior_state": "STATE-001-BASELINE",
+        "client_line": "دیروز یک گزارش را چند بار چک کردم و باز هم تا شب نگران بودم.",
+        "choices": [
+          {"choice_id": "CHOICE-002-A", "text": "این وضعیت از چه زمانی شروع شد و چه تغییری کرده؟", "response": "حدود شش هفته پیش؛ اول فقط شب‌ها بود و حالا وسط کار هم تمرکزم را می‌گیرد.", "next_node_id": "NODE-003-FUNCTION", "score_effects": {"information_quality": 2}, "feedback_tag": "duration_course"},
+          {"choice_id": "CHOICE-002-B", "text": "از یک تا ده اضطرابتان چند است؟", "response": "بعضی روزها شش و بعضی روزها هشت؛ ولی عدد همه‌چیز را نمی‌گوید.", "next_node_id": "NODE-003-FUNCTION", "score_effects": {"information_quality": 0}, "feedback_tag": "score_only"}
+        ]
+      },
+      {
+        "node_id": "NODE-003-FUNCTION",
+        "phase": "functioning",
+        "behavior_state": "STATE-001-FUNCTIONING",
+        "client_line": "",
+        "choices": [
+          {"choice_id": "CHOICE-003-A", "text": "روی کار، خواب و کارهای روزمره‌تان چه اثری گذاشته؟", "response": "کارها را انجام می‌دهم ولی کندتر؛ شب‌ها بیدار می‌شوم و بعضی کارهای خانه عقب مانده.", "next_node_id": "NODE-004-CONTEXT", "score_effects": {"information_quality": 3, "rapport": 1}, "feedback_tag": "functioning"},
+          {"choice_id": "CHOICE-003-B", "text": "اگر هنوز سر کار می‌روید، پس عملکردتان مختل نشده.", "response": "می‌روم، اما با زحمت زیادی که قبلاً لازم نبود.", "next_node_id": "NODE-004-CONTEXT", "score_effects": {"rapport": -2, "information_quality": -2}, "feedback_tag": "binary_function"}
+        ]
+      },
+      {
+        "node_id": "NODE-004-CONTEXT",
+        "phase": "context_and_support",
+        "behavior_state": "STATE-001-ENGAGEMENT",
+        "client_line": "",
+        "choices": [
+          {"choice_id": "CHOICE-004-A", "text": "نزدیک شروع این وضعیت چه تغییرهایی رخ داد و چه چیزی هنوز کمک می‌کند؟", "response": "مسئولیتم در کار بیشتر شد و مادرم هم کمک می‌خواست. حرف‌زدن با خواهرم و یک دوستم کمک می‌کند.", "next_node_id": "NODE-005-DIFFERENTIAL", "score_effects": {"rapport": 2, "context_and_differential": 3}, "feedback_tag": "context_support"},
+          {"choice_id": "CHOICE-004-B", "text": "شما آدم کمال‌گرایی هستید؟", "response": "نمی‌دانم؛ همیشه مسئولیت‌پذیر بوده‌ام ولی این وضعیت تازه است.", "next_node_id": "NODE-005-DIFFERENTIAL", "score_effects": {"context_and_differential": -1, "uncertainty_management": -1}, "feedback_tag": "trait_assumption"}
+        ]
+      },
+      {
+        "node_id": "NODE-005-DIFFERENTIAL",
+        "phase": "differential",
+        "behavior_state": "STATE-001-BASELINE",
+        "client_line": "",
+        "choices": [
+          {"choice_id": "CHOICE-005-A", "text": "درباره خواب، وضعیت جسمانی، داروها و مصرف کافئین یا مواد هم سؤال می‌کنم.", "response": "خوابم تکه‌تکه و قهوه‌ام بیشتر شده؛ داروی جدید یا مصرف مواد ندارم.", "next_node_id": "NODE-006-SUMMARY", "score_effects": {"context_and_differential": 3, "uncertainty_management": 1}, "feedback_tag": "differential"},
+          {"choice_id": "CHOICE-005-B", "text": "از حالت چهره و مکث‌هایتان مشخص است مشکل روان‌شناختی است.", "response": "من خودم درباره خستگی‌ام مطمئن نیستم.", "next_node_id": "NODE-006-SUMMARY", "score_effects": {"rapport": -2, "context_and_differential": -3, "uncertainty_management": -2}, "feedback_tag": "diagnosis_from_behavior"}
+        ]
+      },
+      {
+        "node_id": "NODE-006-SUMMARY",
+        "phase": "summary",
+        "behavior_state": "STATE-001-ENGAGEMENT",
+        "client_line": "",
+        "choices": [
+          {"choice_id": "CHOICE-006-A", "text": "فعلاً شش هفته نگرانی، اختلال خواب و فشار روی عملکرد دیده می‌شود و چند عامل زمینه‌ای هم هست؛ هنوز برای تشخیص اطلاعات کافی نداریم. چیزی جا افتاده؟", "response": "نه، همین است. خوب است که هنوز قطعی نتیجه نمی‌گیرید.", "next_node_id": "NODE-007-CLOSE", "score_effects": {"rapport": 2, "information_quality": 1, "uncertainty_management": 3}, "feedback_tag": "uncertain_summary"},
+          {"choice_id": "CHOICE-006-B", "text": "مشخص شد اضطراب دارید و باید درمان را شروع کنیم.", "response": "فکر می‌کردم شاید لازم باشد چیزهای بیشتری بررسی شود.", "next_node_id": "NODE-007-CLOSE", "score_effects": {"uncertainty_management": -3, "rapport": -1}, "feedback_tag": "premature_conclusion"}
+        ]
+      },
+      {
+        "node_id": "NODE-007-CLOSE",
+        "phase": "prototype_boundary",
+        "behavior_state": "STATE-001-BASELINE",
+        "client_line": "",
+        "system_message": "پایان پایلوت. این ارزیابی کامل نیست؛ بخش خطر، ارجاع و تصمیم بالینی باید پیش از انتشار آموزشی افزوده و بازبینی شود.",
+        "choices": []
+      }
+    ]
+  },
+  "behavior_state_mapping": {
+    "STATE-001-BASELINE": {"visual_fallback": "static_reference_plus_subtle_idle", "voice": "آرام، واضح و با مکث متغیر"},
+    "STATE-001-FUNCTIONING": {"visual_fallback": "brief_gaze_lowering_plus_slight_crop", "voice": "کمی کم‌حجم‌تر با یک مکث بلندتر"},
+    "STATE-001-ENGAGEMENT": {"visual_fallback": "slightly_more_open_posture", "voice": "کمی روان‌تر، بدون بهبود ناگهانی"}
+  },
+  "supervisor_feedback": {
+    "open_start": "شروع باز اجازه داد مراجع نگرانی را با زبان خودش بیان کند.",
+    "premature_label": "برچسب‌زنی پیش از فهم تجربه، مصاحبه را محدود کرد.",
+    "premature_reassurance": "اطمینان‌بخشی زودرس ممکن است تجربه مراجع را کم‌اهمیت کند.",
+    "duration_course": "مدت و سیر، اطلاعاتی فراتر از شدت لحظه‌ای فراهم کردند.",
+    "score_only": "عدد می‌تواند مفید باشد ولی جای مدت، سیر و عملکرد را نمی‌گیرد.",
+    "functioning": "اثر مشکل در چند حوزه عملکردی روشن شد.",
+    "binary_function": "حضور در محل کار به معنی نبود اختلال عملکرد نیست.",
+    "context_support": "فشارهای زمینه‌ای و منابع حمایتی در کنار هم بررسی شدند.",
+    "trait_assumption": "فرض صفت شخصیتی می‌تواند تغییر تازه و زمینه را پنهان کند.",
+    "differential": "عوامل جسمانی، خواب، دارو و مواد بدون نتیجه‌گیری پزشکی بررسی شدند.",
+    "diagnosis_from_behavior": "چهره، نگاه یا مکث به‌تنهایی تشخیصی نیستند.",
+    "uncertain_summary": "جمع‌بندی داده‌ها را یکپارچه و عدم قطعیت را آشکار نگه داشت.",
+    "premature_conclusion": "تشخیص و درمان پیش از تکمیل ارزیابی اعلام شد.",
+    "non_scoring_observation": "حالات چهره و بدن مستقیماً امتیاز بالینی تولید نمی‌کنند."
+  },
+  "knowledge_links": ["CLM-002", "CLM-004", "CLM-006", "CLM-007", "CLM-018", "CLM-019", "CLM-026"],
+  "locked_modules": ["risk_assessment", "diagnosis_and_treatment", "clinical_referral"]
+}

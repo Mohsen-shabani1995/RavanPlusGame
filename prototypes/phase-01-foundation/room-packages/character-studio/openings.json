@@ -1,0 +1,23 @@
+{
+  "schema": "game-room.opening-schedule.v1",
+  "roomId": "rp-p1-char-studio",
+  "primaryArrival": {
+    "openingId": "arrival-to-home",
+    "exception": "ورودی در شروع با نور خنثی بسته دیده می‌شود و فقط پس از تأیید شخصیت، گذار به خانه را نشان می‌دهد. عرض روشن 2.4 متر حفظ شده است."
+  },
+  "openings": [
+    {
+      "id": "arrival-to-home",
+      "kind": "door",
+      "wall": "right-wall",
+      "widthMeters": 2.4,
+      "heightMeters": 2.45,
+      "thresholdMeters": 0.0,
+      "depthMeters": 0.35,
+      "mask": "masks/arrival-to-home-mask.svg",
+      "cutter": "masks/arrival-to-home-cutter.json",
+      "destination": "خانه ساده آغازین و میز ساخت رزومه",
+      "approved": false
+    }
+  ]
+}

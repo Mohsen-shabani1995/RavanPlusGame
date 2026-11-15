@@ -1,0 +1,13 @@
+# مرحله 8 — بسته محتوایی بزرگسال
+
+## تکمیل125-H — متن قابل‌نمایش، آموزش و سنجش
+
+[6تماس مهسا کاویانی](sessions/MAHSA-CONTACTS-01-06-V1.md) با18گره/54انتخاب، [6درس کامل](learning/FREE-LEARNING-SCRIPTS-V1.md) با18انتخاب و [برنامه سنجش/فرم‌های تألیفی](assessments/ASSESSMENT-AND-TOOL-PLAN-V1.md) نوشته شدند. [رجیستری نگارش جاری](PHASE8-AUTHORING-REGISTRY.json) با نقشه تاریخیGفرق دارد؛ [تحویلH](../../handoff/ROUND-125H-PHASE7-8-DIALOGUES-LEARNING-HANDOFF-QA.md) مرجع ادامه است. تداوم پرونده‌های قدیمی، تقویم/ظرفیت، سوپرویژن/رویدادهای حرفه‌ای، validation و ریتم کامل نیستند. بندGپایین وضعیت پیش ازHاست.
+
+## تکمیل125-G — بنیاد منبع‌محور
+
+[پرونده مهسا کاویانی](cases/P8-NEW-01-MAHSA-CASE-BIBLE-V1.md) و [منابع خوانده‌شده](../roadmap/adult-career/research/SOURCE-AUDIT-ROUND-125G-PHASE7-10.md) افزوده شد. 6تماس درنقشه اولیه تعریف شده‌اند؛ **متن کامل جلسات/گره‌ها هنوز این نوبت نوشته نشده**. [رجیستری تفکیک برنامه/نگارش](../roadmap/adult-career/PHASE7-10-CASE-FOUNDATION-REGISTRY.json) و [تحویلG](../../handoff/ROUND-125G-PHASE7-10-FOUNDATION-HANDOFF-QA.md) مرجع‌اند. بندهای قدیمی پایین تاریخچه وضعیت قبلGهستند.
+
+پیش‌نویس دور125، درحال تکمیل. [ساختار کلان](PHASE8-MACRO-STRUCTURE-V1.md) مسیر ورود است. [برنامه کار زنده](../../00-project/AUTONOMOUS-PHASE5-10-PROGRESS.md) میزان واقعی پوشش و نقطه ادامه را نشان می‌دهد. وجود این پوشه به معنی تکمیل کیس/دیالوگ/اعتبارسنجی یا ساخت بازی نیست.
+
+زیرپوشه‌های research، cases، sessions، learning، assessments، supervision و handoff هنگامی ایجاد می‌شوند که محتوای واقعی همان بخش نوشته شود؛ شمار پوشه معیار تکمیل نیست.

@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "registry_id": "P11-LEGACY-BINDINGS-ROUND148",
+  "status": "authored_case_bindings_runtime_and_independent_review_pending",
+  "source": "PHASE11-LEGACY-CASE-BINDINGS-V1.md",
+  "binding_rule": "R226: case-specific replies only bind matching valid A nodes with actual state and provenance; B/C retain matching template replies; absent clients never speak; preferences and outcomes are not inferred",
+  "contacts_are_planned": false,
+  "bindings": [
+    {
+      "case_id": "P3-NEW-01",
+      "name": "سامان",
+      "templates": [
+        "ACTIVE",
+        "SPACED",
+        "END"
+      ],
+      "fixture": "P11-LGC-SAM-ACTIVE"
+    },
+    {
+      "case_id": "P7-NEW-01",
+      "name": "سروش بهنام",
+      "templates": [
+        "SHARED",
+        "TRANSFER",
+        "SPACED"
+      ],
+      "fixture": "P11-LGC-SOU-PENDING"
+    },
+    {
+      "case_id": "P5-NEW-01",
+      "name": "کیارش",
+      "templates": [
+        "ACTIVE",
+        "SPACED",
+        "SHARED"
+      ],
+      "fixture": "P11-LGC-KIA-BARRIER"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "name": "مهین",
+      "templates": [
+        "ACTIVE",
+        "UNKNOWN",
+        "TRANSFER"
+      ],
+      "fixture": "P11-LGC-MAHIN-RETURN"
+    },
+    {
+      "case_id": "P5-NEW-02",
+      "name": "لاله",
+      "templates": [
+        "ACTIVE",
+        "SHARED",
+        "TRANSFER"
+      ],
+      "fixture": "P11-LGC-LAL-STEPUP"
+    },
+    {
+      "case_id": "P6-NEW-01",
+      "name": "نازنین مرادی",
+      "templates": [
+        "SPACED",
+        "ACTIVE",
+        "END"
+      ],
+      "fixture": "P11-LGC-NAZ-SPACED"
+    },
+    {
+      "case_id": "P3-REF-01",
+      "name": "نیما",
+      "templates": [
+        "ACTIVE",
+        "SPACED",
+        "END"
+      ],
+      "fixture": "P11-LGC-NIM-AUDIT"
+    },
+    {
+      "case_id": "P4-NEW-01",
+      "name": "حمید",
+      "templates": [
+        "ACTIVE",
+        "SPACED",
+        "SHARED"
+      ],
+      "fixture": "P11-LGC-HAM-MED"
+    },
+    {
+      "case_id": "P8-NEW-01",
+      "name": "مهسا کاویانی",
+      "templates": [
+        "ACTIVE",
+        "END",
+        "SPACED"
+      ],
+      "fixture": "P11-LGC-MAHSA-END"
+    },
+    {
+      "case_id": "P4-NEW-02",
+      "name": "مریم",
+      "templates": [
+        "SPACED",
+        "ACTIVE",
+        "END"
+      ],
+      "fixture": "P11-LGC-MAR-MAINTAIN"
+    },
+    {
+      "case_id": "P3-NEW-02",
+      "name": "نگار",
+      "templates": [
+        "ACTIVE",
+        "SHARED",
+        "TRANSFER"
+      ],
+      "fixture": "P11-LGC-NEG-PENDING"
+    },
+    {
+      "case_id": "CASE-P2-01-ROZHAN",
+      "name": "روژان",
+      "templates": [
+        "ACTIVE",
+        "SPACED",
+        "END"
+      ],
+      "fixture": "P11-LGC-ROZ-REVIEW"
+    },
+    {
+      "case_id": "CASE-P2-02-FARHAD",
+      "name": "فرهاد",
+      "templates": [
+        "TRANSFER",
+        "SHARED",
+        "UNKNOWN"
+      ],
+      "fixture": "P11-LGC-FAR-SENT"
+    },
+    {
+      "case_id": "P6-NEW-02",
+      "name": "بهرام نوری",
+      "templates": [
+        "ACTIVE",
+        "SPACED",
+        "END"
+      ],
+      "fixture": "P11-LGC-BAH-SPACED"
+    }
+  ],
+  "counts": {
+    "case_bindings": 14,
+    "documented_acceptance_fixtures": 14,
+    "runtime_executed_fixtures": 0
+  },
+  "ai": {
+    "base": "AUTHORED",
+    "live_inference_required": false,
+    "must_not_generate": [
+      "symptom",
+      "outcome",
+      "receipt",
+      "medical_fact",
+      "diagnosis",
+      "completion",
+      "safety_state"
+    ]
+  },
+  "round226_revision": "natural_speech_and_no_unconditional_outcome"
+}

@@ -1,0 +1,41 @@
+{
+  "date": "2026-11-09",
+  "contentRevision": "p2-r217",
+  "provenance": "Recorded from successful tool executions in this turn; browser outputs are separate artifacts.",
+  "build": {
+    "command": "npm run build",
+    "exitCode": 0,
+    "warning": "Main bundle exceeds 500 kB; no production performance claim."
+  },
+  "dataRegression": {
+    "command": "node scripts/phase-two-regression.cjs",
+    "exitCode": 0,
+    "encounters": 20,
+    "nodes": 260,
+    "choiceReplyNoteBindings": 600,
+    "carePaths": 7,
+    "careSessionLinks": 20
+  },
+  "knownCoherenceRegression": {
+    "command": "node scripts/phase-two-coherence.cjs",
+    "exitCode": 0
+  },
+  "browser": {
+    "playthrough": "playthrough-results.json",
+    "panels": "panels-results.json"
+  },
+  "additionalReadOnlyReview": {
+    "result": "No high-impact contradiction found in selected longitudinal treatment, homework, medical-boundary and disposition checks.",
+    "scope": "Second agent read-only review of R217 authored files; not independent clinical validation."
+  },
+  "visualReview": [
+    "niloufar-opening.png",
+    "niloufar-care-path.png"
+  ],
+  "limits": [
+    "Not all alternative combinations played",
+    "No production deployment",
+    "No independent clinical signoff",
+    "Deferred learning/testing/commerce/capacity features not implemented"
+  ]
+}

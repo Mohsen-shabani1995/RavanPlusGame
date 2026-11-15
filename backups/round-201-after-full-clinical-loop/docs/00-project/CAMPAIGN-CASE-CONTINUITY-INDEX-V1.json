@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "registry_id": "CAMPAIGN-CASE-CONTINUITY-ROUND145",
+  "date": "2026-09-21",
+  "count": 25,
+  "status": "source_index_not_player_save",
+  "rules": [
+    "Resolve by immutable case_id within account_id/campaign_run_id; names are display-only",
+    "This index does not instantiate unseen clients for a player",
+    "Preserve every encountered case including completed, transferred and disengaged; absence from chapter spotlight is not deletion",
+    "Never seed an existing player from case-bible defaults over saved facts",
+    "Clinical outcome and current owner/due are read from that player’s event history, never inferred from this inventory",
+    "No runtime state, attendance, recovery or receipt is fabricated here"
+  ],
+  "aliases": {
+    "ROZHAN": "CASE-P2-01-ROZHAN",
+    "NIMA": "P3-REF-01",
+    "MAHSA": "P8-NEW-01",
+    "SOROUSH": "P7-NEW-01"
+  },
+  "cases": [
+    {
+      "case_id": "CASE-P1-01-NILOUFAR",
+      "display_name": "نیلوفر",
+      "entry_phase": 1,
+      "source": "docs/game-design/cases/CASE-P1-01-NILOUFAR/CASE-BIBLE.md"
+    },
+    {
+      "case_id": "CASE-P1-02-ARASH",
+      "display_name": "آرش",
+      "entry_phase": 1,
+      "source": "docs/game-design/cases/CASE-P1-02-ARASH/CASE-BIBLE.md"
+    },
+    {
+      "case_id": "CASE-P1-03-RAHA",
+      "display_name": "رها",
+      "entry_phase": 1,
+      "source": "docs/game-design/cases/CASE-P1-03-RAHA/CASE-BIBLE.md"
+    },
+    {
+      "case_id": "CASE-P1-04-KIAN",
+      "display_name": "کیان",
+      "entry_phase": 1,
+      "source": "docs/game-design/cases/CASE-P1-04-KIAN/CASE-BIBLE.md"
+    },
+    {
+      "case_id": "CASE-P1-05-MAHTAB",
+      "display_name": "مهتاب",
+      "entry_phase": 1,
+      "source": "docs/game-design/cases/CASE-P1-05-MAHTAB/CASE-BIBLE.md"
+    },
+    {
+      "case_id": "CASE-P2-01-ROZHAN",
+      "display_name": "روژان",
+      "entry_phase": 2,
+      "source": "docs/game-design/cases/phase-2/CASE-P2-01-ROZHAN/CASE-BIBLE.md"
+    },
+    {
+      "case_id": "CASE-P2-02-FARHAD",
+      "display_name": "فرهاد",
+      "entry_phase": 2,
+      "source": "docs/game-design/cases/phase-2/CASE-P2-02-FARHAD/CASE-BIBLE.md"
+    },
+    {
+      "case_id": "CASE-P2-03-SHIVA",
+      "display_name": "شیوا",
+      "entry_phase": 2,
+      "source": "docs/game-design/cases/phase-2/CASE-P2-03-SHIVA/CASE-BIBLE.md"
+    },
+    {
+      "case_id": "CASE-P2-04-KAMRAN",
+      "display_name": "کامران",
+      "entry_phase": 2,
+      "source": "docs/game-design/cases/phase-2/CASE-P2-04-KAMRAN/CASE-BIBLE.md"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "display_name": "ماهین",
+      "entry_phase": 2,
+      "source": "docs/game-design/cases/phase-2/CASE-P2-05-MAHIN/CASE-BIBLE.md"
+    },
+    {
+      "case_id": "P3-REF-01",
+      "display_name": "نیما",
+      "entry_phase": 3,
+      "source": "docs/game-design/phase-3-adult-individual/cases/P3-REF-01-OCD-CASE-BIBLE-V1.md"
+    },
+    {
+      "case_id": "P3-REF-02",
+      "display_name": "پریسا",
+      "entry_phase": 3,
+      "source": "docs/game-design/phase-3-adult-individual/cases/P3-REF-02-PTSD-CASE-BIBLE-V1.md"
+    },
+    {
+      "case_id": "P3-NEW-01",
+      "display_name": "سامان",
+      "entry_phase": 3,
+      "source": "docs/game-design/phase-3-adult-individual/cases/P3-NEW-01-RECURRENT-DEPRESSION-CASE-BIBLE-V1.md"
+    },
+    {
+      "case_id": "P3-NEW-02",
+      "display_name": "نگار",
+      "entry_phase": 3,
+      "source": "docs/game-design/phase-3-adult-individual/cases/P3-NEW-02-HEALTH-ANXIETY-CASE-BIBLE-V1.md"
+    },
+    {
+      "case_id": "P4-NEW-01",
+      "display_name": "حمید",
+      "entry_phase": 4,
+      "source": "docs/game-design/phase-4-adult-individual/cases/P4-NEW-01-CHRONIC-PAIN-CASE-BIBLE-V1.md"
+    },
+    {
+      "case_id": "P4-NEW-02",
+      "display_name": "مریم",
+      "entry_phase": 4,
+      "source": "docs/game-design/phase-4-adult-individual/cases/P4-NEW-02-PERFECTIONISM-CASE-BIBLE-V1.md"
+    },
+    {
+      "case_id": "P5-NEW-01",
+      "display_name": "کیارش",
+      "entry_phase": 5,
+      "source": "docs/game-design/phase-5-adult-individual/cases/P5-NEW-01-KIARASH-BDD-CASE-BIBLE-V1.md"
+    },
+    {
+      "case_id": "P5-NEW-02",
+      "display_name": "لاله",
+      "entry_phase": 5,
+      "source": "docs/game-design/phase-5-adult-individual/cases/P5-NEW-02-LALEH-DEPRESSION-RESPONSE-CASE-BIBLE-V1.md"
+    },
+    {
+      "case_id": "P6-NEW-01",
+      "display_name": "نازنین",
+      "entry_phase": 6,
+      "source": "docs/game-design/phase-6-adult-individual/cases/P6-NEW-01-NAZANIN-CASE-BIBLE-V1.md"
+    },
+    {
+      "case_id": "P6-NEW-02",
+      "display_name": "بهرام",
+      "entry_phase": 6,
+      "source": "docs/game-design/phase-6-adult-individual/cases/P6-NEW-02-BAHRAM-CASE-BIBLE-V1.md"
+    },
+    {
+      "case_id": "P7-NEW-01",
+      "display_name": "سروش",
+      "entry_phase": 7,
+      "source": "docs/game-design/phase-7-adult-individual/cases/P7-NEW-01-SOROUSH-CASE-BIBLE-V1.md"
+    },
+    {
+      "case_id": "P8-NEW-01",
+      "display_name": "مهسا",
+      "entry_phase": 8,
+      "source": "docs/game-design/phase-8-adult-individual/cases/P8-NEW-01-MAHSA-CASE-BIBLE-V1.md"
+    },
+    {
+      "case_id": "P9-NEW-01",
+      "display_name": "امیررضا",
+      "entry_phase": 9,
+      "source": "docs/game-design/phase-9-adult-individual/cases/P9-NEW-01-AMIRREZA-CASE-BIBLE-V1.md"
+    },
+    {
+      "case_id": "P10-NEW-01",
+      "display_name": "پویان",
+      "entry_phase": 10,
+      "source": "docs/game-design/phase-10-adult-individual/cases/P10-NEW-01-POUYAN-CASE-BIBLE-V1.md"
+    },
+    {
+      "case_id": "P11-NEW-01",
+      "display_name": "الهام",
+      "entry_phase": 11,
+      "source": "docs/game-design/phase-11-adult-individual/cases/P11-NEW-01-ELHAM-CASE-BIBLE-V1.md"
+    }
+  ]
+}

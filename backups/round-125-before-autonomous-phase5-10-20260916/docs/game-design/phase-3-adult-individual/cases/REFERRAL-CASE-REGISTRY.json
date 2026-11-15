@@ -1,0 +1,69 @@
+{
+  "schema_version": "0.1",
+  "content_version": "round105_draft",
+  "approval": {
+    "phase3_structure": "approved_round102",
+    "case_content": "approved_mohsen_round106",
+    "independent_clinical_validation": "pending",
+    "runtime_validation": "not_run"
+  },
+  "cases": [
+    {
+      "case_id": "P3-REF-01",
+      "display_name": "نیما بهرامی",
+      "age": 31,
+      "entry_type": "warm_referral_with_record",
+      "working_presentation": "obsessive_compulsive_checking",
+      "source_origin": "author_fixture",
+      "prior_contacts": 3,
+      "prior_erp_sessions": 0,
+      "phase3_encounters": [
+        "P3-W2-REF01-01",
+        "P3-W3-REF01-02",
+        "P3-W4-REF01-03"
+      ],
+      "treatment": {
+        "working_approach": "individual_cbt_including_erp",
+        "planned_therapist_hours": ">10",
+        "authoring_budget": "12_weekly_60_min_erp_sessions_after_preparation",
+        "review_points": [3, 6, 10, 12],
+        "not_completed_in_phase3": true
+      },
+      "assessment": {
+        "authored_tool": "RP-OCD-MONITOR-01",
+        "standardized_candidates": ["OCI-R_FA", "Y-BOCS_FA"],
+        "standardized_release_status": "locked_pending_exact_version_review"
+      },
+      "handoff_out_state": "active_with_player_supported_erp"
+    },
+    {
+      "case_id": "P3-REF-02",
+      "display_name": "پریسا کاویانی",
+      "age": 35,
+      "entry_type": "warm_referral_with_record",
+      "working_presentation": "probable_ptsd_after_road_collision",
+      "source_origin": "author_fixture",
+      "prior_contacts": 2,
+      "prior_memory_processing_sessions": 0,
+      "phase3_encounters": [
+        "P3-W2-REF02-01",
+        "P3-W3-REF02-02",
+        "P3-W4-REF02-03"
+      ],
+      "treatment": {
+        "working_approach": "manual_based_individual_trauma_focused_cbt",
+        "typical_session_range": "8_to_12_more_if_clinically_indicated",
+        "authoring_budget": "10_to_12_weekly_sessions",
+        "review_points": [3, 4, 8, 12],
+        "memory_processing_sessions_in_phase3": 0,
+        "not_completed_in_phase3": true
+      },
+      "assessment": {
+        "authored_tool": "RP-TRAUMA-MONITOR-01",
+        "standardized_candidates": ["PCL-5_FA", "CAPS-5_FA"],
+        "standardized_release_status": "locked_pending_exact_persian_version_and_training"
+      },
+      "handoff_out_state": "active_with_player_trauma_focused_plan"
+    }
+  ]
+}

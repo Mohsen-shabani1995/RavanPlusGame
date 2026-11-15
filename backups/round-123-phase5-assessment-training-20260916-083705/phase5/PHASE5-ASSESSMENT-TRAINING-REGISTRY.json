@@ -1,0 +1,41 @@
+{
+  "registry_id": "P5-ASSESSMENT-TRAINING-V1",
+  "content_round": 123,
+  "approval": {
+    "owner": "Mohsen",
+    "scope_status": "approved_round123",
+    "clinical_validation": "pending_independent_review",
+    "instrument_release": "per_version_manifest_required"
+  },
+  "rules": {
+    "required_training_is_free": true,
+    "paid_course_can_unlock_clinical_gate": false,
+    "no_new_test_can_receive_full_credit": true,
+    "standardized_instrument_requires_release_enabled": true,
+    "score_alone_can_diagnose_or_close_safety": false
+  },
+  "learning_units": [
+    {"id":"P5-LAB-01","week":1,"title":"از شکایت تا سؤال بالینی","access":"free_required","target_minutes":[4,7]},
+    {"id":"P5-LAB-02","week":1,"title":"انتخاب ابزار یا عدم آزمون","access":"free_required","target_minutes":[4,7]},
+    {"id":"P5-LAB-03","week":2,"title":"تفسیر تغییر در طول زمان","access":"free_required","target_minutes":[4,7]},
+    {"id":"P5-LAB-04","week":2,"title":"ارزیابی محترمانه نگرانی ظاهر","access":"free_required","target_minutes":[4,7]},
+    {"id":"P5-LAB-05","week":3,"title":"پاسخ ناکافی و ممیزی دوز درمان","access":"free_required","target_minutes":[4,7]},
+    {"id":"P5-LAB-06","week":3,"title":"ارائه کیس با fact و unknown","access":"free_required","target_minutes":[4,7]}
+  ],
+  "authored_tools": [
+    {"id":"P5-APPEARANCE-CYCLE-01","type":"non_diagnostic_monitor","release_state":"authoring_allowed"},
+    {"id":"P5-TREATMENT-HISTORY-DOSE-AUDIT-01","type":"structured_clinical_record","release_state":"authoring_allowed"},
+    {"id":"P5-LONGITUDINAL-INTERPRETATION-01","type":"comparison_view","release_state":"authoring_allowed"}
+  ],
+  "standardized_candidates": [
+    {"id":"P5-CAND-MOOD","examples":["PHQ-9","BDI-II"],"release_state":"locked_pending_exact_version_review"},
+    {"id":"P5-CAND-OCD","examples":["Y-BOCS"],"release_state":"locked_pending_exact_version_review"},
+    {"id":"P5-CAND-TRAUMA","examples":["PCL-5"],"release_state":"locked_pending_exact_version_review"},
+    {"id":"P5-CAND-BDD","examples":["Persian metacognitive body dysmorphia assessment file"],"release_state":"locked_pending_purpose_version_scoring_population_review"}
+  ],
+  "runtime_tier": {
+    "truth_scoring_gates_safety_rewards":"AUTHORED_RULE_BASED",
+    "local_candidate":["non_safety_intent_mapping","draft_interpretation_from_selected_facts"],
+    "cloud_required":false
+  }
+}

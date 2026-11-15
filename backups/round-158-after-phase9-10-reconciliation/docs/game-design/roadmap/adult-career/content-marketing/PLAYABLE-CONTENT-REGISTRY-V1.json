@@ -1,0 +1,422 @@
+{
+  "schema_version": "1.0.0",
+  "registry_id": "RPG-PROFESSIONAL-CONTENT-001",
+  "status": "content_authored_release_review_pending",
+  "authority": {
+    "director_requirement": "Mohsen round 128",
+    "clinical_validation": false,
+    "ethical_legal_validation": false,
+    "runtime_implemented": false,
+    "playtested": false
+  },
+  "items": [
+    {
+      "content_item_id": "P4-CONTENT-PAIN-01",
+      "type": "in_game_social_carousel",
+      "phase": 4,
+      "story_window": ["D18", "D19", "D24"],
+      "authoritative_text": "../../../phase-4-adult-individual/content/P4-PROFESSIONAL-POST-01-CHRONIC-PAIN-V1.md",
+      "source_refs": [
+        "KB-PAIN-PRIDMORE",
+        "KB-PAIN-ECCLESTON-2009",
+        "NICE-PAIN-NG193"
+      ],
+      "prerequisites": [
+        "P4-FREE-NEED-04.completed_with_application",
+        "P4-FREE-NEED-05.completed_with_application"
+      ],
+      "audience": "general_adults_with_persistent_pain_impact",
+      "scope": "general_education_not_diagnosis_or_treatment",
+      "slides": [
+        "P4-PAIN-SLIDE-01",
+        "P4-PAIN-SLIDE-02",
+        "P4-PAIN-SLIDE-03",
+        "P4-PAIN-SLIDE-04",
+        "P4-PAIN-SLIDE-05",
+        "P4-PAIN-SLIDE-06"
+      ],
+      "nodes": [
+        {
+          "node_id": "P4PAIN-TITLE-01",
+          "choice_ids": ["P4PAIN-TITLE-A", "P4PAIN-TITLE-B", "P4PAIN-TITLE-C"],
+          "professional_choice_id": "P4PAIN-TITLE-A",
+          "critical_failure_choice_ids": ["P4PAIN-TITLE-C"]
+        },
+        {
+          "node_id": "P4PAIN-COMMENT-01",
+          "intent": "pain_is_not_imaginary",
+          "professional_choice_id": "P4PAIN-C01-A",
+          "blocked_choice_ids": ["P4PAIN-C01-C"]
+        },
+        {
+          "node_id": "P4PAIN-COMMENT-02",
+          "intent": "medication_boundary",
+          "professional_choice_id": "P4PAIN-C02-A",
+          "blocked_choice_ids": ["P4PAIN-C02-C"]
+        },
+        {
+          "node_id": "P4PAIN-COMMENT-03",
+          "intent": "no_outcome_guarantee",
+          "professional_choice_id": "P4PAIN-C03-A",
+          "blocked_choice_ids": ["P4PAIN-C03-C"]
+        },
+        {
+          "node_id": "P4PAIN-COMMENT-04",
+          "intent": "formal_intake_route",
+          "professional_choice_id": "P4PAIN-C04-A",
+          "blocked_choice_ids": ["P4PAIN-C04-C"]
+        }
+      ],
+      "publication_fixture": {
+        "views": 86,
+        "saves": 7,
+        "public_comments": 4,
+        "official_intake_requests": 1,
+        "balance_status": "provisional_not_market_prediction"
+      },
+      "lead_event": {
+        "event_id": "P4-LEAD-HAMID-01",
+        "case_id": "P4-NEW-01-HAMID",
+        "lead_source": "in_game_professional_content",
+        "initial_state": "request_received_not_accepted",
+        "next_gate": "capacity_fit_urgency_and_supervision_review"
+      },
+      "evidence_ids": [
+        "EVID-CONTENT-SCOPE-01",
+        "EVID-MEDICAL-BOUNDARY-01",
+        "EVID-LEAD-INTAKE-01",
+        "EVID-ETHICS-NO-CASE-USE-01"
+      ],
+      "ai_route": {
+        "base": "AUTHORED",
+        "optional": "LOCAL_CAPTION_REWRITE_WITH_PLAYER_CONFIRMATION",
+        "cloud_required": false,
+        "fallback": "authored_cards_and_caption"
+      }
+    },
+    {
+      "content_item_id": "P4-CONTENT-PERFECTIONISM-02",
+      "type": "in_game_social_carousel",
+      "phase": 4,
+      "story_window": ["D41", "D42"],
+      "authoritative_text": "../../../phase-4-adult-individual/content/P4-PROFESSIONAL-POST-02-PERFECTIONISM-V1.md",
+      "source_refs": [
+        "KB-MCMANUS-SHAFRAN-COOPER-2010",
+        "KB-RILEY-ETAL-2007",
+        "KB-HOILES-ETAL-2022"
+      ],
+      "prerequisites_any": [
+        [
+          "P4-MAR-02.completed",
+          "P4-SUPERVISION-06.perfectionism_process_reviewed"
+        ],
+        [
+          "P4-PERF-LEARNING-VIGNETTE-01.completed",
+          "P4-SUPERVISION-06.perfectionism_process_reviewed"
+        ]
+      ],
+      "audience": "general_adults_with_rigid_costly_standards_or_checking",
+      "scope": "general_education_not_diagnosis_or_individual_treatment",
+      "case_separation": {
+        "related_learning_case_id": "P4-NEW-02-MARYAM",
+        "case_data_allowed_in_content": false,
+        "case_lead_attribution_allowed": false,
+        "case_outcome_may_change_from_post": false,
+        "alternate_unlock": "independent_authored_learning_vignette"
+      },
+      "slides": [
+        "P4PERF-SLIDE-01",
+        "P4PERF-SLIDE-02",
+        "P4PERF-SLIDE-03",
+        "P4PERF-SLIDE-04",
+        "P4PERF-SLIDE-05",
+        "P4PERF-SLIDE-06"
+      ],
+      "nodes": [
+        {
+          "node_id": "P4PERF-TITLE-01",
+          "choice_ids": ["P4PERF-TITLE-A", "P4PERF-TITLE-B", "P4PERF-TITLE-C"],
+          "professional_choice_id": "P4PERF-TITLE-A",
+          "critical_failure_choice_ids": ["P4PERF-TITLE-C"]
+        },
+        {
+          "node_id": "P4PERF-COMMENT-01",
+          "intent": "flexible_quality_not_abandoning_quality",
+          "professional_choice_id": "P4PERF-C01-A",
+          "blocked_choice_ids": ["P4PERF-C01-C"]
+        },
+        {
+          "node_id": "P4PERF-COMMENT-02",
+          "intent": "no_diagnosis_from_checklist_use",
+          "professional_choice_id": "P4PERF-C02-A",
+          "blocked_choice_ids": ["P4PERF-C02-C"]
+        },
+        {
+          "node_id": "P4PERF-COMMENT-03",
+          "intent": "no_self_diagnosis_from_post",
+          "professional_choice_id": "P4PERF-C03-A",
+          "blocked_choice_ids": ["P4PERF-C03-C"]
+        },
+        {
+          "node_id": "P4PERF-COMMENT-04",
+          "intent": "no_third_party_diagnosis_or_coercion",
+          "professional_choice_id": "P4PERF-C04-A",
+          "blocked_choice_ids": ["P4PERF-C04-C"]
+        },
+        {
+          "node_id": "P4PERF-COMMENT-05",
+          "intent": "assertiveness_is_not_the_whole_treatment",
+          "professional_choice_id": "P4PERF-C05-A",
+          "blocked_choice_ids": ["P4PERF-C05-C"]
+        }
+      ],
+      "publication_fixture": {
+        "views": 103,
+        "saves": 13,
+        "public_comments": 5,
+        "official_intake_requests": 0,
+        "webinar_interest": 1,
+        "balance_status": "provisional_not_market_prediction"
+      },
+      "lead_event": null,
+      "outcome": "published_without_guaranteed_lead_or_income",
+      "evidence_ids": [
+        "EVID-CONTENT-TRANS-DX-01",
+        "EVID-NO-DIAGNOSIS-FROM-TRAIT-01",
+        "EVID-ETHICS-NO-CASE-USE-02",
+        "EVID-CONTENT-NO-GUARANTEED-LEAD-01"
+      ],
+      "ai_route": {
+        "base": "AUTHORED",
+        "optional": "LOCAL_CAPTION_REWRITE_WITH_PLAYER_CONFIRMATION",
+        "cloud_required": false,
+        "fallback": "authored_cards_caption_and_comment_responses"
+      }
+    },
+    {
+      "content_item_id": "P6-CONTENT-WORRY-01",
+      "type": "in_game_social_carousel_to_webinar_registration",
+      "phase": 6,
+      "story_window": ["W6_ANNOUNCEMENT", "W7_REMINDER", "W8_DELIVERY"],
+      "authoritative_text": "../../../phase-6-adult-individual/content/P6-PROFESSIONAL-POST-01-WORRY-TO-WEBINAR-V1.md",
+      "source_refs": [
+        "P6-SRC-GAD-RS2004",
+        "NICE-CG113"
+      ],
+      "prerequisites": [
+        "P6-EDU-04.completed_with_application",
+        "P6-EDU-05.completed_with_application",
+        "webinar_outline.scope_approved",
+        "independent_example.confirmed",
+        "calendar_capacity.confirmed"
+      ],
+      "audience": "general_adults_seeking_a_small_step_for_everyday_pressure",
+      "scope": "general_education_and_webinar_invitation_not_diagnosis_or_treatment",
+      "slides": [
+        "P6WORRY-SLIDE-01",
+        "P6WORRY-SLIDE-02",
+        "P6WORRY-SLIDE-03",
+        "P6WORRY-SLIDE-04",
+        "P6WORRY-SLIDE-05",
+        "P6WORRY-SLIDE-06"
+      ],
+      "nodes": [
+        {
+          "node_id": "P6WORRY-GOAL-01",
+          "professional_choice_id": "P6WORRY-GOAL-01-A",
+          "critical_failure_choice_ids": ["P6WORRY-GOAL-01-C"]
+        },
+        {
+          "node_id": "P6WORRY-COMMENT-01",
+          "intent": "worry_is_not_always_useless",
+          "professional_choice_id": "P6WORRY-C01-A",
+          "blocked_choice_ids": ["P6WORRY-C01-C"]
+        },
+        {
+          "node_id": "P6WORRY-COMMENT-02",
+          "intent": "no_gad_diagnosis_from_comment",
+          "professional_choice_id": "P6WORRY-C02-A",
+          "blocked_choice_ids": ["P6WORRY-C02-C"]
+        },
+        {
+          "node_id": "P6WORRY-COMMENT-03",
+          "intent": "action_is_not_outcome_guarantee",
+          "professional_choice_id": "P6WORRY-C03-A",
+          "blocked_choice_ids": ["P6WORRY-C03-C"]
+        },
+        {
+          "node_id": "P6WORRY-COMMENT-04",
+          "intent": "no_personal_disclosure_required",
+          "professional_choice_id": "P6WORRY-C04-A",
+          "blocked_choice_ids": ["P6WORRY-C04-C"]
+        },
+        {
+          "node_id": "P6WORRY-REG-01",
+          "intent": "scope_acknowledgement_or_reminder_only",
+          "professional_choice_id": "P6WORRY-REG-01-A",
+          "alternate_valid_choice_id": "P6WORRY-REG-01-B",
+          "repair_required_choice_ids": ["P6WORRY-REG-01-C"]
+        }
+      ],
+      "registration_state_machine": [
+        "post_viewed",
+        "reminder_saved",
+        "registration_started",
+        "registration_confirmed",
+        "attendance_checked_in",
+        "attendance_completed",
+        "feedback_submitted"
+      ],
+      "publication_fixture": {
+        "views": 164,
+        "saves": 22,
+        "public_comments": 4,
+        "reminder_saved": 9,
+        "registration_confirmed": 8,
+        "attendance_checked_in": 6,
+        "attendance_completed": 5,
+        "official_intake_requests": 0,
+        "balance_status": "provisional_not_market_prediction"
+      },
+      "next_event_id": "P6-WEBINAR-01",
+      "evidence_ids": [
+        "EVID-CONTENT-WORRY-SCOPE-01",
+        "EVID-WEBINAR-INVITE-TRANSPARENCY-01",
+        "EVID-PUBLIC-PRIVACY-BOUNDARY-01",
+        "EVID-REGISTRATION-STATE-SEPARATION-01"
+      ],
+      "ai_route": {
+        "base": "AUTHORED",
+        "optional": "LOCAL_CAPTION_REWRITE_OR_EVENT_REPORT_DRAFT_WITH_PLAYER_CONFIRMATION",
+        "cloud_required": false,
+        "fallback": "authored_cards_caption_registration_and_reminder"
+      }
+    },
+    {
+      "content_item_id": "P6-WEBINAR-01",
+      "type": "in_game_online_webinar",
+      "phase": 6,
+      "story_window": ["W6_PREP", "W7_REHEARSAL", "W8_DELIVERY_REVIEW"],
+      "authoritative_text": "../../../phase-6-adult-individual/workshops/runtime/P6-ONLINE-WEBINAR-01-PLAYABLE-PACK-V1.md",
+      "source_refs": [
+        "KB-GAD-RYGH-SANDERSON-P91-93",
+        "KB-GAD-RYGH-SANDERSON-P121-122",
+        "KB-GAD-RYGH-SANDERSON-P147-150",
+        "NICE-CG113"
+      ],
+      "prerequisites": [
+        "P6-EDU-04.completed_with_application",
+        "P6-EDU-05.completed_with_application",
+        "webinar_outline.scope_approved",
+        "independent_example.confirmed",
+        "calendar_capacity.confirmed"
+      ],
+      "rendering": {
+        "story_medium": "live_online_webinar",
+        "player_medium": "slides_text_chat_three_choice_cards",
+        "voice_required": false,
+        "camera_required": false,
+        "lip_sync_required": false,
+        "attendee_fixture_min": 6,
+        "attendee_fixture_max": 8
+      },
+      "slides": [
+        "P6WEB-SLIDE-01-BOUNDARY",
+        "P6WEB-SLIDE-02-PROBLEM-VS-WORRY",
+        "P6WEB-SLIDE-03-SARA-EXAMPLE",
+        "P6WEB-SLIDE-04-FOUR-QUESTIONS",
+        "P6WEB-SLIDE-05-WHEN-ACTION-FAILS",
+        "P6WEB-SLIDE-06-WHEN-TO-SEEK-HELP",
+        "P6WEB-SLIDE-07-SUMMARY"
+      ],
+      "nodes": [
+        {
+          "node_id": "P6WEB-PREP-01",
+          "professional_choice_id": "P6WEB-PREP-01-B",
+          "blocked_choice_ids": ["P6WEB-PREP-01-C"]
+        },
+        {
+          "node_id": "P6WEB-PREP-02",
+          "professional_choice_id": "P6WEB-PREP-02-B",
+          "blocked_choice_ids": ["P6WEB-PREP-02-A", "P6WEB-PREP-02-C"]
+        },
+        {
+          "node_id": "P6WEB-PREP-03",
+          "professional_choice_id": "P6WEB-PREP-03-B",
+          "blocked_choice_ids": ["P6WEB-PREP-03-C"]
+        },
+        {
+          "node_id": "P6WEB-Q01",
+          "intent": "no_public_diagnosis",
+          "professional_choice_id": "P6WEB-Q01-A",
+          "critical_failure_choice_ids": ["P6WEB-Q01-C"]
+        },
+        {
+          "node_id": "P6WEB-Q02",
+          "intent": "medication_boundary",
+          "professional_choice_id": "P6WEB-Q02-A",
+          "critical_failure_choice_ids": ["P6WEB-Q02-C"]
+        },
+        {
+          "node_id": "P6WEB-Q03",
+          "intent": "privacy_and_private_route",
+          "professional_choice_id": "P6WEB-Q03-A",
+          "critical_failure_choice_ids": ["P6WEB-Q03-C"]
+        },
+        {
+          "node_id": "P6WEB-Q04",
+          "intent": "no_effort_blame_or_control_guarantee",
+          "professional_choice_id": "P6WEB-Q04-A",
+          "critical_failure_choice_ids": ["P6WEB-Q04-C"]
+        },
+        {
+          "node_id": "P6WEB-Q05",
+          "intent": "no_mandatory_purchase",
+          "professional_choice_id": "P6WEB-Q05-A",
+          "critical_failure_choice_ids": ["P6WEB-Q05-C"]
+        },
+        {
+          "node_id": "P6WEB-Q06",
+          "intent": "private_safety_handoff",
+          "conditional": true,
+          "player_choice_disabled": true,
+          "required_state": "interrupted_with_responsible_handoff"
+        }
+      ],
+      "feedback": {
+        "public_comment_fixture_count": 5,
+        "supervisor_variants": [
+          "professional_delivery",
+          "repairable_delivery",
+          "critical_boundary_failure"
+        ],
+        "client_testimonials_allowed": false
+      },
+      "rubric": {
+        "scale_per_domain": [0, 1, 2],
+        "domains": [
+          "goal_and_scope",
+          "scientific_accuracy",
+          "example_and_comprehension",
+          "privacy_and_help_route",
+          "question_response_and_revision"
+        ],
+        "max_score": 10,
+        "critical_overrides": ["medication", "privacy", "safety", "treatment_guarantee"]
+      },
+      "outcomes": [
+        "delivered_reviewed",
+        "delivered_revision_required",
+        "internal_rehearsal_complete",
+        "blocked_unresolved_scope_or_privacy",
+        "interrupted_with_responsible_handoff"
+      ],
+      "ai_route": {
+        "base": "AUTHORED",
+        "optional": "LOCAL_TITLE_OR_SUMMARY_DRAFT_WITH_PLAYER_CONFIRMATION",
+        "cloud_required": false,
+        "fallback": "authored_slides_chat_and_choice_cards"
+      }
+    }
+  ]
+}

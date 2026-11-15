@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.1.0",
+  "contract_id": "P12-END-SNAPSHOT-V1",
+  "status": "logical_contract_implementation_deferred_to_mahdiar",
+  "required": {
+    "identity": ["snapshot_id", "player_account_id", "campaign_run_id", "campaign_version", "content_version", "schema_version", "created_at", "last_confirmed_event_id"],
+    "player": ["character_profile", "display_name", "resume_versions", "selected_ending_route"],
+    "learning": ["skill_evidence", "repair_history", "training_state", "supervision_evidence"],
+    "clinical": ["case_states", "all_encountered_case_ids", "case_episode_links", "notes_and_revision_history", "pre_session_plans", "last_actual_contacts", "planned_components", "received_components", "instrument_exact_versions", "assessment_receipts", "safe_med", "consent_receipts", "owner_due", "effective_transfer_receipts"],
+    "career": ["workspace_state", "contract_state", "in_game_finance", "entitlements"],
+    "social": ["drafts", "published_post_versions", "daily_routine_state", "simulated_lead_receipts", "webinar_history"],
+    "continuity": ["story_clock", "content_frontier", "calendar_and_due_events", "sync_state", "pending_event_ids", "reward_and_purchase_receipts", "legacy_fields_preserved"],
+    "governance": ["privacy_events", "content_provenance", "migration_history", "integrity_state", "last_good_snapshot_ref"]
+  },
+  "case_state_enum": [
+    "TREATMENT_COMPLETED_WITH_EVIDENCE",
+    "PLANNED_END_GOAL_FOCUSED",
+    "ACTIVE_CONTINUATION",
+    "RESPONSIBLE_TRANSFER",
+    "DISENGAGED_OUTCOME_UNKNOWN",
+    "SAFETY_OR_MEDICAL_PATH_ACTIVE"
+  ],
+  "ending_route_enum": ["ENDING-FOUNDER", "ENDING-SENIOR-CLINICIAN", "ENDING-PREPARED-NEXT-STEP"],
+  "invariants": [
+    "unknown_is_never_inferred",
+    "planned_is_not_received",
+    "sent_is_not_accepted_or_started",
+    "chapter_end_is_not_treatment_completion",
+    "purchase_is_not_competence",
+    "repair_history_is_preserved",
+    "migration_never_silently_rewrites_clinical_outcome",
+    "preserve_all_encountered_cases_not_only_phase12_spotlight",
+    "missing_data_requires_repair_not_case_reactivation",
+    "story_clock_stops_at_unpublished_content_frontier",
+    "update_failure_preserves_last_good_snapshot",
+    "replay_and_retry_never_duplicate_dose_money_post_or_entitlement",
+    "unknown_legacy_fields_preserved_until_explicit_reviewed_mapping",
+    "schema_additions_do_not_fabricate_missing_legacy_values"
+  ],
+  "migration_result_enum": ["NOT_REQUIRED", "SUCCEEDED", "FAILED_ROLLED_BACK", "INCOMPATIBLE_PACK_BLOCKED"],
+  "integrity_state_enum": ["VALID", "DATA_REPAIR_REQUIRED", "INCOMPATIBLE"],
+  "canonical_case_index": "docs/00-project/CAMPAIGN-CASE-CONTINUITY-INDEX-V1.json",
+  "product_contract": "docs/game-design/systems/PLAYER-PROGRESS-AND-UPDATE-CONTINUITY-V1.md",
+  "technical_owner": "Mahdiar",
+  "notes": "Physical storage, database, cloud sync, signatures, atomicity and rollback implementation are deliberately undecided."
+}

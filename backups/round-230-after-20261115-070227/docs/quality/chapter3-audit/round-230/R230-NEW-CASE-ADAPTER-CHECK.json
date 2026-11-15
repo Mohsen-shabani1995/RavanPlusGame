@@ -1,0 +1,73 @@
+{
+  "status": "passed",
+  "scope": "isolated authored-content adapter; not browser playtest or clinical validation",
+  "assertions": [
+    "baseline unchanged",
+    "same case/session schedule",
+    "unique turn IDs",
+    "one preferred choice and complete response/reason per turn",
+    "18-turn NEG1",
+    "agreement/refusal paths",
+    "NIM/SAM conditional continuity preserved",
+    "legacy SAM2 does not acquire a ten-minute limit",
+    "PAR/SAM in-session refusal preserves not-performed",
+    "SAM3-01 safety trigger preserved"
+  ],
+  "counts": [
+    {
+      "key": "NIM1",
+      "turns": 14,
+      "choices": 29
+    },
+    {
+      "key": "PAR1",
+      "turns": 14,
+      "choices": 29
+    },
+    {
+      "key": "SAM1",
+      "turns": 13,
+      "choices": 27
+    },
+    {
+      "key": "NIM2",
+      "turns": 13,
+      "choices": 27
+    },
+    {
+      "key": "PAR2",
+      "turns": 13,
+      "choices": 27
+    },
+    {
+      "key": "NEG1",
+      "turns": 18,
+      "choices": 36
+    },
+    {
+      "key": "SAM2",
+      "turns": 13,
+      "choices": 27
+    },
+    {
+      "key": "NIM3",
+      "turns": 16,
+      "choices": 33
+    },
+    {
+      "key": "PAR3",
+      "turns": 13,
+      "choices": 26
+    },
+    {
+      "key": "SAM3",
+      "turns": 15,
+      "choices": 30
+    },
+    {
+      "key": "NEG2",
+      "turns": 13,
+      "choices": 27
+    }
+  ]
+}

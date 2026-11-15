@@ -1,0 +1,411 @@
+{
+  "package_id": "P7-AUTHORED-ROUND125H",
+  "document_role": "authoring_index_not_executable_runtime",
+  "status": "draft_for_consolidated_review",
+  "case_bibles": [
+    "cases/P7-NEW-01-SOROUSH-CASE-BIBLE-V1.md"
+  ],
+  "source_audit": "../roadmap/adult-career/research/SOURCE-AUDIT-ROUND-125G-PHASE7-10.md",
+  "encounters": [
+    {
+      "id": "P7-W1-SOU-01",
+      "case_id": "P7-NEW-01",
+      "contact": 1,
+      "week": 1,
+      "predecessor": null,
+      "entry_gate": "actual_prior_state_capacity_current_status_and_consent",
+      "planned_contact_minutes": 60,
+      "planned_method_minutes": 0,
+      "received_minutes": null,
+      "document": "sessions/SOROUSH-CONTACTS-01-08-V1.md",
+      "nodes": [
+        {
+          "id": "SOU01-N1",
+          "choice_ids": [
+            "SOU01-N1-A",
+            "SOU01-N1-B",
+            "SOU01-N1-C"
+          ]
+        },
+        {
+          "id": "SOU01-N2",
+          "choice_ids": [
+            "SOU01-N2-A",
+            "SOU01-N2-B",
+            "SOU01-N2-C"
+          ]
+        },
+        {
+          "id": "SOU01-N3",
+          "choice_ids": [
+            "SOU01-N3-A",
+            "SOU01-N3-B",
+            "SOU01-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P7-W2-SOU-02",
+      "case_id": "P7-NEW-01",
+      "contact": 2,
+      "week": 2,
+      "predecessor": "P7-W1-SOU-01",
+      "entry_gate": "actual_prior_state_capacity_current_status_and_consent",
+      "planned_contact_minutes": 60,
+      "planned_method_minutes": 0,
+      "received_minutes": null,
+      "document": "sessions/SOROUSH-CONTACTS-01-08-V1.md",
+      "nodes": [
+        {
+          "id": "SOU02-N1",
+          "choice_ids": [
+            "SOU02-N1-A",
+            "SOU02-N1-B",
+            "SOU02-N1-C"
+          ]
+        },
+        {
+          "id": "SOU02-N2",
+          "choice_ids": [
+            "SOU02-N2-A",
+            "SOU02-N2-B",
+            "SOU02-N2-C"
+          ]
+        },
+        {
+          "id": "SOU02-N3",
+          "choice_ids": [
+            "SOU02-N3-A",
+            "SOU02-N3-B",
+            "SOU02-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P7-W3-SOU-03",
+      "case_id": "P7-NEW-01",
+      "contact": 3,
+      "week": 3,
+      "predecessor": "P7-W2-SOU-02",
+      "entry_gate": "actual_prior_state_capacity_current_status_and_consent",
+      "planned_contact_minutes": 45,
+      "planned_method_minutes": 0,
+      "received_minutes": null,
+      "document": "sessions/SOROUSH-CONTACTS-01-08-V1.md",
+      "nodes": [
+        {
+          "id": "SOU03-N1",
+          "choice_ids": [
+            "SOU03-N1-A",
+            "SOU03-N1-B",
+            "SOU03-N1-C"
+          ]
+        },
+        {
+          "id": "SOU03-N2",
+          "choice_ids": [
+            "SOU03-N2-A",
+            "SOU03-N2-B",
+            "SOU03-N2-C"
+          ]
+        },
+        {
+          "id": "SOU03-N3",
+          "choice_ids": [
+            "SOU03-N3-A",
+            "SOU03-N3-B",
+            "SOU03-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P7-W4-SOU-04",
+      "case_id": "P7-NEW-01",
+      "contact": 4,
+      "week": 4,
+      "predecessor": "P7-W3-SOU-03",
+      "entry_gate": "actual_prior_state_capacity_current_status_and_consent",
+      "planned_contact_minutes": 45,
+      "planned_method_minutes": 0,
+      "received_minutes": null,
+      "document": "sessions/SOROUSH-CONTACTS-01-08-V1.md",
+      "nodes": [
+        {
+          "id": "SOU04-N1",
+          "choice_ids": [
+            "SOU04-N1-A",
+            "SOU04-N1-B",
+            "SOU04-N1-C"
+          ]
+        },
+        {
+          "id": "SOU04-N2",
+          "choice_ids": [
+            "SOU04-N2-A",
+            "SOU04-N2-B",
+            "SOU04-N2-C"
+          ]
+        },
+        {
+          "id": "SOU04-N3",
+          "choice_ids": [
+            "SOU04-N3-A",
+            "SOU04-N3-B",
+            "SOU04-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P7-W6-SOU-05",
+      "case_id": "P7-NEW-01",
+      "contact": 5,
+      "week": 6,
+      "predecessor": "P7-W4-SOU-04",
+      "entry_gate": "actual_prior_state_capacity_current_status_and_consent",
+      "planned_contact_minutes": 45,
+      "planned_method_minutes": 0,
+      "received_minutes": null,
+      "document": "sessions/SOROUSH-CONTACTS-01-08-V1.md",
+      "nodes": [
+        {
+          "id": "SOU05-N1",
+          "choice_ids": [
+            "SOU05-N1-A",
+            "SOU05-N1-B",
+            "SOU05-N1-C"
+          ]
+        },
+        {
+          "id": "SOU05-N2",
+          "choice_ids": [
+            "SOU05-N2-A",
+            "SOU05-N2-B",
+            "SOU05-N2-C"
+          ]
+        },
+        {
+          "id": "SOU05-N3",
+          "choice_ids": [
+            "SOU05-N3-A",
+            "SOU05-N3-B",
+            "SOU05-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P7-W8-SOU-06",
+      "case_id": "P7-NEW-01",
+      "contact": 6,
+      "week": 8,
+      "predecessor": "P7-W6-SOU-05",
+      "entry_gate": "actual_prior_state_capacity_current_status_and_consent",
+      "planned_contact_minutes": 45,
+      "planned_method_minutes": 0,
+      "received_minutes": null,
+      "document": "sessions/SOROUSH-CONTACTS-01-08-V1.md",
+      "nodes": [
+        {
+          "id": "SOU06-N1",
+          "choice_ids": [
+            "SOU06-N1-A",
+            "SOU06-N1-B",
+            "SOU06-N1-C"
+          ]
+        },
+        {
+          "id": "SOU06-N2",
+          "choice_ids": [
+            "SOU06-N2-A",
+            "SOU06-N2-B",
+            "SOU06-N2-C"
+          ]
+        },
+        {
+          "id": "SOU06-N3",
+          "choice_ids": [
+            "SOU06-N3-A",
+            "SOU06-N3-B",
+            "SOU06-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P7-W10-SOU-07",
+      "case_id": "P7-NEW-01",
+      "contact": 7,
+      "week": 10,
+      "predecessor": "P7-W8-SOU-06",
+      "entry_gate": "actual_prior_state_capacity_current_status_and_consent",
+      "planned_contact_minutes": 45,
+      "planned_method_minutes": 0,
+      "received_minutes": null,
+      "document": "sessions/SOROUSH-CONTACTS-01-08-V1.md",
+      "nodes": [
+        {
+          "id": "SOU07-N1",
+          "choice_ids": [
+            "SOU07-N1-A",
+            "SOU07-N1-B",
+            "SOU07-N1-C"
+          ]
+        },
+        {
+          "id": "SOU07-N2",
+          "choice_ids": [
+            "SOU07-N2-A",
+            "SOU07-N2-B",
+            "SOU07-N2-C"
+          ]
+        },
+        {
+          "id": "SOU07-N3",
+          "choice_ids": [
+            "SOU07-N3-A",
+            "SOU07-N3-B",
+            "SOU07-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "P7-W12-SOU-08",
+      "case_id": "P7-NEW-01",
+      "contact": 8,
+      "week": 12,
+      "predecessor": "P7-W10-SOU-07",
+      "entry_gate": "actual_prior_state_capacity_current_status_and_consent",
+      "planned_contact_minutes": 45,
+      "planned_method_minutes": 0,
+      "received_minutes": null,
+      "document": "sessions/SOROUSH-CONTACTS-01-08-V1.md",
+      "nodes": [
+        {
+          "id": "SOU08-N1",
+          "choice_ids": [
+            "SOU08-N1-A",
+            "SOU08-N1-B",
+            "SOU08-N1-C"
+          ]
+        },
+        {
+          "id": "SOU08-N2",
+          "choice_ids": [
+            "SOU08-N2-A",
+            "SOU08-N2-B",
+            "SOU08-N2-C"
+          ]
+        },
+        {
+          "id": "SOU08-N3",
+          "choice_ids": [
+            "SOU08-N3-A",
+            "SOU08-N3-B",
+            "SOU08-N3-C"
+          ]
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "P7-EDU-01",
+      "node_id": "P7E01-N1",
+      "choice_ids": [
+        "P7E01-N1-A",
+        "P7E01-N1-B",
+        "P7E01-N1-C"
+      ],
+      "document": "learning/FREE-LEARNING-SCRIPTS-V1.md",
+      "mandatory_price": 0,
+      "clinical_competence_from_completion_alone": false
+    },
+    {
+      "id": "P7-EDU-02",
+      "node_id": "P7E02-N1",
+      "choice_ids": [
+        "P7E02-N1-A",
+        "P7E02-N1-B",
+        "P7E02-N1-C"
+      ],
+      "document": "learning/FREE-LEARNING-SCRIPTS-V1.md",
+      "mandatory_price": 0,
+      "clinical_competence_from_completion_alone": false
+    },
+    {
+      "id": "P7-EDU-03",
+      "node_id": "P7E03-N1",
+      "choice_ids": [
+        "P7E03-N1-A",
+        "P7E03-N1-B",
+        "P7E03-N1-C"
+      ],
+      "document": "learning/FREE-LEARNING-SCRIPTS-V1.md",
+      "mandatory_price": 0,
+      "clinical_competence_from_completion_alone": false
+    },
+    {
+      "id": "P7-EDU-04",
+      "node_id": "P7E04-N1",
+      "choice_ids": [
+        "P7E04-N1-A",
+        "P7E04-N1-B",
+        "P7E04-N1-C"
+      ],
+      "document": "learning/FREE-LEARNING-SCRIPTS-V1.md",
+      "mandatory_price": 0,
+      "clinical_competence_from_completion_alone": false
+    },
+    {
+      "id": "P7-EDU-05",
+      "node_id": "P7E05-N1",
+      "choice_ids": [
+        "P7E05-N1-A",
+        "P7E05-N1-B",
+        "P7E05-N1-C"
+      ],
+      "document": "learning/FREE-LEARNING-SCRIPTS-V1.md",
+      "mandatory_price": 0,
+      "clinical_competence_from_completion_alone": false
+    },
+    {
+      "id": "P7-EDU-06",
+      "node_id": "P7E06-N1",
+      "choice_ids": [
+        "P7E06-N1-A",
+        "P7E06-N1-B",
+        "P7E06-N1-C"
+      ],
+      "document": "learning/FREE-LEARNING-SCRIPTS-V1.md",
+      "mandatory_price": 0,
+      "clinical_competence_from_completion_alone": false
+    }
+  ],
+  "counts": {
+    "authored_encounters": 8,
+    "clinical_nodes": 24,
+    "clinical_choices": 72,
+    "full_lessons": 6,
+    "learning_nodes": 6,
+    "learning_choices": 18
+  },
+  "remaining": [
+    "continuation_encounters_from_previous_phases",
+    "complete_calendar_capacity_and_dose",
+    "weekly_supervision_and_monthly_review_scenes",
+    "room_or_workshop_business_scenes",
+    "clinical_validation",
+    "exact_version_instrument_release",
+    "pacing_playtest"
+  ],
+  "ai": {
+    "authored": "facts_state_choices_safety_receipts_rubrics_rewards",
+    "local_candidate": "confirmed_intent_or_note_from_disclosed_facts_only",
+    "cloud": "not_required"
+  }
+}

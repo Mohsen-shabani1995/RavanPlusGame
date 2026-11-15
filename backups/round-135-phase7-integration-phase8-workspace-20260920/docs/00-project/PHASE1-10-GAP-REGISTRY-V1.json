@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "registry_id": "RPG-PHASE1-10-GAPS-ROUND135",
+  "generated_on": "2026-09-20",
+  "scope": "adult_individual_path_documentation_not_runtime_or_clinical_validation",
+  "summary": {
+    "phase_1_4": "product_content_locked_validation_and_production_pending",
+    "phase_5_6": "authored_with_scientific_and_release_debt",
+    "phase_7": "authored_with_scientific_release_runtime_and_playtest_debt",
+    "phase_8_10": "partial_chapters_missing_integrated_continuity_and_calendars",
+    "phase_5_10_authored_encounters": 156,
+    "phase_5_10_clinical_nodes": 468,
+    "phase_5_10_clinical_choices": 1404,
+    "phase_5_10_distinct_cases": 19
+  },
+  "gaps": [
+    {
+      "id": "GAP-DIR-001",
+      "priority": "P0",
+      "type": "director_decision",
+      "owner": "Mohsen",
+      "scope": ["phase_6", "phase_7", "phase_8", "phase_9", "phase_10"],
+      "title": "Consolidated identity, arc and phase-8 workspace review",
+      "status": "closed_round135_product_direction_only",
+      "blocks": ["final_content_lock_phase_6_10"],
+      "acceptance": "Explicit one-pass answer for OQ-M-153, OQ-M-154 and OQ-M-155"
+    },
+    {
+      "id": "GAP-CONT-001",
+      "priority": "P0",
+      "type": "content_authoring",
+      "owner": "assistant_content_track",
+      "scope": ["phase_7", "phase_8", "phase_9", "phase_10"],
+      "title": "Integrated continuity ledgers, calendars and capacity fixtures",
+      "status": "partial_phase7_authored_phase8_10_open",
+      "blocks": ["chapter_handoff_ready", "reliable_case_continuity"],
+      "acceptance": "Every carried case has predecessor, actual-state gate, scheduled or deferred action, owner/due and explicit chapter exit without invented care"
+    },
+    {
+      "id": "GAP-SCI-001",
+      "priority": "P0",
+      "type": "scientific_authoring_and_review",
+      "owner": "content_team_then_independent_clinical_reviewer",
+      "scope": ["phase_5", "phase_6", "phase_7", "phase_8", "phase_9", "phase_10"],
+      "title": "Method, component, dose and fidelity matrix",
+      "status": "partial_phase7_matrix_authored_independent_review_and_other_phases_open",
+      "blocks": ["clinical_release_claim", "skill_evidence_claim"],
+      "acceptance": "Planned, offered, performed, received and reviewed components are separate; full-method claims require documented evidence and independent review"
+    },
+    {
+      "id": "GAP-PSY-001",
+      "priority": "P0",
+      "type": "psychometrics_and_rights",
+      "owner": "psychometrics_legal_review",
+      "scope": ["phase_1", "phase_2", "phase_3", "phase_4", "phase_5", "phase_6", "phase_7", "phase_8", "phase_9", "phase_10"],
+      "title": "Exact-version assessment manifests",
+      "status": "open",
+      "blocks": ["standardized_instrument_release"],
+      "acceptance": "Each released instrument has exact version, language, population, scoring, missing-data rules, interpretation limits, rights, reviewer and authored fallback"
+    },
+    {
+      "id": "GAP-VAL-001",
+      "priority": "P0",
+      "type": "independent_validation",
+      "owner": "clinical_safety_medical_privacy_reviewers",
+      "scope": ["phase_1_to_10"],
+      "title": "Independent clinical, safety, medical and privacy review",
+      "status": "open",
+      "blocks": ["release_allowed"],
+      "acceptance": "Named reviewers record findings, corrections, versions and sign-off boundaries; automated checks are not accepted as validation"
+    },
+    {
+      "id": "GAP-EXIT-001",
+      "priority": "P1",
+      "type": "content_authoring",
+      "owner": "assistant_content_track",
+      "scope": ["phase_7", "phase_8", "phase_9", "phase_10"],
+      "title": "Chapter entry, exit, reward and handoff contracts",
+      "status": "partial_phase7_entry_exit_contract_authored_phase8_10_open",
+      "blocks": ["phase_transition_acceptance"],
+      "acceptance": "Each chapter has an atomic entry snapshot, evidence-based rewards, case exits, resume updates and next-phase handoff with failure recovery"
+    },
+    {
+      "id": "GAP-AI-001",
+      "priority": "P1",
+      "type": "ai_workload_inventory",
+      "owner": "assistant_then_Mahdiar",
+      "scope": ["whole_game"],
+      "title": "Consolidated AUTHORED, LOCAL and CLOUD workload inventory",
+      "status": "open_deferred_until_content_stable",
+      "blocks": ["model_selection"],
+      "acceptance": "All candidate tasks list inputs, outputs, examples, errors, frequency, context, human confirmation and authored fallback before model selection"
+    },
+    {
+      "id": "GAP-PLAY-001",
+      "priority": "P1",
+      "type": "playtest_and_accessibility",
+      "owner": "future_production_team",
+      "scope": ["phase_1_to_10"],
+      "title": "Pacing, reading load, RTL and accessibility playtest",
+      "status": "not_started",
+      "blocks": ["pacing_claim", "ux_acceptance"],
+      "acceptance": "Representative players complete critical flows; measured time, comprehension, repair paths and accessibility findings are recorded"
+    },
+    {
+      "id": "GAP-ASSET-001",
+      "priority": "P2",
+      "type": "production_handoff",
+      "owner": "content_art_handoff",
+      "scope": ["phase_1_to_10"],
+      "title": "Scene and asset manifests",
+      "status": "partial",
+      "blocks": ["art_estimation", "scene_production"],
+      "acceptance": "Every scene lists environment, cast, wardrobe, pose, UI, text, logo, camera and reusable/new asset requirements without requiring voice or facial animation"
+    },
+    {
+      "id": "GAP-TECH-001",
+      "priority": "DEFERRED",
+      "type": "technical_architecture",
+      "owner": "Mahdiar",
+      "scope": ["windows_game", "website", "online_services", "3d_pipeline"],
+      "title": "Final architecture, stack, database, hosting and 3D production pipeline",
+      "status": "deferred_by_technical_lead_until_content_stable",
+      "blocks": ["production_implementation"],
+      "acceptance": "Mahdiar reviews a stable content and workload package and records explicit decisions; no earlier proposal is treated as final approval"
+    }
+  ]
+}

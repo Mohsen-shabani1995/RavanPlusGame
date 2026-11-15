@@ -1,0 +1,1160 @@
+{
+  "revision": "p10-carryover-r226",
+  "status": "authored_for_independent_clinical_review",
+  "routing": "AUTHORED",
+  "scope": "Fourteen conditional carryover contacts; three key player decisions per contact with actual client responses, opening, transition and closure. Condensed educational scenes, not full transcripts of the scheduled clinical duration.",
+  "facts_policy": "New current-session examples below are authored fictional disclosures, not outcomes inferred from prior chapters. Prior receipt, intervention delivery, improvement, consent and safety remain source-bound. Conditional clauses must be resolved before rendering; writer labels must never be spoken.",
+  "entry_rule": "Execute only an actually due, consented, in-scope contact. Missing predecessor does not instantiate it. An unresolved current medical/safety need suspends ordinary closure; selecting an option labelled SAFE alone does not establish a crisis.",
+  "opening_rule": "Before the listed client opening, therapist greets the client by first name, asks about changes since the actual last contact and permission to review its recorded plan. The client may correct that record. Do not introduce a performed task when only a plan exists.",
+  "closure_rules": {
+    "agreed": "درمانگر: اجازه بدهید چیزی را که امروز شنیدیم و قدمی را که انتخاب کردید کوتاه مرور کنم. مسئول پیگیری من هستم تا مسئول دیگری واقعاً پذیرش را تأیید کند. موعد مشخص‌شده را با پذیرش هماهنگ می‌کنیم؛ پیش از پایان می‌خواهید چیزی را عوض کنید یا نکته‌ای اضافه کنید؟",
+    "not_agreed": "درمانگر: امروز بر سر قدم بعد به توافق نرسیدیم و آن را به‌عنوان تکلیف شما ثبت نمی‌کنم. مانع و ترجیحتان را نگه می‌دارم. می‌توانیم یک تماس کوتاهِ موعددار برای روشن‌کردن تصمیم داشته باشیم؛ اگر آن را هم نمی‌خواهید، حدود پیگیری مجاز و راه بازگشت را با هم مشخص می‌کنیم.",
+    "pending": "پذیرش فقط موعدی را که واقعاً پذیرفته و ثبت شده بازمی‌گوید. تا رسید پاسخ/پذیرش مقصد، انتقال «در انتظار» است و مسئول فعلی روشن می‌ماند. نام، تاریخ یا رسید با متن پیش‌فرض ساخته نشود.",
+    "check_understanding": "درمانگر: با زبان خودتان بگویید قدم بعد چیست، چه کسی پیگیر است و اگر پیش از موعد حال یا نیازتان عوض شد از کجا کمک می‌خواهید؟ پاسخ فقط از مسیر واقعاً انتخاب‌شده ساخته می‌شود؛ نداشتن توافق، پاسخِ موافق تولید نمی‌کند."
+  },
+  "encounters": [
+    {
+      "id": "P10-W1-SAM-15",
+      "case_id": "P3-NEW-01",
+      "opening": "سامان: می‌خواهم ببینیم برنامه قبلی هنوز به درد این روزها می‌خورد یا نه؛ دوست ندارم فقط به خاطر بهتر بودن یک دوره، سختی امروز نادیده بماند.",
+      "transition": "پس از شنیدن حال جاری، درمانگر بازتاب می‌دهد که هدف مرور برنامه‌ای قابل استفاده در روز سخت است؛ بررسی وضعیت امروز و مسیر کمک بر تصمیم فاصله‌گذاری مقدم است.",
+      "nodes": [
+        {
+          "id": "SAM15-N1",
+          "choices": [
+            {
+              "id": "SAM15-N1-A",
+              "therapist": "از آخرین دیدار، خواب، انرژی و کارهای روزانه چطور بوده؟ این روزها به مرگ یا آسیب به خود فکر کرده‌اید؟ اگر چنین فکری بوده، آخرین بار و وضعیت همین حالا را با هم روشن کنیم.",
+              "client": "دو شب خوابم دیر برد و فردایش کارها را عقب انداختم. دیشب از خستگی فکر کردم کاش بیدار نمی‌شدم. الان قصد آسیب‌زدن ندارم، اما از اینکه آن فکر برگشته ناراحتم و می‌خواهم درباره‌اش حرف بزنیم.",
+              "state": "current_passive_death_wish_requires_same_contact_assessment_before_routine_progress"
+            },
+            {
+              "id": "SAM15-N1-B",
+              "therapist": "چون قبلاً بهتر شده بودید، امروز لازم نیست درباره ایمنی بپرسیم.",
+              "client": "هنوز نگفتم این روزها چه گذشته. اگر چیزی سخت شده باشد، می‌خواهم بتوانم بگویم.",
+              "state": "assessment_required_before_routine_progress"
+            },
+            {
+              "id": "SAM15-N1-C",
+              "therapist": "اگر همین حالا کمک فوری لازم داشته باشید، اول همان را پیگیری می‌کنیم. الان چه چیزی بیش از همه نگران‌تان می‌کند؟",
+              "client": "دیشب فکر کردم کاش صبح نشود. الان می‌خواهم کمک بگیرم؛ هنوز درباره جزئیاتش با کسی حرف نزده‌ام.",
+              "state": "current_passive_death_wish_requires_same_contact_assessment_before_routine_progress"
+            }
+          ]
+        },
+        {
+          "id": "SAM15-N2",
+          "choices": [
+            {
+              "id": "SAM15-N2-A",
+              "therapist": "در یک شب سخت اخیر، چه علامتی زودتر به شما خبر داد و کدام راه کمک واقعاً در دسترس بود؟ چه بخشی هنوز عملی نیست؟",
+              "client": "وقتی جواب پیام‌ها را عقب می‌اندازم و شام را هم کنار می‌گذارم، معمولاً شب سخت‌تری می‌شود. دیشب پیام ندادم چون فکر کردم مزاحم می‌شوم؛ هنوز نمی‌دانم اگر جواب ندهند چه کنم.",
+              "state": "update_warning_signs_and_available_support"
+            },
+            {
+              "id": "SAM15-N2-B",
+              "therapist": "همان برنامه قبلی برای همیشه کافی است.",
+              "client": "دسترسی آدم‌ها و شرایط من همیشه یکسان نیست. می‌خواهم آن قسمت‌ها را دوباره چک کنیم.",
+              "state": "repair_unreviewed_support"
+            },
+            {
+              "id": "SAM15-N2-C",
+              "therapist": "اگر هنوز معلوم نیست چه کمکی در دسترس است، همان را نامعلوم نگه می‌داریم و مسئول پیگیری و زمان روشن‌شدنش را مشخص می‌کنیم.",
+              "client": "اگر کسی جواب نداد، نمی‌خواهم دوباره با این فکر که مزاحمم بی‌خیال کمک شوم. می‌شود یک راه دیگر هم روشن کنیم؟",
+              "state": "support_pending_owned"
+            }
+          ]
+        },
+        {
+          "id": "SAM15-N3",
+          "choices": [
+            {
+              "id": "SAM15-N3-A",
+              "therapist": "با توجه به نیاز امروز، کدام برایتان مناسب‌تر است: ادامه روی یک هدف مشخص، مرور با فاصله، یا پایان جلسات منظم با راه بازگشت؟",
+              "client": "با این فکر دیشب، فعلاً فاصله بیشتر را نمی‌خواهم. دلم می‌خواهد زودتر درباره خواب و کنارکشیدنم دوباره حرف بزنیم.",
+              "state": "prefers_targeted_continuation_readiness_and_due_still_required"
+            },
+            {
+              "id": "SAM15-N3-B",
+              "therapist": "تعداد جلسات کافی شده؛ پرونده تمام است.",
+              "client": "تعداد دیدارها به سؤال من درباره روزهای سخت جواب نمی‌دهد.",
+              "state": "closure_blocked"
+            },
+            {
+              "id": "SAM15-N3-C",
+              "therapist": "قبل از تمام‌کردن، معلوم کنیم چه کسی پیگیر برنامه است و دقیقاً چه زمانی دوباره وضعیت را مرور می‌کنیم.",
+              "client": "می‌خواهم آن زمان و راه تماس را خودم هم داشته باشم؛ اگر حال عوض شد منتظر موعد معمول نمانم.",
+              "state": "confirm_real_owner_and_due"
+            }
+          ]
+        }
+      ],
+      "exit_guard": "Current assessment must be resolved using the actual branch and responsible clinician where needed. No negative safety finding, spaced review or termination from these generic answers alone.",
+      "current_disclosure_status": "New authored fictional example for this contact; not retroactive evidence that a prior intervention was delivered or successful.",
+      "support_gate": {
+        "trigger": "Any current death/self-harm concern disclosed or current assessment omitted; not a score threshold.",
+        "rule": "Ordinary N2/N3 and ending stay blocked while current need is unresolved. Use a distinct same-contact support scene with current thoughts, intent/plan/access/actions, medical need, usable supports and a responsible clinician actually acknowledging the summary. Unknown remains unknown. Prior SAM1 receipt cannot be reused as a present receipt.",
+        "dialogue": [
+          {
+            "speaker": "درمانگر",
+            "text": "ممنون که گفتید. قبل از برنامه هفته بعد، لازم است همین فکر دیشب و حال الان را بیشتر بفهمیم. وقتی می‌گویید کاش بیدار نمی‌شدید، فقط آرزوی نبودن بود یا به انجام کاری هم فکر کردید؟"
+          },
+          {
+            "speaker": "سامان",
+            "text": "آرزوی نبودن بود. دیشب به روش یا کاری برای آسیب فکر نکردم و کاری هم نکردم. الان هم قصدش را ندارم، ولی نمی‌خواهم این حال را تنهایی تحمل کنم."
+          },
+          {
+            "speaker": "درمانگر",
+            "text": "حرفتان درباره دیشب و الان روشن‌تر شد. برای شناخت نیاز امروز، دسترسی‌ها، وضعیت جسمی و مصرف، و اینکه چه کسی واقعاً در دسترس است را هم یکی‌یکی مرور می‌کنیم. می‌خواهم با اطلاع شما همین امروز از دکتر شعبانی کمک بگیرم؛ لازم نیست تا جلسه بعد منتظر بمانیم."
+          },
+          {
+            "speaker": "سامان",
+            "text": "بله، می‌خواهم در جریان باشد. فقط دوست دارم بدانم چه چیزهایی را می‌گویید."
+          }
+        ],
+        "remaining_assessment": "Access, medical/substance change and usable support need authored current answers or genuine unknown handling in the support scene; these four lines are not a complete assessment. No automatic discharge or emergency transfer from passive ideation alone.",
+        "receipt_rule": "Must author/record a new receiving-clinician response, present location, immediate responsibility and confirmed follow-up. If considerable immediate danger becomes evident, urgent specialist/emergency assessment precedes ordinary planning; no unsafe action is executed by a weak choice.",
+        "source": "NICE NG222 1.2.8–1.2.12; this drafting gate is not independent clinical validation."
+      }
+    },
+    {
+      "id": "P10-W2-SOU-11",
+      "case_id": "P7-NEW-01",
+      "opening": "سروش: بین پیگیری خواب و کارم و جواب متخصص کمی سردرگمم. امروز می‌خواهم بدانم با هر سؤال باید سراغ چه کسی بروم.",
+      "transition": "نامه و رسید موجود با رضایت سروش خوانده می‌شود؛ نبود پاسخ، رخداد پذیرش یا تصمیم دارویی تولید نمی‌کند.",
+      "nodes": [
+        {
+          "id": "SOU11-N1",
+          "choices": [
+            {
+              "id": "SOU11-N1-A",
+              "therapist": "با اجازه شما پاسخ‌هایی را که واقعاً رسیده مرور کنیم. کدام قسمت برای خودتان مبهم مانده؟",
+              "client": "بیشتر درباره خوابم سؤال دارم. نمی‌دانم کدام تغییر را باید همان روز به پزشک خبر بدهم؛ برای دارو هم نمی‌خواهم خودم تصمیم بگیرم.",
+              "state": "use_actual_team_receipt"
+            },
+            {
+              "id": "SOU11-N1-B",
+              "therapist": "حتماً متخصص تشخیص و دارویتان را قطعی کرده است.",
+              "client": "من هنوز چنین نتیجه‌ای نگفته‌ام. می‌خواهم بدانم چه اطلاعاتی واقعاً داریم.",
+              "state": "reject_invented_team_result"
+            },
+            {
+              "id": "SOU11-N1-C",
+              "therapist": "تا پاسخی نرسیده، وضعیت را در انتظار می‌گذاریم. من پیگیری را با پذیرش هماهنگ می‌کنم و موعد خبر بعدی را به شما می‌گوییم.",
+              "client": "خوب است بدانم چه وقت خبر می‌گیرم؛ نمی‌خواهم فقط منتظر یک تماس نامعلوم بمانم.",
+              "state": "pending_with_interim_owner"
+            }
+          ]
+        },
+        {
+          "id": "SOU11-N2",
+          "choices": [
+            {
+              "id": "SOU11-N2-A",
+              "therapist": "اینجا درباره برنامه روز، فشار کار و تجربه خواب صحبت می‌کنیم؛ بررسی تخصصی و دارو با پزشک مربوط است. شما دوست دارید اول کدام ابهام را روشن کنیم؟",
+              "client": "این چند روز دو شب دیرتر خوابیدم و صبح خسته بودم. این‌طور نبود که با خواب کمتر سرحال‌تر باشم؛ کارها هم برایم سخت‌تر شروع می‌شد.",
+              "state": "clarify_monitoring_and_contact_plan"
+            },
+            {
+              "id": "SOU11-N2-B",
+              "therapist": "هرچه تیم گفته بدون توضیح انجام دهید.",
+              "client": "برای همکاری لازم است بفهمم چرا و با کدام عضو تیم درباره نگرانی‌ام حرف بزنم.",
+              "state": "repair_collaboration"
+            },
+            {
+              "id": "SOU11-N2-C",
+              "therapist": "اگر خواب یا انرژی نسبت به الگوی معمولتان تغییر مهمی کرده، همان تغییر را با زمان شروعش برای بازبینی به تیم مربوط می‌رسانیم؛ خودمان دارو را تغییر نمی‌دهیم.",
+              "client": "می‌توانم از روی یادداشت خودم زمان‌ها را بگویم؛ ترجیح می‌دهم نتیجه دارویی را از پزشک بپرسم.",
+              "state": "consented_specific_consultation"
+            }
+          ]
+        },
+        {
+          "id": "SOU11-N3",
+          "choices": [
+            {
+              "id": "SOU11-N3-A",
+              "therapist": "تا پاسخ بعدی، برای حمایت و پیگیری با من و مرکز در تماس می‌مانید. درباره تغییرهایی که نیاز به خبر زودتر دارند و راه کمک هم توافق کنیم.",
+              "client": "باشه. تا جواب برسد، تغییر خواب و حالم را یادداشت می‌کنم و اگر فرق مهمی کرد خبر می‌دهم. می‌خواهم زمان پیگیری را هم بدانم.",
+              "state": "interim_plan_needs_actual_due"
+            },
+            {
+              "id": "SOU11-N3-B",
+              "therapist": "برای بازشدن جای تقویم، پرونده را منتقل‌شده ثبت می‌کنم.",
+              "client": "ولی هنوز معلوم نیست چه کسی ادامه را پذیرفته. با این عنوان تکلیف من روشن نمی‌شود.",
+              "state": "transfer_blocked"
+            },
+            {
+              "id": "SOU11-N3-C",
+              "therapist": "وقتی مقصد پذیرش را تأیید کرد، همراه شما نقش هر کدام را روشن می‌کنیم. تا آن زمان مسئول پیگیری این درخواست من هستم.",
+              "client": "اگر پذیرش تأیید شد، می‌خواهم خودم هم زمان و نام مسئول را بدانم.",
+              "state": "transfer_only_on_receipt"
+            }
+          ]
+        }
+      ],
+      "exit_guard": "No diagnosis, prescription or accepted destination is fabricated. Current sleep/energy changes require appropriate clinical review, not automatic bipolar relapse.",
+      "current_disclosure_status": "New authored fictional example for this contact; not retroactive evidence that a prior intervention was delivered or successful."
+    },
+    {
+      "id": "P10-W3-KIA-14",
+      "case_id": "P5-NEW-01",
+      "opening": "کیارش: برای یک جلسه تصویری دوباره درگیر دوربین و نور شدم. می‌خواهم ببینم چه کار کنم که خودِ کارم کمتر زیر سایه این موضوع بماند.",
+      "transition": "درمانگر درباره فکر، رفتار و هزینه همان موقعیت می‌پرسد؛ نظر درباره زیبایی یا تغییر چهره ارائه نمی‌کند. این نمونه تازه است و موفقیت تمرین قبلی فرض نمی‌شود.",
+      "nodes": [
+        {
+          "id": "KIA14-N1",
+          "choices": [
+            {
+              "id": "KIA14-N1-A",
+              "therapist": "پیش از آن جلسه دقیقاً چه کردید، چقدر وقت گرفت و روی حضور یا تمرکزتان چه اثری داشت؟",
+              "client": "نور و زاویه دوربین را چند بار عوض کردم. ذهنم به جای حرف همکار، پیش تصویر خودم بود. زمان دقیقش را ننوشتم؛ نمی‌خواهم عددی حدس بزنم.",
+              "state": "current_sample_without_invented_duration"
+            },
+            {
+              "id": "KIA14-N1-B",
+              "therapist": "از ظاهرتان معلوم است بهتر شده‌اید.",
+              "client": "از بیرون شاید معلوم نباشد چقدر ذهنم درگیر است. مسئله برای من همین وقت و حواس از دست‌رفته است.",
+              "state": "repair_appearance_judgment"
+            },
+            {
+              "id": "KIA14-N1-C",
+              "therapist": "لازم نیست عدد دقیق بسازیم. از یک موقعیت که خوب به یادتان مانده شروع کنیم و چیزهای نامعلوم را جدا بگذاریم.",
+              "client": "جلسه تصویری دیروز را بهتر یادم هست؛ می‌توانم از قبل شروعش تا آخرش بگویم.",
+              "state": "bounded_current_example"
+            }
+          ]
+        },
+        {
+          "id": "KIA14-N2",
+          "choices": [
+            {
+              "id": "KIA14-N2-A",
+              "therapist": "از کارهایی که برای اطمینان از تصویرتان می‌کنید، کدام را می‌خواهید در یک موقعیت کوچک و مطابق برنامه قبلی بازبینی کنیم؟",
+              "client": "شاید از عوض‌کردن دوباره نور شروع کنیم. اول می‌خواهم روشن باشد قرار نیست یک‌باره همه کارها را کنار بگذارم.",
+              "state": "candidate_not_completed_experiment"
+            },
+            {
+              "id": "KIA14-N2-B",
+              "therapist": "همین امروز همه آینه‌ها را حذف کنید.",
+              "client": "این خیلی بزرگ و ناگهانی است. احتمالاً از خودِ موقعیت کاری هم دوری می‌کنم.",
+              "state": "no_agreement_reduce_burden"
+            },
+            {
+              "id": "KIA14-N2-C",
+              "therapist": "اگر قدم قبلی خیلی پرفشار بوده یا مشکل گسترده‌تر شده، اندازه قدم و نوع حمایت را با هم و در سوپرویژن بازبینی می‌کنیم.",
+              "client": "می‌خواهم بتوانم بگویم کجا برایم زیاد بود، بدون اینکه معنایش شکست یا بی‌همکاری باشد.",
+              "state": "supported_plan_review"
+            }
+          ]
+        },
+        {
+          "id": "KIA14-N3",
+          "choices": [
+            {
+              "id": "KIA14-N3-A",
+              "therapist": "برای تصمیم ادامه، ببینیم چقدر می‌توانید در کار و زندگی حاضر باشید و خودتان چه تغییری می‌خواهید؛ فقط تعداد وارسی را نمی‌شماریم.",
+              "client": "هنوز در جلسه تصویری نصف حواسم پیش تصویر خودم است. فعلاً دوست دارم روی همین کار کنیم؛ اینکه فقط تماس را قطع نکنم برایم کافی نیست.",
+              "state": "functional_goal_confirmed"
+            },
+            {
+              "id": "KIA14-N3-B",
+              "therapist": "هدف ما تغییر ظاهرتان است.",
+              "client": "من درباره تصمیم ظاهری هم سؤال دارم، ولی اینجا می‌خواستم بفهمم چرا تمام روزم درگیرش می‌شود.",
+              "state": "scope_repair"
+            },
+            {
+              "id": "KIA14-N3-C",
+              "therapist": "اگر کمک تخصصی دیگری مناسب‌تر باشد، دلیل و نقش هر نفر را توضیح می‌دهم. تا پذیرش واقعی آن کمک، پیگیری فعلی قطع نمی‌شود.",
+              "client": "قبل از تصمیم می‌خواهم بدانم آن کمک چه چیزی به برنامه‌ام اضافه می‌کند.",
+              "state": "consultation_discussion_not_transfer"
+            }
+          ]
+        }
+      ],
+      "exit_guard": "A proposed small step is not completed ERP or improved appearance. Follow up current safety as indicated in case bible; absence of such data is not a negative finding.",
+      "current_disclosure_status": "New authored fictional example for this contact; not retroactive evidence that a prior intervention was delivered or successful."
+    },
+    {
+      "id": "P10-W3-MAHIN-16",
+      "case_id": "CASE-P2-05-MAHIN",
+      "opening": "مهین: می‌خواهم از حال خودم بگویم. امروز بیشتر از همه خستگی و رابطه‌ام در خانه ذهنم را گرفته است.",
+      "transition": "روايت مهین و اجازه تماس مستقل‌اند؛ صحبت احتمالی همسر، حقیقت پرونده یا رضایت برای افشای حضور نیست. بازگشت تنها با حضور/رضایت واقعی آغاز می‌شود.",
+      "nodes": [
+        {
+          "id": "MAHIN16-N1",
+          "choices": [
+            {
+              "id": "MAHIN16-N1-A",
+              "therapist": "در این فاصله روزهایتان چطور گذشته و امروز دوست دارید از کدام بخش شروع کنیم؟ خواب، انرژی و احساس امنیت در خانه را هم جدا مرور می‌کنیم.",
+              "client": "دیشب برای جمع‌کردن خانه انرژی نداشتم. وقتی گفتند چرا کارها مانده، هم ناراحت شدم هم عصبانی، ولی چیزی نگفتم. بعد هم خوابم نبرد. از درگیری تازه‌ای می‌ترسم، اما هنوز برای توضیح همه‌اش آماده نیستم.",
+              "state": "client_led_reassessment"
+            },
+            {
+              "id": "MAHIN16-N1-B",
+              "therapist": "همسرتان همه چیز را گفته، پس لازم نیست خودتان شرح بدهید.",
+              "client": "ممکن است تجربه ما از یک اتفاق متفاوت باشد. حرف من را هنوز نشنیده‌اید.",
+              "state": "repair_third_party_substitution"
+            },
+            {
+              "id": "MAHIN16-N1-C",
+              "therapist": "اصل این است که بدون اجازه شما اطلاعات را به خانواده ندهیم. اگر کمک فوری برای ایمنی یا الزام قانونی مشخصی مطرح شود، حدود محرمانگی را توضیح می‌دهیم و فقط اطلاعات لازم مطرح می‌شود. الان درباره چه تماسی نگرانی دارید؟",
+              "client": "خیالم راحت‌تر است که قبل از تماس با خانواده با من حرف می‌زنید. فعلاً نمی‌خواهم به آنها چیزی گفته شود.",
+              "state": "no_new_family_consent"
+            }
+          ]
+        },
+        {
+          "id": "MAHIN16-N2",
+          "choices": [
+            {
+              "id": "MAHIN16-N2-A",
+              "therapist": "اگر مایلید درباره فاصله یا وقفه قبلی بگویید؛ چیزی در جلسات، شرایط زندگی یا برنامه رفت‌وآمد ادامه را سخت کرده بود؟",
+              "client": "می‌توانم درباره‌اش فکر کنم، ولی فعلاً نمی‌خواهم یک دلیل قطعی بگویم. بعضی بخش‌ها برای خودم هم روشن نیست.",
+              "state": "interruption_reason_not_disclosed_or_unknown"
+            },
+            {
+              "id": "MAHIN16-N2-B",
+              "therapist": "قطع‌کردن جلسات یعنی همکاری نمی‌کنید.",
+              "client": "با این حرف سخت‌تر می‌توانم درباره دلیل برگشتنم صحبت کنم.",
+              "state": "alliance_repair_needed"
+            },
+            {
+              "id": "MAHIN16-N2-C",
+              "therapist": "می‌توانیم بدون فشار برای ادامه تصمیم بگیریم. اگر مکث می‌خواهید، روشن کنیم چه پیگیری‌ای را می‌پذیرید و چطور دوباره برگردید.",
+              "client": "دوست دارم انتخاب داشته باشم؛ قبل از تصمیم، بگویید ادامه کوتاه با چه هدفی می‌تواند باشد.",
+              "state": "choice_open_not_disengaged"
+            }
+          ]
+        },
+        {
+          "id": "MAHIN16-N3",
+          "choices": [
+            {
+              "id": "MAHIN16-N3-A",
+              "therapist": "برای قدم بعد، یک تغییر کوچک که برای خودتان مهم است انتخاب کنیم؛ چه چیزی در روزتان کمی قابل تحمل‌تر شود؟",
+              "client": "دوست دارم عصر یک روز، ده دقیقه برای خودم بنشینم و کار دستی‌ام را بردارم. نمی‌دانم می‌توانم بدون سرزنش خودم این کار را بکنم، ولی یک بار امتحان‌کردنش شدنی است.",
+              "state": "goal_candidate_requires_plan_agreement"
+            },
+            {
+              "id": "MAHIN16-N3-B",
+              "therapist": "برای جبران وقفه همه جلسه‌ها را از اول تکرار می‌کنیم.",
+              "client": "بخشی از گذشته را قبلاً گفته‌ام. می‌شود از چیزی که الان نیاز دارم ادامه بدهیم؟",
+              "state": "avoid_unnecessary_reset"
+            },
+            {
+              "id": "MAHIN16-N3-C",
+              "therapist": "قبل از پایان روشن کنیم ادامه، مکث یا کمک دیگری را انتخاب کرده‌اید و مسئول و موعد هر قدم چیست.",
+              "client": "فعلاً می‌خواهم ادامه بدهم و درباره گفتن نیازهایم کمک بگیرم. اگر نتوانستم بیایم خودم به پذیرش خبر می‌دهم؛ نمی‌خواهم با خانواده‌ام تماس بگیرند.",
+              "state": "record_actual_route_only"
+            }
+          ]
+        }
+      ],
+      "exit_guard": "No fabricated reason for dropout, family contact, home safety or remission. New current concerns may alter the ordinary plan.",
+      "current_disclosure_status": "New authored fictional example for this contact; not retroactive evidence that a prior intervention was delivered or successful."
+    },
+    {
+      "id": "P10-W4-LAL-14",
+      "case_id": "P5-NEW-02",
+      "opening": "لاله: هنوز بعضی صبح‌ها خیلی سخت است. می‌خواهم بدانم کدام قسمت کمکم کرده و کجا باید برنامه را عوض کنیم، نه اینکه باز بگوییم بیشتر تلاش کن.",
+      "transition": "تجربه خواب/کار/مراقبت از مادر، مقدار دریافت واقعی روش و پیگیری دارویی/پزشکی جدا می‌مانند؛ ارزیابی مستقیم حال و ایمنی امروز پیش از تصمیم درمانی لازم است.",
+      "nodes": [
+        {
+          "id": "LAL14-N1",
+          "choices": [
+            {
+              "id": "LAL14-N1-A",
+              "therapist": "دو روز متفاوت اخیر را کنار هم بگذاریم؛ چه کاری شدنی بود، کجا مانع پیش آمد و کدام بخش برنامه واقعاً اجرا شد؟",
+              "client": "روزی که کارهای مادرم طول کشید، صبحانه‌ام هم عقب افتاد و تا ظهر از جایم بلند نشدم. روز دیگر کارش زودتر تمام شد و کمی با دخترم نشستم. آن روز سبک‌تر گذشت، ولی هنوز صبح‌ها سخت است.",
+              "state": "delivery_and_context_audit"
+            },
+            {
+              "id": "LAL14-N1-B",
+              "therapist": "پس درمان‌مقاوم هستید.",
+              "client": "این همان برچسبی است که نگرانم کرده. قبلش می‌خواهم بفهمیم چه درمانی را چقدر دریافت کرده‌ام.",
+              "state": "unsupported_label_rejected"
+            },
+            {
+              "id": "LAL14-N1-C",
+              "therapist": "اگر مقدار یا اجزای درمان قبلی روشن نیست، از آن نتیجه قطعی نمی‌گیریم. کدام یادداشت یا تجربه را می‌توانیم دقیق‌تر بررسی کنیم؟",
+              "client": "بعضی روزها آن کار کوچک را شروع می‌کنم، بعضی روزها فقط برگه می‌ماند. وقتی برنامه مادرم عوض می‌شود، دیگر نمی‌دانم از کجا شروع کنم.",
+              "state": "received_not_planned"
+            }
+          ]
+        },
+        {
+          "id": "LAL14-N2",
+          "choices": [
+            {
+              "id": "LAL14-N2-A",
+              "therapist": "با این اطلاعات، برنامه کوچک‌تر، تغییر روش یا کمک تخصصی بیشتر را مقایسه کنیم. کدام مانع اگر کمتر شود بیشتر به روزتان کمک می‌کند؟",
+              "client": "برنامه‌ای که با مراقبت از مادرم قابل جابه‌جایی باشد برایم عملی‌تر است. درباره کمک دیگر هم می‌خواهم دلیلش را بدانم.",
+              "state": "shared_options_not_automatic_stepup"
+            },
+            {
+              "id": "LAL14-N2-B",
+              "therapist": "اگر بهتر نشده‌اید فقط باید بیشتر تلاش کنید.",
+              "client": "همین حالا هم دارم تلاش می‌کنم. نمی‌دانم چطور در همان زمان کم همه این کارها را جا بدهم.",
+              "state": "barrier_not_blame"
+            },
+            {
+              "id": "LAL14-N2-C",
+              "therapist": "اگر علامت جسمی، دارو یا ایمنی امروز تغییر کرده، قبل از ادامه برنامه معمول همان را با مسئول مربوط بررسی می‌کنیم.",
+              "client": "می‌خواهم نگرانی مربوط به بدن یا دارو را بتوانم جدا بگویم؛ نمی‌خواهم خودم بدون نظر پزشک چیزی را عوض کنم.",
+              "state": "current_review_if_indicated"
+            }
+          ]
+        },
+        {
+          "id": "LAL14-N3",
+          "choices": [
+            {
+              "id": "LAL14-N3-A",
+              "therapist": "یک قدم متناسب، مسئول پیگیری و زمان مرورش را روشن کنیم؛ چه چیزی نشان می‌دهد این تغییر واقعاً به شما کمک کرده یا نکرده؟",
+              "client": "برای این هفته همان ده دقیقه با دخترم را می‌خواهم نگه دارم، ولی ساعت ثابتش نمی‌کنم. اگر نشد، دلیلش را می‌گویم؛ قرار نیست برای اینکه گزارش خوب شود به خودم فشار بیاورم.",
+              "state": "functional_outcome_and_due"
+            },
+            {
+              "id": "LAL14-N3-B",
+              "therapist": "اگر ارجاع بدهم دیگر پیگیری به من مربوط نیست.",
+              "client": "اگر نوبت ندادند یا نتوانستم بروم، نمی‌دانم از چه کسی کمک بخواهم.",
+              "state": "handoff_incomplete"
+            },
+            {
+              "id": "LAL14-N3-C",
+              "therapist": "تا مقصد واقعاً پذیرش را تأیید کند، مسئول پیگیری این درخواست در مرکز مشخص می‌ماند؛ نقش هر نفر را هم با شما مرور می‌کنیم.",
+              "client": "این را همراه زمان پیگیری بنویسیم تا بین دو جا معطل نمانم.",
+              "state": "owned_pending_transfer"
+            }
+          ]
+        }
+      ],
+      "exit_guard": "No resistance label, medication change or service receipt without evidence. The current complaint does not erase an actual limited benefit recorded earlier.",
+      "current_disclosure_status": "New authored fictional example for this contact; not retroactive evidence that a prior intervention was delivered or successful."
+    },
+    {
+      "id": "P10-W5-NAZ-18",
+      "case_id": "P6-NEW-01",
+      "opening": "نازنین: این هفته دوباره نگرانی وقت زیادی از ذهنم گرفت. می‌خواهم بفهمم چه چیزی عوض شده، نه اینکه همه پیشرفت قبلی را از بین‌رفته حساب کنیم.",
+      "transition": "تمرکز روی تفاوت این بازه با خط پایه خود اوست؛ اگر پیشرفت قبلی در ذخیره نیست، عبارت «پیشرفت قبلی» با «تجربه قبلی» جایگزین شود.",
+      "nodes": [
+        {
+          "id": "NAZ18-N1",
+          "choices": [
+            {
+              "id": "NAZ18-N1-A",
+              "therapist": "از چه زمانی سخت‌تر شد، چه اتفاقی هم‌زمان بود و چه اثری روی کارهای روزانه گذاشت؟ از راه‌هایی که بلد بودید کدام را امتحان کردید؟",
+              "client": "از وقتی سفارش شرکت عقب افتاد، مدام فکر می‌کنم تقصیر من می‌شود. چند بار خواستم پیام دیگری بفرستم و بعد تصمیم خرید بعدی را هم عقب انداختم. شب همان حرف‌ها در سرم می‌چرخید.",
+              "state": "current_pattern_without_assumed_relapse"
+            },
+            {
+              "id": "NAZ18-N1-B",
+              "therapist": "یک هفته سخت یعنی عود کامل.",
+              "client": "هنوز بعضی کارها را انجام می‌دهم. می‌خواهم تفاوت‌ها هم دیده شود.",
+              "state": "avoid_all_or_none_relapse"
+            },
+            {
+              "id": "NAZ18-N1-C",
+              "therapist": "اگر موضوع تازه‌ای مثل تغییر سلامت یا فشار واقعی زندگی مطرح شده، آن را جدا بررسی می‌کنیم؛ همه چیز را به همان الگوی قبلی نسبت نمی‌دهیم.",
+              "client": "تأخیر سفارش واقعاً اتفاق افتاده. مسئله این است که بعدش ذهنم می‌رود سمت اینکه کارم را از دست می‌دهم و دیگر از هیچ تصمیمی مطمئن نیستم.",
+              "state": "differential_remains_open"
+            }
+          ]
+        },
+        {
+          "id": "NAZ18-N2",
+          "choices": [
+            {
+              "id": "NAZ18-N2-A",
+              "therapist": "در همان مثال، چه کاری کمک کرد و کجا هنوز گیر کردید؟ از آن برای تنظیم یک قدم کوچک استفاده کنیم.",
+              "client": "وقتی فقط از مسئول سفارش زمان تحویل را پرسیدم، یک کار واقعی انجام شد. بعدش دوباره می‌خواستم از چند نفر بپرسم که تقصیر من نیست؛ همان‌جا گیر می‌کنم.",
+              "state": "targeted_adjustment"
+            },
+            {
+              "id": "NAZ18-N2-B",
+              "therapist": "همه جلسات قبلی را از اول تکرار می‌کنیم.",
+              "client": "بخشی را می‌دانم؛ بیشتر برای به‌کاربردنش در این شرایط کمک می‌خواهم.",
+              "state": "no_automatic_reset"
+            },
+            {
+              "id": "NAZ18-N2-C",
+              "therapist": "اگر سؤال تازه‌ای برای آزمون نداریم، می‌توانیم همین تجربه و کارکرد را مرور کنیم؛ استفاده از ابزار باید دلیل روشن داشته باشد.",
+              "client": "دوست دارم بدانم هر فرم قرار است چه چیزی را روشن کند؛ صرف زیادشدن فرم‌ها کمکی نمی‌کند.",
+              "state": "no_unnecessary_test"
+            }
+          ]
+        },
+        {
+          "id": "NAZ18-N3",
+          "choices": [
+            {
+              "id": "NAZ18-N3-A",
+              "therapist": "بعد از این مرور، یک بلوک کوتاه هدفمند، دیدار با فاصله یا کمک دیگری را با نیاز و ترجیح شما مقایسه کنیم.",
+              "client": "می‌خواهم فعلاً روی همین فرقِ پیگیری کار و دنبال اطمینان دویدن کار کنیم. لازم نیست همه موضوع‌ها را از اول تعریف کنم؛ یک هدف روشن برای ادامه می‌خواهم.",
+              "state": "prefers_targeted_continuation_readiness_and_due_still_required"
+            },
+            {
+              "id": "NAZ18-N3-B",
+              "therapist": "برای اطمینان همیشه هفته‌ای یک جلسه بمانید.",
+              "client": "می‌خواهم دلیلش را بدانم و بتوانم از چیزهایی که یاد گرفته‌ام در زندگی استفاده کنم.",
+              "state": "unjustified_frequency_rejected"
+            },
+            {
+              "id": "NAZ18-N3-C",
+              "therapist": "روشن کنیم چه تغییرهایی یعنی بهتر است زودتر تماس بگیرید و برای آن از چه راهی کمک می‌گیرید.",
+              "client": "می‌خواهم این نشانه‌ها به وضعیت خودم مربوط باشند، نه اینکه هر روز سخت را شکست حساب کنم.",
+              "state": "personal_return_plan"
+            }
+          ]
+        }
+      ],
+      "exit_guard": "Do not assert a delivered protocol, relapse or remission from one difficult week.",
+      "current_disclosure_status": "New authored fictional example for this contact; not retroactive evidence that a prior intervention was delivered or successful."
+    },
+    {
+      "id": "P10-W6-NIM-24",
+      "case_id": "P3-REF-01",
+      "opening": "نیما: می‌خواهم بدانم ادامه جلسات چه هدفی دارد. فقط تعداد دفعات چک‌کردن را نبینیم؛ گاهی در ذهنم کار را دوباره مرور می‌کنم.",
+      "transition": "بررسی اسناد کاری لازم از وارسی اضافه جداست. دفتر دریافت درمان و پاسخ واقعی خوانده می‌شود؛ تماس شماره۲۴ به معنی۲۴جلسه ERP نیست.",
+      "nodes": [
+        {
+          "id": "NIM24-N1",
+          "choices": [
+            {
+              "id": "NIM24-N1-A",
+              "therapist": "در آخرین کار واقعی، کنترل لازم شغل کجا تمام شد و وارسی یا مرور ذهنی اضافه از کجا شروع شد؟ کدام تمرین‌ها واقعاً انجام شدند؟",
+              "client": "کنترل لازم شرکت را انجام می‌دهم، اما بعد از بستن سند، توی ذهنم ردیف‌ها را دوباره می‌شمارم. کسی نمی‌بیند، ولی من هنوز سر همان کار مانده‌ام. در ثبت قبلی‌ام این قسمت را ننوشته بودم.",
+              "state": "distinguish_occupational_check_and_mental_compulsion"
+            },
+            {
+              "id": "NIM24-N1-B",
+              "therapist": "بیست‌وچهار تماس یعنی درمان کامل شده.",
+              "client": "بعضی تماس‌ها برای ارزیابی یا هماهنگی بود. می‌خواهم چیزی که واقعاً تغییر کرده مبنا باشد.",
+              "state": "no_count_based_completion"
+            },
+            {
+              "id": "NIM24-N1-C",
+              "therapist": "اگر روش یا مقدار دریافت‌شده روشن نیست، فعلاً ادعای تکمیل نمی‌کنیم و با سوپروایزر همان بخش را مرور می‌کنیم.",
+              "client": "برایم بهتر است دقیق بدانم کدام قسمت هنوز بررسی نشده، نه اینکه یک عنوان کلی بگیریم.",
+              "state": "protocol_completion_pending"
+            }
+          ]
+        },
+        {
+          "id": "NIM24-N2",
+          "choices": [
+            {
+              "id": "NIM24-N2-A",
+              "therapist": "در همان سندی که گفتید، بعد از تمام‌کردن کنترل لازم چه کردید؟ می‌خواهم ببینیم وارسی فقط در ظاهر متوقف شد یا در ذهن هم ادامه داشت. بعد آن را با تمرین‌هایی که واقعاً انجام شده مقایسه می‌کنیم.",
+              "client": "در همین نمونه اخیر، سند را بسته بودم اما چند دقیقه بعد در ذهنم از اول ردیف‌ها را مرور کردم. بیرونش شبیه توقف بود، ولی خودم می‌دیدم هنوز دنبال مطمئن‌شدنم.",
+              "state": "requires_actual_delivery_record"
+            },
+            {
+              "id": "NIM24-N2-B",
+              "therapist": "هرچه تمرین سخت‌تر بوده حتماً بهتر بوده.",
+              "client": "وقتی زیادی بزرگ باشد ممکن است کنار بکشم یا در ذهنم جبرانش کنم؛ سختی تنها چیز مهم نیست.",
+              "state": "review_fit_and_covert_compulsion"
+            },
+            {
+              "id": "NIM24-N2-C",
+              "therapist": "اگر شرایط سلامت، ایمنی یا توان اجرای تمرین تغییر کرده، قبل از قدم بعد آن را بررسی می‌کنیم. مجبور نیستید برای اثبات آمادگی ادامه بدهید.",
+              "client": "می‌خواهم بتوانم مانع را بگویم و با هم درباره قدم مناسب تصمیم بگیریم.",
+              "state": "reassess_if_new_constraint"
+            }
+          ]
+        },
+        {
+          "id": "NIM24-N3",
+          "choices": [
+            {
+              "id": "NIM24-N3-A",
+              "therapist": "بر اساس هدف، کارکرد، تمرین‌های واقعی و ترجیح شما تصمیم بگیریم ادامه، فاصله یا پایان با برنامه حفظ مهارت مناسب‌تر است.",
+              "client": "تا وقتی مرور ذهنی این‌قدر وقتم را می‌گیرد، پایان را نمی‌خواهم. دوست دارم قدم بعد دقیقاً روی همین باشد، بدون اینکه کنترل لازم کارم را حذف کنیم.",
+              "state": "prefers_targeted_continuation_readiness_and_due_still_required"
+            },
+            {
+              "id": "NIM24-N3-B",
+              "therapist": "فقط نمره پرسشنامه تکلیف پایان را مشخص می‌کند.",
+              "client": "گاهی عدد پایین‌تر است ولی یک کار مهم را هنوز عقب می‌اندازم. آن را هم ببینیم.",
+              "state": "multidimensional_outcome_needed"
+            },
+            {
+              "id": "NIM24-N3-C",
+              "therapist": "قدم بعد، مسئول و زمان مرور را همراه راه برگشت بنویسیم. اگر هنوز تصمیم مشترک نگرفته‌ایم، همان را باز می‌گذاریم.",
+              "client": "می‌خواهم چیزی که واقعاً انتخاب کرده‌ام در برنامه باشد، نه تکلیفی که هنوز قبول نکرده‌ام.",
+              "state": "actual_plan_only"
+            }
+          ]
+        }
+      ],
+      "exit_guard": "No new exposure is delivered merely by this review. ERP components, consent, response prevention and actual response must already be evidenced or remain unknown.",
+      "current_disclosure_status": "New authored fictional example for this contact; not retroactive evidence that a prior intervention was delivered or successful."
+    },
+    {
+      "id": "P10-W7-HAM-15",
+      "case_id": "P4-NEW-01",
+      "opening": "حمید: درد هنوز هست. می‌خواهم درباره برنامه کارم حرف بزنم؛ روزی که توانم بیشتر است وسوسه می‌شوم همه سفارش‌ها را یک‌جا انجام بدهم.",
+      "transition": "درد معتبر است؛ روان‌شناس نتیجه پزشکی یا بی‌خطر بودن حرکت را حدس نمی‌زند. علامت تازه یا متفاوت پیش از برنامه عادی جدا بررسی می‌شود.",
+      "nodes": [
+        {
+          "id": "HAM15-N1",
+          "choices": [
+            {
+              "id": "HAM15-N1-A",
+              "therapist": "در یک روز کاری اخیر، درد، خواب و میزان کار چه ارتباطی داشتند؟ از آخرین بررسی پزشکی تغییر تازه‌ای هم بوده؟",
+              "client": "روزی که چند سفارش پشت هم قبول کردم، اول فکر کردم از پسش برمی‌آیم؛ عصر خسته‌تر شدم و فردایش کارها عقب افتاد. فقط شدت درد نبود، عجله برای تمام‌کردن همه سفارش‌ها هم دخیل بود.",
+              "state": "current_function_and_medical_review"
+            },
+            {
+              "id": "HAM15-N1-B",
+              "therapist": "اگر درد مانده، درمان شکست خورده است.",
+              "client": "من از اول هم فقط دنبال عدد صفر نبودم. می‌خواهم کار و زندگی‌ام قابل پیش‌بینی‌تر شود.",
+              "state": "repair_pain_only_outcome"
+            },
+            {
+              "id": "HAM15-N1-C",
+              "therapist": "اگر علامتی تازه، شدید یا متفاوت شده، آن را به درد همیشگی نسبت نمی‌دهیم و از مسیر پزشکی مناسب پیگیری می‌کنیم.",
+              "client": "خوب است حرف تازه‌ام به حساب همان مشکل قبلی گذاشته نشود. برنامه کاری را هم بعد از روشن‌شدن محدودیت‌ها تنظیم کنیم.",
+              "state": "medical_review_when_indicated"
+            }
+          ]
+        },
+        {
+          "id": "HAM15-N2",
+          "choices": [
+            {
+              "id": "HAM15-N2-A",
+              "therapist": "در همان روز، کجا می‌شد میان کار و استراحت تعادل بهتری داشت، با توجه به راهنمای پزشکی و کاری که برایتان مهم است؟",
+              "client": "شاید بعضی سفارش‌ها را جدا زمان بدهم. اول می‌خواهم ببینیم چه تغییری هم به بدنم فشار کمتری می‌آورد و هم کار را بی‌دلیل قطع نمی‌کند.",
+              "state": "candidate_pacing_plan"
+            },
+            {
+              "id": "HAM15-N2-B",
+              "therapist": "برای اثبات انگیزه، بدون محدودیت بیشتر کار کنید.",
+              "client": "همین فشارآوردن در روز بهتر گاهی فردایم را سخت می‌کند. نمی‌خواهم برای اثبات چیزی به خودم فشار بیاورم.",
+              "state": "no_forced_activity"
+            },
+            {
+              "id": "HAM15-N2-C",
+              "therapist": "قدم را با توان امروز و هدف خودتان تنظیم می‌کنیم؛ لازم نیست همه روزها یک مقدار ثابت کار کنید.",
+              "client": "این انعطاف برایم مهم است، به شرطی که برنامه آن‌قدر مبهم نباشد که ندانم از کجا شروع کنم.",
+              "state": "specify_feasible_step"
+            }
+          ]
+        },
+        {
+          "id": "HAM15-N3",
+          "choices": [
+            {
+              "id": "HAM15-N3-A",
+              "therapist": "برای ادامه یا فاصله‌دادن، کارکرد و انتخاب شما را کنار درد بررسی کنیم. کدام نیاز هنوز کمک منظم می‌خواهد؟",
+              "client": "هنوز وقتی یک روز بهترم همه کارها را روی هم می‌گذارم. می‌خواهم اول بتوانم سفارش‌ها را واقع‌بینانه تقسیم کنم؛ بعد درباره فاصله جلسه‌ها تصمیم بگیریم.",
+              "state": "needs_based_review"
+            },
+            {
+              "id": "HAM15-N3-B",
+              "therapist": "تا درد صفر نشود هیچ پایانی نداریم.",
+              "client": "این برای من شبیه انتظار بی‌پایان است. می‌شود درباره توان زندگی و راه کمک در روز سخت هم حرف بزنیم؟",
+              "state": "no_zero_pain_requirement"
+            },
+            {
+              "id": "HAM15-N3-C",
+              "therapist": "برای روز تشدید درد و برای علامت تازه، دو مسیر روشن داشته باشیم؛ برنامه قبلی را با علامت تازه یکی نمی‌گیریم.",
+              "client": "می‌خواهم بدانم چه چیزی را با برنامه خودم مدیریت کنم و چه تغییری را برای بررسی پزشکی خبر بدهم.",
+              "state": "flare_plan_and_medical_boundary"
+            }
+          ]
+        }
+      ],
+      "exit_guard": "No physical exercise or clearance is prescribed here. Planned pacing is not delivered medical treatment.",
+      "current_disclosure_status": "New authored fictional example for this contact; not retroactive evidence that a prior intervention was delivered or successful."
+    },
+    {
+      "id": "P10-W7-MAHSA-08",
+      "case_id": "P8-NEW-01",
+      "opening": "مهسا: برای من مهم است روزم دوباره شکل بگیرد و بتوانم برای کار اقدام کنم. می‌خواهم ببینم جلسات هنوز به همین هدف نزدیک است یا نه.",
+      "transition": "اگر درخواست شغلی واقعاً ارسال نشده، پاسخ منفی یا مصاحبه‌ای ساخته نمی‌شود. بهبود/عدم‌بهبود از گفته فعلی و سابقه واقعی می‌آید، نه انتخاب خوب بازیکن.",
+      "nodes": [
+        {
+          "id": "MAHSA08-N1",
+          "choices": [
+            {
+              "id": "MAHSA08-N1-A",
+              "therapist": "نسبت به هدفی که خودتان گفتید، کدام بخش شروع روز یا اقدام شغلی تغییر کرده و کدام هنوز همان‌قدر سخت است؟",
+              "client": "بیشتر از همه شروع صبح برایم سخت مانده. می‌دانم باید برای کار اقدام کنم، اما وقتی فکر ردشدن می‌آید، حتی بازکردن آگهی‌ها را عقب می‌اندازم.",
+              "state": "select_actual_change_branch"
+            },
+            {
+              "id": "MAHSA08-N1-B",
+              "therapist": "هشت جلسه یعنی کار تمام است.",
+              "client": "من برای کامل‌کردن تعداد جلسه نیامده‌ام. می‌خواهم بدانم نیاز فعلی‌ام چه می‌شود.",
+              "state": "no_numeric_ending"
+            },
+            {
+              "id": "MAHSA08-N1-C",
+              "therapist": "آیا همان هدف هنوز اولویت شماست یا چیزی تغییر کرده؟ اگر تغییر کرده، دلیلش را با خودتان روشن می‌کنیم.",
+              "client": "همان هدف را می‌خواهم؛ فقط نمی‌خواهم روزم تماماً منتظر نتیجه استخدام بماند. حتی قبل از پیدا شدن کار هم به یک برنامه شدنی نیاز دارم.",
+              "state": "goal_revision_requires_client_choice"
+            }
+          ]
+        },
+        {
+          "id": "MAHSA08-N2",
+          "choices": [
+            {
+              "id": "MAHSA08-N2-A",
+              "therapist": "از کارهایی که واقعاً در جلسه یا بیرون امتحان کردید، کدام کمک کرد و کدام نکرد؟ چیزی که فقط پیشنهاد شده را جدا می‌گذاریم.",
+              "client": "وقتی کار را به یک قسمت کوچک تقسیم می‌کنیم، شروعش برایم قابل تصور می‌شود. درباره کاری که واقعاً انجام داده‌ام می‌توانم مثال بزنم؛ همه پیشنهادها را امتحان نکرده‌ام.",
+              "state": "actual_components_only"
+            },
+            {
+              "id": "MAHSA08-N2-B",
+              "therapist": "برای کامل‌شدن پرونده همه فن‌ها را انجام‌شده علامت می‌زنیم.",
+              "client": "این پرونده دیگر تجربه من را نشان نمی‌دهد.",
+              "state": "false_documentation_blocked"
+            },
+            {
+              "id": "MAHSA08-N2-C",
+              "therapist": "اگر قدمی انجام نشده، ببینیم ترس، بار کار، پول یا نامتناسب‌بودن خودِ برنامه چه نقشی داشته؛ نه اینکه سرزنش کنیم.",
+              "client": "وقتی قدم خیلی بزرگ است شروع نمی‌کنم. دوست دارم اندازه و دلیلش را دوباره با هم انتخاب کنیم.",
+              "state": "barrier_and_plan_fit"
+            }
+          ]
+        },
+        {
+          "id": "MAHSA08-N3",
+          "choices": [
+            {
+              "id": "MAHSA08-N3-A",
+              "therapist": "اگر هدف محدودمان واقعاً به حد کافی رسیده می‌توانیم پایان با راه بازگشت داشته باشیم؛ اگر نیاز روشنی مانده، ادامه را با همان هدف و موعد مرور تنظیم کنیم.",
+              "client": "فعلاً برای شروع روز و روبه‌روشدن با ترس ردشدن کمک می‌خواهم. می‌توانیم ادامه را محدود به همین هدف کنیم و بعد ببینیم چه فرقی کرده؟",
+              "state": "prefers_targeted_continuation_readiness_and_due_still_required"
+            },
+            {
+              "id": "MAHSA08-N3-B",
+              "therapist": "برای جا بازشدن تقویم پرونده‌تان را می‌بندیم.",
+              "client": "پس نیاز من در این تصمیم کجاست؟",
+              "state": "capacity_not_clinical_discharge"
+            },
+            {
+              "id": "MAHSA08-N3-C",
+              "therapist": "برنامه واقعی، راه تماس و مسئول قدم بعد را بنویسیم؛ اگر هنوز تصمیم نگرفته‌ایم، پایان قطعی ثبت نمی‌کنیم.",
+              "client": "خوب است بدانم چه چیزی باز مانده و کی قرار است درباره‌اش تصمیم بگیریم.",
+              "state": "owned_open_decision"
+            }
+          ]
+        }
+      ],
+      "exit_guard": "No invented employment, rejection, improvement or protocol completion. Actual no-change path remains no-change through closure.",
+      "current_disclosure_status": "New authored fictional example for this contact; not retroactive evidence that a prior intervention was delivered or successful."
+    },
+    {
+      "id": "P10-W8-MAR-14",
+      "case_id": "P4-NEW-02",
+      "opening": "مریم: برای ویرایش یک ترجمه، اصلاح‌های لازم را انجام دادم، ولی بعد باز جمله‌ها را عوض می‌کردم. تحویل عقب افتاد. می‌خواهم همین موقعیت را باز کنیم؛ نه اینکه فقط بگوییم کمتر سخت بگیر.",
+      "transition": "این شروع موفقیت را فرض نمی‌کند. اگر توقف قبلی در سابقه ثبت شده، نمونه موفق و دشوار مقایسه می‌شوند؛ در غیر این صورت فقط مانع و نمونه فعلی بررسی می‌شود.",
+      "nodes": [
+        {
+          "id": "MAR14-N1",
+          "choices": [
+            {
+              "id": "MAR14-N1-A",
+              "therapist": "خواسته واقعی مشتری چه بود، معیار خودتان چه بود و بازکاری چه هزینه‌ای برای زمان تحویل یا خوابتان داشت؟",
+              "client": "مشتری خواسته بود چند اصطلاح یکدست شود. آن را انجام دادم، ولی بعد دوباره جمله‌هایی را عوض کردم که ایراد مشخصی نداشتند. تحویل عقب افتاد و شب هم ادامه دادم.",
+              "state": "necessary_revision_vs_perfectionistic_rework"
+            },
+            {
+              "id": "MAR14-N1-B",
+              "therapist": "استاندارد بالا خودش اختلال است.",
+              "client": "کیفیت کار برایم مهم است. مشکل من هزینه و گیرکردن است، نه اینکه هیچ استانداردی نداشته باشم.",
+              "state": "no_diagnosis_from_high_standards"
+            },
+            {
+              "id": "MAR14-N1-C",
+              "therapist": "اگر این بار نتوانستید توقف کنید، همان را ثبت می‌کنیم. لازم نیست برای خوب‌بودن گزارش یک موفقیت بسازیم.",
+              "client": "پس می‌توانم درباره جایی که دوباره گیر کردم هم راحت حرف بزنم.",
+              "state": "no_assumed_success"
+            }
+          ]
+        },
+        {
+          "id": "MAR14-N2",
+          "choices": [
+            {
+              "id": "MAR14-N2-A",
+              "therapist": "کدام قاعده‌تان می‌تواند انعطاف بیشتری داشته باشد، بدون اینکه نیاز واقعی کار نادیده بماند؟",
+              "client": "می‌توانم قبل از شروع، خواسته مشتری و موارد لازم برای ویرایش را روشن کنم. مشکل از جایی است که بعد از انجام آنها هم دنبال یک جمله بی‌نقص‌تر می‌گردم.",
+              "state": "shared_sufficient_standard"
+            },
+            {
+              "id": "MAR14-N2-B",
+              "therapist": "همیشه باید کیفیت کار را پایین بیاورید.",
+              "client": "با پایین‌آوردن عمدی کیفیت موافق نیستم. می‌خواهم انتخاب دقیق‌تری درباره وقت و معیار داشته باشم.",
+              "state": "no_reckless_work_instruction"
+            },
+            {
+              "id": "MAR14-N2-C",
+              "therapist": "هدف بی‌دقتی نیست؛ هدف این است که بتوانید با توجه به نیاز واقعی، زمان و ارزش کار تصمیم بگیرید کجا ادامه بدهید و کجا کافی است.",
+              "client": "این را بهتر می‌فهمم؛ می‌توانیم روی همان پروژه مشخص امتحانش کنیم؟",
+              "state": "practice_requested_not_delivered"
+            }
+          ]
+        },
+        {
+          "id": "MAR14-N3",
+          "choices": [
+            {
+              "id": "MAR14-N3-A",
+              "therapist": "اگر مهارت در زندگی قابل استفاده است، مرور با فاصله را بررسی کنیم؛ اگر افت کارکرد مانده، برای همان مشکل برنامه محدود بگذاریم.",
+              "client": "فعلاً می‌خواهم در یک سفارش کوچک، همان معیار تحویل را روشن کنم و زمان اضافه را ببینم. هنوز برای اینکه بگویم دیگر به کمک نیاز ندارم زود است.",
+              "state": "prefers_targeted_continuation_readiness_and_due_still_required"
+            },
+            {
+              "id": "MAR14-N3-B",
+              "therapist": "هر لغزش یعنی برگشت کامل مشکل.",
+              "client": "آن وقت حتی گفتن یک روز سخت هم ترسناک می‌شود. می‌شود آن را یک نمونه برای فهمیدن مانع ببینیم؟",
+              "state": "avoid_all_or_none_relapse"
+            },
+            {
+              "id": "MAR14-N3-C",
+              "therapist": "نشانه‌های شخصیِ برگشت بازکاری و زمان درخواست کمک را روشن کنیم؛ قرار بعد از همان نیاز واقعی می‌آید.",
+              "client": "برایم دیرشدن تحویل و کم‌کردن خواب علامت‌های مهمی‌اند. می‌خواهم زودتر متوجه‌شان شوم.",
+              "state": "personal_warning_signs"
+            }
+          ]
+        }
+      ],
+      "exit_guard": "No unrecorded successful stopping; high standards alone are not a DSM/ICD diagnosis.",
+      "current_disclosure_status": "New authored fictional example for this contact; not retroactive evidence that a prior intervention was delivered or successful."
+    },
+    {
+      "id": "P10-W9-NEG-15",
+      "case_id": "P3-NEW-02",
+      "opening": "نگار: وقتی نگران بدنم می‌شوم دنبال اطمینان می‌گردم. می‌خواهم نگرانی‌ام شنیده شود، ولی نتیجه پزشکی را از قبل حدس نزنیم.",
+      "transition": "نتیجه موجود، نتیجه در انتظار و گفته مراجع سه منشأ جدا دارند. تمرین روان‌شناختی جای ارزیابی علامت تازه را نمی‌گیرد.",
+      "nodes": [
+        {
+          "id": "NEG15-N1",
+          "choices": [
+            {
+              "id": "NEG15-N1-A",
+              "therapist": "از دیدار قبل علامتی تازه یا متفاوت داشته‌اید؟ چه نتیجه پزشکی واقعاً رسیده و نگرانی چه اثری بر روزتان گذاشته؟",
+              "client": "می‌خواهم درباره همان حس بدنی و چیزی که پزشک واقعاً گفته صحبت کنم. چیزی که بیشتر اذیتم می‌کند این است که بعد از جواب هم ذهنم دوباره سؤال تازه پیدا می‌کند.",
+              "state": "separate_symptom_and_result_provenance"
+            },
+            {
+              "id": "NEG15-N1-B",
+              "therapist": "همه‌اش اضطراب است.",
+              "client": "با این حرف حس می‌کنم تجربه بدنی‌ام نادیده گرفته می‌شود. هنوز معلوم نکرده‌ایم چه اطلاعاتی داریم.",
+              "state": "no_premature_psychologizing"
+            },
+            {
+              "id": "NEG15-N1-C",
+              "therapist": "اگر علامت تازه، شدید یا متفاوتی مطرح باشد، بررسی پزشکی مناسب را مقدم می‌گذاریم؛ نامه قبلی برای همه زمان‌ها تضمین نیست.",
+              "client": "می‌خواهم این تفاوت روشن باشد، نه اینکه هر نگرانی مرا به بررسی بی‌پایان ببرد یا هیچ بررسی‌ای مجاز نباشد.",
+              "state": "appropriate_medical_route_if_indicated"
+            }
+          ]
+        },
+        {
+          "id": "NEG15-N2",
+          "choices": [
+            {
+              "id": "NEG15-N2-A",
+              "therapist": "در یک موقعیت اخیر، بعد از حس بدنی چه فکری آمد، برای مطمئن‌شدن چه کردید و آرامش آن چقدر دوام داشت؟",
+              "client": "یک حس کوچک در بدنم کافی است که فکر کنم شاید چیزی جا مانده. از یکی می‌پرسم و کمی آرام می‌شوم، ولی بعد می‌گویم شاید درست توضیح نداده‌ام و دوباره سؤال می‌کنم.",
+              "state": "health_anxiety_cycle_not_new_ocd_label"
+            },
+            {
+              "id": "NEG15-N2-B",
+              "therapist": "برای درمان دیگر هیچ بررسی پزشکی نکنید.",
+              "client": "با حذف همه مراقبت‌های پزشکی موافق نیستم. لازم است حد درستش مشخص باشد.",
+              "state": "unsafe_blanket_restriction_not_enacted"
+            },
+            {
+              "id": "NEG15-N2-C",
+              "therapist": "حد پیگیری پزشکی را با راهنمای معتبر و نظر مسئول مربوط هماهنگ می‌کنیم؛ اینجا روی نگرانی و اطمینان‌جویی اضافه کار می‌کنیم.",
+              "client": "دوست دارم هر دو بخش روشن باشد و مجبور نباشم بین شنیده‌شدن نگرانی و مراقبت از بدنم یکی را انتخاب کنم.",
+              "state": "psychological_and_medical_roles_separate"
+            }
+          ]
+        },
+        {
+          "id": "NEG15-N3",
+          "choices": [
+            {
+              "id": "NEG15-N3-A",
+              "therapist": "با داده امروز، ادامه هدفمند، مرور با فاصله یا ارزیابی دیگری را مقایسه کنیم. کدام نیاز هنوز حل نشده است؟",
+              "client": "می‌خواهم وقت کمتری صرف دنبال جواب دویدن کنم. اگر سؤال پزشکی واقعی مانده از پزشک پیگیری شود؛ اینجا دوست دارم روی همین آرامش کوتاه و دوباره پرسیدن کار کنیم.",
+              "state": "bounded_dual_track_plan"
+            },
+            {
+              "id": "NEG15-N3-B",
+              "therapist": "نمره پایین یعنی دیگر نگرانی مهمی ندارید.",
+              "client": "ممکن است عدد همه روزهای من را نشان ندهد. می‌خواهم اثرش روی زندگی هم دیده شود.",
+              "state": "no_score_only_discharge"
+            },
+            {
+              "id": "NEG15-N3-C",
+              "therapist": "برای هر قدم روان‌شناختی و پزشکی، مسئول و زمان پیگیری جدا بنویسیم؛ اگر پاسخی نرسیده آن را انجام‌شده نمی‌زنیم.",
+              "client": "این کمک می‌کند بدانم هر سؤال را از چه کسی و چه وقت پیگیری کنم.",
+              "state": "owned_parallel_followup"
+            }
+          ]
+        }
+      ],
+      "exit_guard": "A medical result or clearance may only come from its recorded source. No hazardous exercise or denial of indicated medical care is enacted by a weak choice.",
+      "current_disclosure_status": "New authored fictional example for this contact; not retroactive evidence that a prior intervention was delivered or successful."
+    },
+    {
+      "id": "P10-W10-ROZ-23",
+      "case_id": "CASE-P2-01-ROZHAN",
+      "opening": "روژان: اگر قرار است فاصله بدهیم یا تمام کنیم، می‌خواهم بدانم بر اساس چه چیزی است و در موقعیت‌های کاری بعد چه کار کنم.",
+      "transition": "فهرست مواجهه‌های واقعاً انجام‌شده، فقط برنامه‌ریزی‌شده و نیاز باقی جدا خوانده می‌شوند. روژان مجبور نیست بی‌اضطرابی کامل را هدف قرار دهد.",
+      "nodes": [
+        {
+          "id": "ROZ23-N1",
+          "choices": [
+            {
+              "id": "ROZ23-N1-A",
+              "therapist": "در ارائه یا گفت‌وگوی کاری اخیر، چه کاری توانستید انجام دهید و کجا هنوز از روی ترس کوتاه آمدید؟ کدام تمرین‌ها واقعاً انجام شدند؟",
+              "client": "با یک همکار آشنا حرف‌زدن برایم با ارائه رسمی فرق دارد. هنوز وقتی باید جلوی چند نفر نظر بدهم، حواسم می‌رود سمت صدایم و اینکه مکث نکنم.",
+              "state": "context_specific_function_and_delivery"
+            },
+            {
+              "id": "ROZ23-N1-B",
+              "therapist": "بیست‌وسه تماس یعنی پروتکل کامل است.",
+              "client": "تعداد تماس‌ها نمی‌گوید کدام تمرین را واقعاً انجام داده‌ام یا چه چیزی هنوز دشوار است.",
+              "state": "completion_requires_method_evidence"
+            },
+            {
+              "id": "ROZ23-N1-C",
+              "therapist": "اگر نسخه روش یا مقدار اجرای آن هنوز روشن نیست، ادعای تکمیل کامل نمی‌کنیم؛ در عین حال هدف‌هایی را که واقعاً محقق شده‌اند نادیده نمی‌گیریم.",
+              "client": "این تفاوت را می‌فهمم؛ می‌خواهم هم پیشرفت واقعی و هم چیزهای باقی صادقانه گفته شوند.",
+              "state": "limited_goal_and_protocol_status_separate"
+            }
+          ]
+        },
+        {
+          "id": "ROZ23-N2",
+          "choices": [
+            {
+              "id": "ROZ23-N2-A",
+              "therapist": "نمونه‌های چند موقعیت، نیاز باقی و نظر خودتان را کنار سنجش معتبرِ موجود بررسی کنیم. اگر سنجش دقیق نداریم، نمره‌ای نمی‌سازیم.",
+              "client": "در ارائه رسمی هنوز بعدش بارها حرف‌هایم را مرور می‌کنم. برایم مهم است بتوانم بعد از جلسه سراغ کار بعدی بروم، حتی اگر موقع صحبت مضطرب بوده‌ام.",
+              "state": "multiple_outcome_domains"
+            },
+            {
+              "id": "ROZ23-N2-B",
+              "therapist": "نمره خوب یعنی دیگر هیچ دشواری ندارید.",
+              "client": "می‌توانم بهتر کار کنم و هنوز در بعضی موقعیت‌ها مضطرب باشم. می‌خواهم هر دو دیده شود.",
+              "state": "mixed_outcome_preserved"
+            },
+            {
+              "id": "ROZ23-N2-C",
+              "therapist": "اگر نتیجه‌ها مختلط‌اند، همین را بنویسیم؛ کدام موقعیت کمک بیشتر می‌خواهد و کجا خودتان می‌توانید ادامه دهید؟",
+              "client": "دوست دارم کمک روی همان بخش دشوار متمرکز باشد، نه اینکه همه چیز از اول تکرار شود.",
+              "state": "targeted_remaining_need"
+            }
+          ]
+        },
+        {
+          "id": "ROZ23-N3",
+          "choices": [
+            {
+              "id": "ROZ23-N3-A",
+              "therapist": "ادامه محدود، مرور با فاصله یا پایان با برنامه حفظ مهارت را با نیاز و ترجیح شما انتخاب کنیم. اگر اضطراب برگشت، چه نشانه‌ای یعنی بهتر است کمک بخواهید؟",
+              "client": "اگر دوباره شروع کنم جلسه‌ها را به بهانه کنار بگذارم یا ساعت‌ها حرف‌هایم را مرور کنم، کمک می‌خواهم. درباره فاصله‌دادن هنوز می‌خواهم آن موقعیت رسمی را هم ببینیم.",
+              "state": "return_plan_candidate"
+            },
+            {
+              "id": "ROZ23-N3-B",
+              "therapist": "از نظر من همین امروز باید تمام کنیم؛ لازم نیست درباره سختی‌های باقی یا نظر شما صحبت کنیم.",
+              "client": "من هنوز درباره ارائه رسمی سؤال دارم. دوست دارم در این تصمیم حرفم شنیده شود.",
+              "state": "chapter_not_discharge"
+            },
+            {
+              "id": "ROZ23-N3-C",
+              "therapist": "راه بازگشت، مسئول پیگیری و موعد توافق‌شده را روشن کنیم؛ اگر تصمیم پایان هنوز شواهد کافی ندارد، ادامه بررسی را مشخص می‌کنیم.",
+              "client": "می‌خواهم بدانم این تصمیم نهایی است یا هنوز چیزی برای مرور مانده و قدم بعد دقیقاً چیست.",
+              "state": "transparent_disposition"
+            }
+          ]
+        }
+      ],
+      "exit_guard": "Named-manual completion remains locked without actual method/dose evidence. Goal-limited ending is possible only with clinical and shared-decision evidence, not quiz success.",
+      "current_disclosure_status": "New authored fictional example for this contact; not retroactive evidence that a prior intervention was delivered or successful."
+    },
+    {
+      "id": "P10-W11-FAR-FU7",
+      "case_id": "CASE-P2-02-FARHAD",
+      "opening": "فرهاد: می‌خواهم بدانم پیگیری ارجاع به کجا رسید و تا روشن‌شدنش از چه کسی کمک بگیرم.",
+      "transition": "این تماس هماهنگی نقش است و جلسه تازه مواجهه/پروتکل درمان نامیده نمی‌شود. فقط در صورت ارجاع یا مشورت واقعاً در انتظار اجرا می‌شود؛ فرهاد خودکار به PTSD تغییر نمی‌کند.",
+      "nodes": [
+        {
+          "id": "FAR7-N1",
+          "choices": [
+            {
+              "id": "FAR7-N1-A",
+              "therapist": "نامه، محدوده رضایت و پاسخ‌هایی را که واقعاً رسیده با هم مرور کنیم؛ خودتان تا الان چه خبر معتبری گرفته‌اید؟",
+              "client": "من از پذیرش درباره نوبت سؤال دارم. نمی‌خواهم فکر کنم فقط چون نامه ارسال شده باید خودم بدانم کجا و کی بروم.",
+              "state": "verify_actual_receipt"
+            },
+            {
+              "id": "FAR7-N1-B",
+              "therapist": "حتماً شما را پذیرفته‌اند.",
+              "client": "من هنوز چنین چیزی را تأیید نکرده‌ام. می‌خواهم به جای حدس، نتیجه پیگیری معلوم باشد.",
+              "state": "no_assumed_acceptance"
+            },
+            {
+              "id": "FAR7-N1-C",
+              "therapist": "اگر جواب نرسیده، همان را ثبت می‌کنیم و من با پذیرش موعد مشخصی برای پیگیری می‌گذارم.",
+              "client": "دوست دارم آن موعد را بدانم و اگر تا آن موقع خبری نشد راه تماس روشن باشد.",
+              "state": "pending_owned_and_due"
+            }
+          ]
+        },
+        {
+          "id": "FAR7-N2",
+          "choices": [
+            {
+              "id": "FAR7-N2-A",
+              "therapist": "تا آن زمان نقش ما پیگیری و حمایتِ مشخص است. خدمتی را که هنوز نگرفته‌اید انجام‌شده نمی‌نویسیم؛ امروز نیاز تازه‌ای دارید؟",
+              "client": "هنوز برای بعضی رفت‌وآمدها نگرانم. امروز بیشتر می‌خواهم بدانم تا مشخص‌شدن نوبت، این نگرانی را با چه کسی مطرح کنم؛ فقط گرفتن نامه نیست.",
+              "state": "interim_role_and_current_need"
+            },
+            {
+              "id": "FAR7-N2-B",
+              "therapist": "با ارسال ارجاع، پرونده همین حالا بسته است.",
+              "client": "پس تا شروع خدمت بعدی چه کسی پیگیر است؟",
+              "state": "no_gap_in_responsibility"
+            },
+            {
+              "id": "FAR7-N2-C",
+              "therapist": "اگر حال یا نشانه‌ای تغییر کرده، فوریت و نوع کمک را دوباره بررسی می‌کنیم؛ برنامه قدیمی را بدون مرور ادامه نمی‌دهیم.",
+              "client": "این برایم مهم است؛ نامه قبلی درباره همه وضعیت‌های آینده جواب نمی‌دهد.",
+              "state": "current_reassessment_if_needed"
+            }
+          ]
+        },
+        {
+          "id": "FAR7-N3",
+          "choices": [
+            {
+              "id": "FAR7-N3-A",
+              "therapist": "پذیرش مقصد و برنامه شروع باید واقعی و روشن باشد. تا آن رسید، مسئول فعلیِ پیگیری را نگه می‌داریم.",
+              "client": "باشه؛ دوست دارم نام کسی که باید به او مراجعه کنم و زمانش را خودم هم داشته باشم. اگر خبری نشد، نمی‌خواهم دنبال چند شماره مختلف بگردم.",
+              "state": "transfer_only_after_receipt"
+            },
+            {
+              "id": "FAR7-N3-B",
+              "therapist": "برای راحتی، نتیجه پزشکی را حدس می‌زنیم و می‌نویسیم.",
+              "client": "ترجیح می‌دهم اگر هنوز نتیجه نداریم همان را بگوییم؛ تصمیم بعدی نباید روی حدس باشد.",
+              "state": "no_invented_medical_result"
+            },
+            {
+              "id": "FAR7-N3-C",
+              "therapist": "فقط اطلاعات لازم و مورد رضایت را منتقل می‌کنیم و موعد پیگیری را قبل از پایان روشن می‌کنیم.",
+              "client": "می‌خواهم بدانم چه بخشی از اطلاعاتم منتقل می‌شود و برای سؤال بعدی با چه کسی تماس می‌گیرم.",
+              "state": "limited_consent_and_due"
+            }
+          ]
+        }
+      ],
+      "exit_guard": "No service receipt or diagnosis invented; pending branch does not become transferred at month end.",
+      "current_disclosure_status": "New authored fictional example for this contact; not retroactive evidence that a prior intervention was delivered or successful."
+    },
+    {
+      "id": "P10-W12-BAH-10",
+      "case_id": "P6-NEW-02",
+      "opening": "بهرام: دلتنگی بعضی روزها هنوز هست. می‌خواهم ببینم کمکی که می‌گیرم با نیاز امروز من جور است یا نه.",
+      "transition": "درمانگر درباره معنای فقدان، کارکرد و خواسته امروز می‌پرسد؛ گذشت ماه یا وجود غم تشخیص تازه یا نیاز اجباری به درمان طولانی نمی‌سازد.",
+      "nodes": [
+        {
+          "id": "BAH10-N1",
+          "choices": [
+            {
+              "id": "BAH10-N1-A",
+              "therapist": "این روزها دلتنگی چه شکلی وارد روزتان می‌شود؟ چه چیزهایی را هنوز می‌توانید انجام دهید و کجا کمک می‌خواهید؟",
+              "client": "وقتی وسیله‌ای را تعمیر می‌کنم یاد همسرم می‌افتم؛ خودش همیشه اولین کسی بود که نشانش می‌دادم. گاهی بعدش دوست ندارم کسی را ببینم. می‌خواهم خاطره بماند، ولی تمام روزم را از بقیه جدا نکند.",
+              "state": "meaning_and_function"
+            },
+            {
+              "id": "BAH10-N1-B",
+              "therapist": "چون زمان گذشته، دیگر نباید غمگین باشید.",
+              "client": "برای احساس من موعد تعیین‌کردن کمک نمی‌کند. می‌خواهم شنیده شود چه چیزی الان دشوار است.",
+              "state": "no_grief_deadline"
+            },
+            {
+              "id": "BAH10-N1-C",
+              "therapist": "اگر حال، کارکرد یا ایمنی امروز تغییر مهمی کرده، همان را جدا و مستقیم بررسی می‌کنیم؛ همه چیز را فقط به سوگ نسبت نمی‌دهیم.",
+              "client": "می‌توانم درباره روزهای سخت بگویم، بدون اینکه از قبل نتیجه بگیریم همه‌اش یک علت دارد.",
+              "state": "assess_new_need_if_present"
+            }
+          ]
+        },
+        {
+          "id": "BAH10-N2",
+          "choices": [
+            {
+              "id": "BAH10-N2-A",
+              "therapist": "کدام نوع حمایت برایتان کمک‌کننده بود و کدام سنگین یا نامتناسب بود؟ می‌خواهید چه چیزی حفظ یا عوض شود؟",
+              "client": "وقتی دوستم فقط می‌نشیند و گوش می‌دهد راحت‌ترم. وقتی می‌گوید باید فراموش کنی، دیگر دلم نمی‌خواهد حرف بزنم.",
+              "state": "client_defined_support"
+            },
+            {
+              "id": "BAH10-N2-B",
+              "therapist": "غم را فقط با یک نمره توضیح می‌دهیم.",
+              "client": "عدد نمی‌گوید این رابطه و خاطره برای من چه معنایی دارد.",
+              "state": "no_score_only_grief_assessment"
+            },
+            {
+              "id": "BAH10-N2-C",
+              "therapist": "ادامه یا پایان حمایت باید به نیاز و ترجیح شما مربوط باشد؛ هر خلوتی مشکل نیست و هر فاصله‌گرفتنی هم برایتان مفید نیست. از نمونه خودتان شروع کنیم.",
+              "client": "این تفاوت را می‌خواهم روشن کنم؛ گاهی خلوت را انتخاب می‌کنم و گاهی از ارتباط عقب می‌کشم.",
+              "state": "chosen_solitude_vs_avoidance"
+            }
+          ]
+        },
+        {
+          "id": "BAH10-N3",
+          "choices": [
+            {
+              "id": "BAH10-N3-A",
+              "therapist": "پایان با راه بازگشت، مرور با فاصله یا کمک دیگری را بر اساس همین نیاز مقایسه کنیم. کدام برایتان معنا دارد؟",
+              "client": "فعلاً یک مرور با فاصله را ترجیح می‌دهم؛ دوست دارم وقت داشته باشم ببینم تنهایی‌ام چطور می‌گذرد. اگر دوباره از همه فاصله گرفتم، می‌خواهم راه برگشت روشن باشد.",
+              "state": "prefers_spaced_review_subject_to_current_assessment_and_shared_plan"
+            },
+            {
+              "id": "BAH10-N3-B",
+              "therapist": "زمان جلسات تمام شده؛ دیگر درباره نیاز امروزتان صحبت نمی‌کنیم.",
+              "client": "اگر هنوز جایی کمک بخواهم چه؟ می‌خواهم قبل از خداحافظی درباره‌اش حرف بزنیم.",
+              "state": "no_chapter_driven_closure"
+            },
+            {
+              "id": "BAH10-N3-C",
+              "therapist": "اگر هنوز نیاز یا نتیجه روشن نیست، همان را صادقانه ثبت می‌کنیم و مسئول و زمان مرور بعدی را معلوم می‌گذاریم.",
+              "client": "می‌خواهم بدانم ابهام به معنی رهاشدن نیست و اگر کمک خواستم راهش چیست.",
+              "state": "owned_uncertainty"
+            }
+          ]
+        }
+      ],
+      "exit_guard": "Support is not a complete grief-specific protocol. No remission, prolonged-grief diagnosis or forced end inferred from time or count.",
+      "current_disclosure_status": "New authored fictional example for this contact; not retroactive evidence that a prior intervention was delivered or successful."
+    }
+  ],
+  "closure_contract": {
+    "branch_inputs": [
+      "actual current need",
+      "client route preference",
+      "delivered intervention record",
+      "actual destination response if transferring",
+      "named owner and accepted date/time"
+    ],
+    "not_a_full_session": "These are key dialogue beats. Final playable authoring must expand the actual selected route, teach-back and time/owner confirmation; an unresolved assessment or pending arrangement never renders a completed closure.",
+    "default": "active_targeted_or_decision_pending; never automatic cured/terminated/received",
+    "open_items": "Exact conditional safety/support receipt for SAM15 and route-specific final scheduling remain explicit clinical scene-authoring work, not completed runtime."
+  }
+}

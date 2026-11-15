@@ -1,0 +1,68 @@
+# نمونه بازبینی مرحله اول روان پلاس
+
+این پوشه یک نمونه محلی سبک برای بازبینی محسن است، نه کد تولید بازی نهایی.
+
+## اجرا
+
+```text
+npm install
+npm run dev
+```
+
+نشانی پیش‌فرض: `http://127.0.0.1:5173/` است. اگر این درگاه اشغال باشد، Vite نشانی بعدی مثل `5174` را در پنجره اجرا اعلام می‌کند.
+
+برای پاک‌کردن فقط ذخیره محلی همین نمونه و شروع مسیر از ابتدا:
+
+```text
+http://127.0.0.1:5173/?restart=1
+```
+
+برای دیدن مستقیم هر نما در حالت توسعه از پارامتر `review` استفاده می‌شود؛ برای نمونه:
+
+```text
+http://127.0.0.1:5173/?review=story-intro
+http://127.0.0.1:5173/?review=character
+http://127.0.0.1:5173/?review=resume
+http://127.0.0.1:5173/?review=applications
+http://127.0.0.1:5173/?review=interview-prep
+http://127.0.0.1:5173/?review=interview
+http://127.0.0.1:5173/?review=offer
+http://127.0.0.1:5173/?review=contract
+http://127.0.0.1:5173/?review=orientation
+http://127.0.0.1:5173/?review=orientation&tour=reception
+http://127.0.0.1:5173/?review=orientation&tour=team
+http://127.0.0.1:5173/?review=orientation&tour=rooms
+http://127.0.0.1:5173/?review=orientation&tour=record
+http://127.0.0.1:5173/?review=readiness
+http://127.0.0.1:5173/?review=first-case
+http://127.0.0.1:5173/?review=case-review
+http://127.0.0.1:5173/?review=clinical-session
+http://127.0.0.1:5173/?review=case-note
+http://127.0.0.1:5173/?review=supervision
+http://127.0.0.1:5173/?review=probation-month
+http://127.0.0.1:5173/?review=month-review
+http://127.0.0.1:5173/?review=phase-one-complete
+```
+
+## کنترل ساخت
+
+```text
+npm run build
+```
+
+## مرز نمونه
+
+- تصویر ثابت + متن + انتخاب؛ بدون صدا و حرکت آزاد سه‌بعدی.
+- همه تعامل‌ها authored هستند؛ AI زمان اجرا وجود ندارد.
+- برای بازبینی فعلی، پیشرفت فقط تا وقتی همان صفحه باز است نگه داشته می‌شود؛ با بارگذاری دوباره، بازی از آغاز شروع می‌شود.
+- پوشه `dist` خروجی وب ایستا برای بررسی و اتصال فنی بعدی به سایت روان‌پلاس است؛ هنوز روی سایت واقعی منتشر نشده است.
+- معماری ذخیره نهایی، سرویس آنلاین، حقوق داده واقعی و پرداخت جزو این نمونه نیستند.
+
+گزارش‌ها:
+
+- `docs/implementation/prototypes/ROUND-195-IMAGE-BASED-PHASE-01-REVIEW-PROTOTYPE.md`
+- `docs/implementation/prototypes/ROUND-196-FIRST-CLINICAL-LOOP-REVIEW-PROTOTYPE.md`
+- `docs/implementation/prototypes/ROUND-197-ONBOARDING-JOB-SEARCH-AND-SESSION-EXPANSION.md`
+- `docs/implementation/prototypes/ROUND-198-TOUR-ASSETS-AND-AVATAR-SIMPLIFICATION.md`
+- `docs/implementation/prototypes/ROUND-199-CHARACTER-TO-RESUME-FLOW-FIX.md`
+- `docs/implementation/prototypes/ROUND-200-WEB-CHAPTER-ONE-COMPLETE-PROTOTYPE.md`

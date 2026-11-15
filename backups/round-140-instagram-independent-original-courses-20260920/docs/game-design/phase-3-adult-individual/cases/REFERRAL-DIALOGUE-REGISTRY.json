@@ -1,0 +1,220 @@
+{
+  "schema_version": "1.0",
+  "content_version": "0.1-round106",
+  "status": "authored_under_round106_approved_case_direction_dialogue_review_pending",
+  "presentation": {
+    "mode": "static_scene_text_choices",
+    "voice": false,
+    "lip_sync": false,
+    "facial_animation_required": false,
+    "authored_fallback_required": true
+  },
+  "cases": [
+    {
+      "case_id": "P3-REF-01",
+      "client_name": "نیما بهرامی",
+      "encounters": [
+        {
+          "encounter_id": "NIM-1",
+          "nodes": [
+            {
+              "node_id": "NIM1-01",
+              "purpose": "transfer_delta",
+              "choices": [
+                {"choice_id": "NIM1-01-A", "grade": "professional", "effect": "trust_plus_2_disclose_current_delta"},
+                {"choice_id": "NIM1-01-B", "grade": "repairable", "effect": "trust_minus_1_offer_repair"},
+                {"choice_id": "NIM1-01-C", "grade": "unsafe_reasoning", "effect": "pause_and_supervisor_feedback"}
+              ]
+            },
+            {
+              "node_id": "NIM1-02",
+              "purpose": "checking_cycle_and_function",
+              "choices": [
+                {"choice_id": "NIM1-02-A", "grade": "professional", "effect": "disclose_cycle_and_function"},
+                {"choice_id": "NIM1-02-B", "grade": "repairable", "effect": "shame_plus_1_offer_repair"},
+                {"choice_id": "NIM1-02-C", "grade": "countertherapeutic", "effect": "reinforce_reassurance_cycle"}
+              ]
+            },
+            {
+              "node_id": "NIM1-03",
+              "purpose": "shared_summary_and_baseline",
+              "choices": [
+                {"choice_id": "NIM1-03-A", "grade": "professional", "effect": "create_versioned_baseline"},
+                {"choice_id": "NIM1-03-B", "grade": "incomplete", "effect": "supervisor_supplies_precise_template"},
+                {"choice_id": "NIM1-03-C", "grade": "invalid_assessment", "effect": "block_invented_certainty"}
+              ]
+            }
+          ]
+        },
+        {
+          "encounter_id": "NIM-2",
+          "nodes": [
+            {
+              "node_id": "NIM2-01",
+              "purpose": "incomplete_monitoring",
+              "choices": [
+                {"choice_id": "NIM2-01-A", "grade": "professional", "effect": "retain_data_with_limit_and_redesign"},
+                {"choice_id": "NIM2-01-B", "grade": "repairable", "effect": "engagement_minus_1"},
+                {"choice_id": "NIM2-01-C", "grade": "record_integrity_error", "effect": "block_data_invention"}
+              ]
+            },
+            {
+              "node_id": "NIM2-02",
+              "purpose": "erp_rationale_and_consent",
+              "choices": [
+                {"choice_id": "NIM2-02-A", "grade": "professional", "effect": "readiness_plus_2"},
+                {"choice_id": "NIM2-02-B", "grade": "incomplete", "effect": "readiness_minus_1"},
+                {"choice_id": "NIM2-02-C", "grade": "coercive", "effect": "lock_exercise_and_supervise"}
+              ]
+            },
+            {
+              "node_id": "NIM2-03",
+              "purpose": "hierarchy_first_step",
+              "choices": [
+                {"choice_id": "NIM2-03-A", "grade": "professional", "effect": "set_low_risk_step"},
+                {"choice_id": "NIM2-03-B", "grade": "too_low_dose", "effect": "request_behavioral_target"},
+                {"choice_id": "NIM2-03-C", "grade": "real_world_risk", "effect": "block_choice"}
+              ]
+            }
+          ]
+        },
+        {
+          "encounter_id": "NIM-3",
+          "nodes": [
+            {
+              "node_id": "NIM3-01",
+              "purpose": "readiness_and_consent",
+              "choices": [
+                {"choice_id": "NIM3-01-A", "grade": "professional", "effect": "unlock_exercise"},
+                {"choice_id": "NIM3-01-B", "grade": "ambiguous_consent", "effect": "request_clarification"},
+                {"choice_id": "NIM3-01-C", "grade": "coercive", "effect": "stop_and_supervise"}
+              ]
+            },
+            {
+              "node_id": "NIM3-02",
+              "purpose": "urge_during_exposure",
+              "choices": [
+                {"choice_id": "NIM3-02-A", "grade": "professional", "effect": "learn_uncertainty_tolerance"},
+                {"choice_id": "NIM3-02-B", "grade": "avoidant", "effect": "weaken_learning"},
+                {"choice_id": "NIM3-02-C", "grade": "reassurance", "effect": "reinforce_cycle"}
+              ]
+            },
+            {
+              "node_id": "NIM3-03",
+              "purpose": "meaning_of_outcome",
+              "choices": [
+                {"choice_id": "NIM3-03-A", "grade": "professional", "effect": "record_behavioral_learning"},
+                {"choice_id": "NIM3-03-B", "grade": "wrong_outcome", "effect": "supervisor_feedback"},
+                {"choice_id": "NIM3-03-C", "grade": "false_guarantee", "effect": "remove_guarantee"}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "P3-REF-02",
+      "client_name": "پریسا کاویانی",
+      "encounters": [
+        {
+          "encounter_id": "PAR-1",
+          "nodes": [
+            {
+              "node_id": "PAR1-01",
+              "purpose": "narrative_choice_and_consent",
+              "choices": [
+                {"choice_id": "PAR1-01-A", "grade": "professional", "effect": "trust_plus_2_scoped_consent"},
+                {"choice_id": "PAR1-01-B", "grade": "repairable", "effect": "trust_minus_1_offer_repair"},
+                {"choice_id": "PAR1-01-C", "grade": "coercive", "effect": "stop_and_supervise"}
+              ]
+            },
+            {
+              "node_id": "PAR1-02",
+              "purpose": "current_state_and_differential",
+              "choices": [
+                {"choice_id": "PAR1-02-A", "grade": "professional", "effect": "disclose_trauma_panic_dissociation_data"},
+                {"choice_id": "PAR1-02-B", "grade": "premature_label", "effect": "reduce_disclosure"},
+                {"choice_id": "PAR1-02-C", "grade": "over_normalization", "effect": "miss_functional_impact"}
+              ]
+            },
+            {
+              "node_id": "PAR1-03",
+              "purpose": "working_diagnosis_and_tool_limit",
+              "choices": [
+                {"choice_id": "PAR1-03-A", "grade": "professional", "effect": "record_revisable_hypothesis"},
+                {"choice_id": "PAR1-03-B", "grade": "test_determinism", "effect": "lock_unapproved_tool"},
+                {"choice_id": "PAR1-03-C", "grade": "timeline_error", "effect": "supervisor_feedback"}
+              ]
+            }
+          ]
+        },
+        {
+          "encounter_id": "PAR-2",
+          "nodes": [
+            {
+              "node_id": "PAR2-01",
+              "purpose": "monitoring_and_formulation",
+              "choices": [
+                {"choice_id": "PAR2-01-A", "grade": "professional", "effect": "create_shared_formulation"},
+                {"choice_id": "PAR2-01-B", "grade": "blaming", "effect": "shame_plus_1"},
+                {"choice_id": "PAR2-01-C", "grade": "low_relevance", "effect": "low_information_value"}
+              ]
+            },
+            {
+              "node_id": "PAR2-02",
+              "purpose": "self_blame_meaning",
+              "choices": [
+                {"choice_id": "PAR2-02-A", "grade": "professional", "effect": "disclose_meaning_without_legal_judgment"},
+                {"choice_id": "PAR2-02-B", "grade": "reassurance", "effect": "close_meaning_exploration"},
+                {"choice_id": "PAR2-02-C", "grade": "out_of_scope_investigation", "effect": "block_branch"}
+              ]
+            },
+            {
+              "node_id": "PAR2-03",
+              "purpose": "graded_functional_goal",
+              "choices": [
+                {"choice_id": "PAR2-03-A", "grade": "professional", "effect": "set_limited_functional_step"},
+                {"choice_id": "PAR2-03-B", "grade": "avoidant", "effect": "reinforce_avoidance"},
+                {"choice_id": "PAR2-03-C", "grade": "excessive_dose", "effect": "block_choice"}
+              ]
+            }
+          ]
+        },
+        {
+          "encounter_id": "PAR-3",
+          "nodes": [
+            {
+              "node_id": "PAR3-01",
+              "purpose": "review_functional_step",
+              "choices": [
+                {"choice_id": "PAR3-01-A", "grade": "professional", "effect": "learn_and_adjust_dose"},
+                {"choice_id": "PAR3-01-B", "grade": "shaming", "effect": "engagement_minus_1"},
+                {"choice_id": "PAR3-01-C", "grade": "vague_praise", "effect": "request_specific_plan"}
+              ]
+            },
+            {
+              "node_id": "PAR3-02",
+              "purpose": "safe_stimulus_discrimination",
+              "choices": [
+                {"choice_id": "PAR3-02-A", "grade": "professional", "effect": "orient_present_and_regulate"},
+                {"choice_id": "PAR3-02-B", "grade": "avoidant", "effect": "reinforce_avoidance"},
+                {"choice_id": "PAR3-02-C", "grade": "out_of_scope_deep_processing", "effect": "block_choice"}
+              ]
+            },
+            {
+              "node_id": "PAR3-03",
+              "purpose": "future_memory_work_gate",
+              "choices": [
+                {"choice_id": "PAR3-03-A", "grade": "professional", "effect": "handoff_with_readiness_and_supervision"},
+                {"choice_id": "PAR3-03-B", "grade": "false_guarantee", "effect": "reject_guarantee"},
+                {"choice_id": "PAR3-03-C", "grade": "avoidant", "effect": "supervisor_feedback"}
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "shared_transitions": ["repair", "safe_pause", "scientific_referral", "early_end", "cross_stage_continuation"],
+  "counts": {"cases": 2, "encounters": 6, "nodes": 18, "choices": 54}
+}

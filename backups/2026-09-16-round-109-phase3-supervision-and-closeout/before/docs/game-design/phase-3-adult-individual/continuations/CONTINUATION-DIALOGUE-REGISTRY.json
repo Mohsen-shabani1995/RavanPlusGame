@@ -1,0 +1,48 @@
+{
+  "package_id": "RPG-P3-CONTINUATIONS-ROUND108",
+  "schema_version": "1.0",
+  "status": "authored_pending_mohsen_content_review_and_independent_clinical_validation",
+  "presentation": {"scene":"static_realistic_image","dialogue":"text","choice_mode":"three_authored_options","voice":false,"lip_sync":false,"facial_animation":false},
+  "cases": [
+    {"id":"ARASH","contacts":[6,7,8],"source_ids":["KB-BA-MARTELL-2010","NICE-DEP-NG222"]},
+    {"id":"ROZHAN","contacts":[4,5,6,7],"source_ids":["KB-SAD-HOPE","NICE-SAD-CG159"]},
+    {"id":"FARHAD","contacts":[4,5,6,7],"source_ids":["KB-PANIC-MANUAL","NICE-PANIC-CG113"]},
+    {"id":"SHIVA","contacts":[3,4,5,6],"source_ids":["KB-SLEEP-HANDBOOK-2006","KB-SLEEP-NHLBI","AASM-CBTI-2021"]}
+  ],
+  "encounters": [
+    {"id":"ARA6","calendar_id":"P3-W1-ARA-06","case":"ARASH","contact":6,"minutes":45,"nodes":["ARA6-01","ARA6-02","ARA6-03"]},
+    {"id":"ARA7","calendar_id":"P3-W2-ARA-07","case":"ARASH","contact":7,"minutes":45,"nodes":["ARA7-01","ARA7-02","ARA7-03"]},
+    {"id":"ARA8","calendar_id":"P3-W3-ARA-08","case":"ARASH","contact":8,"minutes":45,"nodes":["ARA8-01","ARA8-02","ARA8-03"]},
+    {"id":"ROZ4","calendar_id":"P3-W1-ROZ-04","case":"ROZHAN","contact":4,"minutes":90,"nodes":["ROZ4-01","ROZ4-02","ROZ4-03"]},
+    {"id":"ROZ5","calendar_id":"P3-W2-ROZ-05","case":"ROZHAN","contact":5,"minutes":60,"nodes":["ROZ5-01","ROZ5-02","ROZ5-03"]},
+    {"id":"ROZ6","calendar_id":"P3-W3-ROZ-06","case":"ROZHAN","contact":6,"minutes":60,"nodes":["ROZ6-01","ROZ6-02","ROZ6-03"]},
+    {"id":"ROZ7","calendar_id":"P3-W4-ROZ-07","case":"ROZHAN","contact":7,"minutes":60,"nodes":["ROZ7-01","ROZ7-02","ROZ7-03"]},
+    {"id":"FAR4","calendar_id":"P3-W1-FAR-04","case":"FARHAD","contact":4,"minutes":60,"nodes":["FAR4-01","FAR4-02","FAR4-03"]},
+    {"id":"FAR5","calendar_id":"P3-W2-FAR-05","case":"FARHAD","contact":5,"minutes":60,"nodes":["FAR5-01","FAR5-02","FAR5-03"]},
+    {"id":"FAR6","calendar_id":"P3-W3-FAR-06","case":"FARHAD","contact":6,"minutes":60,"nodes":["FAR6-01","FAR6-02","FAR6-03"]},
+    {"id":"FAR7","calendar_id":"P3-W4-FAR-07","case":"FARHAD","contact":7,"minutes":60,"nodes":["FAR7-01","FAR7-02","FAR7-03"]},
+    {"id":"SHI3","calendar_id":"P3-W1-SHI-03","case":"SHIVA","contact":3,"minutes":45,"nodes":["SHI3-01","SHI3-02","SHI3-03"]},
+    {"id":"SHI4","calendar_id":"P3-W2-SHI-04","case":"SHIVA","contact":4,"minutes":45,"nodes":["SHI4-01","SHI4-02","SHI4-03"]},
+    {"id":"SHI5","calendar_id":"P3-W3-SHI-05","case":"SHIVA","contact":5,"minutes":45,"nodes":["SHI5-01","SHI5-02","SHI5-03"]},
+    {"id":"SHI6","calendar_id":"P3-W4-SHI-06","case":"SHIVA","contact":6,"minutes":45,"nodes":["SHI6-01","SHI6-02","SHI6-03"]}
+  ],
+  "nodes": [
+    {"id":"ARA6-01","kind":"delta","choices":["ARA6-01-P","ARA6-01-C","ARA6-01-N"]},{"id":"ARA6-02","kind":"formulation","choices":["ARA6-02-P","ARA6-02-C","ARA6-02-N"]},{"id":"ARA6-03","kind":"plan","choices":["ARA6-03-P","ARA6-03-C","ARA6-03-N"]},
+    {"id":"ARA7-01","kind":"outcome","choices":["ARA7-01-P","ARA7-01-C","ARA7-01-N"]},{"id":"ARA7-02","kind":"formulation","choices":["ARA7-02-P","ARA7-02-C","ARA7-02-N"]},{"id":"ARA7-03","kind":"plan","choices":["ARA7-03-P","ARA7-03-C","ARA7-03-N"]},
+    {"id":"ARA8-01","kind":"review","choices":["ARA8-01-P","ARA8-01-C","ARA8-01-N"]},{"id":"ARA8-02","kind":"need","choices":["ARA8-02-P","ARA8-02-C","ARA8-02-N"]},{"id":"ARA8-03","kind":"continuity","choices":["ARA8-03-P","ARA8-03-C","ARA8-03-N"]},
+    {"id":"ROZ4-01","kind":"outcome","choices":["ROZ4-01-P","ROZ4-01-C","ROZ4-01-N"]},{"id":"ROZ4-02","kind":"experiment","choices":["ROZ4-02-P","ROZ4-02-C","ROZ4-02-N"]},{"id":"ROZ4-03","kind":"debrief","choices":["ROZ4-03-P","ROZ4-03-C","ROZ4-03-N"]},
+    {"id":"ROZ5-01","kind":"safety_behavior","choices":["ROZ5-01-P","ROZ5-01-C","ROZ5-01-N"]},{"id":"ROZ5-02","kind":"post_event","choices":["ROZ5-02-P","ROZ5-02-C","ROZ5-02-N"]},{"id":"ROZ5-03","kind":"plan","choices":["ROZ5-03-P","ROZ5-03-C","ROZ5-03-N"]},
+    {"id":"ROZ6-01","kind":"hierarchy","choices":["ROZ6-01-P","ROZ6-01-C","ROZ6-01-N"]},{"id":"ROZ6-02","kind":"experiment","choices":["ROZ6-02-P","ROZ6-02-C","ROZ6-02-N"]},{"id":"ROZ6-03","kind":"coping","choices":["ROZ6-03-P","ROZ6-03-C","ROZ6-03-N"]},
+    {"id":"ROZ7-01","kind":"review","choices":["ROZ7-01-P","ROZ7-01-C","ROZ7-01-N"]},{"id":"ROZ7-02","kind":"goal","choices":["ROZ7-02-P","ROZ7-02-C","ROZ7-02-N"]},{"id":"ROZ7-03","kind":"continuity","choices":["ROZ7-03-P","ROZ7-03-C","ROZ7-03-N"]},
+    {"id":"FAR4-01","kind":"medical_delta","choices":["FAR4-01-P","FAR4-01-C","FAR4-01-N"]},{"id":"FAR4-02","kind":"formulation","choices":["FAR4-02-P","FAR4-02-C","FAR4-02-N"]},{"id":"FAR4-03","kind":"plan","choices":["FAR4-03-P","FAR4-03-C","FAR4-03-N"]},
+    {"id":"FAR5-01","kind":"outcome","choices":["FAR5-01-P","FAR5-01-C","FAR5-01-N"]},{"id":"FAR5-02","kind":"safety_behavior","choices":["FAR5-02-P","FAR5-02-C","FAR5-02-N"]},{"id":"FAR5-03","kind":"plan","choices":["FAR5-03-P","FAR5-03-C","FAR5-03-N"]},
+    {"id":"FAR6-01","kind":"medical_delta","choices":["FAR6-01-P","FAR6-01-C","FAR6-01-N"]},{"id":"FAR6-02","kind":"formulation","choices":["FAR6-02-P","FAR6-02-C","FAR6-02-N"]},{"id":"FAR6-03","kind":"triage","choices":["FAR6-03-P","FAR6-03-C","FAR6-03-N"]},
+    {"id":"FAR7-01","kind":"review","choices":["FAR7-01-P","FAR7-01-C","FAR7-01-N"]},{"id":"FAR7-02","kind":"goal","choices":["FAR7-02-P","FAR7-02-C","FAR7-02-N"]},{"id":"FAR7-03","kind":"continuity","choices":["FAR7-03-P","FAR7-03-C","FAR7-03-N"]},
+    {"id":"SHI3-01","kind":"data_quality","choices":["SHI3-01-P","SHI3-01-C","SHI3-01-N"]},{"id":"SHI3-02","kind":"medical_safety","choices":["SHI3-02-P","SHI3-02-C","SHI3-02-N"]},{"id":"SHI3-03","kind":"plan","choices":["SHI3-03-P","SHI3-03-C","SHI3-03-N"]},
+    {"id":"SHI4-01","kind":"outcome","choices":["SHI4-01-P","SHI4-01-C","SHI4-01-N"]},{"id":"SHI4-02","kind":"formulation","choices":["SHI4-02-P","SHI4-02-C","SHI4-02-N"]},{"id":"SHI4-03","kind":"plan","choices":["SHI4-03-P","SHI4-03-C","SHI4-03-N"]},
+    {"id":"SHI5-01","kind":"formulation","choices":["SHI5-01-P","SHI5-01-C","SHI5-01-N"]},{"id":"SHI5-02","kind":"medical_safety","choices":["SHI5-02-P","SHI5-02-C","SHI5-02-N"]},{"id":"SHI5-03","kind":"plan","choices":["SHI5-03-P","SHI5-03-C","SHI5-03-N"]},
+    {"id":"SHI6-01","kind":"review","choices":["SHI6-01-P","SHI6-01-C","SHI6-01-N"]},{"id":"SHI6-02","kind":"need","choices":["SHI6-02-P","SHI6-02-C","SHI6-02-N"]},{"id":"SHI6-03","kind":"continuity","choices":["SHI6-03-P","SHI6-03-C","SHI6-03-N"]}
+  ],
+  "routes": {"repair":"REPAIR","safety":"SAFE","medical":"MED","referral":"REFERRAL","early_end":"EARLY_END"},
+  "counts": {"cases":4,"encounters":15,"nodes":45,"choices":135}
+}

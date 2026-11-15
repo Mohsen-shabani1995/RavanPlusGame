@@ -1,0 +1,364 @@
+{
+  "package_id": "P5-CONTINUATION-NIMA-PARISA-ROUND125B",
+  "document_role": "authoring_index_not_executable_runtime",
+  "status": "draft_within_approved_continuity_independent_validation_pending",
+  "source_audit": "../research/SOURCE-AUDIT-ROUND-125B-NIMA-PARISA.md",
+  "contract": "CONTINUATION-CONTRACT-V1.md",
+  "clinical_release_gaps": [
+    "trauma_validated_manual_version_and_component_review",
+    "independent_erp_and_trauma_review",
+    "exact_version_standardized_instruments",
+    "prior_phase_gap_and_received_dose_audit"
+  ],
+  "encounters": [
+    {
+      "encounter_id": "P5-W1-NIM-13",
+      "case_id": "P3-REF-01",
+      "contact_number_if_all_predecessors_attended": 13,
+      "predecessor": "P4-W6-NIM-12",
+      "week": 1,
+      "day": 1,
+      "planned_contact_minutes": 60,
+      "planned_method_minutes": 30,
+      "received_minutes": null,
+      "document": "NIMA-CONTACTS-13-16-V1.md",
+      "preread_required": true,
+      "method_release_gate": null,
+      "nodes": [
+        {
+          "node_id": "NIM13-N1",
+          "choice_ids": [
+            "NIM13-N1-A",
+            "NIM13-N1-B",
+            "NIM13-N1-C"
+          ]
+        },
+        {
+          "node_id": "NIM13-N2",
+          "choice_ids": [
+            "NIM13-N2-A",
+            "NIM13-N2-B",
+            "NIM13-N2-C"
+          ]
+        },
+        {
+          "node_id": "NIM13-N3",
+          "choice_ids": [
+            "NIM13-N3-A",
+            "NIM13-N3-B",
+            "NIM13-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "encounter_id": "P5-W2-NIM-14",
+      "case_id": "P3-REF-01",
+      "contact_number_if_all_predecessors_attended": 14,
+      "predecessor": "P5-W1-NIM-13",
+      "week": 2,
+      "day": 8,
+      "planned_contact_minutes": 60,
+      "planned_method_minutes": 35,
+      "received_minutes": null,
+      "document": "NIMA-CONTACTS-13-16-V1.md",
+      "preread_required": true,
+      "method_release_gate": null,
+      "nodes": [
+        {
+          "node_id": "NIM14-N1",
+          "choice_ids": [
+            "NIM14-N1-A",
+            "NIM14-N1-B",
+            "NIM14-N1-C"
+          ]
+        },
+        {
+          "node_id": "NIM14-N2",
+          "choice_ids": [
+            "NIM14-N2-A",
+            "NIM14-N2-B",
+            "NIM14-N2-C"
+          ]
+        },
+        {
+          "node_id": "NIM14-N3",
+          "choice_ids": [
+            "NIM14-N3-A",
+            "NIM14-N3-B",
+            "NIM14-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "encounter_id": "P5-W3-NIM-15",
+      "case_id": "P3-REF-01",
+      "contact_number_if_all_predecessors_attended": 15,
+      "predecessor": "P5-W2-NIM-14",
+      "week": 3,
+      "day": 15,
+      "planned_contact_minutes": 60,
+      "planned_method_minutes": 35,
+      "received_minutes": null,
+      "document": "NIMA-CONTACTS-13-16-V1.md",
+      "preread_required": true,
+      "method_release_gate": null,
+      "nodes": [
+        {
+          "node_id": "NIM15-N1",
+          "choice_ids": [
+            "NIM15-N1-A",
+            "NIM15-N1-B",
+            "NIM15-N1-C"
+          ]
+        },
+        {
+          "node_id": "NIM15-N2",
+          "choice_ids": [
+            "NIM15-N2-A",
+            "NIM15-N2-B",
+            "NIM15-N2-C"
+          ]
+        },
+        {
+          "node_id": "NIM15-N3",
+          "choice_ids": [
+            "NIM15-N3-A",
+            "NIM15-N3-B",
+            "NIM15-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "encounter_id": "P5-W4-NIM-16",
+      "case_id": "P3-REF-01",
+      "contact_number_if_all_predecessors_attended": 16,
+      "predecessor": "P5-W3-NIM-15",
+      "week": 4,
+      "day": 22,
+      "planned_contact_minutes": 60,
+      "planned_method_minutes": 30,
+      "received_minutes": null,
+      "document": "NIMA-CONTACTS-13-16-V1.md",
+      "preread_required": true,
+      "method_release_gate": null,
+      "nodes": [
+        {
+          "node_id": "NIM16-N1",
+          "choice_ids": [
+            "NIM16-N1-A",
+            "NIM16-N1-B",
+            "NIM16-N1-C"
+          ]
+        },
+        {
+          "node_id": "NIM16-N2",
+          "choice_ids": [
+            "NIM16-N2-A",
+            "NIM16-N2-B",
+            "NIM16-N2-C"
+          ]
+        },
+        {
+          "node_id": "NIM16-N3",
+          "choice_ids": [
+            "NIM16-N3-A",
+            "NIM16-N3-B",
+            "NIM16-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "encounter_id": "P5-W1-PAR-11",
+      "case_id": "P3-REF-02",
+      "contact_number_if_all_predecessors_attended": 11,
+      "predecessor": "P4-W7-PAR-10",
+      "week": 1,
+      "day": 1,
+      "planned_contact_minutes": 60,
+      "planned_method_minutes": 30,
+      "received_minutes": null,
+      "document": "PARISA-CONTACTS-11-14-V1.md",
+      "preread_required": true,
+      "method_release_gate": "trauma_component_release_enabled",
+      "nodes": [
+        {
+          "node_id": "PAR11-N1",
+          "choice_ids": [
+            "PAR11-N1-A",
+            "PAR11-N1-B",
+            "PAR11-N1-C"
+          ]
+        },
+        {
+          "node_id": "PAR11-N2",
+          "choice_ids": [
+            "PAR11-N2-A",
+            "PAR11-N2-B",
+            "PAR11-N2-C"
+          ]
+        },
+        {
+          "node_id": "PAR11-N3",
+          "choice_ids": [
+            "PAR11-N3-A",
+            "PAR11-N3-B",
+            "PAR11-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "encounter_id": "P5-W2-PAR-12",
+      "case_id": "P3-REF-02",
+      "contact_number_if_all_predecessors_attended": 12,
+      "predecessor": "P5-W1-PAR-11",
+      "week": 2,
+      "day": 8,
+      "planned_contact_minutes": 60,
+      "planned_method_minutes": 35,
+      "received_minutes": null,
+      "document": "PARISA-CONTACTS-11-14-V1.md",
+      "preread_required": true,
+      "method_release_gate": "trauma_component_release_enabled",
+      "nodes": [
+        {
+          "node_id": "PAR12-N1",
+          "choice_ids": [
+            "PAR12-N1-A",
+            "PAR12-N1-B",
+            "PAR12-N1-C"
+          ]
+        },
+        {
+          "node_id": "PAR12-N2",
+          "choice_ids": [
+            "PAR12-N2-A",
+            "PAR12-N2-B",
+            "PAR12-N2-C"
+          ]
+        },
+        {
+          "node_id": "PAR12-N3",
+          "choice_ids": [
+            "PAR12-N3-A",
+            "PAR12-N3-B",
+            "PAR12-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "encounter_id": "P5-W3-PAR-13",
+      "case_id": "P3-REF-02",
+      "contact_number_if_all_predecessors_attended": 13,
+      "predecessor": "P5-W2-PAR-12",
+      "week": 3,
+      "day": 15,
+      "planned_contact_minutes": 60,
+      "planned_method_minutes": 35,
+      "received_minutes": null,
+      "document": "PARISA-CONTACTS-11-14-V1.md",
+      "preread_required": true,
+      "method_release_gate": "trauma_component_release_enabled",
+      "nodes": [
+        {
+          "node_id": "PAR13-N1",
+          "choice_ids": [
+            "PAR13-N1-A",
+            "PAR13-N1-B",
+            "PAR13-N1-C"
+          ]
+        },
+        {
+          "node_id": "PAR13-N2",
+          "choice_ids": [
+            "PAR13-N2-A",
+            "PAR13-N2-B",
+            "PAR13-N2-C"
+          ]
+        },
+        {
+          "node_id": "PAR13-N3",
+          "choice_ids": [
+            "PAR13-N3-A",
+            "PAR13-N3-B",
+            "PAR13-N3-C"
+          ]
+        }
+      ]
+    },
+    {
+      "encounter_id": "P5-W4-PAR-14",
+      "case_id": "P3-REF-02",
+      "contact_number_if_all_predecessors_attended": 14,
+      "predecessor": "P5-W3-PAR-13",
+      "week": 4,
+      "day": 22,
+      "planned_contact_minutes": 60,
+      "planned_method_minutes": 25,
+      "received_minutes": null,
+      "document": "PARISA-CONTACTS-11-14-V1.md",
+      "preread_required": true,
+      "method_release_gate": "trauma_component_release_enabled",
+      "nodes": [
+        {
+          "node_id": "PAR14-N1",
+          "choice_ids": [
+            "PAR14-N1-A",
+            "PAR14-N1-B",
+            "PAR14-N1-C"
+          ]
+        },
+        {
+          "node_id": "PAR14-N2",
+          "choice_ids": [
+            "PAR14-N2-A",
+            "PAR14-N2-B",
+            "PAR14-N2-C"
+          ]
+        },
+        {
+          "node_id": "PAR14-N3",
+          "choice_ids": [
+            "PAR14-N3-A",
+            "PAR14-N3-B",
+            "PAR14-N3-C"
+          ]
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "encounters": 8,
+    "nodes": 24,
+    "choices": 72
+  },
+  "planned_minutes": {
+    "nima_contact": 240,
+    "nima_method": 130,
+    "parisa_contact": 240,
+    "parisa_method": 125
+  },
+  "common_routes": [
+    "REPAIR",
+    "SAFE",
+    "MED",
+    "DECLINE",
+    "REFERRAL",
+    "EARLY_END",
+    "MISSED"
+  ],
+  "ai": {
+    "main_path": "AUTHORED",
+    "local_optional": [
+      "non_safety_intent_mapping",
+      "draft_from_disclosed_facts"
+    ],
+    "cloud_required": false
+  },
+  "runtime_tested": false
+}

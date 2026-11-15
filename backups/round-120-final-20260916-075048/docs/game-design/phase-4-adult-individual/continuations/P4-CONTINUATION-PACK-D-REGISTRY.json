@@ -1,0 +1,27 @@
+{
+  "package_id":"RPG-P4-CONTINUATION-D-ROUND119",
+  "schema_version":"1.0",
+  "document_role":"authoring_index_not_executable_runtime",
+  "status":"authored_within_approved_scope_independent_clinical_review_pending",
+  "source_audit":"../research/SOURCE-AUDIT-ROUND-118-119-CONTINUATION-C-D.md",
+  "presentation":{"scene":"static_individual_scene","dialogue":"written_fa","choices_per_node":3,"voice":false,"facial_animation":false},
+  "cases":[
+    {"case_id":"P3-NEW-01","display_name":"سامان فرهمند","approach":"ba_cbt_recurrence_prevention","contacts":[4,5,6,7,8],"default_exit":"active_spaced_with_relapse_prevention"},
+    {"case_id":"P3-NEW-02","display_name":"نگار امینی","approach":"health_anxiety_cbt_shared_medical_boundary","contacts":[3,4,5,6],"default_exit":"active_with_player_health_anxiety"}
+  ],
+  "encounters":[
+    {"encounter_id":"P4-W2-SAM-04","case_id":"P3-NEW-01","contact":4,"predecessor":"P3-W4-NEW01-03","story_minutes":45,"nodes":["SAM4-01","SAM4-02","SAM4-03"]},
+    {"encounter_id":"P4-W3-SAM-05","case_id":"P3-NEW-01","contact":5,"predecessor":"P4-W2-SAM-04","story_minutes":45,"nodes":["SAM5-01","SAM5-02","SAM5-03"]},
+    {"encounter_id":"P4-W5-SAM-06","case_id":"P3-NEW-01","contact":6,"predecessor":"P4-W3-SAM-05","story_minutes":45,"nodes":["SAM6-01","SAM6-02","SAM6-03"]},
+    {"encounter_id":"P4-W6-SAM-07","case_id":"P3-NEW-01","contact":7,"predecessor":"P4-W5-SAM-06","story_minutes":45,"nodes":["SAM7-01","SAM7-02","SAM7-03"]},
+    {"encounter_id":"P4-W7-SAM-08","case_id":"P3-NEW-01","contact":8,"predecessor":"P4-W6-SAM-07","story_minutes":45,"nodes":["SAM8-01","SAM8-02","SAM8-03"]},
+    {"encounter_id":"P4-W3-NEG-03","case_id":"P3-NEW-02","contact":3,"predecessor":"P3-W4-NEW02-02","story_minutes":60,"nodes":["NEG3-01","NEG3-02","NEG3-03"]},
+    {"encounter_id":"P4-W4-NEG-04","case_id":"P3-NEW-02","contact":4,"predecessor":"P4-W3-NEG-03","story_minutes":60,"nodes":["NEG4-01","NEG4-02","NEG4-03"]},
+    {"encounter_id":"P4-W6-NEG-05","case_id":"P3-NEW-02","contact":5,"predecessor":"P4-W4-NEG-04","story_minutes":60,"nodes":["NEG5-01","NEG5-02","NEG5-03"]},
+    {"encounter_id":"P4-W8-NEG-06","case_id":"P3-NEW-02","contact":6,"predecessor":"P4-W6-NEG-05","story_minutes":60,"nodes":["NEG6-01","NEG6-02","NEG6-03"],"entry_gate":"medical_receipt_or_followup_only_branch"}
+  ],
+  "node_count":27,
+  "choice_count":81,
+  "common_routes":["REPAIR","SAFE","MED","REFERRAL","EARLY_END"],
+  "ai":{"authored":["truth","choices","disclosure","diagnosis","medical","safety","outcomes","rubric"],"local_candidate":["non_safety_intent_mapping","note_draft_from_disclosed_facts"],"cloud_required":false,"manual_fallback":true}
+}

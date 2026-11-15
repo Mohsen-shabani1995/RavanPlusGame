@@ -1,0 +1,812 @@
+{
+  "checkpoint": "round-217-after",
+  "created_utc": "2026-11-09T06:15:34.717577+00:00",
+  "scope": "Changed source and chapter-two authoring plus QA evidence; unchanged binary assets, node_modules and Chrome profiles excluded.",
+  "files": [
+    {
+      "file": "docs/00-project/CURRENT-STATE.md",
+      "bytes": 43299,
+      "sha256": "a611144a0d96369ee7889b4eb6827e4990f531a982697a24a8b28bed120e2711"
+    },
+    {
+      "file": "docs/content/ai/CONTENT-ROUTING-REGISTER.md",
+      "bytes": 71164,
+      "sha256": "4fc5c87e8754c95d31a0cde386692dd336f626a5c12821007278358b979a18ce"
+    },
+    {
+      "file": "docs/discovery/mohsen/sessions/2026-11-09-ROUND-217-PHASE2-COMPLETE-REVIEW.md",
+      "bytes": 3970,
+      "sha256": "fd6dfc7b58d54fe754c9ab6d86c1c5b78c062aa71c5e9090fadbb91505f518a1"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/ASSESSMENT-AUTOMATIC-UNLOCK-AND-RELEASE-POLICY.md",
+      "bytes": 9201,
+      "sha256": "07247b7b5f2bcc41d0a0e2c92e6cf29f3d9251dcf892917e4a7dda3b3ee1cb19"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/ASSESSMENT-VERSION-AUDIT.md",
+      "bytes": 6587,
+      "sha256": "9e6268b4d93f898898f0e5882cf2f366a5dd56b639d912c67dffb767775d69a6"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/CALENDAR-AND-PACING.md",
+      "bytes": 9421,
+      "sha256": "bcf560f9b512338c1a3fb6da488bb5e7293b4ba7fe494b564d6b3cd08480181c"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/cases/ARASH.md",
+      "bytes": 11255,
+      "sha256": "78b0e4f2961bb67a67ed1e8b679ccdbb706c792c772930c5f5ca1db043ed5ae2"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/cases/FARHAD.md",
+      "bytes": 12341,
+      "sha256": "43c17425b7e1f93145249717c118ca6d0e179d075a71121192d7b388a9903661"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/cases/KAMRAN.md",
+      "bytes": 10029,
+      "sha256": "66e0fa6e2a645a314cfb5b71cf3cd5e28865bb153c83ad3d3c068d86cd5ce869"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/cases/MAHIN.md",
+      "bytes": 16816,
+      "sha256": "91e0a2cf6e85836adbe4d2f01d03aa150206d44c8c9ce6550b03dfaf06889762"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/cases/NILOUFAR.md",
+      "bytes": 16855,
+      "sha256": "d803b0452861caaf1cd0414439bf6549f26bb04e9729f6606de8ae927a419dd1"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/cases/ROZHAN.md",
+      "bytes": 12330,
+      "sha256": "1673cef6b8177115ec8b031682ec3c2b5ba5fd76cb7f649cb582c660ec5612b7"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/cases/SHIVA.md",
+      "bytes": 9268,
+      "sha256": "9d44a8ca4ae7620f4dd6fb1f5faa449217429e900bb3a9a04936a19cef8e1f17"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/CENTER-SCENES-AND-SYSTEMS.md",
+      "bytes": 18901,
+      "sha256": "d2c5f84cf446cbb9acff1a4ef09ae7f9199ea0c8fd8ca38546cf3529d8785666"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/CLINICAL-TRUTH-AND-PROTOCOLS.md",
+      "bytes": 18081,
+      "sha256": "ad93eb67c74565d5156f38d4f515c6fddf8cb902c3a2ed0393bd98e44f0d8242"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/COMPLETENESS-AUDIT.md",
+      "bytes": 9375,
+      "sha256": "c382a90ed4b7f588a537b08b7fa6a6aeb71fc1da2c2a8810a1e2f69ce2c8723c"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/CONTENT-ID-AND-SCENE-MAP.md",
+      "bytes": 9127,
+      "sha256": "72c2cbc5014f667fc8999386f9bf73d47965e40ccca2370604491b47392528cd"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/CONVERSATION-FLOW-R217.mjs",
+      "bytes": 60397,
+      "sha256": "19e43d1e1b03baf0d55753f06623608e35f1c057c2b05ba6926971d1fe63c1c0"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/CONVERSATION-FLOW-ROUND-217.md",
+      "bytes": 15778,
+      "sha256": "ce090effd510d4e76a8f69d102273a30b3c7153d3e15ef935df940d5378a4e45"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/DATA-FAILURES-AND-AI.md",
+      "bytes": 12003,
+      "sha256": "4e8568356491c6041740152dea52ea6dd93404b19aaf284f284a64ac19e95819"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/DECISION-RESPONSES-R216.mjs",
+      "bytes": 33878,
+      "sha256": "05fc65d8a21fc1aa29015813a13feca2f89285668398fcd08949cece3d595435"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/DIALOGUE-COHERENCE-ROUND-216.md",
+      "bytes": 10594,
+      "sha256": "e707adc501ed56234dadefefd1ab6c95f82dbcfe97d430104c8b0b125cf17bff"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/DIALOGUE-REVIEW-R216.mjs",
+      "bytes": 93023,
+      "sha256": "0e91a7415e9d78ad53b6d453b0610c6f5563c68ad7ec2af51ea5d91539ad6d9f"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/dialogue-round216/ARA3.md",
+      "bytes": 25675,
+      "sha256": "a3f560b84d68069e482fbaa6906400afab73c0b86bd36501c5c6ed39a0bee813"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/dialogue-round216/ARA4.md",
+      "bytes": 25324,
+      "sha256": "25ec1212bac440b0ee3f64a3cf22dcdc74c6a162428959eb7c452019145ebbb5"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/dialogue-round216/ARA5.md",
+      "bytes": 25316,
+      "sha256": "252ca4b7cf2ba79791ecfad1fdbc039d39fa0d34a2b55180b613d9e1a572d5f3"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/dialogue-round216/FAR1.md",
+      "bytes": 25949,
+      "sha256": "cf96717e52d5c9e4d7cf17aa44c6fec79e3362fe01f538c26bb8c5ae94ec1584"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/dialogue-round216/FAR2.md",
+      "bytes": 24704,
+      "sha256": "7483607161aa35fcd137a9d255adea0cc81c40b02d889ca750ece0ca64e0d881"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/dialogue-round216/FAR3.md",
+      "bytes": 25194,
+      "sha256": "3b9b13bbc941368960891fcd0372c53d2cd23ab92f50c7847feaabd700350269"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/dialogue-round216/KAM1.md",
+      "bytes": 25521,
+      "sha256": "b66d21c07ba6070aba421faf30196f9845218329c91670e02e9364f4ea40b243"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/dialogue-round216/KAM2.md",
+      "bytes": 26154,
+      "sha256": "f7310954f6978eac5ec5dd1fbfdc8b7fffe31bb9f4f1f9325fe2c3c68f6369c8"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/dialogue-round216/MAH1.md",
+      "bytes": 26619,
+      "sha256": "1384067e6aca85898c32051940207140e3ffe25a901867b25638f59af42dd45a"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/dialogue-round216/MAH2.md",
+      "bytes": 25483,
+      "sha256": "45f35f73ccd541cef9ba5006e053adad86d75f0506eea54375b35b72d7f82f4c"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/dialogue-round216/MAH3.md",
+      "bytes": 24670,
+      "sha256": "d344f3081e5c36153a5ecb471cff162e8fbee22061043924216c635100296515"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/dialogue-round216/MAH4.md",
+      "bytes": 24978,
+      "sha256": "cadf320f1a83596d0b69ae01c959d94c69cd375f1e80e0dd2ef4c6bf9c8ea54c"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/dialogue-round216/NIL5.md",
+      "bytes": 25938,
+      "sha256": "6ed216892a4c3a914b6c6dbc7e1dda6bcf06c2da14dd64964f14d3f4ba14b419"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/dialogue-round216/NIL6.md",
+      "bytes": 25813,
+      "sha256": "7e5767ef74399a2a3c72d97ecffdef296b520597fff16d920f9386affa5fbaaf"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/dialogue-round216/NIL7.md",
+      "bytes": 26076,
+      "sha256": "512abcc97ad0203ef0e0fa073ae66001d694abe84ff1f63187393c6ada38e78c"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/dialogue-round216/README.md",
+      "bytes": 3070,
+      "sha256": "3c832231fcc2b6f095cbae6848342fbe354d18adfc2ecfa9d6c4258cf51e533a"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/dialogue-round216/ROZ1.md",
+      "bytes": 26172,
+      "sha256": "742d8a9269708ed7e77299390af0e34621a040bd6a4bc26708432756fef3d8c8"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/dialogue-round216/ROZ2.md",
+      "bytes": 25924,
+      "sha256": "99de5df605fcb0f9ad4debc1d0e167fe65e41b96c4d58f38735109565731fe7d"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/dialogue-round216/ROZ3.md",
+      "bytes": 25885,
+      "sha256": "a1b843bc01384c75ba736bc343a284741c486750100c958d8847c43e71c0802d"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/dialogue-round216/SHI1.md",
+      "bytes": 25588,
+      "sha256": "a329bbccf953fc61a122f2cbc4c74b1d93f56bb78acd29da2ce656c2999ca31d"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/dialogue-round216/SHI2.md",
+      "bytes": 25350,
+      "sha256": "e3b14c26a7f0d3a4979a4c1059e3eb60b0d07053ee6e16f83a7c446ce056c488"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/dialogue-round217/ARA3.md",
+      "bytes": 31492,
+      "sha256": "df2f3a815d096d8bb449e135b0291f50cf2112877e1f686a3bdd66229acfbd8c"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/dialogue-round217/ARA4.md",
+      "bytes": 30319,
+      "sha256": "5d5635315a5a04c5a0c44d65a33c0f344c697ec16ac08521c310da8e6d49f41c"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/dialogue-round217/ARA5.md",
+      "bytes": 31125,
+      "sha256": "02315e1cceef99790f29015ba6e9e34bb77e38be08e7852122c9a34e555945a2"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/dialogue-round217/FAR1.md",
+      "bytes": 32956,
+      "sha256": "4c2eeeec9d69868f6609663ebede25fd1b10ebacfad4f483bc5b3c162a299986"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/dialogue-round217/FAR2.md",
+      "bytes": 32041,
+      "sha256": "bc0ec7a9d02db373d859ddb57a38f4635d251048a0c13bb63097c2f1bd194919"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/dialogue-round217/FAR3.md",
+      "bytes": 30511,
+      "sha256": "4c60592a5ed43f469f06a84ebc40abd440a3e0802f21409238bd5489cc9d695c"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/dialogue-round217/KAM1.md",
+      "bytes": 30682,
+      "sha256": "c6ca76b15dddb13ab70aaa354128c82744c4c1f68096b6df905bb4e6cdafca32"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/dialogue-round217/KAM2.md",
+      "bytes": 33159,
+      "sha256": "4cd8aaa5832c727cce8f920f127744bfeaa9902ed2e0414d2c2317fece14d1ad"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/dialogue-round217/MAH1.md",
+      "bytes": 31784,
+      "sha256": "a4ae3005e90268ee46a5b42b42c5b7403ccd5726fdb992e1b3635b223bcef58f"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/dialogue-round217/MAH2.md",
+      "bytes": 30743,
+      "sha256": "4058918738ca73eb35d5399edfae158fec0b923bff1af98256c341165ffe33e4"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/dialogue-round217/MAH3.md",
+      "bytes": 29765,
+      "sha256": "3dd6c881c68ba0eddfbbea943536d8bad05beddf1afa5878218a645c591ec2ef"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/dialogue-round217/MAH4.md",
+      "bytes": 30373,
+      "sha256": "1b9f5532110a0c06d7e71d3476df32d52c2ea9919684be29e198623401244fa6"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/dialogue-round217/NIL5.md",
+      "bytes": 32630,
+      "sha256": "16f7d171132703f68600063e642f32ac2ef8961158f9da85b9d1d60195dc74d8"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/dialogue-round217/NIL6.md",
+      "bytes": 31916,
+      "sha256": "c30b6359420df980532ca9d13ed982823edbe10e54116c4ed551f6b2bb33d5b7"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/dialogue-round217/NIL7.md",
+      "bytes": 31548,
+      "sha256": "d11d0a244c216ea175bf3cfb8a7e5631728cdd76230597647f3c2b7420c766cc"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/dialogue-round217/README.md",
+      "bytes": 3070,
+      "sha256": "476d714ff85a444f68e804641b1b872755572096e1199074f0f6b1186117db5f"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/dialogue-round217/ROZ1.md",
+      "bytes": 31270,
+      "sha256": "c5c75f859e5793e29adf0ef3b2532cae9a9454e1b58f947503a7951da72c1da2"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/dialogue-round217/ROZ2.md",
+      "bytes": 32008,
+      "sha256": "e85f7ba8cbd5909ac82c399461f141c644b9791bb50b6bd8a1730f1d64c3671c"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/dialogue-round217/ROZ3.md",
+      "bytes": 31369,
+      "sha256": "08422ec0e6e9a79d84e5fa213eb2613ce7aa0ee1ff38fa1cc14c5bedb39c59fb"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/dialogue-round217/SHI1.md",
+      "bytes": 32021,
+      "sha256": "516987d9547e8c87c520d19f99f26acaa1080e04adf34e5a8ab36baaea06b1a0"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/dialogue-round217/SHI2.md",
+      "bytes": 31620,
+      "sha256": "06109e4ae2cb73a62a6fc2db740b88c1a3d794d45c16f00560e2a39ce22aa6fd"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/ENCOUNTER-REGISTRY.json",
+      "bytes": 23054,
+      "sha256": "16a36149dbccc984373dcf5d33d5944ba95ee395fbda44a10c6f6bf92166a78f"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/LEARNING-LABS.md",
+      "bytes": 11557,
+      "sha256": "5ac86649ac30d7fdbdd43f5dd89f5055dcabacbb5e2059ea159ca5463de3bfbe"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/LONGITUDINAL-CARE-PATHS-R217.json",
+      "bytes": 19094,
+      "sha256": "2ea7993a5071764f19ec2ff1efbeca109f8d92254c6dda1117f72c3b88f04ef7"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/MOHSEN-FINAL-REVIEW.md",
+      "bytes": 10083,
+      "sha256": "d385b35f80178540613a5d1fa5f59ce76fc189c98038dec6836bd64414973360"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/MONTH-END-AND-HANDOFF.md",
+      "bytes": 11489,
+      "sha256": "4a13fef93f6f4f931a07df8cae9f5cbb3e4cdad44dbe3c10d1c11cff8e0e9f17"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/NEWS-AND-TEAM-COPY.md",
+      "bytes": 16684,
+      "sha256": "d3f73e22eba6a6bf3b240caa984b9750b1c45f57d25fb2b0cfdec3c953aa9963"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/OUTCOME-AND-BRANCH-COPY.md",
+      "bytes": 9735,
+      "sha256": "0951e032261a361321f80bca9259570b10698b9fbf65c48a1a85544132eabd20"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/README.md",
+      "bytes": 6727,
+      "sha256": "74d9831d5db5137c4f63d58a3326bfb7b12a973ebe79641bccaa47ee4f135893"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/SESSION-CONTRACT.md",
+      "bytes": 15101,
+      "sha256": "f8c357ed5c8106ec6b1128c3a00634f8f60e2a418aa828c0b660d525a2044e29"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/SESSION-EXPANSION-ROUND-215.md",
+      "bytes": 9885,
+      "sha256": "a673fda9f1603f6a3e643b62eb491e6c8e7a186534271e2d88d58ec9361d4194"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/complete-pack/SESSION-EXPANSION-V1.mjs",
+      "bytes": 67209,
+      "sha256": "9fd2588c7a5ff7770ea0a6d309fd8cd168022b84952c15f41c31c87f0a04e4eb"
+    },
+    {
+      "file": "docs/game-design/phase-2-adult-individual/README.md",
+      "bytes": 4537,
+      "sha256": "1ad82349fffa39a3537ef3f450683e705da7461ff81fc38a2eec012a4cb7862d"
+    },
+    {
+      "file": "docs/game-design/roadmap/adult-career/ADULT-CAREER-12-CHAPTER-ROADMAP-V1.md",
+      "bytes": 14652,
+      "sha256": "585a793641d23f40b62466d8846bc943cd270b758464f046125fa89e2cf7c30a"
+    },
+    {
+      "file": "docs/handoff/ROUND-217-PHASE2-INTEGRITY-HANDOFF.md",
+      "bytes": 6281,
+      "sha256": "17984b5c97ceb19f4681ea6ca39bd724e3794c33372a65b26bd818479ad6afa3"
+    },
+    {
+      "file": "docs/quality/campaign-audit/ROUND217-PHASE2-INTEGRITY-AND-CAMPAIGN-BOUNDARIES.md",
+      "bytes": 13112,
+      "sha256": "99ae5f98abd3b211d46648b72d590ff81dfe185a69e93b02b3b1dc43af63d430"
+    },
+    {
+      "file": "docs/quality/campaign-audit/ROUND217-STRUCTURAL-AUDIT.json",
+      "bytes": 2008,
+      "sha256": "a0742bb34c5da22c4c5179d89b32f0ae16b52e581f4ba38bff4e7818ef1912d5"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/index.html",
+      "bytes": 397,
+      "sha256": "f5cf2adf145024cf0985e5c34ccc10063da9a73675dd58b688d6d33733e3daa1"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/package-lock.json",
+      "bytes": 52085,
+      "sha256": "b854457bde15b00373ed6b7aa305f2250b6310b014c3044ef7f3680bbce4fbf4"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/package.json",
+      "bytes": 691,
+      "sha256": "0b22592aa227968a25d4d278a5e3fccddfc37aa9524b5e970cf03d6ae90b0d02"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/qa/round-217/ARA3-response.png",
+      "bytes": 834624,
+      "sha256": "9b4691443812ebcba1e5d2850d79146b2d331f4ba0a6e9e10d0c3aa32a320e63"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/qa/round-217/calendar-previous-week.png",
+      "bytes": 640841,
+      "sha256": "57d44f59981df10db6411abb4d4de7a2f83c0d7b31e39830f9c1f593565d70c2"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/qa/round-217/cdp.mjs",
+      "bytes": 3787,
+      "sha256": "d94206438e6ec71f41d78c91b66a61629211df2356dc3f216770f08db4db3034"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/qa/round-217/completed-fictional-playthrough.json",
+      "bytes": 184241,
+      "sha256": "4eb1eca08615f4023d33476153d2a85c851ca12844758c2bb8d4f3becd9c41d4"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/qa/round-217/month-handoffs.png",
+      "bytes": 996465,
+      "sha256": "2d8cf67a5d8d5bbf496ad9e6f39bc63e435373ac16f1c9f6af244b41a2be8a8b"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/qa/round-217/niloufar-care-path.png",
+      "bytes": 914465,
+      "sha256": "4bd2e95ce777b38c26775400229b44c1400bc3bead62b5a2055d505efafc7b09"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/qa/round-217/niloufar-listening-response.png",
+      "bytes": 1260838,
+      "sha256": "15dc36be1d8c353a631c9e58e29ad479ab9b40f6c277aebc76f613f4f9c687e2"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/qa/round-217/niloufar-opening.png",
+      "bytes": 1286354,
+      "sha256": "5f5a121cb95f923386d10e04d46bf133c8798f5cba56470bb217df90ef76ef36"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/qa/round-217/panels-results.json",
+      "bytes": 375,
+      "sha256": "18080fec8b643af1d54c21a1792636aa83f27ea7f31cfc9aa08da47ba2c5621e"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/qa/round-217/panels.mjs",
+      "bytes": 4149,
+      "sha256": "a4eddd515034e37531126300004755db78a67541341742e6d94415f263a6b24a"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/qa/round-217/playthrough-results.json",
+      "bytes": 830,
+      "sha256": "cafad6b330b41957fff9bf4c91e02577e1ca8cb45d3b6253e0998b1f36410fd5"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/qa/round-217/playthrough.mjs",
+      "bytes": 7415,
+      "sha256": "a2cb520cebdc2cf7d0cfb152a7c04af434d021da1dac8ba41d324466d14abed3"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/qa/round-217/profile-editable.png",
+      "bytes": 307257,
+      "sha256": "890acb18cb7c810e4f46b8c983e010dd9a90f03aa518a932c0c43a2d4a1ac081"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/qa/round-217/record-editable.png",
+      "bytes": 298029,
+      "sha256": "4dd0b7dfe6eeb22501d4ca1489f6f61bf52dea8e23f328336a249608ecdbb017"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/qa/round-217/ROZ1-response.png",
+      "bytes": 1407392,
+      "sha256": "b97f4d99e8070c038650bf7ae5ea2e479993fdcfe6844c32573e8b2f9a719ea1"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/qa/round-217/rozhan-specific-supervisor-feedback.png",
+      "bytes": 1076556,
+      "sha256": "12d979f694595e7b21825b684e09ed782f67aa5486bb020356c2074b7d1ae4be"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/qa/round-217/SHI2-response.png",
+      "bytes": 1337758,
+      "sha256": "9a541d56dd73517bcb57157d8799d65e9a543dfe07cfed9e4e05b799200d9b91"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/qa/round-217/verification.json",
+      "bytes": 1375,
+      "sha256": "8a99cd546547e89626d3d274d20ede98753e1bdcd75b6d4b96081bee042a7248"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/qa/round-217/weekly-supervision-linked-evidence.png",
+      "bytes": 1020697,
+      "sha256": "5c4a4954e926eb4200398156ff065ed89d1d2b6a1fdb7a59e1685f29457edaa0"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/README.md",
+      "bytes": 4430,
+      "sha256": "7c207051d8d1f56ed989e5ce01e705ef5069fbbc8cb488340831f801bacaef1a"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/scripts/check-clinical-round206.mjs",
+      "bytes": 4940,
+      "sha256": "4fa84c613e659e1d55c8248214af3f2edc44e58ea6a5703264f52b229872af8a"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/scripts/check-round207.mjs",
+      "bytes": 4226,
+      "sha256": "aae3144b50f32928043cd012840ce3f67de1981b4f7f25b79958762aa9e0694f"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/scripts/check-story-archive.mjs",
+      "bytes": 1315,
+      "sha256": "e3b28ade1129c3ffd63e3d056a06c2f764a50f9f61ce393ce4aabcca439f0eb6"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/scripts/clinical-test-entry.ts",
+      "bytes": 397,
+      "sha256": "156772ff4a451e24724605e950591f3ed51f37c48bd74d054ab188097d452ed6"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/scripts/export-clinical-round206.mjs",
+      "bytes": 834,
+      "sha256": "2c70a9b6afa89d87c21d137c4daf886f47b7de026742a9f93331d66ad592ac7d"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/scripts/phase-two-coherence.cjs",
+      "bytes": 1816,
+      "sha256": "b2e546d9a98a873cab4bb29d7eca0f4e1c43838afbbde4f211a73b51d295ed0d"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/scripts/phase-two-regression.cjs",
+      "bytes": 12006,
+      "sha256": "9ade33efbc6da5f559b95d68dd263e7f2d3a02b924c082e2ec8d844889b895c4"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/scripts/round207-entry.ts",
+      "bytes": 296,
+      "sha256": "1f04671347e64a410bf2c5f07a4bc9ad047a79fb6436193cc1c6354b440fa265"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/src/App.tsx",
+      "bytes": 178278,
+      "sha256": "181ab34ba171659c86667d38f78af30fd57b48d00f4c8a1163548756bdbabdde"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/src/career/CareerActivities.tsx",
+      "bytes": 14325,
+      "sha256": "3406ce755a0a53a4aeb981e3b2370419ca732042f8750e06e610154eea08a1f9"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/src/chapterExperience.ts",
+      "bytes": 10465,
+      "sha256": "988f35e1c3ef5c33e1526a05c18e28e47fef33ca75135f207c3875094cb8ec89"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/src/ChartFiles.tsx",
+      "bytes": 12642,
+      "sha256": "c087c362eef8dde15f13a386c9954c54e22718e73d4a0d5384e1cc00c28c5b0f"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/src/clinicalConversation207.ts",
+      "bytes": 12598,
+      "sha256": "c31e6cb30ce6ca80b28364a022c9aba1df0edb8275caa244f0ab008b34f59015"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/src/clinicalConversation208.ts",
+      "bytes": 6542,
+      "sha256": "52e6e81d350b5562fec29a07da652ed1e713381005fd309e8e7cd6baf72a7443"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/src/clinicalRefinements.ts",
+      "bytes": 68503,
+      "sha256": "c2dcd746dcf9abcf0d65b807684557c20787f1f36f1bf2c6bef6d4e383efb370"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/src/ClinicalReviewPanels.tsx",
+      "bytes": 8699,
+      "sha256": "ee0858fc4625bc49bdd8d8fd8c8ecdd4931ae0b0582b1d90c619c53321fc4acb"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/src/clinicalRuntime.ts",
+      "bytes": 4230,
+      "sha256": "8c415849594d82669e4fd6aa74ebb2ca20436f1040968ba13f74186e88f2d19a"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/src/deskModel.ts",
+      "bytes": 8120,
+      "sha256": "937b0cac3051ca13b7e7427cb88b74a4dbd50b259ca8fcd8aef8a9b783d1c1c3"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/src/DeskWorkspace.tsx",
+      "bytes": 20335,
+      "sha256": "0f826905309f8276db56a36ab058ec39592b9d1b03ca9b1977e55dedd8aaae7c"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/src/legacyClinicalOrder.ts",
+      "bytes": 1615,
+      "sha256": "4b5d04ba7256268d7a527c879bbb4b340aed3bd67b5e56437d5478b59f616f03"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/src/main.tsx",
+      "bytes": 231,
+      "sha256": "2dae0f9e6e34f4d3798f3dfdfc4afb700732eda06ef4369e51a6d83700694c64"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/src/OpeningScreens.tsx",
+      "bytes": 11922,
+      "sha256": "fbbe0fdf34c919539ce3dbdd57085e9023d64a20249935151f99d07dd90ecf07"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/src/performanceReport.ts",
+      "bytes": 2633,
+      "sha256": "79855ba23e83f4b7fea329c3bebcbbc6d92fdc867681248e7fdee0e655fb9911"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/src/phaseOneData.ts",
+      "bytes": 107530,
+      "sha256": "b22797d871994152aeb193c7e0f3a6b2c805e78435f3b1f0f16f10bc6c7534d4"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/src/phaseTwoCalendar.ts",
+      "bytes": 401,
+      "sha256": "be4ae3171989a9f5585c993da92e63d44a559f2282163cf2a2550f6d835a7be3"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/src/phaseTwoCarePaths.generated.ts",
+      "bytes": 21574,
+      "sha256": "58df0def8a05fc837cbc43574aebb68c976bc62eff1fd771789f67546ad111cb"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/src/phaseTwoClinicalRuntime.ts",
+      "bytes": 7389,
+      "sha256": "91a9b98e318d32e9f48d0b4604482fecd665adad7aad5f3c6e0cd01112a46596"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/src/phaseTwoData.generated.ts",
+      "bytes": 710871,
+      "sha256": "1874b52f3a9a141c699f75bb7fe40cf886b4db29f4707fb5847d0686804ae7ed"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/src/phaseTwoData.round215.ts",
+      "bytes": 534126,
+      "sha256": "0990f22377bb927b0a8ba046861211522e75487b4cda44427dace2b8c0b3858d"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/src/phaseTwoData.round216.ts",
+      "bytes": 593738,
+      "sha256": "6378dc92210ad12cf63e2dd78e5b1676273c2ee8bccecf7133dd360b362fb9e1"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/src/PhaseTwoEncounter.tsx",
+      "bytes": 20991,
+      "sha256": "ed630a348307e8128629900f8ce24c1c7458102ecfb73f680c82cc35302241d1"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/src/PhaseTwoNiloufarSession.tsx",
+      "bytes": 23943,
+      "sha256": "725e0fedbf0d420645b4db7b83922d39f60bd5576f8009846f770ec409c7884f"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/src/PhaseTwoOpening.tsx",
+      "bytes": 26770,
+      "sha256": "823abe6a4d1245bda984b205ffaca057efda4213a8bbdbf684933dfa49953518"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/src/PhaseTwoProfile.tsx",
+      "bytes": 4386,
+      "sha256": "01861ebc44b24c868f14e59b3a7ab0f2b5baa71dd2374e130de5e3989bfaa972"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/src/phaseTwoSave.ts",
+      "bytes": 5312,
+      "sha256": "ecfb39050f33cefc1f4f2f65e1d6eaca23537d75490340d60cdf44c087a5faa9"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/src/PhaseTwoSession.tsx",
+      "bytes": 8747,
+      "sha256": "b4144cb4b06c354af7b16d4f52b6c408aaf6e9bca161ae616f9b37f257339065"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/src/PhaseTwoSupervision.tsx",
+      "bytes": 25790,
+      "sha256": "26785fcec837a2d2e9f6e39ab4275b5e7887d35ac5f9dc7ffd0df3ba55e6f1a6"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/src/PhaseTwoWorkspace.tsx",
+      "bytes": 17917,
+      "sha256": "18b6440822a7bebed0479e4f1a0a0e52bb1997d504cadf67c3ba4e8d88c08200"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/src/RemediationPanel.tsx",
+      "bytes": 2489,
+      "sha256": "a527833fd2e298ad953fb0374c0e703457cbcca84c23a30140adebf8206133ea"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/src/ResumeEditor.tsx",
+      "bytes": 1755,
+      "sha256": "a35f84c92ed10e58102ab396a5ebe4ff0010abccb8e52a0b5e548c35f8460566"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/src/ResumeExperience.tsx",
+      "bytes": 2708,
+      "sha256": "9054b5ad91c221d61226f4fd5b3234149705ec699c6fd3eab31ec8c74c5d5a8b"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/src/SavePanel.tsx",
+      "bytes": 11763,
+      "sha256": "9e49ae5f6d210e5a853316590d6da3058c87eac4b2e538c8206b93d75e5aa1b4"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/src/saveSupport.ts",
+      "bytes": 3630,
+      "sha256": "143cb7b628c69e404290fcfa59ab0e622dc60b45ae975a3088cf4bc3ebbd3527"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/src/scene/AvatarModel.tsx",
+      "bytes": 8191,
+      "sha256": "c9d5f3a51cd9de25a3830967a9ea5806ba06f2fd6723a87dafb8df0e89fce930"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/src/scene/CharacterStudio.tsx",
+      "bytes": 5483,
+      "sha256": "f7c7d3c6d2356836e08a030dbd2f3fac0c5ce74e2fc0c4affaa35c6a6dfa8a39"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/src/scene/HomeScene.tsx",
+      "bytes": 13255,
+      "sha256": "89b9a6a512d8adf3027a35f4eebb49b74eb3c64d4526649d75af8282f015360f"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/src/state/useGameStore.ts",
+      "bytes": 22632,
+      "sha256": "395ed9579c6fb8d7a5882ab7be8888b44a297f1d1a31db9a2558d32ad8a70fd2"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/src/storyCalendar.ts",
+      "bytes": 327,
+      "sha256": "7f0b4b28fc4a86ac529fa92ef326c12b1bda31756bcf1f163e5536ff450ffa1d"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/src/styles.css",
+      "bytes": 168892,
+      "sha256": "ed965649e3852474815b492ebcc9120393fad84b868adb699c2bcd0f5b276477"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/src/types.ts",
+      "bytes": 3401,
+      "sha256": "e1591d3df73b23c818830072936954ba6d73d9255318c874ca1666f35c08907f"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/src/vite-env.d.ts",
+      "bytes": 38,
+      "sha256": "65996936fbb042915f7b74a200fcdde7e410f32a669b1ab9597cfaa4b0faddb5"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/tsconfig.app.json",
+      "bytes": 507,
+      "sha256": "a7266d1c85fa6947c70073256d9a73e4c459e97b0b4ef24b5c48dcab498ef4c5"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/tsconfig.json",
+      "bytes": 119,
+      "sha256": "770b4140bbb581e2dfd9ea9946ffc9c75a1d86ba7d2db5f77c83e37cbdf9d808"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/tsconfig.node.json",
+      "bytes": 231,
+      "sha256": "852dd34c364878962b4b0bd4f197be26cb8b7602fb071e27bf2979864d6c47c1"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/vite.config.d.ts",
+      "bytes": 76,
+      "sha256": "4b96dd19fd2949d28ce80e913412b0026dc421e5bf6c31d87c7b5eb11b5753b4"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/vite.config.ts",
+      "bytes": 207,
+      "sha256": "1e8c995fd3e94804ef53697d3bfadcbd238b143077a969dd750c8fd7914b8e59"
+    },
+    {
+      "file": "tools/generate_phase2_prototype_data.mjs",
+      "bytes": 21093,
+      "sha256": "5183cc43a53894ef03bdea11ece0e3720f02beda62334bbb7582727cb8d9ce93"
+    }
+  ]
+}

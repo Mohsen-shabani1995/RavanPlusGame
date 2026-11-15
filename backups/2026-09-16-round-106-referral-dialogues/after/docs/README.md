@@ -1,0 +1,80 @@
+# بسته مشخصات بازی روان‌پلاس
+
+## نقطه ورود جاری — دور 106، ارجاع‌های تأییدشده
+
+محسن Case Bibleهای نیما/وسواس و پریسا/تروما را تأیید کرد. [بسته ارجاع](game-design/phase-3-adult-individual/cases/README.md) اکنون شش برخورد با 18 گره/54 انتخاب، ثبت پرونده، rubric دکتر شعبانی و رجیستری داده دارد. نمایش همچنان قاب ثابت + متن + انتخاب است؛ صدا، lip-sync و انیمیشن چهره وارد دامنه نشده‌اند. [تحویل دور 106](handoff/PHASE-3-REFERRAL-DIALOGUES-ROUND-106.md). قدم جاری: دو intake تازه و سپس ادغام هشت نفر/26 برخورد؛ موارد پایین سابقه‌اند.
+
+## سابقه — دور 105، دو ارجاع مرحله سوم
+
+[بسته نیما/وسواس و پریسا/تروما](game-design/phase-3-adult-individual/cases/README.md) حقیقت تألیفی، مسیر علمی، ابزار و شش برخورد را برای تأیید یکجای محسن آماده کرد. [تحویل و مرز تکمیل](handoff/PHASE-3-REFERRAL-CASES-ROUND-105.md). انتظار تأیید این دور با پاسخ دور 106 بسته شد؛ تأیید مستقل بالینی همچنان جداست.
+
+## نقطه ورود جاری — دور 104، ستون بالینی مصوب
+
+[نقشه دوازده‌مرحله‌ای](game-design/roadmap/adult-career/README.md) و جهت زمان‌بندی تأیید شدند. [بسته رشد بالینی/آزمون/سوپرویژن](game-design/roadmap/adult-career/clinical/README.md) الزامات همه فصل‌ها را به مسیر شغلی وصل می‌کند. دو منبع پایگاه در صفحات مشخص بررسی شدند؛ این بسته، تألیف تمام کیس‌های آینده یا اعتبارسنجی کامل آن‌ها نیست. [ثبت تصمیم و نقطه تحویل](discovery/mohsen/sessions/2026-09-16-ROUND-104-CLINICAL-SPINE-APPROVAL.md). قدم بعد بسته علمی پرونده‌های ارجاعی فصل سوم است. بندهای قبلی سابقه‌اند.
+
+## نقطه ورود جاری — دور 103، کل مسیر بزرگسال
+
+[نقشه 12 فصل پیشنهادی](game-design/roadmap/adult-career/README.md)، [قرارداد/اجاره](game-design/roadmap/adult-career/CAREER-CONTRACTS-AND-PREMISES-V1.md) و [برند/کارگاه داستانی](game-design/roadmap/adult-career/PROFESSIONAL-BRAND-AND-WORKSHOPS-V1.md) ثبت شدند. سهم اولیه 50/50 مصوب است؛ ترتیب دو سال، یک سال تجربه واقعی و اقتصاد بعدی هنوز تصمیم دارند. [وضعیت واقعی تکمیل و شروع ساخت](handoff/BUILD-READINESS-AND-ROADMAP-ROUND-103.md) مرز اسناد، نمونه و انتشار را روشن می‌کند. این مسیر فقط بزرگسال است؛ سایر تخصص‌ها اکنون گسترش داده نشده‌اند. بخش‌های زیر سابقه‌اند.
+
+## نقطه ورود جاری — دور 102
+
+مزیت مصوب تازه: [شناسه اختصاصی بازیکن و 5٪ تخفیف دوره‌های روان پلاس](product/commercial/PLAYER-ID-COURSE-DISCOUNT-V1.md). اصل و نرخ قطعی‌اند؛ شرایط استفاده/اتصال همچنان باز است.
+
+[ساختار مرحله سوم](game-design/phase-3-adult-individual/README.md) در سطح محصول پذیرفته شد؛ بسته تفصیلی جلسات هنوز نانوشته است. [معرفی مؤسسه و درآمد فردی](product/commercial/README.md) پیشنهاد تازه و منتظر ورودی‌های تجاری محسن است؛ تبلیغات دوره‌های روان پلاس محور است و فروش گروهی طبق خواسته او خارج از دامنه است. [ثبت پاسخ و اصلاح](discovery/mohsen/sessions/2026-09-16-ROUND-102-PHASE3-APPROVAL-AND-COMMERCIAL-DISCOVERY.md). بندهای زیر سابقه‌اند؛ وضعیت قدیمی «ساختار منتظر پاسخ» دیگر جاری نیست.
+
+## نقطه ورود جاری — پیشنهاد ساختار مرحله سوم / دور 101
+
+[مرحله سوم فردی بزرگسال](game-design/phase-3-adult-individual/README.md) اکنون شامل ساختار، زمان/تداوم، امکانات و پشتوانه منابع است؛ منتظر تأیید محسن، نه آماده تولید. [ثبت دور 101](discovery/mohsen/sessions/2026-09-16-ROUND-101-PHASE3-STRUCTURE.md) سه تصمیم کلان را یکجا نگه می‌دارد. [امضای مرحله دوم دور 100](discovery/mohsen/sessions/2026-09-15-ROUND-100-PHASE2-CLINICAL-FINAL-SIGNOFF.md) حفظ شده است. بخش‌های زیر سابقه تحویل‌اند؛ آخرین نقطه ادامه در این بند و STATUS ملاک است.
+
+## نقطه ورود جاری — مرحله دوم قفل‌شده
+
+[قفل محصول/محتوای مرحله دوم](handoff/PHASE-2-PRODUCT-CONTENT-LOCK-ROUND-096.md) و [بسته نسخه 1.0](game-design/phase-2-adult-individual/complete-pack/README.md) مرجع جاری‌اند. همه تصمیم‌های محسن برای این مرحله پاسخ گرفته‌اند؛ موارد فنی و گیت‌های انتشار تخصصی جدا باقی‌اند.
+
+## شروع از نسخه جاری — دور ۰۹۴
+
+برای مرحله دوم ابتدا [بسته یکپارچه تألیفی](game-design/phase-2-adult-individual/complete-pack/README.md)، [ممیزی پوشش](game-design/phase-2-adult-individual/complete-pack/COMPLETENESS-AUDIT.md) و [مرور آخر محسن](game-design/phase-2-adult-individual/complete-pack/MOHSEN-FINAL-REVIEW.md) را بخوانید. رجیستری ۲۰ برخورد و هفت بسته جلسه همراه متن‌ها و سیستم‌ها موجودند. این یک تحویل اسنادی است؛ امضای بالینی و پیاده‌سازی تولیدی را ادعا نمی‌کند. آرشیو زیر محفوظ است.
+
+وضعیت جاری دور ۰۹۳: منطق [تماس ششم نیلوفر](game-design/phase-2-adult-individual/week-2-encounters/P2-W2-NILOUFAR-02-NODE-PLAN.md) و [تماس هفتم](game-design/phase-2-adult-individual/week-3-encounters/P2-W3-NILOUFAR-03-NODE-PLAN.md) ساخته و تماس پنجم همگام شد. سه پایان A/B/C در state، پرونده و سوپرویژن دکتر شعبانی ردیابی می‌شوند. قدم بعد disclosure map، record spec، rubric و walkthrough این دو تماس است؛ سپس آرش. clinical sign-off و متن حساس هنوز بازند. [ثبت دور](discovery/mohsen/sessions/2026-09-15-ROUND-093-NILOUFAR-NODE-LOGIC.md).
+
+وضعیت جاری دور ۰۹۲: محسن [سه پایان علمی نیلوفر](game-design/cases/CASE-P1-01-NILOUFAR/PHASE-2-CONTINUATION-AND-ENDING-PLAN-V1.md) را تأیید و OQ-M-129 را بست. همچنین [افزایش تدریجی تنوع و پیچیدگی بالینی از مرحله سوم](game-design/progression/PHASE-3-PLUS-CLINICAL-COMPLEXITY-DIRECTION.md) با خط لوله منبع‌محور مصوب شد؛ خود فهرست اختلال‌های Stage 3 هنوز قفل نیست. گام بعد nodeهای تماس 6–7 نیلوفر، سپس آرش است.
+
+وضعیت تاریخی دور ۰۹۱: [برنامه علمی ادامه/پایان نیلوفر](game-design/cases/CASE-P1-01-NILOUFAR/PHASE-2-CONTINUATION-AND-ENDING-PLAN-V1.md) آماده شد و تصمیم سه خروجی در OQ-M-129 باز بود؛ در دور 092 تأیید و بسته شد. این بسته تکمیل پروتکل GAD یا clinical sign-off نیست.
+
+وضعیت جاری دور ۰۹۰: [ممیزی علمی هفت مراجع و طول درمان](content/scientific/source-reviews/ROUND-090-CLIENTS-AND-TREATMENT-EVIDENCE.md)، [منابع واقعاً خوانده‌شده](content/scientific/source-reviews/ROUND-090-KNOWLEDGE-SOURCE-MANIFEST.md) و [ثبت خواسته محسن](discovery/mohsen/sessions/2026-09-15-ROUND-090-KNOWLEDGE-BASED-CLINICAL-AUDIT.md). گام بعد برنامه منبع‌دار ادامه نیلوفر و معیار پایان، سپس آرش است؛ شرح دور 089 زیر سابقه پیشرفت ساختاری است، نه تأیید علمی یا گام بعد جاری. جزئیات درمان/ابزار هنوز گیت علمی دارند و فاز documentation-first حفظ است.
+
+به‌روزرسانی فنی 2026-09-15: [پاسخ مهدیار و دامنه تأییدها](technical-decisions-mahdiar/sessions/2026-09-15-CORE-ARCHITECTURE-RESPONSE.md)، [baseline معماری](software-architecture/system-design/ARCHITECTURE-BASELINE-2026-09-15.md)، [سه سطح محتوا](content/ai/THREE-TIER-CONTENT-POLICY.md)، [ثبت جامع داده/دیتاست](software-architecture/services/telemetry/FULL-GAMEPLAY-DATA-CONTRACT.md) و [موارد باقی‌مانده فنی](technical-decisions-mahdiar/pending/README.md). وضعیت محتوایی زیر تغییر نکرده است؛ این جلسه ساخت بازی یا تأیید حقوقی/بالینی نیست.
+
+وضعیت جاری دور 089: [محصول و محتوای مرحله اول قفل شده](handoff/PHASE-1-PRODUCT-CONTENT-LOCK-ROUND-078.md) و مرحله دوم فردی بزرگسال با مسیر کامل ۲۰ برخورد و Case Bibleهای نسخه 0.1 پیش رفته است. محسن [چهار برخورد هفته اول](game-design/phase-2-adult-individual/week-1-encounters/README.md) را تأیید کرده است؛ شش لایه و ۲۴ جزء کیس‌محور حاضرند. [ردیابی ۴۴ گره/۴۰ بُعد](game-design/phase-2-adult-individual/week-1-encounters/WEEK1-NODE-TRACEABILITY-MATRIX.md) و [۱۲ walkthrough](game-design/phase-2-adult-individual/week-1-encounters/WEEK1-WALKTHROUGH-AUDIT.md) کامل‌اند. گام بعد copy غیرحساس دیالوگ و گیت جدا برای متن حساس است.
+
+این پوشه نقطه شروع عامل توسعه و مدیران است. وضعیت فعلی: **کشف نیازها و تدوین؛ آماده توسعه نهایی نیست**. فایل‌های قدیمی ریشه، ورودی تاریخی‌اند و به‌صرف وجود، مصوب محسوب نمی‌شوند.
+
+## ترتیب مطالعه
+
+1. [وضعیت و ادامه کار](00-project/STATUS.md)، [قفل مرحله اول](handoff/PHASE-1-PRODUCT-CONTENT-LOCK-ROUND-078.md)، [ممیزی نهایی بستن مرحله اول](handoff/PHASE-1-FINAL-CLOSURE-AUDIT-ROUND-078.md)، [ممیزی سلامت و اصلاح دامنه](00-project/PROJECT-HEALTH-AND-SCOPE-CORRECTION-2026-09-14.md) و [منشور](00-project/DOCUMENTATION-CHARTER.md).
+2. [نیازهای تأییدشده](00-project/REQUIREMENTS.md)، [سؤالات باز](00-project/OPEN-QUESTIONS.md)، [کارهای معوق](00-project/DEFERRED-WORK.md) و [PRD مادر](product/PRD.md).
+3. [دامنه نسخه اول](product/V1-RELEASE-SCOPE.md)، [نقشه کلان نسخه اول](game-design/journey/MASTER-FLOW-V1.md)، [طراحی مراحل](game-design/journey/PLAYER-JOURNEY.md) و [سیاست عمق تصمیم](00-project/DISCOVERY-DEPTH-AND-DECISION-POLICY.md).
+   قفل‌های قطعی و تصمیم‌هایی که نباید دوباره پرسیده شوند در [قفل‌های محصول](00-project/CANONICAL-PRODUCT-LOCKS.md) ثبت شده‌اند. پایه مرحله دوم فردی در [مرحله دوم فردی بزرگسال](game-design/phase-2-adult-individual/README.md)، اعداد مصوب در [بسته تصمیم ۰۱](game-design/phase-2-adult-individual/PHASE-2-DECISION-BRIEF-01.md)، پنج Case Bible در [بسته کیس‌های مرحله دوم](game-design/cases/phase-2/README.md) و طرح جاری در [ساختار مرحله دوم](game-design/phase-2-adult-individual/PHASE-2-STRUCTURE-REVIEW-V1.md) قرار دارد.
+4. [معماری نرم‌افزار](software-architecture/README.md)؛ تفکیک مصوب و پیش‌نویس را رعایت کنید.
+5. [تصمیمات فنی مهدیار](technical-decisions-mahdiar/README.md).
+6. [قرارداد کیفیت اسناد](quality/SPECIFICATION-STANDARD.md) و [چک‌لیست تحویل](handoff/DEVELOPMENT-READINESS.md).
+
+برای سیستم دوره‌های آینده، از [بسته طراحی آموزش](game-design/systems/training/README.md)، [مرز معماری](software-architecture/services/training/TRAINING-PLATFORM-BOUNDARY.md) و [TD-008](technical-decisions-mahdiar/pending/TD-008-TRAINING-CATALOG-COMMERCE-AND-WEBSITE-INTEGRATION.md) شروع کنید.
+
+برای ماه آزمایشی بالینی، از [راهنمای کیس‌ها](game-design/cases/README.md)، [نقشه ۵ کیس/۱۲ برخورد](game-design/cases/PHASE-1-CLINICAL-ROADMAP.md)، [پایلوت علمی سه کیس نماینده](content/scientific/PHASE-1-REPRESENTATIVE-SCIENTIFIC-PILOT.md) و [ماتریس گیت علمی پنج کیس](content/scientific/PHASE-1-CLINICAL-GATE-MATRIX.md) شروع کنید. تصمیم‌های محصول محسن در سطح لازم مرحله اول بسته‌اند؛ موارد باز این بخش متعلق به متخصصان یا مهدیارند.
+
+برای مرحله دوم جاری، ابتدا [مرحله دوم فردی بزرگسال](game-design/phase-2-adult-individual/README.md)، سپس [بسته کیس‌ها و نقشه پروتکل](game-design/cases/phase-2/README.md) و [تصویر گروهی مراجعان](art-direction/concepts/phase-2/README.md) را بخوانید. کودک/نوجوان، زوج و تغییر حوزه نقشه راه آینده‌اند. معماری ذخیره و تعادل بارکاری در TD-009 منتظر مهدیار است.
+
+## نقشه بخش‌ها
+
+- product: دامنه، مخاطب، اولویت آموزشی و نیازهای محصول.
+- game-design/journey، progression، systems و stages: جریان بازی، ماه آزمایشی، آموزش و شرح هر مرحله.
+- content/scientific و dialogue: منبع، اعتبار علمی و شاخه‌های گفتگو.
+- art-direction: طراحی بصری، صحنه و رفتار دیداری.
+- software-architecture: طراحی سیستم، کلاینت، سرویس‌ها، مدل‌ها، پایگاه داده و قراردادها.
+- technical-decisions-mahdiar: صف انتخاب‌های فنی و پاسخ‌های ثبت‌شده.
+- discovery/mohsen: پرسش‌ها و نتیجه جلسات محتوایی.
+- quality و handoff: معیار تکمیل، آزمون و انتقال مستقل.
+- compliance/legal: ادعاهای حقوقی و وضعیت بررسی مستقل.
+- demos: ثبت دموهای تأییدی؛ محصول نهایی نیستند.
+
+پوشه‌های فرعی با کشف جزئیات گسترش می‌یابند. تعداد فایل شاخص کامل‌بودن نیست. هر نیاز باید منشأ، وضعیت، وابستگی و معیار پذیرش داشته باشد. برای بخش‌های باز به جای جواب ساختگی، سؤال یا تصمیم مسدودکننده ثبت می‌شود.

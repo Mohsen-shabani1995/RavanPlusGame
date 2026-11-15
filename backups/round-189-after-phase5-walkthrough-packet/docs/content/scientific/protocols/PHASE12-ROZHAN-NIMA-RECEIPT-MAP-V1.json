@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0.0",
+  "date": "2026-09-21",
+  "status": "authored_receipt_contract_not_runtime_evidence",
+  "required_receipt_fields": ["case_id","encounter_id","runtime_instance_id","received_contact_minutes","method_id","component_codes","received_method_minutes","planned_vs_performed","consent_state","burden_state","note_id","evidence_choice_ids","supervisor_review_state","void_reason"],
+  "rules": {"planned_is_received": false, "deduplicate_by": "runtime_instance_id+encounter_id+revision", "ai_may_finalize": false},
+  "cases": [
+    {
+      "case_id": "CASE-P2-01-ROZHAN",
+      "method_id": "SAD-HEIMBERG-CG159-V1",
+      "required_course": {"sixty_minute_contacts": 15, "ninety_minute_in_session_exposure_contacts": 1},
+      "core_course_encounters": [
+        {"id":"P2-W1-ROZ-01","contact":1,"planned_contact_minutes":60},
+        {"id":"P2-W2-ROZ-02","contact":2,"planned_contact_minutes":60},
+        {"id":"P2-W3-ROZ-03","contact":3,"planned_contact_minutes":60},
+        {"id":"P3-W1-ROZ-04","contact":4,"planned_contact_minutes":90,"required_components":["IN_SESSION_EXPOSURE","SAFETY_BEHAVIOUR_REDUCTION","DEBRIEF_LEARNING"]},
+        {"id":"P3-W2-ROZ-05","contact":5,"planned_contact_minutes":60},
+        {"id":"P3-W3-ROZ-06","contact":6,"planned_contact_minutes":60},
+        {"id":"P3-W4-ROZ-07","contact":7,"planned_contact_minutes":60},
+        {"id":"P4-W1-ROZ-08","contact":8,"planned_contact_minutes":60},
+        {"id":"P4-W2-ROZ-09","contact":9,"planned_contact_minutes":60},
+        {"id":"P4-W3-ROZ-10","contact":10,"planned_contact_minutes":60},
+        {"id":"P4-W5-ROZ-11","contact":11,"planned_contact_minutes":60},
+        {"id":"P4-W7-ROZ-12","contact":12,"planned_contact_minutes":60},
+        {"id":"P5-W2-ROZ-13","contact":13,"planned_contact_minutes":60},
+        {"id":"P5-W4-ROZ-14","contact":14,"planned_contact_minutes":60},
+        {"id":"P6-W1-ROZ-15","contact":15,"planned_contact_minutes":60},
+        {"id":"P6-W4-ROZ-16","contact":16,"planned_contact_minutes":60}
+      ],
+      "later_contacts_role": "maintenance_generalization_spacing_review_not_retroactive_core_receipt"
+    },
+    {
+      "case_id": "P3-REF-01",
+      "method_id": "OCD-CBT-ERP-INTENSIVE-V1",
+      "required_received_method_minutes_exclusive_minimum": 600,
+      "external_contacts_1_to_3": "excluded_unless_versioned_component_and_minute_receipt_verified",
+      "encounters": [
+        {"id":"P3-W2-REF01-01","overall_contact":4,"method_minutes_cap":0},
+        {"id":"P3-W3-REF01-02","overall_contact":5,"method_minutes_cap":30},
+        {"id":"P3-W4-REF01-03","overall_contact":6,"method_minutes_cap":30},
+        {"id":"P4-W1-NIM-07","overall_contact":7,"method_minutes_cap":35},
+        {"id":"P4-W2-NIM-08","overall_contact":8,"method_minutes_cap":35},
+        {"id":"P4-W3-NIM-09","overall_contact":9,"method_minutes_cap":35},
+        {"id":"P4-W4-NIM-10","overall_contact":10,"method_minutes_cap":35},
+        {"id":"P4-W5-NIM-11","overall_contact":11,"method_minutes_cap":35},
+        {"id":"P4-W6-NIM-12","overall_contact":12,"method_minutes_cap":35},
+        {"id":"P5-W1-NIM-13","overall_contact":13,"method_minutes_cap":30},
+        {"id":"P5-W2-NIM-14","overall_contact":14,"method_minutes_cap":35},
+        {"id":"P5-W3-NIM-15","overall_contact":15,"method_minutes_cap":35},
+        {"id":"P5-W4-NIM-16","overall_contact":16,"method_minutes_cap":30},
+        {"id":"P6-W1-NIM-17","overall_contact":17,"method_minutes_cap":30},
+        {"id":"P6-W3-NIM-18","overall_contact":18,"method_minutes_cap":35},
+        {"id":"P6-W6-NIM-19","overall_contact":19,"method_minutes_cap":40},
+        {"id":"P6-W10-NIM-20","overall_contact":20,"method_minutes_cap":20},
+        {"id":"P7-W3-NIM-21","overall_contact":21,"method_minutes_cap":35},
+        {"id":"P8-W3-NIM-22","overall_contact":22,"method_minutes_cap":30},
+        {"id":"P9-W6-NIM-23","overall_contact":23,"method_minutes_cap":30},
+        {"id":"P10-W6-NIM-24","overall_contact":24,"method_minutes_cap":30}
+      ],
+      "authored_method_minutes_cap_total": 650,
+      "phase12_final_default_method_minutes": 0
+    }
+  ]
+}
