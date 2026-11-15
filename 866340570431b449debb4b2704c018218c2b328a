@@ -1,9 +1,0 @@
-{
-  "date": "2026-09-21",
-  "scope": "documentation_only",
-  "clinical_validation": false,
-  "runtime_game_test": false,
-  "foundation_scope_note": "The old foundation checker reports authored_encounters=0 within its own scaffold scope; this is NOT the full current authoring count. Full phase5-10 inventory is 197.",
-  "shell_exit_code": 0,
-  "output": "{\r\n  \"check_type\": \"documentation_consistency_only\",\r\n  \"encounters\": 20,\r\n  \"cases\": 7,\r\n  \"dedicated_nodes\": 80,\r\n  \"dedicated_choices\": 240,\r\n  \"weekly_counts\": {\r\n    \"1\": 4,\r\n    \"2\": 5,\r\n    \"3\": 6,\r\n    \"4\": 5\r\n  },\r\n  \"local_links_checked\": 47,\r\n  \"diary_nights_checked\": 7,\r\n  \"news_cards\": 20,\r\n  \"short_articles\": 8,\r\n  \"team_messages\": 8,\r\n  \"learning_labs\": 8,\r\n  \"errors\": [],\r\n  \"passed\": true,\r\n  \"clinical_validation\": false,\r\n  \"runtime_game_test\": false\r\n}\r\n{\n  \"scope\": \"foundation documentation only\",\n  \"case_bibles\": 4,\n  \"planned_contacts\": 38,\n  \"planned_contact_minutes\": 2010,\n  \"authored_encounters\": 0,\n  \"documents_checked\": 26,\n  \"local_links_checked\": 700,\n  \"errors\": []\n}\n\r\nName               Mode\r\n----               ----\r\ndocs               d----\r\ntools              d----\r\nPROJECT-HANDOFF.md -a---\r\n\r\n"
-}

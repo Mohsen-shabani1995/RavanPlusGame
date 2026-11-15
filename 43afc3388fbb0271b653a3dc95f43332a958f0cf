@@ -1,0 +1,50 @@
+{
+  "audit_id": "ROUND177-ASSESSMENT-EXECUTABLE-PACKAGE",
+  "generated_at": "2026-09-21T02:53:53.594Z",
+  "scope": "workspace_manifest_contract_and_round153_fingerprint_consistency_only",
+  "status": "passed_structural_package_checks_only",
+  "counts": {
+    "instruments": 15,
+    "priority_rows": 6,
+    "release_enabled": 0,
+    "source_fingerprints": 13,
+    "rejected_or_unselected": 3
+  },
+  "checks": {
+    "unique_ids": true,
+    "no_instrument_release_enabled": true,
+    "fallbacks_present": true,
+    "source_hashes_match_round153_inventory": true,
+    "portable_kb_locators": true,
+    "authority_and_fixture_refs_exist": true
+  },
+  "errors": [],
+  "evidence": [
+    {
+      "file": "docs/content/scientific/assessments/ASSESSMENT-RELEASE-MANIFEST-V1.json",
+      "bytes": 19119,
+      "sha256": "271C9684A056AAF079FE12F8F2CEF14DA2AF92D74A5C062D2E6EAECFF83CE137"
+    },
+    {
+      "file": "docs/content/scientific/assessments/ASSESSMENT-EXECUTABLE-PACKAGE-V1.md",
+      "bytes": 10525,
+      "sha256": "3916772EB5212E65F143DA83A3A91EF0D7FCC155B2FDC8ADB95394762086BF2E"
+    },
+    {
+      "file": "docs/content/scientific/assessments/ASSESSMENT-SCORING-AND-FIXTURE-CONTRACT-V1.md",
+      "bytes": 6269,
+      "sha256": "D1A4F803BF029AD883D2C733C613D31D072B05D33FED8A464BAE9553F2EF3C01"
+    },
+    {
+      "file": "docs/content/scientific/assessments/MOHSEN-INSTRUMENT-REVIEW-SHEET-V1.md",
+      "bytes": 3482,
+      "sha256": "513ACF41AD231CAE4CE045721A358CC844DF593D10E99835F8FB546B4001C9C9"
+    }
+  ],
+  "limitations": [
+    "No source item text copied or clinically validated.",
+    "No external knowledge-base file read or changed by this script.",
+    "Hash inventory consistency does not prove translation validity, matched scoring, rights scope or clinical appropriateness.",
+    "No game runtime, scoring engine or patient fixture executed."
+  ]
+}
