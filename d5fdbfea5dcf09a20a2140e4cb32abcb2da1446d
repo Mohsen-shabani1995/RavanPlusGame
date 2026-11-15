@@ -1,0 +1,102 @@
+{
+  "files": 1211,
+  "markdown": 1126,
+  "json": 73,
+  "json_errors": 0,
+  "link_errors": 0,
+  "checks": [
+    {
+      "name": "all_document_links",
+      "exit_code": 0
+    },
+    {
+      "name": "phase5_rows",
+      "exit_code": 0
+    },
+    {
+      "name": "phase6_rows",
+      "exit_code": 0
+    },
+    {
+      "name": "phase7_rows",
+      "exit_code": 0
+    },
+    {
+      "name": "phase8_rows",
+      "exit_code": 0
+    },
+    {
+      "name": "phase9_rows",
+      "exit_code": 0
+    },
+    {
+      "name": "phase10_rows",
+      "exit_code": 0
+    },
+    {
+      "name": "phase5_to_10_inventory",
+      "exit_code": 0
+    }
+  ],
+  "phases5to10": [
+    {
+      "phase": 5,
+      "encounters": 32
+    },
+    {
+      "phase": 6,
+      "encounters": 55
+    },
+    {
+      "phase": 7,
+      "encounters": 27
+    },
+    {
+      "phase": 8,
+      "encounters": 19
+    },
+    {
+      "phase": 9,
+      "encounters": 26
+    },
+    {
+      "phase": 10,
+      "encounters": 38
+    }
+  ],
+  "totals5to10": {
+    "encounters": 197,
+    "clinical_nodes": 591,
+    "clinical_choices": 1773,
+    "distinct_cases_in_scope": 19,
+    "planned_contact_minutes": 10350,
+    "known_planned_component_minutes": 3745
+  },
+  "exactDialogue": [
+    {
+      "phase": 11,
+      "encounters": 16,
+      "declared_nodes": 48,
+      "explicit_three_choice_rows": 48,
+      "explicit_choice_cells": 144,
+      "meaning": "text_cells_only_not_branch_execution_or_full_patient_dialogue",
+      "missing_choice_rows": 0
+    },
+    {
+      "phase": 12,
+      "encounters": 6,
+      "declared_nodes": 18,
+      "explicit_three_choice_rows": 18,
+      "explicit_choice_cells": 54,
+      "meaning": "text_cells_only_not_branch_execution_or_full_patient_dialogue",
+      "missing_choice_rows": 0
+    }
+  ],
+  "caseAliasProblems": [],
+  "caseContinuity": {
+    "present": true,
+    "count": 25,
+    "errors": []
+  },
+  "marketing_items": 4
+}
