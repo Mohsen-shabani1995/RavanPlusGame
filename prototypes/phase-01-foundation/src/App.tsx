@@ -1,5 +1,5 @@
 import {initialClinicalNodesFor,initialClinicalRevision,initialClinicalSnapshot,initialChoiceIsPreferred} from './initialClinical226';
-import {currentPhaseOneEncounter,phaseOneEncounterForAnswers,phaseOneContextAtEntry} from './phaseOneClinical.round226';
+import {currentPhaseOneEncounter,phaseOneEncounterR226,phaseOneEncounterForAnswers,phaseOneContextAtEntry} from './phaseOneClinical.round226';
 import {createPhaseOneSupervisionContext,phaseOneSupervisionForAnswers} from './phaseOneSupervision.round226';
 import { recordedSessionEvidence, alignSessionDraft } from "./clinicalRuntime";
 import { lazy, Suspense, useEffect, useState } from "react";
@@ -1528,7 +1528,7 @@ function ProbationMonthScreen() {
   const [fileClient, setFileClient] = useState("نیلوفر");
   const [repairAcknowledged, setRepairAcknowledged] = useState(false);
   const [choiceOrders] = useState(() => Object.fromEntries(
-    [...probationEncounters.flatMap(item => item.nodes), ...probationEncounters.flatMap(item => currentPhaseOneEncounter(item).nodes), ...phaseOneWeeklySupervisions.flatMap(item => item.nodes)]
+    [...probationEncounters.flatMap(item => item.nodes), ...probationEncounters.flatMap(item => currentPhaseOneEncounter(item).nodes), ...probationEncounters.flatMap(item => phaseOneEncounterR226(item).nodes), ...phaseOneWeeklySupervisions.flatMap(item => item.nodes)]
       .map(node => [node.id, shuffledIndices(node.choices.length)])
   ));
   const initialNoteSubmitted = useGameStore(state => state.clinicalNoteSubmitted);
@@ -1537,7 +1537,7 @@ function ProbationMonthScreen() {
   const savedCurrent = baseCurrent && desk.drafts[baseCurrent.id];
   const priorCurrent = baseCurrent && attempts.find(a => a.encounterId === baseCurrent.id);
   const priorNodeIds = savedCurrent?.nodeIds ?? priorCurrent?.nodeIds ?? ((savedCurrent?.choices.length || priorCurrent) ? baseCurrent?.nodes.map(n => n.id) : undefined);
-  const currentContext = savedCurrent?.phaseOneContext ?? priorCurrent?.phaseOneContext ?? (baseCurrent && (!priorNodeIds || priorNodeIds.some(id => id.startsWith('R226-'))) ? phaseOneContextAtEntry(baseCurrent, attempts, useGameStore.getState().clinicalChoices) : undefined);
+  const currentContext = savedCurrent?.phaseOneContext ?? priorCurrent?.phaseOneContext ?? (baseCurrent && (!priorNodeIds || priorNodeIds.some(id => /^R(?:226|233)-/.test(id))) ? phaseOneContextAtEntry(baseCurrent, attempts, useGameStore.getState().clinicalChoices) : undefined);
   const authoredCurrent = baseCurrent && phaseOneEncounterForAnswers(baseCurrent, priorNodeIds, currentContext, nodeChoices);
   const rapportChoices = nodeChoices.slice(0, 5).filter((choice, index) => authoredCurrent?.nodes[index]?.choices[choice]?.preferred).length;
   const current = authoredCurrent?.client === "رها" && rapportChoices < 4 ? {

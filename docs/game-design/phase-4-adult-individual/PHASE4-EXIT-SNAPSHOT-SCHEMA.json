@@ -1,34 +1,170 @@
 {
-  "schema_id":"ravanplus.phase4.exit.v1",
-  "document_role":"handoff_contract_not_runtime_implementation",
-  "required":["phase_id","story_day","player","case_states","supervision","ledger_refs","critical_gates","write_receipt"],
-  "phase_id":"adult_individual_phase_4",
-  "story_day":56,
-  "player":{
-    "display_name":"string",
-    "avatar_ref":"string",
-    "outfit_ref":"string",
-    "resume_version":"string",
-    "professional_profile_version":"string",
-    "growth_evidence_ids":["event_id"],
-    "next_growth_goal":"string"
+  "schema_id": "ravanplus.phase4.exit.v2.r233",
+  "document_role": "authored_handoff_contract_not_runtime_or_actual_player_snapshot",
+  "required": [
+    "phase_id",
+    "story_day",
+    "player",
+    "case_states",
+    "supervision",
+    "ledger_refs",
+    "critical_gates",
+    "write_receipt",
+    "history",
+    "content_versions",
+    "dormant_features",
+    "story_clock"
+  ],
+  "phase_id": "adult_individual_phase_4",
+  "story_day": 56,
+  "player": {
+    "display_name": "string",
+    "avatar_ref": "string",
+    "outfit_ref": "string",
+    "resume_version": "string",
+    "professional_profile_version": "string",
+    "growth_evidence_ids": [
+      "event_id"
+    ],
+    "next_growth_goal": "string",
+    "root_save_ref": "source_identity_resume_avatar_contract_not_gender_inference",
+    "resume_history_refs": [
+      "versioned_submitted_and_current_resume_refs"
+    ],
+    "contract_version_ref": "effective_contract_at_each_service_time"
   },
-  "case_states":[{
-    "case_id":"string",
-    "last_valid_encounter_id":"string|null",
-    "contact_count_actual":"integer",
-    "method_dose":{"component_minutes":"object","performed_event_ids":["string"]},
-    "current_status":"active|spaced|planned_end|referred|medical_pause|safety_pause|early_end",
-    "facts_with_sources":["object"],
-    "unknowns":["string"],
-    "current_safety_medical":"object",
-    "consent_scope":"object",
-    "next_owner":"string",
-    "next_due_story_day":"integer|null",
-    "handoff_receipt":"string|null"
-  }],
-  "supervision":{"review_event_id":"P4-SUP-08","evidence_ids":["string"],"rubric_version":"P4-R1","result_band":"good|conditional|remedial|critical_hold"},
-  "ledger_refs":{"earned_work_income":"string","campaign_gift":"string|null","purchased_credit":"string|null"},
-  "critical_gates":[{"gate_id":"string","status":"resolved|open","owner":"string","due":"string|null"}],
-  "write_receipt":{"snapshot_version":"string","saved_at":"datetime","atomic_status":"committed|failed","previous_valid_version":"string|null"}
+  "case_states": [
+    {
+      "case_id": "string",
+      "last_valid_encounter_id": "string|null",
+      "contact_count_actual": "integer",
+      "method_dose": {
+        "component_minutes": "object",
+        "performed_event_ids": [
+          "string"
+        ]
+      },
+      "current_status": "active_targeted|active_shared_care|spaced_review|ended_with_return_plan|transfer_pending|transferred_with_receipt|disengaged_outcome_unknown|paused_medical|paused_safety|unknown_legacy",
+      "facts_with_sources": [
+        "object"
+      ],
+      "unknowns": [
+        "string"
+      ],
+      "current_safety_medical": "object",
+      "consent_scope": "object",
+      "next_owner": "string",
+      "next_due_story_day": "integer|null",
+      "handoff_receipt": "string|null",
+      "legacy_state_raw": "preserved_original_value_with_mapping_evidence",
+      "contact_counts": {
+        "with_player": "unique_completed_clinical_events",
+        "before_referral": "confirmed_external_history_only",
+        "coordination": "separate_not_treatment"
+      },
+      "supervision_note_refs": [
+        "all_prior_and_current_notes_for_this_case"
+      ],
+      "next_due_absolute_story_day": "integer|null_with_reason_not_chapter_slot_default",
+      "display_name": "first_name_only",
+      "current_task": {
+        "proposed": "event_ref|null",
+        "agreed": "event_ref|null",
+        "performed_in_session": "event_ref|null",
+        "reported_between_sessions": "event_ref|null",
+        "outcome": "sourced_fact_ref|null"
+      }
+    }
+  ],
+  "supervision": {
+    "latest_review_event_id": "P4-SUP-08",
+    "sessions": [
+      {
+        "id": "P4-SUP-01..08_each_actual_event",
+        "legacy_alias": "SUP4-01..08",
+        "seen_choice_evidence_refs": [
+          "source_revision_and_actual_choice"
+        ],
+        "case_note_revision_refs": [
+          "all_reviewed_case_notes"
+        ],
+        "growth_note_ref": "string|null",
+        "completion_basis": "actual_error_review_or_good_decision_prevention_analysis",
+        "result_band": "good|conditional|remedial|case_specific_critical_action"
+      }
+    ],
+    "notes_from_prior_chapters": "preserved_not_replaced_by_latest",
+    "rubric_version": "P4-R233"
+  },
+  "ledger_refs": {
+    "earned_work_income": "string",
+    "campaign_gift": "string|null",
+    "purchased_credit": "string|null"
+  },
+  "critical_gates": [
+    {
+      "gate_id": "string",
+      "status": "resolved|open",
+      "owner": "string",
+      "due": "string|null"
+    }
+  ],
+  "write_receipt": {
+    "snapshot_version": "string",
+    "saved_at": "datetime",
+    "atomic_status": "committed|failed",
+    "previous_valid_version": "string|null",
+    "validation": "content_contract_only_not_selected_storage_architecture"
+  },
+  "continuity_contract": "../systems/TWELVE-CHAPTER-CASE-CONTINUITY-R233.md",
+  "legacy_schema_id": "ravanplus.phase4.exit.v1",
+  "story_clock": {
+    "chapter": 4,
+    "chapter_day": 56,
+    "absolute_story_day": "derived_from_versioned_calendar_origin",
+    "next_due_conversion": "chapter4_day58_equals_chapter5_day2",
+    "pause_at_unpublished_boundary": true
+  },
+  "history": {
+    "case_record_refs": [
+      "all25_known_case_records_including_archived_transferred_unknown"
+    ],
+    "session_note_revisions": [
+      "source_encounter_id_case_id_content_revision_author_timestamp_and_revisions"
+    ],
+    "case_supervision_notes": [
+      "every_case_specific_note_with_supervision_id_and_original_encounter_refs"
+    ],
+    "player_growth_notes": [
+      "all_versions_with_evidence_links"
+    ],
+    "selected_choice_evidence": [
+      "immutable_seen_cue_choice_reply_quality_and_version"
+    ],
+    "agreements": [
+      "proposed_accepted_practiced_reported_outcome_separate_events"
+    ],
+    "referral_and_consent_history": [
+      "scope_destination_acceptance_receipt_interim_responsibility"
+    ],
+    "inbox_and_read_receipts": [
+      "real_appearance_event_and_read_status_not_future_notifications"
+    ],
+    "financial_event_refs": [
+      "unique_completed_billable_event_and_contract_version"
+    ],
+    "display_policy": "clinical_summary_not_full_transcript; full_dialogue_only_in_separate_educational_review"
+  },
+  "content_versions": {
+    "current_authoring": "p4-r233",
+    "past_encounters": "preserve_their_actual_revision",
+    "unknown_legacy": "no_silent_reinterpretation"
+  },
+  "dormant_features": {
+    "education_and_tests": false,
+    "capacity_and_workload": false,
+    "course_sales_discount_news_story_gift": false,
+    "future_activation": "separate_explicit_instruction",
+    "no_progress_gate": true
+  }
 }

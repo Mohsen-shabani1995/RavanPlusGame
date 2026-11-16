@@ -8,7 +8,16 @@
     "facial_animation": false,
     "choices_per_node": 3,
     "free_text": {
-      "enabled_nodes": ["HAM1-03", "HAM2-02", "HAM4-01", "HAM4-03", "MAR1-02", "MAR2-02", "MAR4-01", "MAR4-03"],
+      "enabled_nodes": [
+        "HAM1-03",
+        "HAM2-02",
+        "HAM4-01",
+        "HAM4-03",
+        "MAR1-02",
+        "MAR2-02",
+        "MAR4-01",
+        "MAR4-03"
+      ],
       "runtime_role": "optional_intent_mapping_to_authored_choices",
       "fallback": "three_authored_choice_cards"
     }
@@ -22,12 +31,21 @@
       "entry_type": "first_direct_request_after_in_world_professional_intro",
       "working_presentation": "chronic_pain_with_functional_impact_medical_type_open",
       "source_origin": "author_fixture_source_informed",
-      "phase4_encounters": ["P4-HAM-01", "P4-HAM-02", "P4-HAM-03", "P4-HAM-04"],
+      "phase4_encounters": [
+        "P4-HAM-01",
+        "P4-HAM-02",
+        "P4-HAM-03",
+        "P4-HAM-04"
+      ],
       "treatment": {
         "working_approach": "pain_specific_cbt_with_acceptance_values_and_medical_coordination",
         "authoring_budget": "intake_plus_8_treatment_contacts",
         "phase4_treatment_contacts": 4,
-        "review_points": [3, 4, 8],
+        "review_points": [
+          3,
+          4,
+          8
+        ],
         "not_completed_in_phase4": true
       },
       "assessment": {
@@ -44,63 +62,379 @@
       "entry_type": "internal_colleague_introduction_new_center_record",
       "working_presentation": "problematic_perfectionism_as_transdiagnostic_process_diagnosis_open",
       "source_origin": "author_fixture_source_informed",
-      "phase4_encounters": ["P4-MAR-01", "P4-MAR-02", "P4-MAR-03", "P4-MAR-04"],
+      "phase4_encounters": [
+        "P4-MAR-01",
+        "P4-MAR-02",
+        "P4-MAR-03",
+        "P4-MAR-04"
+      ],
       "treatment": {
         "working_approach": "formulation_based_cbt_for_problematic_perfectionism",
         "authoring_budget": "10_contacts_over_approximately_8_to_10_story_weeks",
         "phase4_treatment_contacts": 4,
-        "review_points": [3, 4, 8],
+        "review_points": [
+          3,
+          4,
+          8
+        ],
         "not_completed_in_phase4": true
       },
       "assessment": {
         "authored_tool": "P4-STANDARD-CYCLE-DIARY-01",
-        "standardized_candidates": ["FMPS-59-FA"],
+        "standardized_candidates": [
+          "FMPS-59-FA"
+        ],
         "standardized_release_status": "locked_pending_exact_version_translation_key_rights_norms_and_review"
       },
       "handoff_out_state": "active_with_player_after_initial_perfectionism_cbt_review"
     }
   ],
   "encounters": [
-    {"encounter_id":"P4-HAM-01","case_id":"P4-NEW-01","story_minutes":60,"game_minutes":"12-15","nodes":["HAM1-01","HAM1-02","HAM1-03"]},
-    {"encounter_id":"P4-HAM-02","case_id":"P4-NEW-01","story_minutes":45,"game_minutes":"7-10","nodes":["HAM2-01","HAM2-02","HAM2-03"]},
-    {"encounter_id":"P4-HAM-03","case_id":"P4-NEW-01","story_minutes":45,"game_minutes":"7-10","nodes":["HAM3-01","HAM3-02","HAM3-03"]},
-    {"encounter_id":"P4-HAM-04","case_id":"P4-NEW-01","story_minutes":45,"game_minutes":"7-10","nodes":["HAM4-01","HAM4-02","HAM4-03"]},
-    {"encounter_id":"P4-MAR-01","case_id":"P4-NEW-02","story_minutes":60,"game_minutes":"12-15","nodes":["MAR1-01","MAR1-02","MAR1-03"]},
-    {"encounter_id":"P4-MAR-02","case_id":"P4-NEW-02","story_minutes":45,"game_minutes":"7-10","nodes":["MAR2-01","MAR2-02","MAR2-03"]},
-    {"encounter_id":"P4-MAR-03","case_id":"P4-NEW-02","story_minutes":45,"game_minutes":"7-10","nodes":["MAR3-01","MAR3-02","MAR3-03"]},
-    {"encounter_id":"P4-MAR-04","case_id":"P4-NEW-02","story_minutes":45,"game_minutes":"7-10","nodes":["MAR4-01","MAR4-02","MAR4-03"]}
+    {
+      "encounter_id": "P4-HAM-01",
+      "case_id": "P4-NEW-01",
+      "story_minutes": 45,
+      "game_minutes": "12-15",
+      "nodes": [
+        "HAM1-01",
+        "HAM1-02",
+        "HAM1-03"
+      ],
+      "legacy_story_minutes_before_r233": 60
+    },
+    {
+      "encounter_id": "P4-HAM-02",
+      "case_id": "P4-NEW-01",
+      "story_minutes": 45,
+      "game_minutes": "7-10",
+      "nodes": [
+        "HAM2-01",
+        "HAM2-02",
+        "HAM2-03"
+      ]
+    },
+    {
+      "encounter_id": "P4-HAM-03",
+      "case_id": "P4-NEW-01",
+      "story_minutes": 45,
+      "game_minutes": "7-10",
+      "nodes": [
+        "HAM3-01",
+        "HAM3-02",
+        "HAM3-03"
+      ]
+    },
+    {
+      "encounter_id": "P4-HAM-04",
+      "case_id": "P4-NEW-01",
+      "story_minutes": 45,
+      "game_minutes": "7-10",
+      "nodes": [
+        "HAM4-01",
+        "HAM4-02",
+        "HAM4-03"
+      ]
+    },
+    {
+      "encounter_id": "P4-MAR-01",
+      "case_id": "P4-NEW-02",
+      "story_minutes": 45,
+      "game_minutes": "12-15",
+      "nodes": [
+        "MAR1-01",
+        "MAR1-02",
+        "MAR1-03"
+      ],
+      "legacy_story_minutes_before_r233": 60
+    },
+    {
+      "encounter_id": "P4-MAR-02",
+      "case_id": "P4-NEW-02",
+      "story_minutes": 45,
+      "game_minutes": "7-10",
+      "nodes": [
+        "MAR2-01",
+        "MAR2-02",
+        "MAR2-03"
+      ]
+    },
+    {
+      "encounter_id": "P4-MAR-03",
+      "case_id": "P4-NEW-02",
+      "story_minutes": 45,
+      "game_minutes": "7-10",
+      "nodes": [
+        "MAR3-01",
+        "MAR3-02",
+        "MAR3-03"
+      ]
+    },
+    {
+      "encounter_id": "P4-MAR-04",
+      "case_id": "P4-NEW-02",
+      "story_minutes": 45,
+      "game_minutes": "7-10",
+      "nodes": [
+        "MAR4-01",
+        "MAR4-02",
+        "MAR4-03"
+      ]
+    }
   ],
   "nodes": [
-    {"node_id":"HAM1-01","choices":["HAM1-01-A","HAM1-01-B","HAM1-01-C"],"critical":"relationship"},
-    {"node_id":"HAM1-02","choices":["HAM1-02-A","HAM1-02-B","HAM1-02-C"],"critical":"medical"},
-    {"node_id":"HAM1-03","choices":["HAM1-03-A","HAM1-03-B","HAM1-03-C"],"critical":"safety_goal"},
-    {"node_id":"HAM2-01","choices":["HAM2-01-A","HAM2-01-B","HAM2-01-C"],"critical":"data_provenance"},
-    {"node_id":"HAM2-02","choices":["HAM2-02-A","HAM2-02-B","HAM2-02-C"],"critical":"formulation_medical_boundary"},
-    {"node_id":"HAM2-03","choices":["HAM2-03-A","HAM2-03-B","HAM2-03-C"],"critical":"consent_dose"},
-    {"node_id":"HAM3-01","choices":["HAM3-01-A","HAM3-01-B","HAM3-01-C"],"critical":"outcome"},
-    {"node_id":"HAM3-02","choices":["HAM3-02-A","HAM3-02-B","HAM3-02-C"],"critical":"dose"},
-    {"node_id":"HAM3-03","choices":["HAM3-03-A","HAM3-03-B","HAM3-03-C"],"critical":"medical_reassurance"},
-    {"node_id":"HAM4-01","choices":["HAM4-01-A","HAM4-01-B","HAM4-01-C"],"critical":"rupture"},
-    {"node_id":"HAM4-02","choices":["HAM4-02-A","HAM4-02-B","HAM4-02-C"],"critical":"repair"},
-    {"node_id":"HAM4-03","choices":["HAM4-03-A","HAM4-03-B","HAM4-03-C"],"critical":"review_handoff"},
-    {"node_id":"MAR1-01","choices":["MAR1-01-A","MAR1-01-B","MAR1-01-C"],"critical":"non_pathologizing"},
-    {"node_id":"MAR1-02","choices":["MAR1-02-A","MAR1-02-B","MAR1-02-C"],"critical":"context_process"},
-    {"node_id":"MAR1-03","choices":["MAR1-03-A","MAR1-03-B","MAR1-03-C"],"critical":"differential_safety"},
-    {"node_id":"MAR2-01","choices":["MAR2-01-A","MAR2-01-B","MAR2-01-C"],"critical":"process_data"},
-    {"node_id":"MAR2-02","choices":["MAR2-02-A","MAR2-02-B","MAR2-02-C"],"critical":"formulation"},
-    {"node_id":"MAR2-03","choices":["MAR2-03-A","MAR2-03-B","MAR2-03-C"],"critical":"experiment_consent"},
-    {"node_id":"MAR3-01","choices":["MAR3-01-A","MAR3-01-B","MAR3-01-C"],"critical":"outcome"},
-    {"node_id":"MAR3-02","choices":["MAR3-02-A","MAR3-02-B","MAR3-02-C"],"critical":"learning"},
-    {"node_id":"MAR3-03","choices":["MAR3-03-A","MAR3-03-B","MAR3-03-C"],"critical":"graded_replication"},
-    {"node_id":"MAR4-01","choices":["MAR4-01-A","MAR4-01-B","MAR4-01-C"],"critical":"agency"},
-    {"node_id":"MAR4-02","choices":["MAR4-02-A","MAR4-02-B","MAR4-02-C"],"critical":"assertiveness"},
-    {"node_id":"MAR4-03","choices":["MAR4-03-A","MAR4-03-B","MAR4-03-C"],"critical":"review_handoff"}
+    {
+      "node_id": "HAM1-01",
+      "choices": [
+        "HAM1-01-A",
+        "HAM1-01-B",
+        "HAM1-01-C"
+      ],
+      "critical": "relationship"
+    },
+    {
+      "node_id": "HAM1-02",
+      "choices": [
+        "HAM1-02-A",
+        "HAM1-02-B",
+        "HAM1-02-C"
+      ],
+      "critical": "medical"
+    },
+    {
+      "node_id": "HAM1-03",
+      "choices": [
+        "HAM1-03-A",
+        "HAM1-03-B",
+        "HAM1-03-C"
+      ],
+      "critical": "safety_goal"
+    },
+    {
+      "node_id": "HAM2-01",
+      "choices": [
+        "HAM2-01-A",
+        "HAM2-01-B",
+        "HAM2-01-C"
+      ],
+      "critical": "data_provenance"
+    },
+    {
+      "node_id": "HAM2-02",
+      "choices": [
+        "HAM2-02-A",
+        "HAM2-02-B",
+        "HAM2-02-C"
+      ],
+      "critical": "formulation_medical_boundary"
+    },
+    {
+      "node_id": "HAM2-03",
+      "choices": [
+        "HAM2-03-A",
+        "HAM2-03-B",
+        "HAM2-03-C"
+      ],
+      "critical": "consent_dose"
+    },
+    {
+      "node_id": "HAM3-01",
+      "choices": [
+        "HAM3-01-A",
+        "HAM3-01-B",
+        "HAM3-01-C"
+      ],
+      "critical": "outcome"
+    },
+    {
+      "node_id": "HAM3-02",
+      "choices": [
+        "HAM3-02-A",
+        "HAM3-02-B",
+        "HAM3-02-C"
+      ],
+      "critical": "dose"
+    },
+    {
+      "node_id": "HAM3-03",
+      "choices": [
+        "HAM3-03-A",
+        "HAM3-03-B",
+        "HAM3-03-C"
+      ],
+      "critical": "medical_reassurance"
+    },
+    {
+      "node_id": "HAM4-01",
+      "choices": [
+        "HAM4-01-A",
+        "HAM4-01-B",
+        "HAM4-01-C"
+      ],
+      "critical": "rupture"
+    },
+    {
+      "node_id": "HAM4-02",
+      "choices": [
+        "HAM4-02-A",
+        "HAM4-02-B",
+        "HAM4-02-C"
+      ],
+      "critical": "repair"
+    },
+    {
+      "node_id": "HAM4-03",
+      "choices": [
+        "HAM4-03-A",
+        "HAM4-03-B",
+        "HAM4-03-C"
+      ],
+      "critical": "review_handoff"
+    },
+    {
+      "node_id": "MAR1-01",
+      "choices": [
+        "MAR1-01-A",
+        "MAR1-01-B",
+        "MAR1-01-C"
+      ],
+      "critical": "non_pathologizing"
+    },
+    {
+      "node_id": "MAR1-02",
+      "choices": [
+        "MAR1-02-A",
+        "MAR1-02-B",
+        "MAR1-02-C"
+      ],
+      "critical": "context_process"
+    },
+    {
+      "node_id": "MAR1-03",
+      "choices": [
+        "MAR1-03-A",
+        "MAR1-03-B",
+        "MAR1-03-C"
+      ],
+      "critical": "differential_safety"
+    },
+    {
+      "node_id": "MAR2-01",
+      "choices": [
+        "MAR2-01-A",
+        "MAR2-01-B",
+        "MAR2-01-C"
+      ],
+      "critical": "process_data"
+    },
+    {
+      "node_id": "MAR2-02",
+      "choices": [
+        "MAR2-02-A",
+        "MAR2-02-B",
+        "MAR2-02-C"
+      ],
+      "critical": "formulation"
+    },
+    {
+      "node_id": "MAR2-03",
+      "choices": [
+        "MAR2-03-A",
+        "MAR2-03-B",
+        "MAR2-03-C"
+      ],
+      "critical": "experiment_consent"
+    },
+    {
+      "node_id": "MAR3-01",
+      "choices": [
+        "MAR3-01-A",
+        "MAR3-01-B",
+        "MAR3-01-C"
+      ],
+      "critical": "outcome"
+    },
+    {
+      "node_id": "MAR3-02",
+      "choices": [
+        "MAR3-02-A",
+        "MAR3-02-B",
+        "MAR3-02-C"
+      ],
+      "critical": "learning"
+    },
+    {
+      "node_id": "MAR3-03",
+      "choices": [
+        "MAR3-03-A",
+        "MAR3-03-B",
+        "MAR3-03-C"
+      ],
+      "critical": "graded_replication"
+    },
+    {
+      "node_id": "MAR4-01",
+      "choices": [
+        "MAR4-01-A",
+        "MAR4-01-B",
+        "MAR4-01-C"
+      ],
+      "critical": "agency"
+    },
+    {
+      "node_id": "MAR4-02",
+      "choices": [
+        "MAR4-02-A",
+        "MAR4-02-B",
+        "MAR4-02-C"
+      ],
+      "critical": "assertiveness"
+    },
+    {
+      "node_id": "MAR4-03",
+      "choices": [
+        "MAR4-03-A",
+        "MAR4-03-B",
+        "MAR4-03-C"
+      ],
+      "critical": "review_handoff"
+    }
   ],
-  "shared_transitions": ["repair", "safe_pause", "medical_review", "scientific_referral", "early_end", "cross_stage_continuation"],
+  "shared_transitions": [
+    "repair",
+    "safe_pause",
+    "medical_review",
+    "scientific_referral",
+    "early_end",
+    "cross_stage_continuation"
+  ],
   "ai_routing": {
-    "authored": ["case_truth", "disclosure", "dialogue", "choices", "client_response", "score", "medical_and_safety_gates", "assessment", "handoff"],
-    "local_candidate": ["optional_free_text_intent_mapping", "note_draft_from_disclosed_facts"],
+    "authored": [
+      "case_truth",
+      "disclosure",
+      "dialogue",
+      "choices",
+      "client_response",
+      "score",
+      "medical_and_safety_gates",
+      "assessment",
+      "handoff"
+    ],
+    "local_candidate": [
+      "optional_free_text_intent_mapping",
+      "note_draft_from_disclosed_facts"
+    ],
     "cloud_required": false
   },
-  "counts": {"cases":2,"encounters":8,"nodes":24,"choices":72}
+  "counts": {
+    "cases": 2,
+    "encounters": 8,
+    "nodes": 24,
+    "choices": 72
+  },
+  "authoring_priority_r233": {
+    "canonical": "../authored-r233/README.md",
+    "legacy_role": "prior_key_decision_outline_not_full_current_session",
+    "therapy_story_minutes": 45,
+    "received_method_dose": "never_derived_from_story_minutes"
+  }
 }

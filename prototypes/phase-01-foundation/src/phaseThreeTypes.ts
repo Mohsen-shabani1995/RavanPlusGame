@@ -33,7 +33,7 @@ export type P3Answer = {
 };
 // Missing revision is the historical R226 script, including a zero-answer draft.
 // Once a draft starts its words and scoring remain pinned through completion.
-export type P3ClinicalRevision = 'r226' | 'r230';
+export type P3ClinicalRevision = 'r226' | 'r230' | 'r233';
 export type P3Attempt = {
   encounter: string; answers: P3Answer[]; goal: string; note: P3Note;
   clinicalRevision?: P3ClinicalRevision;

@@ -1,0 +1,432 @@
+{
+  "schemaVersion": "r233-authored-b-manifest-v1",
+  "status": "authored_draft_for_cross_review",
+  "runtimeImplemented": false,
+  "clinicalValidation": false,
+  "files": [
+    {
+      "caseId": "PAR",
+      "file": "PAR.json",
+      "sha256": "2fa85e8325c1939cb2db78055f4d5bffc1103a19231744429df8819b86917e1a",
+      "counts": {
+        "sessions": 7,
+        "base": 5,
+        "conditional": 2,
+        "turns": 80,
+        "decisions": 52,
+        "choices": 156,
+        "guardedAlternatives": 2
+      },
+      "sessions": [
+        {
+          "id": "P4-W2-PAR-06",
+          "day": 8,
+          "time": "14:00",
+          "conditional": false,
+          "nextDue": null
+        },
+        {
+          "id": "P4-W3-PAR-07",
+          "day": 15,
+          "time": "14:00",
+          "conditional": false,
+          "nextDue": null
+        },
+        {
+          "id": "P4-W4-PAR-08",
+          "day": 22,
+          "time": "14:00",
+          "conditional": false,
+          "nextDue": null
+        },
+        {
+          "id": "P4-PAR-ACTIVE-D30",
+          "day": 30,
+          "time": "14:00",
+          "conditional": true,
+          "nextDue": null
+        },
+        {
+          "id": "P4-W6-PAR-09",
+          "day": 36,
+          "time": "14:00",
+          "conditional": false,
+          "nextDue": null
+        },
+        {
+          "id": "P4-W7-PAR-10",
+          "day": 44,
+          "time": "10:00",
+          "conditional": false,
+          "nextDue": null
+        },
+        {
+          "id": "P4-PAR-ACTIVE-D52",
+          "day": 52,
+          "time": "14:00",
+          "conditional": true,
+          "nextDue": {
+            "chapter": 5,
+            "day": 3,
+            "daysAfterActualContact": 7,
+            "guard": "contact_completed AND continuing_responsibility AND ongoing_need AND agreed",
+            "reason": "ادامه جزء CT-PTSD واقعاً اجراشده و نیاز باقی.",
+            "missed": "coordinate promptly; do not fabricate completed contact"
+          }
+        }
+      ]
+    },
+    {
+      "caseId": "SAM",
+      "file": "SAM.json",
+      "sha256": "2ebb28f93f61e7cc3c5edc2fd753e4e94abc8fbf1932e784365eddc755d5e5e6",
+      "counts": {
+        "sessions": 7,
+        "base": 5,
+        "conditional": 2,
+        "turns": 80,
+        "decisions": 52,
+        "choices": 156,
+        "guardedAlternatives": 0
+      },
+      "sessions": [
+        {
+          "id": "P4-W2-SAM-04",
+          "day": 11,
+          "time": "10:00",
+          "conditional": false,
+          "nextDue": null
+        },
+        {
+          "id": "P4-W3-SAM-05",
+          "day": 18,
+          "time": "10:00",
+          "conditional": false,
+          "nextDue": null
+        },
+        {
+          "id": "P4-SAM-ACTIVE-D25",
+          "day": 25,
+          "time": "14:00",
+          "conditional": true,
+          "nextDue": null
+        },
+        {
+          "id": "P4-W5-SAM-06",
+          "day": 31,
+          "time": "10:00",
+          "conditional": false,
+          "nextDue": null
+        },
+        {
+          "id": "P4-W6-SAM-07",
+          "day": 37,
+          "time": "10:00",
+          "conditional": false,
+          "nextDue": null
+        },
+        {
+          "id": "P4-W7-SAM-08",
+          "day": 45,
+          "time": "10:00",
+          "conditional": false,
+          "nextDue": null
+        },
+        {
+          "id": "P4-SAM-ACTIVE-D53",
+          "day": 53,
+          "time": "10:00",
+          "conditional": true,
+          "nextDue": {
+            "chapter": 5,
+            "day": 4,
+            "daysAfterActualContact": 7,
+            "guard": "contact_completed AND continuing_responsibility AND ongoing_need AND agreed",
+            "reason": "ادامه فعال BA و هدف ارتباط؛ D45→D53هشت روز با برنامه مرکز.",
+            "missed": "coordinate promptly; do not fabricate completed contact"
+          }
+        }
+      ]
+    },
+    {
+      "caseId": "NEG",
+      "file": "NEG.json",
+      "sha256": "848c29f98011f9323009ac4ebb0c105a778b33d2b5b51453e96072f1424b46b2",
+      "counts": {
+        "sessions": 5,
+        "base": 4,
+        "conditional": 1,
+        "turns": 58,
+        "decisions": 38,
+        "choices": 114,
+        "guardedAlternatives": 0
+      },
+      "sessions": [
+        {
+          "id": "P4-W3-NEG-03",
+          "day": 19,
+          "time": "10:00",
+          "conditional": false,
+          "nextDue": null
+        },
+        {
+          "id": "P4-W4-NEG-04",
+          "day": 24,
+          "time": "10:00",
+          "conditional": false,
+          "nextDue": null
+        },
+        {
+          "id": "P4-NEG-ACTIVE-D31",
+          "day": 31,
+          "time": "14:00",
+          "conditional": true,
+          "nextDue": null
+        },
+        {
+          "id": "P4-W6-NEG-05",
+          "day": 38,
+          "time": "10:00",
+          "conditional": false,
+          "nextDue": null
+        },
+        {
+          "id": "P4-W8-NEG-06",
+          "day": 50,
+          "time": "10:00",
+          "conditional": false,
+          "nextDue": {
+            "chapter": 5,
+            "day": 1,
+            "daysAfterActualContact": 7,
+            "guard": "contact_completed AND continuing_responsibility AND ongoing_need AND agreed",
+            "reason": "ادامه فعالِ اضطراب سلامت و کارکرد کلاس؛ پیگیری پزشکی باز مستقل است.",
+            "missed": "coordinate promptly; do not fabricate completed contact"
+          }
+        }
+      ]
+    },
+    {
+      "caseId": "MAH",
+      "file": "MAH.json",
+      "sha256": "7a9ea7602da3f5e5c0ed563638e39cb12fc938e9fa85ac228409c713a3c8b86f",
+      "counts": {
+        "sessions": 8,
+        "base": 4,
+        "conditional": 4,
+        "turns": 88,
+        "decisions": 56,
+        "choices": 168,
+        "guardedAlternatives": 0
+      },
+      "sessions": [
+        {
+          "id": "P4-W1-MAH-05",
+          "day": 5,
+          "time": "10:00",
+          "conditional": false,
+          "nextDue": null
+        },
+        {
+          "id": "P4-MAH-ACTIVE-D12",
+          "day": 12,
+          "time": "14:00",
+          "conditional": true,
+          "nextDue": null
+        },
+        {
+          "id": "P4-MAH-ACTIVE-D18",
+          "day": 18,
+          "time": "14:00",
+          "conditional": true,
+          "nextDue": null
+        },
+        {
+          "id": "P4-W4-MAH-06",
+          "day": 25,
+          "time": "10:00",
+          "conditional": false,
+          "nextDue": null
+        },
+        {
+          "id": "P4-MAH-ACTIVE-D32",
+          "day": 32,
+          "time": "14:00",
+          "conditional": true,
+          "nextDue": null
+        },
+        {
+          "id": "P4-W6-MAH-07",
+          "day": 39,
+          "time": "10:00",
+          "conditional": false,
+          "nextDue": null
+        },
+        {
+          "id": "P4-MAH-ACTIVE-D46",
+          "day": 46,
+          "time": "14:00",
+          "conditional": true,
+          "nextDue": null
+        },
+        {
+          "id": "P4-W8-MAH-08",
+          "day": 51,
+          "time": "10:00",
+          "conditional": false,
+          "nextDue": {
+            "chapter": 5,
+            "day": 2,
+            "daysAfterActualContact": 7,
+            "guard": "contact_completed AND continuing_responsibility AND ongoing_need AND agreed",
+            "reason": "ادامه فعال خلق/کناره‌گیری و مانع حضور؛ بهبود از صرف حضور فرض نمی‌شود.",
+            "missed": "coordinate promptly; do not fabricate completed contact"
+          }
+        }
+      ]
+    },
+    {
+      "caseId": "HAM",
+      "file": "HAM.json",
+      "sha256": "06bc876f8528b1c07316c388cb2d500c8337afb07ca776cae707ec7bd933c241",
+      "counts": {
+        "sessions": 5,
+        "base": 4,
+        "conditional": 1,
+        "turns": 58,
+        "decisions": 38,
+        "choices": 114,
+        "guardedAlternatives": 0
+      },
+      "sessions": [
+        {
+          "id": "P4-HAM-01",
+          "day": 26,
+          "time": "10:00",
+          "conditional": false,
+          "nextDue": null
+        },
+        {
+          "id": "P4-HAM-02",
+          "day": 32,
+          "time": "10:00",
+          "conditional": false,
+          "nextDue": null
+        },
+        {
+          "id": "P4-HAM-03",
+          "day": 40,
+          "time": "10:00",
+          "conditional": false,
+          "nextDue": null
+        },
+        {
+          "id": "P4-HAM-04",
+          "day": 46,
+          "time": "10:00",
+          "conditional": false,
+          "nextDue": null
+        },
+        {
+          "id": "P4-HAM-ACTIVE-D53",
+          "day": 53,
+          "time": "14:00",
+          "conditional": true,
+          "nextDue": {
+            "chapter": 5,
+            "day": 4,
+            "daysAfterActualContact": 7,
+            "guard": "contact_completed AND continuing_responsibility AND ongoing_need AND agreed",
+            "reason": "ادامه فعال کارکرد و مذاکره/برنامه کار پس از نیاز باقی درD46.",
+            "missed": "coordinate promptly; do not fabricate completed contact"
+          }
+        }
+      ]
+    },
+    {
+      "caseId": "MAR",
+      "file": "MAR.json",
+      "sha256": "c0cb5a40e14bd4679f45fd265b772707291917c04c1bac4a6469a6f327de8b21",
+      "counts": {
+        "sessions": 4,
+        "base": 4,
+        "conditional": 0,
+        "turns": 48,
+        "decisions": 32,
+        "choices": 96,
+        "guardedAlternatives": 0
+      },
+      "sessions": [
+        {
+          "id": "P4-MAR-01",
+          "day": 33,
+          "time": "10:00",
+          "conditional": false,
+          "nextDue": null
+        },
+        {
+          "id": "P4-MAR-02",
+          "day": 40,
+          "time": "14:00",
+          "conditional": false,
+          "nextDue": null
+        },
+        {
+          "id": "P4-MAR-03",
+          "day": 47,
+          "time": "10:00",
+          "conditional": false,
+          "nextDue": null
+        },
+        {
+          "id": "P4-MAR-04",
+          "day": 52,
+          "time": "10:00",
+          "conditional": false,
+          "nextDue": {
+            "chapter": 5,
+            "day": 3,
+            "daysAfterActualContact": 7,
+            "guard": "contact_completed AND continuing_responsibility AND ongoing_need AND agreed",
+            "reason": "ادامه آزمایش و مذاکره با نیاز باقی؛ چهار تماس به معنی پایان نیست.",
+            "missed": "coordinate promptly; do not fabricate completed contact"
+          }
+        }
+      ]
+    }
+  ],
+  "event": {
+    "file": "P4-STORY-MAH-CONF-01.json",
+    "sha256": "27bceacdb7129d1c6547f6cc2335d36b7ac4e8b895fc948c13443c7029cc5ce3",
+    "day": 31,
+    "time": "15:30",
+    "billable": false
+  },
+  "checks": [
+    "JSON parse",
+    "45-minute story duration",
+    "unique turn and choice IDs",
+    "three distinct choices and patient replies at every decision",
+    "entry-selection and task-agreement present",
+    "conditional alternatives have three choices"
+  ],
+  "notChecks": [
+    "clinical validation",
+    "all-state execution",
+    "independent expert review"
+  ],
+  "companionFiles": [
+    {
+      "file": "SOURCES-B.md",
+      "sha256": "4c89d81a455fd253a3104793299240011ab9dba3fe95fae335a877faaf25dfe1"
+    },
+    {
+      "file": "REVIEW-B.md",
+      "sha256": "c97e70101bfeed19c3c938a1d06bceaea9b7829e44546c6cff443cb9026e4523"
+    },
+    {
+      "file": "VERIFICATION-B.json",
+      "sha256": "b3d67e25ee5c6f669d4eb9573201276954698963bf3c57e0f3a323c0ef1540cd"
+    }
+  ]
+}

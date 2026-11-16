@@ -2,10 +2,11 @@ import { p3ClinicalR226 } from './phaseThreeClinicalR226';
 import { applyP3ContinuingR230, adaptR230Shiva6ToLegacyPrior } from './phaseThreeDialogueR230Shiva';
 import { transformR230NewCases, adaptR230Saman3ToLegacyPrior } from './phaseThreeDialogueR230Negar';
 import type { P3ClinicalRevision, P3Encounter, P3Save } from './phaseThreeTypes';
+import {phaseThreeDialogueR233} from './clinicalDialogueR233';
 
-export const p3CurrentClinicalRevision: P3ClinicalRevision = 'r230';
+export const p3CurrentClinicalRevision: P3ClinicalRevision = 'r233';
 export const p3ClinicalRevisionValid = (value: unknown): value is P3ClinicalRevision | undefined =>
- value === undefined || value === 'r226' || value === 'r230';
+ value === undefined || value === 'r226' || value === 'r230' || value === 'r233';
 
 // Overlays cannot alter the calendar, client identity or order. They replace only
 // authored scripts. Historical encounters stay available to validation and review.
@@ -17,11 +18,12 @@ const latest = p3ClinicalR226.map(base => {
   time:base.time, session:base.session, phaseSession:base.phaseSession,
   fictionalMinutes:base.fictionalMinutes, predecessor:base.predecessor, caseId:base.caseId};
 });
-export function p3EncounterFor(key: string, revision?: P3ClinicalRevision, priorRevision:P3ClinicalRevision = 'r230'): P3Encounter | undefined {
+export function p3EncounterFor(key: string, revision?: P3ClinicalRevision, priorRevision:P3ClinicalRevision = 'r233'): P3Encounter | undefined {
  if (!p3ClinicalRevisionValid(revision)) return undefined;
- const encounter=(revision === 'r230' ? latest : p3ClinicalR226).find(e => e.key === key);
- if(encounter&&revision==='r230'&&priorRevision==='r226'&&key==='SHI6')return {...encounter,...adaptR230Shiva6ToLegacyPrior(encounter)};
- if(encounter&&revision==='r230'&&priorRevision==='r226'&&key==='SAM3')return {...encounter,...adaptR230Saman3ToLegacyPrior(encounter)};
+ let encounter=(revision === 'r230'||revision==='r233' ? latest : p3ClinicalR226).find(e => e.key === key);
+ if(encounter&&(revision==='r230'||revision==='r233')&&priorRevision==='r226'&&key==='SHI6')encounter={...encounter,...adaptR230Shiva6ToLegacyPrior(encounter)};
+ if(encounter&&(revision==='r230'||revision==='r233')&&priorRevision==='r226'&&key==='SAM3')encounter={...encounter,...adaptR230Saman3ToLegacyPrior(encounter)};
+ if(encounter&&revision==='r233')return phaseThreeDialogueR233(encounter);
  return encounter;
 }
 export function p3EncounterForSave(key: string, save: P3Save): P3Encounter | undefined {

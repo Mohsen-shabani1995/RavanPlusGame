@@ -73,6 +73,17 @@ export function p3ReviewEvidence(save:P3Save,week:number) {
   ];
  });
 }
+// A no-error run still has observable learning evidence. Select a real choice,
+// never invent a repaired mistake or turn a score into general clinical mastery.
+export function p3StrengthEvidence(save:P3Save,caseId:string,week:number) {
+ const attempts=save.attempts.filter(a=>a.encounter.startsWith(caseId)&&(week===4||phaseThreeEncounters.find(e=>e.key===a.encounter)?.week===week));
+ for(const attempt of [...attempts].reverse()){
+  const encounter=p3EncounterForSave(attempt.encounter,save)!;
+  const answer=[...attempt.answers].reverse().find(a=>a.preferred&&['formulation','intervention','assessment'].includes(encounter.turns.find(t=>t.id===a.turnId)?.kind??''));
+  if(answer)return {encounter,answer};
+ }
+ return undefined;
+}
 export function p3LatestNote(save:P3Save,a:P3Attempt) {return [...save.recordRevisions].reverse().find(r=>r.encounter===a.encounter)?.note??a.note;}
 export function p3SupervisionSummary(save:P3Save,a:P3Attempt){
  const e=p3EncounterForSave(a.encounter,save)!;

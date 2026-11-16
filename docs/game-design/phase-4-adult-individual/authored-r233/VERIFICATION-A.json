@@ -1,0 +1,52 @@
+{
+  "status": "structural_checks_passed",
+  "scope": "four A-case authored drafts only; not runtime, full cross-product playtest or independent clinical validation",
+  "files": [
+    {
+      "file": "case-arash.json",
+      "sessions": 5,
+      "baseTurns": 70,
+      "baseDecisions": 40,
+      "baseChoices": 120,
+      "extraDecisionBranches": 0,
+      "extraChoiceCount": 0,
+      "entryResponseVariants": 0,
+      "sha256": "65f4462d212ce013a289cdd1f1f752e0afff595938dda734e56344e0b60ddcba"
+    },
+    {
+      "file": "case-shiva.json",
+      "sessions": 7,
+      "baseTurns": 98,
+      "baseDecisions": 56,
+      "baseChoices": 168,
+      "extraDecisionBranches": 5,
+      "extraChoiceCount": 15,
+      "entryResponseVariants": 0,
+      "sha256": "72d8b43c9f70cd3effd2786881d20d309fee9ba8cc666665c3635a066d06349f"
+    },
+    {
+      "file": "case-rozhan.json",
+      "sessions": 5,
+      "baseTurns": 70,
+      "baseDecisions": 40,
+      "baseChoices": 120,
+      "extraDecisionBranches": 7,
+      "extraChoiceCount": 21,
+      "entryResponseVariants": 0,
+      "sha256": "a2a5b21f7b37baee6e1261fddfbbf00616ec162b47c97b70e5d23e92b87cfc85"
+    },
+    {
+      "file": "case-farhad.json",
+      "sessions": 7,
+      "baseTurns": 98,
+      "baseDecisions": 56,
+      "baseChoices": 168,
+      "extraDecisionBranches": 8,
+      "extraChoiceCount": 24,
+      "entryResponseVariants": 4,
+      "sha256": "faea9de79547e3c99267b0472ff54da9da9c32b53c4dc85636386f6a60047da9"
+    }
+  ],
+  "errors": [],
+  "semanticCoverage": "All24 sessions/336base turns authored and read during writing. Author second pass read every entry, prior-agreement premise, practice guard, ending, and all extra branches; 74 earlier replies rewritten. Independent team-agent cross-review read every decision cue/options/replies in Arash5, Shiva7, Rozhan5, Farhad7 (not clinical expert validation). Its five concrete findings were repaired: Shiva referral state; Rozhan practice start; Rozhan actual feedback; Farhad weekly predecessor; Farhad concrete final report. Author reread these changed branches, all24 agenda/closing replies individually rewritten. Parent Arash cross-review also applied. Runtime branch cross-product not executed. Parent final pass also removed player-facing chapter/day-index wording from four closing decisions; relative appointment speech retains exact due metadata."
+}

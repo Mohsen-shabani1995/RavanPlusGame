@@ -1,6 +1,7 @@
 import type {ProbationEncounterContent,ProbationDialogueNode} from './phaseOneData';
 import {probationEncounters} from './phaseOneData';
 import type {ProbationEncounterAttempt,ClinicalChoiceAttempt} from './types';
+import {phaseOneDialogueR233} from './clinicalDialogueR233';
 export type PhaseOneBranchContext=NonNullable<ProbationEncounterAttempt['phaseOneContext']>;
 
 // A source-informed revision, not independent clinical validation. Historical
@@ -92,7 +93,7 @@ function revisedPhaseOneEncounter(base:ProbationEncounterContent):ProbationEncou
  if(base.id!=='P1-MAH-03')return base;
  return {...base,nodes:base.nodes.map(node=>({...structuredClone(handoff[node.id]??node),id:`R226-${node.id}`}))};
 }
-export function currentPhaseOneEncounter(base:ProbationEncounterContent,context?:PhaseOneBranchContext,choices:number[]=[]):ProbationEncounterContent{
+export function phaseOneEncounterR226(base:ProbationEncounterContent,context?:PhaseOneBranchContext,choices:number[]=[]):ProbationEncounterContent{
  let e=revisedPhaseOneEncounter(base);
  if(e.session>1)e={...e,nodes:e.nodes.map(n=>({...structuredClone(n),id:n.id.startsWith('R226-')?n.id:`R226-${n.id}`}))};
  const missing=e.session>1&&context?.previousPlan!=='agreed';
@@ -112,7 +113,11 @@ export function currentPhaseOneEncounter(base:ProbationEncounterContent,context?
  return e;
 }
 export function phaseOneEncounterForAnswers(base:ProbationEncounterContent,nodeIds?:string[],context?:PhaseOneBranchContext,choices:number[]=[]):ProbationEncounterContent{
- return nodeIds===undefined||nodeIds.some(id=>id.startsWith('R226-'))?currentPhaseOneEncounter(base,context,choices):base;
+ if(nodeIds===undefined||nodeIds.some(id=>id.startsWith('R233-')))return currentPhaseOneEncounter(base,context,choices);
+ return nodeIds.some(id=>id.startsWith('R226-'))?phaseOneEncounterR226(base,context,choices):base;
+}
+export function currentPhaseOneEncounter(base:ProbationEncounterContent,context?:PhaseOneBranchContext,choices:number[]=[]):ProbationEncounterContent{
+ return phaseOneDialogueR233(phaseOneEncounterR226(base,context,choices));
 }
 export function phaseOneContextAtEntry(e:ProbationEncounterContent,attempts:ProbationEncounterAttempt[],initial:ClinicalChoiceAttempt[]):PhaseOneBranchContext|undefined{
  if(e.session<=1)return;
@@ -140,8 +145,8 @@ export function phaseOneHandoffSummary(e:ProbationEncounterContent,choices:numbe
 }
 export function phaseOneExplicitPlan(e:ProbationEncounterContent,choices:number[]){
  const ids:Record<string,string>={'P1-NIL-02':'N2-08','P1-NIL-03':'N3-08','P1-NIL-04':'N4-08','P1-ARA-01':'A11','P1-ARA-02':'B09','P1-KIA-02':'K2-X4'};
- const id=ids[e.id];const i=e.nodes.findIndex(n=>n.id.replace(/^R226-/,'')===id);if(i<0||!e.nodes[i].choices[choices[i]])return {status:'unknown' as const};
- if(e.id==='P1-KIA-02'){const end=e.nodes.findIndex(n=>n.id.replace(/^R226-/,'')==='K2-08');if(end<0||!e.nodes[end].choices[choices[end]]?.preferred)return {status:'unknown' as const};}
+ const id=ids[e.id];const i=e.nodes.findIndex(n=>n.id.replace(/^R(?:226|233)-/,'')===id);if(i<0||!e.nodes[i].choices[choices[i]])return {status:'unknown' as const};
+ if(e.id==='P1-KIA-02'){const end=e.nodes.findIndex(n=>n.id.replace(/^R(?:226|233)-/,'')==='K2-08');if(end<0||!e.nodes[end].choices[choices[end]]?.preferred)return {status:'unknown' as const};}
  const choice=e.nodes[i].choices[choices[i]];
  // Explicit acceptance in these authored replies supports only this limited
  // next step. No duration, treatment completion or task outcome is inferred.

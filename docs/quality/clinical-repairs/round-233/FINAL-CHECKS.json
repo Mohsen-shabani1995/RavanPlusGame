@@ -1,0 +1,39 @@
+{
+  "round": 233,
+  "checkedAt": "2026-11-16T05:31:50.981730+00:00",
+  "prototypeQA": [
+    {
+      "file": "prototypes/phase-01-foundation/qa/round-233/clinical-version-cutover-matrix-results.json",
+      "passed": true,
+      "sha256": "ee094175c6941b1b4bf934c8dae0176589045e2359ef5d5ffaf04331924730a2"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/qa/round-233/early-content-regression-results.json",
+      "passed": true,
+      "sha256": "4403b9e5647d59b1f86de55769dcf62b451587c2e870a65fbd97fcf1042e1c58"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/qa/round-233/opening-inheritance-regression-results.json",
+      "passed": true,
+      "sha256": "c59b7ed3f1565599430e0100b81c1f8c29964a8e94cced03e7d64666a400a20e"
+    },
+    {
+      "file": "prototypes/phase-01-foundation/qa/round-233/phase-two-farhad-supervision-regression-results.json",
+      "passed": true,
+      "sha256": "5ae6d6364275b25c93e90336eb7e12ccabae6bd35eea48bc86ec918ecd5adb27"
+    }
+  ],
+  "build": {
+    "command": "npm run build",
+    "exitCode": 0,
+    "modules": 131,
+    "warning": "some JS chunks exceed500KB; not addressed by clinical-content task"
+  },
+  "independentClinicalValidation": false,
+  "chapter4RuntimeBuilt": false,
+  "newBrowserAcceptanceTest": false,
+  "realPlayerDataAccessed": false,
+  "knowledgeBaseWrite": false,
+  "sourceManifestsVerified": 14,
+  "limits": "Logic, authoring, hash and build checks; source-informed authorship and internal semantic review are not independent clinical validation."
+}

@@ -1,0 +1,32 @@
+{
+  "round": 233,
+  "kind": "after_content_and_prototype_targeted_repairs",
+  "archive": "CONTENT-SOURCE-REVIEW-CHECKPOINT.zip",
+  "fileCount": 1710,
+  "bytes": 27437673,
+  "sha256": "9da92809bc9418e66866acd4d360c305ed3ae49541d21aa15605dea97555eda6",
+  "scope": [
+    "docs",
+    "prototypes/phase-01-foundation/src",
+    "prototypes/phase-01-foundation/dist",
+    "prototypes/phase-01-foundation/qa/round-233",
+    "scripts"
+  ],
+  "unchangedAssets": "Existing versioned asset files remain in the private repository and earlier checkpoints; no assets generated in round233.",
+  "excluded": [
+    "unchanged dist/visuals assets (preserved in private Git history)",
+    "knowledge-base source PDFs",
+    "raw extraction and authoring scratch files",
+    "browser profiles",
+    "real player saves",
+    "credentials/tokens",
+    "dependency caches",
+    "build caches",
+    "recursive backups"
+  ],
+  "notClaims": [
+    "browser end-to-end acceptance",
+    "independent clinical validation",
+    "chapter4 runtime implementation"
+  ]
+}

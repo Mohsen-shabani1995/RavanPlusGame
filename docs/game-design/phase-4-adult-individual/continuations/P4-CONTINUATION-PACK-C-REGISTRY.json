@@ -4,26 +4,219 @@
   "document_role": "authoring_index_not_executable_runtime",
   "status": "authored_within_approved_scope_independent_clinical_review_pending",
   "source_audit": "../research/SOURCE-AUDIT-ROUND-118-119-CONTINUATION-C-D.md",
-  "presentation": {"scene":"static_individual_scene","dialogue":"written_fa","choices_per_node":3,"voice":false,"facial_animation":false},
+  "presentation": {
+    "scene": "static_individual_scene",
+    "dialogue": "written_fa",
+    "choices_per_node": 3,
+    "voice": false,
+    "facial_animation": false
+  },
   "cases": [
-    {"case_id":"P3-REF-01","display_name":"نیما بهرامی","approach":"cbt_erp_supported","contacts":[7,8,9,10,11,12],"default_exit":"active_with_player_supported_erp"},
-    {"case_id":"P3-REF-02","display_name":"پریسا کاویانی","approach":"trauma_focused_cbt_supervised","contacts":[6,7,8,9,10],"default_exit":"active_with_player_trauma_focused"}
+    {
+      "case_id": "P3-REF-01",
+      "display_name": "نیما بهرامی",
+      "approach": "cbt_erp_supported",
+      "contacts": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "default_exit": "active_with_player_supported_erp"
+    },
+    {
+      "case_id": "P3-REF-02",
+      "display_name": "پریسا کاویانی",
+      "approach": "trauma_focused_cbt_supervised",
+      "contacts": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "default_exit": "active_with_player_trauma_focused"
+    }
   ],
   "encounters": [
-    {"encounter_id":"P4-W1-NIM-07","case_id":"P3-REF-01","contact":7,"predecessor":"P3-W4-REF01-03","story_minutes":60,"nodes":["NIM7-01","NIM7-02","NIM7-03"]},
-    {"encounter_id":"P4-W2-NIM-08","case_id":"P3-REF-01","contact":8,"predecessor":"P4-W1-NIM-07","story_minutes":60,"nodes":["NIM8-01","NIM8-02","NIM8-03"]},
-    {"encounter_id":"P4-W3-NIM-09","case_id":"P3-REF-01","contact":9,"predecessor":"P4-W2-NIM-08","story_minutes":60,"nodes":["NIM9-01","NIM9-02","NIM9-03"]},
-    {"encounter_id":"P4-W4-NIM-10","case_id":"P3-REF-01","contact":10,"predecessor":"P4-W3-NIM-09","story_minutes":60,"nodes":["NIM10-01","NIM10-02","NIM10-03"]},
-    {"encounter_id":"P4-W5-NIM-11","case_id":"P3-REF-01","contact":11,"predecessor":"P4-W4-NIM-10","story_minutes":60,"nodes":["NIM11-01","NIM11-02","NIM11-03"]},
-    {"encounter_id":"P4-W6-NIM-12","case_id":"P3-REF-01","contact":12,"predecessor":"P4-W5-NIM-11","story_minutes":60,"nodes":["NIM12-01","NIM12-02","NIM12-03"]},
-    {"encounter_id":"P4-W2-PAR-06","case_id":"P3-REF-02","contact":6,"predecessor":"P3-W4-REF02-03","story_minutes":60,"nodes":["PAR6-01","PAR6-02","PAR6-03"]},
-    {"encounter_id":"P4-W3-PAR-07","case_id":"P3-REF-02","contact":7,"predecessor":"P4-W2-PAR-06","story_minutes":60,"nodes":["PAR7-01","PAR7-02","PAR7-03"]},
-    {"encounter_id":"P4-W4-PAR-08","case_id":"P3-REF-02","contact":8,"predecessor":"P4-W3-PAR-07","story_minutes":60,"nodes":["PAR8-01","PAR8-02","PAR8-03"]},
-    {"encounter_id":"P4-W6-PAR-09","case_id":"P3-REF-02","contact":9,"predecessor":"P4-W4-PAR-08","story_minutes":60,"nodes":["PAR9-01","PAR9-02","PAR9-03"],"spacing_gate":"stable_current_status_consent_practice_plan_early_contact_route"},
-    {"encounter_id":"P4-W7-PAR-10","case_id":"P3-REF-02","contact":10,"predecessor":"P4-W6-PAR-09","story_minutes":60,"nodes":["PAR10-01","PAR10-02","PAR10-03"]}
+    {
+      "encounter_id": "P4-W1-NIM-07",
+      "case_id": "P3-REF-01",
+      "contact": 7,
+      "predecessor": "P3-W4-REF01-03",
+      "story_minutes": 45,
+      "nodes": [
+        "NIM7-01",
+        "NIM7-02",
+        "NIM7-03"
+      ],
+      "legacy_story_minutes_before_r233": 60
+    },
+    {
+      "encounter_id": "P4-W2-NIM-08",
+      "case_id": "P3-REF-01",
+      "contact": 8,
+      "predecessor": "P4-W1-NIM-07",
+      "story_minutes": 45,
+      "nodes": [
+        "NIM8-01",
+        "NIM8-02",
+        "NIM8-03"
+      ],
+      "legacy_story_minutes_before_r233": 60
+    },
+    {
+      "encounter_id": "P4-W3-NIM-09",
+      "case_id": "P3-REF-01",
+      "contact": 9,
+      "predecessor": "P4-W2-NIM-08",
+      "story_minutes": 45,
+      "nodes": [
+        "NIM9-01",
+        "NIM9-02",
+        "NIM9-03"
+      ],
+      "legacy_story_minutes_before_r233": 60
+    },
+    {
+      "encounter_id": "P4-W4-NIM-10",
+      "case_id": "P3-REF-01",
+      "contact": 10,
+      "predecessor": "P4-W3-NIM-09",
+      "story_minutes": 45,
+      "nodes": [
+        "NIM10-01",
+        "NIM10-02",
+        "NIM10-03"
+      ],
+      "legacy_story_minutes_before_r233": 60
+    },
+    {
+      "encounter_id": "P4-W5-NIM-11",
+      "case_id": "P3-REF-01",
+      "contact": 11,
+      "predecessor": "P4-W4-NIM-10",
+      "story_minutes": 45,
+      "nodes": [
+        "NIM11-01",
+        "NIM11-02",
+        "NIM11-03"
+      ],
+      "legacy_story_minutes_before_r233": 60
+    },
+    {
+      "encounter_id": "P4-W6-NIM-12",
+      "case_id": "P3-REF-01",
+      "contact": 12,
+      "predecessor": "P4-W5-NIM-11",
+      "story_minutes": 45,
+      "nodes": [
+        "NIM12-01",
+        "NIM12-02",
+        "NIM12-03"
+      ],
+      "legacy_story_minutes_before_r233": 60
+    },
+    {
+      "encounter_id": "P4-W2-PAR-06",
+      "case_id": "P3-REF-02",
+      "contact": 6,
+      "predecessor": "P3-W4-REF02-03",
+      "story_minutes": 45,
+      "nodes": [
+        "PAR6-01",
+        "PAR6-02",
+        "PAR6-03"
+      ],
+      "legacy_story_minutes_before_r233": 60
+    },
+    {
+      "encounter_id": "P4-W3-PAR-07",
+      "case_id": "P3-REF-02",
+      "contact": 7,
+      "predecessor": "P4-W2-PAR-06",
+      "story_minutes": 45,
+      "nodes": [
+        "PAR7-01",
+        "PAR7-02",
+        "PAR7-03"
+      ],
+      "legacy_story_minutes_before_r233": 60
+    },
+    {
+      "encounter_id": "P4-W4-PAR-08",
+      "case_id": "P3-REF-02",
+      "contact": 8,
+      "predecessor": "P4-W3-PAR-07",
+      "story_minutes": 45,
+      "nodes": [
+        "PAR8-01",
+        "PAR8-02",
+        "PAR8-03"
+      ],
+      "legacy_story_minutes_before_r233": 60
+    },
+    {
+      "encounter_id": "P4-W6-PAR-09",
+      "case_id": "P3-REF-02",
+      "contact": 9,
+      "predecessor": "P4-W4-PAR-08",
+      "story_minutes": 45,
+      "nodes": [
+        "PAR9-01",
+        "PAR9-02",
+        "PAR9-03"
+      ],
+      "spacing_gate": "stable_current_status_consent_practice_plan_early_contact_route",
+      "legacy_story_minutes_before_r233": 60
+    },
+    {
+      "encounter_id": "P4-W7-PAR-10",
+      "case_id": "P3-REF-02",
+      "contact": 10,
+      "predecessor": "P4-W6-PAR-09",
+      "story_minutes": 45,
+      "nodes": [
+        "PAR10-01",
+        "PAR10-02",
+        "PAR10-03"
+      ],
+      "legacy_story_minutes_before_r233": 60
+    }
   ],
   "node_count": 33,
   "choice_count": 99,
-  "common_routes": ["REPAIR","SAFE","MED","REFERRAL","EARLY_END"],
-  "ai": {"authored":["truth","choices","disclosure","diagnosis","safety","consent","outcomes","rubric"],"local_candidate":["non_safety_intent_mapping","note_draft_from_disclosed_facts"],"cloud_required":false,"manual_fallback":true}
+  "common_routes": [
+    "REPAIR",
+    "SAFE",
+    "MED",
+    "REFERRAL",
+    "EARLY_END"
+  ],
+  "ai": {
+    "authored": [
+      "truth",
+      "choices",
+      "disclosure",
+      "diagnosis",
+      "safety",
+      "consent",
+      "outcomes",
+      "rubric"
+    ],
+    "local_candidate": [
+      "non_safety_intent_mapping",
+      "note_draft_from_disclosed_facts"
+    ],
+    "cloud_required": false,
+    "manual_fallback": true
+  },
+  "authoring_priority_r233": {
+    "canonical": "../authored-r233/README.md",
+    "legacy_role": "prior_key_decision_outline_not_full_current_session",
+    "therapy_story_minutes": 45,
+    "received_method_dose": "never_derived_from_story_minutes"
+  }
 }

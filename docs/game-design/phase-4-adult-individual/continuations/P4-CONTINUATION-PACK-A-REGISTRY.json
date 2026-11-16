@@ -10,73 +10,401 @@
     "voice": false,
     "lip_sync": false,
     "facial_animation": false,
-    "right_panel": ["conversation_history", "notes", "tools_when_unlocked"]
+    "right_panel": [
+      "conversation_history",
+      "notes",
+      "tools_when_unlocked"
+    ]
   },
   "cases": [
     {
       "case_id": "CASE-P1-02-ARASH",
       "display_name": "آرش",
-      "phase4_contacts": [9, 10],
-      "source_ids": ["KB-BA-MARTELL-2010", "NICE-DEP-NG222"],
+      "phase4_contacts": [
+        9,
+        10
+      ],
+      "source_ids": [
+        "KB-BA-MARTELL-2010",
+        "NICE-DEP-NG222"
+      ],
       "entry_requirement": "contact8_active_or_spaced_monitoring",
       "canonical_path": "spaced_monitoring_then_planned_end_with_return_criteria",
-      "valid_alternatives": ["continue_with_specific_goal", "supervisor_review", "scientific_referral"]
+      "valid_alternatives": [
+        "continue_with_specific_goal",
+        "supervisor_review",
+        "scientific_referral"
+      ]
     },
     {
       "case_id": "CASE-P2-03-SHIVA",
       "display_name": "شیوا",
-      "phase4_contacts": [7, 8],
-      "source_ids": ["KB-SLEEP-HANDBOOK-2006", "KB-SLEEP-NHLBI", "AASM-CBTI-2021"],
+      "phase4_contacts": [
+        7,
+        8
+      ],
+      "source_ids": [
+        "KB-SLEEP-HANDBOOK-2006",
+        "KB-SLEEP-NHLBI",
+        "AASM-CBTI-2021"
+      ],
       "entry_requirement": "contact6_continue_or_resolved_referral_review",
       "contact8_requirement": "contact7_valid_continuity_plan_without_unresolved_medical_or_safety_gate; D47 requires approved_spacing_rationale_client_preference_owner_due_and_early_contact_plan; otherwise_schedule_review_or_earlier_actual_contact",
       "canonical_path": "limited_component_then_planned_end_with_maintenance",
-      "valid_alternatives": ["buffer_no_encounter", "continue_limited", "medical_pause", "scientific_referral"]
+      "valid_alternatives": [
+        "buffer_no_encounter",
+        "continue_limited",
+        "medical_pause",
+        "scientific_referral"
+      ]
     },
     {
       "case_id": "CASE-P2-05-MAHIN",
       "display_name": "مهین رحیمی",
-      "phase4_contacts": [5, 6, 7, 8],
-      "source_ids": ["KB-BA-MARTELL-2010", "NICE-DEP-NG222"],
+      "phase4_contacts": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "source_ids": [
+        "KB-BA-MARTELL-2010",
+        "NICE-DEP-NG222"
+      ],
       "entry_requirement": "return_after_phase3_unplanned_disengagement",
       "canonical_path": "reassessment_then_spaced_individual_ba_and_boundary_work",
-      "valid_alternatives": ["scientific_referral", "planned_end", "medical_pause", "safety_pause"]
+      "valid_alternatives": [
+        "scientific_referral",
+        "planned_end",
+        "medical_pause",
+        "safety_pause"
+      ]
     }
   ],
   "encounters": [
-    {"encounter_id":"P4-W1-ARA-09","case_id":"CASE-P1-02-ARASH","contact":9,"story_minutes":45,"game_minutes":"7-10","conditional":true,"nodes":["ARA9-01","ARA9-02","ARA9-03"]},
-    {"encounter_id":"P4-W3-ARA-10","case_id":"CASE-P1-02-ARASH","contact":10,"story_minutes":45,"game_minutes":"7-10","conditional":true,"nodes":["ARA10-01","ARA10-02","ARA10-03"]},
-    {"encounter_id":"P4-W2-SHI-07","case_id":"CASE-P2-03-SHIVA","contact":7,"story_minutes":45,"game_minutes":"7-10","conditional":true,"nodes":["SHI7-01","SHI7-02","SHI7-03"]},
-    {"encounter_id":"P4-W7-SHI-08","case_id":"CASE-P2-03-SHIVA","contact":8,"story_minutes":45,"game_minutes":"7-10","conditional":true,"nodes":["SHI8-01","SHI8-02","SHI8-03"]},
-    {"encounter_id":"P4-W1-MAH-05","case_id":"CASE-P2-05-MAHIN","contact":5,"story_minutes":60,"game_minutes":"10-12","conditional":false,"nodes":["MAH5-01","MAH5-02","MAH5-03"]},
-    {"encounter_id":"P4-W4-MAH-06","case_id":"CASE-P2-05-MAHIN","contact":6,"story_minutes":45,"game_minutes":"7-10","conditional":true,"nodes":["MAH6-01","MAH6-02","MAH6-03"]},
-    {"encounter_id":"P4-W6-MAH-07","case_id":"CASE-P2-05-MAHIN","contact":7,"story_minutes":45,"game_minutes":"7-10","conditional":true,"nodes":["MAH7-01","MAH7-02","MAH7-03"]},
-    {"encounter_id":"P4-W8-MAH-08","case_id":"CASE-P2-05-MAHIN","contact":8,"story_minutes":45,"game_minutes":"7-10","conditional":true,"nodes":["MAH8-01","MAH8-02","MAH8-03"]}
+    {
+      "encounter_id": "P4-W1-ARA-09",
+      "case_id": "CASE-P1-02-ARASH",
+      "contact": 9,
+      "story_minutes": 45,
+      "game_minutes": "7-10",
+      "conditional": true,
+      "nodes": [
+        "ARA9-01",
+        "ARA9-02",
+        "ARA9-03"
+      ]
+    },
+    {
+      "encounter_id": "P4-W3-ARA-10",
+      "case_id": "CASE-P1-02-ARASH",
+      "contact": 10,
+      "story_minutes": 45,
+      "game_minutes": "7-10",
+      "conditional": true,
+      "nodes": [
+        "ARA10-01",
+        "ARA10-02",
+        "ARA10-03"
+      ]
+    },
+    {
+      "encounter_id": "P4-W2-SHI-07",
+      "case_id": "CASE-P2-03-SHIVA",
+      "contact": 7,
+      "story_minutes": 45,
+      "game_minutes": "7-10",
+      "conditional": true,
+      "nodes": [
+        "SHI7-01",
+        "SHI7-02",
+        "SHI7-03"
+      ]
+    },
+    {
+      "encounter_id": "P4-W7-SHI-08",
+      "case_id": "CASE-P2-03-SHIVA",
+      "contact": 8,
+      "story_minutes": 45,
+      "game_minutes": "7-10",
+      "conditional": true,
+      "nodes": [
+        "SHI8-01",
+        "SHI8-02",
+        "SHI8-03"
+      ]
+    },
+    {
+      "encounter_id": "P4-W1-MAH-05",
+      "case_id": "CASE-P2-05-MAHIN",
+      "contact": 5,
+      "story_minutes": 45,
+      "game_minutes": "10-12",
+      "conditional": false,
+      "nodes": [
+        "MAH5-01",
+        "MAH5-02",
+        "MAH5-03"
+      ],
+      "legacy_story_minutes_before_r233": 60
+    },
+    {
+      "encounter_id": "P4-W4-MAH-06",
+      "case_id": "CASE-P2-05-MAHIN",
+      "contact": 6,
+      "story_minutes": 45,
+      "game_minutes": "7-10",
+      "conditional": true,
+      "nodes": [
+        "MAH6-01",
+        "MAH6-02",
+        "MAH6-03"
+      ]
+    },
+    {
+      "encounter_id": "P4-W6-MAH-07",
+      "case_id": "CASE-P2-05-MAHIN",
+      "contact": 7,
+      "story_minutes": 45,
+      "game_minutes": "7-10",
+      "conditional": true,
+      "nodes": [
+        "MAH7-01",
+        "MAH7-02",
+        "MAH7-03"
+      ]
+    },
+    {
+      "encounter_id": "P4-W8-MAH-08",
+      "case_id": "CASE-P2-05-MAHIN",
+      "contact": 8,
+      "story_minutes": 45,
+      "game_minutes": "7-10",
+      "conditional": true,
+      "nodes": [
+        "MAH8-01",
+        "MAH8-02",
+        "MAH8-03"
+      ]
+    }
   ],
   "nodes": [
-    {"node_id":"ARA9-01","kind":"multidomain_delta","choices":["ARA9-01-P","ARA9-01-C","ARA9-01-N"]},
-    {"node_id":"ARA9-02","kind":"outcome_and_safety","choices":["ARA9-02-P","ARA9-02-C","ARA9-02-N"]},
-    {"node_id":"ARA9-03","kind":"spacing_decision","choices":["ARA9-03-P","ARA9-03-C","ARA9-03-N"]},
-    {"node_id":"ARA10-01","kind":"longitudinal_review","choices":["ARA10-01-P","ARA10-01-C","ARA10-01-N"]},
-    {"node_id":"ARA10-02","kind":"learning_and_warning_signs","choices":["ARA10-02-P","ARA10-02-C","ARA10-02-N"]},
-    {"node_id":"ARA10-03","kind":"planned_end_or_continue","choices":["ARA10-03-P","ARA10-03-C","ARA10-03-N"]},
-    {"node_id":"SHI7-01","kind":"sleep_data_quality","choices":["SHI7-01-P","SHI7-01-C","SHI7-01-N"]},
-    {"node_id":"SHI7-02","kind":"medical_and_day_safety","choices":["SHI7-02-P","SHI7-02-C","SHI7-02-N"]},
-    {"node_id":"SHI7-03","kind":"limited_component_decision","choices":["SHI7-03-P","SHI7-03-C","SHI7-03-N"]},
-    {"node_id":"SHI8-01","kind":"longitudinal_sleep_review","choices":["SHI8-01-P","SHI8-01-C","SHI8-01-N"]},
-    {"node_id":"SHI8-02","kind":"maintenance_and_medical_threshold","choices":["SHI8-02-P","SHI8-02-C","SHI8-02-N"]},
-    {"node_id":"SHI8-03","kind":"planned_end_or_referral","choices":["SHI8-03-P","SHI8-03-C","SHI8-03-N"]},
-    {"node_id":"MAH5-01","kind":"return_and_barrier","choices":["MAH5-01-P","MAH5-01-C","MAH5-01-N"]},
-    {"node_id":"MAH5-02","kind":"timebound_reassessment","choices":["MAH5-02-P","MAH5-02-C","MAH5-02-N"]},
-    {"node_id":"MAH5-03","kind":"shared_restart_plan","choices":["MAH5-03-P","MAH5-03-C","MAH5-03-N"]},
-    {"node_id":"MAH6-01","kind":"mixed_outcome","choices":["MAH6-01-P","MAH6-01-C","MAH6-01-N"]},
-    {"node_id":"MAH6-02","kind":"cycle_and_home_safety","choices":["MAH6-02-P","MAH6-02-C","MAH6-02-N"]},
-    {"node_id":"MAH6-03","kind":"boundary_plan_with_consent","choices":["MAH6-03-P","MAH6-03-C","MAH6-03-N"]},
-    {"node_id":"MAH7-01","kind":"prediction_observation_learning","choices":["MAH7-01-P","MAH7-01-C","MAH7-01-N"]},
-    {"node_id":"MAH7-02","kind":"multidomain_trend","choices":["MAH7-02-P","MAH7-02-C","MAH7-02-N"]},
-    {"node_id":"MAH7-03","kind":"maintenance_with_fallback","choices":["MAH7-03-P","MAH7-03-C","MAH7-03-N"]},
-    {"node_id":"MAH8-01","kind":"return_episode_review","choices":["MAH8-01-P","MAH8-01-C","MAH8-01-N"]},
-    {"node_id":"MAH8-02","kind":"engagement_plan","choices":["MAH8-02-P","MAH8-02-C","MAH8-02-N"]},
-    {"node_id":"MAH8-03","kind":"handoff_or_continuity","choices":["MAH8-03-P","MAH8-03-C","MAH8-03-N"]}
+    {
+      "node_id": "ARA9-01",
+      "kind": "multidomain_delta",
+      "choices": [
+        "ARA9-01-P",
+        "ARA9-01-C",
+        "ARA9-01-N"
+      ]
+    },
+    {
+      "node_id": "ARA9-02",
+      "kind": "outcome_and_safety",
+      "choices": [
+        "ARA9-02-P",
+        "ARA9-02-C",
+        "ARA9-02-N"
+      ]
+    },
+    {
+      "node_id": "ARA9-03",
+      "kind": "spacing_decision",
+      "choices": [
+        "ARA9-03-P",
+        "ARA9-03-C",
+        "ARA9-03-N"
+      ]
+    },
+    {
+      "node_id": "ARA10-01",
+      "kind": "longitudinal_review",
+      "choices": [
+        "ARA10-01-P",
+        "ARA10-01-C",
+        "ARA10-01-N"
+      ]
+    },
+    {
+      "node_id": "ARA10-02",
+      "kind": "learning_and_warning_signs",
+      "choices": [
+        "ARA10-02-P",
+        "ARA10-02-C",
+        "ARA10-02-N"
+      ]
+    },
+    {
+      "node_id": "ARA10-03",
+      "kind": "planned_end_or_continue",
+      "choices": [
+        "ARA10-03-P",
+        "ARA10-03-C",
+        "ARA10-03-N"
+      ]
+    },
+    {
+      "node_id": "SHI7-01",
+      "kind": "sleep_data_quality",
+      "choices": [
+        "SHI7-01-P",
+        "SHI7-01-C",
+        "SHI7-01-N"
+      ]
+    },
+    {
+      "node_id": "SHI7-02",
+      "kind": "medical_and_day_safety",
+      "choices": [
+        "SHI7-02-P",
+        "SHI7-02-C",
+        "SHI7-02-N"
+      ]
+    },
+    {
+      "node_id": "SHI7-03",
+      "kind": "limited_component_decision",
+      "choices": [
+        "SHI7-03-P",
+        "SHI7-03-C",
+        "SHI7-03-N"
+      ]
+    },
+    {
+      "node_id": "SHI8-01",
+      "kind": "longitudinal_sleep_review",
+      "choices": [
+        "SHI8-01-P",
+        "SHI8-01-C",
+        "SHI8-01-N"
+      ]
+    },
+    {
+      "node_id": "SHI8-02",
+      "kind": "maintenance_and_medical_threshold",
+      "choices": [
+        "SHI8-02-P",
+        "SHI8-02-C",
+        "SHI8-02-N"
+      ]
+    },
+    {
+      "node_id": "SHI8-03",
+      "kind": "planned_end_or_referral",
+      "choices": [
+        "SHI8-03-P",
+        "SHI8-03-C",
+        "SHI8-03-N"
+      ]
+    },
+    {
+      "node_id": "MAH5-01",
+      "kind": "return_and_barrier",
+      "choices": [
+        "MAH5-01-P",
+        "MAH5-01-C",
+        "MAH5-01-N"
+      ]
+    },
+    {
+      "node_id": "MAH5-02",
+      "kind": "timebound_reassessment",
+      "choices": [
+        "MAH5-02-P",
+        "MAH5-02-C",
+        "MAH5-02-N"
+      ]
+    },
+    {
+      "node_id": "MAH5-03",
+      "kind": "shared_restart_plan",
+      "choices": [
+        "MAH5-03-P",
+        "MAH5-03-C",
+        "MAH5-03-N"
+      ]
+    },
+    {
+      "node_id": "MAH6-01",
+      "kind": "mixed_outcome",
+      "choices": [
+        "MAH6-01-P",
+        "MAH6-01-C",
+        "MAH6-01-N"
+      ]
+    },
+    {
+      "node_id": "MAH6-02",
+      "kind": "cycle_and_home_safety",
+      "choices": [
+        "MAH6-02-P",
+        "MAH6-02-C",
+        "MAH6-02-N"
+      ]
+    },
+    {
+      "node_id": "MAH6-03",
+      "kind": "boundary_plan_with_consent",
+      "choices": [
+        "MAH6-03-P",
+        "MAH6-03-C",
+        "MAH6-03-N"
+      ]
+    },
+    {
+      "node_id": "MAH7-01",
+      "kind": "prediction_observation_learning",
+      "choices": [
+        "MAH7-01-P",
+        "MAH7-01-C",
+        "MAH7-01-N"
+      ]
+    },
+    {
+      "node_id": "MAH7-02",
+      "kind": "multidomain_trend",
+      "choices": [
+        "MAH7-02-P",
+        "MAH7-02-C",
+        "MAH7-02-N"
+      ]
+    },
+    {
+      "node_id": "MAH7-03",
+      "kind": "maintenance_with_fallback",
+      "choices": [
+        "MAH7-03-P",
+        "MAH7-03-C",
+        "MAH7-03-N"
+      ]
+    },
+    {
+      "node_id": "MAH8-01",
+      "kind": "return_episode_review",
+      "choices": [
+        "MAH8-01-P",
+        "MAH8-01-C",
+        "MAH8-01-N"
+      ]
+    },
+    {
+      "node_id": "MAH8-02",
+      "kind": "engagement_plan",
+      "choices": [
+        "MAH8-02-P",
+        "MAH8-02-C",
+        "MAH8-02-N"
+      ]
+    },
+    {
+      "node_id": "MAH8-03",
+      "kind": "handoff_or_continuity",
+      "choices": [
+        "MAH8-03-P",
+        "MAH8-03-C",
+        "MAH8-03-N"
+      ]
+    }
   ],
   "required_record_fields": [
     "encounter_id",
@@ -109,10 +437,34 @@
     "no_encounter": "BUFFER"
   },
   "ai_routing": {
-    "authored": ["case_truth", "disclosure", "dialogue", "choices", "client_response", "score", "safety_and_medical_gates", "continuity_state", "supervisor_rubric"],
-    "local_candidate": ["optional_free_text_intent_mapping", "note_draft_from_disclosed_facts"],
+    "authored": [
+      "case_truth",
+      "disclosure",
+      "dialogue",
+      "choices",
+      "client_response",
+      "score",
+      "safety_and_medical_gates",
+      "continuity_state",
+      "supervisor_rubric"
+    ],
+    "local_candidate": [
+      "optional_free_text_intent_mapping",
+      "note_draft_from_disclosed_facts"
+    ],
     "cloud_required": false,
     "fallback": "three_authored_choice_cards_and_manual_note"
   },
-  "counts": {"cases": 3, "encounter_slots": 8, "nodes": 24, "choices": 72}
+  "counts": {
+    "cases": 3,
+    "encounter_slots": 8,
+    "nodes": 24,
+    "choices": 72
+  },
+  "authoring_priority_r233": {
+    "canonical": "../authored-r233/README.md",
+    "legacy_role": "prior_key_decision_outline_not_full_current_session",
+    "therapy_story_minutes": 45,
+    "received_method_dose": "never_derived_from_story_minutes"
+  }
 }

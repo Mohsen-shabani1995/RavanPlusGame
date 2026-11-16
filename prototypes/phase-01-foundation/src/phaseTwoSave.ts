@@ -45,7 +45,7 @@ export function readPhaseTwoSave(source: Record<string, unknown>) {
       const context = a.phaseTwoContext;
       if (!obj(context) || context.version !== 223 || !['agreed','not-agreed','unknown'].includes(String(context.previousPlan)) || !(context.previousEncounterId === null || phaseTwoEncounters.some(e => e.id === context.previousEncounterId && e.client === encounter.client && e.session < encounter.session))) fail();
     }
-    if (Array.isArray(a.nodeIds) && a.nodeIds.some(id => typeof id === 'string' && /^(R223-|R224-FAR|R226-)/.test(id))) {
+    if (Array.isArray(a.nodeIds) && a.nodeIds.some(id => typeof id === 'string' && /^(R223-|R224-FAR|R226-|R233-)/.test(id))) {
       const expected = phaseTwoContextAtEntry(encounter, attempts as ProbationEncounterAttempt[]);
       if (!obj(a.phaseTwoContext) || JSON.stringify(a.phaseTwoContext) !== JSON.stringify(expected)) fail();
     }

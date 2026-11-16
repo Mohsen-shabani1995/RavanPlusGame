@@ -1,0 +1,2589 @@
+{
+  "schema_version": "1.0.0",
+  "revision": "r233",
+  "status": "authored_continuity_contract_not_player_state",
+  "authority": "Mohsen 2026-11-16 targeted1-3 repair; all12 continuity; full4 authoring before construction",
+  "source_inventory": "docs/quality/clinical-repairs/round-226/CASE-DOSE-SCOPE-LEDGER.json",
+  "canonical_states": {
+    "active_targeted": "continue_actual_target_method_due_and_consent",
+    "active_shared_care": "continue_defined_team_role_and_actual_received_care",
+    "spaced_review": "only_when_due_or_valid_current_need",
+    "ended_with_return_plan": "archive_no_automatic_reopening",
+    "transfer_pending": "interim_responsibility_until_acceptance_and_receipt",
+    "transferred_with_receipt": "no_player_treatment_without_new_role_referral_consent",
+    "disengaged_outcome_unknown": "proportionate_authorized_outreach_without_inferred_outcome",
+    "paused_medical": "current_medical_review_and_only_affected_components_on_hold",
+    "paused_safety": "proportionate_current_safety_action_not_whole_game_lock",
+    "unknown_legacy": "preserve_raw_and_reconcile_no_clinical_inference"
+  },
+  "cases": [
+    {
+      "case_id": "CASE-P1-01-NILOUFAR",
+      "display_name": "نیلوفر",
+      "introduced_in": 1,
+      "known_case_aliases": [
+        "NIL",
+        "NILOUFAR"
+      ],
+      "source": "docs/game-design/cases/CASE-P1-01-NILOUFAR/CASE-BIBLE.md",
+      "prior_referrer_contacts": 0,
+      "clinical_scope": "ارزیابی و کار هدف‌محور بر نگرانی/کارکرد",
+      "specific_continuity_rule": "خروج پایه پایان مشترک هدف محدود در۲؛ سابقه تمام۷تماس/سوپرویژن/برنامه بازگشت باقی است. اگر شرط پایان اجرا نشده، وضعیت واقعی و مسئول ادامه منتقل شود؛ نیلوفر خودکار در۳/۴ دیده نمی‌شود.",
+      "chapters": [
+        {
+          "chapter": 1,
+          "legacy_template_slots": 4,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 2,
+          "legacy_template_slots": 3,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 3,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 4,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 5,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 6,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 7,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 8,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 9,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 10,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 11,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 12,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        }
+      ],
+      "counter_rule": "derive_from_completed_unique_events_not_template_suffix",
+      "method_received_minutes": null,
+      "independent_clinical_review": "pending"
+    },
+    {
+      "case_id": "CASE-P1-02-ARASH",
+      "display_name": "آرش",
+      "introduced_in": 1,
+      "known_case_aliases": [
+        "ARA",
+        "ARASH"
+      ],
+      "source": "docs/game-design/cases/CASE-P1-02-ARASH/CASE-BIBLE.md",
+      "prior_referrer_contacts": 0,
+      "clinical_scope": "سوگ پدر، کارکرد و نیاز جاری",
+      "specific_continuity_rule": "خروج۳: نمونه روز سخت/آسان، خواب/تمرکز و درخواست کمک واقعی؛ نتیجه همسر از نقش‌آفرینی ساخته نشود. در۴پس از D15، ادامه فعال در D28/42/55 محتوای مستقل دارد. پایان یا فاصله مشترک این تماس‌ها را حذف می‌کند. شماره تماس۵ پویاست.",
+      "chapters": [
+        {
+          "chapter": 1,
+          "legacy_template_slots": 2,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 2,
+          "legacy_template_slots": 3,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 3,
+          "legacy_template_slots": 3,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 4,
+          "legacy_template_slots": 2,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 5,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 6,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 7,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 8,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 9,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 10,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 11,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 12,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        }
+      ],
+      "counter_rule": "derive_from_completed_unique_events_not_template_suffix",
+      "method_received_minutes": null,
+      "independent_clinical_review": "pending"
+    },
+    {
+      "case_id": "CASE-P1-03-RAHA",
+      "display_name": "رها",
+      "introduced_in": 1,
+      "known_case_aliases": [
+        "RAH",
+        "RAHA"
+      ],
+      "source": "docs/game-design/cases/CASE-P1-03-RAHA/CASE-BIBLE.md",
+      "prior_referrer_contacts": 0,
+      "clinical_scope": "ارزیابی اولیه و مسیر بعد",
+      "specific_continuity_rule": "علت مراجعه و یک تماس۱ محفوظ؛ نبود نوبت۲ به معنی درمان کامل نیست. فقط رویداد بازگشت معتبر، ارزیابی تازه و رضایت می‌تواند درمان بازیکن را باز کند.",
+      "chapters": [
+        {
+          "chapter": 1,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 2,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 3,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 4,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 5,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 6,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 7,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 8,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 9,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 10,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 11,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 12,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        }
+      ],
+      "counter_rule": "derive_from_completed_unique_events_not_template_suffix",
+      "method_received_minutes": null,
+      "independent_clinical_review": "pending"
+    },
+    {
+      "case_id": "CASE-P1-04-KIAN",
+      "display_name": "کیان",
+      "introduced_in": 1,
+      "known_case_aliases": [
+        "KIAN"
+      ],
+      "source": "docs/game-design/cases/CASE-P1-04-KIAN/CASE-BIBLE.md",
+      "prior_referrer_contacts": 0,
+      "clinical_scope": "ارزیابی و پیگیری مسئله شخصی",
+      "specific_continuity_rule": "دو تماس۱ و نیاز/برنامه واقعی ذخیره؛ در۲ نوبت خودکار ندارد. داده فقدان پیگیری مجهول می‌ماند، نه نتیجه مثبت.",
+      "chapters": [
+        {
+          "chapter": 1,
+          "legacy_template_slots": 2,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 2,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 3,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 4,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 5,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 6,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 7,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 8,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 9,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 10,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 11,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 12,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        }
+      ],
+      "counter_rule": "derive_from_completed_unique_events_not_template_suffix",
+      "method_received_minutes": null,
+      "independent_clinical_review": "pending"
+    },
+    {
+      "case_id": "CASE-P1-05-MAHTAB",
+      "display_name": "مهتاب",
+      "introduced_in": 1,
+      "known_case_aliases": [
+        "MAHTAB"
+      ],
+      "source": "docs/game-design/cases/CASE-P1-05-MAHTAB/CASE-BIBLE.md",
+      "prior_referrer_contacts": 0,
+      "clinical_scope": "افت حال و نیاز به کمک همان زمان",
+      "specific_continuity_rule": "مسئول حاضر و تحویل واقعیِ فصل۱ حفظ؛ ارسال یا درخواست کمک با دریافت یکی نیست. بازیکن درمان بعدی انجام‌نشده را به حساب خود نمی‌گذارد.",
+      "chapters": [
+        {
+          "chapter": 1,
+          "legacy_template_slots": 3,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 2,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 3,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 4,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 5,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 6,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 7,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 8,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 9,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 10,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 11,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 12,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        }
+      ],
+      "counter_rule": "derive_from_completed_unique_events_not_template_suffix",
+      "method_received_minutes": null,
+      "independent_clinical_review": "pending"
+    },
+    {
+      "case_id": "CASE-P2-01-ROZHAN",
+      "display_name": "روژان",
+      "introduced_in": 2,
+      "known_case_aliases": [
+        "ROZ",
+        "ROZHAN"
+      ],
+      "source": "docs/game-design/cases/phase-2/CASE-P2-01-ROZHAN/CASE-BIBLE.md",
+      "prior_referrer_contacts": 0,
+      "clinical_scope": "اضطراب اجتماعی؛ چرخه پیش‌بینی/خودتوجهی/ایمنی و تجربه رفتاری",
+      "specific_continuity_rule": "خروج۳: گفت‌وگوی کمترآشنا با آمادگی معمول و توجه به سؤال واقعی. رخداد مدیر در۴ اتفاق تازه است، نه تکلیف قبلیِ حتماً انجام‌شده. CBT اضطراب اجتماعی از مهارت DBT عمومی جدا؛ ادعای اجرای کامل Heimberg بدون تطبیق روش/دوز/فاصله ممنوع.",
+      "chapters": [
+        {
+          "chapter": 1,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 2,
+          "legacy_template_slots": 3,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 3,
+          "legacy_template_slots": 4,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 4,
+          "legacy_template_slots": 5,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 5,
+          "legacy_template_slots": 2,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 6,
+          "legacy_template_slots": 4,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 7,
+          "legacy_template_slots": 2,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 8,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 9,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 10,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 11,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 12,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        }
+      ],
+      "counter_rule": "derive_from_completed_unique_events_not_template_suffix",
+      "method_received_minutes": null,
+      "independent_clinical_review": "pending"
+    },
+    {
+      "case_id": "CASE-P2-02-FARHAD",
+      "display_name": "فرهاد",
+      "introduced_in": 2,
+      "known_case_aliases": [
+        "FAR",
+        "FARHAD"
+      ],
+      "source": "docs/game-design/cases/phase-2/CASE-P2-02-FARHAD/CASE-BIBLE.md",
+      "prior_referrer_contacts": 0,
+      "clinical_scope": "پانیک/اجتناب، بررسی جسمی و تناسب کمک؛ آغاز مترو≠تروما",
+      "specific_continuity_rule": "پانیک/اجتناب و وضعیت جسمی زمان‌مند؛ PTSD از ترس مترو ساخته نشود. خروج۳ هنوز نتیجه پزشکی تازه یا سفر فرضی ندارد. D44+14=D58ِ۴→D2ِ۵؛ تماس شرطی واقعی شماره بعد را تعیین می‌کند؛ slotروز۲۴ جایگزین موعد نیست.",
+      "chapters": [
+        {
+          "chapter": 1,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 2,
+          "legacy_template_slots": 3,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 3,
+          "legacy_template_slots": 4,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 4,
+          "legacy_template_slots": 4,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 5,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 6,
+          "legacy_template_slots": 3,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 7,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 8,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 9,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 10,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 11,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 12,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        }
+      ],
+      "counter_rule": "derive_from_completed_unique_events_not_template_suffix",
+      "method_received_minutes": null,
+      "independent_clinical_review": "pending"
+    },
+    {
+      "case_id": "CASE-P2-03-SHIVA",
+      "display_name": "شیوا",
+      "introduced_in": 2,
+      "known_case_aliases": [
+        "SHI",
+        "SHIVA"
+      ],
+      "source": "docs/game-design/cases/phase-2/CASE-P2-03-SHIVA/CASE-BIBLE.md",
+      "prior_referrer_contacts": 0,
+      "clinical_scope": "خواب و افتراق؛ بخش‌های مناسب از طرح CBT-I تحت شرایط",
+      "specific_continuity_rule": "خروج۳: روشن‌کردن فوریت پیام کاری، داده خواب/روز و موضوع تعادل/دارو. دفترچه یا پاسخ محل کار فرض نشود. ادامه فعال۴ درD19/26/33/41/54 و مرورD47؛ فاصله۳۵روزه فقط با تصمیم موجه، نه پیش‌فرض.",
+      "chapters": [
+        {
+          "chapter": 1,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 2,
+          "legacy_template_slots": 2,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 3,
+          "legacy_template_slots": 4,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 4,
+          "legacy_template_slots": 2,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 5,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 6,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 7,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 8,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 9,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 10,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 11,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 12,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        }
+      ],
+      "counter_rule": "derive_from_completed_unique_events_not_template_suffix",
+      "method_received_minutes": null,
+      "independent_clinical_review": "pending"
+    },
+    {
+      "case_id": "CASE-P2-04-KAMRAN",
+      "display_name": "کامران",
+      "introduced_in": 2,
+      "known_case_aliases": [
+        "KAM",
+        "KAMRAN"
+      ],
+      "source": "docs/game-design/cases/phase-2/CASE-P2-04-KAMRAN/CASE-BIBLE.md",
+      "prior_referrer_contacts": 0,
+      "clinical_scope": "ارزیابی الگوی واکنش/خطر و تناسب درمانگر",
+      "specific_continuity_rule": "انتقال داخل مرکز از۲ به دکتر شعبانی؛ سابقه بازیکن حفظ، نوبت/درآمد جدید برای او ساخته نمی‌شود. دریافت واقعی و مسئول فعلی از آخرین داده خوانده شود.",
+      "chapters": [
+        {
+          "chapter": 1,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 2,
+          "legacy_template_slots": 2,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 3,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 4,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 5,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 6,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 7,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 8,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 9,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 10,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 11,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 12,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        }
+      ],
+      "counter_rule": "derive_from_completed_unique_events_not_template_suffix",
+      "method_received_minutes": null,
+      "independent_clinical_review": "pending"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "display_name": "مهین",
+      "introduced_in": 2,
+      "known_case_aliases": [
+        "MAH",
+        "MAHIN"
+      ],
+      "source": "docs/game-design/cases/phase-2/CASE-P2-05-MAHIN/CASE-BIBLE.md",
+      "prior_referrer_contacts": 0,
+      "clinical_scope": "افت خلق، خانواده و فعالیت متناسب",
+      "specific_continuity_rule": "چهار تماس۲، غیبت۳ با نتیجه نامعلوم، بازگشت۴ با پرسش بدون سرزنش. ادامه فعال D12/18/32/46 در کنار۴slotپایه؛ شمار بعد پویاست. رخداد همسر فقط پس از وقوع و به‌اندازه اطلاعات افشاشده بر رابطه/پرونده/SUP اثر دارد.",
+      "chapters": [
+        {
+          "chapter": 1,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 2,
+          "legacy_template_slots": 4,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 3,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 4,
+          "legacy_template_slots": 4,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 5,
+          "legacy_template_slots": 2,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 6,
+          "legacy_template_slots": 2,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 7,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 8,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 9,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 10,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 11,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 12,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        }
+      ],
+      "counter_rule": "derive_from_completed_unique_events_not_template_suffix",
+      "method_received_minutes": null,
+      "independent_clinical_review": "pending"
+    },
+    {
+      "case_id": "P3-REF-01",
+      "display_name": "نیما",
+      "introduced_in": 3,
+      "known_case_aliases": [
+        "NIM",
+        "NIMA"
+      ],
+      "source": "docs/game-design/phase-3-adult-individual/cases/P3-REF-01-OCD-CASE-BIBLE-V1.md",
+      "prior_referrer_contacts": 3,
+      "clinical_scope": "وسواس؛ ارزیابی/اجزای CBT و ERP با تناسب و دریافت واقعی",
+      "specific_continuity_rule": "سه تماس پیش از ارجاع جدا از عملکرد بازیکن؛ تمرین مختصر۳ فقط با اجرای واقعی شمرده شود. سلسله‌مراتب اختصاصی مسئولیت/وارسی در۴، ادامهD43/50؛ تماس۱۲ برچسب پروتکل کامل نیست. بودجه/دریافت ERP و رضایت جدا به۵–۱۲ می‌روند.",
+      "chapters": [
+        {
+          "chapter": 1,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 2,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 3,
+          "legacy_template_slots": 3,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 4,
+          "legacy_template_slots": 6,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 5,
+          "legacy_template_slots": 4,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 6,
+          "legacy_template_slots": 4,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 7,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 8,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 9,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 10,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 11,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 12,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        }
+      ],
+      "counter_rule": "derive_from_completed_unique_events_not_template_suffix",
+      "method_received_minutes": null,
+      "independent_clinical_review": "pending"
+    },
+    {
+      "case_id": "P3-REF-02",
+      "display_name": "پریسا",
+      "introduced_in": 3,
+      "known_case_aliases": [
+        "PAR",
+        "PARISA"
+      ],
+      "source": "docs/game-design/phase-3-adult-individual/cases/P3-REF-02-PTSD-CASE-BIBLE-V1.md",
+      "prior_referrer_contacts": 2,
+      "clinical_scope": "PTSD؛ دامنه درمان و تحویل مسئولیت",
+      "specific_continuity_rule": "دو تماس حمایت پیش از ارجاع درمان کامل نیست. مقایسه دانسته‌های هنگام حادثه/پس از آن در۳ مشروط بوده؛ در۴ مرور/تعمیم است، نه کشف دوباره. CT-PTSD با اختیار و اجزای واقعی؛ هماهنگی‌های۷/۸ درمان یا درآمد نیستند.",
+      "chapters": [
+        {
+          "chapter": 1,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 2,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 3,
+          "legacy_template_slots": 3,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 4,
+          "legacy_template_slots": 5,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 5,
+          "legacy_template_slots": 4,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 6,
+          "legacy_template_slots": 4,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 7,
+          "legacy_template_slots": 0,
+          "coordination_templates": 2,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 8,
+          "legacy_template_slots": 0,
+          "coordination_templates": 1,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 9,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 10,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 11,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 12,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        }
+      ],
+      "counter_rule": "derive_from_completed_unique_events_not_template_suffix",
+      "method_received_minutes": null,
+      "independent_clinical_review": "pending"
+    },
+    {
+      "case_id": "P3-NEW-01",
+      "display_name": "سامان",
+      "introduced_in": 3,
+      "known_case_aliases": [
+        "SAM",
+        "SAMAN"
+      ],
+      "source": "docs/game-design/phase-3-adult-individual/cases/P3-NEW-01-RECURRENT-DEPRESSION-CASE-BIBLE-V1.md",
+      "prior_referrer_contacts": 0,
+      "clinical_scope": "افسردگی چنددوره‌ای، فعالیت و پیشگیری متناسب",
+      "specific_continuity_rule": "خروج۳: متن یک کلاس پس از استراحت و مانع خودسرزنشی؛ نه پیاده‌روی یا همراهی دخترِ توافق‌نشده. حمایت/ایمنی از پاسخ جاری و سابقه به تناسب، نه وضعیت اضطراری خودکار؛ آینده از درمان فعال به حفظ فقط با شواهد و توافق؛ تماس فعال شرطی D25 وD53، سپس موعدP5D4.",
+      "chapters": [
+        {
+          "chapter": 1,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 2,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 3,
+          "legacy_template_slots": 3,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 4,
+          "legacy_template_slots": 5,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 5,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 6,
+          "legacy_template_slots": 2,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 7,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 8,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 9,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 10,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 11,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 12,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        }
+      ],
+      "counter_rule": "derive_from_completed_unique_events_not_template_suffix",
+      "method_received_minutes": null,
+      "independent_clinical_review": "pending"
+    },
+    {
+      "case_id": "P3-NEW-02",
+      "display_name": "نگار",
+      "introduced_in": 3,
+      "known_case_aliases": [
+        "NEG",
+        "NEGAR"
+      ],
+      "source": "docs/game-design/phase-3-adult-individual/cases/P3-NEW-02-HEALTH-ANXIETY-CASE-BIBLE-V1.md",
+      "prior_referrer_contacts": 0,
+      "clinical_scope": "نگرانی سلامت؛ پیگیری جسمی از اطمینان‌خواهی جدا",
+      "specific_continuity_rule": "خروج۳: نگاه دوم تا پایان پرسش‌وپاسخ کوتاه کلاس و توجه به شاگرد. نگرانی سلامت/بدن/بیماری پدر از وسواس مسئولیت نیما جداست. علامت جسمی تازه بررسی متناسب می‌خواهد؛ نبود برگه پزشکی مساوی خطر حاد یا تعطیلی همه درمان نیست.",
+      "chapters": [
+        {
+          "chapter": 1,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 2,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 3,
+          "legacy_template_slots": 2,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 4,
+          "legacy_template_slots": 4,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 5,
+          "legacy_template_slots": 2,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 6,
+          "legacy_template_slots": 3,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 7,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 8,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 9,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 10,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 11,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 12,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        }
+      ],
+      "counter_rule": "derive_from_completed_unique_events_not_template_suffix",
+      "method_received_minutes": null,
+      "independent_clinical_review": "pending"
+    },
+    {
+      "case_id": "P4-NEW-01",
+      "display_name": "حمید",
+      "introduced_in": 4,
+      "known_case_aliases": [
+        "HAM",
+        "HAMID"
+      ],
+      "source": "docs/game-design/phase-4-adult-individual/cases/P4-NEW-01-CHRONIC-PAIN-CASE-BIBLE-V1.md",
+      "prior_referrer_contacts": 0,
+      "clinical_scope": "درد/کارکرد و مقدار فعالیت متناسب",
+      "specific_continuity_rule": "۴۷ساله تعمیرکار لوازم خانگی؛ تماس۱ارزیابی+۳تماس اولیه۴، نه۴جلسه کامل یک روش. درد واقعی و کارکرد، علت/نوع درد هنوز تابع داده پزشکی؛ SSD یا درد اولیه از درد مزمن تنها نتیجه نشود.۵از دریافت واقعی ادامه می‌یابد.",
+      "chapters": [
+        {
+          "chapter": 1,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 2,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 3,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 4,
+          "legacy_template_slots": 4,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 5,
+          "legacy_template_slots": 3,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 6,
+          "legacy_template_slots": 4,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 7,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 8,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 9,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 10,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 11,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 12,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        }
+      ],
+      "counter_rule": "derive_from_completed_unique_events_not_template_suffix",
+      "method_received_minutes": null,
+      "independent_clinical_review": "pending"
+    },
+    {
+      "case_id": "P4-NEW-02",
+      "display_name": "مریم",
+      "introduced_in": 4,
+      "known_case_aliases": [
+        "MAR",
+        "MARYAM"
+      ],
+      "source": "docs/game-design/phase-4-adult-individual/cases/P4-NEW-02-PERFECTIONISM-CASE-BIBLE-V1.md",
+      "prior_referrer_contacts": 0,
+      "clinical_scope": "کمال‌گرایی در ترجمه/ویرایش",
+      "specific_continuity_rule": "۳۲ساله مترجم/ویراستار مستقل؛ کمال‌گرایی فرایند است، نه تشخیص خودکار شخصیت/OCD. نقش‌آفرینی مذاکره با مذاکره انجام‌شده بیرون فرق دارد. در۵–۱۲ شغل و نتیجه تمرین ثابت بمانند.",
+      "chapters": [
+        {
+          "chapter": 1,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 2,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 3,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 4,
+          "legacy_template_slots": 4,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 5,
+          "legacy_template_slots": 3,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 6,
+          "legacy_template_slots": 3,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 7,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 8,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 9,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 10,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 11,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 12,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        }
+      ],
+      "counter_rule": "derive_from_completed_unique_events_not_template_suffix",
+      "method_received_minutes": null,
+      "independent_clinical_review": "pending"
+    },
+    {
+      "case_id": "P5-NEW-01",
+      "display_name": "کیارش",
+      "introduced_in": 5,
+      "known_case_aliases": [],
+      "source": "docs/game-design/phase-5-adult-individual/cases/P5-NEW-01-KIARASH-BDD-CASE-BIBLE-V1.md",
+      "prior_referrer_contacts": 0,
+      "clinical_scope": "نگرانی ظاهر/BDD؛ افتراق، وارسی و کارکرد",
+      "specific_continuity_rule": "آغاز۵: نگرانی ظاهر، رفتار/کارکرد/افتراق؛ تشخیص از تصویر چهره یا رضایت زیبایی نتیجه نشود. مسیر۵–۱۰ و ادامه۱۱ از هدف/دوز/نیاز واقعی؛ تماس‌های آینده شرطی‌اند.",
+      "chapters": [
+        {
+          "chapter": 1,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 2,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 3,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 4,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 5,
+          "legacy_template_slots": 4,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 6,
+          "legacy_template_slots": 5,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 7,
+          "legacy_template_slots": 2,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 8,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 9,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 10,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 11,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 12,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        }
+      ],
+      "counter_rule": "derive_from_completed_unique_events_not_template_suffix",
+      "method_received_minutes": null,
+      "independent_clinical_review": "pending"
+    },
+    {
+      "case_id": "P5-NEW-02",
+      "display_name": "لاله",
+      "introduced_in": 5,
+      "known_case_aliases": [],
+      "source": "docs/game-design/phase-5-adult-individual/cases/P5-NEW-02-LALEH-DEPRESSION-RESPONSE-CASE-BIBLE-V1.md",
+      "prior_referrer_contacts": 0,
+      "clinical_scope": "افسردگی با پاسخ محدود؛ کفایت درمان قبلی و تعدیل",
+      "specific_continuity_rule": "آغاز۵: بازسازی نوع/دوز/اجرای درمان قبلی و موانع، پیش از برچسب پاسخ‌ندادن یا مقاومت. تغییر دارو نقش بازیکن نیست؛ هماهنگی و دریافت تخصصی جدا ثبت شوند.",
+      "chapters": [
+        {
+          "chapter": 1,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 2,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 3,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 4,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 5,
+          "legacy_template_slots": 4,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 6,
+          "legacy_template_slots": 5,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 7,
+          "legacy_template_slots": 2,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 8,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 9,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 10,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 11,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 12,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        }
+      ],
+      "counter_rule": "derive_from_completed_unique_events_not_template_suffix",
+      "method_received_minutes": null,
+      "independent_clinical_review": "pending"
+    },
+    {
+      "case_id": "P6-NEW-01",
+      "display_name": "نازنین",
+      "introduced_in": 6,
+      "known_case_aliases": [],
+      "source": "docs/game-design/phase-6-adult-individual/cases/P6-NEW-01-NAZANIN-CASE-BIBLE-V1.md",
+      "prior_referrer_contacts": 0,
+      "clinical_scope": "نگرانی و مراقبت دیابت؛ مهارت قابل استفاده",
+      "specific_continuity_rule": "نگرانی و مراقبت دیابت با برنامه پزشکی واقعی؛ تماس‌های۶/۷دریافت روش را خودکار ثابت نمی‌کنند. مراقبت ضروری بیماری با رفتار اطمینانی اشتباه نشود؛ مرور۸به‌بعد فقط با نیاز/موعد.",
+      "chapters": [
+        {
+          "chapter": 1,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 2,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 3,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 4,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 5,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 6,
+          "legacy_template_slots": 10,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 7,
+          "legacy_template_slots": 5,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 8,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 9,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 10,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 11,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 12,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        }
+      ],
+      "counter_rule": "derive_from_completed_unique_events_not_template_suffix",
+      "method_received_minutes": null,
+      "independent_clinical_review": "pending"
+    },
+    {
+      "case_id": "P6-NEW-02",
+      "display_name": "بهرام",
+      "introduced_in": 6,
+      "known_case_aliases": [],
+      "source": "docs/game-design/phase-6-adult-individual/cases/P6-NEW-02-BAHRAM-CASE-BIBLE-V1.md",
+      "prior_referrer_contacts": 0,
+      "clinical_scope": "حمایت سوگ همسر و افتراق با زمینه فرهنگی",
+      "specific_continuity_rule": "سوگ همسر با فقدان۴ماه در ورود۶؛ حمایت/فرهنگ/کارکرد از تشخیص سوگ طولانی جدا. تقویم داستان مدت فقدان را ادامه می‌دهد؛ تفاوت مدت DSM/ICD و دیگر معیارها حفظ، پایان سوگ تحمیل نمی‌شود.",
+      "chapters": [
+        {
+          "chapter": 1,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 2,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 3,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 4,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 5,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 6,
+          "legacy_template_slots": 6,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 7,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 8,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 9,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 10,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 11,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 12,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        }
+      ],
+      "counter_rule": "derive_from_completed_unique_events_not_template_suffix",
+      "method_received_minutes": null,
+      "independent_clinical_review": "pending"
+    },
+    {
+      "case_id": "P7-NEW-01",
+      "display_name": "سروش",
+      "introduced_in": 7,
+      "known_case_aliases": [],
+      "source": "docs/game-design/phase-7-adult-individual/cases/P7-NEW-01-SOROUSH-CASE-BIBLE-V1.md",
+      "prior_referrer_contacts": 0,
+      "clinical_scope": "ارزیابی طولی خلق و همکاری تخصصی",
+      "specific_continuity_rule": "آغاز۷ ارزیابی طولی خلق و همکاری تخصصی؛ نظر متخصص/دارو/ثبات بدون دریافت واقعی فرض نشود. active_shared_care در۸هم مسیر معتبر دارد؛ مرور۱۲در صورت نیاز واقعی.",
+      "chapters": [
+        {
+          "chapter": 1,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 2,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 3,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 4,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 5,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 6,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 7,
+          "legacy_template_slots": 8,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 8,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 9,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 10,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 11,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 12,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        }
+      ],
+      "counter_rule": "derive_from_completed_unique_events_not_template_suffix",
+      "method_received_minutes": null,
+      "independent_clinical_review": "pending"
+    },
+    {
+      "case_id": "P8-NEW-01",
+      "display_name": "مهسا",
+      "introduced_in": 8,
+      "known_case_aliases": [],
+      "source": "docs/game-design/phase-8-adult-individual/cases/P8-NEW-01-MAHSA-CASE-BIBLE-V1.md",
+      "prior_referrer_contacts": 0,
+      "clinical_scope": "افت پس از فقدان شغل؛ خلق/سازگاری و هدف انتخابی",
+      "specific_continuity_rule": "آغاز۸ افت پس از فقدان شغل و افتراق خلق/سازگاری. استخدام شرط خودکار موفقیت نیست؛ موافقت/اجرا/عدم تغییر/ترمیم رابطه جدا؛ پایان۹یا مرور۱۲ شرطی.",
+      "chapters": [
+        {
+          "chapter": 1,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 2,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 3,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 4,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 5,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 6,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 7,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 8,
+          "legacy_template_slots": 6,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 9,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 10,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 11,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 12,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        }
+      ],
+      "counter_rule": "derive_from_completed_unique_events_not_template_suffix",
+      "method_received_minutes": null,
+      "independent_clinical_review": "pending"
+    },
+    {
+      "case_id": "P9-NEW-01",
+      "display_name": "امیررضا",
+      "introduced_in": 9,
+      "known_case_aliases": [],
+      "source": "docs/game-design/phase-9-adult-individual/cases/P9-NEW-01-AMIRREZA-CASE-BIBLE-V1.md",
+      "prior_referrer_contacts": 0,
+      "clinical_scope": "الگوی اجتنابی محتمل، اضطراب اجتماعی، رابطه و قدم مشترک",
+      "specific_continuity_rule": "ارزیابی الگوهای طولی/اضطراب اجتماعی/رابطه و افتراق، نه تشخیص شخصیت از یک صحنه.۱۲+۱۲+۶+۱slot۹–۱۲ پروتکل کامل شخصیت نیست؛ نیاز/روش/دوز/رابطه و پایان مستقل منتقل شوند.",
+      "chapters": [
+        {
+          "chapter": 1,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 2,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 3,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 4,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 5,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 6,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 7,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 8,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 9,
+          "legacy_template_slots": 12,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 10,
+          "legacy_template_slots": 12,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 11,
+          "legacy_template_slots": 6,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 12,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        }
+      ],
+      "counter_rule": "derive_from_completed_unique_events_not_template_suffix",
+      "method_received_minutes": null,
+      "independent_clinical_review": "pending"
+    },
+    {
+      "case_id": "P10-NEW-01",
+      "display_name": "پویان",
+      "introduced_in": 10,
+      "known_case_aliases": [],
+      "source": "docs/game-design/phase-10-adult-individual/cases/P10-NEW-01-POUYAN-CASE-BIBLE-V1.md",
+      "prior_referrer_contacts": 0,
+      "clinical_scope": "ارزیابی/حمایت ساختاریافته و همکاری تیم برای الگوی مرزی محتمل",
+      "specific_continuity_rule": "ورود۱۰ مسیر تیمی ساختارمند و ارزیابی الگوی مرزی؛۱۹تماس برنامه‌ای۱۰–۱۲ به معنی DBT جامع نیست. نقش تیم/پاسخ بحران/مشورت و دریافت واقعی محفوظ؛ پایان بازی پایان اجباری درمان نیست.",
+      "chapters": [
+        {
+          "chapter": 1,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 2,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 3,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 4,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 5,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 6,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 7,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 8,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 9,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 10,
+          "legacy_template_slots": 12,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 11,
+          "legacy_template_slots": 6,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 12,
+          "legacy_template_slots": 1,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        }
+      ],
+      "counter_rule": "derive_from_completed_unique_events_not_template_suffix",
+      "method_received_minutes": null,
+      "independent_clinical_review": "pending"
+    },
+    {
+      "case_id": "P11-NEW-01",
+      "display_name": "الهام",
+      "introduced_in": 11,
+      "known_case_aliases": [],
+      "source": "docs/game-design/phase-11-adult-individual/cases/P11-NEW-01-ELHAM-CASE-BIBLE-V1.md",
+      "prior_referrer_contacts": 0,
+      "clinical_scope": "ارزیابی پانیک، اجتناب و آموزش اولیه",
+      "specific_continuity_rule": "ورود۱۱چهارتماس سپس عدم حضور و پیگیری محدود؛ هیچ بیمار حاضر یا نتیجه بهبود خیالی در۱۲ ساخته نشود. نتیجه نامعلوم، مسئولیت پیگیری و حق بازگشت محفوظ‌اند.",
+      "chapters": [
+        {
+          "chapter": 1,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 2,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 3,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 4,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 5,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 6,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 7,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 8,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 9,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 10,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "before_introduction",
+          "preserve_all_prior_notes_and_supervision": false
+        },
+        {
+          "chapter": 11,
+          "legacy_template_slots": 4,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        },
+        {
+          "chapter": 12,
+          "legacy_template_slots": 0,
+          "coordination_templates": 0,
+          "route": "actual_state_and_due_not_slot_count",
+          "preserve_all_prior_notes_and_supervision": true
+        }
+      ],
+      "counter_rule": "derive_from_completed_unique_events_not_template_suffix",
+      "method_received_minutes": null,
+      "independent_clinical_review": "pending"
+    }
+  ],
+  "chapter4_active_additions": {
+    "آرش": [
+      28,
+      42,
+      55
+    ],
+    "شیوا": [
+      19,
+      26,
+      33,
+      41,
+      54
+    ],
+    "نیما": [
+      43,
+      50
+    ],
+    "مهین": [
+      12,
+      18,
+      32,
+      46
+    ],
+    "پریسا": [
+      30,
+      52
+    ],
+    "سامان": [
+      25,
+      53
+    ],
+    "نگار": [
+      31
+    ],
+    "حمید": [
+      53
+    ]
+  },
+  "chapter4_farhad_followup_windows": [
+    37,
+    44,
+    51
+  ],
+  "all_therapy_appointments_story_minutes": 45,
+  "future_count_rule": "legacy_template_slots_are_not_received_counts_or_final_p4_r233_capacity",
+  "authored_future_dialogue_limit": "5-12 requires individual chapter full authoring review before runtime; continuity alignment is not every-dialogue rewrite",
+  "route": "AUTHORED"
+}

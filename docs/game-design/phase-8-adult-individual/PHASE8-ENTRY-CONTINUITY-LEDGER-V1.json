@@ -4,41 +4,135 @@
   "status": "logical_contract_and_case_specific_conditional_content_authored_review_pending",
   "source": "../phase-7-adult-individual/PHASE7-INTEGRATED-12-WEEK-CALENDAR-V1.md",
   "workspace_contract": "PHASE8-WORKSPACE-CHOICE-AND-TRANSFER-CONTRACT-V1.md",
-  "entry_gate": "phase7_atomic_exit_snapshot_present_and_critical_actions_owned",
+  "entry_gate": "phase7_actual_exit_snapshot_present_and_current_clinical_responsibility_preserved",
   "allowed_incoming_states": [
     "active_targeted",
+    "active_shared_care",
     "spaced_review",
-    "planned_end_with_return_plan",
-    "consult_or_transfer_pending",
-    "transferred_with_receipt"
+    "ended_with_return_plan",
+    "transfer_pending",
+    "transferred_with_receipt",
+    "disengaged_outcome_unknown",
+    "paused_medical",
+    "paused_safety",
+    "unknown_legacy"
   ],
   "route_by_state": {
-    "active_targeted": "keep_owner_and_due_then_schedule_case_specific_episode_content",
-    "spaced_review": "schedule_only_when_due_or_new_need_occurs",
-    "planned_end_with_return_plan": "no_routine_contact_unless_valid_return_trigger",
-    "consult_or_transfer_pending": "coordination_until_receipt_with_interim_owner",
-    "transferred_with_receipt": "no_player_contact_unless_new_referral_and_consent"
+    "active_targeted": "continue_actual_target_method_due_and_consent",
+    "active_shared_care": "continue_defined_team_role_and_actual_received_care",
+    "spaced_review": "only_when_due_or_valid_current_need",
+    "ended_with_return_plan": "archive_no_automatic_reopening",
+    "transfer_pending": "interim_responsibility_until_acceptance_and_receipt",
+    "transferred_with_receipt": "no_player_treatment_without_new_role_referral_consent",
+    "disengaged_outcome_unknown": "proportionate_authorized_outreach_without_inferred_outcome",
+    "paused_medical": "current_medical_review_and_only_affected_components_on_hold",
+    "paused_safety": "proportionate_current_safety_action_not_whole_game_lock",
+    "unknown_legacy": "preserve_raw_and_reconcile_no_clinical_inference"
   },
   "possible_carryovers": [
-    {"case_id":"P7-NEW-01","name":"سروش بهنام","phase7_last_authored":"P7-W12-SOU-08","phase8_specific_content":"P8-W1-SOU-09_if_active_shared_care_or_transfer_pending","must_not_assume":"specialist_diagnosis_or_medication_response"},
-    {"case_id":"P6-NEW-01","name":"نازنین مرادی","phase7_last_authored":"P7-W5-NAZ-15","phase8_specific_content":"P8-W2-NAZ-16_if_continue_or_valid_return","must_not_assume":"contact16_or_recovery"},
-    {"case_id":"P5-NEW-01","name":"کیارش","phase7_last_authored":"P7-W6-KIA-11","phase8_specific_content":"P8-W1-KIA-12_if_active_due_or_valid_return","must_not_assume":"complete_bdd_treatment"},
-    {"case_id":"P5-NEW-02","name":"لاله","phase7_last_authored":"P7-W7-LAL-11","phase8_specific_content":"P8-W2-LAL-12_if_active_or_step_up_pending","must_not_assume":"treatment_resistance"},
-    {"case_id":"P3-REF-01","name":"نیما","phase7_last_authored":"P7-W3-NIM-21","phase8_specific_content":"P8-W3-NIM-22_if_active_due_or_transfer_pending","must_not_assume":"complete_erp"},
-    {"case_id":"P3-REF-02","name":"پریسا","phase7_last_authored":"P7-W7-PAR-TR2","phase8_specific_content":"P8-W2-PAR-TR3_coordination_only_if_receipt_missing","must_not_assume":"transfer_completed"},
-    {"case_id":"P4-NEW-01","name":"حمید","phase7_last_authored":"P7-W3-HAM-12","phase8_specific_content":"P8-W3-HAM-13_if_active_due_or_valid_return","must_not_assume":"pain_zero_or_medical_clearance"},
-    {"case_id":"P4-NEW-02","name":"مریم","phase7_last_authored":"P7-W2-MAR-11","phase8_specific_content":"P8-W4-MAR-12_if_spaced_due_or_valid_return","must_not_assume":"relapse_or_complete_recovery"},
-    {"case_id":"P3-NEW-02","name":"نگار","phase7_last_authored":"P7-W4-NEG-12","phase8_specific_content":"P8-W4-NEG-13_if_active_due_and_medical_state_reviewed","must_not_assume":"medical_negative_state"},
-    {"case_id":"CASE-P2-01-ROZHAN","name":"روژان","phase7_last_authored":"P7-W8-ROZ-20","phase8_specific_content":"P8-W5-ROZ-21_if_active_due_or_end_review","must_not_assume":"complete_heimberg_protocol"},
-    {"case_id":"CASE-P2-05-MAHIN","name":"مهین","phase7_last_authored":"P7-W2-MAH-13","phase8_specific_content":"P8-W5-MAHIN-14_if_active_due_or_valid_return","must_not_assume":"nonadherence"},
-    {"case_id":"P3-NEW-01","name":"سامان","phase7_last_authored":"P7-W5-SAM-12","phase8_specific_content":"P8-W6-SAM-13_if_active_due_or_prevention_review","must_not_assume":"old_safety_state_is_current"},
-    {"case_id":"CASE-P2-02-FARHAD","name":"فرهاد","phase7_last_authored":"P7-W6-FAR-FU4","phase8_specific_content":"P8-W7-FAR-FU5_if_active_or_transfer_pending","must_not_assume":"consult_equals_treatment"},
-    {"case_id":"P6-NEW-02","name":"بهرام نوری","phase7_last_authored":"P7-W4-BAH-07","phase8_specific_content":"P8-W7-BAH-08_if_support_due_or_valid_return","must_not_assume":"grief_protocol_completed"}
+    {
+      "case_id": "P7-NEW-01",
+      "name": "سروش",
+      "phase7_last_authored": "P7-W12-SOU-08",
+      "phase8_specific_content": "P8-W1-SOU-09_if_active_shared_care_or_transfer_pending",
+      "must_not_assume": "specialist_diagnosis_or_medication_response"
+    },
+    {
+      "case_id": "P6-NEW-01",
+      "name": "نازنین",
+      "phase7_last_authored": "P7-W5-NAZ-15",
+      "phase8_specific_content": "P8-W2-NAZ-16_if_continue_or_valid_return",
+      "must_not_assume": "contact16_or_recovery"
+    },
+    {
+      "case_id": "P5-NEW-01",
+      "name": "کیارش",
+      "phase7_last_authored": "P7-W6-KIA-11",
+      "phase8_specific_content": "P8-W1-KIA-12_if_active_due_or_valid_return",
+      "must_not_assume": "complete_bdd_treatment"
+    },
+    {
+      "case_id": "P5-NEW-02",
+      "name": "لاله",
+      "phase7_last_authored": "P7-W7-LAL-11",
+      "phase8_specific_content": "P8-W2-LAL-12_if_active_or_step_up_pending",
+      "must_not_assume": "treatment_resistance"
+    },
+    {
+      "case_id": "P3-REF-01",
+      "name": "نیما",
+      "phase7_last_authored": "P7-W3-NIM-21",
+      "phase8_specific_content": "P8-W3-NIM-22_if_active_due_or_transfer_pending",
+      "must_not_assume": "complete_erp"
+    },
+    {
+      "case_id": "P3-REF-02",
+      "name": "پریسا",
+      "phase7_last_authored": "P7-W7-PAR-TR2",
+      "phase8_specific_content": "P8-W2-PAR-TR3_coordination_only_if_receipt_missing",
+      "must_not_assume": "transfer_completed"
+    },
+    {
+      "case_id": "P4-NEW-01",
+      "name": "حمید",
+      "phase7_last_authored": "P7-W3-HAM-12",
+      "phase8_specific_content": "P8-W3-HAM-13_if_active_due_or_valid_return",
+      "must_not_assume": "pain_zero_or_medical_clearance"
+    },
+    {
+      "case_id": "P4-NEW-02",
+      "name": "مریم",
+      "phase7_last_authored": "P7-W2-MAR-11",
+      "phase8_specific_content": "P8-W4-MAR-12_if_spaced_due_or_valid_return",
+      "must_not_assume": "relapse_or_complete_recovery"
+    },
+    {
+      "case_id": "P3-NEW-02",
+      "name": "نگار",
+      "phase7_last_authored": "P7-W4-NEG-12",
+      "phase8_specific_content": "P8-W4-NEG-13_if_active_due_and_medical_state_reviewed",
+      "must_not_assume": "medical_negative_state"
+    },
+    {
+      "case_id": "CASE-P2-01-ROZHAN",
+      "name": "روژان",
+      "phase7_last_authored": "P7-W8-ROZ-20",
+      "phase8_specific_content": "P8-W5-ROZ-21_if_active_due_or_end_review",
+      "must_not_assume": "complete_heimberg_protocol"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "name": "مهین",
+      "phase7_last_authored": "P7-W2-MAH-13",
+      "phase8_specific_content": "P8-W5-MAHIN-14_if_active_due_or_valid_return",
+      "must_not_assume": "nonadherence"
+    },
+    {
+      "case_id": "P3-NEW-01",
+      "name": "سامان",
+      "phase7_last_authored": "P7-W5-SAM-12",
+      "phase8_specific_content": "P8-W6-SAM-13_if_active_due_or_prevention_review",
+      "must_not_assume": "old_safety_state_is_current"
+    },
+    {
+      "case_id": "CASE-P2-02-FARHAD",
+      "name": "فرهاد",
+      "phase7_last_authored": "P7-W6-FAR-FU4",
+      "phase8_specific_content": "P8-W7-FAR-FU5_if_active_or_transfer_pending",
+      "must_not_assume": "consult_equals_treatment"
+    },
+    {
+      "case_id": "P6-NEW-02",
+      "name": "بهرام",
+      "phase7_last_authored": "P7-W4-BAH-07",
+      "phase8_specific_content": "P8-W7-BAH-08_if_support_due_or_valid_return",
+      "must_not_assume": "grief_protocol_completed"
+    }
   ],
   "new_case": {
     "case_id": "P8-NEW-01",
-    "name": "مهسا کاویانی",
-    "admission": "capacity_scope_current_need_and_consent",
+    "name": "مهسا",
+    "admission": "current_need_scope_consent_and_required_team_support; authored_calendar_commitments_preserved_without_capacity_feature_gate",
     "authored_contacts": 6
   },
   "workspace_choice_invariants": [
@@ -59,5 +153,36 @@
     "base": "AUTHORED",
     "local_optional": "transfer_notice_or_summary_draft_from_allowed_facts_with_player_confirmation",
     "cloud_required": false
-  }
+  },
+  "legacy_state_contract_before_r233": {
+    "allowed_incoming_states": [
+      "active_targeted",
+      "spaced_review",
+      "planned_end_with_return_plan",
+      "consult_or_transfer_pending",
+      "transferred_with_receipt"
+    ],
+    "route_by_state": {
+      "active_targeted": "keep_owner_and_due_then_schedule_case_specific_episode_content",
+      "spaced_review": "schedule_only_when_due_or_new_need_occurs",
+      "planned_end_with_return_plan": "no_routine_contact_unless_valid_return_trigger",
+      "consult_or_transfer_pending": "coordination_until_receipt_with_interim_owner",
+      "transferred_with_receipt": "no_player_contact_unless_new_referral_and_consent"
+    }
+  },
+  "continuity_contract_r233": "../systems/TWELVE-CHAPTER-CASE-CONTINUITY-R233.md",
+  "legacy_state_mapping": "conditional_on_end_or_receipt_evidence; ambiguous_preserved_as_unknown_legacy; see_canonical_contract",
+  "all_therapy_appointments_story_minutes": 45,
+  "clinical_counter_rule": "actual_unique_completed_events; template_suffix_is_not_ordinal",
+  "inactive_feature_rule": "education_tests_capacity_workload_course_discount_story_gift_inactive_until_explicit_activation; not_player_progress_gates",
+  "legacy_admission_contract_before_r233": {
+    "entry_gate": "phase7_atomic_exit_snapshot_present_and_critical_actions_owned",
+    "new_case": {
+      "case_id": "P8-NEW-01",
+      "name": "مهسا کاویانی",
+      "admission": "capacity_scope_current_need_and_consent",
+      "authored_contacts": 6
+    }
+  },
+  "execution_rule": "run_only_when_actual_phase7_state_due_current_need_consent_scope_and_safety_match; authored_calendar_commitments_checked_by_content_not_dormant_workload_feature"
 }

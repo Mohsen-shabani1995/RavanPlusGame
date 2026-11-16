@@ -9,7 +9,7 @@ import { latestRecord } from './deskModel';
 import { phaseTwoCarePaths } from './phaseTwoCarePaths.generated';
 import { supervisionPlans, monthClinicalLearning } from './phaseTwoSupervisionPlans';
 import { legacySupervisionCoaching } from './phaseTwoSupervisionLegacy.round217';
-import { farhadSupervisionRound224 } from './phaseTwoFarhad.round224';
+import { hasCurrentFarhadDialogue, phaseTwoSupervisionPlanFor } from './phaseTwoSupervisionVersions';
 
 // Legacy export for source inspectors; the active authored plan also includes
 // formulation, three alternatives and the next clinical review target.
@@ -36,13 +36,13 @@ export function PhaseTwoSupervision({ week, onClose }: { week: number; onClose: 
   const storedRevision = state.desk.quickNotes[`p2-supervision-w${week}-revision`];
   const legacy = Boolean(saved && !['r218','r223','r224'].includes(storedRevision));
   const draftRevision = (() => { try { const v = JSON.parse(state.desk.quickNotes[`p2-supervision-w${week}-draft`] ?? 'null')?.revision; return ['r218','r223','r224'].includes(v) ? v : undefined; } catch { return undefined; } })();
-  const hasCurrentFarhad = sessions.some(e => state.phaseTwoAttempts.some(a => a.encounterId === e.id && a.nodeIds?.some(id => /^R22[46]-FAR/.test(id))));
+  const hasCurrentFarhad = sessions.some(e => state.phaseTwoAttempts.some(a => a.encounterId === e.id && hasCurrentFarhadDialogue(a.nodeIds)));
   const revision = saved ? storedRevision : draftRevision ?? (hasCurrentFarhad ? 'r224' : 'r223');
   const nodes = sessions.map(e => {
     const attempt = state.phaseTwoAttempts.find(a => a.encounterId === e.id);
-    const current = revision === 'r224' && attempt?.nodeIds?.some(id => /^R22[46]-FAR/.test(id)) ? farhadSupervisionRound224[e.dialogueKey!] ?? supervisionPlans[e.dialogueKey!] : supervisionPlans[e.dialogueKey!]; const old = legacySupervisionCoaching[e.dialogueKey!];
+    const current = phaseTwoSupervisionPlanFor(e.dialogueKey!, attempt?.nodeIds, revision); const old = legacySupervisionCoaching[e.dialogueKey!];
     const agreement = phaseTwoLatestAgreement(e.client, attempt ? [attempt] : []);
-    const incomplete = ['r223','r224'].includes(revision) && attempt?.nodeIds?.some(id => /^(R223-|R224-FAR|R226-)/.test(id)) && (agreement?.status !== 'agreed' || Boolean(attempt.phaseTwoContext?.previousEncounterId && attempt.phaseTwoContext.previousPlan !== 'agreed'));
+    const incomplete = ['r223','r224'].includes(revision) && attempt?.nodeIds?.some(id => /^(R223-|R224-FAR|R226-|R233-)/.test(id)) && (agreement?.status !== 'agreed' || Boolean(attempt.phaseTwoContext?.previousEncounterId && attempt.phaseTwoContext.previousPlan !== 'agreed'));
     const adapted = incomplete ? {
       ...current,
       formulation: `${current.formulation} در این اجرا، توافق یا داده برنامه قبلی کامل نبود. بهبود، انجام تمرین یا نتیجه نمره را از متن نمونه فرض نمی‌کنیم؛ گفته‌های واقعی پایین مبنای تصمیم‌اند.`,

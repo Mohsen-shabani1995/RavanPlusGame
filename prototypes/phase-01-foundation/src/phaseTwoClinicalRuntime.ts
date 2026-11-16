@@ -8,15 +8,21 @@ import { branchPhaseTwoEncounter, phaseTwoAgreementFromChoices as originalAgreem
 import { phaseTwoFarhadRound224 } from './phaseTwoFarhad.round224';
 import {hasPhaseTwoRound226,phaseTwoRound226} from './phaseTwoClinical.round226';
 import {clinicalNoteSummary} from './clinicalNoteAssist';
+import {phaseTwoDialogueR233} from './clinicalDialogueR233';
 
-export const isCurrentPhaseTwoEncounter = (encounter: PhaseTwoEncounterContent) => ['p2-r223', 'p2-r224-farhad','p2-r226'].includes(encounter.revision ?? '');
-export const phaseTwoAgreementFromChoices=(encounter:PhaseTwoEncounterContent,choices:number[],repairs:string[]=[])=>originalAgreement(encounter.revision==='p2-r226'?{...encounter,revision:'p2-r223'}:encounter,choices,repairs);
+export const isCurrentPhaseTwoEncounter = (encounter: PhaseTwoEncounterContent) => ['p2-r223', 'p2-r224-farhad','p2-r226','p2-r233'].includes(encounter.revision ?? '');
+export const phaseTwoAgreementFromChoices=(encounter:PhaseTwoEncounterContent,choices:number[],repairs:string[]=[])=>originalAgreement(['p2-r226','p2-r233'].includes(encounter.revision??'')?{...encounter,revision:'p2-r223'}:encounter,choices,repairs);
 
 // Historical answers retain the exact authored question/response they were given.
 export function archivedPhaseTwoEncounter(encounter: PhaseTwoEncounterContent) {
   return phaseTwoEncountersRound215.find(e => e.id === encounter.id)!;
 }
 export function phaseTwoEncounterForAnswers(encounter: PhaseTwoEncounterContent, choices?: number[], nodeIds?: string[], context?: PhaseTwoBranchContext, repairs: string[] = []): PhaseTwoEncounterContent {
+  if(nodeIds?.some(id=>id.startsWith('R233-'))||(!nodeIds?.length&&!choices?.some(i=>i>=0))){
+    const prefix=hasPhaseTwoRound226(encounter)?'R226-':'R223-';
+    const oldRepairs=repairs.map(id=>id.replace(/^R233-/,prefix));
+    return phaseTwoDialogueR233(hasPhaseTwoRound226(encounter)?phaseTwoRound226(encounter,choices,oldRepairs,context):branchPhaseTwoEncounter(encounter,choices,oldRepairs,context));
+  }
   if (nodeIds?.some(id => id.startsWith('R226-'))) return phaseTwoRound226(encounter,choices,repairs,context);
   if (nodeIds?.some(id => id.startsWith('R224-FAR'))) return phaseTwoFarhadRound224(encounter, choices, repairs, context);
   if (nodeIds?.some(id => id.startsWith('R223-'))) return branchPhaseTwoEncounter(encounter, choices, repairs, context);
