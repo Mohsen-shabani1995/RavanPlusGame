@@ -1,0 +1,51 @@
+import {useEffect,useRef} from 'react';
+import {p4Cases} from './phaseFourContent';
+import type {P4Save,P4Update} from './phaseFourTypes';
+import {p4BuildDueBridge,p4CareLabels,p4CaseSupervisionHistory,p4CompleteEnding,p4DomainEvidence,p4EndingReport,p4EncounterOf,p4LatestNote} from './phaseFourSupervision';
+import './phaseFourSupervision.css';
+
+const fa=(n:number)=>n.toLocaleString('fa-IR');
+const titles=['مسیر تو در این دو ماه','چه چیزی را تمرین کردی؟','پرونده‌ها از کجا ادامه پیدا می‌کنند؟'];
+export function P4Ending({save,update,close}:{save:P4Save;update:P4Update;close?:()=>void}){
+ const page=Math.max(0,Math.min(2,save.endingPage)),scroll=useRef<HTMLDivElement>(null),report=p4EndingReport(save),domains=p4DomainEvidence(save),bridge=p4BuildDueBridge(save);
+ const finalReview=save.reviews.find(r=>r.week===8&&r.completedAt),ready=Array.from({length:8},(_,i)=>i+1).every(w=>save.reviews.some(r=>r.week===w&&r.completedAt));
+ const pendingPrivacy=(save.privacy?.disclosed||save.privacy?.implicitDisclosure)&&!save.privacy.responseHandled;
+ useEffect(()=>{scroll.current?.scrollTo(0,0);},[page]);
+ const go=(n:number)=>update(s=>({...s,endingPage:Math.max(0,Math.min(2,n))}));
+ const navigate=(activeView:string)=>{update(s=>({...s,activeView}));close?.();};
+ return <section className="p4-ending" dir="rtl" aria-label="گزارش پایان فصل چهارم">
+  <header className="p4-ending-header"><div><small>روان پلاس · پایان فصل چهارم</small><h1>{save.source.name}، مسیرت را با دلیل روشن می‌بینی</h1><p>هشت هفته داستانی؛ تصمیم‌ها، تجربه‌ها و قدم‌های بعدی که ثبت کرده‌ای.</p></div>{save.source.avatar&&<img src={save.source.avatar} alt={`آواتار ${save.source.name}`} />}</header>
+  <nav className="p4-ending-tabs" aria-label="صفحات گزارش پایان">{titles.map((t,i)=><button key={t} aria-current={page===i?'page':undefined} className={page===i?'selected':''} onClick={()=>go(i)}><span>{fa(i+1)}</span>{t}</button>)}</nav>
+  <div className="p4-ending-scroll" ref={scroll}>
+   {page===0&&<>
+    <div className="p4-ending-stats"><span><b>{fa(report.attempts.length)}</b>دیدار انجام‌شده</span><span><b>{fa(new Set(report.attempts.map(a=>p4EncounterOf(a)!.caseId)).size)}</b>مسیر پرونده</span><span><b>{fa(save.reviews.filter(r=>r.completedAt).length)}</b>مرور با دکتر شعبانی</span></div>
+    <article className="p4-ending-letter"><small>جمع‌بندی دکتر محسن شعبانی</small><h2>مهم است بدانی چرا این راه را انتخاب کردی</h2><p>«{save.source.name}، در این دوره تمرین کردی از تجربه هر فرد برای تصمیم بعدی استفاده کنی. گاهی ادامه همان مسیر مناسب بود و گاهی لازم بود مانع، ترجیح مراجع یا برداشت خودت را دوباره بررسی کنی.»</p>
+     <p>{report.evaluated.length===0?'برای ارزیابی انتخاب‌ها هنوز سابقه کافی نداریم؛ گزارش از یادداشت‌ها و ملاقات‌های واقعاً ثبت‌شده ساخته می‌شود.':report.weak.length?`${fa(report.weak.length)} انتخاب نیاز به بازبینی داشت؛ ${fa(report.reviewed.length)} مورد را با بازخورد مرور کرده‌ای. قدم بعد، به‌کاربردن این نکته‌ها در موقعیت بعدی است.`:'در انتخاب‌های قابل ارزیابی این دوره، مورد علامت‌خورده‌ای پیدا نکردیم. حالا دلیل تصمیم و آنچه هنوز درباره مراجع نمی‌دانیم را هم روشن نگه داریم.'}</p>
+     {report.unknown.length>0&&<p>{fa(report.unknown.length)} انتخاب، داده کافی برای ارزیابی ندارد و در مقایسه زیر شمرده نشده است.</p>}
+     {pendingPrivacy&&<p className="p4-review-attention">رسیدگی به رخداد اطلاعاتیِ مربوط به مهین هنوز باز است؛ ادامه مسئولیت این پرونده باید پس از اقدام مشخص مرکز روشن شود. امتیاز بخش‌های دیگر جای آن اقدام را نمی‌گیرد.</p>}
+    </article>
+    <h2>دو تصمیم از مسیر خودت</h2><p>این نمونه‌ها از انتخاب‌های همین اجرا آمده‌اند؛ نمره درمان مراجع یا تأیید صلاحیت حرفه‌ای نیستند.</p>
+    <div className="p4-ending-grid">{report.examples.map(e=><article key={e.id}><small>{e.client} · {e.privacy?'رخداد پذیرش':`جلسه ${fa(e.sessionNumber??0)}`}</small><h3>{e.answer.quality==='appropriate'?'تصمیمی که می‌توانی دلیلش را توضیح بدهی':'تصمیمی برای بازنگری'}</h3><p><b>حرف همان لحظه:</b> {e.answer.cue||'در این ذخیره ثبت نشده است.'}</p><p><b>انتخاب تو:</b> {e.answer.therapistText}</p><details><summary>واکنش و دلیل بازخورد</summary><p>{e.answer.patientText}</p><p>{e.answer.reason||'دلیل کافی ثبت نشده است.'}</p></details></article>)}</div>
+    {report.examples.length<2&&<p className="p4-review-muted">هنوز دو تصمیم قابل ارزیابی از دو پرونده مختلف نداریم؛ نمونه تازه‌ای به گزارش اضافه نمی‌کنیم.</p>}
+    <h2>مقایسه انتخاب‌های قابل ارزیابی</h2><p>این نمودار تعداد پاسخ‌ها را مقایسه می‌کند؛ دشواری و نوع موقعیت‌ها یکسان نیست و از آن نتیجه «رشد قطعی» نمی‌گیریم.</p>
+    <div className="p4-comparison" role="table" aria-label="مقایسه تصمیم‌های دو ماه"><div className="p4-comparison-heading" role="row"><span role="columnheader">دوره</span><span role="columnheader">متناسب</span><span role="columnheader">نیاز به تکمیل</span><span role="columnheader">نیاز به اصلاح</span></div>{report.periods.map(p=><div className="p4-comparison-row" role="row" key={p.label}><b role="rowheader">{p.label}<small>{fa(p.total)} انتخاب</small></b><span role="cell">{fa(p.appropriate)}</span><span role="cell">{fa(p.partial)}</span><span role="cell">{fa(p.problematic)}</span><div className="p4-comparison-bar" aria-label={`${p.label}: ${fa(p.appropriate)} متناسب، ${fa(p.partial)} ناقص، ${fa(p.problematic)} نیازمند اصلاح`}><i style={{width:`${p.total?p.appropriate/p.total*100:0}%`}}/><i style={{width:`${p.total?p.partial/p.total*100:0}%`}}/><i style={{width:`${p.total?p.problematic/p.total*100:0}%`}}/></div></div>)}</div>
+    <article className="p4-growth-card"><h3>هدفی که برای ادامه نوشته‌ای</h3><p>{finalReview?.therapistNote||'هنوز یادداشت رشدِ جمع‌بندی ثبت نشده است.'}</p></article>
+   </>}
+   {page===1&&<>
+    <small>یادگیری از موقعیت‌های واقعی این اجرا</small><h2>چه چیزی را تمرین کردی؟</h2><p>هر کارت به یک تصمیم ثبت‌شده وصل است. دیدن یک موقعیت یا انتخاب یک پاسخ مناسب، به معنی تسلط کامل بر آن مهارت نیست.</p>
+    {!domains.length&&<p>برای ساخت کارت‌های یادگیری هنوز تصمیم قابل ارزیابی کافی ثبت نشده است.</p>}
+    <div className="p4-ending-grid">{domains.map(d=>{const good=d.rows.filter(r=>r.answer.quality==='appropriate'),example=good.at(-1)??d.rows.at(-1)!;return <article key={d.id}><small>{fa(d.rows.length)} موقعیت ثبت‌شده · {fa(good.length)} پاسخ متناسب</small><h3>{d.title}</h3><p>{d.description}</p><details><summary>نمونه واقعی: {example.client}</summary><p><b>حرف مراجع:</b> {example.answer.cue||'در سابقه ذخیره‌شده موجود نیست.'}</p><p><b>انتخاب تو:</b> {example.answer.therapistText}</p><p><b>پاسخ او:</b> {example.answer.patientText}</p><p>{example.answer.reason}</p>{example.answer.quality!=='appropriate'&&<p><b>راه مناسب‌تر:</b> {example.answer.alternative||'در این ذخیره موجود نیست.'}</p>}</details><div className="p4-practice-card"><b>برای فرصت بعد</b><p>{d.practice}</p></div></article>;})}</div>
+    <article className="p4-growth-card"><h3>نکته‌های رشدت محفوظ‌اند</h3><p>یادداشت‌های هر سوپرویژن در صفحه رشد و راهنمایی‌های مربوط به هر فرد در پرونده خودش باقی می‌مانند؛ مرور خطا به‌تنهایی اثبات اجرای اصلاح نیست.</p><button onClick={()=>navigate('profile')}>مرور یادداشت‌های رشد من</button></article>
+   </>}
+   {page===2&&<>
+    <h2>پرونده‌ها از کجا ادامه پیدا می‌کنند؟</h2><p>آخرین تماس و توافق واقعی تعیین‌کننده‌اند. پرونده پایان‌یافته در بایگانی می‌ماند و پرونده فعال با برنامه خود فرد ادامه پیدا می‌کند.</p>
+    <div className="p4-ending-grid">{bridge.caseDue.filter(c=>c.lastEncounterId||save.source.history.some(h=>h.caseId===c.caseId)).map(c=>{const list=report.attempts.filter(a=>p4EncounterOf(a)!.caseId===c.caseId),first=list[0],notes=p4CaseSupervisionHistory(save,c.caseId),latestSupervision=notes.filter(n=>n.kind==='case-supervision').at(-1);return <article key={c.caseId} className="p4-ending-case"><small>{p4CareLabels[c.status]}</small><h3>{p4Cases[c.caseId].name}</h3><p>{c.lastChapter4Day!==undefined?`آخرین تماس این دوره: روز ${fa(c.lastChapter4Day)}، جلسه ${fa(c.sessionNumber??0)}`:'در این دوره تماس تازه‌ای ثبت نشده است.'}</p><details><summary>گزارش ثبت‌شده و موضوع باقی</summary>{first&&<p><b>نخستین گزارش این دوره:</b> {p4LatestNote(save,first).report||'گزارشی نوشته نشده است.'}</p>}<p><b>آخرین گزارش:</b> {c.note?.report||'گزارش تازه‌ای ثبت نشده است.'}</p><p><b>برداشت خودت:</b> {c.note?.understanding||'ثبت نشده است.'}</p><p><b>چیزی که هنوز باز است:</b> {c.note?.remaining||'در یادداشت آخر مشخص نشده است.'}</p><p><b>برنامه ثبت‌شده:</b> {c.note?.nextPlan||'برنامه تازه‌ای نوشته نشده است.'}</p><p className="p4-review-muted">این‌ها یادداشت‌های همین مسیرند؛ مقایسه دو گزارش به‌تنهایی ثابت نمی‌کند درمان مؤثر یا کامل شده است.</p></details><p><b>توافق بین جلسات:</b> {c.agreement.text||'توافق روشنی ثبت نشده است.'}</p><p className="p4-due-label">{c.chapter5Day?`موعد توافق‌شده ادامه: روز ${fa(c.chapter5Day)} از دوره بعد`:'نوبت فعال برای دوره بعد به‌طور خودکار تعیین نشده است.'}</p><small>{c.reason}</small>{latestSupervision&&<details><summary>آخرین یادداشت سوپرویژن این پرونده</summary><p>{latestSupervision.text}</p></details>}</article>;})}</div>
+    <article className="p4-next-chapter"><small>فصل پنجم · دقیق‌تر دیدن و روشن‌تر توضیح‌دادن</small><h2>وقتی پاسخ اول، همه ماجرا نیست</h2><p>گاهی پیشرفت روشن است و گاهی لازم است از خودت بپرسی: آیا چیزی را ندیده‌ام؟ در ماه بعد، با تجربه بیشتری پرونده‌ها را بازبینی می‌کنی، تفاوت میان نوسان و نیاز به تغییر طرح را می‌آموزی و برای نخستین ارائه داخلی یک کیس آماده می‌شوی.</p><blockquote>دکتر شعبانی: «این بار مهم است بتوانی دلیل تصمیم‌هایت را برای همکاران هم روشن توضیح بدهی. تجربه و یادداشت‌های این مسیر، نقطه شروع تو خواهند بود.»</blockquote><p>فصل پنجم هنوز در این نمونه قابل‌بازی نیست. گزارش، پرونده‌ها و موعدهای معتبر برای ادامه حفظ می‌شوند.</p>
+     {save.chapterDone?<p className="p4-ending-saved" role="status">گزارش این دوره و برنامه ادامه ذخیره شده است.</p>:<button className="p4-primary" disabled={!ready} onClick={()=>update(s=>p4CompleteEnding(s))}>ذخیره گزارش و آماده‌شدن برای فصل بعد</button>}
+     {!ready&&<p role="status">برای ثبت گزارش نهایی، مرورهای هشت‌گانه را در پنل سوپرویژن کامل کن؛ نوشته‌هایت محفوظ‌اند.</p>}
+    </article>
+   </>}
+  </div>
+  <footer className="p4-ending-footer"><button disabled={page===0} onClick={()=>go(page-1)}>صفحه قبل</button><button onClick={()=>navigate('files')}>مرور پرونده‌ها</button>{page<2?<button className="p4-primary" onClick={()=>go(page+1)}>صفحه بعد</button>:<button onClick={()=>navigate('calendar')}>بازگشت به پنل</button>}</footer>
+ </section>;
+}

@@ -1,0 +1,48 @@
+{
+  "revision": "p4-r234-prototype",
+  "sourceRevision": "p4-r233",
+  "status": "implemented_deterministic_review_adapter_not_clinical_validation",
+  "ownedFiles": [
+    "prototypes/phase-01-foundation/src/phaseFourContent.ts",
+    "prototypes/phase-01-foundation/src/phaseFourDialogue.ts",
+    "prototypes/phase-01-foundation/src/phaseFourAuthored/",
+    "prototypes/phase-01-foundation/scripts/generate-phase-four-content.mjs",
+    "prototypes/phase-01-foundation/scripts/test-phase-four-dialogue.mjs"
+  ],
+  "counts": {"cases":11,"baseTherapySlots":45,"conditionalActiveSlots":20,"farhadFollowups":3,"maximumTherapySlots":68,"allTherapySlotMinutes":45},
+  "sourceIntegrity": "Generator copies the 14 canonical JSON files byte-for-byte and records SHA-256. Clinical JSON is not rewritten by the adapter; no runtime docs fetch or inference.",
+  "explicitMappings": [
+    "Five entry states; actual previous agreement required for performed homework; mismatching actual predecessor falls back to unknown.",
+    "A BRIDGE patientTextFrom and therapistFollowupFrom; followup is frozen with the answer.",
+    "B dialogueVariants replace both speakers; Nima entry exchange precedes its authored bridge.",
+    "Nima cueVariantsByEntry and replyVariantsByEntry; five no-consent execution alternatives; in-session consent, action, interruption and actual component minutes remain separate.",
+    "Nima communication roleplay records zero ERP minutes; stopped partial work never receives the full candidate dose or completed result.",
+    "B practiceFlow offer, consent, start, action and actual report; declined and interrupted paths preserve actual lack of full execution.",
+    "PAR guarded reflections inspect the preceding practice in the current session, not prior-session agreement.",
+    "Rozhan09 consent gates execution; actual execution gates reflection. Rozhan11 manager response/no response/partial/not done/no agreement/unknown are distinct.",
+    "Shiva54 referral accepted shared review, unanswered request, no consent, consent without request and unknown; acknowledged request is the bounded base path.",
+    "Farhad received-review/current-status/activity-suitability gate; D30 additionally requires actual D22 activity agreement plus current report; last actual D30/D37 controls D44 branch, other dates use the authored unknown entry.",
+    "Farhad51 entryResponseVariants depend on actual report and agreement kind. Medical report exchange does not overwrite the clinical Q01. Receipt availability is timestamp-bounded by draft start; newness is derived from actual prior completed contact, never a permanently true global flag.",
+    "SAM actual work example, NEG medical followup report, MAH current home/week reports, HAM post/reception arrival and MAR actual-feedback/anticipated-feedback distinction. HAM attribution requires the verified pain post published by day24; unrelated or late posts do not change the referral source.",
+    "MAH safe in-person scope-specific notification from exact privacy event choices precedes trust dialogue; actual notification effect persists; pause/another-therapist preference stops further therapy in that route.",
+    "Independent next-task agreement and appointment agreement; pending modification is not automatic consent. Homework declined does not mean therapy declined.",
+    "Care state, actual last contact and agreed interval control conditional slots and cross-chapter due dates. Actual MAH return can resume from earlier disengaged/unknown outcome.",
+    "No prose eval. Deterministic choice order, context snapshot and frozen cue/selected text/patient response/reason/alternative/effects preserve actual history."
+  ],
+  "boundedConditionsNotClaimed": [
+    "The authored clinicalStateRule descriptions do not contain a complete new acute-risk interview for arbitrary imported symptoms. Explicit current medical/safety concern therefore pauses dependent work and records care coordination; it does not fabricate a completed assessment, reassuring denial or full treatment visit.",
+    "Farhad activityProgression names candidate future stages. The adapter executes the authored bounded entrance/agreement/report branches and ordinary cognitive/functional dialogue; it does not manufacture travel, one-stop success, physiological exposure or full CBT dose from candidate stage metadata.",
+    "A requested new therapist remains transfer_pending until actual acceptance is available. This prototype does not invent acceptance or a replacement provider session.",
+    "A pending appointment creates no agreed due date. Calendar candidate slots are not evidence that a visit occurred.",
+    "Task modification stays pending for later clarification; no invented smaller task or acceptance is inferred from pressing Continue.",
+    "Terminal care imported from earlier chapters is respected; the adapter does not manufacture a new return event for an ended/transferred case outside the authored scope."
+  ],
+  "verification": {
+    "command": "node --experimental-vm-modules scripts/test-phase-four-dialogue.mjs",
+    "workingDirectory": "prototypes/phase-01-foundation",
+    "latestCompletedSyntheticPaths": 1177,
+    "latestFrozenAnswers": 18802,
+    "scope": "All 68 encounters across five entry states and accept/decline/stop controls; weak choices; targeted Nima dose/stop, PAR current-practice guard, Shiva referral states, Farhad medical state, Rozhan execution, immutable context, MAH actual return and privacy preference checks.",
+    "limits": "These are deterministic content/resolver tests, not browser end-to-end evidence or independent clinical validation. Full imported-history replay validation is owned by the storage agent."
+  }
+}

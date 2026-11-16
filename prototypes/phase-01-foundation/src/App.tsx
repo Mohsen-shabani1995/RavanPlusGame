@@ -16,6 +16,7 @@ const PhaseTwoWorkspace = lazy(() => import("./PhaseTwoWorkspace").then(m => ({ 
 const LegacyPhaseThreeGame = lazy(() => import("./phaseThreeR223/PhaseThreeGame").then(m => ({ default: m.PhaseThreeGame })));
 const HistoricalPhaseThree224 = lazy(() => import("./phaseThreeR224/PhaseThreeGame").then(m => ({ default: m.PhaseThreeGame })));
 const PhaseThreeGame = lazy(() => import("./PhaseThreeGame").then(m => ({ default: m.PhaseThreeGame })));
+const PhaseFourGame = lazy(() => import("./PhaseFourGame").then(m => ({ default: m.PhaseFourGame })));
 import { appointmentFor, latestRecord } from "./deskModel";
 import { archiveCurrentStory, readSave, storageProblem } from "./saveSupport";
 import { restoreBrowserSave, SavePanel } from "./SavePanel";
@@ -2081,6 +2082,9 @@ export default function App() {
   }, []);
   const visibleStep = step;
 
+  if (new URLSearchParams(window.location.search).get('chapter') === '4' || new URLSearchParams(window.location.search).get('review') === 'phase-four-opening') {
+    return <Suspense fallback={<p dir="rtl">در حال آماده‌سازی فصل چهارم…</p>}><PhaseFourGame /></Suspense>;
+  }
   if (new URLSearchParams(window.location.search).get('chapter') === '3' || new URLSearchParams(window.location.search).get('review') === 'phase-three-opening') {
     return <Suspense fallback={<p dir="rtl">در حال آماده‌سازی فصل سوم…</p>}>{new URLSearchParams(window.location.search).get("revision")==="223"?<LegacyPhaseThreeGame/>:new URLSearchParams(window.location.search).get("revision")==="224"?<HistoricalPhaseThree224/>:<PhaseThreeGame />}</Suspense>;
   }

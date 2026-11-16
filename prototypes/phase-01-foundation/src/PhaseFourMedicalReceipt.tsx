@@ -1,0 +1,8 @@
+import {p4MedicalRequest,p4Progress} from './phaseFourFlow';
+import type {P4Save,P4Update} from './phaseFourTypes';
+export const p4MedicalDocumentText='این پاسخ تازه مربوط به بررسی اخیر است. در شرح دریافت‌شده مانع مشخصی برای بررسی یک فعالیت معمول و کوتاه گزارش نشده؛ این پاسخ مجوز ایجاد عمدی علائم جسمی یا حذف بررسی تغییر تازه نیست.';
+
+export function P4MedicalReceipt({save,update}:{save:P4Save;update:P4Update}){
+ const request=p4MedicalRequest(save);if(!request)return null;
+ return <section className="p4-note-block"><h3>خلاصه پاسخ دریافت‌شده · فرهاد</h3><p>این پاسخ تازه مربوط به بررسی اخیر است. در شرح دریافت‌شده مانع مشخصی برای بررسی یک فعالیت معمول و کوتاه گزارش نشده؛ این پاسخ مجوز ایجاد عمدی علائم جسمی یا حذف بررسی تغییر تازه نیست.</p><p><b>مرور دکتر شعبانی:</b> «قبل از انتخاب فعالیت، حال فعلی فرهاد، تغییر نشانه‌ها، ترجیح او و تناسب همان فعالیت را بررسی کن. اگر اطلاعات کافی نداریم، کار روی برداشت خطر و چرخه اجتناب را ادامه می‌دهیم؛ از یک نامه برای همه موقعیت‌ها نتیجه نمی‌گیریم.»</p><p className="p4-muted">این سند داستانی تازه در روز ۱۶ رسیده است؛ جایگزین نتیجه پزشکی نامعلوم در فصل‌های قبل نمی‌شود.</p><button disabled={!!save.medicalReceipt} onClick={()=>update(s=>({...s,medicalReceipt:{day:16,reviewedDay:p4Progress(s).day,requestedByEncounter:request.encounterId,reviewedAt:new Date().toISOString(),scope:'farhad-bounded-activity-r233'},medicalEvents:{...s.medicalEvents,medicalReceiptReviewed:true,activitySuitabilityReviewed:true,newMedicalReceiptSinceLastContact:true},readNotices:[...new Set([...s.readNotices,'P4-FAR-MEDICAL'])]}))}>{save.medicalReceipt?'سند و حدود کاربرد آن مرور شده است':'سند و حدود کاربردش را مرور کردم'}</button></section>;
+}
