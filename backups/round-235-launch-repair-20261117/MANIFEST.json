@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-17",
+  "baseCommit": "c1ea1b4c49cc03c8af6440f22108b0fd3cbb6eb5",
+  "previousLauncher": "START-GAME.before.ps1",
+  "currentFiles": [
+    {
+      "path": "prototypes/phase-01-foundation/START-GAME.ps1",
+      "sha256": "4b7ab3c91cac4f3cc22a515d3c22c624c9192a05df7b1de01775edb05ac3df8b"
+    },
+    {
+      "path": "prototypes/phase-01-foundation/scripts/RUN-PREVIEW.ps1",
+      "sha256": "65010a654cbbe10128bd9efcc5c749d40a0c8e73b6c974f61377a06e4e61d1e2"
+    },
+    {
+      "path": "OPEN-CHAPTER-4.cmd",
+      "sha256": "c8b54892986d526d206a0d53b54d69ec45d176c9a111ab0cb3da7c75393ca447"
+    }
+  ],
+  "exclusions": [
+    "Disposable browser profile",
+    "Live preview logs",
+    "Real player saves"
+  ],
+  "note": "Previous launcher preserved here; current launcher and browser evidence preserved in the same Git change. No game content or saves changed."
+}

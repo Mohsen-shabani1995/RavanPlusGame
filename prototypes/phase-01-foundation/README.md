@@ -76,3 +76,4 @@ npm run build
 - `docs/implementation/prototypes/ROUND-199-CHARACTER-TO-RESUME-FLOW-FIX.md`
 - `docs/implementation/prototypes/ROUND-200-WEB-CHAPTER-ONE-COMPLETE-PROTOTYPE.md`
 - `docs/implementation/prototypes/ROUND-201-FULL-CLINICAL-LOOP-REBUILD.md`
+> **بازکردن بازبینی فصل چهارم:** در ریشه پروژه روی `OPEN-CHAPTER-4.cmd` دوبار کلیک کنید. اجرای محلی را روشن می‌کند و فصل چهارم را با سابقه فرضی سه فصل قبل باز می‌کند. این مسیر از خروجی ساخته‌شده استفاده می‌کند؛ پس از تغییر کد، فرمان ساخت فعلی باید اجرا شود. [رفع مشکل راه‌اندازی ۲۳۵](qa/round-235/README.md).
