@@ -1,0 +1,23 @@
+{
+  "revision": "r233",
+  "status": "authored_conditional_due_dates_not_player_appointments",
+  "chapter4Days": 56,
+  "rule": "Only the last actual completed encounter and shared plan create a due date. A valid changed plan replaces these fixtures. Closed/transferred/no-consent cases do not gain appointments from this table.",
+  "counterRule": "actual_completed_unique_contacts; legacy contact suffix never determines ordinal",
+  "calendarRule": "Replace the same first continuation service in chapter5; never append a duplicate or retain an obsolete earlier/later slot. Recalculate subsequent appointments from the actual plan before authoring chapter5.",
+  "bridges": [
+    {"caseId":"ARA","name":"آرش","lastChapter4Day":55,"intervalDays":14,"chapter5Day":13,"branch":"active_stable_limited_goal_with_shared_fortnightly_plan","alternative":"Earlier review for material deterioration; joint ending creates no active appointment."},
+    {"caseId":"SHI","name":"شیوا","lastChapter4Day":54,"intervalDays":7,"chapter5Day":5,"branch":"active_continuation_not_accepted_transfer_or_completed_goal"},
+    {"caseId":"ROZ","name":"روژان","lastChapter4Day":43,"intervalDays":14,"chapter5Day":1,"branch":"shared_stable_fortnightly_plan","alternative":"A need for closer treatment overrides the fortnightly template."},
+    {"caseId":"FAR","name":"فرهاد","lastChapter4Day":51,"intervalDays":7,"chapter5Day":2,"branch":"weekly_continuation","alternative":{"lastChapter4Day":44,"intervalDays":14,"chapter5Day":2,"branch":"shared_fortnightly_review"}},
+    {"caseId":"NIM","name":"نیما","lastChapter4Day":50,"intervalDays":7,"chapter5Day":1,"branch":"active_targeted_care_with_current_consent"},
+    {"caseId":"PAR","name":"پریسا","lastChapter4Day":52,"intervalDays":7,"chapter5Day":3,"branch":"active_after_conditional_contact","alternative":{"lastChapter4Day":44,"intervalDays":14,"chapter5Day":2,"branch":"documented_shared_fortnightly_plan_without_D52_contact"}},
+    {"caseId":"SAM","name":"سامان","lastChapter4Day":53,"intervalDays":7,"chapter5Day":4,"branch":"active_after_conditional_contact","alternative":{"lastChapter4Day":45,"intervalDays":14,"chapter5Day":3,"branch":"stable_shared_fortnightly_plan_without_D53_contact"}},
+    {"caseId":"NEG","name":"نگار","lastChapter4Day":50,"intervalDays":7,"chapter5Day":1,"branch":"active_current_plan_with_medical_boundaries_preserved"},
+    {"caseId":"MAH","name":"مهین","lastChapter4Day":51,"intervalDays":7,"chapter5Day":2,"branch":"active_shared_plan_after_return","alternative":"Actual choice to pause/end/space and consent determine another route; no automatic abandonment label."},
+    {"caseId":"HAM","name":"حمید","lastChapter4Day":53,"intervalDays":7,"chapter5Day":4,"branch":"active_after_conditional_contact","alternative":{"lastChapter4Day":46,"intervalDays":14,"chapter5Day":4,"branch":"stable_no_new_medical_change_low_burden_plan_and_shared_preference"}},
+    {"caseId":"MAR","name":"مریم","lastChapter4Day":52,"intervalDays":7,"chapter5Day":3,"branch":"active_shared_plan; negotiation_outcome_not_inferred_from_roleplay"}
+  ],
+  "overlapHandling": "Several valid due dates can coincide. Assign distinct times with a real review/notes interval or a mutually agreed clinically justified nearby date. Do not silently delay to an old week label. This is authored scheduling, not activation of the deferred workload/capacity feature.",
+  "notClaims": ["all11casesmustcontinue","allpossiblebranchesreceivedcare","fullchapter5dialogueauthored","independentclinicalvalidation"]
+}

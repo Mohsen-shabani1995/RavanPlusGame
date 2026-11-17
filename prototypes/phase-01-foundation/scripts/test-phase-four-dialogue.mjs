@@ -21,11 +21,23 @@ assert.equal(p4Encounters.filter(e=>!e.conditional).length,45);
 assert(p4Encounters.every(e=>e.durationMinutes===45));
 let paths=0,answers=0;
 function run(e,{entry='completed',mode='appropriate',facts={},quality='appropriate',privacy}={}){
- const ctx={entryStatus:entry,priorAgreement:{status:entry==='notAgreed'?'declined':entry==='unknown'?'unknown':'agreed',text:'برنامه ثبت‌شده'},answers:[],facts,caseState:{status:'active_targeted',agreement:{status:'agreed',text:'برنامه ثبت‌شده'}},privacy,seed:'qa:'+e.id};
+ const ctx={revision:'p4-r236',entryStatus:entry,priorAgreement:{status:entry==='notAgreed'?'declined':entry==='unknown'?'unknown':'agreed',text:'برنامه ثبت‌شده'},answers:[],facts,caseState:{status:'active_targeted',agreement:{status:'agreed',text:'برنامه ثبت‌شده'}},privacy,seed:'qa:'+e.id};
  for(let i=0;i<100;i++){
   const frames=p4Frames(e,ctx);assert.equal(new Set(frames.map(f=>f.id)).size,frames.length,`duplicate ${e.id}`);
   const frame=frames.find(f=>!ctx.answers.some(a=>a.frameId===f.id));
-  if(!frame){paths++;answers+=ctx.answers.length;return ctx;}
+  if(!frame){
+   const ending=frames.findIndex(f=>f.id.endsWith('-SUMMARY')||f.id.endsWith('-CLOSE')||f.kind==='exchange'&&f.phase==='closing');
+   if(ending>=0)assert(frames.slice(ending).every(f=>f.kind==='exchange'),`Question after final closing: ${e.id}`);
+   const appointment=ctx.answers.find(a=>a.phase==='continuation-agreement'&&a.choiceId);
+   if(appointment)for(const t of e.raw.turns.filter(t=>t.appointmentVariants)){
+    const answer=ctx.answers.find(a=>a.frameId===t.id),key=appointment?.effects?.appointmentAgreed===true?'agreed':'pending';
+    assert.equal(answer?.therapistText,t.appointmentVariants[key].therapistText,`Closing contradicts appointment: ${e.id}`);
+    assert.equal(answer?.patientText,t.appointmentVariants[key].patientText,`Patient closing contradicts appointment: ${e.id}`);
+   }
+   const task=ctx.answers.find(a=>a.phase==='task-agreement'&&a.choiceId);
+   if(task?.effects?.taskStatus==='pending'||task?.effects?.taskStatus==='declined')assert(ctx.answers.some(a=>a.frameId===`${e.id}-TASK-FOLLOWUP`),`Unresolved task barrier: ${e.id}`);
+   paths++;answers+=ctx.answers.length;return ctx;
+  }
   let c;
   if(frame.kind==='decision'){
    assert(frame.choices.length>0,frame.id);assert(frame.choices.every(c=>typeof c.reply==='string'&&c.text),frame.id);

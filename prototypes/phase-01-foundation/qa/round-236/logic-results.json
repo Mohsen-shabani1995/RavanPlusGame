@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "date": "2026-11-18",
+  "dialogue": {
+    "sessionSlots": 68,
+    "cases": 11,
+    "baseSlots": 45,
+    "syntheticPaths": 1177,
+    "frozenAnswers": 18781,
+    "checks": [
+      "unique frame IDs",
+      "no decisions after final closing",
+      "explicit task-barrier followup",
+      "closing matches actual appointment branch",
+      "consent and practice guards",
+      "medical and referral guards"
+    ]
+  },
+  "fullCampaign": {
+    "sessions": 68,
+    "supervision": 8
+  },
+  "legacyFixture": {
+    "sessions": 68,
+    "supervision": 8,
+    "chapterDone": true,
+    "sha256": "205baf08511800db9a15589c82f4d5d6b4139e0df2f7037d9a15398e648167a1"
+  },
+  "supervisionLogicGroups": 25,
+  "browserEvidence": [
+    "browser-review-results.json",
+    "browser-supervision-results.json"
+  ],
+  "clinicalValidation": false,
+  "notes": "Synthetic logic paths and targeted browser journeys; not every branch manually reviewed in browser. An initial appointment-ending assertion was narrowed to normal paths; care-coordination interruption deliberately has no ordinary goodbye."
+}

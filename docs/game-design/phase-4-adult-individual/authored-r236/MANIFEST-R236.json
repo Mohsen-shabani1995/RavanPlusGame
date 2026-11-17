@@ -1,0 +1,214 @@
+{
+  "schemaVersion": "r236-authored-package-manifest-v1",
+  "revision": "p4-r236",
+  "recordedOn": "2026-11-18",
+  "status": "authored_revision_for_review",
+  "routing": "AUTHORED",
+  "scope": {
+    "clients": 11,
+    "sessionSlots": 68,
+    "baseSlots": 45,
+    "additionalConditionalSlots": 23,
+    "conditionalActiveSlots": 20,
+    "conditionalFarhadFollowupSlots": 3,
+    "supervisionMeetings": 8,
+    "storyDays": 56,
+    "therapyAppointmentStoryMinutes": 45,
+    "allSlotsDependOnActualCareState": true,
+    "countingAuthority": "SCHEDULE-R233.json",
+    "perCaseConditionalFlagIsNotBaseVsAdditionalClassification": true
+  },
+  "files": [
+    {
+      "file": "case-arash.json",
+      "sha256": "23f9e2929a0e211d747c4636a1782eb283ebdd2f4f629a70e0c25192bb8e26e9",
+      "bytes": 260455,
+      "declaredRevision": "p4-r236",
+      "role": "case_dialogue",
+      "caseId": "ARASH",
+      "sessions": 5
+    },
+    {
+      "file": "case-shiva.json",
+      "sha256": "f35c8401457946099378c00c786bf1b9d18a86f9a6507eb4cecdb03558d2fa76",
+      "bytes": 384391,
+      "declaredRevision": "p4-r236",
+      "role": "case_dialogue",
+      "caseId": "SHIVA",
+      "sessions": 7
+    },
+    {
+      "file": "case-rozhan.json",
+      "sha256": "5fef541753d8115fcab3f8fc21158992514eee033b6871d9ff10591ddede99a5",
+      "bytes": 290223,
+      "declaredRevision": "p4-r236",
+      "role": "case_dialogue",
+      "caseId": "ROZHAN",
+      "sessions": 5
+    },
+    {
+      "file": "case-farhad.json",
+      "sha256": "fdd9c52b747abfddad9c750bd0e126882d434bb577dcf785659a8953c939b8ea",
+      "bytes": 440905,
+      "declaredRevision": "p4-r236",
+      "role": "case_dialogue",
+      "caseId": "FARHAD",
+      "sessions": 7
+    },
+    {
+      "file": "case-nima.json",
+      "sha256": "6cdd465aa00cf9a626e2b36e3f6f520bb49c8c2bb9182df521a7dbe82bf30f2d",
+      "bytes": 366627,
+      "declaredRevision": "p4-r236",
+      "role": "case_dialogue",
+      "caseId": "NIM",
+      "sessions": 8
+    },
+    {
+      "file": "PAR.json",
+      "sha256": "8444f501bb0bee5680fde299568d6b0e9f931cc9ccc2edf4a7353a0ee3bdeca4",
+      "bytes": 390533,
+      "declaredRevision": "p4-r236",
+      "role": "case_dialogue",
+      "caseId": "PAR",
+      "sessions": 7
+    },
+    {
+      "file": "SAM.json",
+      "sha256": "6799225464bf2bbf73ff805162010d82cdf37a6e8741a3c425430963f7d56558",
+      "bytes": 372468,
+      "declaredRevision": "p4-r236",
+      "role": "case_dialogue",
+      "caseId": "SAM",
+      "sessions": 7
+    },
+    {
+      "file": "NEG.json",
+      "sha256": "57e93774028ccd11231f8c186ef68130b62e302cac32cf4c7266c6c4251217c7",
+      "bytes": 277671,
+      "declaredRevision": "p4-r236",
+      "role": "case_dialogue",
+      "caseId": "NEG",
+      "sessions": 5
+    },
+    {
+      "file": "MAH.json",
+      "sha256": "ad1213eb97aabb24b9199ae1df5f00b7fd2d5caa151f72fe5ce73584b5fdbc37",
+      "bytes": 394638,
+      "declaredRevision": "p4-r236",
+      "role": "case_dialogue",
+      "caseId": "MAH",
+      "sessions": 8
+    },
+    {
+      "file": "HAM.json",
+      "sha256": "962858a90f4e8c15113153b00bf01d00f93d42ac80f4819545ef7a39ddb9158c",
+      "bytes": 267792,
+      "declaredRevision": "p4-r236",
+      "role": "case_dialogue",
+      "caseId": "HAM",
+      "sessions": 5
+    },
+    {
+      "file": "MAR.json",
+      "sha256": "dea9503970b28abbcaa888fdb2199bb4a4a648e9ed01af8c4e886006bd71ed77",
+      "bytes": 220148,
+      "declaredRevision": "p4-r236",
+      "role": "case_dialogue",
+      "caseId": "MAR",
+      "sessions": 4
+    },
+    {
+      "file": "SCHEDULE-R233.json",
+      "sha256": "0f691043e963007803b81616b49c503966423578b0cf1450b8b301f938bcfa23",
+      "bytes": 57256,
+      "declaredRevision": "p4-r233",
+      "role": "schedule"
+    },
+    {
+      "file": "PHASE5-DUE-BRIDGE.json",
+      "sha256": "7e08b42d32b4d06b98b44113d7552d7e61d984fda180676469a6a76cbcc7db94",
+      "bytes": 3576,
+      "declaredRevision": "r233",
+      "role": "continuation_bridge"
+    },
+    {
+      "file": "P4-STORY-MAH-CONF-01.json",
+      "sha256": "27bceacdb7129d1c6547f6cc2335d36b7ac4e8b895fc948c13443c7029cc5ce3",
+      "bytes": 41640,
+      "declaredRevision": "p4-r233",
+      "role": "confidentiality_event"
+    }
+  ],
+  "historicalCopies": [
+    {
+      "file": "MANIFEST-B.json",
+      "source": "../authored-r233/MANIFEST-B.json",
+      "status": "historical_r233_not_a_new_r236_run",
+      "runtimeInput": false,
+      "sha256": "07ce6bf25f72082e2fdcf9d294d4806ae745b19b4247035ecc710d1c74621658"
+    },
+    {
+      "file": "VERIFICATION-A.json",
+      "source": "../authored-r233/VERIFICATION-A.json",
+      "status": "historical_r233_not_a_new_r236_run",
+      "runtimeInput": false,
+      "sha256": "8ff3f7e105988e72f21c87fed81cead0e0c3e090e29bb0142bb389cd1f41f27d"
+    },
+    {
+      "file": "VERIFICATION-B.json",
+      "source": "../authored-r233/VERIFICATION-B.json",
+      "status": "historical_r233_not_a_new_r236_run",
+      "runtimeInput": false,
+      "sha256": "b3d67e25ee5c6f669d4eb9573201276954698963bf3c57e0f3a323c0ef1540cd"
+    },
+    {
+      "file": "NIMA-VALIDATION.json",
+      "source": "../authored-r233/NIMA-VALIDATION.json",
+      "status": "historical_r233_not_a_new_r236_run",
+      "runtimeInput": false,
+      "sha256": "23ec5322aa619369ae95bddec63a9b0dcf220a0776fce04609be34a13c6297ce"
+    },
+    {
+      "file": "LOCAL-SOURCE-METADATA-A.json",
+      "source": "../authored-r233/LOCAL-SOURCE-METADATA-A.json",
+      "status": "historical_r233_not_a_new_r236_run",
+      "runtimeInput": false,
+      "sha256": "46c1ddc1fb0d72d620f11e26b495e25509cc8309df3e88b3fcbe2af619ef2980"
+    }
+  ],
+  "preservation": {
+    "immutableAuthoringBaseline": "../authored-r233",
+    "currentDraftRevision": "p4-r236",
+    "legacyDraftRevision": "p4-r233",
+    "legacyPolicy": "Keep historical runtime text/answers for legacy drafts and completed records; do not reinterpret old answers with current text.",
+    "rules": "Clinical guards, effects, actual-care eligibility and dose accounting are preserved; 45 story minutes do not certify a complete protocol."
+  },
+  "sourceBasis": [
+    "../authored-r233/SOURCES-A.md",
+    "../authored-r233/SOURCES-NIMA.md",
+    "../authored-r233/SOURCES-B.md",
+    "../../systems/CLINICAL-DIALOGUE-AUTHORING-STANDARD-R232.md",
+    "../../../quality/source-review/round-232/README.md"
+  ],
+  "validation": {
+    "manifestChecks": "JSON parse; existence and SHA-256 of 14 runtime inputs; total 68 authored slots.",
+    "clinicalValidation": false,
+    "automatedChecksAreNotClinicalValidation": true,
+    "browserAndBranchEvidence": "See round-236 integration reports for actual executed checks; this manifest does not assert completion of all paths.",
+    "closingAppointmentVariants": "All 68 session slots author agreed/pending final closing alternatives; this is structural evidence, not runtime or clinical validation."
+  },
+  "redistribution": {
+    "included": "Original authored game dialogue, specification, source metadata and review evidence.",
+    "excluded": [
+      "full source books",
+      "publisher worksheets or full extracted source text",
+      "credentials and tokens",
+      "browser profiles",
+      "dependency caches",
+      "private runtime authentication data",
+      "real player or patient data"
+    ],
+    "knowledgeBasePolicy": "Read-only; no writes or generated files in the knowledge base."
+  }
+}

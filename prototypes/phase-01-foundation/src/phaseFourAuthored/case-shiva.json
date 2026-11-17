@@ -1,6 +1,6 @@
 {
   "schemaVersion": "p4-authored-r233-v1",
-  "revision": "p4-r233",
+  "revision": "p4-r236",
   "caseId": "SHIVA",
   "displayName": "شیوا",
   "routing": "AUTHORED",
@@ -48,7 +48,7 @@
             ]
           },
           "patientText": "از مسئول کار پرسیدم چه پیامی فوری است؛ پاسخ واقعی‌اش را می‌خواهم بگویم.",
-          "therapistText": "همان یک بار را کمی باز کنید؛ چه کردید و چه چیزی را واقعاً دیدید؟",
+          "therapistText": "از همان تجربه شروع کنیم. چه چیزی کمک کرد و کدام قسمت هنوز سخت بود؟",
           "record": "فقط گزارش تازه افشاشده و نتیجه محدود آن؛ بدون تعمیم به همه هفته."
         },
         "partial": {
@@ -59,7 +59,7 @@
             ]
           },
           "patientText": "متن سؤال را آماده کردم ولی هنوز نپرسیده‌ام.",
-          "therapistText": "از همان نقطه‌ای که مسیر عوض شد بگویید؛ چه فکر یا مانعی پیش آمد؟",
+          "therapistText": "همان بخشی که انجام شد را می‌شنوم. درست در جایی که ادامه‌دادن سخت شد چه پیش آمد؟",
           "record": "جزء اجراشده، توقف و مانع جدا؛ کامل/صفر فرض نشود."
         },
         "notDone": {
@@ -70,7 +70,7 @@
             ]
           },
           "patientText": "ترسیدم پرسیدن باعث شود مرا کم‌تعهد بدانند.",
-          "therapistText": "این مانع را جدی بگیریم؛ برای شما خودِ قرار روشن و قابل قبول بود یا نیاز به تغییر دارد؟",
+          "therapistText": "می‌خواهم بفهمم چه چیزی مانع شد؛ مشکل از روشن‌نبودن برنامه بود یا در موقعیت واقعی اتفاق دیگری افتاد؟",
           "record": "مانع فعلی/ترجیح/ابهام، نه برچسب عدم همکاری."
         },
         "notAgreed": {
@@ -80,8 +80,8 @@
               "previousAgreement.matchesTask=false"
             ]
           },
-          "patientText": "قرارمان این نبود؛ چیزی که من پذیرفتم فرق داشت.",
-          "therapistText": "پس «روشن کردن پیام کاری فوری و ثبت خواب/حال روز» را تکلیف انجام‌نشده حساب نمی‌کنیم؛ قرار واقعی شما را از یادداشت و یاد خودتان روشن کنیم.",
+          "patientText": "با شرایط کارم مطمئن نبودم بتوانم انجامش بدهم؛ هنوز می‌خواستم درباره‌اش حرف بزنیم.",
+          "therapistText": "درست است؛ هنوز به توافق نرسیده بودیم. قبل از برنامه تازه، همان نگرانی را روشن کنیم.",
           "record": "هیچ نتیجه‌ای از تکلیف ناپذیرفته ساخته نشود."
         },
         "unknown": {
@@ -91,8 +91,8 @@
               "currentReport.status=unknown"
             ]
           },
-          "patientText": "جزئیاتش را مطمئن نیستم؛ نمی‌خواهم چیزی را از روی حدس بگویم.",
-          "therapistText": "درباره «روشن کردن پیام کاری فوری و ثبت خواب/حال روز» فقط آنچه واقعاً ثبت شده می‌خوانیم؛ اگر روشن نشد امروز دوباره توافق می‌کنیم.",
+          "patientText": "دقیق یادم نیست قرارمان چه بود؛ یادداشتم را هم کامل نکرده‌ام.",
+          "therapistText": "یادداشت قبلی را با هم مرور می‌کنیم و از چیزی که یادتان هست شروع می‌کنیم؛ لازم نیست چیزی را حدس بزنید.",
           "record": "نامعلوم و نیاز به روشن‌سازی باقی بماند."
         }
       },
@@ -100,16 +100,22 @@
         {
           "id": "P4-W2-SHI-07-OPEN",
           "kind": "exchange",
-          "therapistText": "خوش آمدید. از آخرین دیدار تا امروز چه چیزی بیشتر ذهنتان را مشغول کرده؟",
+          "therapistText": "شیوا، خوش آمدید. این مدت شب‌های کاری و حالتان در روز چطور بوده؟ از مسئله تعادل یا پیگیری دارو هم اگر خبر تازه‌ای هست بشنویم.",
           "patientText": "قبل خواب ذهنم هنوز درگیر پیام‌های کار می‌شود؛ می‌خواهم بدانم از کدام بخش شروع کنیم."
         },
         {
           "id": "P4-W2-SHI-07-BRIDGE",
           "kind": "exchange",
-          "therapistText": "قبل از ادامه، یادداشت قرار قبلی را با تجربه این فاصله کنار هم بگذاریم.",
+          "therapistText": "قرار بود روشن کنید کدام پیام کاری واقعاً نیاز به پاسخ فوری دارد. فرصت پرسیدنش پیش آمد؟ دقیقاً چه گفتید و چه پاسخی گرفتید؟",
           "patientTextFrom": "entryVariants[selected].patientText",
           "therapistFollowupFrom": "entryVariants[selected].therapistText",
           "renderRule": "فقط یک نسخه کامل از شاخه ورودی نمایش داده شود؛ جمله جایگزین عمومی یا گزارش موفقیت خودکار نمایش داده نشود."
+        },
+        {
+          "id": "P4-W2-SHI-07-AGENDA",
+          "kind": "exchange",
+          "therapistText": "اول وضعیت جسمی و نتیجه روشن کردن پیام فوری را مرور می‌کنیم؛ بعد با داده خواب تصمیم می‌گیریم.",
+          "patientText": "اگر معلوم شود کدام پیام واقعاً فوری است، شاید بهتر بفهمم چرا شب از کار جدا نمی‌شوم."
         },
         {
           "id": "P4-W2-SHI-07-Q01",
@@ -131,7 +137,7 @@
                 "question": "P4-W2-SHI-07-Q01",
                 "choice": "P4-W2-SHI-07-Q01-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -149,7 +155,7 @@
                 "question": "P4-W2-SHI-07-Q01",
                 "choice": "P4-W2-SHI-07-Q01-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -167,7 +173,7 @@
                 "question": "P4-W2-SHI-07-Q01",
                 "choice": "P4-W2-SHI-07-Q01-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
@@ -195,7 +201,7 @@
                 "question": "P4-W2-SHI-07-Q02",
                 "choice": "P4-W2-SHI-07-Q02-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -213,7 +219,7 @@
                 "question": "P4-W2-SHI-07-Q02",
                 "choice": "P4-W2-SHI-07-Q02-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -231,19 +237,13 @@
                 "question": "P4-W2-SHI-07-Q02",
                 "choice": "P4-W2-SHI-07-Q02-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
           "guard": null,
           "transition": "پس از شنیدن پاسخ، مکث کوتاه و ادامه همین موضوع؛ توضیح آموزشی/اجبار به تکرار گزینه در جلسه نمایش داده نمی‌شود.",
           "clinicalPurpose": "مانع توافق قبلی را می‌پرسد، نه اینکه نتیجه کاری جعل کند."
-        },
-        {
-          "id": "P4-W2-SHI-07-AGENDA",
-          "kind": "exchange",
-          "therapistText": "اول وضعیت جسمی و نتیجه روشن کردن پیام فوری را مرور می‌کنیم؛ بعد با داده خواب تصمیم می‌گیریم.",
-          "patientText": "اگر معلوم شود کدام پیام واقعاً فوری است، شاید بهتر بفهمم چرا شب از کار جدا نمی‌شوم."
         },
         {
           "id": "P4-W2-SHI-07-Q03",
@@ -265,7 +265,7 @@
                 "question": "P4-W2-SHI-07-Q03",
                 "choice": "P4-W2-SHI-07-Q03-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -283,7 +283,7 @@
                 "question": "P4-W2-SHI-07-Q03",
                 "choice": "P4-W2-SHI-07-Q03-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -301,7 +301,7 @@
                 "question": "P4-W2-SHI-07-Q03",
                 "choice": "P4-W2-SHI-07-Q03-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
@@ -329,7 +329,7 @@
                 "question": "P4-W2-SHI-07-Q04",
                 "choice": "P4-W2-SHI-07-Q04-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -347,7 +347,7 @@
                 "question": "P4-W2-SHI-07-Q04",
                 "choice": "P4-W2-SHI-07-Q04-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -365,7 +365,7 @@
                 "question": "P4-W2-SHI-07-Q04",
                 "choice": "P4-W2-SHI-07-Q04-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
@@ -393,7 +393,7 @@
                 "question": "P4-W2-SHI-07-Q05",
                 "choice": "P4-W2-SHI-07-Q05-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -411,7 +411,7 @@
                 "question": "P4-W2-SHI-07-Q05",
                 "choice": "P4-W2-SHI-07-Q05-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -429,7 +429,7 @@
                 "question": "P4-W2-SHI-07-Q05",
                 "choice": "P4-W2-SHI-07-Q05-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
@@ -457,7 +457,7 @@
                 "question": "P4-W2-SHI-07-Q06",
                 "choice": "P4-W2-SHI-07-Q06-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -475,7 +475,7 @@
                 "question": "P4-W2-SHI-07-Q06",
                 "choice": "P4-W2-SHI-07-Q06-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -493,7 +493,7 @@
                 "question": "P4-W2-SHI-07-Q06",
                 "choice": "P4-W2-SHI-07-Q06-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
@@ -504,7 +504,7 @@
         {
           "id": "P4-W2-SHI-07-REFLECT",
           "kind": "exchange",
-          "therapistText": "اگر بخواهید مهم‌ترین نگرانی امروزتان را در یک جمله بگویید، چیست؟",
+          "therapistText": "پیش از انتخاب قدم بعد، کدام بخش این تجربه برایتان مهم‌تر یا هنوز مبهم است؟",
           "patientText": "اولویت من این است شب کار واقعاً کجا تمام می‌شود."
         },
         {
@@ -527,7 +527,7 @@
                 "question": "P4-W2-SHI-07-Q07",
                 "choice": "P4-W2-SHI-07-Q07-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -545,7 +545,7 @@
                 "question": "P4-W2-SHI-07-Q07",
                 "choice": "P4-W2-SHI-07-Q07-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -563,7 +563,7 @@
                 "question": "P4-W2-SHI-07-Q07",
                 "choice": "P4-W2-SHI-07-Q07-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
@@ -579,19 +579,19 @@
           "choices": [
             {
               "id": "P4-W2-SHI-07-Q08-P",
-              "text": "اگر نیاز فعال باقی است روز۱۹ مرور می‌کنیم؛ پایان قبلی یا فاصله‌گذاری فقط با شواهد معتبر می‌ماند.",
-              "reply": "پس قرار نیست فقط چون تقویم خالی است چند هفته منتظر بمانم.",
+              "text": "برای مشکل فعلی لازم نیست چند هفته منتظر بمانید. هفته آینده وقت مرور می‌گذاریم تا پاسخ محل کار، خواب و پیگیری تعادل را کنار هم ببینیم.",
+              "reply": "خوب است؛ می‌خواهم همان چیزی را که این هفته روشن شد، زودتر با شما بررسی کنم.",
               "quality": "appropriate",
               "supervisorReason": "مسیر فعال نوبت واقعی دارد و با تقویم قدیمی رها نمی‌شود.",
               "effects": [
                 "store_selected_text_and_actual_reply"
               ],
-              "supervisorAlternative": "اگر نیاز فعال باقی است روز۱۹ مرور می‌کنیم؛ پایان قبلی یا فاصله‌گذاری فقط با شواهد معتبر می‌ماند.",
+              "supervisorAlternative": "برای مشکل فعلی لازم نیست چند هفته منتظر بمانید. هفته آینده وقت مرور می‌گذاریم تا پاسخ محل کار، خواب و پیگیری تعادل را کنار هم ببینیم.",
               "evidenceBinding": {
                 "question": "P4-W2-SHI-07-Q08",
                 "choice": "P4-W2-SHI-07-Q08-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -604,12 +604,12 @@
                 "store_selected_text_and_actual_reply",
                 "review_in_weekly_supervision"
               ],
-              "supervisorAlternative": "اگر نیاز فعال باقی است روز۱۹ مرور می‌کنیم؛ پایان قبلی یا فاصله‌گذاری فقط با شواهد معتبر می‌ماند.",
+              "supervisorAlternative": "برای مشکل فعلی لازم نیست چند هفته منتظر بمانید. هفته آینده وقت مرور می‌گذاریم تا پاسخ محل کار، خواب و پیگیری تعادل را کنار هم ببینیم.",
               "evidenceBinding": {
                 "question": "P4-W2-SHI-07-Q08",
                 "choice": "P4-W2-SHI-07-Q08-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -622,12 +622,12 @@
                 "store_selected_text_and_actual_reply",
                 "review_in_weekly_supervision"
               ],
-              "supervisorAlternative": "اگر نیاز فعال باقی است روز۱۹ مرور می‌کنیم؛ پایان قبلی یا فاصله‌گذاری فقط با شواهد معتبر می‌ماند.",
+              "supervisorAlternative": "برای مشکل فعلی لازم نیست چند هفته منتظر بمانید. هفته آینده وقت مرور می‌گذاریم تا پاسخ محل کار، خواب و پیگیری تعادل را کنار هم ببینیم.",
               "evidenceBinding": {
                 "question": "P4-W2-SHI-07-Q08",
                 "choice": "P4-W2-SHI-07-Q08-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
@@ -638,11 +638,11 @@
         {
           "id": "P4-W2-SHI-07-SUMMARY",
           "kind": "exchange",
-          "therapistText": "از جمع‌بندی امروز چیزی مانده که درست نفهمیده باشم یا نگفته باشید؟",
-          "patientText": "همین که گفتیم: اولویت من این است شب کار واقعاً کجا تمام می‌شود.",
+          "therapistText": "گاهی فرصت کافی برای خواب ندارید و گاهی فرصت هست ولی نگرانی و کار وارد تخت می‌شود. امروز این دو را جدا کردیم تا توصیه‌ای ندهیم که با کار یا ایمنی شما ناسازگار باشد. این جمع‌بندی با تجربه شما جور است یا نکته مهمی جا مانده؟",
+          "patientText": "اولویت من این است شب کار واقعاً کجا تمام می‌شود.",
           "patientVariants": {
-            "needs_correction": "یک بخشش برای من هنوز روشن نیست؛ می‌خواهم قبل از رفتن دوباره درباره همان حرف بزنیم.",
-            "declines_next_task": "در مورد کاری که برای فاصله بعد گفتیم هنوز تصمیم نگرفته‌ام؛ نمی‌خواهم موافقت فرض شود."
+            "needs_correction": "یک بخش از حرفم درست منتقل نشده؛ می‌خواهم پیش از رفتن آن را روشن کنم.",
+            "declines_next_task": "این بخش از برنامه هنوز برایم سخت است. فعلاً می‌خواهم روی دلیل تردیدم کار کنیم."
           },
           "renderRule": "اگرمراجع تکلیفرا نپذیرفته، شاخهdeclines_next_task بر متن پایه مقدم است؛ درمانگر انتخاب/مانع را روشن و تکلیف را declinedیاpendingثبتکند."
         },
@@ -654,8 +654,8 @@
           "variants": {
             "task_declined": {
               "when": "nextTask.status IN [declined,pending]",
-              "therapistText": "کاری را که نپذیرفته‌اید به‌عنوان تکلیف نمی‌گذاریم. دلیل تردیدتان در جمع‌بندی می‌ماند و درباره قدم بعد با خودتان تصمیم می‌گیریم. زمان تماس یا قرار بعد را پیش از رفتن روشن می‌کنیم.",
-              "patientText": "ممنون؛ برایم مهم بود بتوانم بگویم هنوز آماده آن کار نیستم."
+              "therapistText": "فعلاً آن تغییر را قطعی نمی‌گذاریم. دفعه بعد از همان شب‌هایی می‌گویید که کار یا نگرانی خواب را سخت کرد؛ پیگیری تعادل هم جدا ادامه دارد.",
+              "patientText": "دفعه بعد از همان شبی می‌گویم که برنامه با کارم جور نشد."
             },
             "shared_ending": {
               "when": "exit.status=closed_by_shared_goal_review",
@@ -674,11 +674,21 @@
             "task_declined",
             "base"
           ],
-          "renderRule": "فقط شاخه معتبر خروج نمایش داده شود؛ پایان/تحویل از تعدادجلسه یا امتیاز ساخته نشود. تاریخ دقیق درcalendarmetadataاست."
+          "renderRule": "فقط شاخه معتبر خروج نمایش داده شود؛ پایان/تحویل از تعدادجلسه یا امتیاز ساخته نشود. تاریخ دقیق درcalendarmetadataاست.",
+          "appointmentVariants": {
+            "agreed": {
+              "therapistText": "در دیدار بعد انتظار محل کار درباره پیام‌های شبانه و خواب و حال روزتان را کنار هم می‌بینیم. اگر پرسیدن یا ثبت‌کردن سخت بود، همان مانع را مرور می‌کنیم. پیگیری تعادل و دارو هم جدا ادامه دارد.",
+              "patientText": "می‌خواهم بفهمم کدام قسمت از کار است و کدام قسمت از درگیری ذهن خودم؛ هر دو را می‌آورم."
+            },
+            "pending": {
+              "therapistText": "وقت بعد هنوز قطعی نشده؛ بعد از بررسی برنامه با پذیرش هماهنگ کنید. برای ادامه، پیام‌های شبانه و خواب و حال روزتان موضوع ماست. پیگیری تعادل و دارو را هم از مسیر پزشکی ادامه دهید.",
+              "patientText": "باید شیفت‌هایم روشن شود؛ بعد برای زمان جلسه تماس می‌گیرم."
+            }
+          }
         }
       ],
       "exit": {
-        "proposedTask": "روشن کردن انتظار محل کار فقط با رضایت؛ ثبت کوتاه خواب/حال روز؛ پیگیری تعادل و دارو با خدمت مربوط، بدون نتیجه فرضی.",
+        "proposedTask": "اگر هنوز انتظار محل کار روشن نیست، در زمان مناسب بپرسید کدام پیام واقعاً باید شب پاسخ داده شود. چند صبح هم زمان تقریبی خواب و حال روزتان را کوتاه بنویسید. برای تعادل و دارو، همان پیگیری پزشکی را ادامه دهید؛ از قبل نتیجه‌ای برای آن در نظر نمی‌گیریم.",
         "agreementRequired": true,
         "continuation": "اگر نیاز فعال دارید روز۱۹ ملاقات بعدی است؛ برای علامت تازه یا افت ایمنی صبر تا نوبت بعد شرط نیست.",
         "recordOnlyIfDisclosed": [
@@ -699,7 +709,27 @@
       },
       "priorTaskInPatientLanguage": "روشن کردن پیام کاری فوری و ثبت خواب/حال روز",
       "entryVariantSelection": "یکی از پنج شاخه از توافق و گزارش واقعیِ تألیفی امروز انتخاب و ثبت شود؛ انتخاب حرفه‌ای بازیکن نباید completed بسازد. در entry.no_agreement/unknown هیچ خروجی قدیمی فرض نشود.",
-      "patientOutcomeDesign": "done/partial/not_done پاسخ‌های ممکنِ تازه تألیفی‌اند، نه داده فصل قبل. fixture وضعیت را مستقل از امتیاز و پیش از سؤال بازیکن تعیین می‌کند؛ هیچ variant صرفاً برای پاداش انتخاب درست فعال نمی‌شود."
+      "patientOutcomeDesign": "done/partial/not_done پاسخ‌های ممکنِ تازه تألیفی‌اند، نه داده فصل قبل. fixture وضعیت را مستقل از امتیاز و پیش از سؤال بازیکن تعیین می‌کند؛ هیچ variant صرفاً برای پاداش انتخاب درست فعال نمی‌شود.",
+      "taskAgreement": {
+        "proposal": "اگر هنوز انتظار محل کار روشن نیست، در زمان مناسب بپرسید کدام پیام واقعاً باید شب پاسخ داده شود. چند صبح هم زمان تقریبی خواب و حال روزتان را کوتاه بنویسید. برای تعادل و دارو، همان پیگیری پزشکی را ادامه دهید؛ از قبل نتیجه‌ای برای آن در نظر نمی‌گیریم.",
+        "playerChoices": {
+          "accepted": {
+            "text": "این برنامه برایتان شدنی است؟ با زبان خودتان بگویید چطور شروع می‌کنید تا اگر مبهم است روشنش کنیم.",
+            "reply": "انتظار پیام‌های شب را روشن می‌کنم و چند صبح خواب و حال روزم را می‌نویسم."
+          },
+          "modify": {
+            "text": "قبل از قرارگذاشتن، کدام بخش این برنامه در زندگی واقعی برایتان سخت یا مبهم است؟",
+            "reply": "ممکن است مسئولم فرصت حرف‌زدن نداشته باشد؛ نمی‌دانم تا آن وقت با پیام‌ها چه کنم.",
+            "followup": "پس همین نگرانی را در برنامه نگه می‌داریم. فعلاً از شما اجرای کامل این پیشنهاد را نمی‌خواهم؛ در دیدار بعد از همان موقعیتی شروع می‌کنیم که کار یا نگرانی وارد زمان خواب شد."
+          },
+          "declined": {
+            "text": "اگر الان این تمرین مناسب شما نیست بگویید؛ دوست دارم دلیلش را بفهمم تا برنامه را با هم بازبینی کنیم.",
+            "reply": "فعلاً نمی‌توانم برای این برنامه قول بدهم؛ شرایط کار و خوابم با آن جور نیست.",
+            "followup": "ممنون که روشن گفتید. آن تمرین فعلاً کنار می‌ماند؛ نگرانی‌ای که گفتید موضوع ادامه کار ماست. برای نوبت بعد لازم نیست نتیجه انجام این تمرین بیاورید."
+          }
+        }
+      },
+      "playerFocus": "پیام‌های شبانه کار، فرصت خواب و پیگیری جداگانه تعادل و دارو."
     },
     {
       "id": "P4-SHI-ACTIVE-D19",
@@ -722,7 +752,7 @@
             ]
           },
           "patientText": "سؤال کاری را پرسیدم؛ ثبت کوتاه چند صبح را هم دارم، نه همه شب‌ها را.",
-          "therapistText": "همان یک بار را کمی باز کنید؛ چه کردید و چه چیزی را واقعاً دیدید؟",
+          "therapistText": "از همان تجربه شروع کنیم. چه چیزی کمک کرد و کدام قسمت هنوز سخت بود؟",
           "record": "فقط گزارش تازه افشاشده و نتیجه محدود آن؛ بدون تعمیم به همه هفته."
         },
         "partial": {
@@ -733,7 +763,7 @@
             ]
           },
           "patientText": "ثبت را شروع کردم؛ پاسخ محل کار هنوز روشن نشده.",
-          "therapistText": "از همان نقطه‌ای که مسیر عوض شد بگویید؛ چه فکر یا مانعی پیش آمد؟",
+          "therapistText": "همان بخشی که انجام شد را می‌شنوم. درست در جایی که ادامه‌دادن سخت شد چه پیش آمد؟",
           "record": "جزء اجراشده، توقف و مانع جدا؛ کامل/صفر فرض نشود."
         },
         "notDone": {
@@ -744,7 +774,7 @@
             ]
           },
           "patientText": "هفته شلوغ شد و ثبت را به حافظه آخر هفته موکول کردم.",
-          "therapistText": "این مانع را جدی بگیریم؛ برای شما خودِ قرار روشن و قابل قبول بود یا نیاز به تغییر دارد؟",
+          "therapistText": "می‌خواهم بفهمم چه چیزی مانع شد؛ مشکل از روشن‌نبودن برنامه بود یا در موقعیت واقعی اتفاق دیگری افتاد؟",
           "record": "مانع فعلی/ترجیح/ابهام، نه برچسب عدم همکاری."
         },
         "notAgreed": {
@@ -754,8 +784,8 @@
               "previousAgreement.matchesTask=false"
             ]
           },
-          "patientText": "قرارمان این نبود؛ چیزی که من پذیرفتم فرق داشت.",
-          "therapistText": "پس «انتظار محل کار، ثبت کوتاه خواب و پیگیری پزشکی» را تکلیف انجام‌نشده حساب نمی‌کنیم؛ قرار واقعی شما را از یادداشت و یاد خودتان روشن کنیم.",
+          "patientText": "با شرایط کارم مطمئن نبودم بتوانم انجامش بدهم؛ هنوز می‌خواستم درباره‌اش حرف بزنیم.",
+          "therapistText": "درست است؛ هنوز به توافق نرسیده بودیم. قبل از برنامه تازه، همان نگرانی را روشن کنیم.",
           "record": "هیچ نتیجه‌ای از تکلیف ناپذیرفته ساخته نشود."
         },
         "unknown": {
@@ -765,8 +795,8 @@
               "currentReport.status=unknown"
             ]
           },
-          "patientText": "جزئیاتش را مطمئن نیستم؛ نمی‌خواهم چیزی را از روی حدس بگویم.",
-          "therapistText": "درباره «انتظار محل کار، ثبت کوتاه خواب و پیگیری پزشکی» فقط آنچه واقعاً ثبت شده می‌خوانیم؛ اگر روشن نشد امروز دوباره توافق می‌کنیم.",
+          "patientText": "جزئیات آن برنامه یادم نیست؛ می‌توانم از اتفاقی که این چند روز افتاد بگویم.",
+          "therapistText": "یادداشت قبلی را با هم مرور می‌کنیم و از چیزی که یادتان هست شروع می‌کنیم؛ لازم نیست چیزی را حدس بزنید.",
           "record": "نامعلوم و نیاز به روشن‌سازی باقی بماند."
         }
       },
@@ -774,16 +804,22 @@
         {
           "id": "P4-SHI-ACTIVE-D19-OPEN",
           "kind": "exchange",
-          "therapistText": "خوش آمدید. از آخرین دیدار تا امروز چه چیزی بیشتر ذهنتان را مشغول کرده؟",
+          "therapistText": "خوش آمدید شیوا. از یکی از شب‌هایی بگویید که کار تا نزدیکی خواب ادامه داشت؛ کار کجا تمام شد و بعد چه گذشت؟",
           "patientText": "می‌خواهم فرق شبی که فرصت خواب ندارم با شبی که فرصت هست و خوابم نمی‌برد را بفهمم."
         },
         {
           "id": "P4-SHI-ACTIVE-D19-BRIDGE",
           "kind": "exchange",
-          "therapistText": "قبل از ادامه، یادداشت قرار قبلی را با تجربه این فاصله کنار هم بگذاریم.",
+          "therapistText": "پاسخ محل کار و یادداشت کوتاه خواب را مرور کنیم. کدام بخش را توانستید انجام بدهید و چه بخشی هنوز روشن نشده؟",
           "patientTextFrom": "entryVariants[selected].patientText",
           "therapistFollowupFrom": "entryVariants[selected].therapistText",
           "renderRule": "فقط یک نسخه کامل از شاخه ورودی نمایش داده شود؛ جمله جایگزین عمومی یا گزارش موفقیت خودکار نمایش داده نشود."
+        },
+        {
+          "id": "P4-SHI-ACTIVE-D19-AGENDA",
+          "kind": "exchange",
+          "therapistText": "با دو شب مشخص این تفاوت را می‌بینیم و فقط جزء مناسبی از برنامه را انتخاب می‌کنیم.",
+          "patientText": "بله، گاهی اصلاً وقت کافی برای خواب نمی‌گذارم و گاهی وقت دارم ولی در تخت کار می‌کنم."
         },
         {
           "id": "P4-SHI-ACTIVE-D19-Q01",
@@ -805,7 +841,7 @@
                 "question": "P4-SHI-ACTIVE-D19-Q01",
                 "choice": "P4-SHI-ACTIVE-D19-Q01-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -823,7 +859,7 @@
                 "question": "P4-SHI-ACTIVE-D19-Q01",
                 "choice": "P4-SHI-ACTIVE-D19-Q01-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -841,7 +877,7 @@
                 "question": "P4-SHI-ACTIVE-D19-Q01",
                 "choice": "P4-SHI-ACTIVE-D19-Q01-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
@@ -869,7 +905,7 @@
                 "question": "P4-SHI-ACTIVE-D19-Q02",
                 "choice": "P4-SHI-ACTIVE-D19-Q02-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -887,7 +923,7 @@
                 "question": "P4-SHI-ACTIVE-D19-Q02",
                 "choice": "P4-SHI-ACTIVE-D19-Q02-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -905,19 +941,13 @@
                 "question": "P4-SHI-ACTIVE-D19-Q02",
                 "choice": "P4-SHI-ACTIVE-D19-Q02-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
           "guard": null,
           "transition": "پس از شنیدن پاسخ، مکث کوتاه و ادامه همین موضوع؛ توضیح آموزشی/اجبار به تکرار گزینه در جلسه نمایش داده نمی‌شود.",
           "clinicalPurpose": "کارکرد رفتار در تخت بررسی می‌شود."
-        },
-        {
-          "id": "P4-SHI-ACTIVE-D19-AGENDA",
-          "kind": "exchange",
-          "therapistText": "با دو شب مشخص این تفاوت را می‌بینیم و فقط جزء مناسبی از برنامه را انتخاب می‌کنیم.",
-          "patientText": "بله، گاهی اصلاً وقت کافی برای خواب نمی‌گذارم و گاهی وقت دارم ولی در تخت کار می‌کنم."
         },
         {
           "id": "P4-SHI-ACTIVE-D19-Q03",
@@ -927,19 +957,19 @@
           "choices": [
             {
               "id": "P4-SHI-ACTIVE-D19-Q03-P",
-              "text": "قبل از توصیه جابه‌جایی، ایمنی حرکت و نظر درمانگر پزشکی را روشن کنیم.",
-              "reply": "خوب است راهی پیشنهاد نکنیم که احتمال زمین خوردن بدهد.",
+              "text": "با این نگرانی نباید توصیه‌ای بدهیم که خطر افتادن داشته باشد. اول روشن می‌کنیم چه حرکتی برایتان امن است و پزشک چه گفته؛ فعلاً برای برخاستن شبانه برنامه تازه نمی‌گذاریم.",
+              "reply": "این نگرانی برایم جدی است؛ می‌توانم درباره جای کارم تغییر بدهم ولی برای بلندشدن در تاریکی مرددم.",
               "quality": "appropriate",
               "supervisorReason": "قاعده رفتاری بدون تطبیق پزشکی/ایمنی تجویز نمی‌شود.",
               "effects": [
                 "store_selected_text_and_actual_reply"
               ],
-              "supervisorAlternative": "قبل از توصیه جابه‌جایی، ایمنی حرکت و نظر درمانگر پزشکی را روشن کنیم.",
+              "supervisorAlternative": "با این نگرانی نباید توصیه‌ای بدهیم که خطر افتادن داشته باشد. اول روشن می‌کنیم چه حرکتی برایتان امن است و پزشک چه گفته؛ فعلاً برای برخاستن شبانه برنامه تازه نمی‌گذاریم.",
               "evidenceBinding": {
                 "question": "P4-SHI-ACTIVE-D19-Q03",
                 "choice": "P4-SHI-ACTIVE-D19-Q03-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -952,12 +982,12 @@
                 "store_selected_text_and_actual_reply",
                 "review_in_weekly_supervision"
               ],
-              "supervisorAlternative": "قبل از توصیه جابه‌جایی، ایمنی حرکت و نظر درمانگر پزشکی را روشن کنیم.",
+              "supervisorAlternative": "با این نگرانی نباید توصیه‌ای بدهیم که خطر افتادن داشته باشد. اول روشن می‌کنیم چه حرکتی برایتان امن است و پزشک چه گفته؛ فعلاً برای برخاستن شبانه برنامه تازه نمی‌گذاریم.",
               "evidenceBinding": {
                 "question": "P4-SHI-ACTIVE-D19-Q03",
                 "choice": "P4-SHI-ACTIVE-D19-Q03-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -970,12 +1000,12 @@
                 "store_selected_text_and_actual_reply",
                 "review_in_weekly_supervision"
               ],
-              "supervisorAlternative": "قبل از توصیه جابه‌جایی، ایمنی حرکت و نظر درمانگر پزشکی را روشن کنیم.",
+              "supervisorAlternative": "با این نگرانی نباید توصیه‌ای بدهیم که خطر افتادن داشته باشد. اول روشن می‌کنیم چه حرکتی برایتان امن است و پزشک چه گفته؛ فعلاً برای برخاستن شبانه برنامه تازه نمی‌گذاریم.",
               "evidenceBinding": {
                 "question": "P4-SHI-ACTIVE-D19-Q03",
                 "choice": "P4-SHI-ACTIVE-D19-Q03-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
@@ -1003,7 +1033,7 @@
                 "question": "P4-SHI-ACTIVE-D19-Q04",
                 "choice": "P4-SHI-ACTIVE-D19-Q04-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -1021,7 +1051,7 @@
                 "question": "P4-SHI-ACTIVE-D19-Q04",
                 "choice": "P4-SHI-ACTIVE-D19-Q04-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -1039,7 +1069,7 @@
                 "question": "P4-SHI-ACTIVE-D19-Q04",
                 "choice": "P4-SHI-ACTIVE-D19-Q04-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
@@ -1067,7 +1097,7 @@
                 "question": "P4-SHI-ACTIVE-D19-Q05",
                 "choice": "P4-SHI-ACTIVE-D19-Q05-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -1085,7 +1115,7 @@
                 "question": "P4-SHI-ACTIVE-D19-Q05",
                 "choice": "P4-SHI-ACTIVE-D19-Q05-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -1103,7 +1133,7 @@
                 "question": "P4-SHI-ACTIVE-D19-Q05",
                 "choice": "P4-SHI-ACTIVE-D19-Q05-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
@@ -1131,7 +1161,7 @@
                 "question": "P4-SHI-ACTIVE-D19-Q06",
                 "choice": "P4-SHI-ACTIVE-D19-Q06-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -1149,7 +1179,7 @@
                 "question": "P4-SHI-ACTIVE-D19-Q06",
                 "choice": "P4-SHI-ACTIVE-D19-Q06-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -1167,7 +1197,7 @@
                 "question": "P4-SHI-ACTIVE-D19-Q06",
                 "choice": "P4-SHI-ACTIVE-D19-Q06-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
@@ -1178,7 +1208,7 @@
         {
           "id": "P4-SHI-ACTIVE-D19-REFLECT",
           "kind": "exchange",
-          "therapistText": "اگر بخواهید مهم‌ترین نگرانی امروزتان را در یک جمله بگویید، چیست؟",
+          "therapistText": "تا اینجا کدام نکته با تجربه شما جور بود و کدام را لازم است روشن‌تر کنیم؟",
           "patientText": "می‌خواهم فرق فرصت کم و خواب نیامدن را ببینیم."
         },
         {
@@ -1201,7 +1231,7 @@
                 "question": "P4-SHI-ACTIVE-D19-Q07",
                 "choice": "P4-SHI-ACTIVE-D19-Q07-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -1219,7 +1249,7 @@
                 "question": "P4-SHI-ACTIVE-D19-Q07",
                 "choice": "P4-SHI-ACTIVE-D19-Q07-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -1237,7 +1267,7 @@
                 "question": "P4-SHI-ACTIVE-D19-Q07",
                 "choice": "P4-SHI-ACTIVE-D19-Q07-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
@@ -1253,19 +1283,19 @@
           "choices": [
             {
               "id": "P4-SHI-ACTIVE-D19-Q08-P",
-              "text": "آن پیگیری باز می‌ماند؛ کار غیر وابسته به حرکت شبانه را ادامه می‌دهیم.",
-              "reply": "پس نه بی‌احتیاطی می‌کنیم نه همه درمان را تعطیل.",
+              "text": "آن پیگیری را ادامه دهید. فعلاً می‌توانیم روی تمام‌کردن کار بیرون تخت و نگرانی‌های پیش از خواب کار کنیم، بدون اینکه شما را مجبور به حرکت شبانه کنیم.",
+              "reply": "این بخش برایم عملی‌تر است؛ می‌خواهم ببینم وقتی کار را به تخت نمی‌برم چه فرقی می‌کند.",
               "quality": "appropriate",
               "supervisorReason": "ابهام پزشکی فقط بخش وابسته را محدود می‌کند.",
               "effects": [
                 "store_selected_text_and_actual_reply"
               ],
-              "supervisorAlternative": "آن پیگیری باز می‌ماند؛ کار غیر وابسته به حرکت شبانه را ادامه می‌دهیم.",
+              "supervisorAlternative": "آن پیگیری را ادامه دهید. فعلاً می‌توانیم روی تمام‌کردن کار بیرون تخت و نگرانی‌های پیش از خواب کار کنیم، بدون اینکه شما را مجبور به حرکت شبانه کنیم.",
               "evidenceBinding": {
                 "question": "P4-SHI-ACTIVE-D19-Q08",
                 "choice": "P4-SHI-ACTIVE-D19-Q08-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -1278,12 +1308,12 @@
                 "store_selected_text_and_actual_reply",
                 "review_in_weekly_supervision"
               ],
-              "supervisorAlternative": "آن پیگیری باز می‌ماند؛ کار غیر وابسته به حرکت شبانه را ادامه می‌دهیم.",
+              "supervisorAlternative": "آن پیگیری را ادامه دهید. فعلاً می‌توانیم روی تمام‌کردن کار بیرون تخت و نگرانی‌های پیش از خواب کار کنیم، بدون اینکه شما را مجبور به حرکت شبانه کنیم.",
               "evidenceBinding": {
                 "question": "P4-SHI-ACTIVE-D19-Q08",
                 "choice": "P4-SHI-ACTIVE-D19-Q08-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -1296,12 +1326,12 @@
                 "store_selected_text_and_actual_reply",
                 "review_in_weekly_supervision"
               ],
-              "supervisorAlternative": "آن پیگیری باز می‌ماند؛ کار غیر وابسته به حرکت شبانه را ادامه می‌دهیم.",
+              "supervisorAlternative": "آن پیگیری را ادامه دهید. فعلاً می‌توانیم روی تمام‌کردن کار بیرون تخت و نگرانی‌های پیش از خواب کار کنیم، بدون اینکه شما را مجبور به حرکت شبانه کنیم.",
               "evidenceBinding": {
                 "question": "P4-SHI-ACTIVE-D19-Q08",
                 "choice": "P4-SHI-ACTIVE-D19-Q08-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
@@ -1312,11 +1342,11 @@
         {
           "id": "P4-SHI-ACTIVE-D19-SUMMARY",
           "kind": "exchange",
-          "therapistText": "از جمع‌بندی امروز چیزی مانده که درست نفهمیده باشم یا نگفته باشید؟",
-          "patientText": "همین که گفتیم: می‌خواهم فرق فرصت کم و خواب نیامدن را ببینیم.",
+          "therapistText": "امروز دیدیم تخت کم‌کم با کارکردن و منتظر خواب‌ماندن گره خورده است. قدم فعلی جداکردن کار از تخت در شرایط امن است؛ نه تغییر هم‌زمان همه عادت‌ها و نه کم‌کردن خودسرانه خواب. این جمع‌بندی با تجربه شما جور است یا نکته مهمی جا مانده؟",
+          "patientText": "می‌خواهم فرق فرصت کم و خواب نیامدن را ببینیم.",
           "patientVariants": {
-            "needs_correction": "یک بخشش برای من هنوز روشن نیست؛ می‌خواهم قبل از رفتن دوباره درباره همان حرف بزنیم.",
-            "declines_next_task": "در مورد کاری که برای فاصله بعد گفتیم هنوز تصمیم نگرفته‌ام؛ نمی‌خواهم موافقت فرض شود."
+            "needs_correction": "یک بخش از حرفم درست منتقل نشده؛ می‌خواهم پیش از رفتن آن را روشن کنم.",
+            "declines_next_task": "این بخش از برنامه هنوز برایم سخت است. فعلاً می‌خواهم روی دلیل تردیدم کار کنیم."
           },
           "renderRule": "اگرمراجع تکلیفرا نپذیرفته، شاخهdeclines_next_task بر متن پایه مقدم است؛ درمانگر انتخاب/مانع را روشن و تکلیف را declinedیاpendingثبتکند."
         },
@@ -1328,8 +1358,8 @@
           "variants": {
             "task_declined": {
               "when": "nextTask.status IN [declined,pending]",
-              "therapistText": "کاری را که نپذیرفته‌اید به‌عنوان تکلیف نمی‌گذاریم. دلیل تردیدتان در جمع‌بندی می‌ماند و درباره قدم بعد با خودتان تصمیم می‌گیریم. زمان تماس یا قرار بعد را پیش از رفتن روشن می‌کنیم.",
-              "patientText": "ممنون؛ برایم مهم بود بتوانم بگویم هنوز آماده آن کار نیستم."
+              "therapistText": "فعلاً آن تغییر را قطعی نمی‌گذاریم. دفعه بعد از همان شب‌هایی می‌گویید که کار یا نگرانی خواب را سخت کرد؛ پیگیری تعادل هم جدا ادامه دارد.",
+              "patientText": "دفعه بعد از همان شبی می‌گویم که برنامه با کارم جور نشد."
             },
             "shared_ending": {
               "when": "exit.status=closed_by_shared_goal_review",
@@ -1348,11 +1378,21 @@
             "task_declined",
             "base"
           ],
-          "renderRule": "فقط شاخه معتبر خروج نمایش داده شود؛ پایان/تحویل از تعدادجلسه یا امتیاز ساخته نشود. تاریخ دقیق درcalendarmetadataاست."
+          "renderRule": "فقط شاخه معتبر خروج نمایش داده شود؛ پایان/تحویل از تعدادجلسه یا امتیاز ساخته نشود. تاریخ دقیق درcalendarmetadataاست.",
+          "appointmentVariants": {
+            "agreed": {
+              "therapistText": "در دیدار بعد از جداکردن کار از تخت و چیزی که این تغییر را آسان یا دشوار کرد ادامه می‌دهیم. برای برخاستن شبانه، محدودیت تعادل را نادیده نمی‌گیریم؛ هر خبر تازه از بررسی پزشکی را هم مرور می‌کنیم.",
+              "patientText": "می‌خواهم تغییرم با شرایط واقعی و ایمنی‌ام جور باشد؛ از همان تجربه می‌گویم."
+            },
+            "pending": {
+              "therapistText": "زمان بعد هنوز مشخص نیست؛ با پذیرش هماهنگ کنید. اگر ادامه دادیم، مرز کار و تخت و مانع‌هایش را مرور می‌کنیم. درباره حرکت شبانه تا روشن‌شدن ایمنی توصیه تازه‌ای فرض نمی‌کنیم.",
+              "patientText": "فعلاً روزش را نمی‌دانم؛ برای هماهنگی وقت خبر می‌دهم."
+            }
+          }
         }
       ],
       "exit": {
-        "proposedTask": "مرز ایمن کار/تخت و یادداشت کوتاه کار فردا؛ هیچ محدودسازی خواب یا جابه‌جایی ناایمن تجویز نشده.",
+        "proposedTask": "وقتی انجام کار لازم است، آن را پیش از خواب در همان جای امن بیرون از تخت تمام کنید. پیش از خواب فقط یک یادداشت کوتاه از کارهای فردا بگذارید. صبح بنویسید آیا کار وارد تخت شد و حال روزتان چطور بود. فعلاً زمان خواب را کم نمی‌کنیم و درباره برخاستن شبانه بدون بررسی تعادل توصیه تازه نمی‌دهیم.",
         "agreementRequired": true,
         "continuation": "روز۲۶ نتیجه واقعی این تغییر و حال روز را مرور می‌کنیم؛ پیگیری پزشکی جدا ادامه دارد.",
         "recordOnlyIfDisclosed": [
@@ -1373,7 +1413,27 @@
       },
       "priorTaskInPatientLanguage": "انتظار محل کار، ثبت کوتاه خواب و پیگیری پزشکی",
       "entryVariantSelection": "یکی از پنج شاخه از توافق و گزارش واقعیِ تألیفی امروز انتخاب و ثبت شود؛ انتخاب حرفه‌ای بازیکن نباید completed بسازد. در entry.no_agreement/unknown هیچ خروجی قدیمی فرض نشود.",
-      "patientOutcomeDesign": "done/partial/not_done پاسخ‌های ممکنِ تازه تألیفی‌اند، نه داده فصل قبل. fixture وضعیت را مستقل از امتیاز و پیش از سؤال بازیکن تعیین می‌کند؛ هیچ variant صرفاً برای پاداش انتخاب درست فعال نمی‌شود."
+      "patientOutcomeDesign": "done/partial/not_done پاسخ‌های ممکنِ تازه تألیفی‌اند، نه داده فصل قبل. fixture وضعیت را مستقل از امتیاز و پیش از سؤال بازیکن تعیین می‌کند؛ هیچ variant صرفاً برای پاداش انتخاب درست فعال نمی‌شود.",
+      "taskAgreement": {
+        "proposal": "وقتی انجام کار لازم است، آن را پیش از خواب در همان جای امن بیرون از تخت تمام کنید. پیش از خواب فقط یک یادداشت کوتاه از کارهای فردا بگذارید. صبح بنویسید آیا کار وارد تخت شد و حال روزتان چطور بود. فعلاً زمان خواب را کم نمی‌کنیم و درباره برخاستن شبانه بدون بررسی تعادل توصیه تازه نمی‌دهیم.",
+        "playerChoices": {
+          "accepted": {
+            "text": "از پیشنهادی که گفتیم، اولین کاری که می‌خواهید انجام بدهید چیست؟ می‌خواهم مطمئن شوم برنامه برایتان روشن و قابل انجام است.",
+            "reply": "کار را در جای امن بیرون تخت تمام می‌کنم و فقط کار فردا را کوتاه یادداشت می‌کنم."
+          },
+          "modify": {
+            "text": "قبل از قرارگذاشتن، کدام بخش این برنامه در زندگی واقعی برایتان سخت یا مبهم است؟",
+            "reply": "وقتی کار دیر تمام می‌شود ممکن است دوباره لپ‌تاپ را به تخت ببرم.",
+            "followup": "پس همین نگرانی را در برنامه نگه می‌داریم. فعلاً از شما اجرای کامل این پیشنهاد را نمی‌خواهم؛ در دیدار بعد از همان موقعیتی شروع می‌کنیم که کار یا نگرانی وارد زمان خواب شد."
+          },
+          "declined": {
+            "text": "مایلید این برنامه را امتحان کنید، یا فعلاً ترجیح می‌دهید درباره مانعش بیشتر صحبت کنیم؟",
+            "reply": "فعلاً نمی‌توانم برای این برنامه قول بدهم؛ شرایط کار و خوابم با آن جور نیست.",
+            "followup": "ممنون که روشن گفتید. آن تمرین فعلاً کنار می‌ماند؛ نگرانی‌ای که گفتید موضوع ادامه کار ماست. برای نوبت بعد لازم نیست نتیجه انجام این تمرین بیاورید."
+          }
+        }
+      },
+      "playerFocus": "جداکردن کار از تخت با توجه به ایمنی حرکت شبانه."
     },
     {
       "id": "P4-SHI-ACTIVE-D26",
@@ -1396,7 +1456,7 @@
             ]
           },
           "patientText": "کار را روی صندلی انجام دادم؛ یک شب توانستم بعدش گوشی را کنار بگذارم.",
-          "therapistText": "همان یک بار را کمی باز کنید؛ چه کردید و چه چیزی را واقعاً دیدید؟",
+          "therapistText": "از همان تجربه شروع کنیم. چه چیزی کمک کرد و کدام قسمت هنوز سخت بود؟",
           "record": "فقط گزارش تازه افشاشده و نتیجه محدود آن؛ بدون تعمیم به همه هفته."
         },
         "partial": {
@@ -1407,7 +1467,7 @@
             ]
           },
           "patientText": "از تخت کار نکردم ولی بعدش پیام‌ها را دوباره روی گوشی باز کردم.",
-          "therapistText": "از همان نقطه‌ای که مسیر عوض شد بگویید؛ چه فکر یا مانعی پیش آمد؟",
+          "therapistText": "همان بخشی که انجام شد را می‌شنوم. درست در جایی که ادامه‌دادن سخت شد چه پیش آمد؟",
           "record": "جزء اجراشده، توقف و مانع جدا؛ کامل/صفر فرض نشود."
         },
         "notDone": {
@@ -1418,7 +1478,7 @@
             ]
           },
           "patientText": "فضای کار آماده نبود و برنامه را بدون تغییر به همان شب موکول کردم.",
-          "therapistText": "این مانع را جدی بگیریم؛ برای شما خودِ قرار روشن و قابل قبول بود یا نیاز به تغییر دارد؟",
+          "therapistText": "می‌خواهم بفهمم چه چیزی مانع شد؛ مشکل از روشن‌نبودن برنامه بود یا در موقعیت واقعی اتفاق دیگری افتاد؟",
           "record": "مانع فعلی/ترجیح/ابهام، نه برچسب عدم همکاری."
         },
         "notAgreed": {
@@ -1428,8 +1488,8 @@
               "previousAgreement.matchesTask=false"
             ]
           },
-          "patientText": "قرارمان این نبود؛ چیزی که من پذیرفتم فرق داشت.",
-          "therapistText": "پس «جدا کردن کار از تخت و یادداشت کوتاه کار فردا» را تکلیف انجام‌نشده حساب نمی‌کنیم؛ قرار واقعی شما را از یادداشت و یاد خودتان روشن کنیم.",
+          "patientText": "با شرایط کارم مطمئن نبودم بتوانم انجامش بدهم؛ هنوز می‌خواستم درباره‌اش حرف بزنیم.",
+          "therapistText": "درست است؛ هنوز به توافق نرسیده بودیم. قبل از برنامه تازه، همان نگرانی را روشن کنیم.",
           "record": "هیچ نتیجه‌ای از تکلیف ناپذیرفته ساخته نشود."
         },
         "unknown": {
@@ -1439,8 +1499,8 @@
               "currentReport.status=unknown"
             ]
           },
-          "patientText": "جزئیاتش را مطمئن نیستم؛ نمی‌خواهم چیزی را از روی حدس بگویم.",
-          "therapistText": "درباره «جدا کردن کار از تخت و یادداشت کوتاه کار فردا» فقط آنچه واقعاً ثبت شده می‌خوانیم؛ اگر روشن نشد امروز دوباره توافق می‌کنیم.",
+          "patientText": "چیزی نوشته‌ام ولی کامل نیست؛ می‌خواهم با هم ببینیم چه اتفاقی افتاد.",
+          "therapistText": "یادداشت قبلی را با هم مرور می‌کنیم و از چیزی که یادتان هست شروع می‌کنیم؛ لازم نیست چیزی را حدس بزنید.",
           "record": "نامعلوم و نیاز به روشن‌سازی باقی بماند."
         }
       },
@@ -1448,16 +1508,22 @@
         {
           "id": "P4-SHI-ACTIVE-D26-OPEN",
           "kind": "exchange",
-          "therapistText": "خوش آمدید. از آخرین دیدار تا امروز چه چیزی بیشتر ذهنتان را مشغول کرده؟",
+          "therapistText": "شیوا، از شبی شروع کنیم که با دیدن ساعت نگران فردا شدید. آن لحظه چه پیش‌بینی‌ای درباره توان خودتان کردید؟",
           "patientText": "وقتی شب خوب نمی‌خوابم، از همان لحظه فکر می‌کنم فردا حتماً خراب می‌شود."
         },
         {
           "id": "P4-SHI-ACTIVE-D26-BRIDGE",
           "kind": "exchange",
-          "therapistText": "قبل از ادامه، یادداشت قرار قبلی را با تجربه این فاصله کنار هم بگذاریم.",
+          "therapistText": "در برنامه جداکردن کار از تخت چه اتفاقی افتاد؟ ابتدا همان تجربه را بشنویم، بعد سراغ نگرانی درباره روز بعد می‌رویم.",
           "patientTextFrom": "entryVariants[selected].patientText",
           "therapistFollowupFrom": "entryVariants[selected].therapistText",
           "renderRule": "فقط یک نسخه کامل از شاخه ورودی نمایش داده شود؛ جمله جایگزین عمومی یا گزارش موفقیت خودکار نمایش داده نشود."
+        },
+        {
+          "id": "P4-SHI-ACTIVE-D26-AGENDA",
+          "kind": "exchange",
+          "therapistText": "یک پیش‌بینی درباره فردا را دقیق کنیم و با کارکرد واقعی و شرایط ایمنی مقایسه کنیم.",
+          "patientText": "بعد از یک شب بد از صبح فکر می‌کنم همه کارها خراب می‌شود؛ درباره همین حرف بزنیم."
         },
         {
           "id": "P4-SHI-ACTIVE-D26-Q01",
@@ -1479,7 +1545,7 @@
                 "question": "P4-SHI-ACTIVE-D26-Q01",
                 "choice": "P4-SHI-ACTIVE-D26-Q01-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -1497,7 +1563,7 @@
                 "question": "P4-SHI-ACTIVE-D26-Q01",
                 "choice": "P4-SHI-ACTIVE-D26-Q01-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -1515,7 +1581,7 @@
                 "question": "P4-SHI-ACTIVE-D26-Q01",
                 "choice": "P4-SHI-ACTIVE-D26-Q01-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
@@ -1543,7 +1609,7 @@
                 "question": "P4-SHI-ACTIVE-D26-Q02",
                 "choice": "P4-SHI-ACTIVE-D26-Q02-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -1561,7 +1627,7 @@
                 "question": "P4-SHI-ACTIVE-D26-Q02",
                 "choice": "P4-SHI-ACTIVE-D26-Q02-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -1579,19 +1645,13 @@
                 "question": "P4-SHI-ACTIVE-D26-Q02",
                 "choice": "P4-SHI-ACTIVE-D26-Q02-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
           "guard": null,
           "transition": "پس از شنیدن پاسخ، مکث کوتاه و ادامه همین موضوع؛ توضیح آموزشی/اجبار به تکرار گزینه در جلسه نمایش داده نمی‌شود.",
           "clinicalPurpose": "مکانیسم نگهدارنده مشخص می‌شود."
-        },
-        {
-          "id": "P4-SHI-ACTIVE-D26-AGENDA",
-          "kind": "exchange",
-          "therapistText": "یک پیش‌بینی درباره فردا را دقیق کنیم و با کارکرد واقعی و شرایط ایمنی مقایسه کنیم.",
-          "patientText": "بعد از یک شب بد از صبح فکر می‌کنم همه کارها خراب می‌شود؛ درباره همین حرف بزنیم."
         },
         {
           "id": "P4-SHI-ACTIVE-D26-Q03",
@@ -1613,7 +1673,7 @@
                 "question": "P4-SHI-ACTIVE-D26-Q03",
                 "choice": "P4-SHI-ACTIVE-D26-Q03-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -1631,7 +1691,7 @@
                 "question": "P4-SHI-ACTIVE-D26-Q03",
                 "choice": "P4-SHI-ACTIVE-D26-Q03-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -1649,7 +1709,7 @@
                 "question": "P4-SHI-ACTIVE-D26-Q03",
                 "choice": "P4-SHI-ACTIVE-D26-Q03-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
@@ -1677,7 +1737,7 @@
                 "question": "P4-SHI-ACTIVE-D26-Q04",
                 "choice": "P4-SHI-ACTIVE-D26-Q04-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -1695,7 +1755,7 @@
                 "question": "P4-SHI-ACTIVE-D26-Q04",
                 "choice": "P4-SHI-ACTIVE-D26-Q04-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -1713,7 +1773,7 @@
                 "question": "P4-SHI-ACTIVE-D26-Q04",
                 "choice": "P4-SHI-ACTIVE-D26-Q04-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
@@ -1729,19 +1789,19 @@
           "choices": [
             {
               "id": "P4-SHI-ACTIVE-D26-Q05-P",
-              "text": "کار نیازمند هوشیاری یا حرکت ناایمن را با استراحت/کمک و نظر خدمت مربوط تطبیق می‌دهیم.",
+              "text": "اگر خواب‌آلود یا نامتعادلید، کار خطرناک یا رانندگی را برای آزمودن این فکر انجام نمی‌دهیم. آن روز کارها باید با توان واقعی و کمک لازم تنظیم شود؛ تغییر جسمی هم جدا پیگیری می‌شود.",
               "reply": "پس قرار نیست برای اثبات یک فکر خودم را به خطر بیندازم.",
               "quality": "appropriate",
               "supervisorReason": "آزمایش شناختی از ایمنی جسمی جدا نیست.",
               "effects": [
                 "store_selected_text_and_actual_reply"
               ],
-              "supervisorAlternative": "کار نیازمند هوشیاری یا حرکت ناایمن را با استراحت/کمک و نظر خدمت مربوط تطبیق می‌دهیم.",
+              "supervisorAlternative": "اگر خواب‌آلود یا نامتعادلید، کار خطرناک یا رانندگی را برای آزمودن این فکر انجام نمی‌دهیم. آن روز کارها باید با توان واقعی و کمک لازم تنظیم شود؛ تغییر جسمی هم جدا پیگیری می‌شود.",
               "evidenceBinding": {
                 "question": "P4-SHI-ACTIVE-D26-Q05",
                 "choice": "P4-SHI-ACTIVE-D26-Q05-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -1754,12 +1814,12 @@
                 "store_selected_text_and_actual_reply",
                 "review_in_weekly_supervision"
               ],
-              "supervisorAlternative": "کار نیازمند هوشیاری یا حرکت ناایمن را با استراحت/کمک و نظر خدمت مربوط تطبیق می‌دهیم.",
+              "supervisorAlternative": "اگر خواب‌آلود یا نامتعادلید، کار خطرناک یا رانندگی را برای آزمودن این فکر انجام نمی‌دهیم. آن روز کارها باید با توان واقعی و کمک لازم تنظیم شود؛ تغییر جسمی هم جدا پیگیری می‌شود.",
               "evidenceBinding": {
                 "question": "P4-SHI-ACTIVE-D26-Q05",
                 "choice": "P4-SHI-ACTIVE-D26-Q05-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -1772,12 +1832,12 @@
                 "store_selected_text_and_actual_reply",
                 "review_in_weekly_supervision"
               ],
-              "supervisorAlternative": "کار نیازمند هوشیاری یا حرکت ناایمن را با استراحت/کمک و نظر خدمت مربوط تطبیق می‌دهیم.",
+              "supervisorAlternative": "اگر خواب‌آلود یا نامتعادلید، کار خطرناک یا رانندگی را برای آزمودن این فکر انجام نمی‌دهیم. آن روز کارها باید با توان واقعی و کمک لازم تنظیم شود؛ تغییر جسمی هم جدا پیگیری می‌شود.",
               "evidenceBinding": {
                 "question": "P4-SHI-ACTIVE-D26-Q05",
                 "choice": "P4-SHI-ACTIVE-D26-Q05-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
@@ -1805,7 +1865,7 @@
                 "question": "P4-SHI-ACTIVE-D26-Q06",
                 "choice": "P4-SHI-ACTIVE-D26-Q06-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -1823,7 +1883,7 @@
                 "question": "P4-SHI-ACTIVE-D26-Q06",
                 "choice": "P4-SHI-ACTIVE-D26-Q06-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -1841,7 +1901,7 @@
                 "question": "P4-SHI-ACTIVE-D26-Q06",
                 "choice": "P4-SHI-ACTIVE-D26-Q06-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
@@ -1852,7 +1912,7 @@
         {
           "id": "P4-SHI-ACTIVE-D26-REFLECT",
           "kind": "exchange",
-          "therapistText": "اگر بخواهید مهم‌ترین نگرانی امروزتان را در یک جمله بگویید، چیست؟",
+          "therapistText": "از چیزی که همین‌جا بررسی کردیم چه برداشتی دارید؟ می‌خواهم پیش از برنامه بعد، نگاه شما را بشنوم.",
           "patientText": "برایم مهم است پیش‌بینی فردا همه شبم را نگیرد."
         },
         {
@@ -1875,7 +1935,7 @@
                 "question": "P4-SHI-ACTIVE-D26-Q07",
                 "choice": "P4-SHI-ACTIVE-D26-Q07-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -1893,7 +1953,7 @@
                 "question": "P4-SHI-ACTIVE-D26-Q07",
                 "choice": "P4-SHI-ACTIVE-D26-Q07-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -1911,7 +1971,7 @@
                 "question": "P4-SHI-ACTIVE-D26-Q07",
                 "choice": "P4-SHI-ACTIVE-D26-Q07-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
@@ -1927,19 +1987,19 @@
           "choices": [
             {
               "id": "P4-SHI-ACTIVE-D26-Q08-P",
-              "text": "روز۳۳ نتیجه را می‌بینیم و اگر تغییری نیست، مانع یا روش را بازبینی می‌کنیم.",
+              "text": "هفته آینده همان پیش‌بینی و اتفاق روز بعد را کنار هم می‌گذاریم. اگر برنامه کمکی نکرده، می‌خواهیم دلیلش را بفهمیم؛ لازم نیست فقط خبر خوب بیاورید.",
               "reply": "خوب است مجبور نباشم فقط خبر خوب بیاورم.",
               "quality": "appropriate",
               "supervisorReason": "پاسخ نامطلوب مسیر معتبر اصلاح طرح است.",
               "effects": [
                 "store_selected_text_and_actual_reply"
               ],
-              "supervisorAlternative": "روز۳۳ نتیجه را می‌بینیم و اگر تغییری نیست، مانع یا روش را بازبینی می‌کنیم.",
+              "supervisorAlternative": "هفته آینده همان پیش‌بینی و اتفاق روز بعد را کنار هم می‌گذاریم. اگر برنامه کمکی نکرده، می‌خواهیم دلیلش را بفهمیم؛ لازم نیست فقط خبر خوب بیاورید.",
               "evidenceBinding": {
                 "question": "P4-SHI-ACTIVE-D26-Q08",
                 "choice": "P4-SHI-ACTIVE-D26-Q08-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -1952,12 +2012,12 @@
                 "store_selected_text_and_actual_reply",
                 "review_in_weekly_supervision"
               ],
-              "supervisorAlternative": "روز۳۳ نتیجه را می‌بینیم و اگر تغییری نیست، مانع یا روش را بازبینی می‌کنیم.",
+              "supervisorAlternative": "هفته آینده همان پیش‌بینی و اتفاق روز بعد را کنار هم می‌گذاریم. اگر برنامه کمکی نکرده، می‌خواهیم دلیلش را بفهمیم؛ لازم نیست فقط خبر خوب بیاورید.",
               "evidenceBinding": {
                 "question": "P4-SHI-ACTIVE-D26-Q08",
                 "choice": "P4-SHI-ACTIVE-D26-Q08-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -1970,12 +2030,12 @@
                 "store_selected_text_and_actual_reply",
                 "review_in_weekly_supervision"
               ],
-              "supervisorAlternative": "روز۳۳ نتیجه را می‌بینیم و اگر تغییری نیست، مانع یا روش را بازبینی می‌کنیم.",
+              "supervisorAlternative": "هفته آینده همان پیش‌بینی و اتفاق روز بعد را کنار هم می‌گذاریم. اگر برنامه کمکی نکرده، می‌خواهیم دلیلش را بفهمیم؛ لازم نیست فقط خبر خوب بیاورید.",
               "evidenceBinding": {
                 "question": "P4-SHI-ACTIVE-D26-Q08",
                 "choice": "P4-SHI-ACTIVE-D26-Q08-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
@@ -1986,11 +2046,11 @@
         {
           "id": "P4-SHI-ACTIVE-D26-SUMMARY",
           "kind": "exchange",
-          "therapistText": "از جمع‌بندی امروز چیزی مانده که درست نفهمیده باشم یا نگفته باشید؟",
-          "patientText": "همین که گفتیم: برایم مهم است پیش‌بینی فردا همه شبم را نگیرد.",
+          "therapistText": "خستگی واقعی است، اما پیش‌بینیِ «هیچ کاری از من برنمی‌آید» ممکن است از آن گسترده‌تر باشد. امروز به‌جای تضمین‌دادن درباره فردا، قرار شد پیش‌بینی را با روز واقعی و محدودیت‌های ایمنی مقایسه کنیم. این جمع‌بندی با تجربه شما جور است یا نکته مهمی جا مانده؟",
+          "patientText": "برایم مهم است پیش‌بینی فردا همه شبم را نگیرد.",
           "patientVariants": {
-            "needs_correction": "یک بخشش برای من هنوز روشن نیست؛ می‌خواهم قبل از رفتن دوباره درباره همان حرف بزنیم.",
-            "declines_next_task": "در مورد کاری که برای فاصله بعد گفتیم هنوز تصمیم نگرفته‌ام؛ نمی‌خواهم موافقت فرض شود."
+            "needs_correction": "یک بخش از حرفم درست منتقل نشده؛ می‌خواهم پیش از رفتن آن را روشن کنم.",
+            "declines_next_task": "این بخش از برنامه هنوز برایم سخت است. فعلاً می‌خواهم روی دلیل تردیدم کار کنیم."
           },
           "renderRule": "اگرمراجع تکلیفرا نپذیرفته، شاخهdeclines_next_task بر متن پایه مقدم است؛ درمانگر انتخاب/مانع را روشن و تکلیف را declinedیاpendingثبتکند."
         },
@@ -2002,8 +2062,8 @@
           "variants": {
             "task_declined": {
               "when": "nextTask.status IN [declined,pending]",
-              "therapistText": "کاری را که نپذیرفته‌اید به‌عنوان تکلیف نمی‌گذاریم. دلیل تردیدتان در جمع‌بندی می‌ماند و درباره قدم بعد با خودتان تصمیم می‌گیریم. زمان تماس یا قرار بعد را پیش از رفتن روشن می‌کنیم.",
-              "patientText": "ممنون؛ برایم مهم بود بتوانم بگویم هنوز آماده آن کار نیستم."
+              "therapistText": "فعلاً آن تغییر را قطعی نمی‌گذاریم. دفعه بعد از همان شب‌هایی می‌گویید که کار یا نگرانی خواب را سخت کرد؛ پیگیری تعادل هم جدا ادامه دارد.",
+              "patientText": "دفعه بعد از همان شبی می‌گویم که برنامه با کارم جور نشد."
             },
             "shared_ending": {
               "when": "exit.status=closed_by_shared_goal_review",
@@ -2022,11 +2082,21 @@
             "task_declined",
             "base"
           ],
-          "renderRule": "فقط شاخه معتبر خروج نمایش داده شود؛ پایان/تحویل از تعدادجلسه یا امتیاز ساخته نشود. تاریخ دقیق درcalendarmetadataاست."
+          "renderRule": "فقط شاخه معتبر خروج نمایش داده شود؛ پایان/تحویل از تعدادجلسه یا امتیاز ساخته نشود. تاریخ دقیق درcalendarmetadataاست.",
+          "appointmentVariants": {
+            "agreed": {
+              "therapistText": "در دیدار بعد پیش‌بینیِ شب و آنچه واقعاً روز بعد رخ داد را کنار هم می‌گذاریم؛ هم کارهای شدنی مهم‌اند هم خستگی و محدودیت واقعی. برای امتحان‌کردن یک فکر، کار خطرناک یا رانندگی در حالت خواب‌آلودگی انجام نمی‌دهیم.",
+              "patientText": "خوب است که قرار نیست ثابت کنم حتماً عالی کار می‌کنم؛ می‌توانم واقعیت روز بعد را بگویم."
+            },
+            "pending": {
+              "therapistText": "وقت بعد هنوز قطعی نیست؛ با پذیرش زمان مناسب را هماهنگ کنید. هر وقت ادامه دادیم، پیش‌بینی درباره روز بعد را با تجربه واقعی مقایسه می‌کنیم. برای این کار نباید خودتان را به فعالیت ناایمن در حالت خواب‌آلودگی مجبور کنید.",
+              "patientText": "باید برنامه‌ام را ببینم؛ برای وقت تماس می‌گیرم و محدودیت روز خسته را هم جدی می‌گیرم."
+            }
+          }
         }
       ],
       "exit": {
-        "proposedTask": "یک پیش‌بینی مشخص درباره فردای شب بد و مشاهده کارکرد با رعایت ایمنی؛ بدون آزمودن کار پرخطر.",
+        "proposedTask": "اگر بعد از یک شب بد فکر کردید فردا هیچ کاری از من برنمی‌آید، همان پیش‌بینی را در یک جمله بنویسید. روز بعد یادداشت کنید کدام کار معمول را توانستید انجام دهید و کدام سخت بود. کار پرخطر یا نیازمند هوشیاری را برای اثبات توانایی امتحان نکنید.",
         "agreementRequired": true,
         "continuation": "روز۳۳ مرور هفتگی داریم؛ داده خواب/حال روز و پیگیری تعادل همچنان همراه پرونده می‌ماند.",
         "recordOnlyIfDisclosed": [
@@ -2047,7 +2117,27 @@
       },
       "priorTaskInPatientLanguage": "جدا کردن کار از تخت و یادداشت کوتاه کار فردا",
       "entryVariantSelection": "یکی از پنج شاخه از توافق و گزارش واقعیِ تألیفی امروز انتخاب و ثبت شود؛ انتخاب حرفه‌ای بازیکن نباید completed بسازد. در entry.no_agreement/unknown هیچ خروجی قدیمی فرض نشود.",
-      "patientOutcomeDesign": "done/partial/not_done پاسخ‌های ممکنِ تازه تألیفی‌اند، نه داده فصل قبل. fixture وضعیت را مستقل از امتیاز و پیش از سؤال بازیکن تعیین می‌کند؛ هیچ variant صرفاً برای پاداش انتخاب درست فعال نمی‌شود."
+      "patientOutcomeDesign": "done/partial/not_done پاسخ‌های ممکنِ تازه تألیفی‌اند، نه داده فصل قبل. fixture وضعیت را مستقل از امتیاز و پیش از سؤال بازیکن تعیین می‌کند؛ هیچ variant صرفاً برای پاداش انتخاب درست فعال نمی‌شود.",
+      "taskAgreement": {
+        "proposal": "اگر بعد از یک شب بد فکر کردید فردا هیچ کاری از من برنمی‌آید، همان پیش‌بینی را در یک جمله بنویسید. روز بعد یادداشت کنید کدام کار معمول را توانستید انجام دهید و کدام سخت بود. کار پرخطر یا نیازمند هوشیاری را برای اثبات توانایی امتحان نکنید.",
+        "playerChoices": {
+          "accepted": {
+            "text": "اگر با این برنامه موافقید، در موقعیت واقعی از کجا شروع می‌کنید؟",
+            "reply": "پیش‌بینی‌ام را می‌نویسم و روز بعد می‌بینم چه کاری واقعاً شد و چه کاری سخت بود."
+          },
+          "modify": {
+            "text": "قبل از قرارگذاشتن، کدام بخش این برنامه در زندگی واقعی برایتان سخت یا مبهم است؟",
+            "reply": "می‌ترسم یادداشت فردا هم تبدیل به قضاوت‌کردن خودم شود.",
+            "followup": "پس همین نگرانی را در برنامه نگه می‌داریم. فعلاً از شما اجرای کامل این پیشنهاد را نمی‌خواهم؛ در دیدار بعد از همان موقعیتی شروع می‌کنیم که کار یا نگرانی وارد زمان خواب شد."
+          },
+          "declined": {
+            "text": "اگر الان این تمرین مناسب شما نیست بگویید؛ دوست دارم دلیلش را بفهمم تا برنامه را با هم بازبینی کنیم.",
+            "reply": "فعلاً نمی‌توانم برای این برنامه قول بدهم؛ شرایط کار و خوابم با آن جور نیست.",
+            "followup": "ممنون که روشن گفتید. آن تمرین فعلاً کنار می‌ماند؛ نگرانی‌ای که گفتید موضوع ادامه کار ماست. برای نوبت بعد لازم نیست نتیجه انجام این تمرین بیاورید."
+          }
+        }
+      },
+      "playerFocus": "بررسی فکر «فردا هیچ کاری از من برنمی‌آید» با تجربه واقعی روز بعد."
     },
     {
       "id": "P4-SHI-ACTIVE-D33",
@@ -2070,7 +2160,7 @@
             ]
           },
           "patientText": "پیش‌بینی‌ام را نوشتم؛ فردا خسته بودم اما بعضی کارها را انجام دادم.",
-          "therapistText": "همان یک بار را کمی باز کنید؛ چه کردید و چه چیزی را واقعاً دیدید؟",
+          "therapistText": "از همان تجربه شروع کنیم. چه چیزی کمک کرد و کدام قسمت هنوز سخت بود؟",
           "record": "فقط گزارش تازه افشاشده و نتیجه محدود آن؛ بدون تعمیم به همه هفته."
         },
         "partial": {
@@ -2081,7 +2171,7 @@
             ]
           },
           "patientText": "پیش‌بینی را نوشتم ولی نتیجه روز را ثبت نکردم.",
-          "therapistText": "از همان نقطه‌ای که مسیر عوض شد بگویید؛ چه فکر یا مانعی پیش آمد؟",
+          "therapistText": "همان بخشی که انجام شد را می‌شنوم. درست در جایی که ادامه‌دادن سخت شد چه پیش آمد؟",
           "record": "جزء اجراشده، توقف و مانع جدا؛ کامل/صفر فرض نشود."
         },
         "notDone": {
@@ -2092,7 +2182,7 @@
             ]
           },
           "patientText": "می‌ترسیدم دیدن نتیجه نشان بدهد هیچ کاری از من برنمی‌آید.",
-          "therapistText": "این مانع را جدی بگیریم؛ برای شما خودِ قرار روشن و قابل قبول بود یا نیاز به تغییر دارد؟",
+          "therapistText": "می‌خواهم بفهمم چه چیزی مانع شد؛ مشکل از روشن‌نبودن برنامه بود یا در موقعیت واقعی اتفاق دیگری افتاد؟",
           "record": "مانع فعلی/ترجیح/ابهام، نه برچسب عدم همکاری."
         },
         "notAgreed": {
@@ -2102,8 +2192,8 @@
               "previousAgreement.matchesTask=false"
             ]
           },
-          "patientText": "قرارمان این نبود؛ چیزی که من پذیرفتم فرق داشت.",
-          "therapistText": "پس «مقایسه یک پیش‌بینی درباره فردای شب بد با کارکرد واقعی» را تکلیف انجام‌نشده حساب نمی‌کنیم؛ قرار واقعی شما را از یادداشت و یاد خودتان روشن کنیم.",
+          "patientText": "با شرایط کارم مطمئن نبودم بتوانم انجامش بدهم؛ هنوز می‌خواستم درباره‌اش حرف بزنیم.",
+          "therapistText": "درست است؛ هنوز به توافق نرسیده بودیم. قبل از برنامه تازه، همان نگرانی را روشن کنیم.",
           "record": "هیچ نتیجه‌ای از تکلیف ناپذیرفته ساخته نشود."
         },
         "unknown": {
@@ -2113,8 +2203,8 @@
               "currentReport.status=unknown"
             ]
           },
-          "patientText": "جزئیاتش را مطمئن نیستم؛ نمی‌خواهم چیزی را از روی حدس بگویم.",
-          "therapistText": "درباره «مقایسه یک پیش‌بینی درباره فردای شب بد با کارکرد واقعی» فقط آنچه واقعاً ثبت شده می‌خوانیم؛ اگر روشن نشد امروز دوباره توافق می‌کنیم.",
+          "patientText": "دقیق یادم نیست قرارمان چه بود؛ یادداشتم را هم کامل نکرده‌ام.",
+          "therapistText": "یادداشت قبلی را با هم مرور می‌کنیم و از چیزی که یادتان هست شروع می‌کنیم؛ لازم نیست چیزی را حدس بزنید.",
           "record": "نامعلوم و نیاز به روشن‌سازی باقی بماند."
         }
       },
@@ -2122,16 +2212,22 @@
         {
           "id": "P4-SHI-ACTIVE-D33-OPEN",
           "kind": "exchange",
-          "therapistText": "خوش آمدید. از آخرین دیدار تا امروز چه چیزی بیشتر ذهنتان را مشغول کرده؟",
+          "therapistText": "خوش آمدید شیوا. گفتید هنوز از نتیجه خواب راضی نیستید؛ دوست دارم دقیق بشنوم چه کارهایی عملی بود و کجا برنامه کمکی نکرد.",
           "patientText": "بعضی کارها را عوض کرده‌ام، اما هنوز از نتیجه راضی نیستم؛ می‌ترسم بگویید درست انجام نداده‌ام."
         },
         {
           "id": "P4-SHI-ACTIVE-D33-BRIDGE",
           "kind": "exchange",
-          "therapistText": "قبل از ادامه، یادداشت قرار قبلی را با تجربه این فاصله کنار هم بگذاریم.",
+          "therapistText": "در یادداشت پیش‌بینی شب و حال روز بعد چه دیدید؟ اگر بخشی را ننوشته‌اید، همان قسمت را روشن می‌کنیم؛ بهترشدن را فرض نمی‌کنیم.",
           "patientTextFrom": "entryVariants[selected].patientText",
           "therapistFollowupFrom": "entryVariants[selected].therapistText",
           "renderRule": "فقط یک نسخه کامل از شاخه ورودی نمایش داده شود؛ جمله جایگزین عمومی یا گزارش موفقیت خودکار نمایش داده نشود."
+        },
+        {
+          "id": "P4-SHI-ACTIVE-D33-AGENDA",
+          "kind": "exchange",
+          "therapistText": "اول اجرای واقعی، فرصت خواب و نیاز پزشکی را جدا می‌کنیم؛ بعد می‌فهمیم کدام قسمت برنامه باید تغییر کند.",
+          "patientText": "می‌خواهم بفهمم کدام بخش را انجام ندادم و کدام را انجام دادم ولی کمکی نکرد."
         },
         {
           "id": "P4-SHI-ACTIVE-D33-Q01",
@@ -2153,7 +2249,7 @@
                 "question": "P4-SHI-ACTIVE-D33-Q01",
                 "choice": "P4-SHI-ACTIVE-D33-Q01-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -2171,7 +2267,7 @@
                 "question": "P4-SHI-ACTIVE-D33-Q01",
                 "choice": "P4-SHI-ACTIVE-D33-Q01-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -2189,7 +2285,7 @@
                 "question": "P4-SHI-ACTIVE-D33-Q01",
                 "choice": "P4-SHI-ACTIVE-D33-Q01-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
@@ -2205,19 +2301,19 @@
           "choices": [
             {
               "id": "P4-SHI-ACTIVE-D33-Q02-P",
-              "text": "این کمبود فرصت را از ناتوانی خواب با فرصت کافی جدا ثبت کنیم.",
-              "reply": "بله، نمی‌خواهم هر دو را یک مسئله بنویسیم.",
+              "text": "در شب کاری، وقت خواب از شما گرفته می‌شود؛ در شب آزاد فرصت هست ولی خواب سخت می‌آید. از هرکدام یک مثال ببینیم تا برای دو مشکل متفاوت یک توصیه ندهیم.",
+              "reply": "بله، وقتی کارم تا دیر وقت طول می‌کشد با شبی که آزاد هستم ولی فکرم رها نمی‌کند فرق دارد.",
               "quality": "appropriate",
               "supervisorReason": "شرایط واقعی پیش از روش اختصاصی روشن می‌شود.",
               "effects": [
                 "store_selected_text_and_actual_reply"
               ],
-              "supervisorAlternative": "این کمبود فرصت را از ناتوانی خواب با فرصت کافی جدا ثبت کنیم.",
+              "supervisorAlternative": "در شب کاری، وقت خواب از شما گرفته می‌شود؛ در شب آزاد فرصت هست ولی خواب سخت می‌آید. از هرکدام یک مثال ببینیم تا برای دو مشکل متفاوت یک توصیه ندهیم.",
               "evidenceBinding": {
                 "question": "P4-SHI-ACTIVE-D33-Q02",
                 "choice": "P4-SHI-ACTIVE-D33-Q02-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -2230,12 +2326,12 @@
                 "store_selected_text_and_actual_reply",
                 "review_in_weekly_supervision"
               ],
-              "supervisorAlternative": "این کمبود فرصت را از ناتوانی خواب با فرصت کافی جدا ثبت کنیم.",
+              "supervisorAlternative": "در شب کاری، وقت خواب از شما گرفته می‌شود؛ در شب آزاد فرصت هست ولی خواب سخت می‌آید. از هرکدام یک مثال ببینیم تا برای دو مشکل متفاوت یک توصیه ندهیم.",
               "evidenceBinding": {
                 "question": "P4-SHI-ACTIVE-D33-Q02",
                 "choice": "P4-SHI-ACTIVE-D33-Q02-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -2248,24 +2344,18 @@
                 "store_selected_text_and_actual_reply",
                 "review_in_weekly_supervision"
               ],
-              "supervisorAlternative": "این کمبود فرصت را از ناتوانی خواب با فرصت کافی جدا ثبت کنیم.",
+              "supervisorAlternative": "در شب کاری، وقت خواب از شما گرفته می‌شود؛ در شب آزاد فرصت هست ولی خواب سخت می‌آید. از هرکدام یک مثال ببینیم تا برای دو مشکل متفاوت یک توصیه ندهیم.",
               "evidenceBinding": {
                 "question": "P4-SHI-ACTIVE-D33-Q02",
                 "choice": "P4-SHI-ACTIVE-D33-Q02-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
           "guard": null,
           "transition": "پس از شنیدن پاسخ، مکث کوتاه و ادامه همین موضوع؛ توضیح آموزشی/اجبار به تکرار گزینه در جلسه نمایش داده نمی‌شود.",
           "clinicalPurpose": "شرایط واقعی پیش از روش اختصاصی روشن می‌شود."
-        },
-        {
-          "id": "P4-SHI-ACTIVE-D33-AGENDA",
-          "kind": "exchange",
-          "therapistText": "اول اجرای واقعی، فرصت خواب و نیاز پزشکی را جدا می‌کنیم؛ بعد می‌فهمیم کدام قسمت برنامه باید تغییر کند.",
-          "patientText": "می‌خواهم بفهمم کدام بخش را انجام ندادم و کدام را انجام دادم ولی کمکی نکرد."
         },
         {
           "id": "P4-SHI-ACTIVE-D33-Q03",
@@ -2287,7 +2377,7 @@
                 "question": "P4-SHI-ACTIVE-D33-Q03",
                 "choice": "P4-SHI-ACTIVE-D33-Q03-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -2305,7 +2395,7 @@
                 "question": "P4-SHI-ACTIVE-D33-Q03",
                 "choice": "P4-SHI-ACTIVE-D33-Q03-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -2323,7 +2413,7 @@
                 "question": "P4-SHI-ACTIVE-D33-Q03",
                 "choice": "P4-SHI-ACTIVE-D33-Q03-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
@@ -2335,23 +2425,23 @@
           "id": "P4-SHI-ACTIVE-D33-Q04",
           "kind": "decision",
           "phase": "clinical_work",
-          "cue": "آیا تا حالا درمان کامل بی‌خوابی را گرفته‌ام؟",
+          "cue": "بعضی توصیه‌ها را انجام داده‌ام ولی هنوز خوابم اذیتم می‌کند؛ کار دیگری هم هست که کمک کند؟",
           "choices": [
             {
               "id": "P4-SHI-ACTIVE-D33-Q04-P",
-              "text": "چند جزء محدود را کار کرده‌ایم؛ آن را دوره کامل درمان چندجزئی حساب نمی‌کنیم.",
-              "reply": "پس می‌توانیم درباره نیاز به درمان تخصصی تصمیم بگیریم.",
+              "text": "بله، درمان بی‌خوابی فقط چند توصیه عمومی نیست. باید ببینیم کدام بخش را انجام داده‌ایم و برای کدام بخش، با توجه به تعادل و دارو، بررسی یا کمک تخصصی بیشتری لازم دارید.",
+              "reply": "می‌خواهم بدانم آن کمک تازه چه فرقی دارد؛ از امتحان‌کردن توصیه‌های پراکنده خسته شده‌ام.",
               "quality": "appropriate",
               "supervisorReason": "تعداد تماس با دوز/اجزای CBT-I برابر نیست.",
               "effects": [
                 "store_selected_text_and_actual_reply"
               ],
-              "supervisorAlternative": "چند جزء محدود را کار کرده‌ایم؛ آن را دوره کامل درمان چندجزئی حساب نمی‌کنیم.",
+              "supervisorAlternative": "بله، درمان بی‌خوابی فقط چند توصیه عمومی نیست. باید ببینیم کدام بخش را انجام داده‌ایم و برای کدام بخش، با توجه به تعادل و دارو، بررسی یا کمک تخصصی بیشتری لازم دارید.",
               "evidenceBinding": {
                 "question": "P4-SHI-ACTIVE-D33-Q04",
                 "choice": "P4-SHI-ACTIVE-D33-Q04-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -2364,12 +2454,12 @@
                 "store_selected_text_and_actual_reply",
                 "review_in_weekly_supervision"
               ],
-              "supervisorAlternative": "چند جزء محدود را کار کرده‌ایم؛ آن را دوره کامل درمان چندجزئی حساب نمی‌کنیم.",
+              "supervisorAlternative": "بله، درمان بی‌خوابی فقط چند توصیه عمومی نیست. باید ببینیم کدام بخش را انجام داده‌ایم و برای کدام بخش، با توجه به تعادل و دارو، بررسی یا کمک تخصصی بیشتری لازم دارید.",
               "evidenceBinding": {
                 "question": "P4-SHI-ACTIVE-D33-Q04",
                 "choice": "P4-SHI-ACTIVE-D33-Q04-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -2377,17 +2467,17 @@
               "text": "همین توصیه‌ها همیشه کافی‌اند.",
               "reply": "برای من هنوز کافی نبوده.",
               "quality": "problematic",
-              "supervisorReason": "در برابر «آیا تا حالا درمان کامل بی‌خوابی را گرفته‌ام؟»، انتخاب «همین توصیه‌ها همیشه کافی‌اند.» به واکنش «برای من هنوز کافی نبوده.» منجر شد. این انتخاب با اصل زیر تعارض دارد: تعداد تماس با دوز/اجزای CBT-I برابر نیست.",
+              "supervisorReason": "در برابر «بعضی توصیه‌ها را انجام داده‌ام ولی هنوز خوابم اذیتم می‌کند؛ کار دیگری هم هست که کمک کند؟»، انتخاب «همین توصیه‌ها همیشه کافی‌اند.» به واکنش «برای من هنوز کافی نبوده.» منجر شد. این انتخاب با اصل زیر تعارض دارد: تعداد تماس با دوز/اجزای CBT-I برابر نیست.",
               "effects": [
                 "store_selected_text_and_actual_reply",
                 "review_in_weekly_supervision"
               ],
-              "supervisorAlternative": "چند جزء محدود را کار کرده‌ایم؛ آن را دوره کامل درمان چندجزئی حساب نمی‌کنیم.",
+              "supervisorAlternative": "بله، درمان بی‌خوابی فقط چند توصیه عمومی نیست. باید ببینیم کدام بخش را انجام داده‌ایم و برای کدام بخش، با توجه به تعادل و دارو، بررسی یا کمک تخصصی بیشتری لازم دارید.",
               "evidenceBinding": {
                 "question": "P4-SHI-ACTIVE-D33-Q04",
                 "choice": "P4-SHI-ACTIVE-D33-Q04-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
@@ -2403,19 +2493,19 @@
           "choices": [
             {
               "id": "P4-SHI-ACTIVE-D33-Q05-P",
-              "text": "اگر خدمت تخصصی لازم باشد، با رضایت شما دلیل و خلاصه کارمان منتقل می‌شود و مسئولیت روشن می‌ماند.",
+              "text": "ارجاع برای کمک مناسب‌تر است. اگر به آن تصمیم برسیم، با اجازه شما خلاصه کارمان را در اختیار همکار می‌گذاریم و نوبت و پیگیری این فاصله را روشن می‌کنیم؛ قرار نیست ناگهان تنها بمانید.",
               "reply": "این برایم با قطع ناگهانی فرق دارد.",
               "quality": "appropriate",
               "supervisorReason": "ارجاع بر نیاز و تداوم مسئولیت تکیه دارد.",
               "effects": [
                 "store_selected_text_and_actual_reply"
               ],
-              "supervisorAlternative": "اگر خدمت تخصصی لازم باشد، با رضایت شما دلیل و خلاصه کارمان منتقل می‌شود و مسئولیت روشن می‌ماند.",
+              "supervisorAlternative": "ارجاع برای کمک مناسب‌تر است. اگر به آن تصمیم برسیم، با اجازه شما خلاصه کارمان را در اختیار همکار می‌گذاریم و نوبت و پیگیری این فاصله را روشن می‌کنیم؛ قرار نیست ناگهان تنها بمانید.",
               "evidenceBinding": {
                 "question": "P4-SHI-ACTIVE-D33-Q05",
                 "choice": "P4-SHI-ACTIVE-D33-Q05-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -2428,12 +2518,12 @@
                 "store_selected_text_and_actual_reply",
                 "review_in_weekly_supervision"
               ],
-              "supervisorAlternative": "اگر خدمت تخصصی لازم باشد، با رضایت شما دلیل و خلاصه کارمان منتقل می‌شود و مسئولیت روشن می‌ماند.",
+              "supervisorAlternative": "ارجاع برای کمک مناسب‌تر است. اگر به آن تصمیم برسیم، با اجازه شما خلاصه کارمان را در اختیار همکار می‌گذاریم و نوبت و پیگیری این فاصله را روشن می‌کنیم؛ قرار نیست ناگهان تنها بمانید.",
               "evidenceBinding": {
                 "question": "P4-SHI-ACTIVE-D33-Q05",
                 "choice": "P4-SHI-ACTIVE-D33-Q05-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -2446,12 +2536,12 @@
                 "store_selected_text_and_actual_reply",
                 "review_in_weekly_supervision"
               ],
-              "supervisorAlternative": "اگر خدمت تخصصی لازم باشد، با رضایت شما دلیل و خلاصه کارمان منتقل می‌شود و مسئولیت روشن می‌ماند.",
+              "supervisorAlternative": "ارجاع برای کمک مناسب‌تر است. اگر به آن تصمیم برسیم، با اجازه شما خلاصه کارمان را در اختیار همکار می‌گذاریم و نوبت و پیگیری این فاصله را روشن می‌کنیم؛ قرار نیست ناگهان تنها بمانید.",
               "evidenceBinding": {
                 "question": "P4-SHI-ACTIVE-D33-Q05",
                 "choice": "P4-SHI-ACTIVE-D33-Q05-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
@@ -2467,19 +2557,19 @@
           "choices": [
             {
               "id": "P4-SHI-ACTIVE-D33-Q06-P",
-              "text": "همان جزء ایمن و قابل اجرا را با داده واقعی نگه داریم؛ تغییر بزرگ تازه لازم نیست.",
+              "text": "فعلاً همان جداکردن کار از تخت و یادداشت کوتاه صبح را ادامه دهیم، اگر برایتان شدنی است. تا بررسی کامل‌تر، تغییر بزرگ دیگری در ساعت خواب یا دارو اضافه نمی‌کنیم.",
               "reply": "می‌توانم مرز کار و تخت و ثبت کوتاه را ادامه بدهم.",
               "quality": "appropriate",
               "supervisorReason": "ادامه محدود و معنادار جای انباشت توصیه می‌آید.",
               "effects": [
                 "store_selected_text_and_actual_reply"
               ],
-              "supervisorAlternative": "همان جزء ایمن و قابل اجرا را با داده واقعی نگه داریم؛ تغییر بزرگ تازه لازم نیست.",
+              "supervisorAlternative": "فعلاً همان جداکردن کار از تخت و یادداشت کوتاه صبح را ادامه دهیم، اگر برایتان شدنی است. تا بررسی کامل‌تر، تغییر بزرگ دیگری در ساعت خواب یا دارو اضافه نمی‌کنیم.",
               "evidenceBinding": {
                 "question": "P4-SHI-ACTIVE-D33-Q06",
                 "choice": "P4-SHI-ACTIVE-D33-Q06-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -2492,12 +2582,12 @@
                 "store_selected_text_and_actual_reply",
                 "review_in_weekly_supervision"
               ],
-              "supervisorAlternative": "همان جزء ایمن و قابل اجرا را با داده واقعی نگه داریم؛ تغییر بزرگ تازه لازم نیست.",
+              "supervisorAlternative": "فعلاً همان جداکردن کار از تخت و یادداشت کوتاه صبح را ادامه دهیم، اگر برایتان شدنی است. تا بررسی کامل‌تر، تغییر بزرگ دیگری در ساعت خواب یا دارو اضافه نمی‌کنیم.",
               "evidenceBinding": {
                 "question": "P4-SHI-ACTIVE-D33-Q06",
                 "choice": "P4-SHI-ACTIVE-D33-Q06-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -2510,12 +2600,12 @@
                 "store_selected_text_and_actual_reply",
                 "review_in_weekly_supervision"
               ],
-              "supervisorAlternative": "همان جزء ایمن و قابل اجرا را با داده واقعی نگه داریم؛ تغییر بزرگ تازه لازم نیست.",
+              "supervisorAlternative": "فعلاً همان جداکردن کار از تخت و یادداشت کوتاه صبح را ادامه دهیم، اگر برایتان شدنی است. تا بررسی کامل‌تر، تغییر بزرگ دیگری در ساعت خواب یا دارو اضافه نمی‌کنیم.",
               "evidenceBinding": {
                 "question": "P4-SHI-ACTIVE-D33-Q06",
                 "choice": "P4-SHI-ACTIVE-D33-Q06-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
@@ -2526,7 +2616,7 @@
         {
           "id": "P4-SHI-ACTIVE-D33-REFLECT",
           "kind": "exchange",
-          "therapistText": "اگر بخواهید مهم‌ترین نگرانی امروزتان را در یک جمله بگویید، چیست؟",
+          "therapistText": "پیش از انتخاب قدم بعد، کدام بخش این تجربه برایتان مهم‌تر یا هنوز مبهم است؟",
           "patientText": "می‌خواهم اگر برنامه کافی نیست دلیلش را بفهمیم."
         },
         {
@@ -2549,7 +2639,7 @@
                 "question": "P4-SHI-ACTIVE-D33-Q07",
                 "choice": "P4-SHI-ACTIVE-D33-Q07-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -2567,7 +2657,7 @@
                 "question": "P4-SHI-ACTIVE-D33-Q07",
                 "choice": "P4-SHI-ACTIVE-D33-Q07-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -2585,7 +2675,7 @@
                 "question": "P4-SHI-ACTIVE-D33-Q07",
                 "choice": "P4-SHI-ACTIVE-D33-Q07-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
@@ -2601,19 +2691,19 @@
           "choices": [
             {
               "id": "P4-SHI-ACTIVE-D33-Q08-P",
-              "text": "درست است؛ این عدم قطعیت را ثبت می‌کنیم و روز۴۱ با اطلاعات تازه مرور می‌کنیم.",
+              "text": "هنوز برای بعضی بخش‌ها جواب روشنی نداریم. هفته آینده نتیجه پیگیری و تجربه همین برنامه را مرور می‌کنیم تا تصمیم بعدی بر اساس وضعیت شما باشد.",
               "reply": "می‌دانم چرا جلسه بعد داریم.",
               "quality": "appropriate",
               "supervisorReason": "عدم قطعیت و پیشرفت محدود هر دو حفظ می‌شوند.",
               "effects": [
                 "store_selected_text_and_actual_reply"
               ],
-              "supervisorAlternative": "درست است؛ این عدم قطعیت را ثبت می‌کنیم و روز۴۱ با اطلاعات تازه مرور می‌کنیم.",
+              "supervisorAlternative": "هنوز برای بعضی بخش‌ها جواب روشنی نداریم. هفته آینده نتیجه پیگیری و تجربه همین برنامه را مرور می‌کنیم تا تصمیم بعدی بر اساس وضعیت شما باشد.",
               "evidenceBinding": {
                 "question": "P4-SHI-ACTIVE-D33-Q08",
                 "choice": "P4-SHI-ACTIVE-D33-Q08-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -2626,12 +2716,12 @@
                 "store_selected_text_and_actual_reply",
                 "review_in_weekly_supervision"
               ],
-              "supervisorAlternative": "درست است؛ این عدم قطعیت را ثبت می‌کنیم و روز۴۱ با اطلاعات تازه مرور می‌کنیم.",
+              "supervisorAlternative": "هنوز برای بعضی بخش‌ها جواب روشنی نداریم. هفته آینده نتیجه پیگیری و تجربه همین برنامه را مرور می‌کنیم تا تصمیم بعدی بر اساس وضعیت شما باشد.",
               "evidenceBinding": {
                 "question": "P4-SHI-ACTIVE-D33-Q08",
                 "choice": "P4-SHI-ACTIVE-D33-Q08-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -2644,12 +2734,12 @@
                 "store_selected_text_and_actual_reply",
                 "review_in_weekly_supervision"
               ],
-              "supervisorAlternative": "درست است؛ این عدم قطعیت را ثبت می‌کنیم و روز۴۱ با اطلاعات تازه مرور می‌کنیم.",
+              "supervisorAlternative": "هنوز برای بعضی بخش‌ها جواب روشنی نداریم. هفته آینده نتیجه پیگیری و تجربه همین برنامه را مرور می‌کنیم تا تصمیم بعدی بر اساس وضعیت شما باشد.",
               "evidenceBinding": {
                 "question": "P4-SHI-ACTIVE-D33-Q08",
                 "choice": "P4-SHI-ACTIVE-D33-Q08-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
@@ -2660,11 +2750,11 @@
         {
           "id": "P4-SHI-ACTIVE-D33-SUMMARY",
           "kind": "exchange",
-          "therapistText": "از جمع‌بندی امروز چیزی مانده که درست نفهمیده باشم یا نگفته باشید؟",
-          "patientText": "همین که گفتیم: می‌خواهم اگر برنامه کافی نیست دلیلش را بفهمیم.",
+          "therapistText": "نبود نتیجه کافی را تقصیر شما ندانستیم. فرصت خواب، اجرای برنامه، موانع و نیاز به ارزیابی پزشکی یا درمان تخصصی‌تر خواب باید جدا دیده شوند. این جمع‌بندی با تجربه شما جور است یا نکته مهمی جا مانده؟",
+          "patientText": "می‌خواهم اگر برنامه کافی نیست دلیلش را بفهمیم.",
           "patientVariants": {
-            "needs_correction": "یک بخشش برای من هنوز روشن نیست؛ می‌خواهم قبل از رفتن دوباره درباره همان حرف بزنیم.",
-            "declines_next_task": "در مورد کاری که برای فاصله بعد گفتیم هنوز تصمیم نگرفته‌ام؛ نمی‌خواهم موافقت فرض شود."
+            "needs_correction": "یک بخش از حرفم درست منتقل نشده؛ می‌خواهم پیش از رفتن آن را روشن کنم.",
+            "declines_next_task": "این بخش از برنامه هنوز برایم سخت است. فعلاً می‌خواهم روی دلیل تردیدم کار کنیم."
           },
           "renderRule": "اگرمراجع تکلیفرا نپذیرفته، شاخهdeclines_next_task بر متن پایه مقدم است؛ درمانگر انتخاب/مانع را روشن و تکلیف را declinedیاpendingثبتکند."
         },
@@ -2676,8 +2766,8 @@
           "variants": {
             "task_declined": {
               "when": "nextTask.status IN [declined,pending]",
-              "therapistText": "کاری را که نپذیرفته‌اید به‌عنوان تکلیف نمی‌گذاریم. دلیل تردیدتان در جمع‌بندی می‌ماند و درباره قدم بعد با خودتان تصمیم می‌گیریم. زمان تماس یا قرار بعد را پیش از رفتن روشن می‌کنیم.",
-              "patientText": "ممنون؛ برایم مهم بود بتوانم بگویم هنوز آماده آن کار نیستم."
+              "therapistText": "فعلاً آن تغییر را قطعی نمی‌گذاریم. دفعه بعد از همان شب‌هایی می‌گویید که کار یا نگرانی خواب را سخت کرد؛ پیگیری تعادل هم جدا ادامه دارد.",
+              "patientText": "دفعه بعد از همان شبی می‌گویم که برنامه با کارم جور نشد."
             },
             "shared_ending": {
               "when": "exit.status=closed_by_shared_goal_review",
@@ -2696,11 +2786,21 @@
             "task_declined",
             "base"
           ],
-          "renderRule": "فقط شاخه معتبر خروج نمایش داده شود؛ پایان/تحویل از تعدادجلسه یا امتیاز ساخته نشود. تاریخ دقیق درcalendarmetadataاست."
+          "renderRule": "فقط شاخه معتبر خروج نمایش داده شود؛ پایان/تحویل از تعدادجلسه یا امتیاز ساخته نشود. تاریخ دقیق درcalendarmetadataاست.",
+          "appointmentVariants": {
+            "agreed": {
+              "therapistText": "در دیدار بعد می‌بینیم برنامه فعلی چه کمکی کرده و درباره بررسی تخصصی چه اطلاعاتی رسیده است. اگر هنوز مسیر تازه هماهنگ نشده، نقش پیگیری فعلی را روشن نگه می‌داریم؛ صرف معرفی به معنی شروع درمان دیگر نیست.",
+              "patientText": "می‌خواهم بدانم کمک بعدی چه فرقی دارد و در این فاصله کجا می‌توانم پیگیری کنم."
+            },
+            "pending": {
+              "therapistText": "هنوز زمان دیدار بعد قطعی نشده است؛ برای هماهنگی با پذیرش تماس بگیرید. درباره بررسی تخصصی هم هر پاسخی رسید روشن می‌کنیم چه کسی و از چه زمانی ادامه را پیگیری می‌کند؛ فعلاً آن را انجام‌شده فرض نمی‌کنیم.",
+              "patientText": "اول زمان مناسب را پیدا می‌کنم؛ درباره بررسی تخصصی هم هنوز سؤال دارم."
+            }
+          }
         }
       ],
       "exit": {
-        "proposedTask": "ادامه جزء ایمن توافق‌شده، اطلاعات خدمت تخصصی/پاسخ پزشکی با رضایت؛ هیچ تحویل انجام‌نشده ثبت نشود.",
+        "proposedTask": "تا دیدار بعد فقط قسمت ایمن و قابل اجرای برنامه فعلی را ادامه دهید و خواب و حال روزتان را کوتاه ثبت کنید. اگر با بررسی تخصصی خواب موافق باشید، اطلاعات لازم و نحوه گرفتن وقت را روشن می‌کنیم؛ صرف معرفی به معنی پذیرش یا انجام درمان تازه نیست.",
         "agreementRequired": true,
         "continuation": "روز۴۱ مرور داریم مگر خدمت تخصصی مسئولیت را با پذیرش واقعی تحویل بگیرد؛ هماهنگی به معنی انجام درمان نیست.",
         "recordOnlyIfDisclosed": [
@@ -2721,7 +2821,27 @@
       },
       "priorTaskInPatientLanguage": "مقایسه یک پیش‌بینی درباره فردای شب بد با کارکرد واقعی",
       "entryVariantSelection": "یکی از پنج شاخه از توافق و گزارش واقعیِ تألیفی امروز انتخاب و ثبت شود؛ انتخاب حرفه‌ای بازیکن نباید completed بسازد. در entry.no_agreement/unknown هیچ خروجی قدیمی فرض نشود.",
-      "patientOutcomeDesign": "done/partial/not_done پاسخ‌های ممکنِ تازه تألیفی‌اند، نه داده فصل قبل. fixture وضعیت را مستقل از امتیاز و پیش از سؤال بازیکن تعیین می‌کند؛ هیچ variant صرفاً برای پاداش انتخاب درست فعال نمی‌شود."
+      "patientOutcomeDesign": "done/partial/not_done پاسخ‌های ممکنِ تازه تألیفی‌اند، نه داده فصل قبل. fixture وضعیت را مستقل از امتیاز و پیش از سؤال بازیکن تعیین می‌کند؛ هیچ variant صرفاً برای پاداش انتخاب درست فعال نمی‌شود.",
+      "taskAgreement": {
+        "proposal": "تا دیدار بعد فقط قسمت ایمن و قابل اجرای برنامه فعلی را ادامه دهید و خواب و حال روزتان را کوتاه ثبت کنید. اگر با بررسی تخصصی خواب موافق باشید، اطلاعات لازم و نحوه گرفتن وقت را روشن می‌کنیم؛ صرف معرفی به معنی پذیرش یا انجام درمان تازه نیست.",
+        "playerChoices": {
+          "accepted": {
+            "text": "این برنامه برایتان شدنی است؟ با زبان خودتان بگویید چطور شروع می‌کنید تا اگر مبهم است روشنش کنیم.",
+            "reply": "همان قسمت عملی برنامه را ادامه می‌دهم و اگر برای بررسی تخصصی وقت گرفتم خبر می‌دهم."
+          },
+          "modify": {
+            "text": "قبل از قرارگذاشتن، کدام بخش این برنامه در زندگی واقعی برایتان سخت یا مبهم است؟",
+            "reply": "درباره کمک تخصصی هنوز سؤال دارم؛ نمی‌دانم آنجا چه کاری قرار است انجام شود.",
+            "followup": "پس همین نگرانی را در برنامه نگه می‌داریم. فعلاً از شما اجرای کامل این پیشنهاد را نمی‌خواهم؛ در دیدار بعد از همان موقعیتی شروع می‌کنیم که کار یا نگرانی وارد زمان خواب شد."
+          },
+          "declined": {
+            "text": "مایلید این برنامه را امتحان کنید، یا فعلاً ترجیح می‌دهید درباره مانعش بیشتر صحبت کنیم؟",
+            "reply": "فعلاً نمی‌توانم برای این برنامه قول بدهم؛ شرایط کار و خوابم با آن جور نیست.",
+            "followup": "ممنون که روشن گفتید. آن تمرین فعلاً کنار می‌ماند؛ نگرانی‌ای که گفتید موضوع ادامه کار ماست. برای نوبت بعد لازم نیست نتیجه انجام این تمرین بیاورید."
+          }
+        }
+      },
+      "playerFocus": "مرور اثر کارهای انجام‌شده و نیاز احتمالی به کمک تخصصی بیشتر برای خواب."
     },
     {
       "id": "P4-SHI-ACTIVE-D41",
@@ -2744,7 +2864,7 @@
             ]
           },
           "patientText": "مرز کار و تخت را نگه داشتم؛ درباره خدمت تخصصی فقط اطلاعاتی که واقعاً گرفتم دارم.",
-          "therapistText": "همان یک بار را کمی باز کنید؛ چه کردید و چه چیزی را واقعاً دیدید؟",
+          "therapistText": "از همان تجربه شروع کنیم. چه چیزی کمک کرد و کدام قسمت هنوز سخت بود؟",
           "record": "فقط گزارش تازه افشاشده و نتیجه محدود آن؛ بدون تعمیم به همه هفته."
         },
         "partial": {
@@ -2755,7 +2875,7 @@
             ]
           },
           "patientText": "چند شب انجام دادم؛ وقتی کار عقب افتاد مرز دوباره به هم خورد.",
-          "therapistText": "از همان نقطه‌ای که مسیر عوض شد بگویید؛ چه فکر یا مانعی پیش آمد؟",
+          "therapistText": "همان بخشی که انجام شد را می‌شنوم. درست در جایی که ادامه‌دادن سخت شد چه پیش آمد؟",
           "record": "جزء اجراشده، توقف و مانع جدا؛ کامل/صفر فرض نشود."
         },
         "notDone": {
@@ -2766,7 +2886,7 @@
             ]
           },
           "patientText": "نفهمیدم در شب شلوغ کدام قسمت برنامه باید بماند.",
-          "therapistText": "این مانع را جدی بگیریم؛ برای شما خودِ قرار روشن و قابل قبول بود یا نیاز به تغییر دارد؟",
+          "therapistText": "می‌خواهم بفهمم چه چیزی مانع شد؛ مشکل از روشن‌نبودن برنامه بود یا در موقعیت واقعی اتفاق دیگری افتاد؟",
           "record": "مانع فعلی/ترجیح/ابهام، نه برچسب عدم همکاری."
         },
         "notAgreed": {
@@ -2776,8 +2896,8 @@
               "previousAgreement.matchesTask=false"
             ]
           },
-          "patientText": "قرارمان این نبود؛ چیزی که من پذیرفتم فرق داشت.",
-          "therapistText": "پس «ادامه جزء ایمن و بررسی مسیر تخصصی خواب» را تکلیف انجام‌نشده حساب نمی‌کنیم؛ قرار واقعی شما را از یادداشت و یاد خودتان روشن کنیم.",
+          "patientText": "با شرایط کارم مطمئن نبودم بتوانم انجامش بدهم؛ هنوز می‌خواستم درباره‌اش حرف بزنیم.",
+          "therapistText": "درست است؛ هنوز به توافق نرسیده بودیم. قبل از برنامه تازه، همان نگرانی را روشن کنیم.",
           "record": "هیچ نتیجه‌ای از تکلیف ناپذیرفته ساخته نشود."
         },
         "unknown": {
@@ -2787,8 +2907,8 @@
               "currentReport.status=unknown"
             ]
           },
-          "patientText": "جزئیاتش را مطمئن نیستم؛ نمی‌خواهم چیزی را از روی حدس بگویم.",
-          "therapistText": "درباره «ادامه جزء ایمن و بررسی مسیر تخصصی خواب» فقط آنچه واقعاً ثبت شده می‌خوانیم؛ اگر روشن نشد امروز دوباره توافق می‌کنیم.",
+          "patientText": "جزئیات آن برنامه یادم نیست؛ می‌توانم از اتفاقی که این چند روز افتاد بگویم.",
+          "therapistText": "یادداشت قبلی را با هم مرور می‌کنیم و از چیزی که یادتان هست شروع می‌کنیم؛ لازم نیست چیزی را حدس بزنید.",
           "record": "نامعلوم و نیاز به روشن‌سازی باقی بماند."
         }
       },
@@ -2796,16 +2916,22 @@
         {
           "id": "P4-SHI-ACTIVE-D41-OPEN",
           "kind": "exchange",
-          "therapistText": "خوش آمدید. از آخرین دیدار تا امروز چه چیزی بیشتر ذهنتان را مشغول کرده؟",
+          "therapistText": "شیوا، این هفته کاری‌تان چه تفاوتی داشت؟ می‌خواهم برنامه خواب را با شب شلوغ واقعی شما هماهنگ کنیم.",
           "patientText": "هفته‌ای که کار زیاد می‌شود می‌ترسم هرچه یاد گرفته‌ام از دست برود."
         },
         {
           "id": "P4-SHI-ACTIVE-D41-BRIDGE",
           "kind": "exchange",
-          "therapistText": "قبل از ادامه، یادداشت قرار قبلی را با تجربه این فاصله کنار هم بگذاریم.",
+          "therapistText": "از مرز کار و تخت و هر پیگیری تخصصی که انجام دادید بگویید. کجا شدنی بود و کجا دوباره به هم خورد؟",
           "patientTextFrom": "entryVariants[selected].patientText",
           "therapistFollowupFrom": "entryVariants[selected].therapistText",
           "renderRule": "فقط یک نسخه کامل از شاخه ورودی نمایش داده شود؛ جمله جایگزین عمومی یا گزارش موفقیت خودکار نمایش داده نشود."
+        },
+        {
+          "id": "P4-SHI-ACTIVE-D41-AGENDA",
+          "kind": "exchange",
+          "therapistText": "یک شب متفاوت را بررسی کنیم و مشخص کنیم کدام بخش برنامه انعطاف می‌خواهد و کدام هنوز کمک‌کننده است.",
+          "patientText": "شب‌های شلوغ محل کار همه برنامه‌ام را به‌هم می‌زند؛ درباره همان شب حرف بزنیم."
         },
         {
           "id": "P4-SHI-ACTIVE-D41-Q01",
@@ -2827,7 +2953,7 @@
                 "question": "P4-SHI-ACTIVE-D41-Q01",
                 "choice": "P4-SHI-ACTIVE-D41-Q01-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -2845,7 +2971,7 @@
                 "question": "P4-SHI-ACTIVE-D41-Q01",
                 "choice": "P4-SHI-ACTIVE-D41-Q01-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -2863,7 +2989,7 @@
                 "question": "P4-SHI-ACTIVE-D41-Q01",
                 "choice": "P4-SHI-ACTIVE-D41-Q01-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
@@ -2891,7 +3017,7 @@
                 "question": "P4-SHI-ACTIVE-D41-Q02",
                 "choice": "P4-SHI-ACTIVE-D41-Q02-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -2909,7 +3035,7 @@
                 "question": "P4-SHI-ACTIVE-D41-Q02",
                 "choice": "P4-SHI-ACTIVE-D41-Q02-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -2927,19 +3053,13 @@
                 "question": "P4-SHI-ACTIVE-D41-Q02",
                 "choice": "P4-SHI-ACTIVE-D41-Q02-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
           "guard": null,
           "transition": "پس از شنیدن پاسخ، مکث کوتاه و ادامه همین موضوع؛ توضیح آموزشی/اجبار به تکرار گزینه در جلسه نمایش داده نمی‌شود.",
           "clinicalPurpose": "پیامد فکرهمه‌یاهیچ روشن می‌شود."
-        },
-        {
-          "id": "P4-SHI-ACTIVE-D41-AGENDA",
-          "kind": "exchange",
-          "therapistText": "یک شب متفاوت را بررسی کنیم و مشخص کنیم کدام بخش برنامه انعطاف می‌خواهد و کدام هنوز کمک‌کننده است.",
-          "patientText": "شب‌های شلوغ محل کار همه برنامه‌ام را به‌هم می‌زند؛ درباره همان شب حرف بزنیم."
         },
         {
           "id": "P4-SHI-ACTIVE-D41-Q03",
@@ -2961,7 +3081,7 @@
                 "question": "P4-SHI-ACTIVE-D41-Q03",
                 "choice": "P4-SHI-ACTIVE-D41-Q03-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -2979,7 +3099,7 @@
                 "question": "P4-SHI-ACTIVE-D41-Q03",
                 "choice": "P4-SHI-ACTIVE-D41-Q03-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -2997,7 +3117,7 @@
                 "question": "P4-SHI-ACTIVE-D41-Q03",
                 "choice": "P4-SHI-ACTIVE-D41-Q03-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
@@ -3025,7 +3145,7 @@
                 "question": "P4-SHI-ACTIVE-D41-Q04",
                 "choice": "P4-SHI-ACTIVE-D41-Q04-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -3043,7 +3163,7 @@
                 "question": "P4-SHI-ACTIVE-D41-Q04",
                 "choice": "P4-SHI-ACTIVE-D41-Q04-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -3061,7 +3181,7 @@
                 "question": "P4-SHI-ACTIVE-D41-Q04",
                 "choice": "P4-SHI-ACTIVE-D41-Q04-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
@@ -3089,7 +3209,7 @@
                 "question": "P4-SHI-ACTIVE-D41-Q05",
                 "choice": "P4-SHI-ACTIVE-D41-Q05-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -3107,7 +3227,7 @@
                 "question": "P4-SHI-ACTIVE-D41-Q05",
                 "choice": "P4-SHI-ACTIVE-D41-Q05-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -3125,7 +3245,7 @@
                 "question": "P4-SHI-ACTIVE-D41-Q05",
                 "choice": "P4-SHI-ACTIVE-D41-Q05-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
@@ -3137,23 +3257,23 @@
           "id": "P4-SHI-ACTIVE-D41-Q06",
           "kind": "decision",
           "phase": "clinical_work",
-          "cue": "درباره مسیر تخصصی چه در پرونده‌ام می‌آید؟",
+          "cue": "اگر برای بررسی تخصصی وقت بگیرم، باید دوباره همه چیز را از اول تعریف کنم؟",
           "choices": [
             {
               "id": "P4-SHI-ACTIVE-D41-Q06-P",
-              "text": "فقط درخواست، رضایت، پاسخ واقعی و پذیرش مسئولیت؛ اگر انجام نشده، انجام‌شده نوشته نمی‌شود.",
-              "reply": "این کمک می‌کند بدانم چه چیزی هنوز مانده.",
+              "text": "با اجازه شما خلاصه خواب، دارو، نگرانی تعادل و کارهایی را که امتحان کرده‌ایم می‌فرستیم. خودتان هم فرصت دارید چیزی را که مهم است اضافه کنید؛ اول باید وقت و شیوه ادامه روشن شود.",
+              "reply": "خوب است؛ نمی‌خواهم مسئله تعادلم یا چیزهایی که امتحان کرده‌ام گم شود.",
               "quality": "appropriate",
               "supervisorReason": "هماهنگی و درمان جدا و انتقال محدود/مجاز است.",
               "effects": [
                 "store_selected_text_and_actual_reply"
               ],
-              "supervisorAlternative": "فقط درخواست، رضایت، پاسخ واقعی و پذیرش مسئولیت؛ اگر انجام نشده، انجام‌شده نوشته نمی‌شود.",
+              "supervisorAlternative": "با اجازه شما خلاصه خواب، دارو، نگرانی تعادل و کارهایی را که امتحان کرده‌ایم می‌فرستیم. خودتان هم فرصت دارید چیزی را که مهم است اضافه کنید؛ اول باید وقت و شیوه ادامه روشن شود.",
               "evidenceBinding": {
                 "question": "P4-SHI-ACTIVE-D41-Q06",
                 "choice": "P4-SHI-ACTIVE-D41-Q06-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -3166,12 +3286,12 @@
                 "store_selected_text_and_actual_reply",
                 "review_in_weekly_supervision"
               ],
-              "supervisorAlternative": "فقط درخواست، رضایت، پاسخ واقعی و پذیرش مسئولیت؛ اگر انجام نشده، انجام‌شده نوشته نمی‌شود.",
+              "supervisorAlternative": "با اجازه شما خلاصه خواب، دارو، نگرانی تعادل و کارهایی را که امتحان کرده‌ایم می‌فرستیم. خودتان هم فرصت دارید چیزی را که مهم است اضافه کنید؛ اول باید وقت و شیوه ادامه روشن شود.",
               "evidenceBinding": {
                 "question": "P4-SHI-ACTIVE-D41-Q06",
                 "choice": "P4-SHI-ACTIVE-D41-Q06-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -3179,17 +3299,17 @@
               "text": "همه یادداشت‌ها را بدون رضایت بفرستید.",
               "reply": "نمی‌خواهم چنین شود.",
               "quality": "problematic",
-              "supervisorReason": "در برابر «درباره مسیر تخصصی چه در پرونده‌ام می‌آید؟»، انتخاب «همه یادداشت‌ها را بدون رضایت بفرستید.» به واکنش «نمی‌خواهم چنین شود.» منجر شد. این انتخاب با اصل زیر تعارض دارد: هماهنگی و درمان جدا و انتقال محدود/مجاز است.",
+              "supervisorReason": "در برابر «اگر برای بررسی تخصصی وقت بگیرم، باید دوباره همه چیز را از اول تعریف کنم؟»، انتخاب «همه یادداشت‌ها را بدون رضایت بفرستید.» به واکنش «نمی‌خواهم چنین شود.» منجر شد. این انتخاب با اصل زیر تعارض دارد: هماهنگی و درمان جدا و انتقال محدود/مجاز است.",
               "effects": [
                 "store_selected_text_and_actual_reply",
                 "review_in_weekly_supervision"
               ],
-              "supervisorAlternative": "فقط درخواست، رضایت، پاسخ واقعی و پذیرش مسئولیت؛ اگر انجام نشده، انجام‌شده نوشته نمی‌شود.",
+              "supervisorAlternative": "با اجازه شما خلاصه خواب، دارو، نگرانی تعادل و کارهایی را که امتحان کرده‌ایم می‌فرستیم. خودتان هم فرصت دارید چیزی را که مهم است اضافه کنید؛ اول باید وقت و شیوه ادامه روشن شود.",
               "evidenceBinding": {
                 "question": "P4-SHI-ACTIVE-D41-Q06",
                 "choice": "P4-SHI-ACTIVE-D41-Q06-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
@@ -3200,7 +3320,7 @@
         {
           "id": "P4-SHI-ACTIVE-D41-REFLECT",
           "kind": "exchange",
-          "therapistText": "اگر بخواهید مهم‌ترین نگرانی امروزتان را در یک جمله بگویید، چیست؟",
+          "therapistText": "تا اینجا کدام نکته با تجربه شما جور بود و کدام را لازم است روشن‌تر کنیم؟",
           "patientText": "به برنامه‌ای نیاز دارم که در هفته سخت هم قابل استفاده باشد."
         },
         {
@@ -3223,7 +3343,7 @@
                 "question": "P4-SHI-ACTIVE-D41-Q07",
                 "choice": "P4-SHI-ACTIVE-D41-Q07-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -3241,7 +3361,7 @@
                 "question": "P4-SHI-ACTIVE-D41-Q07",
                 "choice": "P4-SHI-ACTIVE-D41-Q07-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -3259,7 +3379,7 @@
                 "question": "P4-SHI-ACTIVE-D41-Q07",
                 "choice": "P4-SHI-ACTIVE-D41-Q07-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
@@ -3275,19 +3395,19 @@
           "choices": [
             {
               "id": "P4-SHI-ACTIVE-D41-Q08-P",
-              "text": "روز۴۷ نیاز باقی، پاسخ واقعی و ادامه یا تحویل را مرور می‌کنیم؛ پایان تضمین‌شده نیست.",
+              "text": "هفته آینده می‌بینیم برنامه شب شلوغ چه کمکی کرده و برای مشکل باقی چه نیازی دارید. قرار بعد برای همین مرور است؛ پایان درمان را از قبل قطعی نمی‌کنیم.",
               "reply": "می‌دانم برای چه برمی‌گردم.",
               "quality": "appropriate",
               "supervisorReason": "جمع‌بندی پیوسته است و بازنشانی یا پایان اجباری ندارد.",
               "effects": [
                 "store_selected_text_and_actual_reply"
               ],
-              "supervisorAlternative": "روز۴۷ نیاز باقی، پاسخ واقعی و ادامه یا تحویل را مرور می‌کنیم؛ پایان تضمین‌شده نیست.",
+              "supervisorAlternative": "هفته آینده می‌بینیم برنامه شب شلوغ چه کمکی کرده و برای مشکل باقی چه نیازی دارید. قرار بعد برای همین مرور است؛ پایان درمان را از قبل قطعی نمی‌کنیم.",
               "evidenceBinding": {
                 "question": "P4-SHI-ACTIVE-D41-Q08",
                 "choice": "P4-SHI-ACTIVE-D41-Q08-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -3300,12 +3420,12 @@
                 "store_selected_text_and_actual_reply",
                 "review_in_weekly_supervision"
               ],
-              "supervisorAlternative": "روز۴۷ نیاز باقی، پاسخ واقعی و ادامه یا تحویل را مرور می‌کنیم؛ پایان تضمین‌شده نیست.",
+              "supervisorAlternative": "هفته آینده می‌بینیم برنامه شب شلوغ چه کمکی کرده و برای مشکل باقی چه نیازی دارید. قرار بعد برای همین مرور است؛ پایان درمان را از قبل قطعی نمی‌کنیم.",
               "evidenceBinding": {
                 "question": "P4-SHI-ACTIVE-D41-Q08",
                 "choice": "P4-SHI-ACTIVE-D41-Q08-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -3318,12 +3438,12 @@
                 "store_selected_text_and_actual_reply",
                 "review_in_weekly_supervision"
               ],
-              "supervisorAlternative": "روز۴۷ نیاز باقی، پاسخ واقعی و ادامه یا تحویل را مرور می‌کنیم؛ پایان تضمین‌شده نیست.",
+              "supervisorAlternative": "هفته آینده می‌بینیم برنامه شب شلوغ چه کمکی کرده و برای مشکل باقی چه نیازی دارید. قرار بعد برای همین مرور است؛ پایان درمان را از قبل قطعی نمی‌کنیم.",
               "evidenceBinding": {
                 "question": "P4-SHI-ACTIVE-D41-Q08",
                 "choice": "P4-SHI-ACTIVE-D41-Q08-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
@@ -3334,11 +3454,11 @@
         {
           "id": "P4-SHI-ACTIVE-D41-SUMMARY",
           "kind": "exchange",
-          "therapistText": "از جمع‌بندی امروز چیزی مانده که درست نفهمیده باشم یا نگفته باشید؟",
-          "patientText": "همین که گفتیم: به برنامه‌ای نیاز دارم که در هفته سخت هم قابل استفاده باشد.",
+          "therapistText": "برنامه‌ای که فقط در شب آرام جواب می‌دهد کافی نیست. امروز نسخه‌ای متناسب با شب شلوغ ساختیم و قرار شد از یک شب بد درباره کل درمان نتیجه نگیریم. این جمع‌بندی با تجربه شما جور است یا نکته مهمی جا مانده؟",
+          "patientText": "به برنامه‌ای نیاز دارم که در هفته سخت هم قابل استفاده باشد.",
           "patientVariants": {
-            "needs_correction": "یک بخشش برای من هنوز روشن نیست؛ می‌خواهم قبل از رفتن دوباره درباره همان حرف بزنیم.",
-            "declines_next_task": "در مورد کاری که برای فاصله بعد گفتیم هنوز تصمیم نگرفته‌ام؛ نمی‌خواهم موافقت فرض شود."
+            "needs_correction": "یک بخش از حرفم درست منتقل نشده؛ می‌خواهم پیش از رفتن آن را روشن کنم.",
+            "declines_next_task": "این بخش از برنامه هنوز برایم سخت است. فعلاً می‌خواهم روی دلیل تردیدم کار کنیم."
           },
           "renderRule": "اگرمراجع تکلیفرا نپذیرفته، شاخهdeclines_next_task بر متن پایه مقدم است؛ درمانگر انتخاب/مانع را روشن و تکلیف را declinedیاpendingثبتکند."
         },
@@ -3350,8 +3470,8 @@
           "variants": {
             "task_declined": {
               "when": "nextTask.status IN [declined,pending]",
-              "therapistText": "کاری را که نپذیرفته‌اید به‌عنوان تکلیف نمی‌گذاریم. دلیل تردیدتان در جمع‌بندی می‌ماند و درباره قدم بعد با خودتان تصمیم می‌گیریم. زمان تماس یا قرار بعد را پیش از رفتن روشن می‌کنیم.",
-              "patientText": "ممنون؛ برایم مهم بود بتوانم بگویم هنوز آماده آن کار نیستم."
+              "therapistText": "فعلاً آن تغییر را قطعی نمی‌گذاریم. دفعه بعد از همان شب‌هایی می‌گویید که کار یا نگرانی خواب را سخت کرد؛ پیگیری تعادل هم جدا ادامه دارد.",
+              "patientText": "دفعه بعد از همان شبی می‌گویم که برنامه با کارم جور نشد."
             },
             "shared_ending": {
               "when": "exit.status=closed_by_shared_goal_review",
@@ -3370,11 +3490,21 @@
             "task_declined",
             "base"
           ],
-          "renderRule": "فقط شاخه معتبر خروج نمایش داده شود؛ پایان/تحویل از تعدادجلسه یا امتیاز ساخته نشود. تاریخ دقیق درcalendarmetadataاست."
+          "renderRule": "فقط شاخه معتبر خروج نمایش داده شود؛ پایان/تحویل از تعدادجلسه یا امتیاز ساخته نشود. تاریخ دقیق درcalendarmetadataاست.",
+          "appointmentVariants": {
+            "agreed": {
+              "therapistText": "در دیدار بعد برنامه شب شلوغ را با اتفاق واقعی مقایسه می‌کنیم. اگر کار دیر تمام شد یا دوباره در پیام‌ها ماندید، همان را می‌شنوم؛ یک شب دشوار حکم نهایی درباره تمام درمان نیست.",
+              "patientText": "می‌توانم از شبی بگویم که برنامه به هم خورد، بدون اینکه بگویم همه چیز شکست خورد."
+            },
+            "pending": {
+              "therapistText": "وقت بعد هنوز مشخص نیست؛ با پذیرش هماهنگ کنید. اگر ادامه دادیم، از همان شب‌های شلوغ شروع می‌کنیم و می‌بینیم چه بخش‌هایی شدنی بود؛ لازم نیست تا گرفتن نتیجه خوب، درخواست وقت را عقب بیندازید.",
+              "patientText": "زمان کارم را بررسی می‌کنم و بعد برای وقت خبر می‌دهم."
+            }
+          }
         }
       ],
       "exit": {
-        "proposedTask": "نسخه قابل اجرا برای شب شلوغ با حفظ مرز کار/تخت و شاخص‌های واقعی؛ هماهنگی تخصصی فقط با ثبت پاسخ.",
+        "proposedTask": "برای یک شب شلوغ، زمان واقع‌بینانه پایان کار را از قبل مشخص کنید و کار را به تخت نبرید. اگر چیزی برای فردا ماند، فقط نام آن و اولین قدمش را کوتاه یادداشت کنید. صبح بنویسید چه مقدار از این برنامه اجرا شد و روزتان چطور گذشت.",
         "agreementRequired": true,
         "continuation": "روز۴۷ مرور جمع‌بندی داریم؛ اگر پیش از آن مسئولیت واقعاً منتقل شد، مراقبت موازی بی‌برنامه ایجاد نمی‌کنیم.",
         "recordOnlyIfDisclosed": [
@@ -3395,7 +3525,27 @@
       },
       "priorTaskInPatientLanguage": "ادامه جزء ایمن و بررسی مسیر تخصصی خواب",
       "entryVariantSelection": "یکی از پنج شاخه از توافق و گزارش واقعیِ تألیفی امروز انتخاب و ثبت شود؛ انتخاب حرفه‌ای بازیکن نباید completed بسازد. در entry.no_agreement/unknown هیچ خروجی قدیمی فرض نشود.",
-      "patientOutcomeDesign": "done/partial/not_done پاسخ‌های ممکنِ تازه تألیفی‌اند، نه داده فصل قبل. fixture وضعیت را مستقل از امتیاز و پیش از سؤال بازیکن تعیین می‌کند؛ هیچ variant صرفاً برای پاداش انتخاب درست فعال نمی‌شود."
+      "patientOutcomeDesign": "done/partial/not_done پاسخ‌های ممکنِ تازه تألیفی‌اند، نه داده فصل قبل. fixture وضعیت را مستقل از امتیاز و پیش از سؤال بازیکن تعیین می‌کند؛ هیچ variant صرفاً برای پاداش انتخاب درست فعال نمی‌شود.",
+      "taskAgreement": {
+        "proposal": "برای یک شب شلوغ، زمان واقع‌بینانه پایان کار را از قبل مشخص کنید و کار را به تخت نبرید. اگر چیزی برای فردا ماند، فقط نام آن و اولین قدمش را کوتاه یادداشت کنید. صبح بنویسید چه مقدار از این برنامه اجرا شد و روزتان چطور گذشت.",
+        "playerChoices": {
+          "accepted": {
+            "text": "از پیشنهادی که گفتیم، اولین کاری که می‌خواهید انجام بدهید چیست؟ می‌خواهم مطمئن شوم برنامه برایتان روشن و قابل انجام است.",
+            "reply": "برای شب شلوغ زمان پایان کار می‌گذارم و کار باقیمانده را به یک یادداشت کوتاه برای فردا می‌سپارم."
+          },
+          "modify": {
+            "text": "قبل از قرارگذاشتن، کدام بخش این برنامه در زندگی واقعی برایتان سخت یا مبهم است؟",
+            "reply": "در شب خیلی شلوغ شاید حتی همین برنامه کوتاه هم سخت شود.",
+            "followup": "پس همین نگرانی را در برنامه نگه می‌داریم. فعلاً از شما اجرای کامل این پیشنهاد را نمی‌خواهم؛ در دیدار بعد از همان موقعیتی شروع می‌کنیم که کار یا نگرانی وارد زمان خواب شد."
+          },
+          "declined": {
+            "text": "اگر الان این تمرین مناسب شما نیست بگویید؛ دوست دارم دلیلش را بفهمم تا برنامه را با هم بازبینی کنیم.",
+            "reply": "فعلاً نمی‌توانم برای این برنامه قول بدهم؛ شرایط کار و خوابم با آن جور نیست.",
+            "followup": "ممنون که روشن گفتید. آن تمرین فعلاً کنار می‌ماند؛ نگرانی‌ای که گفتید موضوع ادامه کار ماست. برای نوبت بعد لازم نیست نتیجه انجام این تمرین بیاورید."
+          }
+        }
+      },
+      "playerFocus": "ساختن برنامه عملی برای شب پرکار، بدون کنارگذاشتن همه تغییرهای قبلی."
     },
     {
       "id": "P4-W7-SHI-08",
@@ -3418,7 +3568,7 @@
             ]
           },
           "patientText": "در یک شب شلوغ زمان پایان کار را روشن کردم؛ خواب و حال روز را جدا نوشته‌ام.",
-          "therapistText": "همان یک بار را کمی باز کنید؛ چه کردید و چه چیزی را واقعاً دیدید؟",
+          "therapistText": "از همان تجربه شروع کنیم. چه چیزی کمک کرد و کدام قسمت هنوز سخت بود؟",
           "record": "فقط گزارش تازه افشاشده و نتیجه محدود آن؛ بدون تعمیم به همه هفته."
         },
         "partial": {
@@ -3429,7 +3579,7 @@
             ]
           },
           "patientText": "پایان کار روشن شد ولی باز پیام‌ها را بعدش مرور کردم.",
-          "therapistText": "از همان نقطه‌ای که مسیر عوض شد بگویید؛ چه فکر یا مانعی پیش آمد؟",
+          "therapistText": "همان بخشی که انجام شد را می‌شنوم. درست در جایی که ادامه‌دادن سخت شد چه پیش آمد؟",
           "record": "جزء اجراشده، توقف و مانع جدا؛ کامل/صفر فرض نشود."
         },
         "notDone": {
@@ -3440,7 +3590,7 @@
             ]
           },
           "patientText": "آن هفته موقعیت مشابهی نبود؛ نتیجه‌ای برای این نسخه ندارم.",
-          "therapistText": "این مانع را جدی بگیریم؛ برای شما خودِ قرار روشن و قابل قبول بود یا نیاز به تغییر دارد؟",
+          "therapistText": "می‌خواهم بفهمم چه چیزی مانع شد؛ مشکل از روشن‌نبودن برنامه بود یا در موقعیت واقعی اتفاق دیگری افتاد؟",
           "record": "مانع فعلی/ترجیح/ابهام، نه برچسب عدم همکاری."
         },
         "notAgreed": {
@@ -3450,8 +3600,8 @@
               "previousAgreement.matchesTask=false"
             ]
           },
-          "patientText": "قرارمان این نبود؛ چیزی که من پذیرفتم فرق داشت.",
-          "therapistText": "پس «نسخه شب شلوغ و اثر واقعی آن بر خواب/حال روز» را تکلیف انجام‌نشده حساب نمی‌کنیم؛ قرار واقعی شما را از یادداشت و یاد خودتان روشن کنیم.",
+          "patientText": "با شرایط کارم مطمئن نبودم بتوانم انجامش بدهم؛ هنوز می‌خواستم درباره‌اش حرف بزنیم.",
+          "therapistText": "درست است؛ هنوز به توافق نرسیده بودیم. قبل از برنامه تازه، همان نگرانی را روشن کنیم.",
           "record": "هیچ نتیجه‌ای از تکلیف ناپذیرفته ساخته نشود."
         },
         "unknown": {
@@ -3461,8 +3611,8 @@
               "currentReport.status=unknown"
             ]
           },
-          "patientText": "جزئیاتش را مطمئن نیستم؛ نمی‌خواهم چیزی را از روی حدس بگویم.",
-          "therapistText": "درباره «نسخه شب شلوغ و اثر واقعی آن بر خواب/حال روز» فقط آنچه واقعاً ثبت شده می‌خوانیم؛ اگر روشن نشد امروز دوباره توافق می‌کنیم.",
+          "patientText": "چیزی نوشته‌ام ولی کامل نیست؛ می‌خواهم با هم ببینیم چه اتفاقی افتاد.",
+          "therapistText": "یادداشت قبلی را با هم مرور می‌کنیم و از چیزی که یادتان هست شروع می‌کنیم؛ لازم نیست چیزی را حدس بزنید.",
           "record": "نامعلوم و نیاز به روشن‌سازی باقی بماند."
         }
       },
@@ -3470,16 +3620,22 @@
         {
           "id": "P4-W7-SHI-08-OPEN",
           "kind": "exchange",
-          "therapistText": "خوش آمدید. از آخرین دیدار تا امروز چه چیزی بیشتر ذهنتان را مشغول کرده؟",
+          "therapistText": "خوش آمدید شیوا. امروز خواب شب و توان روز را با هم مرور کنیم؛ کدام تغییر به زندگی‌تان کمک کرده و چه نیاز مهمی هنوز مانده؟",
           "patientText": "می‌خواهم جمع‌بندی‌مان فقط درباره تعداد شب‌های خوب نباشد؛ روزها و کارم هم مهم‌اند."
         },
         {
           "id": "P4-W7-SHI-08-BRIDGE",
           "kind": "exchange",
-          "therapistText": "قبل از ادامه، یادداشت قرار قبلی را با تجربه این فاصله کنار هم بگذاریم.",
+          "therapistText": "از شبی که زمان پایان کار را مشخص کردید شروع کنیم. بعد از آن دوباره سراغ پیام‌ها رفتید یا توانستید کار را کنار بگذارید؟",
           "patientTextFrom": "entryVariants[selected].patientText",
           "therapistFollowupFrom": "entryVariants[selected].therapistText",
           "renderRule": "فقط یک نسخه کامل از شاخه ورودی نمایش داده شود؛ جمله جایگزین عمومی یا گزارش موفقیت خودکار نمایش داده نشود."
+        },
+        {
+          "id": "P4-W7-SHI-08-AGENDA",
+          "kind": "exchange",
+          "therapistText": "روند خواب، فرصت، حال روز و آنچه واقعاً دریافت کرده‌اید را کنار هم می‌گذاریم و ادامه را روشن می‌کنیم.",
+          "patientText": "برایم فقط ساعت خواب مهم نیست؛ اینکه روز بعد بتوانم کار کنم هم مهم است."
         },
         {
           "id": "P4-W7-SHI-08-Q01",
@@ -3501,7 +3657,7 @@
                 "question": "P4-W7-SHI-08-Q01",
                 "choice": "P4-W7-SHI-08-Q01-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -3519,7 +3675,7 @@
                 "question": "P4-W7-SHI-08-Q01",
                 "choice": "P4-W7-SHI-08-Q01-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -3537,7 +3693,7 @@
                 "question": "P4-W7-SHI-08-Q01",
                 "choice": "P4-W7-SHI-08-Q01-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
@@ -3565,7 +3721,7 @@
                 "question": "P4-W7-SHI-08-Q02",
                 "choice": "P4-W7-SHI-08-Q02-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -3583,7 +3739,7 @@
                 "question": "P4-W7-SHI-08-Q02",
                 "choice": "P4-W7-SHI-08-Q02-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -3601,7 +3757,7 @@
                 "question": "P4-W7-SHI-08-Q02",
                 "choice": "P4-W7-SHI-08-Q02-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
@@ -3610,50 +3766,44 @@
           "clinicalPurpose": "کارکرد و ایمنی مستقل از صرف زمان خواب بررسی می‌شوند."
         },
         {
-          "id": "P4-W7-SHI-08-AGENDA",
-          "kind": "exchange",
-          "therapistText": "روند خواب، فرصت، حال روز و آنچه واقعاً دریافت کرده‌اید را کنار هم می‌گذاریم و ادامه را روشن می‌کنیم.",
-          "patientText": "برایم فقط ساعت خواب مهم نیست؛ اینکه روز بعد بتوانم کار کنم هم مهم است."
-        },
-        {
           "id": "P4-W7-SHI-08-Q03",
           "kind": "decision",
           "phase": "clinical_work",
-          "cue": "کدام بخش درمان را واقعاً انجام داده‌ایم؟",
+          "cue": "الان بهتر می‌دانم چه چیزهایی بیدارم نگه می‌دارد، ولی هنوز همه‌اش را نمی‌توانم عوض کنم.",
           "choices": [
             {
               "id": "P4-W7-SHI-08-Q03-P",
-              "text": "ثبت، مرزبندی کاری و کار روی تقلا/پیش‌بینی را فقط به اندازه اجراشده می‌شماریم؛ دوره کامل فرض نمی‌کنیم.",
-              "reply": "می‌خواهم بدانم برای آن قسمت‌هایی که هنوز سخت‌اند چه کاری مانده.",
+              "text": "از تغییرهایی که امتحان کردید کدام عملی‌تر بود و کدام هنوز کمک کافی نکرده؟ روی ثبت خواب، مرز کار و نگرانی‌ها کار کرده‌ایم؛ برای بخش باقی لازم است تصمیم مشخصی بگیریم.",
+              "reply": "کار را کمتر به تخت می‌برم، ولی شب پرکار هنوز گیر می‌کنم؛ می‌خواهم بدانم برای آن چه می‌شود کرد.",
               "quality": "appropriate",
               "supervisorReason": "دفتر دوز و جزء واقعی جای برچسب کلی می‌آید.",
               "effects": [
                 "store_selected_text_and_actual_reply"
               ],
-              "supervisorAlternative": "ثبت، مرزبندی کاری و کار روی تقلا/پیش‌بینی را فقط به اندازه اجراشده می‌شماریم؛ دوره کامل فرض نمی‌کنیم.",
+              "supervisorAlternative": "از تغییرهایی که امتحان کردید کدام عملی‌تر بود و کدام هنوز کمک کافی نکرده؟ روی ثبت خواب، مرز کار و نگرانی‌ها کار کرده‌ایم؛ برای بخش باقی لازم است تصمیم مشخصی بگیریم.",
               "evidenceBinding": {
                 "question": "P4-W7-SHI-08-Q03",
                 "choice": "P4-W7-SHI-08-Q03-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
               "id": "P4-W7-SHI-08-Q03-C",
-              "text": "هر جلسه یعنی یک جلسه کاملCBT-I.",
-              "reply": "محتواها متفاوت بود.",
+              "text": "چون چند جلسه درباره خواب صحبت کرده‌ایم، دیگر همه درمان لازم را گرفته‌اید.",
+              "reply": "پس این مشکلی که هنوز دارم چه؟ فکر می‌کردم بتوانیم راه دیگری هم بررسی کنیم.",
               "quality": "partial",
-              "supervisorReason": "پاسخ انتخاب‌شده «هر جلسه یعنی یک جلسه کاملCBT-I.» بخشی از موضوع را می‌گیرد، اما واکنش «محتواها متفاوت بود.» محدودیت آن را نشان می‌دهد. نکته لازم برای اصلاح: دفتر دوز و جزء واقعی جای برچسب کلی می‌آید.",
+              "supervisorReason": "پاسخ انتخاب‌شده «چون چند جلسه درباره خواب صحبت کرده‌ایم، دیگر همه درمان لازم را گرفته‌اید.» بخشی از موضوع را می‌گیرد، اما واکنش «پس این مشکلی که هنوز دارم چه؟ فکر می‌کردم بتوانیم راه دیگری هم بررسی کنیم.» محدودیت آن را نشان می‌دهد. نکته لازم برای اصلاح: دفتر دوز و جزء واقعی جای برچسب کلی می‌آید.",
               "effects": [
                 "store_selected_text_and_actual_reply",
                 "review_in_weekly_supervision"
               ],
-              "supervisorAlternative": "ثبت، مرزبندی کاری و کار روی تقلا/پیش‌بینی را فقط به اندازه اجراشده می‌شماریم؛ دوره کامل فرض نمی‌کنیم.",
+              "supervisorAlternative": "از تغییرهایی که امتحان کردید کدام عملی‌تر بود و کدام هنوز کمک کافی نکرده؟ روی ثبت خواب، مرز کار و نگرانی‌ها کار کرده‌ایم؛ برای بخش باقی لازم است تصمیم مشخصی بگیریم.",
               "evidenceBinding": {
                 "question": "P4-W7-SHI-08-Q03",
                 "choice": "P4-W7-SHI-08-Q03-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -3661,17 +3811,17 @@
               "text": "فقط اسم روش را ثبت کنیم.",
               "reply": "اسمش را که بدانم کافی نیست؛ می‌خواهم بفهمم چه کمکی می‌گیرم.",
               "quality": "problematic",
-              "supervisorReason": "در برابر «کدام بخش درمان را واقعاً انجام داده‌ایم؟»، انتخاب «فقط اسم روش را ثبت کنیم.» به واکنش «اسمش را که بدانم کافی نیست؛ می‌خواهم بفهمم چه کمکی می‌گیرم.» منجر شد. این انتخاب با اصل زیر تعارض دارد: دفتر دوز و جزء واقعی جای برچسب کلی می‌آید.",
+              "supervisorReason": "در برابر «الان بهتر می‌دانم چه چیزهایی بیدارم نگه می‌دارد، ولی هنوز همه‌اش را نمی‌توانم عوض کنم.»، انتخاب «فقط اسم روش را ثبت کنیم.» به واکنش «اسمش را که بدانم کافی نیست؛ می‌خواهم بفهمم چه کمکی می‌گیرم.» منجر شد. این انتخاب با اصل زیر تعارض دارد: دفتر دوز و جزء واقعی جای برچسب کلی می‌آید.",
               "effects": [
                 "store_selected_text_and_actual_reply",
                 "review_in_weekly_supervision"
               ],
-              "supervisorAlternative": "ثبت، مرزبندی کاری و کار روی تقلا/پیش‌بینی را فقط به اندازه اجراشده می‌شماریم؛ دوره کامل فرض نمی‌کنیم.",
+              "supervisorAlternative": "از تغییرهایی که امتحان کردید کدام عملی‌تر بود و کدام هنوز کمک کافی نکرده؟ روی ثبت خواب، مرز کار و نگرانی‌ها کار کرده‌ایم؛ برای بخش باقی لازم است تصمیم مشخصی بگیریم.",
               "evidenceBinding": {
                 "question": "P4-W7-SHI-08-Q03",
                 "choice": "P4-W7-SHI-08-Q03-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
@@ -3687,19 +3837,19 @@
           "choices": [
             {
               "id": "P4-W7-SHI-08-Q04-P",
-              "text": "اجرای واقعی، پاسخ، عوامل جسمی و ترجیح را با سوپرویژن مرور می‌کنیم؛ تکرار خودکار کافی نیست.",
+              "text": "می‌بینیم چه چیزی واقعاً اجرا شده، چه اثری داشته و وضعیت جسمی چه نقشی دارد. با نظر شما و دکتر شعبانی تصمیم می‌گیریم همین کار را تنظیم کنیم یا کمک دیگری اضافه شود.",
               "reply": "می‌خواهم دلیل انتخاب بعد را بدانم.",
               "quality": "appropriate",
               "supervisorReason": "عدم پاسخ موجب بازبینی صورت‌بندی می‌شود.",
               "effects": [
                 "store_selected_text_and_actual_reply"
               ],
-              "supervisorAlternative": "اجرای واقعی، پاسخ، عوامل جسمی و ترجیح را با سوپرویژن مرور می‌کنیم؛ تکرار خودکار کافی نیست.",
+              "supervisorAlternative": "می‌بینیم چه چیزی واقعاً اجرا شده، چه اثری داشته و وضعیت جسمی چه نقشی دارد. با نظر شما و دکتر شعبانی تصمیم می‌گیریم همین کار را تنظیم کنیم یا کمک دیگری اضافه شود.",
               "evidenceBinding": {
                 "question": "P4-W7-SHI-08-Q04",
                 "choice": "P4-W7-SHI-08-Q04-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -3712,12 +3862,12 @@
                 "store_selected_text_and_actual_reply",
                 "review_in_weekly_supervision"
               ],
-              "supervisorAlternative": "اجرای واقعی، پاسخ، عوامل جسمی و ترجیح را با سوپرویژن مرور می‌کنیم؛ تکرار خودکار کافی نیست.",
+              "supervisorAlternative": "می‌بینیم چه چیزی واقعاً اجرا شده، چه اثری داشته و وضعیت جسمی چه نقشی دارد. با نظر شما و دکتر شعبانی تصمیم می‌گیریم همین کار را تنظیم کنیم یا کمک دیگری اضافه شود.",
               "evidenceBinding": {
                 "question": "P4-W7-SHI-08-Q04",
                 "choice": "P4-W7-SHI-08-Q04-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -3730,12 +3880,12 @@
                 "store_selected_text_and_actual_reply",
                 "review_in_weekly_supervision"
               ],
-              "supervisorAlternative": "اجرای واقعی، پاسخ، عوامل جسمی و ترجیح را با سوپرویژن مرور می‌کنیم؛ تکرار خودکار کافی نیست.",
+              "supervisorAlternative": "می‌بینیم چه چیزی واقعاً اجرا شده، چه اثری داشته و وضعیت جسمی چه نقشی دارد. با نظر شما و دکتر شعبانی تصمیم می‌گیریم همین کار را تنظیم کنیم یا کمک دیگری اضافه شود.",
               "evidenceBinding": {
                 "question": "P4-W7-SHI-08-Q04",
                 "choice": "P4-W7-SHI-08-Q04-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
@@ -3763,7 +3913,7 @@
                 "question": "P4-W7-SHI-08-Q05",
                 "choice": "P4-W7-SHI-08-Q05-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -3781,7 +3931,7 @@
                 "question": "P4-W7-SHI-08-Q05",
                 "choice": "P4-W7-SHI-08-Q05-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -3799,7 +3949,7 @@
                 "question": "P4-W7-SHI-08-Q05",
                 "choice": "P4-W7-SHI-08-Q05-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
@@ -3827,7 +3977,7 @@
                 "question": "P4-W7-SHI-08-Q06",
                 "choice": "P4-W7-SHI-08-Q06-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -3845,7 +3995,7 @@
                 "question": "P4-W7-SHI-08-Q06",
                 "choice": "P4-W7-SHI-08-Q06-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -3863,7 +4013,7 @@
                 "question": "P4-W7-SHI-08-Q06",
                 "choice": "P4-W7-SHI-08-Q06-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
@@ -3874,7 +4024,7 @@
         {
           "id": "P4-W7-SHI-08-REFLECT",
           "kind": "exchange",
-          "therapistText": "اگر بخواهید مهم‌ترین نگرانی امروزتان را در یک جمله بگویید، چیست؟",
+          "therapistText": "از چیزی که همین‌جا بررسی کردیم چه برداشتی دارید؟ می‌خواهم پیش از برنامه بعد، نگاه شما را بشنوم.",
           "patientText": "می‌خواهم جمع‌بندی فقط یک برچسب خوب یا بد نباشد."
         },
         {
@@ -3885,19 +4035,19 @@
           "choices": [
             {
               "id": "P4-W7-SHI-08-Q07-P",
-              "text": "هدف باز، داده‌های خواب، مداخلات واقعی و توصیه‌های مرتبط با رضایت شما؛ نتیجه نامعلوم همان نامعلوم می‌ماند.",
+              "text": "با اجازه شما، خلاصه خواب و حال روز، کارهایی که امتحان کرده‌اید و مسائل باقی را منتقل می‌کنیم. اگر درباره چیزی هنوز جواب نداریم، همان را روشن می‌نویسیم.",
               "reply": "خوب است مجبور نباشم همه چیز را از اول بازگو کنم.",
               "quality": "appropriate",
               "supervisorReason": "خلاصه بالینی قابل استفاده انتقال پیدا می‌کند.",
               "effects": [
                 "store_selected_text_and_actual_reply"
               ],
-              "supervisorAlternative": "هدف باز، داده‌های خواب، مداخلات واقعی و توصیه‌های مرتبط با رضایت شما؛ نتیجه نامعلوم همان نامعلوم می‌ماند.",
+              "supervisorAlternative": "با اجازه شما، خلاصه خواب و حال روز، کارهایی که امتحان کرده‌اید و مسائل باقی را منتقل می‌کنیم. اگر درباره چیزی هنوز جواب نداریم، همان را روشن می‌نویسیم.",
               "evidenceBinding": {
                 "question": "P4-W7-SHI-08-Q07",
                 "choice": "P4-W7-SHI-08-Q07-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -3910,12 +4060,12 @@
                 "store_selected_text_and_actual_reply",
                 "review_in_weekly_supervision"
               ],
-              "supervisorAlternative": "هدف باز، داده‌های خواب، مداخلات واقعی و توصیه‌های مرتبط با رضایت شما؛ نتیجه نامعلوم همان نامعلوم می‌ماند.",
+              "supervisorAlternative": "با اجازه شما، خلاصه خواب و حال روز، کارهایی که امتحان کرده‌اید و مسائل باقی را منتقل می‌کنیم. اگر درباره چیزی هنوز جواب نداریم، همان را روشن می‌نویسیم.",
               "evidenceBinding": {
                 "question": "P4-W7-SHI-08-Q07",
                 "choice": "P4-W7-SHI-08-Q07-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -3928,12 +4078,12 @@
                 "store_selected_text_and_actual_reply",
                 "review_in_weekly_supervision"
               ],
-              "supervisorAlternative": "هدف باز، داده‌های خواب، مداخلات واقعی و توصیه‌های مرتبط با رضایت شما؛ نتیجه نامعلوم همان نامعلوم می‌ماند.",
+              "supervisorAlternative": "با اجازه شما، خلاصه خواب و حال روز، کارهایی که امتحان کرده‌اید و مسائل باقی را منتقل می‌کنیم. اگر درباره چیزی هنوز جواب نداریم، همان را روشن می‌نویسیم.",
               "evidenceBinding": {
                 "question": "P4-W7-SHI-08-Q07",
                 "choice": "P4-W7-SHI-08-Q07-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
@@ -3949,19 +4099,19 @@
           "choices": [
             {
               "id": "P4-W7-SHI-08-Q08-P",
-              "text": "اگر فعال بماند، روز۵۴ مرور نزدیک/هماهنگی خدمت داریم؛ اگر پایان یا تحویل واقعی شد نوبت درمانی ساختگی ثبت نمی‌کنیم.",
-              "reply": "این تفاوت‌ها را فهمیدم.",
+              "text": "اگر درمان همین‌جا ادامه دارد، هفته آینده برای مشکل باقی وقت داریم. اگر تا آن موقع نوبت همکار دیگری مشخص شد، هماهنگ می‌کنیم چه کسی چه بخشی را پیگیری کند.",
+              "reply": "این‌طوری می‌دانم تا روشن‌شدن مسیر کجا برگردم؛ بین دو قرار معطل نمی‌مانم.",
               "quality": "appropriate",
               "supervisorReason": "نیاز فعال با موعد واقعی و مسئولیت روشن همراه است.",
               "effects": [
                 "store_selected_text_and_actual_reply"
               ],
-              "supervisorAlternative": "اگر فعال بماند، روز۵۴ مرور نزدیک/هماهنگی خدمت داریم؛ اگر پایان یا تحویل واقعی شد نوبت درمانی ساختگی ثبت نمی‌کنیم.",
+              "supervisorAlternative": "اگر درمان همین‌جا ادامه دارد، هفته آینده برای مشکل باقی وقت داریم. اگر تا آن موقع نوبت همکار دیگری مشخص شد، هماهنگ می‌کنیم چه کسی چه بخشی را پیگیری کند.",
               "evidenceBinding": {
                 "question": "P4-W7-SHI-08-Q08",
                 "choice": "P4-W7-SHI-08-Q08-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -3974,12 +4124,12 @@
                 "store_selected_text_and_actual_reply",
                 "review_in_weekly_supervision"
               ],
-              "supervisorAlternative": "اگر فعال بماند، روز۵۴ مرور نزدیک/هماهنگی خدمت داریم؛ اگر پایان یا تحویل واقعی شد نوبت درمانی ساختگی ثبت نمی‌کنیم.",
+              "supervisorAlternative": "اگر درمان همین‌جا ادامه دارد، هفته آینده برای مشکل باقی وقت داریم. اگر تا آن موقع نوبت همکار دیگری مشخص شد، هماهنگ می‌کنیم چه کسی چه بخشی را پیگیری کند.",
               "evidenceBinding": {
                 "question": "P4-W7-SHI-08-Q08",
                 "choice": "P4-W7-SHI-08-Q08-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -3992,12 +4142,12 @@
                 "store_selected_text_and_actual_reply",
                 "review_in_weekly_supervision"
               ],
-              "supervisorAlternative": "اگر فعال بماند، روز۵۴ مرور نزدیک/هماهنگی خدمت داریم؛ اگر پایان یا تحویل واقعی شد نوبت درمانی ساختگی ثبت نمی‌کنیم.",
+              "supervisorAlternative": "اگر درمان همین‌جا ادامه دارد، هفته آینده برای مشکل باقی وقت داریم. اگر تا آن موقع نوبت همکار دیگری مشخص شد، هماهنگ می‌کنیم چه کسی چه بخشی را پیگیری کند.",
               "evidenceBinding": {
                 "question": "P4-W7-SHI-08-Q08",
                 "choice": "P4-W7-SHI-08-Q08-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
@@ -4008,11 +4158,11 @@
         {
           "id": "P4-W7-SHI-08-SUMMARY",
           "kind": "exchange",
-          "therapistText": "از جمع‌بندی امروز چیزی مانده که درست نفهمیده باشم یا نگفته باشید؟",
-          "patientText": "همین که گفتیم: می‌خواهم جمع‌بندی فقط یک برچسب خوب یا بد نباشد.",
+          "therapistText": "چند جزء شناختی و رفتاری خواب را کار کرده‌ایم؛ این با دریافت کامل یک دوره درمان تخصصی بی‌خوابی یکی نیست. ادامه یا پایان را با مشکل باقی، اثر واقعی برنامه و نظر شما انتخاب می‌کنیم. این جمع‌بندی با تجربه شما جور است یا نکته مهمی جا مانده؟",
+          "patientText": "می‌خواهم جمع‌بندی فقط یک برچسب خوب یا بد نباشد.",
           "patientVariants": {
-            "needs_correction": "یک بخشش برای من هنوز روشن نیست؛ می‌خواهم قبل از رفتن دوباره درباره همان حرف بزنیم.",
-            "declines_next_task": "در مورد کاری که برای فاصله بعد گفتیم هنوز تصمیم نگرفته‌ام؛ نمی‌خواهم موافقت فرض شود."
+            "needs_correction": "یک بخش از حرفم درست منتقل نشده؛ می‌خواهم پیش از رفتن آن را روشن کنم.",
+            "declines_next_task": "این بخش از برنامه هنوز برایم سخت است. فعلاً می‌خواهم روی دلیل تردیدم کار کنیم."
           },
           "renderRule": "اگرمراجع تکلیفرا نپذیرفته، شاخهdeclines_next_task بر متن پایه مقدم است؛ درمانگر انتخاب/مانع را روشن و تکلیف را declinedیاpendingثبتکند."
         },
@@ -4024,8 +4174,8 @@
           "variants": {
             "task_declined": {
               "when": "nextTask.status IN [declined,pending]",
-              "therapistText": "کاری را که نپذیرفته‌اید به‌عنوان تکلیف نمی‌گذاریم. دلیل تردیدتان در جمع‌بندی می‌ماند و درباره قدم بعد با خودتان تصمیم می‌گیریم. زمان تماس یا قرار بعد را پیش از رفتن روشن می‌کنیم.",
-              "patientText": "ممنون؛ برایم مهم بود بتوانم بگویم هنوز آماده آن کار نیستم."
+              "therapistText": "فعلاً آن تغییر را قطعی نمی‌گذاریم. دفعه بعد از همان شب‌هایی می‌گویید که کار یا نگرانی خواب را سخت کرد؛ پیگیری تعادل هم جدا ادامه دارد.",
+              "patientText": "دفعه بعد از همان شبی می‌گویم که برنامه با کارم جور نشد."
             },
             "shared_ending": {
               "when": "exit.status=closed_by_shared_goal_review",
@@ -4044,11 +4194,21 @@
             "task_declined",
             "base"
           ],
-          "renderRule": "فقط شاخه معتبر خروج نمایش داده شود؛ پایان/تحویل از تعدادجلسه یا امتیاز ساخته نشود. تاریخ دقیق درcalendarmetadataاست."
+          "renderRule": "فقط شاخه معتبر خروج نمایش داده شود؛ پایان/تحویل از تعدادجلسه یا امتیاز ساخته نشود. تاریخ دقیق درcalendarmetadataاست.",
+          "appointmentVariants": {
+            "agreed": {
+              "therapistText": "در دیدار بعد هدف باقی و اثر تغییرها بر خواب و حال روزتان را مرور می‌کنیم. اگر ادامه نزد همکار دیگری هماهنگ شد، با اطلاع و رضایت شما نقش هرکس روشن می‌شود؛ یادداشت‌های این مسیر همراه ادامه کار می‌ماند.",
+              "patientText": "خوب است که هم خواب و هم توان روزم دیده شود؛ نمی‌خواهم بین دو برنامه معطل بمانم."
+            },
+            "pending": {
+              "therapistText": "یادداشت هدف باقی حفظ می‌شود، ولی وقت بعد هنوز قطعی نشده است. برای زمان مناسب با پذیرش هماهنگ کنید؛ اگر نوبت همکار دیگری مشخص شد هم به ما خبر بدهید تا مسیر ادامه روشن بماند.",
+              "patientText": "هنوز روزش را نمی‌توانم قطعی کنم؛ برای هماهنگی با پذیرش تماس می‌گیرم."
+            }
+          }
         }
       ],
       "exit": {
-        "proposedTask": "ادامه هدف‌مند یا حفظ دستاورد بر اساس وضعیت واقعی؛ انتقال محدود و رضایت‌مند در صورت خدمت تخصصی.",
+        "proposedTask": "اگر درمان ادامه دارد، همان تغییر مشخصی را که برای خواب و روزتان مفیدتر و قابل اجرا بود نگه دارید و یک شب دشوار را هم ثبت کنید. اگر با پایان مشترک یا انتقال موافق شدیم، برنامه حفظ دستاورد یا زمان و مسئول ادامه درمان را روشن می‌کنیم؛ بدون پذیرش واقعی، انتقال را انجام‌شده حساب نمی‌کنیم.",
         "agreementRequired": true,
         "continuation": "در شاخه فعال، روز۵۴ پنجره مرور/هماهنگی لازم است؛ تا پذیرش واقعی خدمت جدید، مسئولیت جاری روشن می‌ماند. در پایان مشترک راه بازگشت حفظ می‌شود.",
         "recordOnlyIfDisclosed": [
@@ -4069,7 +4229,27 @@
       },
       "priorTaskInPatientLanguage": "نسخه شب شلوغ و اثر واقعی آن بر خواب/حال روز",
       "entryVariantSelection": "یکی از پنج شاخه از توافق و گزارش واقعیِ تألیفی امروز انتخاب و ثبت شود؛ انتخاب حرفه‌ای بازیکن نباید completed بسازد. در entry.no_agreement/unknown هیچ خروجی قدیمی فرض نشود.",
-      "patientOutcomeDesign": "done/partial/not_done پاسخ‌های ممکنِ تازه تألیفی‌اند، نه داده فصل قبل. fixture وضعیت را مستقل از امتیاز و پیش از سؤال بازیکن تعیین می‌کند؛ هیچ variant صرفاً برای پاداش انتخاب درست فعال نمی‌شود."
+      "patientOutcomeDesign": "done/partial/not_done پاسخ‌های ممکنِ تازه تألیفی‌اند، نه داده فصل قبل. fixture وضعیت را مستقل از امتیاز و پیش از سؤال بازیکن تعیین می‌کند؛ هیچ variant صرفاً برای پاداش انتخاب درست فعال نمی‌شود.",
+      "taskAgreement": {
+        "proposal": "اگر درمان ادامه دارد، همان تغییر مشخصی را که برای خواب و روزتان مفیدتر و قابل اجرا بود نگه دارید و یک شب دشوار را هم ثبت کنید. اگر با پایان مشترک یا انتقال موافق شدیم، برنامه حفظ دستاورد یا زمان و مسئول ادامه درمان را روشن می‌کنیم؛ بدون پذیرش واقعی، انتقال را انجام‌شده حساب نمی‌کنیم.",
+        "playerChoices": {
+          "accepted": {
+            "text": "اگر با این برنامه موافقید، در موقعیت واقعی از کجا شروع می‌کنید؟",
+            "reply": "تغییری را که واقعاً می‌توانم ادامه بدهم نگه می‌دارم و شب دشوار را هم می‌نویسم."
+          },
+          "modify": {
+            "text": "قبل از قرارگذاشتن، کدام بخش این برنامه در زندگی واقعی برایتان سخت یا مبهم است؟",
+            "reply": "می‌ترسم از یک شب بد نتیجه بگیرم همه تغییرها بی‌فایده بوده.",
+            "followup": "پس همین نگرانی را در برنامه نگه می‌داریم. فعلاً از شما اجرای کامل این پیشنهاد را نمی‌خواهم؛ در دیدار بعد از همان موقعیتی شروع می‌کنیم که کار یا نگرانی وارد زمان خواب شد."
+          },
+          "declined": {
+            "text": "مایلید این برنامه را امتحان کنید، یا فعلاً ترجیح می‌دهید درباره مانعش بیشتر صحبت کنیم؟",
+            "reply": "فعلاً نمی‌توانم برای این برنامه قول بدهم؛ شرایط کار و خوابم با آن جور نیست.",
+            "followup": "ممنون که روشن گفتید. آن تمرین فعلاً کنار می‌ماند؛ نگرانی‌ای که گفتید موضوع ادامه کار ماست. برای نوبت بعد لازم نیست نتیجه انجام این تمرین بیاورید."
+          }
+        }
+      },
+      "playerFocus": "مرور خواب و حال روز، نیاز باقی و تصمیم درباره ادامه یا هماهنگی خدمت دیگر."
     },
     {
       "id": "P4-SHI-ACTIVE-D54",
@@ -4092,7 +4272,7 @@
             ]
           },
           "patientText": "هدف باقی را نوشتم؛ پاسخ هماهنگی را هم بدون اضافه کردن چیزی آورده‌ام.",
-          "therapistText": "همان یک بار را کمی باز کنید؛ چه کردید و چه چیزی را واقعاً دیدید؟",
+          "therapistText": "از همان تجربه شروع کنیم. چه چیزی کمک کرد و کدام قسمت هنوز سخت بود؟",
           "record": "فقط گزارش تازه افشاشده و نتیجه محدود آن؛ بدون تعمیم به همه هفته."
         },
         "partial": {
@@ -4103,7 +4283,7 @@
             ]
           },
           "patientText": "پیگیری کردم ولی هنوز پاسخ روشنی درباره پذیرش ندارم.",
-          "therapistText": "از همان نقطه‌ای که مسیر عوض شد بگویید؛ چه فکر یا مانعی پیش آمد؟",
+          "therapistText": "همان بخشی که انجام شد را می‌شنوم. درست در جایی که ادامه‌دادن سخت شد چه پیش آمد؟",
           "record": "جزء اجراشده، توقف و مانع جدا؛ کامل/صفر فرض نشود."
         },
         "notDone": {
@@ -4114,7 +4294,7 @@
             ]
           },
           "patientText": "نگران بودم مراجعه به فرد دیگر یعنی شما از من ناامید شده‌اید.",
-          "therapistText": "این مانع را جدی بگیریم؛ برای شما خودِ قرار روشن و قابل قبول بود یا نیاز به تغییر دارد؟",
+          "therapistText": "می‌خواهم بفهمم چه چیزی مانع شد؛ مشکل از روشن‌نبودن برنامه بود یا در موقعیت واقعی اتفاق دیگری افتاد؟",
           "record": "مانع فعلی/ترجیح/ابهام، نه برچسب عدم همکاری."
         },
         "notAgreed": {
@@ -4124,8 +4304,8 @@
               "previousAgreement.matchesTask=false"
             ]
           },
-          "patientText": "قرارمان این نبود؛ چیزی که من پذیرفتم فرق داشت.",
-          "therapistText": "پس «هدف باقی در خواب و وضعیت واقعی هماهنگی تخصصی» را تکلیف انجام‌نشده حساب نمی‌کنیم؛ قرار واقعی شما را از یادداشت و یاد خودتان روشن کنیم.",
+          "patientText": "با شرایط کارم مطمئن نبودم بتوانم انجامش بدهم؛ هنوز می‌خواستم درباره‌اش حرف بزنیم.",
+          "therapistText": "درست است؛ هنوز به توافق نرسیده بودیم. قبل از برنامه تازه، همان نگرانی را روشن کنیم.",
           "record": "هیچ نتیجه‌ای از تکلیف ناپذیرفته ساخته نشود."
         },
         "unknown": {
@@ -4135,8 +4315,8 @@
               "currentReport.status=unknown"
             ]
           },
-          "patientText": "جزئیاتش را مطمئن نیستم؛ نمی‌خواهم چیزی را از روی حدس بگویم.",
-          "therapistText": "درباره «هدف باقی در خواب و وضعیت واقعی هماهنگی تخصصی» فقط آنچه واقعاً ثبت شده می‌خوانیم؛ اگر روشن نشد امروز دوباره توافق می‌کنیم.",
+          "patientText": "دقیق یادم نیست قرارمان چه بود؛ یادداشتم را هم کامل نکرده‌ام.",
+          "therapistText": "یادداشت قبلی را با هم مرور می‌کنیم و از چیزی که یادتان هست شروع می‌کنیم؛ لازم نیست چیزی را حدس بزنید.",
           "record": "نامعلوم و نیاز به روشن‌سازی باقی بماند."
         }
       },
@@ -4144,16 +4324,22 @@
         {
           "id": "P4-SHI-ACTIVE-D54-OPEN",
           "kind": "exchange",
-          "therapistText": "خوش آمدید. از آخرین دیدار تا امروز چه چیزی بیشتر ذهنتان را مشغول کرده؟",
+          "therapistText": "شیوا، از روزهای اخیر چه چیزی هنوز بیشتر اذیتتان می‌کند؟ اگر درباره ادامه با درمانگر خواب نگرانی یا سؤال دارید، همان را هم می‌شنوم.",
           "patientText": "هنوز برای شب‌های پرکار و فکر فردا کمک می‌خواهم؛ ترجیح می‌دهم قرار بعد معلوم باشد."
         },
         {
           "id": "P4-SHI-ACTIVE-D54-BRIDGE",
           "kind": "exchange",
-          "therapistText": "قبل از ادامه، یادداشت قرار قبلی را با تجربه این فاصله کنار هم بگذاریم.",
+          "therapistText": "درباره هدفی که هنوز باز مانده و پاسخ واقعیِ پیگیری تخصصی بگویید. هنوز وقت یا پذیرش قطعی نشده باشد، همان را می‌نویسیم.",
           "patientTextFrom": "entryVariants[selected].patientText",
           "therapistFollowupFrom": "entryVariants[selected].therapistText",
           "renderRule": "فقط یک نسخه کامل از شاخه ورودی نمایش داده شود؛ جمله جایگزین عمومی یا گزارش موفقیت خودکار نمایش داده نشود."
+        },
+        {
+          "id": "P4-SHI-ACTIVE-D54-AGENDA",
+          "kind": "exchange",
+          "therapistText": "امروز یک مانع باقی را کار می‌کنیم و برنامه ادامه یا هماهنگی خدمت تخصصی را روشن می‌گذاریم.",
+          "patientText": "هم درباره مانع خواب حرف بزنیم هم اینکه پیگیری بعدی‌ام دقیقاً از کجاست."
         },
         {
           "id": "P4-SHI-ACTIVE-D54-Q01",
@@ -4175,7 +4361,7 @@
                 "question": "P4-SHI-ACTIVE-D54-Q01",
                 "choice": "P4-SHI-ACTIVE-D54-Q01-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -4193,7 +4379,7 @@
                 "question": "P4-SHI-ACTIVE-D54-Q01",
                 "choice": "P4-SHI-ACTIVE-D54-Q01-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -4211,7 +4397,7 @@
                 "question": "P4-SHI-ACTIVE-D54-Q01",
                 "choice": "P4-SHI-ACTIVE-D54-Q01-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
@@ -4239,7 +4425,7 @@
                 "question": "P4-SHI-ACTIVE-D54-Q02",
                 "choice": "P4-SHI-ACTIVE-D54-Q02-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -4257,7 +4443,7 @@
                 "question": "P4-SHI-ACTIVE-D54-Q02",
                 "choice": "P4-SHI-ACTIVE-D54-Q02-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -4275,19 +4461,13 @@
                 "question": "P4-SHI-ACTIVE-D54-Q02",
                 "choice": "P4-SHI-ACTIVE-D54-Q02-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
           "guard": null,
           "transition": "پس از شنیدن پاسخ، مکث کوتاه و ادامه همین موضوع؛ توضیح آموزشی/اجبار به تکرار گزینه در جلسه نمایش داده نمی‌شود.",
           "clinicalPurpose": "نیازعملی و تلاشبرای یقین جدا می‌شوند."
-        },
-        {
-          "id": "P4-SHI-ACTIVE-D54-AGENDA",
-          "kind": "exchange",
-          "therapistText": "امروز یک مانع باقی را کار می‌کنیم و برنامه ادامه یا هماهنگی خدمت تخصصی را روشن می‌گذاریم.",
-          "patientText": "هم درباره مانع خواب حرف بزنیم هم اینکه پیگیری بعدی‌ام دقیقاً از کجاست."
         },
         {
           "id": "P4-SHI-ACTIVE-D54-Q03",
@@ -4309,7 +4489,7 @@
                 "question": "P4-SHI-ACTIVE-D54-Q03",
                 "choice": "P4-SHI-ACTIVE-D54-Q03-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -4327,7 +4507,7 @@
                 "question": "P4-SHI-ACTIVE-D54-Q03",
                 "choice": "P4-SHI-ACTIVE-D54-Q03-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -4345,7 +4525,7 @@
                 "question": "P4-SHI-ACTIVE-D54-Q03",
                 "choice": "P4-SHI-ACTIVE-D54-Q03-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
@@ -4373,7 +4553,7 @@
                 "question": "P4-SHI-ACTIVE-D54-Q04",
                 "choice": "P4-SHI-ACTIVE-D54-Q04-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -4391,7 +4571,7 @@
                 "question": "P4-SHI-ACTIVE-D54-Q04",
                 "choice": "P4-SHI-ACTIVE-D54-Q04-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -4409,7 +4589,7 @@
                 "question": "P4-SHI-ACTIVE-D54-Q04",
                 "choice": "P4-SHI-ACTIVE-D54-Q04-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
@@ -4437,7 +4617,7 @@
                 "question": "P4-SHI-ACTIVE-D54-Q05",
                 "choice": "P4-SHI-ACTIVE-D54-Q05-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -4455,7 +4635,7 @@
                 "question": "P4-SHI-ACTIVE-D54-Q05",
                 "choice": "P4-SHI-ACTIVE-D54-Q05-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -4473,7 +4653,7 @@
                 "question": "P4-SHI-ACTIVE-D54-Q05",
                 "choice": "P4-SHI-ACTIVE-D54-Q05-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
@@ -4489,19 +4669,19 @@
           "choices": [
             {
               "id": "P4-SHI-ACTIVE-D54-Q06-P",
-              "text": "تا پذیرش واقعی مسئولیت، پیگیری ما روشن می‌ماند؛ چه پاسخی واقعاً دریافت کرده‌اید؟",
+              "text": "تا وقتی نوبت و برنامه ادامه روشن نشده، پیگیری را همین‌جا نگه می‌داریم. آخرین جوابی که درباره گرفتن وقت دریافت کردید چه بود؟",
               "reply": "فقط گفته‌اند درخواست را گرفته‌اند؛ هنوز وقتی نداده‌اند که بروم.",
               "quality": "appropriate",
               "supervisorReason": "درخواست،پذیرش و درمان جدا ثبت می‌شوند.",
               "effects": [
                 "store_selected_text_and_actual_reply"
               ],
-              "supervisorAlternative": "تا پذیرش واقعی مسئولیت، پیگیری ما روشن می‌ماند؛ چه پاسخی واقعاً دریافت کرده‌اید؟",
+              "supervisorAlternative": "تا وقتی نوبت و برنامه ادامه روشن نشده، پیگیری را همین‌جا نگه می‌داریم. آخرین جوابی که درباره گرفتن وقت دریافت کردید چه بود؟",
               "evidenceBinding": {
                 "question": "P4-SHI-ACTIVE-D54-Q06",
                 "choice": "P4-SHI-ACTIVE-D54-Q06-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -4514,12 +4694,12 @@
                 "store_selected_text_and_actual_reply",
                 "review_in_weekly_supervision"
               ],
-              "supervisorAlternative": "تا پذیرش واقعی مسئولیت، پیگیری ما روشن می‌ماند؛ چه پاسخی واقعاً دریافت کرده‌اید؟",
+              "supervisorAlternative": "تا وقتی نوبت و برنامه ادامه روشن نشده، پیگیری را همین‌جا نگه می‌داریم. آخرین جوابی که درباره گرفتن وقت دریافت کردید چه بود؟",
               "evidenceBinding": {
                 "question": "P4-SHI-ACTIVE-D54-Q06",
                 "choice": "P4-SHI-ACTIVE-D54-Q06-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -4532,12 +4712,12 @@
                 "store_selected_text_and_actual_reply",
                 "review_in_weekly_supervision"
               ],
-              "supervisorAlternative": "تا پذیرش واقعی مسئولیت، پیگیری ما روشن می‌ماند؛ چه پاسخی واقعاً دریافت کرده‌اید؟",
+              "supervisorAlternative": "تا وقتی نوبت و برنامه ادامه روشن نشده، پیگیری را همین‌جا نگه می‌داریم. آخرین جوابی که درباره گرفتن وقت دریافت کردید چه بود؟",
               "evidenceBinding": {
                 "question": "P4-SHI-ACTIVE-D54-Q06",
                 "choice": "P4-SHI-ACTIVE-D54-Q06-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
@@ -4761,7 +4941,7 @@
         {
           "id": "P4-SHI-ACTIVE-D54-REFLECT",
           "kind": "exchange",
-          "therapistText": "اگر بخواهید مهم‌ترین نگرانی امروزتان را در یک جمله بگویید، چیست؟",
+          "therapistText": "پیش از انتخاب قدم بعد، کدام بخش این تجربه برایتان مهم‌تر یا هنوز مبهم است؟",
           "patientText": "می‌خواهم تا روشن شدن مسیر، ادامه‌ام معلوم باشد."
         },
         {
@@ -4784,7 +4964,7 @@
                 "question": "P4-SHI-ACTIVE-D54-Q07",
                 "choice": "P4-SHI-ACTIVE-D54-Q07-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -4802,7 +4982,7 @@
                 "question": "P4-SHI-ACTIVE-D54-Q07",
                 "choice": "P4-SHI-ACTIVE-D54-Q07-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -4820,7 +5000,7 @@
                 "question": "P4-SHI-ACTIVE-D54-Q07",
                 "choice": "P4-SHI-ACTIVE-D54-Q07-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
@@ -4848,7 +5028,7 @@
                 "question": "P4-SHI-ACTIVE-D54-Q08",
                 "choice": "P4-SHI-ACTIVE-D54-Q08-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -4866,7 +5046,7 @@
                 "question": "P4-SHI-ACTIVE-D54-Q08",
                 "choice": "P4-SHI-ACTIVE-D54-Q08-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             },
             {
@@ -4884,7 +5064,7 @@
                 "question": "P4-SHI-ACTIVE-D54-Q08",
                 "choice": "P4-SHI-ACTIVE-D54-Q08-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r233"
+                "clinicalRevision": "p4-r236"
               }
             }
           ],
@@ -4895,11 +5075,11 @@
         {
           "id": "P4-SHI-ACTIVE-D54-SUMMARY",
           "kind": "exchange",
-          "therapistText": "از جمع‌بندی امروز چیزی مانده که درست نفهمیده باشم یا نگفته باشید؟",
-          "patientText": "همین که گفتیم: می‌خواهم تا روشن شدن مسیر، ادامه‌ام معلوم باشد.",
+          "therapistText": "پیشنهاد کمک تخصصی به معنی ناامیدشدن از شما نیست. تا وقتی ادامه درمان واقعاً هماهنگ شود، روی هدف روشن فعلی کار می‌کنیم و نیاز خواب و تعادل را پیگیری می‌کنیم. این جمع‌بندی با تجربه شما جور است یا نکته مهمی جا مانده؟",
+          "patientText": "می‌خواهم تا روشن شدن مسیر، ادامه‌ام معلوم باشد.",
           "patientVariants": {
-            "needs_correction": "یک بخشش برای من هنوز روشن نیست؛ می‌خواهم قبل از رفتن دوباره درباره همان حرف بزنیم.",
-            "declines_next_task": "در مورد کاری که برای فاصله بعد گفتیم هنوز تصمیم نگرفته‌ام؛ نمی‌خواهم موافقت فرض شود."
+            "needs_correction": "یک بخش از حرفم درست منتقل نشده؛ می‌خواهم پیش از رفتن آن را روشن کنم.",
+            "declines_next_task": "این بخش از برنامه هنوز برایم سخت است. فعلاً می‌خواهم روی دلیل تردیدم کار کنیم."
           },
           "renderRule": "اگرمراجع تکلیفرا نپذیرفته، شاخهdeclines_next_task بر متن پایه مقدم است؛ درمانگر انتخاب/مانع را روشن و تکلیف را declinedیاpendingثبتکند."
         },
@@ -4911,8 +5091,8 @@
           "variants": {
             "task_declined": {
               "when": "nextTask.status IN [declined,pending]",
-              "therapistText": "کاری را که نپذیرفته‌اید به‌عنوان تکلیف نمی‌گذاریم. دلیل تردیدتان در جمع‌بندی می‌ماند و درباره قدم بعد با خودتان تصمیم می‌گیریم. زمان تماس یا قرار بعد را پیش از رفتن روشن می‌کنیم.",
-              "patientText": "ممنون؛ برایم مهم بود بتوانم بگویم هنوز آماده آن کار نیستم."
+              "therapistText": "فعلاً آن تغییر را قطعی نمی‌گذاریم. دفعه بعد از همان شب‌هایی می‌گویید که کار یا نگرانی خواب را سخت کرد؛ پیگیری تعادل هم جدا ادامه دارد.",
+              "patientText": "دفعه بعد از همان شبی می‌گویم که برنامه با کارم جور نشد."
             },
             "shared_ending": {
               "when": "exit.status=closed_by_shared_goal_review",
@@ -4931,11 +5111,21 @@
             "task_declined",
             "base"
           ],
-          "renderRule": "فقط شاخه معتبر خروج نمایش داده شود؛ پایان/تحویل از تعدادجلسه یا امتیاز ساخته نشود. تاریخ دقیق درcalendarmetadataاست."
+          "renderRule": "فقط شاخه معتبر خروج نمایش داده شود؛ پایان/تحویل از تعدادجلسه یا امتیاز ساخته نشود. تاریخ دقیق درcalendarmetadataاست.",
+          "appointmentVariants": {
+            "agreed": {
+              "therapistText": "در دیدار بعد از یادداشت کوتاه کار فردا و لحظه‌ای ادامه می‌دهیم که نوشتن به حل‌کردن طولانی تبدیل می‌شود. پاسخ واقعیِ هماهنگی تخصصی را هم مرور می‌کنیم؛ تا روشن‌شدن ادامه، نقش پیگیری نباید مبهم بماند.",
+              "patientText": "می‌خواهم بتوانم کار را برای فردا بگذارم؛ اگر باز طولانی شد همان را می‌گویم."
+            },
+            "pending": {
+              "therapistText": "زمان بعد هنوز مشخص نیست؛ برای هماهنگی با پذیرش تماس بگیرید. هر وقت ادامه دادیم، از طولانی‌شدن فکر و نوشتن در شب شروع می‌کنیم. درباره بررسی تخصصی هم فقط بر اساس پاسخ واقعی برنامه می‌ریزیم.",
+              "patientText": "باید برنامه‌ام را نگاه کنم؛ بعد برای وقت خبر می‌دهم و هر پاسخ تازه‌ای هم رسید می‌گویم."
+            }
+          }
         }
       ],
       "exit": {
-        "proposedTask": "یادداشت کوتاه برای کار فردا، فقطدرصورتتوافق؛ ثبتدرگیری ذهنی/اجرایمرز/حالروز. پیگیریتخصصی بدونادعایپذیرش.",
+        "proposedTask": "پیش از خواب یک یادداشت کوتاه برای کار فردا بگذارید: چه کاری مانده و اولین قدمش چیست. بعد آن را کنار بگذارید؛ لازم نیست همه مسئله‌ها همان شب حل شوند. صبح تجربه و حال روزتان را کوتاه بنویسید. پیگیری ادامه درمان جدا انجام می‌شود تا بی‌برنامه منتظر نمانید.",
         "agreementRequired": true,
         "continuation": "در ادامه فعال، روز۵ فصل پنجم موعد مرور بعدی است؛ اگر مسئولیت با رضایت شما واقعاً منتقل شد، هماهنگی جای جلسه موازی بی‌برنامه را می‌گیرد.",
         "recordOnlyIfDisclosed": [
@@ -4956,7 +5146,27 @@
       },
       "priorTaskInPatientLanguage": "هدف باقی در خواب و وضعیت واقعی هماهنگی تخصصی",
       "entryVariantSelection": "یکی از پنج شاخه از توافق و گزارش واقعیِ تألیفی امروز انتخاب و ثبت شود؛ انتخاب حرفه‌ای بازیکن نباید completed بسازد. در entry.no_agreement/unknown هیچ خروجی قدیمی فرض نشود.",
-      "patientOutcomeDesign": "done/partial/not_done پاسخ‌های ممکنِ تازه تألیفی‌اند، نه داده فصل قبل. fixture وضعیت را مستقل از امتیاز و پیش از سؤال بازیکن تعیین می‌کند؛ هیچ variant صرفاً برای پاداش انتخاب درست فعال نمی‌شود."
+      "patientOutcomeDesign": "done/partial/not_done پاسخ‌های ممکنِ تازه تألیفی‌اند، نه داده فصل قبل. fixture وضعیت را مستقل از امتیاز و پیش از سؤال بازیکن تعیین می‌کند؛ هیچ variant صرفاً برای پاداش انتخاب درست فعال نمی‌شود.",
+      "taskAgreement": {
+        "proposal": "پیش از خواب یک یادداشت کوتاه برای کار فردا بگذارید: چه کاری مانده و اولین قدمش چیست. بعد آن را کنار بگذارید؛ لازم نیست همه مسئله‌ها همان شب حل شوند. صبح تجربه و حال روزتان را کوتاه بنویسید. پیگیری ادامه درمان جدا انجام می‌شود تا بی‌برنامه منتظر نمانید.",
+        "playerChoices": {
+          "accepted": {
+            "text": "این برنامه برایتان شدنی است؟ با زبان خودتان بگویید چطور شروع می‌کنید تا اگر مبهم است روشنش کنیم.",
+            "reply": "فقط نام کار فردا و اولین قدمش را می‌نویسم؛ قرار نیست همان شب همه چیز را حل کنم."
+          },
+          "modify": {
+            "text": "قبل از قرارگذاشتن، کدام بخش این برنامه در زندگی واقعی برایتان سخت یا مبهم است؟",
+            "reply": "وقتی شروع به نوشتن می‌کنم دلم می‌خواهد جواب کامل پیام را همان موقع بسازم.",
+            "followup": "پس همین نگرانی را در برنامه نگه می‌داریم. فعلاً از شما اجرای کامل این پیشنهاد را نمی‌خواهم؛ در دیدار بعد از همان موقعیتی شروع می‌کنیم که کار یا نگرانی وارد زمان خواب شد."
+          },
+          "declined": {
+            "text": "اگر الان این تمرین مناسب شما نیست بگویید؛ دوست دارم دلیلش را بفهمم تا برنامه را با هم بازبینی کنیم.",
+            "reply": "فعلاً نمی‌توانم برای این برنامه قول بدهم؛ شرایط کار و خوابم با آن جور نیست.",
+            "followup": "ممنون که روشن گفتید. آن تمرین فعلاً کنار می‌ماند؛ نگرانی‌ای که گفتید موضوع ادامه کار ماست. برای نوبت بعد لازم نیست نتیجه انجام این تمرین بیاورید."
+          }
+        }
+      },
+      "playerFocus": "یادداشت کوتاه کار فردا، بدون تبدیل آن به ساعت‌ها حل‌کردن و بازنویسی در تخت."
     }
   ],
   "presentation": {
@@ -4979,5 +5189,11 @@
     "history": "گفت‌وگوی کامل در مرور تصمیم‌هاست؛ پرونده بالینی فقط خلاصه اطلاعات افشاشده و مداخله واقعی را دارد.",
     "minuteLedger": "۴۵ دقیقه زمان رزرو داستانی است؛ حضور، ارزیابی، هماهنگی و جزء درمانی واقعی جدا ثبت شوند؛ هیچ شمار پروتکلی از این برچسب ساخته نشود.",
     "currentEvents": "رخدادهای جاریِ cueها، رویدادهای تألیفی امروزند و باید با تگ current_report افشا شوند. هیچ رخداد مرتبط با تکلیف قبلی بدون matchingAgreement+performanceReport نمایش داده نشود؛ شرط هر صحنه در guard/branchAlternatives درج شده است."
+  },
+  "editorialReview": {
+    "round": 236,
+    "scope": "All 32 assigned encounters reviewed for cue-choice-reply coherence; targeted spoken-language repairs, contextual openings and entry branches, task discussion and closing; IDs, guards and treatment scope retained.",
+    "clinicalValidation": "Internal content repair; independent clinician review remains open.",
+    "completed": "2026-11-18"
   }
 }

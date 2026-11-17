@@ -1,6 +1,8 @@
 import { p4Authored, p4Encounters, p4EncounterById } from './phaseFourContent';
 import { p4PrivacyNotification } from './phaseFourPrivacy';
 import { p4HasPublishedPain } from './phaseFourProfessional';
+import { p4Frames as legacyFrames, p4Agreement as legacyAgreement } from './phaseFourLegacyDialogue';
+import { p4EncounterById as legacyEncounters } from './phaseFourLegacyContent';
 import type { P4Answer,P4Choice,P4Frame,P4Encounter,P4DialogueContext,P4Draft,P4Save,P4EntryStatus,P4TaskAgreement,P4CaseState } from './phaseFourTypes';
 
 type Raw=Record<string,any>;
@@ -39,7 +41,7 @@ export function p4EntryStatus(e:P4Encounter,prior:P4TaskAgreement=emptyAgreement
 }
 
 export function p4Context(save:P4Save,draft:P4Draft):P4DialogueContext {
- if(draft.contextSnapshot)return {...draft.contextSnapshot,entryStatus:draft.entryStatus,priorAgreement:draft.priorAgreement,answers:draft.answers,seed:draft.seed};
+ if(draft.contextSnapshot)return {...draft.contextSnapshot,revision:draft.revision,entryStatus:draft.entryStatus,priorAgreement:draft.priorAgreement,answers:draft.answers,seed:draft.seed};
  const e=p4EncounterById[draft.encounterId];
  const previous=[...save.attempts].reverse().find(a=>p4EncounterById[a.encounterId]?.caseId===e.caseId);
  const previousFacts=previous?allFacts(previous):{};
@@ -62,7 +64,7 @@ export function p4Context(save:P4Save,draft:P4Draft):P4DialogueContext {
   negarMedicalFollowup:({completed:'completed_report',partial:'scheduled_not_completed',notDone:'not_scheduled',notAgreed:'not_agreed_or_unverified',unknown:'unknown_details'} as const)[draft.entryStatus],
   mahinHomeReport:save.privacy?.patientInformed?'not_yet_discussed_at_home':'unknown_safety',
   mahinCurrentWeek:'mixed_current_week'};
- return {entryStatus:draft.entryStatus,priorAgreement:draft.priorAgreement,answers:draft.answers,facts,caseState:save.caseStates[e.caseId]??{status:'active_targeted',agreement:emptyAgreement},privacy:save.privacy,seed:draft.seed};
+ return {revision:draft.revision,entryStatus:draft.entryStatus,priorAgreement:draft.priorAgreement,answers:draft.answers,facts,caseState:save.caseStates[e.caseId]??{status:'active_targeted',agreement:emptyAgreement},privacy:save.privacy,seed:draft.seed};
 }
 
 function choice(raw:Raw,branchId:string,entry:P4EntryStatus):P4Choice {
@@ -134,6 +136,8 @@ function resolveTurn(e:P4Encounter,input:Raw,ctx:P4DialogueContext,f:Facts):{tur
   }
   return {...c,reply};
  });
+ // The preceding appointment conversation is the source of truth for the goodbye.
+ if(t.appointmentVariants){const key=f.appointmentAgreed===true?'agreed':'pending';replace(t.appointmentVariants[key],`appointment:${key}`);}
  return {turn:t,branch};
 }
 
@@ -167,14 +171,14 @@ function turnFrame(e:P4Encounter,input:Raw,ctx:P4DialogueContext,f:Facts):P4Fram
 
 function taskFrame(e:P4Encounter,f:Facts):P4Frame {
  const raw=e.raw.taskAgreement;const variants=raw?.outcomes;
+ const lines=e.caseId==='FAR'&&e.day===22&&f.currentActivityProposalAccepted===true?(raw?.activityPlayerChoices??raw?.playerChoices):raw?.playerChoices;
  const declined=e.raw.exit?.consentVariants?.declined;const modify=e.raw.exit?.consentVariants?.modify;
  let proposal=taskProposal(e).replace(/^فقط در شاخه پذیرفته‌شده:\s*/,'').replace(/؛\s*intake.*$/,'');
- if(e.caseId==='FAR'&&e.day===30)proposal='هدف و فاصله پیگیری را با هم مشخص کنیم؛ برای مرور بعد، تجربه واقعی و سؤال‌های باقی را همراه بیاورید.';
  if(e.caseId==='FAR'&&e.day===22&&f.currentActivityProposalAccepted===true)proposal=p4Authored.FAR.sessions.find((s:Raw)=>s.day===37).activityProgression.stages[0].description;
- return control(`${e.id}-TASK-AGREEMENT`,`${raw?.prompt??'برای فاصله تا دیدار بعد درباره این پیشنهاد با هم تصمیم بگیریم؛ اگر مناسب نیست، تردید یا تغییر موردنظرتان را می‌شنوم.'}\n${proposal}`,[
-  {key:'accepted',text:'برنامه محدود را با رضایت مراجع ثبت کنیم',reply:variants?.accepted?.patientText??'این پیشنهاد را برای فاصله تا دیدار بعد می‌پذیرم؛ اگر دشوار بود همان را توضیح می‌دهم.',effects:{taskStatus:'agreed',taskText:proposal}},
-  {key:'modify',text:'هنوز نیاز به تغییر و روشن‌شدن دارد',reply:variants?.modify?.patientText??modify?.patient??'می‌خواهم مقدار یا شرایط برنامه را تغییر بدهیم.',followup:variants?.modify?.therapistText??modify?.therapist,effects:{taskStatus:'pending',taskText:taskProposal(e)}},
-  {key:'declined',text:'نپذیرفتن برنامه را محترم بشماریم',reply:variants?.declined?.patientText??declined?.patient??'هنوز برای این برنامه آماده نیستم؛ می‌خواهم درباره مانعش حرف بزنیم.',followup:variants?.declined?.therapistText??declined?.therapist,effects:{taskStatus:'declined',taskText:taskProposal(e)}},
+ return control(`${e.id}-TASK-AGREEMENT`,`${raw?.prompt??'پیشنهادم برای این هفته این است:'}\n${proposal}`,[
+  {key:'accepted',text:lines?.accepted?.text??'این کار در برنامه هفته شما جا می‌گیرد؟ با زبان خودتان بگویید از کجا شروع می‌کنید.',reply:lines?.accepted?.reply??variants?.accepted?.patientText??'می‌توانم امتحان کنم. جلسه بعد می‌گویم چه شد.',effects:{taskStatus:'agreed',taskText:proposal}},
+  {key:'modify',text:lines?.modify?.text??'کدام بخشش ممکن است سخت باشد؟ می‌توانیم همان قسمت را ساده‌تر کنیم.',reply:lines?.modify?.reply??variants?.modify?.patientText??modify?.patient??'برای شروع، همین مقدار هم زیاد است؛ می‌توانیم کمترش کنیم؟',followup:lines?.modify?.followup??variants?.modify?.therapistText??modify?.therapist??'پس فعلاً این برنامه را قطعی نمی‌کنیم. جلسه بعد از همین مانع شروع می‌کنیم؛ لازم نیست کاری را انجام‌شده گزارش کنید.',effects:{taskStatus:'pending',taskText:proposal}},
+  {key:'declined',text:lines?.declined?.text??'اگر هنوز آمادگی این کار را ندارید، بگویید چه چیزی نگران‌تان می‌کند تا از همان‌جا ادامه دهیم.',reply:lines?.declined?.reply??variants?.declined?.patientText??declined?.patient??'فعلاً آمادگی انجامش را ندارم؛ ترجیح می‌دهم اول درباره نگرانی‌ام صحبت کنیم.',followup:lines?.declined?.followup??variants?.declined?.therapistText??declined?.therapist??'متوجه‌ام. این هفته انجامش را از شما انتظار ندارم. نگرانی‌تان را در برنامه جلسه بعد می‌گذاریم.',effects:{taskStatus:'declined',taskText:proposal}},
  ],'task-agreement');
 }
 
@@ -185,9 +189,10 @@ function nextInterval(e:P4Encounter):number {
 
 /** Frames are expanded in sequence; only earlier frozen answers may affect later frames. */
 export function p4Frames(e:P4Encounter,ctx:P4DialogueContext):P4Frame[] {
+ if(ctx.revision==='p4-r233')return legacyFrames(legacyEncounters[e.id],ctx);
  const frames:P4Frame[]=[];const f:Facts={...ctx.facts};
  const add=(frame:P4Frame)=>{frames.push(frame);const answer=selected(ctx,frame.id);if(answer)Object.assign(f,answer.effects??{});return answer;};
- let taskAdded=false;
+ const closingTurns:Raw[]=[];
  if(ctx.facts.newConcerningChange===true||ctx.facts.currentSafetyConcern===true){
   const medical=ctx.facts.newConcerningChange===true;
   add(exchange(`${e.id}-CURRENT-CHANGE`, 'پیش از ادامه برنامه قبلی، همین تغییر تازه را روشن می‌کنیم و پیگیری متناسب را با مسئول مرکز هماهنگ می‌کنیم.',medical?'این بار حالم با قبل فرق دارد؛ می‌خواهم اول همین را بگویم.':'می‌خواهم قبل از ادامه درباره نگرانی فعلی‌ام حرف بزنیم.','current-change','care-coordination'));
@@ -197,27 +202,23 @@ export function p4Frames(e:P4Encounter,ctx:P4DialogueContext):P4Frame[] {
   return frames;
  }
  for(const input of e.raw.turns as Raw[]){
+  // Complete all work and coordination before the final summary/goodbye.
+  if(input.kind==='exchange'&&(input.id.endsWith('SUMMARY')||input.id.endsWith('CLOSE')||input.phase==='closing')){closingTurns.push(input);continue;}
   if(input.incidentVariants&&ctx.privacy?.completedAt&&!ctx.privacy.patientInformed){
    const text=p4PrivacyNotification(ctx.privacy);
    add(exchange(`${e.id}-PRIVACY-NOTIFICATION`,text,'','privacy:notification','privacy-notification',{patientInformed:true,mahinHomeReport:'not_yet_discussed_at_home'}));
   }
-  if((input.id.endsWith('SUMMARY')||input.id.endsWith('CLOSE')||input.guard==='after_taskAgreement')&&!taskAdded){
-   const a=add(taskFrame(e,f));taskAdded=true;
-   if(a?.effects?.controlFollowup)add(exchange(`${e.id}-TASK-FOLLOWUP`,String(a.effects.controlFollowup),'','agreement-followup','task-agreement'));
-  }
-  // Nima's entry contract has an additional authored exchange before its historical bridge.
-  if(e.caseId==='NIM'&&input.id.endsWith('BRIDGE')){const v=e.raw.entryVariants[ctx.entryStatus];add(exchange(`${e.id}-ENTRY`,v.therapist,v.patient,`entry:${ctx.entryStatus}`,'continuity'));}
   if(e.caseId==='NIM'&&e.raw.practice?.executionNode===input.id&&f.practiceConsent===true){
    const stop=e.raw.practice.consentVariants.stop;
-   const a=add(control(`${input.id}-READINESS`,'آمادگی و حق توقف را پیش از اجرا دوباره روشن کنیم.',[
-    {key:'continue',text:'در همین محدوده ادامه دهیم',reply:'',effects:{practiceConsent:true,practiceStopped:false}},
-    {key:'stop',text:'درخواست توقف را رعایت کنیم',reply:stop.patient,followup:stop.therapist,effects:{practiceConsent:false,practiceStopped:true,practicePerformed:false,actualERPMinutes:0}},
+   const a=add(control(`${input.id}-READINESS`,'همان تمرینی را که درباره‌اش صحبت کردیم پیش می‌بریم. هر جا بخواهید می‌توانیم مکث کنیم.',[
+    {key:'continue',text:'هنوز برای شروع همین مقدار آمادگی دارید؟',reply:'بله، همین مقدار را شروع کنیم.',effects:{practiceConsent:true,practiceStopped:false}},
+    {key:'stop',text:'اگر الان آمادگی ندارید، مکث کنیم و درباره نگرانی‌تان حرف بزنیم.',reply:stop.patient,followup:stop.therapist,effects:{practiceConsent:false,practiceStopped:true,practicePerformed:false,actualERPMinutes:0}},
    ],'practice-readiness'));
    if(a?.effects?.controlFollowup)add(exchange(`${input.id}-STOP-FOLLOWUP`,String(a.effects.controlFollowup),'','practice:stopped','practice-reflection'));
   }
-  if(e.caseId==='ROZ'&&e.day===8&&input.id.endsWith('Q04')&&f.practiceConsent===true){add(control(`${input.id}-READINESS`,'اختیار مکث یا توقف در همین نقش‌آفرینی حفظ می‌شود.',[
-   {key:'continue',text:'با رضایت فعلی نقش‌آفرینی را ادامه دهیم',reply:'',effects:{practiceConsent:true,practiceStopped:false}},
-   {key:'stop',text:'فعلاً نقش‌آفرینی را متوقف کنیم',reply:'',effects:{practiceConsent:false,practiceStopped:true,practicePerformed:false}},
+  if(e.caseId==='ROZ'&&e.day===8&&input.id.endsWith('Q04')&&f.practiceConsent===true){add(control(`${input.id}-READINESS`,'در این گفت‌وگوی تمرینی لازم نیست بی‌نقص صحبت کنید. هر جا نیاز داشتید می‌توانیم مکث کنیم.',[
+   {key:'continue',text:'موافقید همین گفت‌وگوی کوتاه را شروع کنیم؟',reply:'بله، همین گفت‌وگوی کوتاه را امتحان می‌کنم.',effects:{practiceConsent:true,practiceStopped:false}},
+   {key:'stop',text:'اگر هنوز برای شروع آماده نیستید، اول درباره چیزی که سختش می‌کند حرف بزنیم.',reply:'بله، ترجیح می‌دهم قبل از تمرین کمی درباره نگرانی‌ام حرف بزنم.',effects:{practiceConsent:false,practiceStopped:true,practicePerformed:false}},
   ],'practice-readiness'));}
   if(input.medicalReportVariants){
    const key=f.newConcerningChange===true?'new_concerning_change':f.medicalReceiptReviewed===true?'received_reviewed':'not_received';
@@ -229,21 +230,21 @@ export function p4Frames(e:P4Encounter,ctx:P4DialogueContext):P4Frame[] {
   const frame=turnFrame(e,input,ctx,f);const answer=add(frame);
   if(input.incidentVariants&&e.raw.treatmentContinuationConsent){
    const a=add(control(`${e.id}-CONTINUATION-PREFERENCE`,e.raw.treatmentContinuationConsent.offer,[
-    {key:'continue',text:'با ترجیح مراجع، گفت‌وگوی درمانی ادامه پیدا کند',reply:'',effects:{continuationPaused:false,transferRequested:false}},
-    {key:'pause',text:'درخواست مکث برای تصمیم‌گیری را ثبت کنیم',reply:'می‌خواهم اول سؤال‌هایم را بپرسم و بعد تصمیم بگیرم.',effects:{continuationPaused:true,appointmentAgreed:false}},
-    {key:'transfer',text:'درخواست هماهنگی با درمانگر دیگر را ثبت کنیم',reply:'',effects:{transferRequested:true,appointmentAgreed:false,careExit:'transfer_pending'}},
+    {key:'continue',text:'اگر مایلید با من ادامه بدهید، از نگرانی اصلی امروزتان شروع کنیم.',reply:'می‌خواهم اینجا ادامه بدهم و درباره نگرانی‌ام حرف بزنم.',effects:{continuationPaused:false,transferRequested:false}},
+    {key:'pause',text:'برای تصمیم‌گرفتن عجله‌ای نیست؛ اول به سؤال‌هایتان بپردازیم.',reply:'می‌خواهم اول سؤال‌هایم را بپرسم و بعد تصمیم بگیرم.',effects:{continuationPaused:true,appointmentAgreed:false}},
+    {key:'transfer',text:'اگر ترجیح می‌دهید با درمانگر دیگری ادامه بدهید، می‌توانیم راه هماهنگی را با هم روشن کنیم.',reply:'ترجیح می‌دهم درباره ادامه با درمانگر دیگری صحبت کنیم.',effects:{transferRequested:true,appointmentAgreed:false,careExit:'transfer_pending'}},
    ],'care-preference'));
    if(a&&(f.continuationPaused===true||f.transferRequested===true)){
-    add(exchange(`${e.id}-PREFERENCE-CLOSE`,'می‌توانید درباره ادامه اینجا، مکث یا درمانگر دیگر تصمیم بگیرید؛ برای عذرخواهی‌کردن ما لازم نیست زود از نگرانی‌تان بگذرید.','می‌خواهم اول سؤال‌هایم را بپرسم و بعد تصمیم بگیرم.','privacy:care-preference','care-coordination'));
+    add(exchange(`${e.id}-PREFERENCE-CLOSE`,'نگرانی شما هنوز مهم است. لازم نیست برای ادامه اینجا عجله کنید؛ سؤال‌ها و ترجیحتان را روشن می‌کنیم تا بدانید قدم بعد چیست.','می‌خواهم با خیال روشن‌تری درباره ادامه تصمیم بگیرم.','privacy:care-preference','care-coordination'));
     return frames;
    }
   }
   if(e.caseId==='NIM'&&e.raw.practice?.executionNode===input.id&&answer?.effects?.practiceActionProposed===true){
    const rawChoice=input.choices.find((c:Raw)=>c.id===answer.choiceId);const stop=e.raw.practice.consentVariants.stop;
    add(exchange(`${input.id}-START`,answer.therapistText,'','practice:started','practice-action',{practiceStarted:true}));
-   const a=add(control(`${input.id}-ACTION`,'فقط همین جزء پذیرفته‌شده را انجام می‌دهیم؛ توقف همچنان ممکن است.',[
-    {key:'perform',text:'پایان همین اجرای محدود و شنیدن تجربه مراجع',reply:'',effects:{practicePerformed:true,actualERPMinutes:rawChoice.actualERPMinutes}},
-    {key:'stop',text:'درخواست توقف در طول تمرین را رعایت کنیم',reply:stop.patient,followup:stop.therapist,effects:{practicePerformed:false,practicePartial:true,actualERPMinutes:0,practiceMinutesUnknown:true,practiceStopped:true}},
+   const a=add(control(`${input.id}-ACTION`,'بیشتر از مقداری که با هم قرار گذاشتیم پیش نمی‌رویم. اگر بخواهید، همین حالا هم می‌توانیم مکث کنیم.',[
+    {key:'perform',text:'بعد از همین بخش، با هم مرور کنیم چه تجربه‌ای داشتید.',reply:'',effects:{practicePerformed:true,actualERPMinutes:rawChoice.actualERPMinutes}},
+    {key:'stop',text:'اگر ادامه‌دادن را نمی‌خواهید، همین‌جا مکث کنیم و تجربه‌تان را بشنویم.',reply:stop.patient,followup:stop.therapist,effects:{practicePerformed:false,practicePartial:true,actualERPMinutes:0,practiceMinutesUnknown:true,practiceStopped:true}},
    ],'practice-action'));
    if(a?.effects?.practicePerformed===true)add(exchange(`${input.id}-REPORT`,'در همین مقدار چه تجربه‌ای داشتید؟',rawChoice.reply,'practice:performed','practice-report'));
    if(a?.effects?.controlFollowup)add(exchange(`${input.id}-STOP-REVIEW`,String(a.effects.controlFollowup),'','practice:partial','practice-reflection'));
@@ -251,15 +252,15 @@ export function p4Frames(e:P4Encounter,ctx:P4DialogueContext):P4Frame[] {
   if(input.practiceFlow&&answer?.quality==='appropriate'){
    const flow=input.practiceFlow;const branches=flow.branches;
    const consent=add(control(flow.id,flow.offer,[
-    {key:'accepted',text:'با رضایت مراجع، محدوده تمرین را نگه داریم',reply:branches.accepted.patientText,effects:{practiceConsent:true,practicePerformed:false,practiceStarted:false}},
-    {key:'declined',text:'امروز تمرین نکنیم و نگرانی او را بشنویم',reply:branches.declined.patientText,followup:branches.declined.therapistText,effects:{practiceConsent:false,practicePerformed:false,practiceStarted:false}},
+    {key:'accepted',text:'موافقید همین مقدار را اینجا امتحان کنیم و بعد درباره تجربه‌تان حرف بزنیم؟',reply:branches.accepted.patientText,effects:{practiceConsent:true,practicePerformed:false,practiceStarted:false}},
+    {key:'declined',text:'اگر برای امروز مناسب نیست، اول بگویید کدام بخشش برایتان دشوار است.',reply:branches.declined.patientText,followup:branches.declined.therapistText,effects:{practiceConsent:false,practicePerformed:false,practiceStarted:false}},
    ],'practice-consent'));
    if(consent?.effects?.controlFollowup)add(exchange(`${flow.id}-DECLINED`,String(consent.effects.controlFollowup),'','practice:declined','practice-reflection'));
    if(f.practiceConsent===true){
     add(exchange(`${flow.id}-START`,branches.accepted.action,'','practice:started','practice-action',{practiceStarted:true}));
-    const action=add(control(`${flow.id}-ACTION`,'تجربه همین بخش محدود را مرور کنیم؛ اگر درخواست توقف دارد، همان‌جا مکث می‌کنیم.',[
-     {key:'perform',text:'همین بخش محدود را انجام دهیم',reply:'',effects:{practiceStarted:true,practicePerformed:true}},
-     {key:'stop',text:'درخواست مکث را رعایت کنیم',reply:branches.stopped.patientText,followup:branches.stopped.therapistText,effects:{practicePerformed:false,practicePartial:true,practiceStopped:true,practiceMinutesUnknown:true}},
+    const action=add(control(`${flow.id}-ACTION`,'همین بخش را با هم پیش می‌بریم؛ برای ادامه‌دادن اجباری نیست و می‌توانید بخواهید مکث کنیم.',[
+     {key:'perform',text:'در پایان همین بخش، ببینیم چه تجربه‌ای برایتان داشت.',reply:'',effects:{practiceStarted:true,practicePerformed:true}},
+     {key:'stop',text:'اگر می‌خواهید مکث کنید، همین‌جا توقف کنیم و درباره تجربه‌تان حرف بزنیم.',reply:branches.stopped.patientText,followup:branches.stopped.therapistText,effects:{practicePerformed:false,practicePartial:true,practiceStopped:true,practiceMinutesUnknown:true}},
     ],'practice-action'));
     if(action?.effects?.practicePerformed===true)add(exchange(`${flow.id}-REPORT`,branches.accepted.postActionPrompt,branches.accepted.patientTextAfterAction,'practice:performed','practice-report',{practicePerformed:true}));
     if(action?.effects?.controlFollowup)add(exchange(`${flow.id}-STOP`,String(action.effects.controlFollowup),'','practice:stopped','practice-reflection'));
@@ -268,30 +269,32 @@ export function p4Frames(e:P4Encounter,ctx:P4DialogueContext):P4Frame[] {
   // Explicitly allow declining or changing an already offered Nima practice before execution.
   if(e.caseId==='NIM'&&e.raw.practice?.consentNode===input.id&&answer?.quality==='appropriate'){
    const v=e.raw.practice.consentVariants;
-   const a=add(control(`${input.id}-CONFIRM`,'پیش از شروع، رضایت و اندازه همین تمرین را روشن نگه داریم.',[
-    {key:'accepted',text:'رضایت برای همین محدوده برقرار است',reply:answer.patientText,effects:{practiceConsent:true,practicePerformed:false}},
-    {key:'declined',text:'امروز اجرا نکنیم',reply:v.declined.patient,followup:v.declined.therapist,effects:{practiceConsent:false,practicePerformed:false}},
-    {key:'modify',text:'ابتدا اندازه تمرین را بازبینی کنیم',reply:v.modify.patient,followup:v.modify.therapist,effects:{practiceConsent:false,practicePerformed:false,practicePending:true}},
+   const a=add(control(`${input.id}-CONFIRM`,'قبل از شروع، می‌خواهم بدانم همین مقدار تمرین برای شما روشن و قابل قبول است یا لازم است تغییرش بدهیم.',[
+    {key:'accepted',text:'موافقید با همین مقداری که درباره‌اش حرف زدیم شروع کنیم؟',reply:answer.patientText,effects:{practiceConsent:true,practicePerformed:false}},
+    {key:'declined',text:'اگر امروز نمی‌خواهید انجامش بدهید، درباره نگرانی‌تان صحبت کنیم.',reply:v.declined.patient,followup:v.declined.therapist,effects:{practiceConsent:false,practicePerformed:false}},
+    {key:'modify',text:'کدام بخش تمرین نیاز به تغییر دارد تا برایتان قابل انجام‌تر باشد؟',reply:v.modify.patient,followup:v.modify.therapist,effects:{practiceConsent:false,practicePerformed:false,practicePending:true}},
    ],'practice-consent'));
    if(a?.effects?.controlFollowup)add(exchange(`${input.id}-CONSENT-FOLLOWUP`,String(a.effects.controlFollowup),'','practice:consent-followup','practice-reflection'));
   }
  }
- if(!taskAdded)add(taskFrame(e,f));
  const interval=nextInterval(e);
- if(e.caseId==='FAR'&&e.day===3){add(control(`${e.id}-MEDICAL-REQUEST`,'درباره پیگیری سلامت، محدوده رضایت برای دریافت خلاصه مرتبط را روشن کنیم.',[
-  {key:'request',text:'با رضایت محدود، درخواست خلاصه مرتبط را ثبت کنیم',reply:'خلاصه مرتبط با همین بررسی را می‌توانید دریافت کنید.',effects:{medicalRequestConsent:true,medicalRequestLogged:true}},
-  {key:'decline',text:'فعلاً درخواست ارسال نشود',reply:'فعلاً می‌خواهم خودم پیگیری کنم و درباره انتقال اطلاعات بعداً تصمیم بگیرم.',effects:{medicalRequestConsent:false,medicalRequestLogged:false}},
+ if(e.caseId==='FAR'&&e.day===3){add(control(`${e.id}-MEDICAL-REQUEST`,'برای هماهنگی برنامه با پیگیری پزشکی شما، فقط خلاصه مرتبط با همین نشانه‌ها لازم است. راه دریافتش را هم با خودتان هماهنگ می‌کنیم.',[
+  {key:'request',text:'موافقید با اجازه شما همین خلاصه مرتبط را از پزشک درخواست کنیم؟',reply:'بله، برای همین موضوع درخواست کنید تا برنامه‌هایم با هم هماهنگ باشد.',effects:{medicalRequestConsent:true,medicalRequestLogged:true}},
+  {key:'decline',text:'اگر ترجیح می‌دهید خودتان پیگیری کنید، می‌توانید نتیجه را جلسه بعد همراه بیاورید.',reply:'ترجیح می‌دهم اول خودم با پزشک صحبت کنم؛ بعد نتیجه را می‌آورم.',effects:{medicalRequestConsent:false,medicalRequestLogged:false}},
  ],'medical-consent'));}
- if(e.caseId==='SHI'&&e.day===33){add(control(`${e.id}-REFERRAL-CONSENT`,'پیش از هر درخواست به همکار دیگر، ترجیح و رضایت شما روشن باشد.',[
-  {key:'request',text:'با رضایت مراجع، درخواست بررسی تخصصی را ثبت کنیم',reply:'می‌خواهم درباره این بررسی بیشتر بدانم؛ خلاصه مرتبط را می‌توانید برای هماهنگی بفرستید.',effects:{shivaReferralStatus:'unanswered'}},
-  {key:'pending',text:'هنوز تصمیم نگرفته؛ درخواست ارسال نکنیم',reply:'اول می‌خواهم بدانم آن بررسی چه کمکی می‌کند.',effects:{shivaReferralStatus:'declined'}},
+ if(e.caseId==='SHI'&&e.day===33){add(control(`${e.id}-REFERRAL-CONSENT`,'برای هماهنگی این بررسی، فقط اطلاعات مرتبط با همین موضوع فرستاده می‌شود و پیش از آن اجازه شما را می‌گیرم.',[
+  {key:'request',text:'موافقید خلاصه مرتبط را برای هماهنگی بررسی تخصصی بفرستیم؟',reply:'بله، برای هماهنگی همین بررسی اجازه می‌دهم خلاصه مرتبط را بفرستید.',effects:{shivaReferralStatus:'unanswered'}},
+  {key:'pending',text:'اگر هنوز تصمیم نگرفته‌اید، فعلاً چیزی نمی‌فرستیم؛ چه سؤالی درباره این بررسی دارید؟',reply:'اول می‌خواهم بدانم آن بررسی چه کمکی می‌کند.',effects:{shivaReferralStatus:'declined'}},
  ],'referral-consent'));}
+ const taskAnswer=add(taskFrame(e,f));
+ if(taskAnswer?.effects?.controlFollowup)add(exchange(`${e.id}-TASK-FOLLOWUP`,String(taskAnswer.effects.controlFollowup),'','agreement-followup','task-agreement'));
  const appointmentOptions:Parameters<typeof control>[2]=[
-  {key:'agreed',text:`قرار بعد را برای ${interval.toLocaleString('fa-IR')} روز دیگر هماهنگ کنیم`,reply:'این زمان برایم مناسب است؛ اگر شرایط عوض شد برای هماهنگی تماس می‌گیرم.',effects:{appointmentAgreed:true,intervalDays:interval}},
-  {key:'pending',text:'زمان هنوز قطعی نیست؛ برای هماهنگی پیگیری شود',reply:'هنوز نمی‌توانم زمان را قطعی کنم؛ برای هماهنگی با پذیرش تماس می‌گیرم.',effects:{appointmentAgreed:false}},
+  {key:'agreed',text:`برای ${interval.toLocaleString('fa-IR')} روز دیگر وقت بگذاریم؟`,reply:'بله، می‌توانم بیایم.',effects:{appointmentAgreed:true,intervalDays:interval}},
+  {key:'pending',text:'اگر هنوز برنامه‌تان مشخص نیست، با پذیرش زمان مناسب را هماهنگ کنید.',reply:'باید برنامه‌ام را نگاه کنم؛ با پذیرش تماس می‌گیرم.',effects:{appointmentAgreed:false}},
  ];
  if(e.caseId==='FAR'&&[30,44].includes(e.day)&&ctx.caseState.status==='spaced_review')appointmentOptions.unshift({key:'fortnightly',text:'برنامه دوهفته‌ایِ مشترک را ادامه دهیم',reply:'این فاصله را می‌پذیرم؛ اگر شرایط عوض شد برای مرور نزدیک‌تر تماس می‌گیرم.',effects:{appointmentAgreed:true,intervalDays:14}});
  add(control(`${e.id}-NEXT-APPOINTMENT`,'زمان پیگیری را پیش از پایان با هم روشن کنیم.',appointmentOptions,'continuation-agreement'));
+ for(const input of closingTurns)add(turnFrame(e,input,ctx,f));
  return frames;
 }
 
@@ -302,6 +305,7 @@ export function p4Answer(frame:P4Frame,selectedChoice?:P4Choice):P4Answer {
 }
 
 export function p4Agreement(e:P4Encounter,draft:P4Draft):P4TaskAgreement {
+ if(draft.revision==='p4-r233')return legacyAgreement(legacyEncounters[e.id],draft);
  const f=allFacts(draft);const status=f.taskStatus==='agreed'?'agreed':f.taskStatus==='declined'?'declined':f.taskStatus==='pending'?'pending':'unknown';
  return {status,text:String(f.taskText??taskProposal(e)),sourceId:`${e.id}-TASK-AGREEMENT`};
 }
