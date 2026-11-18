@@ -20,15 +20,15 @@ assert.equal(new Set(p4Encounters.map(e=>e.caseId)).size,11);
 assert.equal(p4Encounters.filter(e=>!e.conditional).length,45);
 assert(p4Encounters.every(e=>e.durationMinutes===45));
 let paths=0,answers=0;
-function run(e,{entry='completed',mode='appropriate',facts={},quality='appropriate',privacy}={}){
- const ctx={revision:'p4-r236',entryStatus:entry,priorAgreement:{status:entry==='notAgreed'?'declined':entry==='unknown'?'unknown':'agreed',text:'برنامه ثبت‌شده'},answers:[],facts,caseState:{status:'active_targeted',agreement:{status:'agreed',text:'برنامه ثبت‌شده'}},privacy,seed:'qa:'+e.id};
+function run(e,{entry='completed',mode='appropriate',facts={},quality='appropriate',privacy,caseStatus='active_targeted'}={}){
+ const ctx={revision:'p4-r237',entryStatus:entry,priorAgreement:{status:entry==='notAgreed'?'declined':entry==='unknown'?'unknown':'agreed',text:'برنامه ثبت‌شده'},answers:[],facts,caseState:{status:caseStatus,agreement:{status:'agreed',text:'برنامه ثبت‌شده'}},privacy,seed:'qa:'+e.id};
  for(let i=0;i<100;i++){
   const frames=p4Frames(e,ctx);assert.equal(new Set(frames.map(f=>f.id)).size,frames.length,`duplicate ${e.id}`);
   const frame=frames.find(f=>!ctx.answers.some(a=>a.frameId===f.id));
   if(!frame){
    const ending=frames.findIndex(f=>f.id.endsWith('-SUMMARY')||f.id.endsWith('-CLOSE')||f.kind==='exchange'&&f.phase==='closing');
    if(ending>=0)assert(frames.slice(ending).every(f=>f.kind==='exchange'),`Question after final closing: ${e.id}`);
-   const appointment=ctx.answers.find(a=>a.phase==='continuation-agreement'&&a.choiceId);
+   const appointment=ctx.answers.find(a=>a.phase==='continuation-agreement');
    if(appointment)for(const t of e.raw.turns.filter(t=>t.appointmentVariants)){
     const answer=ctx.answers.find(a=>a.frameId===t.id),key=appointment?.effects?.appointmentAgreed===true?'agreed':'pending';
     assert.equal(answer?.therapistText,t.appointmentVariants[key].therapistText,`Closing contradicts appointment: ${e.id}`);
@@ -54,6 +54,16 @@ for(const e of p4Encounters){
  }
  for(const quality of ['partial','problematic'])run(e,{quality});
 }
+// The authored patient's availability is not chosen by clicking a scheduling outcome.
+const arash=p4Encounters.find(e=>e.id==='P4-W1-ARA-09');
+const arashRun=run(arash),appointment=arashRun.answers.find(a=>a.phase==='continuation-agreement');
+assert(!appointment.choiceId);assert.equal(appointment.effects.appointmentAgreed,true);
+const uncertain={...arash,raw:{...arash.raw,appointmentContinuation:{status:'needs_rebooking',therapistText:'چه زمانی می‌توانید برای مشخص‌کردن وقت با پذیرش هماهنگ کنید؟',patientText:'برنامه کاری‌ام هنوز مشخص نیست؛ فردا به پذیرش خبر می‌دهم.'}}};
+const reschedule=run(uncertain),pendingAppointment=reschedule.answers.find(a=>a.phase==='continuation-agreement');
+assert.equal(pendingAppointment.effects.appointmentAgreed,false);
+assert.equal(p4CareAfter(uncertain,{answers:reschedule.answers,facts:{}},{status:'active_targeted',agreement:{status:'unknown',text:''}}).nextDueDay,undefined);
+const spaced=run(p4Encounters.find(e=>e.caseId==='FAR'&&e.day===44),{caseStatus:'spaced_review'});
+assert.equal(spaced.answers.find(a=>a.phase==='continuation-agreement').effects.intervalDays,14);
 const nim=p4Encounters.find(e=>e.id==='P4-W1-NIM-07');
 const declined=run(nim,{mode:'decline'});
 assert(!declined.answers.some(a=>a.phase==='practice-report'));

@@ -60,7 +60,7 @@ function P4Opening({save,update}:{save:P4Save;update:P4Update}){
 
 function P4Session({e,save,update,close}:{e:P4Encounter;save:P4Save;update:P4Update;close:()=>void}){
  const prior=save.caseStates[e.caseId]??save.source.caseStates[e.caseId]??{status:'active_targeted' as const,agreement:{status:'unknown' as const,text:''}};
- const [d,setDraft]=useState<P4Draft>(()=>{if(save.drafts[e.id])return save.drafts[e.id];const draft:P4Draft={encounterId:e.id,revision:'p4-r236',view:'chart',reviewed:false,goal:'',entryStatus:p4EntryStatus(e,prior.agreement,save),priorAgreement:structuredClone(prior.agreement),answers:[],facts:{},personalNote:'',note:p4BlankNote(),startedAt:new Date().toISOString(),seed:`${save.runId}:${e.id}`};const context=p4Context(save,draft);return {...draft,contextSnapshot:structuredClone({facts:context.facts,caseState:context.caseState,privacy:context.privacy})};});
+ const [d,setDraft]=useState<P4Draft>(()=>{if(save.drafts[e.id])return save.drafts[e.id];const draft:P4Draft={encounterId:e.id,revision:'p4-r237',view:'chart',reviewed:false,goal:'',entryStatus:p4EntryStatus(e,prior.agreement,save),priorAgreement:structuredClone(prior.agreement),answers:[],facts:{},personalNote:'',note:p4BlankNote(),startedAt:new Date().toISOString(),seed:`${save.runId}:${e.id}`};const context=p4Context(save,draft);return {...draft,contextSnapshot:structuredClone({facts:context.facts,caseState:context.caseState,privacy:context.privacy})};});
  const [tab,setTab]=useState('conversation'),[past,setPast]=useState<number|null>(null);
  const setD=(fn:(s:P4Draft)=>P4Draft)=>setDraft(fn);
  useEffect(()=>{update(s=>({...s,drafts:{...s.drafts,[e.id]:d}}));},[d]);

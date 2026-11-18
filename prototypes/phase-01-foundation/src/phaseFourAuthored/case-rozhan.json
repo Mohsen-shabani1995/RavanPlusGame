@@ -1,6 +1,6 @@
 {
   "schemaVersion": "p4-authored-r233-v1",
-  "revision": "p4-r236",
+  "revision": "p4-r237",
   "caseId": "ROZHAN",
   "displayName": "روژان",
   "routing": "AUTHORED",
@@ -48,7 +48,7 @@
             ]
           },
           "patientText": "در یک گفت‌وگوی کوتاه سؤال واقعی طرف مقابل را دنبال کردم؛ اضطراب هم داشتم.",
-          "therapistText": "از همان تجربه شروع کنیم. چه چیزی کمک کرد و کدام قسمت هنوز سخت بود؟",
+          "therapistText": "خودِ اتفاق و برداشت بعد از آن را جدا می‌بینیم؛ از یک نمونه درباره همه موقعیت‌ها نتیجه نمی‌گیریم.",
           "record": "فقط گزارش تازه افشاشده و نتیجه محدود آن؛ بدون تعمیم به همه هفته."
         },
         "partial": {
@@ -59,7 +59,7 @@
             ]
           },
           "patientText": "شروع کردم ولی بعد بخشی از حرفم را به همکارم سپردم.",
-          "therapistText": "همان بخشی که انجام شد را می‌شنوم. درست در جایی که ادامه‌دادن سخت شد چه پیش آمد؟",
+          "therapistText": "همان مقدار که پیش رفت و جایی که سخت شد، هر دو برای فهمیدن مانع مهم‌اند.",
           "record": "جزء اجراشده، توقف و مانع جدا؛ کامل/صفر فرض نشود."
         },
         "notDone": {
@@ -70,7 +70,7 @@
             ]
           },
           "patientText": "فرصت گفت‌وگو بود اما ترسیدم سؤال ساده‌ای بپرسم.",
-          "therapistText": "می‌خواهم بفهمم چه چیزی مانع شد؛ مشکل از روشن‌نبودن برنامه بود یا در موقعیت واقعی اتفاق دیگری افتاد؟",
+          "therapistText": "همان لحظه‌ای که شروع گفت‌وگو سخت شد را بررسی می‌کنیم؛ ارائه کامل یا نتیجه موفق از شما انتظار نداشته‌ایم.",
           "record": "مانع فعلی/ترجیح/ابهام، نه برچسب عدم همکاری."
         },
         "notAgreed": {
@@ -81,7 +81,7 @@
             ]
           },
           "patientText": "درباره انجامش مردد بودم؛ ترسیدم برایم زیادی سخت باشد و قرار قطعی نگذاشتیم.",
-          "therapistText": "درست است؛ هنوز به توافق نرسیده بودیم. قبل از برنامه تازه، همان نگرانی را روشن کنیم.",
+          "therapistText": "پس هنوز قرارِ انجامش نداشتیم؛ اول آنچه شما را مردد کرده می‌شنویم.",
           "record": "هیچ نتیجه‌ای از تکلیف ناپذیرفته ساخته نشود."
         },
         "unknown": {
@@ -92,7 +92,7 @@
             ]
           },
           "patientText": "دقیق یادم نیست قرارمان چه بود؛ یادداشتم را هم کامل نکرده‌ام.",
-          "therapistText": "یادداشت قبلی را با هم مرور می‌کنیم و از چیزی که یادتان هست شروع می‌کنیم؛ لازم نیست چیزی را حدس بزنید.",
+          "therapistText": "لازم نیست جزئیات نامعلوم را حدس بزنیم؛ از اتفاقی که به یاد دارید استفاده می‌کنیم.",
           "record": "نامعلوم و نیاز به روشن‌سازی باقی بماند."
         }
       },
@@ -100,13 +100,13 @@
         {
           "id": "P4-W1-ROZ-08-OPEN",
           "kind": "exchange",
-          "therapistText": "روژان، خوش آمدید. در این فاصله صحبت‌کردن با همکاران برایتان چطور گذشته؟ دوست دارم از یک موقعیت واقعی شروع کنیم، حتی اگر فرصت حرف‌زدن را از دست داده باشید.",
-          "patientText": "می‌خواهم درباره لحظه‌ای حرف بزنم که وسط توضیح مکث می‌کنم و بعد خودم را قضاوت می‌کنم."
+          "therapistText": "روژان، خوش آمدید. از آخرین دیدارمان تا امروز چطور بوده‌اید؟ حال‌تان و روزهای کاری‌تان چطور گذشته؟",
+          "patientText": "کارهایم جلو رفت، ولی بعضی گفت‌وگوها بعد از تمام‌شدن هم در ذهنم می‌ماند. یکی از آن‌ها را دوست دارم امروز تعریف کنم."
         },
         {
           "id": "P4-W1-ROZ-08-BRIDGE",
           "kind": "exchange",
-          "therapistText": "آخرین بار درباره یک گفت‌وگوی کوتاه با کسی که کمتر می‌شناسید صحبت کردیم. فرصتی پیش آمد؟ بگویید چه اتفاقی افتاد یا چه چیزی جلوی شروع را گرفت.",
+          "therapistText": "آن گفت‌وگو را بررسی می‌کنیم. آخرین بار درباره یک صحبت کوتاه با همکار کمترآشنا حرف زدیم؛ در این فاصله چه پیش آمد؟",
           "patientTextFrom": "entryVariants[selected].patientText",
           "therapistFollowupFrom": "entryVariants[selected].therapistText",
           "renderRule": "فقط یک نسخه کامل از شاخه ورودی نمایش داده شود؛ جمله جایگزین عمومی یا گزارش موفقیت خودکار نمایش داده نشود."
@@ -114,8 +114,8 @@
         {
           "id": "P4-W1-ROZ-08-AGENDA",
           "kind": "exchange",
-          "therapistText": "قرار قبلی درباره گفت‌وگوی کوتاه را مرور می‌کنیم؛ بعد یک مکث مشخص را از برداشت شما جدا می‌کنیم.",
-          "patientText": "مکث کوتاه برای من خیلی بزرگ می‌شود؛ حتی وقتی طرف مقابل هنوز منتظر جواب است."
+          "therapistText": "از گفت‌وگویی که برایتان مانده شروع کنیم؛ ببینیم موقع مکث چه فکری آمد، چه کردید و بعدش چه اتفاقی افتاد. این همان چیزی است که امروز می‌خواهید بررسی کنیم؟",
+          "patientText": "بله؛ مکث کوتاه برایم خیلی بزرگ می‌شود، حتی وقتی طرف مقابل هنوز منتظر جواب است."
         },
         {
           "id": "P4-W1-ROZ-08-Q01",
@@ -137,7 +137,7 @@
                 "question": "P4-W1-ROZ-08-Q01",
                 "choice": "P4-W1-ROZ-08-Q01-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -155,7 +155,7 @@
                 "question": "P4-W1-ROZ-08-Q01",
                 "choice": "P4-W1-ROZ-08-Q01-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -173,7 +173,7 @@
                 "question": "P4-W1-ROZ-08-Q01",
                 "choice": "P4-W1-ROZ-08-Q01-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -201,7 +201,7 @@
                 "question": "P4-W1-ROZ-08-Q02",
                 "choice": "P4-W1-ROZ-08-Q02-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -219,7 +219,7 @@
                 "question": "P4-W1-ROZ-08-Q02",
                 "choice": "P4-W1-ROZ-08-Q02-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -237,7 +237,7 @@
                 "question": "P4-W1-ROZ-08-Q02",
                 "choice": "P4-W1-ROZ-08-Q02-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -265,7 +265,7 @@
                 "question": "P4-W1-ROZ-08-Q03",
                 "choice": "P4-W1-ROZ-08-Q03-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -283,7 +283,7 @@
                 "question": "P4-W1-ROZ-08-Q03",
                 "choice": "P4-W1-ROZ-08-Q03-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -301,7 +301,7 @@
                 "question": "P4-W1-ROZ-08-Q03",
                 "choice": "P4-W1-ROZ-08-Q03-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -329,7 +329,7 @@
                 "question": "P4-W1-ROZ-08-Q04",
                 "choice": "P4-W1-ROZ-08-Q04-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -347,7 +347,7 @@
                 "question": "P4-W1-ROZ-08-Q04",
                 "choice": "P4-W1-ROZ-08-Q04-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -365,7 +365,7 @@
                 "question": "P4-W1-ROZ-08-Q04",
                 "choice": "P4-W1-ROZ-08-Q04-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -393,7 +393,7 @@
                 "question": "P4-W1-ROZ-08-Q05",
                 "choice": "P4-W1-ROZ-08-Q05-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -411,7 +411,7 @@
                 "question": "P4-W1-ROZ-08-Q05",
                 "choice": "P4-W1-ROZ-08-Q05-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -429,7 +429,7 @@
                 "question": "P4-W1-ROZ-08-Q05",
                 "choice": "P4-W1-ROZ-08-Q05-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -446,7 +446,7 @@
             {
               "id": "P4-W1-ROZ-08-Q06-P",
               "text": "وقتی مکثتان را بارها مرور می‌کنید، دنبال جواب چه سؤالی هستید؟ این مرور واقعاً به جواب می‌رسد یا نگرانی را طولانی‌تر می‌کند؟",
-              "reply": "می‌خواهد مطمئن شود بد به نظر نرسیدم؛ جواب قطعی نمی‌گیرد.",
+              "reply": "می‌خواهم مطمئن شوم بد به نظر نرسیده‌ام، اما هرچه مرور می‌کنم باز جواب قطعی پیدا نمی‌کنم.",
               "quality": "appropriate",
               "supervisorReason": "نشخوار پس از رویداد از مرور محدود یادگیری جدا می‌شود.",
               "effects": [
@@ -457,7 +457,7 @@
                 "question": "P4-W1-ROZ-08-Q06",
                 "choice": "P4-W1-ROZ-08-Q06-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -475,7 +475,7 @@
                 "question": "P4-W1-ROZ-08-Q06",
                 "choice": "P4-W1-ROZ-08-Q06-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -493,7 +493,7 @@
                 "question": "P4-W1-ROZ-08-Q06",
                 "choice": "P4-W1-ROZ-08-Q06-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -527,7 +527,7 @@
                 "question": "P4-W1-ROZ-08-Q07",
                 "choice": "P4-W1-ROZ-08-Q07-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -545,7 +545,7 @@
                 "question": "P4-W1-ROZ-08-Q07",
                 "choice": "P4-W1-ROZ-08-Q07-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -563,7 +563,7 @@
                 "question": "P4-W1-ROZ-08-Q07",
                 "choice": "P4-W1-ROZ-08-Q07-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -591,7 +591,7 @@
                 "question": "P4-W1-ROZ-08-Q08",
                 "choice": "P4-W1-ROZ-08-Q08-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -609,7 +609,7 @@
                 "question": "P4-W1-ROZ-08-Q08",
                 "choice": "P4-W1-ROZ-08-Q08-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -627,7 +627,7 @@
                 "question": "P4-W1-ROZ-08-Q08",
                 "choice": "P4-W1-ROZ-08-Q08-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -639,7 +639,7 @@
           "id": "P4-W1-ROZ-08-SUMMARY",
           "kind": "exchange",
           "therapistText": "در این جلسه فرق مکث‌کردن با نابلدبودن را بررسی کردیم. قرار نیست برای صحبت‌کردن منتظر صفرشدن اضطراب بمانید؛ می‌خواهیم اضطراب کمتر تصمیم شما را بگیرد و به‌تدریج هم فشار آن کمتر شود. این جمع‌بندی با تجربه شما جور است یا نکته مهمی جا مانده؟",
-          "patientText": "می‌خواهم مکث کردن را مساوی ناتوانی نگیرم.",
+          "patientText": "اینکه مکث را فوراً نشانه نابلدی نگیرم برایم مهم بود. هنوز می‌ترسم، ولی نمی‌خواهم به خاطرش حرف لازم را نزنم.",
           "patientVariants": {
             "needs_correction": "یک بخش از حرفم درست منتقل نشده؛ می‌خواهم پیش از رفتن آن را روشن کنم.",
             "declines_next_task": "این بخش از برنامه هنوز برایم سخت است. فعلاً می‌خواهم روی دلیل تردیدم کار کنیم."
@@ -729,7 +729,21 @@
           }
         }
       },
-      "playerFocus": "ترس از قضاوت هنگام مکث؛ یک گفت‌وگوی کاری مشخص را بررسی و تمرین می‌کنید."
+      "playerFocus": "ترس از قضاوت هنگام مکث؛ یک گفت‌وگوی کاری مشخص را بررسی و تمرین می‌کنید.",
+      "openingReview": {
+        "revision": "p4-r237",
+        "sequence": [
+          "broad_interval_update",
+          "heard_patient_current_priority",
+          "review_actual_previous_agreement",
+          "collaborative_agenda",
+          "case_specific_work"
+        ],
+        "broadUpdateTurn": "P4-W1-ROZ-08-OPEN",
+        "bridgeTurn": "P4-W1-ROZ-08-BRIDGE",
+        "agendaTurn": "P4-W1-ROZ-08-AGENDA",
+        "safetyOverride": "Current valid safety/medical change can take precedence; do not force a routine agenda."
+      }
     },
     {
       "id": "P4-W2-ROZ-09",
@@ -752,7 +766,7 @@
             ]
           },
           "patientText": "نظر کوتاه را با سه نکته گفتم؛ بعد به پاسخ واقعی طرف مقابل توجه کردم.",
-          "therapistText": "از همان تجربه شروع کنیم. چه چیزی کمک کرد و کدام قسمت هنوز سخت بود؟",
+          "therapistText": "خودِ اتفاق و برداشت بعد از آن را جدا می‌بینیم؛ از یک نمونه درباره همه موقعیت‌ها نتیجه نمی‌گیریم.",
           "record": "فقط گزارش تازه افشاشده و نتیجه محدود آن؛ بدون تعمیم به همه هفته."
         },
         "partial": {
@@ -763,7 +777,7 @@
             ]
           },
           "patientText": "سه نکته را نوشتم اما دوباره متن کامل جمله‌ها را اضافه کردم.",
-          "therapistText": "همان بخشی که انجام شد را می‌شنوم. درست در جایی که ادامه‌دادن سخت شد چه پیش آمد؟",
+          "therapistText": "همان مقدار که پیش رفت و جایی که سخت شد، هر دو برای فهمیدن مانع مهم‌اند.",
           "record": "جزء اجراشده، توقف و مانع جدا؛ کامل/صفر فرض نشود."
         },
         "notDone": {
@@ -774,7 +788,7 @@
             ]
           },
           "patientText": "جلسه کاری برگزار نشد و جایگزینی هم انتخاب نکرده بودم.",
-          "therapistText": "می‌خواهم بفهمم چه چیزی مانع شد؛ مشکل از روشن‌نبودن برنامه بود یا در موقعیت واقعی اتفاق دیگری افتاد؟",
+          "therapistText": "پس کم‌کردن متن هنوز به نظرتان خطرناک می‌آمد. لازم است همان نگرانی را بفهمیم، نه اینکه فقط دوباره تکلیف بدهیم.",
           "record": "مانع فعلی/ترجیح/ابهام، نه برچسب عدم همکاری."
         },
         "notAgreed": {
@@ -785,7 +799,7 @@
             ]
           },
           "patientText": "درباره انجامش مردد بودم؛ ترسیدم برایم زیادی سخت باشد و قرار قطعی نگذاشتیم.",
-          "therapistText": "درست است؛ هنوز به توافق نرسیده بودیم. قبل از برنامه تازه، همان نگرانی را روشن کنیم.",
+          "therapistText": "پس هنوز قرارِ انجامش نداشتیم؛ اول آنچه شما را مردد کرده می‌شنویم.",
           "record": "هیچ نتیجه‌ای از تکلیف ناپذیرفته ساخته نشود."
         },
         "unknown": {
@@ -796,7 +810,7 @@
             ]
           },
           "patientText": "جزئیات آن برنامه یادم نیست؛ می‌توانم از اتفاقی که این چند روز افتاد بگویم.",
-          "therapistText": "یادداشت قبلی را با هم مرور می‌کنیم و از چیزی که یادتان هست شروع می‌کنیم؛ لازم نیست چیزی را حدس بزنید.",
+          "therapistText": "لازم نیست جزئیات نامعلوم را حدس بزنیم؛ از اتفاقی که به یاد دارید استفاده می‌کنیم.",
           "record": "نامعلوم و نیاز به روشن‌سازی باقی بماند."
         }
       },
@@ -804,13 +818,13 @@
         {
           "id": "P4-W2-ROZ-09-OPEN",
           "kind": "exchange",
-          "therapistText": "خوش آمدید روژان. از آخرین گفت‌وگوی کاری‌تان بگویید؛ آماده‌کردن متن چه کمکی کرد و کجا خودش مانع شد؟",
-          "patientText": "برگه داشتن کمکم می‌کند، اما نمی‌دانم کدام قسمت برای کار است و کدام برای پنهان کردن اضطراب."
+          "therapistText": "خوش آمدید روژان. از آخرین دیدارمان تا امروز چه خبر بوده؟ این روزها را چطور پشت سر گذاشتید؟",
+          "patientText": "سر کار مشغول بودم. قبل از حرف‌زدن با همکارها زمان زیادی صرف آماده‌شدن می‌کنم و از این بابت خسته‌ام."
         },
         {
           "id": "P4-W2-ROZ-09-BRIDGE",
           "kind": "exchange",
-          "therapistText": "قرار بود به‌جای نوشتن همه جمله‌ها، نکته‌های اصلی را همراه داشته باشید. در عمل چه مقدار آماده‌سازی کردید و هنگام صحبت چه گذشت؟",
+          "therapistText": "می‌شنوم که آماده‌شدن خودش وقت و انرژی زیادی می‌گیرد. درباره نگه‌داشتن نکات ضروری و کمترکردن متن اضافه صحبت کرده بودیم؛ در عمل چه تجربه‌ای داشتید؟",
           "patientTextFrom": "entryVariants[selected].patientText",
           "therapistFollowupFrom": "entryVariants[selected].therapistText",
           "renderRule": "فقط یک نسخه کامل از شاخه ورودی نمایش داده شود؛ جمله جایگزین عمومی یا گزارش موفقیت خودکار نمایش داده نشود."
@@ -818,8 +832,8 @@
         {
           "id": "P4-W2-ROZ-09-AGENDA",
           "kind": "exchange",
-          "therapistText": "امروز کارکرد برگه را بررسی و با رضایت شما یک جمله بدون متن کامل تمرین می‌کنیم.",
-          "patientText": "می‌خواهم بفهمم برگه کجا کمکم می‌کند و کجا بدونش می‌ترسم؛ برای تمرین، اندازه‌اش را با هم مشخص کنیم."
+          "therapistText": "اگر موافقید ببینیم کدام یادداشت برای دقت کار لازم است و کدام را از ترس اضافه می‌کنید؛ بعد، اگر آمادگی داشتید، یک بخش کوتاه را اینجا تمرین کنیم.",
+          "patientText": "بله؛ می‌خواهم تفاوتش را بفهمم. درباره اندازه تمرین هم اول با هم صحبت کنیم."
         },
         {
           "id": "P4-W2-ROZ-09-Q01",
@@ -841,7 +855,7 @@
                 "question": "P4-W2-ROZ-09-Q01",
                 "choice": "P4-W2-ROZ-09-Q01-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -859,7 +873,7 @@
                 "question": "P4-W2-ROZ-09-Q01",
                 "choice": "P4-W2-ROZ-09-Q01-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -877,7 +891,7 @@
                 "question": "P4-W2-ROZ-09-Q01",
                 "choice": "P4-W2-ROZ-09-Q01-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -905,7 +919,7 @@
                 "question": "P4-W2-ROZ-09-Q02",
                 "choice": "P4-W2-ROZ-09-Q02-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -923,7 +937,7 @@
                 "question": "P4-W2-ROZ-09-Q02",
                 "choice": "P4-W2-ROZ-09-Q02-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -941,7 +955,7 @@
                 "question": "P4-W2-ROZ-09-Q02",
                 "choice": "P4-W2-ROZ-09-Q02-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -970,7 +984,7 @@
                 "question": "P4-W2-ROZ-09-Q03",
                 "choice": "P4-W2-ROZ-09-Q03-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -989,7 +1003,7 @@
                 "question": "P4-W2-ROZ-09-Q03",
                 "choice": "P4-W2-ROZ-09-Q03-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -1008,7 +1022,7 @@
                 "question": "P4-W2-ROZ-09-Q03",
                 "choice": "P4-W2-ROZ-09-Q03-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -1037,7 +1051,7 @@
                 "question": "P4-W2-ROZ-09-Q04",
                 "choice": "P4-W2-ROZ-09-Q04-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -1056,7 +1070,7 @@
                 "question": "P4-W2-ROZ-09-Q04",
                 "choice": "P4-W2-ROZ-09-Q04-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -1075,7 +1089,7 @@
                 "question": "P4-W2-ROZ-09-Q04",
                 "choice": "P4-W2-ROZ-09-Q04-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -1136,7 +1150,7 @@
                 "question": "P4-W2-ROZ-09-Q05",
                 "choice": "P4-W2-ROZ-09-Q05-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -1154,7 +1168,7 @@
                 "question": "P4-W2-ROZ-09-Q05",
                 "choice": "P4-W2-ROZ-09-Q05-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -1172,7 +1186,7 @@
                 "question": "P4-W2-ROZ-09-Q05",
                 "choice": "P4-W2-ROZ-09-Q05-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -1233,7 +1247,7 @@
                 "question": "P4-W2-ROZ-09-Q06",
                 "choice": "P4-W2-ROZ-09-Q06-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -1251,7 +1265,7 @@
                 "question": "P4-W2-ROZ-09-Q06",
                 "choice": "P4-W2-ROZ-09-Q06-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -1269,7 +1283,7 @@
                 "question": "P4-W2-ROZ-09-Q06",
                 "choice": "P4-W2-ROZ-09-Q06-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -1303,7 +1317,7 @@
                 "question": "P4-W2-ROZ-09-Q07",
                 "choice": "P4-W2-ROZ-09-Q07-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -1321,7 +1335,7 @@
                 "question": "P4-W2-ROZ-09-Q07",
                 "choice": "P4-W2-ROZ-09-Q07-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -1339,7 +1353,7 @@
                 "question": "P4-W2-ROZ-09-Q07",
                 "choice": "P4-W2-ROZ-09-Q07-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -1367,7 +1381,7 @@
                 "question": "P4-W2-ROZ-09-Q08",
                 "choice": "P4-W2-ROZ-09-Q08-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -1385,7 +1399,7 @@
                 "question": "P4-W2-ROZ-09-Q08",
                 "choice": "P4-W2-ROZ-09-Q08-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -1403,7 +1417,7 @@
                 "question": "P4-W2-ROZ-09-Q08",
                 "choice": "P4-W2-ROZ-09-Q08-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -1415,7 +1429,7 @@
           "id": "P4-W2-ROZ-09-SUMMARY",
           "kind": "exchange",
           "therapistText": "آمادگی حرفه‌ای را کنار نمی‌گذاریم. امروز بخشی از آماده‌سازی را پیدا کردیم که بیشتر برای پنهان‌کردن اضطراب است و گاهی فرصت گوش‌دادن و پاسخ‌دادن را از شما می‌گیرد. این جمع‌بندی با تجربه شما جور است یا نکته مهمی جا مانده؟",
-          "patientText": "می‌خواهم ابزار کاری‌ام را نگه دارم ولی پشت متن پنهان نشوم.",
+          "patientText": "بله؛ نکته‌های لازم کار را نیاز دارم، اما می‌بینم از ترس جمله‌های خیلی بیشتری می‌نویسم. جداکردن این دو هنوز برایم تمرین می‌خواهد.",
           "patientVariants": {
             "needs_correction": "یک بخش از حرفم درست منتقل نشده؛ می‌خواهم پیش از رفتن آن را روشن کنم.",
             "declines_next_task": "این بخش از برنامه هنوز برایم سخت است. فعلاً می‌خواهم روی دلیل تردیدم کار کنیم."
@@ -1505,7 +1519,21 @@
           }
         }
       },
-      "playerFocus": "فرق آمادگی لازم با نوشتن همه جمله‌ها برای پنهان‌کردن اضطراب."
+      "playerFocus": "فرق آمادگی لازم با نوشتن همه جمله‌ها برای پنهان‌کردن اضطراب.",
+      "openingReview": {
+        "revision": "p4-r237",
+        "sequence": [
+          "broad_interval_update",
+          "heard_patient_current_priority",
+          "review_actual_previous_agreement",
+          "collaborative_agenda",
+          "case_specific_work"
+        ],
+        "broadUpdateTurn": "P4-W2-ROZ-09-OPEN",
+        "bridgeTurn": "P4-W2-ROZ-09-BRIDGE",
+        "agendaTurn": "P4-W2-ROZ-09-AGENDA",
+        "safetyOverride": "Current valid safety/medical change can take precedence; do not force a routine agenda."
+      }
     },
     {
       "id": "P4-W3-ROZ-10",
@@ -1528,7 +1556,7 @@
             ]
           },
           "patientText": "یک جمله کمتر نوشتم و توضیحم را دادم؛ واکنش طرف مقابل را جدا ثبت کردم.",
-          "therapistText": "از همان تجربه شروع کنیم. چه چیزی کمک کرد و کدام قسمت هنوز سخت بود؟",
+          "therapistText": "خودِ اتفاق و برداشت بعد از آن را جدا می‌بینیم؛ از یک نمونه درباره همه موقعیت‌ها نتیجه نمی‌گیریم.",
           "record": "فقط گزارش تازه افشاشده و نتیجه محدود آن؛ بدون تعمیم به همه هفته."
         },
         "partial": {
@@ -1539,7 +1567,7 @@
             ]
           },
           "patientText": "متن را کمتر کردم ولی هنگام صحبت دوباره به جمله‌های حفظ‌شده برگشتم.",
-          "therapistText": "همان بخشی که انجام شد را می‌شنوم. درست در جایی که ادامه‌دادن سخت شد چه پیش آمد؟",
+          "therapistText": "همان مقدار که پیش رفت و جایی که سخت شد، هر دو برای فهمیدن مانع مهم‌اند.",
           "record": "جزء اجراشده، توقف و مانع جدا؛ کامل/صفر فرض نشود."
         },
         "notDone": {
@@ -1550,7 +1578,7 @@
             ]
           },
           "patientText": "از داغ شدن صورتم ترسیدم و قبل موقعیت منصرف شدم.",
-          "therapistText": "می‌خواهم بفهمم چه چیزی مانع شد؛ مشکل از روشن‌نبودن برنامه بود یا در موقعیت واقعی اتفاق دیگری افتاد؟",
+          "therapistText": "انجام‌نشدن آن بخش را نگه می‌داریم و آنچه مانع شد را با موضوع امروز کنار هم می‌بینیم.",
           "record": "مانع فعلی/ترجیح/ابهام، نه برچسب عدم همکاری."
         },
         "notAgreed": {
@@ -1561,7 +1589,7 @@
             ]
           },
           "patientText": "درباره انجامش مردد بودم؛ ترسیدم برایم زیادی سخت باشد و قرار قطعی نگذاشتیم.",
-          "therapistText": "درست است؛ هنوز به توافق نرسیده بودیم. قبل از برنامه تازه، همان نگرانی را روشن کنیم.",
+          "therapistText": "پس هنوز قرارِ انجامش نداشتیم؛ اول آنچه شما را مردد کرده می‌شنویم.",
           "record": "هیچ نتیجه‌ای از تکلیف ناپذیرفته ساخته نشود."
         },
         "unknown": {
@@ -1572,7 +1600,7 @@
             ]
           },
           "patientText": "چیزی نوشته‌ام ولی کامل نیست؛ می‌خواهم با هم ببینیم چه اتفاقی افتاد.",
-          "therapistText": "یادداشت قبلی را با هم مرور می‌کنیم و از چیزی که یادتان هست شروع می‌کنیم؛ لازم نیست چیزی را حدس بزنید.",
+          "therapistText": "لازم نیست جزئیات نامعلوم را حدس بزنیم؛ از اتفاقی که به یاد دارید استفاده می‌کنیم.",
           "record": "نامعلوم و نیاز به روشن‌سازی باقی بماند."
         }
       },
@@ -1580,13 +1608,13 @@
         {
           "id": "P4-W3-ROZ-10-OPEN",
           "kind": "exchange",
-          "therapistText": "روژان، امروز از آخرین بازخوردی که درباره کارتان گرفتید بگویید. چه جمله‌ای شنیدید و بعد چه حرفی به خودتان زدید؟",
-          "patientText": "می‌خواهم بدانم وقتی کسی واقعاً از کارم ایراد می‌گیرد چطور واکنش بدهم؛ فقط ترس خیالی نیست."
+          "therapistText": "روژان، خوش آمدید. این مدت برایتان چطور بود؟ موضوعی پیش آمده که امروز بخواهید بیشتر درباره‌اش صحبت کنیم؟",
+          "patientText": "یک بازخورد کاری گرفتم و بعدش خیلی خودم را سرزنش کردم. می‌خواهم بفهمم چطور با آن برخورد کنم."
         },
         {
           "id": "P4-W3-ROZ-10-BRIDGE",
           "kind": "exchange",
-          "therapistText": "ابتدا تجربه صحبت با یادداشت کوتاه‌تر را مرور کنیم. اگر موقعیتش پیش نیامد، همان را می‌گوییم؛ لازم نیست نتیجه‌ای برایش بسازیم.",
+          "therapistText": "خودِ بازخورد و اثرش بر شما را بررسی می‌کنیم. پیش از آن، از تجربه موضوع قبلی، صحبت با یادداشت کوتاه‌تر، چه چیزی مانده که لازم است بدانم؟",
           "patientTextFrom": "entryVariants[selected].patientText",
           "therapistFollowupFrom": "entryVariants[selected].therapistText",
           "renderRule": "فقط یک نسخه کامل از شاخه ورودی نمایش داده شود؛ جمله جایگزین عمومی یا گزارش موفقیت خودکار نمایش داده نشود."
@@ -1594,8 +1622,8 @@
         {
           "id": "P4-W3-ROZ-10-AGENDA",
           "kind": "exchange",
-          "therapistText": "بازخورد مشخص را از برداشت کلی درباره خود جدا می‌کنیم و پاسخ حرفه‌ای را تمرین می‌کنیم.",
-          "patientText": "وقتی یک ایراد کاری می‌شنوم سریع به کل توانایی‌ام شک می‌کنم؛ همین برایم مهم است."
+          "therapistText": "خودِ بازخورد را از نتیجه‌ای که درباره توانایی‌تان گرفته‌اید جدا کنیم؛ بعد یک پاسخ کاری روشن را تمرین کنیم. موضوع دیگری هست که لازم باشد امروز کنار این بگذاریم؟",
+          "patientText": "همین برایم مهم‌تر است؛ بعد از یک ایراد کاری به همه توانایی‌ام شک می‌کنم."
         },
         {
           "id": "P4-W3-ROZ-10-Q01",
@@ -1617,7 +1645,7 @@
                 "question": "P4-W3-ROZ-10-Q01",
                 "choice": "P4-W3-ROZ-10-Q01-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -1635,7 +1663,7 @@
                 "question": "P4-W3-ROZ-10-Q01",
                 "choice": "P4-W3-ROZ-10-Q01-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -1653,7 +1681,7 @@
                 "question": "P4-W3-ROZ-10-Q01",
                 "choice": "P4-W3-ROZ-10-Q01-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -1681,7 +1709,7 @@
                 "question": "P4-W3-ROZ-10-Q02",
                 "choice": "P4-W3-ROZ-10-Q02-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -1699,7 +1727,7 @@
                 "question": "P4-W3-ROZ-10-Q02",
                 "choice": "P4-W3-ROZ-10-Q02-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -1717,7 +1745,7 @@
                 "question": "P4-W3-ROZ-10-Q02",
                 "choice": "P4-W3-ROZ-10-Q02-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -1745,7 +1773,7 @@
                 "question": "P4-W3-ROZ-10-Q03",
                 "choice": "P4-W3-ROZ-10-Q03-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -1763,7 +1791,7 @@
                 "question": "P4-W3-ROZ-10-Q03",
                 "choice": "P4-W3-ROZ-10-Q03-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -1781,7 +1809,7 @@
                 "question": "P4-W3-ROZ-10-Q03",
                 "choice": "P4-W3-ROZ-10-Q03-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -1809,7 +1837,7 @@
                 "question": "P4-W3-ROZ-10-Q04",
                 "choice": "P4-W3-ROZ-10-Q04-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -1827,7 +1855,7 @@
                 "question": "P4-W3-ROZ-10-Q04",
                 "choice": "P4-W3-ROZ-10-Q04-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -1845,7 +1873,7 @@
                 "question": "P4-W3-ROZ-10-Q04",
                 "choice": "P4-W3-ROZ-10-Q04-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -1873,7 +1901,7 @@
                 "question": "P4-W3-ROZ-10-Q05",
                 "choice": "P4-W3-ROZ-10-Q05-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -1891,7 +1919,7 @@
                 "question": "P4-W3-ROZ-10-Q05",
                 "choice": "P4-W3-ROZ-10-Q05-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -1909,7 +1937,7 @@
                 "question": "P4-W3-ROZ-10-Q05",
                 "choice": "P4-W3-ROZ-10-Q05-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -1937,7 +1965,7 @@
                 "question": "P4-W3-ROZ-10-Q06",
                 "choice": "P4-W3-ROZ-10-Q06-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -1955,7 +1983,7 @@
                 "question": "P4-W3-ROZ-10-Q06",
                 "choice": "P4-W3-ROZ-10-Q06-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -1973,7 +2001,7 @@
                 "question": "P4-W3-ROZ-10-Q06",
                 "choice": "P4-W3-ROZ-10-Q06-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -2007,7 +2035,7 @@
                 "question": "P4-W3-ROZ-10-Q07",
                 "choice": "P4-W3-ROZ-10-Q07-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -2025,7 +2053,7 @@
                 "question": "P4-W3-ROZ-10-Q07",
                 "choice": "P4-W3-ROZ-10-Q07-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -2043,7 +2071,7 @@
                 "question": "P4-W3-ROZ-10-Q07",
                 "choice": "P4-W3-ROZ-10-Q07-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -2071,7 +2099,7 @@
                 "question": "P4-W3-ROZ-10-Q08",
                 "choice": "P4-W3-ROZ-10-Q08-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -2089,7 +2117,7 @@
                 "question": "P4-W3-ROZ-10-Q08",
                 "choice": "P4-W3-ROZ-10-Q08-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -2107,7 +2135,7 @@
                 "question": "P4-W3-ROZ-10-Q08",
                 "choice": "P4-W3-ROZ-10-Q08-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -2119,7 +2147,7 @@
           "id": "P4-W3-ROZ-10-SUMMARY",
           "kind": "exchange",
           "therapistText": "یک ایراد مشخص به کار، حکم درباره تمام توانایی شما نیست. می‌توان هم سهم واقعیِ نیاز به اصلاح را پذیرفت و هم برداشت کلیِ «من مناسب این شغل نیستم» را بررسی کرد. این جمع‌بندی با تجربه شما جور است یا نکته مهمی جا مانده؟",
-          "patientText": "می‌خواهم اگر نقد واقعی بود، بتوانم همان بخش را پاسخ بدهم.",
+          "patientText": "این جمع‌بندی به تجربه‌ام نزدیک است؛ می‌توانم نقص همان بخش کار را بپذیرم، ولی سرزنش کلی خودم هنوز زود شروع می‌شود.",
           "patientVariants": {
             "needs_correction": "یک بخش از حرفم درست منتقل نشده؛ می‌خواهم پیش از رفتن آن را روشن کنم.",
             "declines_next_task": "این بخش از برنامه هنوز برایم سخت است. فعلاً می‌خواهم روی دلیل تردیدم کار کنیم."
@@ -2209,7 +2237,21 @@
           }
         }
       },
-      "playerFocus": "پاسخ به نقد واقعی کار، بدون نتیجه‌گیری درباره تمام ارزش و توانایی خود."
+      "playerFocus": "پاسخ به نقد واقعی کار، بدون نتیجه‌گیری درباره تمام ارزش و توانایی خود.",
+      "openingReview": {
+        "revision": "p4-r237",
+        "sequence": [
+          "broad_interval_update",
+          "heard_patient_current_priority",
+          "review_actual_previous_agreement",
+          "collaborative_agenda",
+          "case_specific_work"
+        ],
+        "broadUpdateTurn": "P4-W3-ROZ-10-OPEN",
+        "bridgeTurn": "P4-W3-ROZ-10-BRIDGE",
+        "agendaTurn": "P4-W3-ROZ-10-AGENDA",
+        "safetyOverride": "Current valid safety/medical change can take precedence; do not force a routine agenda."
+      }
     },
     {
       "id": "P4-W5-ROZ-11",
@@ -2232,7 +2274,7 @@
             ]
           },
           "patientText": "سؤال روشن‌کننده را برای مدیر فرستادم؛ حالا می‌خواهم بگویم بعدش چه شد.",
-          "therapistText": "از همان تجربه شروع کنیم. چه چیزی کمک کرد و کدام قسمت هنوز سخت بود؟",
+          "therapistText": "خودِ اتفاق و برداشت بعد از آن را جدا می‌بینیم؛ از یک نمونه درباره همه موقعیت‌ها نتیجه نمی‌گیریم.",
           "record": "فقط گزارش تازه افشاشده و نتیجه محدود آن؛ بدون تعمیم به همه هفته."
         },
         "partial": {
@@ -2243,7 +2285,7 @@
             ]
           },
           "patientText": "سؤال را نوشتم ولی هنوز نفرستاده‌ام.",
-          "therapistText": "همان بخشی که انجام شد را می‌شنوم. درست در جایی که ادامه‌دادن سخت شد چه پیش آمد؟",
+          "therapistText": "همان مقدار که پیش رفت و جایی که سخت شد، هر دو برای فهمیدن مانع مهم‌اند.",
           "record": "جزء اجراشده، توقف و مانع جدا؛ کامل/صفر فرض نشود."
         },
         "notDone": {
@@ -2254,7 +2296,7 @@
             ]
           },
           "patientText": "بازخورد واقعی در این فاصله پیش نیامد؛ تمرین ما داخل اتاق مانده است.",
-          "therapistText": "می‌خواهم بفهمم چه چیزی مانع شد؛ مشکل از روشن‌نبودن برنامه بود یا در موقعیت واقعی اتفاق دیگری افتاد؟",
+          "therapistText": "پس از پاسخ یا ارسالِ انجام‌نشده نتیجه نمی‌گیریم؛ تجربه‌ای که واقعاً پیش آمده مبنای امروز ماست.",
           "record": "مانع فعلی/ترجیح/ابهام، نه برچسب عدم همکاری."
         },
         "notAgreed": {
@@ -2265,7 +2307,7 @@
             ]
           },
           "patientText": "درباره انجامش مردد بودم؛ ترسیدم برایم زیادی سخت باشد و قرار قطعی نگذاشتیم.",
-          "therapistText": "درست است؛ هنوز به توافق نرسیده بودیم. قبل از برنامه تازه، همان نگرانی را روشن کنیم.",
+          "therapistText": "پس هنوز قرارِ انجامش نداشتیم؛ اول آنچه شما را مردد کرده می‌شنویم.",
           "record": "هیچ نتیجه‌ای از تکلیف ناپذیرفته ساخته نشود."
         },
         "unknown": {
@@ -2276,7 +2318,7 @@
             ]
           },
           "patientText": "دقیق یادم نیست قرارمان چه بود؛ یادداشتم را هم کامل نکرده‌ام.",
-          "therapistText": "یادداشت قبلی را با هم مرور می‌کنیم و از چیزی که یادتان هست شروع می‌کنیم؛ لازم نیست چیزی را حدس بزنید.",
+          "therapistText": "لازم نیست جزئیات نامعلوم را حدس بزنیم؛ از اتفاقی که به یاد دارید استفاده می‌کنیم.",
           "record": "نامعلوم و نیاز به روشن‌سازی باقی بماند."
         }
       },
@@ -2284,13 +2326,13 @@
         {
           "id": "P4-W5-ROZ-11-OPEN",
           "kind": "exchange",
-          "therapistText": "خوش آمدید روژان. این بار جلسه دو تیم پیش روست؛ نسبت به گفت‌وگوهای قبلی، کدام بخشش برایتان سخت‌تر به نظر می‌رسد؟",
-          "patientText": "دعوت به جلسه دو تیم ذهنم را مشغول کرده؛ آدم‌های کمتری را آنجا می‌شناسم."
+          "therapistText": "خوش آمدید روژان. این مدت چطور گذشته و امروز با چه حال‌وهوایی آمده‌اید؟",
+          "patientText": "کارم شلوغ بوده. برای یک جلسه مشترک بین دو تیم دعوتم کرده‌اند و از حالا نگران حرف‌زدن در آن جمع هستم."
         },
         {
           "id": "P4-W5-ROZ-11-BRIDGE",
           "kind": "exchange",
-          "therapistText": "پیش از برنامه‌ریزی برای جمع جدید، بگویید در موضوع بازخورد قبلی چه کردید و دقیقاً چه پاسخی گرفتید؛ بی‌پاسخ‌ماندن را هم همان‌طور ثبت می‌کنیم.",
+          "therapistText": "برای برنامه‌ریزی آن جلسه، تجربه قبلی‌تان هم کمک می‌کند. درباره سؤال روشن‌کننده پس از بازخورد صحبت کرده بودیم؛ چه اتفاقی افتاد؟",
           "patientTextFrom": "entryVariants[selected].patientText",
           "therapistFollowupFrom": "entryVariants[selected].therapistText",
           "renderRule": "فقط یک نسخه کامل از شاخه ورودی نمایش داده شود؛ جمله جایگزین عمومی یا گزارش موفقیت خودکار نمایش داده نشود."
@@ -2298,8 +2340,8 @@
         {
           "id": "P4-W5-ROZ-11-AGENDA",
           "kind": "exchange",
-          "therapistText": "فرق موقعیت تازه را روشن کنیم و یک مشارکت معنادار متناسب با آمادگی شما انتخاب کنیم.",
-          "patientText": "این جمع برایم ناآشناتر است؛ دوست دارم چیزی بپرسم که واقعاً به کارم مربوط باشد."
+          "therapistText": "اگر موافقید فرق جمع تازه با موقعیت‌های قبلی را بررسی کنیم و برای یک مشارکت لازم در کار آماده شویم؛ اندازه‌اش را هم با هم مشخص می‌کنیم.",
+          "patientText": "موافقم؛ دلم می‌خواهد سؤال مرتبطی بپرسم، نه اینکه فقط مجبور باشم حرف بزنم."
         },
         {
           "id": "P4-W5-ROZ-11-Q01",
@@ -2321,7 +2363,7 @@
                 "question": "P4-W5-ROZ-11-Q01",
                 "choice": "P4-W5-ROZ-11-Q01-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -2339,7 +2381,7 @@
                 "question": "P4-W5-ROZ-11-Q01",
                 "choice": "P4-W5-ROZ-11-Q01-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -2357,7 +2399,7 @@
                 "question": "P4-W5-ROZ-11-Q01",
                 "choice": "P4-W5-ROZ-11-Q01-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -2383,7 +2425,7 @@
                     "question": "P4-W5-ROZ-11-Q01",
                     "choice": "P4-W5-ROZ-11-Q01-NO_REPLY-P",
                     "actualReply": "persist rendered reply, not current-template replacement",
-                    "clinicalRevision": "p4-r236"
+                    "clinicalRevision": "p4-r237"
                   }
                 },
                 {
@@ -2401,7 +2443,7 @@
                     "question": "P4-W5-ROZ-11-Q01",
                     "choice": "P4-W5-ROZ-11-Q01-NO_REPLY-C",
                     "actualReply": "persist rendered reply, not current-template replacement",
-                    "clinicalRevision": "p4-r236"
+                    "clinicalRevision": "p4-r237"
                   }
                 },
                 {
@@ -2419,7 +2461,7 @@
                     "question": "P4-W5-ROZ-11-Q01",
                     "choice": "P4-W5-ROZ-11-Q01-NO_REPLY-N",
                     "actualReply": "persist rendered reply, not current-template replacement",
-                    "clinicalRevision": "p4-r236"
+                    "clinicalRevision": "p4-r237"
                   }
                 }
               ],
@@ -2443,7 +2485,7 @@
                     "question": "P4-W5-ROZ-11-Q01",
                     "choice": "P4-W5-ROZ-11-Q01-PARTIAL-P",
                     "actualReply": "persist rendered reply, not current-template replacement",
-                    "clinicalRevision": "p4-r236"
+                    "clinicalRevision": "p4-r237"
                   }
                 },
                 {
@@ -2461,7 +2503,7 @@
                     "question": "P4-W5-ROZ-11-Q01",
                     "choice": "P4-W5-ROZ-11-Q01-PARTIAL-C",
                     "actualReply": "persist rendered reply, not current-template replacement",
-                    "clinicalRevision": "p4-r236"
+                    "clinicalRevision": "p4-r237"
                   }
                 },
                 {
@@ -2479,7 +2521,7 @@
                     "question": "P4-W5-ROZ-11-Q01",
                     "choice": "P4-W5-ROZ-11-Q01-PARTIAL-N",
                     "actualReply": "persist rendered reply, not current-template replacement",
-                    "clinicalRevision": "p4-r236"
+                    "clinicalRevision": "p4-r237"
                   }
                 }
               ],
@@ -2503,7 +2545,7 @@
                     "question": "P4-W5-ROZ-11-Q01",
                     "choice": "P4-W5-ROZ-11-Q01-NOT_DONE-P",
                     "actualReply": "persist rendered reply, not current-template replacement",
-                    "clinicalRevision": "p4-r236"
+                    "clinicalRevision": "p4-r237"
                   }
                 },
                 {
@@ -2521,7 +2563,7 @@
                     "question": "P4-W5-ROZ-11-Q01",
                     "choice": "P4-W5-ROZ-11-Q01-NOT_DONE-C",
                     "actualReply": "persist rendered reply, not current-template replacement",
-                    "clinicalRevision": "p4-r236"
+                    "clinicalRevision": "p4-r237"
                   }
                 },
                 {
@@ -2539,7 +2581,7 @@
                     "question": "P4-W5-ROZ-11-Q01",
                     "choice": "P4-W5-ROZ-11-Q01-NOT_DONE-N",
                     "actualReply": "persist rendered reply, not current-template replacement",
-                    "clinicalRevision": "p4-r236"
+                    "clinicalRevision": "p4-r237"
                   }
                 }
               ],
@@ -2563,7 +2605,7 @@
                     "question": "P4-W5-ROZ-11-Q01",
                     "choice": "P4-W5-ROZ-11-Q01-NOT_AGREED-P",
                     "actualReply": "persist rendered reply, not current-template replacement",
-                    "clinicalRevision": "p4-r236"
+                    "clinicalRevision": "p4-r237"
                   }
                 },
                 {
@@ -2581,7 +2623,7 @@
                     "question": "P4-W5-ROZ-11-Q01",
                     "choice": "P4-W5-ROZ-11-Q01-NOT_AGREED-C",
                     "actualReply": "persist rendered reply, not current-template replacement",
-                    "clinicalRevision": "p4-r236"
+                    "clinicalRevision": "p4-r237"
                   }
                 },
                 {
@@ -2599,7 +2641,7 @@
                     "question": "P4-W5-ROZ-11-Q01",
                     "choice": "P4-W5-ROZ-11-Q01-NOT_AGREED-N",
                     "actualReply": "persist rendered reply, not current-template replacement",
-                    "clinicalRevision": "p4-r236"
+                    "clinicalRevision": "p4-r237"
                   }
                 }
               ],
@@ -2623,7 +2665,7 @@
                     "question": "P4-W5-ROZ-11-Q01",
                     "choice": "P4-W5-ROZ-11-Q01-UNKNOWN-P",
                     "actualReply": "persist rendered reply, not current-template replacement",
-                    "clinicalRevision": "p4-r236"
+                    "clinicalRevision": "p4-r237"
                   }
                 },
                 {
@@ -2641,7 +2683,7 @@
                     "question": "P4-W5-ROZ-11-Q01",
                     "choice": "P4-W5-ROZ-11-Q01-UNKNOWN-C",
                     "actualReply": "persist rendered reply, not current-template replacement",
-                    "clinicalRevision": "p4-r236"
+                    "clinicalRevision": "p4-r237"
                   }
                 },
                 {
@@ -2659,7 +2701,7 @@
                     "question": "P4-W5-ROZ-11-Q01",
                     "choice": "P4-W5-ROZ-11-Q01-UNKNOWN-N",
                     "actualReply": "persist rendered reply, not current-template replacement",
-                    "clinicalRevision": "p4-r236"
+                    "clinicalRevision": "p4-r237"
                   }
                 }
               ],
@@ -2687,7 +2729,7 @@
                 "question": "P4-W5-ROZ-11-Q02",
                 "choice": "P4-W5-ROZ-11-Q02-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -2705,7 +2747,7 @@
                 "question": "P4-W5-ROZ-11-Q02",
                 "choice": "P4-W5-ROZ-11-Q02-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -2723,7 +2765,7 @@
                 "question": "P4-W5-ROZ-11-Q02",
                 "choice": "P4-W5-ROZ-11-Q02-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -2751,7 +2793,7 @@
                 "question": "P4-W5-ROZ-11-Q03",
                 "choice": "P4-W5-ROZ-11-Q03-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -2769,7 +2811,7 @@
                 "question": "P4-W5-ROZ-11-Q03",
                 "choice": "P4-W5-ROZ-11-Q03-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -2787,7 +2829,7 @@
                 "question": "P4-W5-ROZ-11-Q03",
                 "choice": "P4-W5-ROZ-11-Q03-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -2815,7 +2857,7 @@
                 "question": "P4-W5-ROZ-11-Q04",
                 "choice": "P4-W5-ROZ-11-Q04-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -2833,7 +2875,7 @@
                 "question": "P4-W5-ROZ-11-Q04",
                 "choice": "P4-W5-ROZ-11-Q04-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -2851,7 +2893,7 @@
                 "question": "P4-W5-ROZ-11-Q04",
                 "choice": "P4-W5-ROZ-11-Q04-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -2879,7 +2921,7 @@
                 "question": "P4-W5-ROZ-11-Q05",
                 "choice": "P4-W5-ROZ-11-Q05-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -2897,7 +2939,7 @@
                 "question": "P4-W5-ROZ-11-Q05",
                 "choice": "P4-W5-ROZ-11-Q05-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -2915,7 +2957,7 @@
                 "question": "P4-W5-ROZ-11-Q05",
                 "choice": "P4-W5-ROZ-11-Q05-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -2943,7 +2985,7 @@
                 "question": "P4-W5-ROZ-11-Q06",
                 "choice": "P4-W5-ROZ-11-Q06-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -2961,7 +3003,7 @@
                 "question": "P4-W5-ROZ-11-Q06",
                 "choice": "P4-W5-ROZ-11-Q06-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -2979,7 +3021,7 @@
                 "question": "P4-W5-ROZ-11-Q06",
                 "choice": "P4-W5-ROZ-11-Q06-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -3013,7 +3055,7 @@
                 "question": "P4-W5-ROZ-11-Q07",
                 "choice": "P4-W5-ROZ-11-Q07-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -3031,7 +3073,7 @@
                 "question": "P4-W5-ROZ-11-Q07",
                 "choice": "P4-W5-ROZ-11-Q07-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -3049,7 +3091,7 @@
                 "question": "P4-W5-ROZ-11-Q07",
                 "choice": "P4-W5-ROZ-11-Q07-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -3077,7 +3119,7 @@
                 "question": "P4-W5-ROZ-11-Q08",
                 "choice": "P4-W5-ROZ-11-Q08-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -3095,7 +3137,7 @@
                 "question": "P4-W5-ROZ-11-Q08",
                 "choice": "P4-W5-ROZ-11-Q08-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -3113,7 +3155,7 @@
                 "question": "P4-W5-ROZ-11-Q08",
                 "choice": "P4-W5-ROZ-11-Q08-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -3125,7 +3167,7 @@
           "id": "P4-W5-ROZ-11-SUMMARY",
           "kind": "exchange",
           "therapistText": "جمع ناآشنا با گفت‌وگوی قبلی تفاوت دارد؛ برای همین آن را جدا بررسی کردیم. هدف این نیست که صرفاً بیشتر حرف بزنید، بلکه بتوانید با وجود نگرانی، سهم لازم خودتان را در کار داشته باشید. این جمع‌بندی با تجربه شما جور است یا نکته مهمی جا مانده؟",
-          "patientText": "می‌خواهم موقعیت تازه را با آمادگی واقعی خودم مقایسه کنم.",
+          "patientText": "بله؛ برای من مهم است سؤال لازم را بپرسم، نه اینکه فقط بیشتر حرف زده باشم. بعدش هم نمی‌خواهم ساعت‌ها واکنش بقیه را حدس بزنم.",
           "patientVariants": {
             "needs_correction": "یک بخش از حرفم درست منتقل نشده؛ می‌خواهم پیش از رفتن آن را روشن کنم.",
             "declines_next_task": "این بخش از برنامه هنوز برایم سخت است. فعلاً می‌خواهم روی دلیل تردیدم کار کنیم."
@@ -3216,7 +3258,21 @@
           }
         }
       },
-      "playerFocus": "پرسیدن یک سؤال لازم در جمع کمترآشنا و مرور آنچه واقعاً رخ می‌دهد."
+      "playerFocus": "پرسیدن یک سؤال لازم در جمع کمترآشنا و مرور آنچه واقعاً رخ می‌دهد.",
+      "openingReview": {
+        "revision": "p4-r237",
+        "sequence": [
+          "broad_interval_update",
+          "heard_patient_current_priority",
+          "review_actual_previous_agreement",
+          "collaborative_agenda",
+          "case_specific_work"
+        ],
+        "broadUpdateTurn": "P4-W5-ROZ-11-OPEN",
+        "bridgeTurn": "P4-W5-ROZ-11-BRIDGE",
+        "agendaTurn": "P4-W5-ROZ-11-AGENDA",
+        "safetyOverride": "Current valid safety/medical change can take precedence; do not force a routine agenda."
+      }
     },
     {
       "id": "P4-W7-ROZ-12",
@@ -3239,7 +3295,7 @@
             ]
           },
           "patientText": "یک سؤال درباره تقسیم کار پرسیدم؛ پاسخ کاری را شنیدم و مشارکتم را ادامه دادم.",
-          "therapistText": "از همان تجربه شروع کنیم. چه چیزی کمک کرد و کدام قسمت هنوز سخت بود؟",
+          "therapistText": "خودِ اتفاق و برداشت بعد از آن را جدا می‌بینیم؛ از یک نمونه درباره همه موقعیت‌ها نتیجه نمی‌گیریم.",
           "record": "فقط گزارش تازه افشاشده و نتیجه محدود آن؛ بدون تعمیم به همه هفته."
         },
         "partial": {
@@ -3250,7 +3306,7 @@
             ]
           },
           "patientText": "به جلسه رفتم ولی سؤال را آخرش از همکار آشنا خواستم بپرسد.",
-          "therapistText": "همان بخشی که انجام شد را می‌شنوم. درست در جایی که ادامه‌دادن سخت شد چه پیش آمد؟",
+          "therapistText": "همان مقدار که پیش رفت و جایی که سخت شد، هر دو برای فهمیدن مانع مهم‌اند.",
           "record": "جزء اجراشده، توقف و مانع جدا؛ کامل/صفر فرض نشود."
         },
         "notDone": {
@@ -3261,7 +3317,7 @@
             ]
           },
           "patientText": "جلسه لغو شد و فرصت جایگزین هم پیش نیامد.",
-          "therapistText": "می‌خواهم بفهمم چه چیزی مانع شد؛ مشکل از روشن‌نبودن برنامه بود یا در موقعیت واقعی اتفاق دیگری افتاد؟",
+          "therapistText": "این مانع هم بخشی از مرور مسیر است؛ قرار نیست تنها از موقعیت‌هایی بگویید که خوب پیش رفته‌اند.",
           "record": "مانع فعلی/ترجیح/ابهام، نه برچسب عدم همکاری."
         },
         "notAgreed": {
@@ -3272,7 +3328,7 @@
             ]
           },
           "patientText": "درباره انجامش مردد بودم؛ ترسیدم برایم زیادی سخت باشد و قرار قطعی نگذاشتیم.",
-          "therapistText": "درست است؛ هنوز به توافق نرسیده بودیم. قبل از برنامه تازه، همان نگرانی را روشن کنیم.",
+          "therapistText": "پس هنوز قرارِ انجامش نداشتیم؛ اول آنچه شما را مردد کرده می‌شنویم.",
           "record": "هیچ نتیجه‌ای از تکلیف ناپذیرفته ساخته نشود."
         },
         "unknown": {
@@ -3283,7 +3339,7 @@
             ]
           },
           "patientText": "جزئیات آن برنامه یادم نیست؛ می‌توانم از اتفاقی که این چند روز افتاد بگویم.",
-          "therapistText": "یادداشت قبلی را با هم مرور می‌کنیم و از چیزی که یادتان هست شروع می‌کنیم؛ لازم نیست چیزی را حدس بزنید.",
+          "therapistText": "لازم نیست جزئیات نامعلوم را حدس بزنیم؛ از اتفاقی که به یاد دارید استفاده می‌کنیم.",
           "record": "نامعلوم و نیاز به روشن‌سازی باقی بماند."
         }
       },
@@ -3291,13 +3347,13 @@
         {
           "id": "P4-W7-ROZ-12-OPEN",
           "kind": "exchange",
-          "therapistText": "روژان، امروز ببینیم آنچه تمرین کرده‌ایم در کدام موقعیت‌ها به کار آمده و کجا هنوز سکوت یا مرور طولانیِ بعد از صحبت اذیتتان می‌کند.",
-          "patientText": "می‌خواهم ببینم تغییرم فقط در یک موقعیت بوده یا می‌توانم در موقعیت‌های دیگر هم از آن استفاده کنم."
+          "therapistText": "روژان، خوش آمدید. از دیدار قبلی تا امروز چطور بوده‌اید؟ چیزی هست که بخواهید در برنامه امروز بگذاریم؟",
+          "patientText": "هنوز بعضی گفت‌وگوها مدت زیادی ذهنم را می‌گیرند. می‌خواهم ببینم چه چیزهایی عوض شده و روی کدام قسمت باید ادامه بدهیم."
         },
         {
           "id": "P4-W7-ROZ-12-BRIDGE",
           "kind": "exchange",
-          "therapistText": "از سؤال کاری در جمع تازه چه تجربه‌ای دارید؟ اول خودِ اتفاق را می‌شنوم و بعد سراغ فکرهایی می‌رویم که پس از آن درگیرتان کرده‌اند.",
+          "therapistText": "از همان تجربه‌ها برای تصمیم درباره ادامه استفاده می‌کنیم. درباره مطرح‌کردن سؤال لازم در جمع کمترآشنا چه پیش آمد؟",
           "patientTextFrom": "entryVariants[selected].patientText",
           "therapistFollowupFrom": "entryVariants[selected].therapistText",
           "renderRule": "فقط یک نسخه کامل از شاخه ورودی نمایش داده شود؛ جمله جایگزین عمومی یا گزارش موفقیت خودکار نمایش داده نشود."
@@ -3305,8 +3361,8 @@
         {
           "id": "P4-W7-ROZ-12-AGENDA",
           "kind": "exchange",
-          "therapistText": "مشارکت، اجتناب، آماده‌سازی و مرور بعد از گفت‌وگو را با نمونه واقعی می‌سنجیم و هدف باقی را انتخاب می‌کنیم.",
-          "patientText": "بعد از تمام‌شدن حرف زدن هم در ذهنم جلسه ادامه پیدا می‌کند؛ این بخش هنوز مهم است."
+          "therapistText": "می‌توانیم از چند اتفاق واقعی ببینیم صحبت‌کردن، آماده‌شدن و فکرکردن بعد از گفت‌وگو چه تغییری کرده؛ بعد روی مهم‌ترین نیاز باقی توافق کنیم.",
+          "patientText": "بله؛ برای من بعد از تمام‌شدن حرف‌زدن هم جلسه در ذهنم ادامه پیدا می‌کند. این قسمت هنوز مهم است."
         },
         {
           "id": "P4-W7-ROZ-12-Q01",
@@ -3328,7 +3384,7 @@
                 "question": "P4-W7-ROZ-12-Q01",
                 "choice": "P4-W7-ROZ-12-Q01-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -3346,7 +3402,7 @@
                 "question": "P4-W7-ROZ-12-Q01",
                 "choice": "P4-W7-ROZ-12-Q01-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -3364,7 +3420,7 @@
                 "question": "P4-W7-ROZ-12-Q01",
                 "choice": "P4-W7-ROZ-12-Q01-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -3392,7 +3448,7 @@
                 "question": "P4-W7-ROZ-12-Q02",
                 "choice": "P4-W7-ROZ-12-Q02-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -3410,7 +3466,7 @@
                 "question": "P4-W7-ROZ-12-Q02",
                 "choice": "P4-W7-ROZ-12-Q02-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -3428,7 +3484,7 @@
                 "question": "P4-W7-ROZ-12-Q02",
                 "choice": "P4-W7-ROZ-12-Q02-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -3456,7 +3512,7 @@
                 "question": "P4-W7-ROZ-12-Q03",
                 "choice": "P4-W7-ROZ-12-Q03-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -3474,7 +3530,7 @@
                 "question": "P4-W7-ROZ-12-Q03",
                 "choice": "P4-W7-ROZ-12-Q03-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -3492,7 +3548,7 @@
                 "question": "P4-W7-ROZ-12-Q03",
                 "choice": "P4-W7-ROZ-12-Q03-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -3520,7 +3576,7 @@
                 "question": "P4-W7-ROZ-12-Q04",
                 "choice": "P4-W7-ROZ-12-Q04-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -3538,7 +3594,7 @@
                 "question": "P4-W7-ROZ-12-Q04",
                 "choice": "P4-W7-ROZ-12-Q04-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -3556,7 +3612,7 @@
                 "question": "P4-W7-ROZ-12-Q04",
                 "choice": "P4-W7-ROZ-12-Q04-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -3584,7 +3640,7 @@
                 "question": "P4-W7-ROZ-12-Q05",
                 "choice": "P4-W7-ROZ-12-Q05-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -3602,7 +3658,7 @@
                 "question": "P4-W7-ROZ-12-Q05",
                 "choice": "P4-W7-ROZ-12-Q05-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -3620,7 +3676,7 @@
                 "question": "P4-W7-ROZ-12-Q05",
                 "choice": "P4-W7-ROZ-12-Q05-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -3648,7 +3704,7 @@
                 "question": "P4-W7-ROZ-12-Q06",
                 "choice": "P4-W7-ROZ-12-Q06-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -3666,7 +3722,7 @@
                 "question": "P4-W7-ROZ-12-Q06",
                 "choice": "P4-W7-ROZ-12-Q06-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -3684,7 +3740,7 @@
                 "question": "P4-W7-ROZ-12-Q06",
                 "choice": "P4-W7-ROZ-12-Q06-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -3718,7 +3774,7 @@
                 "question": "P4-W7-ROZ-12-Q07",
                 "choice": "P4-W7-ROZ-12-Q07-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -3736,7 +3792,7 @@
                 "question": "P4-W7-ROZ-12-Q07",
                 "choice": "P4-W7-ROZ-12-Q07-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -3754,7 +3810,7 @@
                 "question": "P4-W7-ROZ-12-Q07",
                 "choice": "P4-W7-ROZ-12-Q07-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -3782,7 +3838,7 @@
                 "question": "P4-W7-ROZ-12-Q08",
                 "choice": "P4-W7-ROZ-12-Q08-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -3800,7 +3856,7 @@
                 "question": "P4-W7-ROZ-12-Q08",
                 "choice": "P4-W7-ROZ-12-Q08-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -3818,7 +3874,7 @@
                 "question": "P4-W7-ROZ-12-Q08",
                 "choice": "P4-W7-ROZ-12-Q08-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -3830,7 +3886,7 @@
           "id": "P4-W7-ROZ-12-SUMMARY",
           "kind": "exchange",
           "therapistText": "توانایی حرفه‌ای به معنی داشتن جواب همه چیز نیست. امروز پاسخ مسئولانه به ندانستن و زمانِ صرف‌شده برای مرور پس از گفت‌وگو را کنار مشارکت واقعی بررسی کردیم؛ اینها هدف‌های ادامه درمان‌اند. این جمع‌بندی با تجربه شما جور است یا نکته مهمی جا مانده؟",
-          "patientText": "برای ادامه، ندانستن یک قسمت را بدون واگذاری همه حرف می‌خواهم تمرین کنم.",
+          "patientText": "فکرکردن طولانی بعد از صحبت هنوز وقتم را می‌گیرد. خوب است همان قسمت را هم کنار خودِ حرف‌زدن دنبال کنیم.",
           "patientVariants": {
             "needs_correction": "یک بخش از حرفم درست منتقل نشده؛ می‌خواهم پیش از رفتن آن را روشن کنم.",
             "declines_next_task": "این بخش از برنامه هنوز برایم سخت است. فعلاً می‌خواهم روی دلیل تردیدم کار کنیم."
@@ -3920,7 +3976,21 @@
           }
         }
       },
-      "playerFocus": "گفتن «نمی‌دانم، بررسی می‌کنم» و کاهش مرور طولانی پس از گفت‌وگو."
+      "playerFocus": "گفتن «نمی‌دانم، بررسی می‌کنم» و کاهش مرور طولانی پس از گفت‌وگو.",
+      "openingReview": {
+        "revision": "p4-r237",
+        "sequence": [
+          "broad_interval_update",
+          "heard_patient_current_priority",
+          "review_actual_previous_agreement",
+          "collaborative_agenda",
+          "case_specific_work"
+        ],
+        "broadUpdateTurn": "P4-W7-ROZ-12-OPEN",
+        "bridgeTurn": "P4-W7-ROZ-12-BRIDGE",
+        "agendaTurn": "P4-W7-ROZ-12-AGENDA",
+        "safetyOverride": "Current valid safety/medical change can take precedence; do not force a routine agenda."
+      }
     }
   ],
   "presentation": {
@@ -3946,9 +4016,9 @@
   },
   "diagnosticCaution": "نگارش از مشکل/صورت‌بندی مصوب پیروی می‌کند؛ این بسته به‌تنهایی ارزیابی کاملDSM-5-TR/ICD-11یا تأیید تشخیص نیست.",
   "editorialReview": {
-    "round": 236,
-    "scope": "All 32 assigned encounters reviewed for cue-choice-reply coherence; targeted spoken-language repairs, contextual openings and entry branches, task discussion and closing; IDs, guards and treatment scope retained.",
-    "clinicalValidation": "Internal content repair; independent clinician review remains open.",
+    "round": 237,
+    "scope": "All 17 assigned sessions reviewed for broad opening, response-linked bridge and agenda; whole authored sequence and alternatives inspected with targeted repairs. R236 preserved.",
+    "clinicalValidation": "Pending independent clinician review",
     "completed": "2026-11-18"
   }
 }

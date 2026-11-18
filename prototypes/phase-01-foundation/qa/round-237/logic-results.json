@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "date": "2026-11-18",
+  "sessionSlots": 68,
+  "cases": 11,
+  "baseSlots": 45,
+  "conditionalSlots": 23,
+  "syntheticDialoguePaths": 1180,
+  "frozenAnswers": 19187,
+  "supervisionGroups": 25,
+  "fullCampaignSessions": 68,
+  "fullCampaignReviews": 8,
+  "checks": [
+    "No repeated frame IDs",
+    "No decisions after final closing",
+    "Explicit followup on task barrier",
+    "Appointment patient availability not manufactured by therapist choice",
+    "Explicit rebooking branch has no confirmed next due date",
+    "Farhad spaced-review interval remains14days",
+    "Old R234 and R236 complete and partial replay unchanged"
+  ],
+  "browserReports": [
+    "browser-review-results.json",
+    "browser-supervision-results.json"
+  ],
+  "clinicalValidation": false,
+  "limitation": "Internal authoring review, synthetic logic and targeted browser journeys; not every combination manually observed in browser."
+}

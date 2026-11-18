@@ -1,4 +1,6 @@
 import { p4Authored, p4Encounters, p4EncounterById } from './phaseFourContent';
+import { p4Frames as r236Frames, p4Agreement as r236Agreement } from './phaseFourR236Dialogue';
+import { p4EncounterById as r236Encounters } from './phaseFourR236Content';
 import { p4PrivacyNotification } from './phaseFourPrivacy';
 import { p4HasPublishedPain } from './phaseFourProfessional';
 import { p4Frames as legacyFrames, p4Agreement as legacyAgreement } from './phaseFourLegacyDialogue';
@@ -190,6 +192,7 @@ function nextInterval(e:P4Encounter):number {
 /** Frames are expanded in sequence; only earlier frozen answers may affect later frames. */
 export function p4Frames(e:P4Encounter,ctx:P4DialogueContext):P4Frame[] {
  if(ctx.revision==='p4-r233')return legacyFrames(legacyEncounters[e.id],ctx);
+ if(ctx.revision==='p4-r236')return r236Frames(r236Encounters[e.id],ctx);
  const frames:P4Frame[]=[];const f:Facts={...ctx.facts};
  const add=(frame:P4Frame)=>{frames.push(frame);const answer=selected(ctx,frame.id);if(answer)Object.assign(f,answer.effects??{});return answer;};
  const closingTurns:Raw[]=[];
@@ -288,12 +291,17 @@ export function p4Frames(e:P4Encounter,ctx:P4DialogueContext):P4Frame[] {
  ],'referral-consent'));}
  const taskAnswer=add(taskFrame(e,f));
  if(taskAnswer?.effects?.controlFollowup)add(exchange(`${e.id}-TASK-FOLLOWUP`,String(taskAnswer.effects.controlFollowup),'','agreement-followup','task-agreement'));
- const appointmentOptions:Parameters<typeof control>[2]=[
-  {key:'agreed',text:`برای ${interval.toLocaleString('fa-IR')} روز دیگر وقت بگذاریم؟`,reply:'بله، می‌توانم بیایم.',effects:{appointmentAgreed:true,intervalDays:interval}},
-  {key:'pending',text:'اگر هنوز برنامه‌تان مشخص نیست، با پذیرش زمان مناسب را هماهنگ کنید.',reply:'باید برنامه‌ام را نگاه کنم؛ با پذیرش تماس می‌گیرم.',effects:{appointmentAgreed:false}},
- ];
- if(e.caseId==='FAR'&&[30,44].includes(e.day)&&ctx.caseState.status==='spaced_review')appointmentOptions.unshift({key:'fortnightly',text:'برنامه دوهفته‌ایِ مشترک را ادامه دهیم',reply:'این فاصله را می‌پذیرم؛ اگر شرایط عوض شد برای مرور نزدیک‌تر تماس می‌گیرم.',effects:{appointmentAgreed:true,intervalDays:14}});
- add(control(`${e.id}-NEXT-APPOINTMENT`,'زمان پیگیری را پیش از پایان با هم روشن کنیم.',appointmentOptions,'continuation-agreement'));
+ // Availability is a patient report, not an outcome selected by the therapist.
+ const actualInterval=e.caseId==='FAR'&&[30,44].includes(e.day)&&ctx.caseState.status==='spaced_review'?14:interval;
+ const appointment=e.raw.appointmentContinuation;
+ const unconfirmed=appointment?.status==='needs_rebooking';
+ const next=p4Encounters.find(n=>n.caseId===e.caseId&&n.day===e.day+actualInterval);
+ const dayText=next?`روز ${next.day.toLocaleString('fa-IR')}، ساعت ${next.time}`:`${actualInterval.toLocaleString('fa-IR')} روز دیگر`;
+ const therapist=unconfirmed?appointment.therapistText:`قرار بعد را برای ${dayText} هماهنگ می‌کنیم. این زمان برای شما مناسب است؟`;
+ const patient=unconfirmed?appointment.patientText:'بله، این زمان برایم مناسب است.';
+ add(exchange(`${e.id}-NEXT-APPOINTMENT`,therapist,patient,unconfirmed?'appointment:needs-rebooking':'appointment:confirmed','continuation-agreement',
+  unconfirmed?{appointmentAgreed:false}:{appointmentAgreed:true,intervalDays:actualInterval}));
+
  for(const input of closingTurns)add(turnFrame(e,input,ctx,f));
  return frames;
 }
@@ -306,6 +314,7 @@ export function p4Answer(frame:P4Frame,selectedChoice?:P4Choice):P4Answer {
 
 export function p4Agreement(e:P4Encounter,draft:P4Draft):P4TaskAgreement {
  if(draft.revision==='p4-r233')return legacyAgreement(legacyEncounters[e.id],draft);
+ if(draft.revision==='p4-r236')return r236Agreement(r236Encounters[e.id],draft);
  const f=allFacts(draft);const status=f.taskStatus==='agreed'?'agreed':f.taskStatus==='declined'?'declined':f.taskStatus==='pending'?'pending':'unknown';
  return {status,text:String(f.taskText??taskProposal(e)),sourceId:`${e.id}-TASK-AGREEMENT`};
 }

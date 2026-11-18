@@ -1,6 +1,6 @@
 {
   "schemaVersion": "p4-authored-r233-v1",
-  "revision": "p4-r236",
+  "revision": "p4-r237",
   "caseId": "SHIVA",
   "displayName": "شیوا",
   "routing": "AUTHORED",
@@ -48,7 +48,7 @@
             ]
           },
           "patientText": "از مسئول کار پرسیدم چه پیامی فوری است؛ پاسخ واقعی‌اش را می‌خواهم بگویم.",
-          "therapistText": "از همان تجربه شروع کنیم. چه چیزی کمک کرد و کدام قسمت هنوز سخت بود؟",
+          "therapistText": "در همان تجربه چه پیش آمد و چه اثری روی شما داشت؟ کدام قسمت هنوز دشوار بود؟",
           "record": "فقط گزارش تازه افشاشده و نتیجه محدود آن؛ بدون تعمیم به همه هفته."
         },
         "partial": {
@@ -80,7 +80,7 @@
               "previousAgreement.matchesTask=false"
             ]
           },
-          "patientText": "با شرایط کارم مطمئن نبودم بتوانم انجامش بدهم؛ هنوز می‌خواستم درباره‌اش حرف بزنیم.",
+          "patientText": "هنوز برای سؤال‌کردن از مسئولم آماده نبودم؛ می‌ترسم برداشت بدی از پرسیدنم کند.",
           "therapistText": "درست است؛ هنوز به توافق نرسیده بودیم. قبل از برنامه تازه، همان نگرانی را روشن کنیم.",
           "record": "هیچ نتیجه‌ای از تکلیف ناپذیرفته ساخته نشود."
         },
@@ -100,13 +100,13 @@
         {
           "id": "P4-W2-SHI-07-OPEN",
           "kind": "exchange",
-          "therapistText": "شیوا، خوش آمدید. این مدت شب‌های کاری و حالتان در روز چطور بوده؟ از مسئله تعادل یا پیگیری دارو هم اگر خبر تازه‌ای هست بشنویم.",
-          "patientText": "قبل خواب ذهنم هنوز درگیر پیام‌های کار می‌شود؛ می‌خواهم بدانم از کدام بخش شروع کنیم."
+          "therapistText": "شیوا، خوش آمدید. اول بگویید از دیدار قبلی تا امروز چطور گذشت؛ حال خودتان و زندگی روزمره‌تان چطور بود؟",
+          "patientText": "روزها خسته بودم و بعد از کار هم سخت می‌توانستم از کار جدا شوم. دوست دارم اول همین هفته‌ام را برایتان بگویم."
         },
         {
           "id": "P4-W2-SHI-07-BRIDGE",
           "kind": "exchange",
-          "therapistText": "قرار بود روشن کنید کدام پیام کاری واقعاً نیاز به پاسخ فوری دارد. فرصت پرسیدنش پیش آمد؟ دقیقاً چه گفتید و چه پاسخی گرفتید؟",
+          "therapistText": "در آخرین دیدار درباره روشن‌کردن انتظار محل کار حرف زدیم. از آن گفت‌وگو و قراری که خودتان انتخاب کردید چه خبر؟",
           "patientTextFrom": "entryVariants[selected].patientText",
           "therapistFollowupFrom": "entryVariants[selected].therapistText",
           "renderRule": "فقط یک نسخه کامل از شاخه ورودی نمایش داده شود؛ جمله جایگزین عمومی یا گزارش موفقیت خودکار نمایش داده نشود."
@@ -114,7 +114,7 @@
         {
           "id": "P4-W2-SHI-07-AGENDA",
           "kind": "exchange",
-          "therapistText": "اول وضعیت جسمی و نتیجه روشن کردن پیام فوری را مرور می‌کنیم؛ بعد با داده خواب تصمیم می‌گیریم.",
+          "therapistText": "از حرفتان دو موضوع می‌شنوم: فشار کار در شب و حال روز بعد. موافقید اول خبر تازه درباره تعادل و دارو را روشن کنیم، بعد به پیام‌های کاری و خواب برسیم؟",
           "patientText": "اگر معلوم شود کدام پیام واقعاً فوری است، شاید بهتر بفهمم چرا شب از کار جدا نمی‌شوم."
         },
         {
@@ -137,7 +137,7 @@
                 "question": "P4-W2-SHI-07-Q01",
                 "choice": "P4-W2-SHI-07-Q01-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -155,7 +155,7 @@
                 "question": "P4-W2-SHI-07-Q01",
                 "choice": "P4-W2-SHI-07-Q01-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -173,7 +173,7 @@
                 "question": "P4-W2-SHI-07-Q01",
                 "choice": "P4-W2-SHI-07-Q01-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -185,23 +185,30 @@
           "id": "P4-W2-SHI-07-Q02",
           "kind": "decision",
           "phase": "clinical_work",
-          "cue": "برای پیام کاری هنوز نمی‌دانم چه چیزی واقعاً فوری است.",
+          "cue": "هنوز برای خودم روشن نیست کدام انتظار کاری را پرسیده‌ام و کدام مبهم مانده است.",
           "choices": [
             {
               "id": "P4-W2-SHI-07-Q02-P",
-              "text": "توانستید از مسئولتان بپرسید یا خود پرسیدن سخت بود؟",
-              "reply": "ترسیدم بگویند در دسترس نیستم؛ سؤال را عقب انداختم.",
+              "text": "چه چیزی را باید درباره نوع پیام و زمان پاسخ روشن کنید تا بدانید شب چه انتظاری از شما دارند؟",
+              "reply": "می‌توانم بپرسم کدام پیام باید همان شب پاسخ بگیرد، چه کسی فوریتش را مشخص می‌کند و چه چیزی تا صبح می‌ماند.",
               "quality": "appropriate",
               "supervisorReason": "مانع توافق قبلی را می‌پرسد، نه اینکه نتیجه کاری جعل کند.",
               "effects": [
                 "store_selected_text_and_actual_reply"
               ],
-              "supervisorAlternative": "توانستید از مسئولتان بپرسید یا خود پرسیدن سخت بود؟",
+              "supervisorAlternative": "چه چیزی را باید درباره نوع پیام و زمان پاسخ روشن کنید تا بدانید شب چه انتظاری از شما دارند؟",
               "evidenceBinding": {
                 "question": "P4-W2-SHI-07-Q02",
                 "choice": "P4-W2-SHI-07-Q02-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
+              },
+              "replyVariantsByEntry": {
+                "completed": "می‌توانم بپرسم کدام پیام باید همان شب پاسخ بگیرد، چه کسی فوریتش را مشخص می‌کند و چه چیزی تا صبح می‌ماند.",
+                "partial": "می‌توانم بپرسم کدام پیام باید همان شب پاسخ بگیرد، چه کسی فوریتش را مشخص می‌کند و چه چیزی تا صبح می‌ماند.",
+                "notDone": "می‌توانم بپرسم کدام پیام باید همان شب پاسخ بگیرد، چه کسی فوریتش را مشخص می‌کند و چه چیزی تا صبح می‌ماند.",
+                "notAgreed": "می‌توانم بپرسم کدام پیام باید همان شب پاسخ بگیرد، چه کسی فوریتش را مشخص می‌کند و چه چیزی تا صبح می‌ماند.",
+                "unknown": "می‌توانم بپرسم کدام پیام باید همان شب پاسخ بگیرد، چه کسی فوریتش را مشخص می‌کند و چه چیزی تا صبح می‌ماند."
               }
             },
             {
@@ -214,12 +221,12 @@
                 "store_selected_text_and_actual_reply",
                 "review_in_weekly_supervision"
               ],
-              "supervisorAlternative": "توانستید از مسئولتان بپرسید یا خود پرسیدن سخت بود؟",
+              "supervisorAlternative": "چه چیزی را باید درباره نوع پیام و زمان پاسخ روشن کنید تا بدانید شب چه انتظاری از شما دارند؟",
               "evidenceBinding": {
                 "question": "P4-W2-SHI-07-Q02",
                 "choice": "P4-W2-SHI-07-Q02-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -232,18 +239,25 @@
                 "store_selected_text_and_actual_reply",
                 "review_in_weekly_supervision"
               ],
-              "supervisorAlternative": "توانستید از مسئولتان بپرسید یا خود پرسیدن سخت بود؟",
+              "supervisorAlternative": "چه چیزی را باید درباره نوع پیام و زمان پاسخ روشن کنید تا بدانید شب چه انتظاری از شما دارند؟",
               "evidenceBinding": {
                 "question": "P4-W2-SHI-07-Q02",
                 "choice": "P4-W2-SHI-07-Q02-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
           "guard": null,
           "transition": "پس از شنیدن پاسخ، مکث کوتاه و ادامه همین موضوع؛ توضیح آموزشی/اجبار به تکرار گزینه در جلسه نمایش داده نمی‌شود.",
-          "clinicalPurpose": "مانع توافق قبلی را می‌پرسد، نه اینکه نتیجه کاری جعل کند."
+          "clinicalPurpose": "پس از شنیدن گزارش واقعی شاخه ورود، ابهام باقی درباره انتظار کاری روشن شود؛ سؤال انجام‌شدن دوباره پرسیده یا گزارش قبلی نقض نشود.",
+          "cueVariantsByEntry": {
+            "completed": "از مسئولم پرسیدم، اما هنوز درباره پیام‌های عادی شب ابهام دارم؛ می‌خواهم حد انتظار را روشن‌تر بفهمم.",
+            "partial": "سؤال را نوشته‌ام ولی هنوز گفت‌وگو نکرده‌ام؛ می‌خواهم بدانم دقیقاً چه انتظاری را روشن کنم.",
+            "notDone": "از کم‌تعهد به نظر رسیدن می‌ترسم؛ دوست دارم پرسیدنم برای روشن‌شدن کار باشد، نه دعوا.",
+            "notAgreed": "قبل از اینکه برنامه‌ای را قبول کنم، می‌خواهم بفهمم چطور می‌شود درباره انتظار محل کار حرف زد.",
+            "unknown": "هنوز برای خودم روشن نیست کدام انتظار کاری را پرسیده‌ام و کدام مبهم مانده است."
+          }
         },
         {
           "id": "P4-W2-SHI-07-Q03",
@@ -265,7 +279,7 @@
                 "question": "P4-W2-SHI-07-Q03",
                 "choice": "P4-W2-SHI-07-Q03-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -283,7 +297,7 @@
                 "question": "P4-W2-SHI-07-Q03",
                 "choice": "P4-W2-SHI-07-Q03-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -301,7 +315,7 @@
                 "question": "P4-W2-SHI-07-Q03",
                 "choice": "P4-W2-SHI-07-Q03-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -329,7 +343,7 @@
                 "question": "P4-W2-SHI-07-Q04",
                 "choice": "P4-W2-SHI-07-Q04-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -347,7 +361,7 @@
                 "question": "P4-W2-SHI-07-Q04",
                 "choice": "P4-W2-SHI-07-Q04-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -365,7 +379,7 @@
                 "question": "P4-W2-SHI-07-Q04",
                 "choice": "P4-W2-SHI-07-Q04-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -393,7 +407,7 @@
                 "question": "P4-W2-SHI-07-Q05",
                 "choice": "P4-W2-SHI-07-Q05-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -411,7 +425,7 @@
                 "question": "P4-W2-SHI-07-Q05",
                 "choice": "P4-W2-SHI-07-Q05-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -429,7 +443,7 @@
                 "question": "P4-W2-SHI-07-Q05",
                 "choice": "P4-W2-SHI-07-Q05-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -457,7 +471,7 @@
                 "question": "P4-W2-SHI-07-Q06",
                 "choice": "P4-W2-SHI-07-Q06-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -475,7 +489,7 @@
                 "question": "P4-W2-SHI-07-Q06",
                 "choice": "P4-W2-SHI-07-Q06-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -493,7 +507,7 @@
                 "question": "P4-W2-SHI-07-Q06",
                 "choice": "P4-W2-SHI-07-Q06-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -527,7 +541,7 @@
                 "question": "P4-W2-SHI-07-Q07",
                 "choice": "P4-W2-SHI-07-Q07-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -545,7 +559,7 @@
                 "question": "P4-W2-SHI-07-Q07",
                 "choice": "P4-W2-SHI-07-Q07-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -563,7 +577,7 @@
                 "question": "P4-W2-SHI-07-Q07",
                 "choice": "P4-W2-SHI-07-Q07-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -579,19 +593,19 @@
           "choices": [
             {
               "id": "P4-W2-SHI-07-Q08-P",
-              "text": "برای مشکل فعلی لازم نیست چند هفته منتظر بمانید. هفته آینده وقت مرور می‌گذاریم تا پاسخ محل کار، خواب و پیگیری تعادل را کنار هم ببینیم.",
+              "text": "برای مشکل فعلی، پیشنهادم مرور نزدیک در هفته آینده است تا پاسخ محل کار، خواب و پیگیری تعادل را کنار هم ببینیم. درباره امکان آمدنتان هم پیش از پایان هماهنگ می‌کنیم.",
               "reply": "خوب است؛ می‌خواهم همان چیزی را که این هفته روشن شد، زودتر با شما بررسی کنم.",
               "quality": "appropriate",
               "supervisorReason": "مسیر فعال نوبت واقعی دارد و با تقویم قدیمی رها نمی‌شود.",
               "effects": [
                 "store_selected_text_and_actual_reply"
               ],
-              "supervisorAlternative": "برای مشکل فعلی لازم نیست چند هفته منتظر بمانید. هفته آینده وقت مرور می‌گذاریم تا پاسخ محل کار، خواب و پیگیری تعادل را کنار هم ببینیم.",
+              "supervisorAlternative": "برای مشکل فعلی، پیشنهادم مرور نزدیک در هفته آینده است تا پاسخ محل کار، خواب و پیگیری تعادل را کنار هم ببینیم. درباره امکان آمدنتان هم پیش از پایان هماهنگ می‌کنیم.",
               "evidenceBinding": {
                 "question": "P4-W2-SHI-07-Q08",
                 "choice": "P4-W2-SHI-07-Q08-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -604,12 +618,12 @@
                 "store_selected_text_and_actual_reply",
                 "review_in_weekly_supervision"
               ],
-              "supervisorAlternative": "برای مشکل فعلی لازم نیست چند هفته منتظر بمانید. هفته آینده وقت مرور می‌گذاریم تا پاسخ محل کار، خواب و پیگیری تعادل را کنار هم ببینیم.",
+              "supervisorAlternative": "برای مشکل فعلی، پیشنهادم مرور نزدیک در هفته آینده است تا پاسخ محل کار، خواب و پیگیری تعادل را کنار هم ببینیم. درباره امکان آمدنتان هم پیش از پایان هماهنگ می‌کنیم.",
               "evidenceBinding": {
                 "question": "P4-W2-SHI-07-Q08",
                 "choice": "P4-W2-SHI-07-Q08-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -622,12 +636,12 @@
                 "store_selected_text_and_actual_reply",
                 "review_in_weekly_supervision"
               ],
-              "supervisorAlternative": "برای مشکل فعلی لازم نیست چند هفته منتظر بمانید. هفته آینده وقت مرور می‌گذاریم تا پاسخ محل کار، خواب و پیگیری تعادل را کنار هم ببینیم.",
+              "supervisorAlternative": "برای مشکل فعلی، پیشنهادم مرور نزدیک در هفته آینده است تا پاسخ محل کار، خواب و پیگیری تعادل را کنار هم ببینیم. درباره امکان آمدنتان هم پیش از پایان هماهنگ می‌کنیم.",
               "evidenceBinding": {
                 "question": "P4-W2-SHI-07-Q08",
                 "choice": "P4-W2-SHI-07-Q08-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -639,7 +653,7 @@
           "id": "P4-W2-SHI-07-SUMMARY",
           "kind": "exchange",
           "therapistText": "گاهی فرصت کافی برای خواب ندارید و گاهی فرصت هست ولی نگرانی و کار وارد تخت می‌شود. امروز این دو را جدا کردیم تا توصیه‌ای ندهیم که با کار یا ایمنی شما ناسازگار باشد. این جمع‌بندی با تجربه شما جور است یا نکته مهمی جا مانده؟",
-          "patientText": "اولویت من این است شب کار واقعاً کجا تمام می‌شود.",
+          "patientText": "بله، فقط کم‌خوابی نیست؛ وقتی کار شب تمام نمی‌شود فرصت خوابم هم کم می‌شود. می‌خواهم همین فرق در برنامه بماند.",
           "patientVariants": {
             "needs_correction": "یک بخش از حرفم درست منتقل نشده؛ می‌خواهم پیش از رفتن آن را روشن کنم.",
             "declines_next_task": "این بخش از برنامه هنوز برایم سخت است. فعلاً می‌خواهم روی دلیل تردیدم کار کنیم."
@@ -729,7 +743,19 @@
           }
         }
       },
-      "playerFocus": "پیام‌های شبانه کار، فرصت خواب و پیگیری جداگانه تعادل و دارو."
+      "playerFocus": "پیام‌های شبانه کار، فرصت خواب و پیگیری جداگانه تعادل و دارو.",
+      "openingReview": {
+        "round": 237,
+        "sequence": "general_interval_update_then_actual_prior_agreement_then_shared_focus",
+        "patientReport": "authored current report; no automatic improvement or homework completion",
+        "reviewStatus": "internal_authoring_review_not_independent_clinical_validation",
+        "additionalChecks": [
+          "five prior-agreement branches",
+          "main cue-choice-reply chain",
+          "case-specific task",
+          "actual appointment closing"
+        ]
+      }
     },
     {
       "id": "P4-SHI-ACTIVE-D19",
@@ -752,7 +778,7 @@
             ]
           },
           "patientText": "سؤال کاری را پرسیدم؛ ثبت کوتاه چند صبح را هم دارم، نه همه شب‌ها را.",
-          "therapistText": "از همان تجربه شروع کنیم. چه چیزی کمک کرد و کدام قسمت هنوز سخت بود؟",
+          "therapistText": "در همان تجربه چه پیش آمد و چه اثری روی شما داشت؟ کدام قسمت هنوز دشوار بود؟",
           "record": "فقط گزارش تازه افشاشده و نتیجه محدود آن؛ بدون تعمیم به همه هفته."
         },
         "partial": {
@@ -784,7 +810,7 @@
               "previousAgreement.matchesTask=false"
             ]
           },
-          "patientText": "با شرایط کارم مطمئن نبودم بتوانم انجامش بدهم؛ هنوز می‌خواستم درباره‌اش حرف بزنیم.",
+          "patientText": "با شیفت و فضای خانه مطمئن نبودم بتوانم ثبت را به آن شکل انجام بدهم؛ می‌خواستم اندازه‌اش را روشن کنیم.",
           "therapistText": "درست است؛ هنوز به توافق نرسیده بودیم. قبل از برنامه تازه، همان نگرانی را روشن کنیم.",
           "record": "هیچ نتیجه‌ای از تکلیف ناپذیرفته ساخته نشود."
         },
@@ -804,13 +830,13 @@
         {
           "id": "P4-SHI-ACTIVE-D19-OPEN",
           "kind": "exchange",
-          "therapistText": "خوش آمدید شیوا. از یکی از شب‌هایی بگویید که کار تا نزدیکی خواب ادامه داشت؛ کار کجا تمام شد و بعد چه گذشت؟",
-          "patientText": "می‌خواهم فرق شبی که فرصت خواب ندارم با شبی که فرصت هست و خوابم نمی‌برد را بفهمم."
+          "therapistText": "خوش آمدید شیوا. این چند روز چطور بودید؟ از اتفاقی شروع کنید که برایتان مهم‌تر بوده.",
+          "patientText": "بعضی روزها کار تا دیر وقت طول کشید، بعضی روزها زودتر آزاد شدم؛ حال روز بعدم هم یکسان نبود."
         },
         {
           "id": "P4-SHI-ACTIVE-D19-BRIDGE",
           "kind": "exchange",
-          "therapistText": "پاسخ محل کار و یادداشت کوتاه خواب را مرور کنیم. کدام بخش را توانستید انجام بدهید و چه بخشی هنوز روشن نشده؟",
+          "therapistText": "درباره پیام‌های شب و یادداشت خواب صحبت کرده بودیم. کدام بخش را پذیرفتید و تجربه‌اش چه شد؟ هر بخش نامشخص را هم روشن می‌کنیم.",
           "patientTextFrom": "entryVariants[selected].patientText",
           "therapistFollowupFrom": "entryVariants[selected].therapistText",
           "renderRule": "فقط یک نسخه کامل از شاخه ورودی نمایش داده شود؛ جمله جایگزین عمومی یا گزارش موفقیت خودکار نمایش داده نشود."
@@ -818,7 +844,7 @@
         {
           "id": "P4-SHI-ACTIVE-D19-AGENDA",
           "kind": "exchange",
-          "therapistText": "با دو شب مشخص این تفاوت را می‌بینیم و فقط جزء مناسبی از برنامه را انتخاب می‌کنیم.",
+          "therapistText": "برای فهمیدن این تفاوت، دو شب مشخص را کنار هم بگذاریم؟ بعد ببینیم کدام تغییر با شرایط شما شدنی و ایمن است.",
           "patientText": "بله، گاهی اصلاً وقت کافی برای خواب نمی‌گذارم و گاهی وقت دارم ولی در تخت کار می‌کنم."
         },
         {
@@ -841,7 +867,7 @@
                 "question": "P4-SHI-ACTIVE-D19-Q01",
                 "choice": "P4-SHI-ACTIVE-D19-Q01-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -859,7 +885,7 @@
                 "question": "P4-SHI-ACTIVE-D19-Q01",
                 "choice": "P4-SHI-ACTIVE-D19-Q01-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -877,7 +903,7 @@
                 "question": "P4-SHI-ACTIVE-D19-Q01",
                 "choice": "P4-SHI-ACTIVE-D19-Q01-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -905,7 +931,7 @@
                 "question": "P4-SHI-ACTIVE-D19-Q02",
                 "choice": "P4-SHI-ACTIVE-D19-Q02-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -923,7 +949,7 @@
                 "question": "P4-SHI-ACTIVE-D19-Q02",
                 "choice": "P4-SHI-ACTIVE-D19-Q02-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -941,7 +967,7 @@
                 "question": "P4-SHI-ACTIVE-D19-Q02",
                 "choice": "P4-SHI-ACTIVE-D19-Q02-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -969,7 +995,7 @@
                 "question": "P4-SHI-ACTIVE-D19-Q03",
                 "choice": "P4-SHI-ACTIVE-D19-Q03-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -987,7 +1013,7 @@
                 "question": "P4-SHI-ACTIVE-D19-Q03",
                 "choice": "P4-SHI-ACTIVE-D19-Q03-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -1005,7 +1031,7 @@
                 "question": "P4-SHI-ACTIVE-D19-Q03",
                 "choice": "P4-SHI-ACTIVE-D19-Q03-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -1033,7 +1059,7 @@
                 "question": "P4-SHI-ACTIVE-D19-Q04",
                 "choice": "P4-SHI-ACTIVE-D19-Q04-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -1051,7 +1077,7 @@
                 "question": "P4-SHI-ACTIVE-D19-Q04",
                 "choice": "P4-SHI-ACTIVE-D19-Q04-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -1069,7 +1095,7 @@
                 "question": "P4-SHI-ACTIVE-D19-Q04",
                 "choice": "P4-SHI-ACTIVE-D19-Q04-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -1097,7 +1123,7 @@
                 "question": "P4-SHI-ACTIVE-D19-Q05",
                 "choice": "P4-SHI-ACTIVE-D19-Q05-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -1115,7 +1141,7 @@
                 "question": "P4-SHI-ACTIVE-D19-Q05",
                 "choice": "P4-SHI-ACTIVE-D19-Q05-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -1133,7 +1159,7 @@
                 "question": "P4-SHI-ACTIVE-D19-Q05",
                 "choice": "P4-SHI-ACTIVE-D19-Q05-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -1161,7 +1187,7 @@
                 "question": "P4-SHI-ACTIVE-D19-Q06",
                 "choice": "P4-SHI-ACTIVE-D19-Q06-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -1179,7 +1205,7 @@
                 "question": "P4-SHI-ACTIVE-D19-Q06",
                 "choice": "P4-SHI-ACTIVE-D19-Q06-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -1197,7 +1223,7 @@
                 "question": "P4-SHI-ACTIVE-D19-Q06",
                 "choice": "P4-SHI-ACTIVE-D19-Q06-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -1231,7 +1257,7 @@
                 "question": "P4-SHI-ACTIVE-D19-Q07",
                 "choice": "P4-SHI-ACTIVE-D19-Q07-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -1249,7 +1275,7 @@
                 "question": "P4-SHI-ACTIVE-D19-Q07",
                 "choice": "P4-SHI-ACTIVE-D19-Q07-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -1267,7 +1293,7 @@
                 "question": "P4-SHI-ACTIVE-D19-Q07",
                 "choice": "P4-SHI-ACTIVE-D19-Q07-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -1295,7 +1321,7 @@
                 "question": "P4-SHI-ACTIVE-D19-Q08",
                 "choice": "P4-SHI-ACTIVE-D19-Q08-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -1313,7 +1339,7 @@
                 "question": "P4-SHI-ACTIVE-D19-Q08",
                 "choice": "P4-SHI-ACTIVE-D19-Q08-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -1331,7 +1357,7 @@
                 "question": "P4-SHI-ACTIVE-D19-Q08",
                 "choice": "P4-SHI-ACTIVE-D19-Q08-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -1343,7 +1369,7 @@
           "id": "P4-SHI-ACTIVE-D19-SUMMARY",
           "kind": "exchange",
           "therapistText": "امروز دیدیم تخت کم‌کم با کارکردن و منتظر خواب‌ماندن گره خورده است. قدم فعلی جداکردن کار از تخت در شرایط امن است؛ نه تغییر هم‌زمان همه عادت‌ها و نه کم‌کردن خودسرانه خواب. این جمع‌بندی با تجربه شما جور است یا نکته مهمی جا مانده؟",
-          "patientText": "می‌خواهم فرق فرصت کم و خواب نیامدن را ببینیم.",
+          "patientText": "متوجه‌ام؛ اول کار را از تخت جدا کنم. هنوز درباره بلندشدن در شب با این تعادل راحت نیستم.",
           "patientVariants": {
             "needs_correction": "یک بخش از حرفم درست منتقل نشده؛ می‌خواهم پیش از رفتن آن را روشن کنم.",
             "declines_next_task": "این بخش از برنامه هنوز برایم سخت است. فعلاً می‌خواهم روی دلیل تردیدم کار کنیم."
@@ -1433,7 +1459,19 @@
           }
         }
       },
-      "playerFocus": "جداکردن کار از تخت با توجه به ایمنی حرکت شبانه."
+      "playerFocus": "جداکردن کار از تخت با توجه به ایمنی حرکت شبانه.",
+      "openingReview": {
+        "round": 237,
+        "sequence": "general_interval_update_then_actual_prior_agreement_then_shared_focus",
+        "patientReport": "authored current report; no automatic improvement or homework completion",
+        "reviewStatus": "internal_authoring_review_not_independent_clinical_validation",
+        "additionalChecks": [
+          "five prior-agreement branches",
+          "main cue-choice-reply chain",
+          "case-specific task",
+          "actual appointment closing"
+        ]
+      }
     },
     {
       "id": "P4-SHI-ACTIVE-D26",
@@ -1456,7 +1494,7 @@
             ]
           },
           "patientText": "کار را روی صندلی انجام دادم؛ یک شب توانستم بعدش گوشی را کنار بگذارم.",
-          "therapistText": "از همان تجربه شروع کنیم. چه چیزی کمک کرد و کدام قسمت هنوز سخت بود؟",
+          "therapistText": "در همان تجربه چه پیش آمد و چه اثری روی شما داشت؟ کدام قسمت هنوز دشوار بود؟",
           "record": "فقط گزارش تازه افشاشده و نتیجه محدود آن؛ بدون تعمیم به همه هفته."
         },
         "partial": {
@@ -1488,7 +1526,7 @@
               "previousAgreement.matchesTask=false"
             ]
           },
-          "patientText": "با شرایط کارم مطمئن نبودم بتوانم انجامش بدهم؛ هنوز می‌خواستم درباره‌اش حرف بزنیم.",
+          "patientText": "هنوز جداکردن کامل کار از تخت برایم شدنی به نظر نمی‌رسید؛ درباره راه عملی‌اش به توافق نرسیده بودیم.",
           "therapistText": "درست است؛ هنوز به توافق نرسیده بودیم. قبل از برنامه تازه، همان نگرانی را روشن کنیم.",
           "record": "هیچ نتیجه‌ای از تکلیف ناپذیرفته ساخته نشود."
         },
@@ -1508,13 +1546,13 @@
         {
           "id": "P4-SHI-ACTIVE-D26-OPEN",
           "kind": "exchange",
-          "therapistText": "شیوا، از شبی شروع کنیم که با دیدن ساعت نگران فردا شدید. آن لحظه چه پیش‌بینی‌ای درباره توان خودتان کردید؟",
-          "patientText": "وقتی شب خوب نمی‌خوابم، از همان لحظه فکر می‌کنم فردا حتماً خراب می‌شود."
+          "therapistText": "شیوا، خوش آمدید. هفته گذشته چطور گذشت؟ حال امروزتان در مقایسه با روزهای قبل چطور است؟",
+          "patientText": "چند روز بیشتر نگران کارهای فردا بودم. وقتی شب سختی دارم، آن نگرانی تا صبح با من می‌ماند."
         },
         {
           "id": "P4-SHI-ACTIVE-D26-BRIDGE",
           "kind": "exchange",
-          "therapistText": "در برنامه جداکردن کار از تخت چه اتفاقی افتاد؟ ابتدا همان تجربه را بشنویم، بعد سراغ نگرانی درباره روز بعد می‌رویم.",
+          "therapistText": "حالا به قرار قبلی درباره جداکردن کار از تخت برگردیم. خودتان چه چیزی را انتخاب کرده بودید و در عمل چه پیش آمد؟",
           "patientTextFrom": "entryVariants[selected].patientText",
           "therapistFollowupFrom": "entryVariants[selected].therapistText",
           "renderRule": "فقط یک نسخه کامل از شاخه ورودی نمایش داده شود؛ جمله جایگزین عمومی یا گزارش موفقیت خودکار نمایش داده نشود."
@@ -1522,7 +1560,7 @@
         {
           "id": "P4-SHI-ACTIVE-D26-AGENDA",
           "kind": "exchange",
-          "therapistText": "یک پیش‌بینی درباره فردا را دقیق کنیم و با کارکرد واقعی و شرایط ایمنی مقایسه کنیم.",
+          "therapistText": "نگرانی درباره فردا وقت زیادی از شب شما را می‌گیرد. موافقید یک پیش‌بینی مشخص را با اتفاق روز بعد مقایسه کنیم؟",
           "patientText": "بعد از یک شب بد از صبح فکر می‌کنم همه کارها خراب می‌شود؛ درباره همین حرف بزنیم."
         },
         {
@@ -1545,7 +1583,7 @@
                 "question": "P4-SHI-ACTIVE-D26-Q01",
                 "choice": "P4-SHI-ACTIVE-D26-Q01-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -1563,7 +1601,7 @@
                 "question": "P4-SHI-ACTIVE-D26-Q01",
                 "choice": "P4-SHI-ACTIVE-D26-Q01-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -1581,7 +1619,7 @@
                 "question": "P4-SHI-ACTIVE-D26-Q01",
                 "choice": "P4-SHI-ACTIVE-D26-Q01-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -1609,7 +1647,7 @@
                 "question": "P4-SHI-ACTIVE-D26-Q02",
                 "choice": "P4-SHI-ACTIVE-D26-Q02-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -1627,7 +1665,7 @@
                 "question": "P4-SHI-ACTIVE-D26-Q02",
                 "choice": "P4-SHI-ACTIVE-D26-Q02-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -1645,7 +1683,7 @@
                 "question": "P4-SHI-ACTIVE-D26-Q02",
                 "choice": "P4-SHI-ACTIVE-D26-Q02-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -1673,7 +1711,7 @@
                 "question": "P4-SHI-ACTIVE-D26-Q03",
                 "choice": "P4-SHI-ACTIVE-D26-Q03-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -1691,7 +1729,7 @@
                 "question": "P4-SHI-ACTIVE-D26-Q03",
                 "choice": "P4-SHI-ACTIVE-D26-Q03-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -1709,7 +1747,7 @@
                 "question": "P4-SHI-ACTIVE-D26-Q03",
                 "choice": "P4-SHI-ACTIVE-D26-Q03-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -1737,7 +1775,7 @@
                 "question": "P4-SHI-ACTIVE-D26-Q04",
                 "choice": "P4-SHI-ACTIVE-D26-Q04-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -1755,7 +1793,7 @@
                 "question": "P4-SHI-ACTIVE-D26-Q04",
                 "choice": "P4-SHI-ACTIVE-D26-Q04-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -1773,7 +1811,7 @@
                 "question": "P4-SHI-ACTIVE-D26-Q04",
                 "choice": "P4-SHI-ACTIVE-D26-Q04-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -1801,7 +1839,7 @@
                 "question": "P4-SHI-ACTIVE-D26-Q05",
                 "choice": "P4-SHI-ACTIVE-D26-Q05-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -1819,7 +1857,7 @@
                 "question": "P4-SHI-ACTIVE-D26-Q05",
                 "choice": "P4-SHI-ACTIVE-D26-Q05-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -1837,7 +1875,7 @@
                 "question": "P4-SHI-ACTIVE-D26-Q05",
                 "choice": "P4-SHI-ACTIVE-D26-Q05-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -1865,7 +1903,7 @@
                 "question": "P4-SHI-ACTIVE-D26-Q06",
                 "choice": "P4-SHI-ACTIVE-D26-Q06-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -1883,7 +1921,7 @@
                 "question": "P4-SHI-ACTIVE-D26-Q06",
                 "choice": "P4-SHI-ACTIVE-D26-Q06-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -1901,7 +1939,7 @@
                 "question": "P4-SHI-ACTIVE-D26-Q06",
                 "choice": "P4-SHI-ACTIVE-D26-Q06-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -1935,7 +1973,7 @@
                 "question": "P4-SHI-ACTIVE-D26-Q07",
                 "choice": "P4-SHI-ACTIVE-D26-Q07-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -1953,7 +1991,7 @@
                 "question": "P4-SHI-ACTIVE-D26-Q07",
                 "choice": "P4-SHI-ACTIVE-D26-Q07-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -1971,7 +2009,7 @@
                 "question": "P4-SHI-ACTIVE-D26-Q07",
                 "choice": "P4-SHI-ACTIVE-D26-Q07-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -1987,19 +2025,19 @@
           "choices": [
             {
               "id": "P4-SHI-ACTIVE-D26-Q08-P",
-              "text": "هفته آینده همان پیش‌بینی و اتفاق روز بعد را کنار هم می‌گذاریم. اگر برنامه کمکی نکرده، می‌خواهیم دلیلش را بفهمیم؛ لازم نیست فقط خبر خوب بیاورید.",
+              "text": "پیشنهادم این است در دیدار بعد همان پیش‌بینی و اتفاق روز بعد را کنار هم بگذاریم. اگر برنامه کمکی نکرد، دلیلش برایمان مهم است؛ لازم نیست فقط خبر خوب بیاورید.",
               "reply": "خوب است مجبور نباشم فقط خبر خوب بیاورم.",
               "quality": "appropriate",
               "supervisorReason": "پاسخ نامطلوب مسیر معتبر اصلاح طرح است.",
               "effects": [
                 "store_selected_text_and_actual_reply"
               ],
-              "supervisorAlternative": "هفته آینده همان پیش‌بینی و اتفاق روز بعد را کنار هم می‌گذاریم. اگر برنامه کمکی نکرده، می‌خواهیم دلیلش را بفهمیم؛ لازم نیست فقط خبر خوب بیاورید.",
+              "supervisorAlternative": "پیشنهادم این است در دیدار بعد همان پیش‌بینی و اتفاق روز بعد را کنار هم بگذاریم. اگر برنامه کمکی نکرد، دلیلش برایمان مهم است؛ لازم نیست فقط خبر خوب بیاورید.",
               "evidenceBinding": {
                 "question": "P4-SHI-ACTIVE-D26-Q08",
                 "choice": "P4-SHI-ACTIVE-D26-Q08-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -2012,12 +2050,12 @@
                 "store_selected_text_and_actual_reply",
                 "review_in_weekly_supervision"
               ],
-              "supervisorAlternative": "هفته آینده همان پیش‌بینی و اتفاق روز بعد را کنار هم می‌گذاریم. اگر برنامه کمکی نکرده، می‌خواهیم دلیلش را بفهمیم؛ لازم نیست فقط خبر خوب بیاورید.",
+              "supervisorAlternative": "پیشنهادم این است در دیدار بعد همان پیش‌بینی و اتفاق روز بعد را کنار هم بگذاریم. اگر برنامه کمکی نکرد، دلیلش برایمان مهم است؛ لازم نیست فقط خبر خوب بیاورید.",
               "evidenceBinding": {
                 "question": "P4-SHI-ACTIVE-D26-Q08",
                 "choice": "P4-SHI-ACTIVE-D26-Q08-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -2030,12 +2068,12 @@
                 "store_selected_text_and_actual_reply",
                 "review_in_weekly_supervision"
               ],
-              "supervisorAlternative": "هفته آینده همان پیش‌بینی و اتفاق روز بعد را کنار هم می‌گذاریم. اگر برنامه کمکی نکرده، می‌خواهیم دلیلش را بفهمیم؛ لازم نیست فقط خبر خوب بیاورید.",
+              "supervisorAlternative": "پیشنهادم این است در دیدار بعد همان پیش‌بینی و اتفاق روز بعد را کنار هم بگذاریم. اگر برنامه کمکی نکرد، دلیلش برایمان مهم است؛ لازم نیست فقط خبر خوب بیاورید.",
               "evidenceBinding": {
                 "question": "P4-SHI-ACTIVE-D26-Q08",
                 "choice": "P4-SHI-ACTIVE-D26-Q08-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -2047,7 +2085,7 @@
           "id": "P4-SHI-ACTIVE-D26-SUMMARY",
           "kind": "exchange",
           "therapistText": "خستگی واقعی است، اما پیش‌بینیِ «هیچ کاری از من برنمی‌آید» ممکن است از آن گسترده‌تر باشد. امروز به‌جای تضمین‌دادن درباره فردا، قرار شد پیش‌بینی را با روز واقعی و محدودیت‌های ایمنی مقایسه کنیم. این جمع‌بندی با تجربه شما جور است یا نکته مهمی جا مانده؟",
-          "patientText": "برایم مهم است پیش‌بینی فردا همه شبم را نگیرد.",
+          "patientText": "اینکه فردا ممکن است سخت باشد را می‌فهمم؛ می‌خواهم ببینم واقعاً چه می‌شود، نه اینکه از شب همه روز را خراب‌شده بدانم.",
           "patientVariants": {
             "needs_correction": "یک بخش از حرفم درست منتقل نشده؛ می‌خواهم پیش از رفتن آن را روشن کنم.",
             "declines_next_task": "این بخش از برنامه هنوز برایم سخت است. فعلاً می‌خواهم روی دلیل تردیدم کار کنیم."
@@ -2137,7 +2175,19 @@
           }
         }
       },
-      "playerFocus": "بررسی فکر «فردا هیچ کاری از من برنمی‌آید» با تجربه واقعی روز بعد."
+      "playerFocus": "بررسی فکر «فردا هیچ کاری از من برنمی‌آید» با تجربه واقعی روز بعد.",
+      "openingReview": {
+        "round": 237,
+        "sequence": "general_interval_update_then_actual_prior_agreement_then_shared_focus",
+        "patientReport": "authored current report; no automatic improvement or homework completion",
+        "reviewStatus": "internal_authoring_review_not_independent_clinical_validation",
+        "additionalChecks": [
+          "five prior-agreement branches",
+          "main cue-choice-reply chain",
+          "case-specific task",
+          "actual appointment closing"
+        ]
+      }
     },
     {
       "id": "P4-SHI-ACTIVE-D33",
@@ -2160,7 +2210,7 @@
             ]
           },
           "patientText": "پیش‌بینی‌ام را نوشتم؛ فردا خسته بودم اما بعضی کارها را انجام دادم.",
-          "therapistText": "از همان تجربه شروع کنیم. چه چیزی کمک کرد و کدام قسمت هنوز سخت بود؟",
+          "therapistText": "در همان تجربه چه پیش آمد و چه اثری روی شما داشت؟ کدام قسمت هنوز دشوار بود؟",
           "record": "فقط گزارش تازه افشاشده و نتیجه محدود آن؛ بدون تعمیم به همه هفته."
         },
         "partial": {
@@ -2192,7 +2242,7 @@
               "previousAgreement.matchesTask=false"
             ]
           },
-          "patientText": "با شرایط کارم مطمئن نبودم بتوانم انجامش بدهم؛ هنوز می‌خواستم درباره‌اش حرف بزنیم.",
+          "patientText": "برای نوشتن پیش‌بینی و نتیجه روز بعد هنوز موافق نشده بودم؛ می‌ترسیدم ثبت‌کردن بیشتر درگیرم کند.",
           "therapistText": "درست است؛ هنوز به توافق نرسیده بودیم. قبل از برنامه تازه، همان نگرانی را روشن کنیم.",
           "record": "هیچ نتیجه‌ای از تکلیف ناپذیرفته ساخته نشود."
         },
@@ -2212,13 +2262,13 @@
         {
           "id": "P4-SHI-ACTIVE-D33-OPEN",
           "kind": "exchange",
-          "therapistText": "خوش آمدید شیوا. گفتید هنوز از نتیجه خواب راضی نیستید؛ دوست دارم دقیق بشنوم چه کارهایی عملی بود و کجا برنامه کمکی نکرد.",
-          "patientText": "بعضی کارها را عوض کرده‌ام، اما هنوز از نتیجه راضی نیستم؛ می‌ترسم بگویید درست انجام نداده‌ام."
+          "therapistText": "خوش آمدید شیوا. از این فاصله چه خبر؟ کدام بخش روزهایتان راحت‌تر و کدام دشوارتر بود؟",
+          "patientText": "هنوز روزهایی خسته‌ام و از نتیجه خواب راضی نیستم. می‌ترسم وقتی این را می‌گویم فکر کنید درست تلاش نکرده‌ام."
         },
         {
           "id": "P4-SHI-ACTIVE-D33-BRIDGE",
           "kind": "exchange",
-          "therapistText": "در یادداشت پیش‌بینی شب و حال روز بعد چه دیدید؟ اگر بخشی را ننوشته‌اید، همان قسمت را روشن می‌کنیم؛ بهترشدن را فرض نمی‌کنیم.",
+          "therapistText": "پیش از تصمیم تازه، تجربه‌تان از گفت‌وگوی قبلی درباره پیش‌بینی شب و حال روز بعد را بشنویم؛ اگر قراری قطعی نبود همان را روشن کنیم.",
           "patientTextFrom": "entryVariants[selected].patientText",
           "therapistFollowupFrom": "entryVariants[selected].therapistText",
           "renderRule": "فقط یک نسخه کامل از شاخه ورودی نمایش داده شود؛ جمله جایگزین عمومی یا گزارش موفقیت خودکار نمایش داده نشود."
@@ -2226,7 +2276,7 @@
         {
           "id": "P4-SHI-ACTIVE-D33-AGENDA",
           "kind": "exchange",
-          "therapistText": "اول اجرای واقعی، فرصت خواب و نیاز پزشکی را جدا می‌کنیم؛ بعد می‌فهمیم کدام قسمت برنامه باید تغییر کند.",
+          "therapistText": "می‌خواهم بدون مقصر دانستن شما، ببینیم چه چیزی اجرا شد، چه مانعی بود و چه کمکی هنوز لازم است. این اولویت با خواسته امروزتان جور است؟",
           "patientText": "می‌خواهم بفهمم کدام بخش را انجام ندادم و کدام را انجام دادم ولی کمکی نکرد."
         },
         {
@@ -2249,7 +2299,7 @@
                 "question": "P4-SHI-ACTIVE-D33-Q01",
                 "choice": "P4-SHI-ACTIVE-D33-Q01-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -2267,7 +2317,7 @@
                 "question": "P4-SHI-ACTIVE-D33-Q01",
                 "choice": "P4-SHI-ACTIVE-D33-Q01-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -2285,7 +2335,7 @@
                 "question": "P4-SHI-ACTIVE-D33-Q01",
                 "choice": "P4-SHI-ACTIVE-D33-Q01-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -2313,7 +2363,7 @@
                 "question": "P4-SHI-ACTIVE-D33-Q02",
                 "choice": "P4-SHI-ACTIVE-D33-Q02-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -2331,7 +2381,7 @@
                 "question": "P4-SHI-ACTIVE-D33-Q02",
                 "choice": "P4-SHI-ACTIVE-D33-Q02-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -2349,7 +2399,7 @@
                 "question": "P4-SHI-ACTIVE-D33-Q02",
                 "choice": "P4-SHI-ACTIVE-D33-Q02-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -2377,7 +2427,7 @@
                 "question": "P4-SHI-ACTIVE-D33-Q03",
                 "choice": "P4-SHI-ACTIVE-D33-Q03-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -2395,7 +2445,7 @@
                 "question": "P4-SHI-ACTIVE-D33-Q03",
                 "choice": "P4-SHI-ACTIVE-D33-Q03-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -2413,7 +2463,7 @@
                 "question": "P4-SHI-ACTIVE-D33-Q03",
                 "choice": "P4-SHI-ACTIVE-D33-Q03-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -2441,7 +2491,7 @@
                 "question": "P4-SHI-ACTIVE-D33-Q04",
                 "choice": "P4-SHI-ACTIVE-D33-Q04-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -2459,7 +2509,7 @@
                 "question": "P4-SHI-ACTIVE-D33-Q04",
                 "choice": "P4-SHI-ACTIVE-D33-Q04-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -2477,7 +2527,7 @@
                 "question": "P4-SHI-ACTIVE-D33-Q04",
                 "choice": "P4-SHI-ACTIVE-D33-Q04-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -2505,7 +2555,7 @@
                 "question": "P4-SHI-ACTIVE-D33-Q05",
                 "choice": "P4-SHI-ACTIVE-D33-Q05-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -2523,7 +2573,7 @@
                 "question": "P4-SHI-ACTIVE-D33-Q05",
                 "choice": "P4-SHI-ACTIVE-D33-Q05-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -2541,7 +2591,7 @@
                 "question": "P4-SHI-ACTIVE-D33-Q05",
                 "choice": "P4-SHI-ACTIVE-D33-Q05-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -2569,7 +2619,7 @@
                 "question": "P4-SHI-ACTIVE-D33-Q06",
                 "choice": "P4-SHI-ACTIVE-D33-Q06-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -2587,7 +2637,7 @@
                 "question": "P4-SHI-ACTIVE-D33-Q06",
                 "choice": "P4-SHI-ACTIVE-D33-Q06-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -2605,7 +2655,7 @@
                 "question": "P4-SHI-ACTIVE-D33-Q06",
                 "choice": "P4-SHI-ACTIVE-D33-Q06-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -2639,7 +2689,7 @@
                 "question": "P4-SHI-ACTIVE-D33-Q07",
                 "choice": "P4-SHI-ACTIVE-D33-Q07-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -2657,7 +2707,7 @@
                 "question": "P4-SHI-ACTIVE-D33-Q07",
                 "choice": "P4-SHI-ACTIVE-D33-Q07-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -2675,7 +2725,7 @@
                 "question": "P4-SHI-ACTIVE-D33-Q07",
                 "choice": "P4-SHI-ACTIVE-D33-Q07-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -2691,19 +2741,19 @@
           "choices": [
             {
               "id": "P4-SHI-ACTIVE-D33-Q08-P",
-              "text": "هنوز برای بعضی بخش‌ها جواب روشنی نداریم. هفته آینده نتیجه پیگیری و تجربه همین برنامه را مرور می‌کنیم تا تصمیم بعدی بر اساس وضعیت شما باشد.",
+              "text": "برای بعضی بخش‌ها هنوز جواب روشنی نداریم. بهتر است نتیجه پیگیری و تجربه همین برنامه را با فاصله نزدیک مرور کنیم تا تصمیم بعدی بر اساس وضعیت شما باشد.",
               "reply": "می‌دانم چرا جلسه بعد داریم.",
               "quality": "appropriate",
               "supervisorReason": "عدم قطعیت و پیشرفت محدود هر دو حفظ می‌شوند.",
               "effects": [
                 "store_selected_text_and_actual_reply"
               ],
-              "supervisorAlternative": "هنوز برای بعضی بخش‌ها جواب روشنی نداریم. هفته آینده نتیجه پیگیری و تجربه همین برنامه را مرور می‌کنیم تا تصمیم بعدی بر اساس وضعیت شما باشد.",
+              "supervisorAlternative": "برای بعضی بخش‌ها هنوز جواب روشنی نداریم. بهتر است نتیجه پیگیری و تجربه همین برنامه را با فاصله نزدیک مرور کنیم تا تصمیم بعدی بر اساس وضعیت شما باشد.",
               "evidenceBinding": {
                 "question": "P4-SHI-ACTIVE-D33-Q08",
                 "choice": "P4-SHI-ACTIVE-D33-Q08-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -2716,12 +2766,12 @@
                 "store_selected_text_and_actual_reply",
                 "review_in_weekly_supervision"
               ],
-              "supervisorAlternative": "هنوز برای بعضی بخش‌ها جواب روشنی نداریم. هفته آینده نتیجه پیگیری و تجربه همین برنامه را مرور می‌کنیم تا تصمیم بعدی بر اساس وضعیت شما باشد.",
+              "supervisorAlternative": "برای بعضی بخش‌ها هنوز جواب روشنی نداریم. بهتر است نتیجه پیگیری و تجربه همین برنامه را با فاصله نزدیک مرور کنیم تا تصمیم بعدی بر اساس وضعیت شما باشد.",
               "evidenceBinding": {
                 "question": "P4-SHI-ACTIVE-D33-Q08",
                 "choice": "P4-SHI-ACTIVE-D33-Q08-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -2734,12 +2784,12 @@
                 "store_selected_text_and_actual_reply",
                 "review_in_weekly_supervision"
               ],
-              "supervisorAlternative": "هنوز برای بعضی بخش‌ها جواب روشنی نداریم. هفته آینده نتیجه پیگیری و تجربه همین برنامه را مرور می‌کنیم تا تصمیم بعدی بر اساس وضعیت شما باشد.",
+              "supervisorAlternative": "برای بعضی بخش‌ها هنوز جواب روشنی نداریم. بهتر است نتیجه پیگیری و تجربه همین برنامه را با فاصله نزدیک مرور کنیم تا تصمیم بعدی بر اساس وضعیت شما باشد.",
               "evidenceBinding": {
                 "question": "P4-SHI-ACTIVE-D33-Q08",
                 "choice": "P4-SHI-ACTIVE-D33-Q08-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -2751,7 +2801,7 @@
           "id": "P4-SHI-ACTIVE-D33-SUMMARY",
           "kind": "exchange",
           "therapistText": "نبود نتیجه کافی را تقصیر شما ندانستیم. فرصت خواب، اجرای برنامه، موانع و نیاز به ارزیابی پزشکی یا درمان تخصصی‌تر خواب باید جدا دیده شوند. این جمع‌بندی با تجربه شما جور است یا نکته مهمی جا مانده؟",
-          "patientText": "می‌خواهم اگر برنامه کافی نیست دلیلش را بفهمیم.",
+          "patientText": "همین است؛ بعضی کارها را نتوانستم انجام بدهم، بعضی را هم انجام دادم و کافی نبود. دوست دارم هر دو دیده شوند.",
           "patientVariants": {
             "needs_correction": "یک بخش از حرفم درست منتقل نشده؛ می‌خواهم پیش از رفتن آن را روشن کنم.",
             "declines_next_task": "این بخش از برنامه هنوز برایم سخت است. فعلاً می‌خواهم روی دلیل تردیدم کار کنیم."
@@ -2841,7 +2891,19 @@
           }
         }
       },
-      "playerFocus": "مرور اثر کارهای انجام‌شده و نیاز احتمالی به کمک تخصصی بیشتر برای خواب."
+      "playerFocus": "مرور اثر کارهای انجام‌شده و نیاز احتمالی به کمک تخصصی بیشتر برای خواب.",
+      "openingReview": {
+        "round": 237,
+        "sequence": "general_interval_update_then_actual_prior_agreement_then_shared_focus",
+        "patientReport": "authored current report; no automatic improvement or homework completion",
+        "reviewStatus": "internal_authoring_review_not_independent_clinical_validation",
+        "additionalChecks": [
+          "five prior-agreement branches",
+          "main cue-choice-reply chain",
+          "case-specific task",
+          "actual appointment closing"
+        ]
+      }
     },
     {
       "id": "P4-SHI-ACTIVE-D41",
@@ -2864,7 +2926,7 @@
             ]
           },
           "patientText": "مرز کار و تخت را نگه داشتم؛ درباره خدمت تخصصی فقط اطلاعاتی که واقعاً گرفتم دارم.",
-          "therapistText": "از همان تجربه شروع کنیم. چه چیزی کمک کرد و کدام قسمت هنوز سخت بود؟",
+          "therapistText": "در همان تجربه چه پیش آمد و چه اثری روی شما داشت؟ کدام قسمت هنوز دشوار بود؟",
           "record": "فقط گزارش تازه افشاشده و نتیجه محدود آن؛ بدون تعمیم به همه هفته."
         },
         "partial": {
@@ -2896,7 +2958,7 @@
               "previousAgreement.matchesTask=false"
             ]
           },
-          "patientText": "با شرایط کارم مطمئن نبودم بتوانم انجامش بدهم؛ هنوز می‌خواستم درباره‌اش حرف بزنیم.",
+          "patientText": "برای ادامه برنامه در شب پرکار هنوز قرار روشنی نداشتیم؛ نمی‌خواستم چیزی را بپذیرم که از عهده‌اش برنمی‌آیم.",
           "therapistText": "درست است؛ هنوز به توافق نرسیده بودیم. قبل از برنامه تازه، همان نگرانی را روشن کنیم.",
           "record": "هیچ نتیجه‌ای از تکلیف ناپذیرفته ساخته نشود."
         },
@@ -2916,13 +2978,13 @@
         {
           "id": "P4-SHI-ACTIVE-D41-OPEN",
           "kind": "exchange",
-          "therapistText": "شیوا، این هفته کاری‌تان چه تفاوتی داشت؟ می‌خواهم برنامه خواب را با شب شلوغ واقعی شما هماهنگ کنیم.",
-          "patientText": "هفته‌ای که کار زیاد می‌شود می‌ترسم هرچه یاد گرفته‌ام از دست برود."
+          "therapistText": "شیوا، خوش آمدید. این چند روز برایتان چطور گذشت؟ اول از حال خودتان و شرایط هفته بگویید.",
+          "patientText": "کار این هفته فشرده‌تر بود. وقتی به خانه می‌رسیدم هم ذهنم مشغول می‌ماند و می‌ترسیدم دوباره همه چیز به هم بریزد."
         },
         {
           "id": "P4-SHI-ACTIVE-D41-BRIDGE",
           "kind": "exchange",
-          "therapistText": "از مرز کار و تخت و هر پیگیری تخصصی که انجام دادید بگویید. کجا شدنی بود و کجا دوباره به هم خورد؟",
+          "therapistText": "در آخرین دیدار درباره کار و تخت و کمک لازم صحبت کردیم. از آنچه خودتان انتخاب کردید چه تجربه‌ای دارید؟",
           "patientTextFrom": "entryVariants[selected].patientText",
           "therapistFollowupFrom": "entryVariants[selected].therapistText",
           "renderRule": "فقط یک نسخه کامل از شاخه ورودی نمایش داده شود؛ جمله جایگزین عمومی یا گزارش موفقیت خودکار نمایش داده نشود."
@@ -2930,7 +2992,7 @@
         {
           "id": "P4-SHI-ACTIVE-D41-AGENDA",
           "kind": "exchange",
-          "therapistText": "یک شب متفاوت را بررسی کنیم و مشخص کنیم کدام بخش برنامه انعطاف می‌خواهد و کدام هنوز کمک‌کننده است.",
+          "therapistText": "موافقید یک شب شلوغ را بررسی کنیم و برنامه را با همان شرایط تنظیم کنیم، به‌جای اینکه همه تغییرهای قبلی را کنار بگذاریم؟",
           "patientText": "شب‌های شلوغ محل کار همه برنامه‌ام را به‌هم می‌زند؛ درباره همان شب حرف بزنیم."
         },
         {
@@ -2953,7 +3015,7 @@
                 "question": "P4-SHI-ACTIVE-D41-Q01",
                 "choice": "P4-SHI-ACTIVE-D41-Q01-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -2971,7 +3033,7 @@
                 "question": "P4-SHI-ACTIVE-D41-Q01",
                 "choice": "P4-SHI-ACTIVE-D41-Q01-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -2989,7 +3051,7 @@
                 "question": "P4-SHI-ACTIVE-D41-Q01",
                 "choice": "P4-SHI-ACTIVE-D41-Q01-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -3017,7 +3079,7 @@
                 "question": "P4-SHI-ACTIVE-D41-Q02",
                 "choice": "P4-SHI-ACTIVE-D41-Q02-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -3035,7 +3097,7 @@
                 "question": "P4-SHI-ACTIVE-D41-Q02",
                 "choice": "P4-SHI-ACTIVE-D41-Q02-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -3053,7 +3115,7 @@
                 "question": "P4-SHI-ACTIVE-D41-Q02",
                 "choice": "P4-SHI-ACTIVE-D41-Q02-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -3081,7 +3143,7 @@
                 "question": "P4-SHI-ACTIVE-D41-Q03",
                 "choice": "P4-SHI-ACTIVE-D41-Q03-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -3099,7 +3161,7 @@
                 "question": "P4-SHI-ACTIVE-D41-Q03",
                 "choice": "P4-SHI-ACTIVE-D41-Q03-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -3117,7 +3179,7 @@
                 "question": "P4-SHI-ACTIVE-D41-Q03",
                 "choice": "P4-SHI-ACTIVE-D41-Q03-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -3145,7 +3207,7 @@
                 "question": "P4-SHI-ACTIVE-D41-Q04",
                 "choice": "P4-SHI-ACTIVE-D41-Q04-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -3163,7 +3225,7 @@
                 "question": "P4-SHI-ACTIVE-D41-Q04",
                 "choice": "P4-SHI-ACTIVE-D41-Q04-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -3181,7 +3243,7 @@
                 "question": "P4-SHI-ACTIVE-D41-Q04",
                 "choice": "P4-SHI-ACTIVE-D41-Q04-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -3209,7 +3271,7 @@
                 "question": "P4-SHI-ACTIVE-D41-Q05",
                 "choice": "P4-SHI-ACTIVE-D41-Q05-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -3227,7 +3289,7 @@
                 "question": "P4-SHI-ACTIVE-D41-Q05",
                 "choice": "P4-SHI-ACTIVE-D41-Q05-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -3245,7 +3307,7 @@
                 "question": "P4-SHI-ACTIVE-D41-Q05",
                 "choice": "P4-SHI-ACTIVE-D41-Q05-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -3273,7 +3335,7 @@
                 "question": "P4-SHI-ACTIVE-D41-Q06",
                 "choice": "P4-SHI-ACTIVE-D41-Q06-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -3291,7 +3353,7 @@
                 "question": "P4-SHI-ACTIVE-D41-Q06",
                 "choice": "P4-SHI-ACTIVE-D41-Q06-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -3309,7 +3371,7 @@
                 "question": "P4-SHI-ACTIVE-D41-Q06",
                 "choice": "P4-SHI-ACTIVE-D41-Q06-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -3343,7 +3405,7 @@
                 "question": "P4-SHI-ACTIVE-D41-Q07",
                 "choice": "P4-SHI-ACTIVE-D41-Q07-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -3361,7 +3423,7 @@
                 "question": "P4-SHI-ACTIVE-D41-Q07",
                 "choice": "P4-SHI-ACTIVE-D41-Q07-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -3379,7 +3441,7 @@
                 "question": "P4-SHI-ACTIVE-D41-Q07",
                 "choice": "P4-SHI-ACTIVE-D41-Q07-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -3395,19 +3457,19 @@
           "choices": [
             {
               "id": "P4-SHI-ACTIVE-D41-Q08-P",
-              "text": "هفته آینده می‌بینیم برنامه شب شلوغ چه کمکی کرده و برای مشکل باقی چه نیازی دارید. قرار بعد برای همین مرور است؛ پایان درمان را از قبل قطعی نمی‌کنیم.",
+              "text": "پیشنهادم مرور نزدیک در هفته آینده است: برنامه شب شلوغ چه کمکی کرده و برای مشکل باقی چه نیازی دارید؟ زمان نوبت را با امکان آمدنتان هماهنگ می‌کنیم.",
               "reply": "می‌دانم برای چه برمی‌گردم.",
               "quality": "appropriate",
               "supervisorReason": "جمع‌بندی پیوسته است و بازنشانی یا پایان اجباری ندارد.",
               "effects": [
                 "store_selected_text_and_actual_reply"
               ],
-              "supervisorAlternative": "هفته آینده می‌بینیم برنامه شب شلوغ چه کمکی کرده و برای مشکل باقی چه نیازی دارید. قرار بعد برای همین مرور است؛ پایان درمان را از قبل قطعی نمی‌کنیم.",
+              "supervisorAlternative": "پیشنهادم مرور نزدیک در هفته آینده است: برنامه شب شلوغ چه کمکی کرده و برای مشکل باقی چه نیازی دارید؟ زمان نوبت را با امکان آمدنتان هماهنگ می‌کنیم.",
               "evidenceBinding": {
                 "question": "P4-SHI-ACTIVE-D41-Q08",
                 "choice": "P4-SHI-ACTIVE-D41-Q08-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -3420,12 +3482,12 @@
                 "store_selected_text_and_actual_reply",
                 "review_in_weekly_supervision"
               ],
-              "supervisorAlternative": "هفته آینده می‌بینیم برنامه شب شلوغ چه کمکی کرده و برای مشکل باقی چه نیازی دارید. قرار بعد برای همین مرور است؛ پایان درمان را از قبل قطعی نمی‌کنیم.",
+              "supervisorAlternative": "پیشنهادم مرور نزدیک در هفته آینده است: برنامه شب شلوغ چه کمکی کرده و برای مشکل باقی چه نیازی دارید؟ زمان نوبت را با امکان آمدنتان هماهنگ می‌کنیم.",
               "evidenceBinding": {
                 "question": "P4-SHI-ACTIVE-D41-Q08",
                 "choice": "P4-SHI-ACTIVE-D41-Q08-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -3438,12 +3500,12 @@
                 "store_selected_text_and_actual_reply",
                 "review_in_weekly_supervision"
               ],
-              "supervisorAlternative": "هفته آینده می‌بینیم برنامه شب شلوغ چه کمکی کرده و برای مشکل باقی چه نیازی دارید. قرار بعد برای همین مرور است؛ پایان درمان را از قبل قطعی نمی‌کنیم.",
+              "supervisorAlternative": "پیشنهادم مرور نزدیک در هفته آینده است: برنامه شب شلوغ چه کمکی کرده و برای مشکل باقی چه نیازی دارید؟ زمان نوبت را با امکان آمدنتان هماهنگ می‌کنیم.",
               "evidenceBinding": {
                 "question": "P4-SHI-ACTIVE-D41-Q08",
                 "choice": "P4-SHI-ACTIVE-D41-Q08-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -3455,7 +3517,7 @@
           "id": "P4-SHI-ACTIVE-D41-SUMMARY",
           "kind": "exchange",
           "therapistText": "برنامه‌ای که فقط در شب آرام جواب می‌دهد کافی نیست. امروز نسخه‌ای متناسب با شب شلوغ ساختیم و قرار شد از یک شب بد درباره کل درمان نتیجه نگیریم. این جمع‌بندی با تجربه شما جور است یا نکته مهمی جا مانده؟",
-          "patientText": "به برنامه‌ای نیاز دارم که در هفته سخت هم قابل استفاده باشد.",
+          "patientText": "برایم روشن‌تر شد که شب پرکار لازم نیست همه برنامه را دور بریزم؛ هنوز می‌توانم کار را به تخت نبرم.",
           "patientVariants": {
             "needs_correction": "یک بخش از حرفم درست منتقل نشده؛ می‌خواهم پیش از رفتن آن را روشن کنم.",
             "declines_next_task": "این بخش از برنامه هنوز برایم سخت است. فعلاً می‌خواهم روی دلیل تردیدم کار کنیم."
@@ -3545,7 +3607,19 @@
           }
         }
       },
-      "playerFocus": "ساختن برنامه عملی برای شب پرکار، بدون کنارگذاشتن همه تغییرهای قبلی."
+      "playerFocus": "ساختن برنامه عملی برای شب پرکار، بدون کنارگذاشتن همه تغییرهای قبلی.",
+      "openingReview": {
+        "round": 237,
+        "sequence": "general_interval_update_then_actual_prior_agreement_then_shared_focus",
+        "patientReport": "authored current report; no automatic improvement or homework completion",
+        "reviewStatus": "internal_authoring_review_not_independent_clinical_validation",
+        "additionalChecks": [
+          "five prior-agreement branches",
+          "main cue-choice-reply chain",
+          "case-specific task",
+          "actual appointment closing"
+        ]
+      }
     },
     {
       "id": "P4-W7-SHI-08",
@@ -3568,7 +3642,7 @@
             ]
           },
           "patientText": "در یک شب شلوغ زمان پایان کار را روشن کردم؛ خواب و حال روز را جدا نوشته‌ام.",
-          "therapistText": "از همان تجربه شروع کنیم. چه چیزی کمک کرد و کدام قسمت هنوز سخت بود؟",
+          "therapistText": "در همان تجربه چه پیش آمد و چه اثری روی شما داشت؟ کدام قسمت هنوز دشوار بود؟",
           "record": "فقط گزارش تازه افشاشده و نتیجه محدود آن؛ بدون تعمیم به همه هفته."
         },
         "partial": {
@@ -3600,7 +3674,7 @@
               "previousAgreement.matchesTask=false"
             ]
           },
-          "patientText": "با شرایط کارم مطمئن نبودم بتوانم انجامش بدهم؛ هنوز می‌خواستم درباره‌اش حرف بزنیم.",
+          "patientText": "برنامه شب شلوغ را هنوز انتخاب نکرده بودم؛ اول می‌خواستم بدانم با کارم چطور جور می‌شود.",
           "therapistText": "درست است؛ هنوز به توافق نرسیده بودیم. قبل از برنامه تازه، همان نگرانی را روشن کنیم.",
           "record": "هیچ نتیجه‌ای از تکلیف ناپذیرفته ساخته نشود."
         },
@@ -3620,13 +3694,13 @@
         {
           "id": "P4-W7-SHI-08-OPEN",
           "kind": "exchange",
-          "therapistText": "خوش آمدید شیوا. امروز خواب شب و توان روز را با هم مرور کنیم؛ کدام تغییر به زندگی‌تان کمک کرده و چه نیاز مهمی هنوز مانده؟",
-          "patientText": "می‌خواهم جمع‌بندی‌مان فقط درباره تعداد شب‌های خوب نباشد؛ روزها و کارم هم مهم‌اند."
+          "therapistText": "خوش آمدید شیوا. قبل از مرور مسیرمان، هفته اخیر چطور بود و امروز چه چیزی برایتان مهم‌تر است؟",
+          "patientText": "هم شب‌های سخت داشتم هم روزهایی که کارهایم راحت‌تر پیش رفت. دلم می‌خواهد موقع جمع‌بندی، حال روزهایم هم دیده شود."
         },
         {
           "id": "P4-W7-SHI-08-BRIDGE",
           "kind": "exchange",
-          "therapistText": "از شبی که زمان پایان کار را مشخص کردید شروع کنیم. بعد از آن دوباره سراغ پیام‌ها رفتید یا توانستید کار را کنار بگذارید؟",
+          "therapistText": "برنامه شب شلوغ را با هم مرور کنیم. چه بخشی را پذیرفته بودید و چه چیزی از تجربه آن می‌توانید بگویید؟",
           "patientTextFrom": "entryVariants[selected].patientText",
           "therapistFollowupFrom": "entryVariants[selected].therapistText",
           "renderRule": "فقط یک نسخه کامل از شاخه ورودی نمایش داده شود؛ جمله جایگزین عمومی یا گزارش موفقیت خودکار نمایش داده نشود."
@@ -3634,7 +3708,7 @@
         {
           "id": "P4-W7-SHI-08-AGENDA",
           "kind": "exchange",
-          "therapistText": "روند خواب، فرصت، حال روز و آنچه واقعاً دریافت کرده‌اید را کنار هم می‌گذاریم و ادامه را روشن می‌کنیم.",
+          "therapistText": "موافقید خواب، حال روز و اثر کارهایی را که امتحان کرده‌اید کنار هم مرور کنیم و بر اساس نیاز باقی درباره ادامه تصمیم بگیریم؟",
           "patientText": "برایم فقط ساعت خواب مهم نیست؛ اینکه روز بعد بتوانم کار کنم هم مهم است."
         },
         {
@@ -3657,7 +3731,7 @@
                 "question": "P4-W7-SHI-08-Q01",
                 "choice": "P4-W7-SHI-08-Q01-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -3675,7 +3749,7 @@
                 "question": "P4-W7-SHI-08-Q01",
                 "choice": "P4-W7-SHI-08-Q01-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -3693,7 +3767,7 @@
                 "question": "P4-W7-SHI-08-Q01",
                 "choice": "P4-W7-SHI-08-Q01-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -3721,7 +3795,7 @@
                 "question": "P4-W7-SHI-08-Q02",
                 "choice": "P4-W7-SHI-08-Q02-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -3739,7 +3813,7 @@
                 "question": "P4-W7-SHI-08-Q02",
                 "choice": "P4-W7-SHI-08-Q02-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -3757,7 +3831,7 @@
                 "question": "P4-W7-SHI-08-Q02",
                 "choice": "P4-W7-SHI-08-Q02-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -3785,7 +3859,7 @@
                 "question": "P4-W7-SHI-08-Q03",
                 "choice": "P4-W7-SHI-08-Q03-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -3803,7 +3877,7 @@
                 "question": "P4-W7-SHI-08-Q03",
                 "choice": "P4-W7-SHI-08-Q03-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -3821,7 +3895,7 @@
                 "question": "P4-W7-SHI-08-Q03",
                 "choice": "P4-W7-SHI-08-Q03-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -3849,7 +3923,7 @@
                 "question": "P4-W7-SHI-08-Q04",
                 "choice": "P4-W7-SHI-08-Q04-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -3867,7 +3941,7 @@
                 "question": "P4-W7-SHI-08-Q04",
                 "choice": "P4-W7-SHI-08-Q04-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -3885,7 +3959,7 @@
                 "question": "P4-W7-SHI-08-Q04",
                 "choice": "P4-W7-SHI-08-Q04-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -3913,7 +3987,7 @@
                 "question": "P4-W7-SHI-08-Q05",
                 "choice": "P4-W7-SHI-08-Q05-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -3931,7 +4005,7 @@
                 "question": "P4-W7-SHI-08-Q05",
                 "choice": "P4-W7-SHI-08-Q05-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -3949,7 +4023,7 @@
                 "question": "P4-W7-SHI-08-Q05",
                 "choice": "P4-W7-SHI-08-Q05-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -3977,7 +4051,7 @@
                 "question": "P4-W7-SHI-08-Q06",
                 "choice": "P4-W7-SHI-08-Q06-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -3995,7 +4069,7 @@
                 "question": "P4-W7-SHI-08-Q06",
                 "choice": "P4-W7-SHI-08-Q06-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -4013,7 +4087,7 @@
                 "question": "P4-W7-SHI-08-Q06",
                 "choice": "P4-W7-SHI-08-Q06-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -4047,7 +4121,7 @@
                 "question": "P4-W7-SHI-08-Q07",
                 "choice": "P4-W7-SHI-08-Q07-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -4065,7 +4139,7 @@
                 "question": "P4-W7-SHI-08-Q07",
                 "choice": "P4-W7-SHI-08-Q07-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -4083,7 +4157,7 @@
                 "question": "P4-W7-SHI-08-Q07",
                 "choice": "P4-W7-SHI-08-Q07-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -4099,19 +4173,19 @@
           "choices": [
             {
               "id": "P4-W7-SHI-08-Q08-P",
-              "text": "اگر درمان همین‌جا ادامه دارد، هفته آینده برای مشکل باقی وقت داریم. اگر تا آن موقع نوبت همکار دیگری مشخص شد، هماهنگ می‌کنیم چه کسی چه بخشی را پیگیری کند.",
+              "text": "اگر درمان همین‌جا ادامه دارد، برای مشکل باقی پیگیری نزدیک پیشنهاد می‌کنم. اگر نوبت همکار دیگری مشخص شد، با شما هماهنگ می‌کنیم چه کسی چه بخشی را پیگیری کند.",
               "reply": "این‌طوری می‌دانم تا روشن‌شدن مسیر کجا برگردم؛ بین دو قرار معطل نمی‌مانم.",
               "quality": "appropriate",
               "supervisorReason": "نیاز فعال با موعد واقعی و مسئولیت روشن همراه است.",
               "effects": [
                 "store_selected_text_and_actual_reply"
               ],
-              "supervisorAlternative": "اگر درمان همین‌جا ادامه دارد، هفته آینده برای مشکل باقی وقت داریم. اگر تا آن موقع نوبت همکار دیگری مشخص شد، هماهنگ می‌کنیم چه کسی چه بخشی را پیگیری کند.",
+              "supervisorAlternative": "اگر درمان همین‌جا ادامه دارد، برای مشکل باقی پیگیری نزدیک پیشنهاد می‌کنم. اگر نوبت همکار دیگری مشخص شد، با شما هماهنگ می‌کنیم چه کسی چه بخشی را پیگیری کند.",
               "evidenceBinding": {
                 "question": "P4-W7-SHI-08-Q08",
                 "choice": "P4-W7-SHI-08-Q08-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -4124,12 +4198,12 @@
                 "store_selected_text_and_actual_reply",
                 "review_in_weekly_supervision"
               ],
-              "supervisorAlternative": "اگر درمان همین‌جا ادامه دارد، هفته آینده برای مشکل باقی وقت داریم. اگر تا آن موقع نوبت همکار دیگری مشخص شد، هماهنگ می‌کنیم چه کسی چه بخشی را پیگیری کند.",
+              "supervisorAlternative": "اگر درمان همین‌جا ادامه دارد، برای مشکل باقی پیگیری نزدیک پیشنهاد می‌کنم. اگر نوبت همکار دیگری مشخص شد، با شما هماهنگ می‌کنیم چه کسی چه بخشی را پیگیری کند.",
               "evidenceBinding": {
                 "question": "P4-W7-SHI-08-Q08",
                 "choice": "P4-W7-SHI-08-Q08-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -4142,12 +4216,12 @@
                 "store_selected_text_and_actual_reply",
                 "review_in_weekly_supervision"
               ],
-              "supervisorAlternative": "اگر درمان همین‌جا ادامه دارد، هفته آینده برای مشکل باقی وقت داریم. اگر تا آن موقع نوبت همکار دیگری مشخص شد، هماهنگ می‌کنیم چه کسی چه بخشی را پیگیری کند.",
+              "supervisorAlternative": "اگر درمان همین‌جا ادامه دارد، برای مشکل باقی پیگیری نزدیک پیشنهاد می‌کنم. اگر نوبت همکار دیگری مشخص شد، با شما هماهنگ می‌کنیم چه کسی چه بخشی را پیگیری کند.",
               "evidenceBinding": {
                 "question": "P4-W7-SHI-08-Q08",
                 "choice": "P4-W7-SHI-08-Q08-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -4159,7 +4233,7 @@
           "id": "P4-W7-SHI-08-SUMMARY",
           "kind": "exchange",
           "therapistText": "چند جزء شناختی و رفتاری خواب را کار کرده‌ایم؛ این با دریافت کامل یک دوره درمان تخصصی بی‌خوابی یکی نیست. ادامه یا پایان را با مشکل باقی، اثر واقعی برنامه و نظر شما انتخاب می‌کنیم. این جمع‌بندی با تجربه شما جور است یا نکته مهمی جا مانده؟",
-          "patientText": "می‌خواهم جمع‌بندی فقط یک برچسب خوب یا بد نباشد.",
+          "patientText": "بعضی تغییرها کمک کرده، ولی برای مشکل باقی هنوز کمک می‌خواهم. نمی‌خواهم فقط چون چند جلسه آمده‌ام بگوییم تمام شده.",
           "patientVariants": {
             "needs_correction": "یک بخش از حرفم درست منتقل نشده؛ می‌خواهم پیش از رفتن آن را روشن کنم.",
             "declines_next_task": "این بخش از برنامه هنوز برایم سخت است. فعلاً می‌خواهم روی دلیل تردیدم کار کنیم."
@@ -4249,7 +4323,19 @@
           }
         }
       },
-      "playerFocus": "مرور خواب و حال روز، نیاز باقی و تصمیم درباره ادامه یا هماهنگی خدمت دیگر."
+      "playerFocus": "مرور خواب و حال روز، نیاز باقی و تصمیم درباره ادامه یا هماهنگی خدمت دیگر.",
+      "openingReview": {
+        "round": 237,
+        "sequence": "general_interval_update_then_actual_prior_agreement_then_shared_focus",
+        "patientReport": "authored current report; no automatic improvement or homework completion",
+        "reviewStatus": "internal_authoring_review_not_independent_clinical_validation",
+        "additionalChecks": [
+          "five prior-agreement branches",
+          "main cue-choice-reply chain",
+          "case-specific task",
+          "actual appointment closing"
+        ]
+      }
     },
     {
       "id": "P4-SHI-ACTIVE-D54",
@@ -4272,7 +4358,7 @@
             ]
           },
           "patientText": "هدف باقی را نوشتم؛ پاسخ هماهنگی را هم بدون اضافه کردن چیزی آورده‌ام.",
-          "therapistText": "از همان تجربه شروع کنیم. چه چیزی کمک کرد و کدام قسمت هنوز سخت بود؟",
+          "therapistText": "در همان تجربه چه پیش آمد و چه اثری روی شما داشت؟ کدام قسمت هنوز دشوار بود؟",
           "record": "فقط گزارش تازه افشاشده و نتیجه محدود آن؛ بدون تعمیم به همه هفته."
         },
         "partial": {
@@ -4304,7 +4390,7 @@
               "previousAgreement.matchesTask=false"
             ]
           },
-          "patientText": "با شرایط کارم مطمئن نبودم بتوانم انجامش بدهم؛ هنوز می‌خواستم درباره‌اش حرف بزنیم.",
+          "patientText": "هنوز درباره ادامه یا بررسی تخصصی تصمیم نگرفته بودم؛ می‌خواهم اول سؤال‌هایم درباره آن پاسخ بگیرد.",
           "therapistText": "درست است؛ هنوز به توافق نرسیده بودیم. قبل از برنامه تازه، همان نگرانی را روشن کنیم.",
           "record": "هیچ نتیجه‌ای از تکلیف ناپذیرفته ساخته نشود."
         },
@@ -4324,13 +4410,13 @@
         {
           "id": "P4-SHI-ACTIVE-D54-OPEN",
           "kind": "exchange",
-          "therapistText": "شیوا، از روزهای اخیر چه چیزی هنوز بیشتر اذیتتان می‌کند؟ اگر درباره ادامه با درمانگر خواب نگرانی یا سؤال دارید، همان را هم می‌شنوم.",
-          "patientText": "هنوز برای شب‌های پرکار و فکر فردا کمک می‌خواهم؛ ترجیح می‌دهم قرار بعد معلوم باشد."
+          "therapistText": "شیوا، خوش آمدید. از دیدار قبلی تا امروز چطور بودید؟ چیزی هست که بخواهید پیش از برنامه امروز بگویید؟",
+          "patientText": "شب‌های پرکار هنوز برایم سخت است. درباره ادامه جلسات و اینکه برای خواب چه کمکی می‌گیرم هم سؤال دارم."
         },
         {
           "id": "P4-SHI-ACTIVE-D54-BRIDGE",
           "kind": "exchange",
-          "therapistText": "درباره هدفی که هنوز باز مانده و پاسخ واقعیِ پیگیری تخصصی بگویید. هنوز وقت یا پذیرش قطعی نشده باشد، همان را می‌نویسیم.",
+          "therapistText": "آخرین قرار را کنار وضعیت امروز بگذاریم. درباره ادامه برنامه خواب و پیگیری خدمت دیگر، چه چیزی انتخاب یا روشن شد؟",
           "patientTextFrom": "entryVariants[selected].patientText",
           "therapistFollowupFrom": "entryVariants[selected].therapistText",
           "renderRule": "فقط یک نسخه کامل از شاخه ورودی نمایش داده شود؛ جمله جایگزین عمومی یا گزارش موفقیت خودکار نمایش داده نشود."
@@ -4338,7 +4424,7 @@
         {
           "id": "P4-SHI-ACTIVE-D54-AGENDA",
           "kind": "exchange",
-          "therapistText": "امروز یک مانع باقی را کار می‌کنیم و برنامه ادامه یا هماهنگی خدمت تخصصی را روشن می‌گذاریم.",
+          "therapistText": "امروز هم مانع خواب را کار کنیم و هم راه پیگیری بعدی را روشن کنیم؟ اگر موضوع دیگری برایتان مهم‌تر است بگویید.",
           "patientText": "هم درباره مانع خواب حرف بزنیم هم اینکه پیگیری بعدی‌ام دقیقاً از کجاست."
         },
         {
@@ -4361,7 +4447,7 @@
                 "question": "P4-SHI-ACTIVE-D54-Q01",
                 "choice": "P4-SHI-ACTIVE-D54-Q01-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -4379,7 +4465,7 @@
                 "question": "P4-SHI-ACTIVE-D54-Q01",
                 "choice": "P4-SHI-ACTIVE-D54-Q01-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -4397,7 +4483,7 @@
                 "question": "P4-SHI-ACTIVE-D54-Q01",
                 "choice": "P4-SHI-ACTIVE-D54-Q01-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -4425,7 +4511,7 @@
                 "question": "P4-SHI-ACTIVE-D54-Q02",
                 "choice": "P4-SHI-ACTIVE-D54-Q02-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -4443,7 +4529,7 @@
                 "question": "P4-SHI-ACTIVE-D54-Q02",
                 "choice": "P4-SHI-ACTIVE-D54-Q02-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -4461,7 +4547,7 @@
                 "question": "P4-SHI-ACTIVE-D54-Q02",
                 "choice": "P4-SHI-ACTIVE-D54-Q02-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -4489,7 +4575,7 @@
                 "question": "P4-SHI-ACTIVE-D54-Q03",
                 "choice": "P4-SHI-ACTIVE-D54-Q03-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -4507,7 +4593,7 @@
                 "question": "P4-SHI-ACTIVE-D54-Q03",
                 "choice": "P4-SHI-ACTIVE-D54-Q03-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -4525,7 +4611,7 @@
                 "question": "P4-SHI-ACTIVE-D54-Q03",
                 "choice": "P4-SHI-ACTIVE-D54-Q03-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -4553,7 +4639,7 @@
                 "question": "P4-SHI-ACTIVE-D54-Q04",
                 "choice": "P4-SHI-ACTIVE-D54-Q04-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -4571,7 +4657,7 @@
                 "question": "P4-SHI-ACTIVE-D54-Q04",
                 "choice": "P4-SHI-ACTIVE-D54-Q04-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -4589,7 +4675,7 @@
                 "question": "P4-SHI-ACTIVE-D54-Q04",
                 "choice": "P4-SHI-ACTIVE-D54-Q04-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -4617,7 +4703,7 @@
                 "question": "P4-SHI-ACTIVE-D54-Q05",
                 "choice": "P4-SHI-ACTIVE-D54-Q05-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -4635,7 +4721,7 @@
                 "question": "P4-SHI-ACTIVE-D54-Q05",
                 "choice": "P4-SHI-ACTIVE-D54-Q05-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -4653,7 +4739,7 @@
                 "question": "P4-SHI-ACTIVE-D54-Q05",
                 "choice": "P4-SHI-ACTIVE-D54-Q05-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -4681,7 +4767,7 @@
                 "question": "P4-SHI-ACTIVE-D54-Q06",
                 "choice": "P4-SHI-ACTIVE-D54-Q06-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -4699,7 +4785,7 @@
                 "question": "P4-SHI-ACTIVE-D54-Q06",
                 "choice": "P4-SHI-ACTIVE-D54-Q06-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -4717,7 +4803,7 @@
                 "question": "P4-SHI-ACTIVE-D54-Q06",
                 "choice": "P4-SHI-ACTIVE-D54-Q06-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -4964,7 +5050,7 @@
                 "question": "P4-SHI-ACTIVE-D54-Q07",
                 "choice": "P4-SHI-ACTIVE-D54-Q07-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -4982,7 +5068,7 @@
                 "question": "P4-SHI-ACTIVE-D54-Q07",
                 "choice": "P4-SHI-ACTIVE-D54-Q07-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -5000,7 +5086,7 @@
                 "question": "P4-SHI-ACTIVE-D54-Q07",
                 "choice": "P4-SHI-ACTIVE-D54-Q07-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -5016,19 +5102,19 @@
           "choices": [
             {
               "id": "P4-SHI-ACTIVE-D54-Q08-P",
-              "text": "اگر همچنان اینجا ادامه می‌دهیم، هفته آینده قرار داریم. هر تغییر در نقش همکار دیگر را با رضایت شما روشن می‌کنیم تا بین دو برنامه معطل نمانید.",
+              "text": "تا وقتی مسیر خدمت دیگر روشن نشده، پیشنهاد من پیگیری نزدیک همین‌جاست. زمان دیدار بعد را با شما هماهنگ می‌کنیم و هر تغییر در نقش همکار دیگر با رضایت شما روشن می‌شود.",
               "reply": "پس تا زمانی که مسیر روشن نشده می‌دانم اینجا چطور پیگیری کنم.",
               "quality": "appropriate",
               "supervisorReason": "تا پذیرش معتبر نقش دیگر، ادامه متناسب و مسئولیت روشن است؛ درخواست بی‌پاسخ تحویل درمان نیست.",
               "effects": [
                 "store_selected_text_and_actual_reply"
               ],
-              "supervisorAlternative": "اگر همچنان اینجا ادامه می‌دهیم، هفته آینده قرار داریم. هر تغییر در نقش همکار دیگر را با رضایت شما روشن می‌کنیم تا بین دو برنامه معطل نمانید.",
+              "supervisorAlternative": "تا وقتی مسیر خدمت دیگر روشن نشده، پیشنهاد من پیگیری نزدیک همین‌جاست. زمان دیدار بعد را با شما هماهنگ می‌کنیم و هر تغییر در نقش همکار دیگر با رضایت شما روشن می‌شود.",
               "evidenceBinding": {
                 "question": "P4-SHI-ACTIVE-D54-Q08",
                 "choice": "P4-SHI-ACTIVE-D54-Q08-P",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -5041,12 +5127,12 @@
                 "store_selected_text_and_actual_reply",
                 "review_in_weekly_supervision"
               ],
-              "supervisorAlternative": "اگر همچنان اینجا ادامه می‌دهیم، هفته آینده قرار داریم. هر تغییر در نقش همکار دیگر را با رضایت شما روشن می‌کنیم تا بین دو برنامه معطل نمانید.",
+              "supervisorAlternative": "تا وقتی مسیر خدمت دیگر روشن نشده، پیشنهاد من پیگیری نزدیک همین‌جاست. زمان دیدار بعد را با شما هماهنگ می‌کنیم و هر تغییر در نقش همکار دیگر با رضایت شما روشن می‌شود.",
               "evidenceBinding": {
                 "question": "P4-SHI-ACTIVE-D54-Q08",
                 "choice": "P4-SHI-ACTIVE-D54-Q08-C",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             },
             {
@@ -5059,12 +5145,12 @@
                 "store_selected_text_and_actual_reply",
                 "review_in_weekly_supervision"
               ],
-              "supervisorAlternative": "اگر همچنان اینجا ادامه می‌دهیم، هفته آینده قرار داریم. هر تغییر در نقش همکار دیگر را با رضایت شما روشن می‌کنیم تا بین دو برنامه معطل نمانید.",
+              "supervisorAlternative": "تا وقتی مسیر خدمت دیگر روشن نشده، پیشنهاد من پیگیری نزدیک همین‌جاست. زمان دیدار بعد را با شما هماهنگ می‌کنیم و هر تغییر در نقش همکار دیگر با رضایت شما روشن می‌شود.",
               "evidenceBinding": {
                 "question": "P4-SHI-ACTIVE-D54-Q08",
                 "choice": "P4-SHI-ACTIVE-D54-Q08-N",
                 "actualReply": "persist rendered reply, not current-template replacement",
-                "clinicalRevision": "p4-r236"
+                "clinicalRevision": "p4-r237"
               }
             }
           ],
@@ -5076,7 +5162,7 @@
           "id": "P4-SHI-ACTIVE-D54-SUMMARY",
           "kind": "exchange",
           "therapistText": "پیشنهاد کمک تخصصی به معنی ناامیدشدن از شما نیست. تا وقتی ادامه درمان واقعاً هماهنگ شود، روی هدف روشن فعلی کار می‌کنیم و نیاز خواب و تعادل را پیگیری می‌کنیم. این جمع‌بندی با تجربه شما جور است یا نکته مهمی جا مانده؟",
-          "patientText": "می‌خواهم تا روشن شدن مسیر، ادامه‌ام معلوم باشد.",
+          "patientText": "می‌خواهم یادداشت فقط کار فردا را یادآوری کند؛ نه اینکه جواب کاملش را همان شب بسازم. مسیر پیگیری خواب هم هنوز باید روشن بماند.",
           "patientVariants": {
             "needs_correction": "یک بخش از حرفم درست منتقل نشده؛ می‌خواهم پیش از رفتن آن را روشن کنم.",
             "declines_next_task": "این بخش از برنامه هنوز برایم سخت است. فعلاً می‌خواهم روی دلیل تردیدم کار کنیم."
@@ -5166,7 +5252,19 @@
           }
         }
       },
-      "playerFocus": "یادداشت کوتاه کار فردا، بدون تبدیل آن به ساعت‌ها حل‌کردن و بازنویسی در تخت."
+      "playerFocus": "یادداشت کوتاه کار فردا، بدون تبدیل آن به ساعت‌ها حل‌کردن و بازنویسی در تخت.",
+      "openingReview": {
+        "round": 237,
+        "sequence": "general_interval_update_then_actual_prior_agreement_then_shared_focus",
+        "patientReport": "authored current report; no automatic improvement or homework completion",
+        "reviewStatus": "internal_authoring_review_not_independent_clinical_validation",
+        "additionalChecks": [
+          "five prior-agreement branches",
+          "main cue-choice-reply chain",
+          "case-specific task",
+          "actual appointment closing"
+        ]
+      }
     }
   ],
   "presentation": {
@@ -5191,9 +5289,8 @@
     "currentEvents": "رخدادهای جاریِ cueها، رویدادهای تألیفی امروزند و باید با تگ current_report افشا شوند. هیچ رخداد مرتبط با تکلیف قبلی بدون matchingAgreement+performanceReport نمایش داده نشود؛ شرط هر صحنه در guard/branchAlternatives درج شده است."
   },
   "editorialReview": {
-    "round": 236,
-    "scope": "All 32 assigned encounters reviewed for cue-choice-reply coherence; targeted spoken-language repairs, contextual openings and entry branches, task discussion and closing; IDs, guards and treatment scope retained.",
-    "clinicalValidation": "Internal content repair; independent clinician review remains open.",
-    "completed": "2026-11-18"
+    "round": 237,
+    "scope": "All 29 assigned sessions read for opening order and cue-choice-reply continuity; targeted repairs recorded in reports/round-237/b-edits.json",
+    "clinicalValidation": "Internal editorial review only; independent clinician review remains open."
   }
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "p4-authored-r233-v1",
-  "revision": "p4-r236",
+  "revision": "p4-r237",
   "caseId": "NIM",
   "displayName": "نیما",
   "routing": "AUTHORED",
@@ -51,7 +51,7 @@
         "completed": {
           "record": "فقط پاسخ همین شاخه و داده آشکارشده ثبت شود؛ توافق، انجام، اثر و دوز یکی نیستند.",
           "patientText": "یک بار برگه را نوشتم و یک بار خواندم؛ دو دقیقه برنگشتم، ولی ذهنم سراغش رفت.",
-          "therapistText": "از همان تجربه شروع کنیم. چه چیزی کمک کرد و کدام قسمت هنوز سخت بود؟"
+          "therapistText": "در همان تجربه چه پیش آمد و چه اثری روی شما داشت؟ کدام قسمت هنوز دشوار بود؟"
         },
         "partial": {
           "record": "فقط پاسخ همین شاخه و داده آشکارشده ثبت شود؛ توافق، انجام، اثر و دوز یکی نیستند.",
@@ -65,7 +65,7 @@
         },
         "notAgreed": {
           "record": "فقط پاسخ همین شاخه و داده آشکارشده ثبت شود؛ توافق، انجام، اثر و دوز یکی نیستند.",
-          "patientText": "هنوز حد آن تمرین برایم روشن نبود؛ برای انجامش تصمیم نگرفته بودم.",
+          "patientText": "حد آن برگه تمرینی برایم روشن نبود؛ هنوز برای انجامش تصمیم نگرفته بودم.",
           "therapistText": "درست است؛ هنوز به توافق نرسیده بودیم. قبل از برنامه تازه، همان نگرانی را روشن کنیم."
         },
         "unknown": {
@@ -78,20 +78,20 @@
         {
           "id": "P4-W1-NIM-07-OPEN",
           "kind": "exchange",
-          "therapistText": "خوش آمدید نیما. از آخرین دیدار، کار و وقت خانه چطور گذشته؟ امروز چه چیزی برایتان مهم‌تر است؟",
-          "patientText": "هنوز بعد از کار ذهنم دنبال فایل‌ها می‌رود. می‌خواهم بدانم قدم بعد قرار است چه ربطی به این مشکل داشته باشد."
+          "therapistText": "نیما، خوش آمدید. هفته گذشته چطور گذشت؟ از حالتان و کار و خانه بگویید تا ببینیم امروز از کجا شروع کنیم.",
+          "patientText": "کار را که تمام می‌کنم، ذهنم هنوز همان‌جاست. در خانه هم همیشه حواسم به حرف همسرم نیست و این ناراحتم می‌کند."
         },
         {
           "id": "P4-W1-NIM-07-BRIDGE",
           "kind": "exchange",
-          "therapistText": "اول همان قرار برگه ساده را با یادداشت خودمان و تجربه شما تطبیق می‌دهیم؛ انجام‌نشدنش هم اطلاعات مهمی است.",
+          "therapistText": "آخرین بار درباره برگه ساده صحبت کردیم. پیش از پیشنهاد تازه، بگویید چه قراری برای خودتان روشن بود و چه اتفاقی افتاد.",
           "patientTextFrom": "entryVariants[selected].patientText",
           "therapistFollowupFrom": "entryVariants[selected].therapistText"
         },
         {
           "id": "P4-W1-NIM-07-AGENDA",
           "kind": "exchange",
-          "therapistText": "امروز موقعیت‌ها را مرتب کنیم و یک پله متناسب انتخاب کنیم؛ هدف کمترشدن کارِ اضافه برای رسیدن به قطعیت است، نه حذف کنترل لازم.",
+          "therapistText": "برای اینکه وقت خانه کمتر صرف شک شود، موافقید موقعیت‌ها را مرتب کنیم و یک تمرین متناسب انتخاب کنیم؟ کنترل لازم کارتان سر جایش می‌ماند.",
           "patientText": "این فرق برای شغلم مهم است. نمی‌خواهم بی‌دقتی را تمرین کنم."
         },
         {
@@ -603,7 +603,19 @@
           }
         }
       },
-      "playerFocus": "شک درباره مسئولیت و وارسی؛ انتخاب تمرین محدود روی برگه بی‌استفاده."
+      "playerFocus": "شک درباره مسئولیت و وارسی؛ انتخاب تمرین محدود روی برگه بی‌استفاده.",
+      "openingReview": {
+        "round": 237,
+        "sequence": "general_interval_update_then_actual_prior_agreement_then_shared_focus",
+        "patientReport": "authored current report; no automatic improvement or homework completion",
+        "reviewStatus": "internal_authoring_review_not_independent_clinical_validation",
+        "additionalChecks": [
+          "five prior-agreement branches",
+          "main cue-choice-reply chain",
+          "case-specific task",
+          "actual appointment closing"
+        ]
+      }
     },
     {
       "id": "P4-W2-NIM-08",
@@ -619,7 +631,7 @@
         "completed": {
           "record": "فقط پاسخ همین شاخه و داده آشکارشده ثبت شود؛ توافق، انجام، اثر و دوز یکی نیستند.",
           "patientText": "در دو فرصت برگه را کنار گذاشتم؛ یکی را بعداً در ذهنم مرور کردم.",
-          "therapistText": "از همان تجربه شروع کنیم. چه چیزی کمک کرد و کدام قسمت هنوز سخت بود؟"
+          "therapistText": "در همان تجربه چه پیش آمد و چه اثری روی شما داشت؟ کدام قسمت هنوز دشوار بود؟"
         },
         "partial": {
           "record": "فقط پاسخ همین شاخه و داده آشکارشده ثبت شود؛ توافق، انجام، اثر و دوز یکی نیستند.",
@@ -633,7 +645,7 @@
         },
         "notAgreed": {
           "record": "فقط پاسخ همین شاخه و داده آشکارشده ثبت شود؛ توافق، انجام، اثر و دوز یکی نیستند.",
-          "patientText": "هنوز حد آن تمرین برایم روشن نبود؛ برای انجامش تصمیم نگرفته بودم.",
+          "patientText": "برای آن دو فرصت بیرون جلسه هنوز موافق نشده بودم؛ می‌ترسیدم خودِ ثبت هم طولانی شود.",
           "therapistText": "درست است؛ هنوز به توافق نرسیده بودیم. قبل از برنامه تازه، همان نگرانی را روشن کنیم."
         },
         "unknown": {
@@ -646,20 +658,20 @@
         {
           "id": "P4-W2-NIM-08-OPEN",
           "kind": "exchange",
-          "therapistText": "خوش آمدید. در این چند روز، وقت خانه و درگیری با فایل‌ها چطور بود؟",
-          "patientText": "گاهی کنار همسرم هستم، ولی از او می‌پرسم مطمئنی کارم مشکلی ندارد؟ بعد بحثمان می‌شود."
+          "therapistText": "خوش آمدید نیما. این چند روز چطور بودید؟ کدام اتفاق یا حال برایتان پررنگ‌تر بود؟",
+          "patientText": "در خانه هم ذهنم درگیر کار می‌شد. چند بار از همسرم اطمینان خواستم و بینمان دلخوری پیش آمد."
         },
         {
           "id": "P4-W2-NIM-08-BRIDGE",
           "kind": "exchange",
-          "therapistText": "پیش از موضوع همسرتان، همان دو فرصت پیشنهادی برگه را مرور کنیم؛ اگر تعداد دیگری توافق شد همان را ملاک می‌گیریم.",
+          "therapistText": "قبل از پرداختن به دلخوری با همسرتان، از تجربه قرار قبلی درباره برگه بگویید؛ اگر آن را نپذیرفتید یا انجام نشد، همان را هم می‌شنوم.",
           "patientTextFrom": "entryVariants[selected].patientText",
           "therapistFollowupFrom": "entryVariants[selected].therapistText"
         },
         {
           "id": "P4-W2-NIM-08-AGENDA",
           "kind": "exchange",
-          "therapistText": "امروز ببینیم سؤال از همسرتان کِی کمک عادی است و کِی ادامه همان جست‌وجوی قطعیت؛ بعد اگر خواستید یک درخواست حمایتی تمرین کنیم.",
+          "therapistText": "موافقید امروز از همین دلخوری با همسرتان شروع کنیم و فرق همراهی‌خواستن با گرفتن تضمین درباره فایل را روشن کنیم؟",
           "patientText": "دوست ندارم فکر کند قرار است دیگر هیچ کمکی نکند."
         },
         {
@@ -1171,7 +1183,19 @@
           }
         }
       },
-      "playerFocus": "خواستن همراهی از همسر، بدون تبدیل او به تأییدکننده دائمی فایل‌ها."
+      "playerFocus": "خواستن همراهی از همسر، بدون تبدیل او به تأییدکننده دائمی فایل‌ها.",
+      "openingReview": {
+        "round": 237,
+        "sequence": "general_interval_update_then_actual_prior_agreement_then_shared_focus",
+        "patientReport": "authored current report; no automatic improvement or homework completion",
+        "reviewStatus": "internal_authoring_review_not_independent_clinical_validation",
+        "additionalChecks": [
+          "five prior-agreement branches",
+          "main cue-choice-reply chain",
+          "case-specific task",
+          "actual appointment closing"
+        ]
+      }
     },
     {
       "id": "P4-W3-NIM-09",
@@ -1187,7 +1211,7 @@
         "completed": {
           "record": "فقط پاسخ همین شاخه و داده آشکارشده ثبت شود؛ توافق، انجام، اثر و دوز یکی نیستند.",
           "patientText": "درباره همراهی بدون تضمین حرف زدیم؛ یک بار توانستم درخواست همراهی کنم و بعد دوباره دنبال جواب قطعی رفتم.",
-          "therapistText": "از همان تجربه شروع کنیم. چه چیزی کمک کرد و کدام قسمت هنوز سخت بود؟"
+          "therapistText": "در همان تجربه چه پیش آمد و چه اثری روی شما داشت؟ کدام قسمت هنوز دشوار بود؟"
         },
         "partial": {
           "record": "فقط پاسخ همین شاخه و داده آشکارشده ثبت شود؛ توافق، انجام، اثر و دوز یکی نیستند.",
@@ -1201,7 +1225,7 @@
         },
         "notAgreed": {
           "record": "فقط پاسخ همین شاخه و داده آشکارشده ثبت شود؛ توافق، انجام، اثر و دوز یکی نیستند.",
-          "patientText": "هنوز حد آن تمرین برایم روشن نبود؛ برای انجامش تصمیم نگرفته بودم.",
+          "patientText": "صحبت با همسرم درباره این نوع کمک هنوز تصمیم قطعی من نبود؛ می‌ترسیدم فکر کند دارم مقصرش می‌کنم.",
           "therapistText": "درست است؛ هنوز به توافق نرسیده بودیم. قبل از برنامه تازه، همان نگرانی را روشن کنیم."
         },
         "unknown": {
@@ -1214,20 +1238,20 @@
         {
           "id": "P4-W3-NIM-09-OPEN",
           "kind": "exchange",
-          "therapistText": "خوش آمدید. از کار و خانه چه خبر؟ بعد از گفت‌وگوی قبل کجا بیشتر گیر کردید؟",
-          "patientText": "فکرِ غلط تایپی هنوز درگیرم می‌کند. وقتی یک غلط پیدا می‌کنم، حس می‌کنم باید همه متن را از اول چند بار بخوانم."
+          "therapistText": "نیما، خوش آمدید. از هفته گذشته چه خبر؟ حالتان و کارهای معمولتان چطور پیش رفت؟",
+          "patientText": "روزهای یکسانی نبود. وقتی در نوشته‌ای اشتباه می‌دیدم بیشتر گیر می‌کردم و سخت‌تر به کار بعدی می‌رسیدم."
         },
         {
           "id": "P4-W3-NIM-09-BRIDGE",
           "kind": "exchange",
-          "therapistText": "توافق قبلی درباره نوع حمایت و برگه را جدا مرور کنیم؛ اگر گفت‌وگو با همسرتان انجام نشده، واکنش او را حدس نمی‌زنیم.",
+          "therapistText": "درباره نوع کمک همسرتان و تمرین قبلی صحبت کرده بودیم. چه چیزی را خودتان انتخاب کردید و چه تجربه‌ای داشتید؟",
           "patientTextFrom": "entryVariants[selected].patientText",
           "therapistFollowupFrom": "entryVariants[selected].therapistText"
         },
         {
           "id": "P4-W3-NIM-09-AGENDA",
           "kind": "exchange",
-          "therapistText": "امروز فرق اصلاح همان خطا و شروع زنجیره وارسی را پیدا کنیم؛ از نمونه تمرینیِ بی‌پیامد استفاده می‌کنیم، نه سند حساس.",
+          "therapistText": "برای همان اشتباه معمول، فرق اصلاح لازم و بازخوانی اضافه را بررسی کنیم؟ اگر تمرین کردیم، روی نمونه بی‌پیامد خواهد بود.",
           "patientText": "برایم مهم است که مسئولیت درست را حفظ کنم."
         },
         {
@@ -1738,7 +1762,19 @@
           }
         }
       },
-      "playerFocus": "اصلاح یک خطای واقعی و توقف بازخوانی اضافه روی نمونه بی‌پیامد."
+      "playerFocus": "اصلاح یک خطای واقعی و توقف بازخوانی اضافه روی نمونه بی‌پیامد.",
+      "openingReview": {
+        "round": 237,
+        "sequence": "general_interval_update_then_actual_prior_agreement_then_shared_focus",
+        "patientReport": "authored current report; no automatic improvement or homework completion",
+        "reviewStatus": "internal_authoring_review_not_independent_clinical_validation",
+        "additionalChecks": [
+          "five prior-agreement branches",
+          "main cue-choice-reply chain",
+          "case-specific task",
+          "actual appointment closing"
+        ]
+      }
     },
     {
       "id": "P4-W4-NIM-10",
@@ -1754,7 +1790,7 @@
         "completed": {
           "record": "فقط پاسخ همین شاخه و داده آشکارشده ثبت شود؛ توافق، انجام، اثر و دوز یکی نیستند.",
           "patientText": "در دو فرصت یادداشت شخصی را با معیار معمول تمام کردم؛ یک بار در ذهنم برگشتم.",
-          "therapistText": "از همان تجربه شروع کنیم. چه چیزی کمک کرد و کدام قسمت هنوز سخت بود؟"
+          "therapistText": "در همان تجربه چه پیش آمد و چه اثری روی شما داشت؟ کدام قسمت هنوز دشوار بود؟"
         },
         "partial": {
           "record": "فقط پاسخ همین شاخه و داده آشکارشده ثبت شود؛ توافق، انجام، اثر و دوز یکی نیستند.",
@@ -1768,7 +1804,7 @@
         },
         "notAgreed": {
           "record": "فقط پاسخ همین شاخه و داده آشکارشده ثبت شود؛ توافق، انجام، اثر و دوز یکی نیستند.",
-          "patientText": "هنوز حد آن تمرین برایم روشن نبود؛ برای انجامش تصمیم نگرفته بودم.",
+          "patientText": "برای نمونه اصلاح غلط هنوز اندازه روشنی انتخاب نکرده بودم؛ نمی‌خواستم قولی بدهم که معنایش را خوب نفهمیده‌ام.",
           "therapistText": "درست است؛ هنوز به توافق نرسیده بودیم. قبل از برنامه تازه، همان نگرانی را روشن کنیم."
         },
         "unknown": {
@@ -1781,20 +1817,20 @@
         {
           "id": "P4-W4-NIM-10-OPEN",
           "kind": "exchange",
-          "therapistText": "خوش آمدید. این هفته فشار کار و خواب چطور بود؟",
-          "patientText": "موعد تحویل نزدیک شد و ذهنم بیشتر درگیر بود. نمی‌خواهم فقط روزی را تعریف کنم که بهتر پیش رفت."
+          "therapistText": "خوش آمدید نیما. اول از هفته‌تان بگویید؛ حال خودتان و زندگی بیرون از جلسه چطور بود؟",
+          "patientText": "موعد تحویل نزدیک شد و فشار بیشتری حس کردم. خسته‌تر بودم و در خانه هم ذهنم زود از کار جدا نمی‌شد."
         },
         {
           "id": "P4-W4-NIM-10-BRIDGE",
           "kind": "exchange",
-          "therapistText": "هم روز سخت را می‌شنویم هم تجربه‌های دیگر را؛ برای شروع، برنامه یادداشت شخصی چه وضعی پیدا کرد؟",
+          "therapistText": "حالا همان قرار قبلی درباره یادداشت شخصی را مرور کنیم. چه بخشی را پذیرفته بودید و در روزهای واقعی چه پیش آمد؟",
           "patientTextFrom": "entryVariants[selected].patientText",
           "therapistFollowupFrom": "entryVariants[selected].therapistText"
         },
         {
           "id": "P4-W4-NIM-10-AGENDA",
           "kind": "exchange",
-          "therapistText": "امروز روند زمان درگیری، شکل وارسی و اثر بر کار و خانه را کنار هم بگذاریم؛ بعد ببینیم کدام جزء طرح باید تنظیم شود.",
+          "therapistText": "موافقید ببینیم فشار تحویل چه اثری روی وارسی، خواب و وقت خانه می‌گذارد تا برنامه برای همان روزها قابل استفاده باشد؟",
           "patientText": "می‌خواهم بفهمم چرا روز تحویل دوباره سخت می‌شود."
         },
         {
@@ -2263,7 +2299,19 @@
           }
         }
       },
-      "playerFocus": "مرور ذهنی در روز پرفشار و حفظ تمرین متناسب با شرایط کار."
+      "playerFocus": "مرور ذهنی در روز پرفشار و حفظ تمرین متناسب با شرایط کار.",
+      "openingReview": {
+        "round": 237,
+        "sequence": "general_interval_update_then_actual_prior_agreement_then_shared_focus",
+        "patientReport": "authored current report; no automatic improvement or homework completion",
+        "reviewStatus": "internal_authoring_review_not_independent_clinical_validation",
+        "additionalChecks": [
+          "five prior-agreement branches",
+          "main cue-choice-reply chain",
+          "case-specific task",
+          "actual appointment closing"
+        ]
+      }
     },
     {
       "id": "P4-W5-NIM-11",
@@ -2279,7 +2327,7 @@
         "completed": {
           "record": "فقط پاسخ همین شاخه و داده آشکارشده ثبت شود؛ توافق، انجام، اثر و دوز یکی نیستند.",
           "patientText": "در پله قبلی دو فرصت داشتم؛ یکی را بعد از استراحت انجام دادم و در دیگری در ذهنم برگشتم.",
-          "therapistText": "از همان تجربه شروع کنیم. چه چیزی کمک کرد و کدام قسمت هنوز سخت بود؟"
+          "therapistText": "در همان تجربه چه پیش آمد و چه اثری روی شما داشت؟ کدام قسمت هنوز دشوار بود؟"
         },
         "partial": {
           "record": "فقط پاسخ همین شاخه و داده آشکارشده ثبت شود؛ توافق، انجام، اثر و دوز یکی نیستند.",
@@ -2293,7 +2341,7 @@
         },
         "notAgreed": {
           "record": "فقط پاسخ همین شاخه و داده آشکارشده ثبت شود؛ توافق، انجام، اثر و دوز یکی نیستند.",
-          "patientText": "هنوز حد آن تمرین برایم روشن نبود؛ برای انجامش تصمیم نگرفته بودم.",
+          "patientText": "برای جا دادن تمرین در روز شلوغ هنوز موافق نشده بودم؛ می‌خواهم اول زمان واقع‌بینانه‌اش را پیدا کنم.",
           "therapistText": "درست است؛ هنوز به توافق نرسیده بودیم. قبل از برنامه تازه، همان نگرانی را روشن کنیم."
         },
         "unknown": {
@@ -2306,20 +2354,20 @@
         {
           "id": "P4-W5-NIM-11-OPEN",
           "kind": "exchange",
-          "therapistText": "خوش آمدید. درگیری ذهنی و وقت استراحتتان این چند روز چطور بود؟",
-          "patientText": "می‌خواهم بدانم چطور از برگه تمرینی به کار روزمره برسیم، بدون اینکه سراغ سند مهم برویم."
+          "therapistText": "نیما، خوش آمدید. این فاصله چطور گذشت و امروز با چه حالی آمده‌اید؟",
+          "patientText": "هم دلم می‌خواهد کار جلو برود، هم می‌ترسم چیزی را اشتباه انجام بدهم. این دو تا گاهی تمام وقت استراحتم را می‌گیرند."
         },
         {
           "id": "P4-W5-NIM-11-BRIDGE",
           "kind": "exchange",
-          "therapistText": "اول نتیجه همان پله و زمان‌بندی توافق‌شده را می‌بینیم. رفتن به پیام واقعی فقط وقتی است که محدوده و رضایت روشن باشد.",
+          "therapistText": "در آخرین دیدار درباره تمرین در روز شلوغ حرف زدیم. تجربه شما از قراری که انتخاب کردید چه بود؟",
           "patientTextFrom": "entryVariants[selected].patientText",
           "therapistFollowupFrom": "entryVariants[selected].therapistText"
         },
         {
           "id": "P4-W5-NIM-11-AGENDA",
           "kind": "exchange",
-          "therapistText": "امروز یک پیام داخلیِ غیرحساس را از نظر استاندارد عادی، خطر واقعی و تکرار اضافه بررسی کنیم؛ اجرای بیرون جلسه جدا توافق می‌شود.",
+          "therapistText": "می‌توانیم یک پیام داخلی غیرحساس را بررسی کنیم و کنترل لازم را از تکرار اضافه جدا کنیم. این موضوع برای امروز مناسب شماست؟ اجرای بیرون جلسه را جدا با هم انتخاب می‌کنیم.",
           "patientText": "مثلاً هماهنگی زمان جلسه معمولی؛ نه سند فنی یا اطلاعات محرمانه."
         },
         {
@@ -2830,7 +2878,19 @@
           }
         }
       },
-      "playerFocus": "بررسی امکان انتقال یادگیری به پیام داخلی غیرحساس با حفظ کنترل لازم."
+      "playerFocus": "بررسی امکان انتقال یادگیری به پیام داخلی غیرحساس با حفظ کنترل لازم.",
+      "openingReview": {
+        "round": 237,
+        "sequence": "general_interval_update_then_actual_prior_agreement_then_shared_focus",
+        "patientReport": "authored current report; no automatic improvement or homework completion",
+        "reviewStatus": "internal_authoring_review_not_independent_clinical_validation",
+        "additionalChecks": [
+          "five prior-agreement branches",
+          "main cue-choice-reply chain",
+          "case-specific task",
+          "actual appointment closing"
+        ]
+      }
     },
     {
       "id": "P4-W6-NIM-12",
@@ -2846,7 +2906,7 @@
         "completed": {
           "record": "فقط پاسخ همین شاخه و داده آشکارشده ثبت شود؛ توافق، انجام، اثر و دوز یکی نیستند.",
           "patientText": "یک پیام کم‌اهمیت با روال عادی فرستادم؛ بعد میل داشتم پوشه را باز کنم و بخشی در ذهنم مرور شد.",
-          "therapistText": "از همان تجربه شروع کنیم. چه چیزی کمک کرد و کدام قسمت هنوز سخت بود؟"
+          "therapistText": "در همان تجربه چه پیش آمد و چه اثری روی شما داشت؟ کدام قسمت هنوز دشوار بود؟"
         },
         "partial": {
           "record": "فقط پاسخ همین شاخه و داده آشکارشده ثبت شود؛ توافق، انجام، اثر و دوز یکی نیستند.",
@@ -2860,7 +2920,7 @@
         },
         "notAgreed": {
           "record": "فقط پاسخ همین شاخه و داده آشکارشده ثبت شود؛ توافق، انجام، اثر و دوز یکی نیستند.",
-          "patientText": "هنوز حد آن تمرین برایم روشن نبود؛ برای انجامش تصمیم نگرفته بودم.",
+          "patientText": "ارسال پیام واقعی هنوز انتخابم نبود؛ می‌خواستم مرزش با متن حساس کاری روشن بماند.",
           "therapistText": "درست است؛ هنوز به توافق نرسیده بودیم. قبل از برنامه تازه، همان نگرانی را روشن کنیم."
         },
         "unknown": {
@@ -2873,31 +2933,31 @@
         {
           "id": "P4-W6-NIM-12-OPEN",
           "kind": "exchange",
-          "therapistText": "خوش آمدید. این چند روز وقت کار و خانه را چطور گذراندید؟",
-          "patientText": "می‌خواهم درباره خانه هم بگویم؛ گاهی از اجاق عکس می‌گیرم تا بعداً مطمئن شوم خاموش بوده، ولی عکس را هم چند بار نگاه می‌کنم."
+          "therapistText": "خوش آمدید نیما. هفته اخیر چطور بود؟ از چیزی بگویید که بیشتر روی روزتان اثر گذاشت.",
+          "patientText": "فقط کار نبود؛ در خانه هم گاهی بعد از یک کار معمولی شک رهایم نمی‌کرد. از این درگیری خسته شده‌ام."
         },
         {
           "id": "P4-W6-NIM-12-BRIDGE",
           "kind": "exchange",
-          "therapistText": "موضوع عکس را تازه و دقیق ثبت می‌کنیم. قبلش نتیجه همان برنامه پیام را مرور کنیم؛ نمونه داخل اتاق و پیام بیرون جلسه جدا هستند.",
+          "therapistText": "درباره نمونه پیام و امکان امتحان‌کردنش بیرون جلسه صحبت کردیم. شما کدام بخش را پذیرفتید و چه شد؟ آماده‌کردن، فرستادن و انجام‌ندادن را از هم جدا می‌شنوم.",
           "patientTextFrom": "entryVariants[selected].patientText",
           "therapistFollowupFrom": "entryVariants[selected].therapistText"
         },
         {
           "id": "P4-W6-NIM-12-AGENDA",
           "kind": "exchange",
-          "therapistText": "امروز چرخه عکس و مسئولیت را بررسی کنیم، کنترل ایمنی معمول را حفظ کنیم و بعد برای ادامه درمان برنامه روشن داشته باشیم.",
+          "therapistText": "می‌خواهم هم تجربه پیام کاری را بشنوم و هم شک‌های خانه را دقیق‌تر بفهمم. از کدام شروع کنیم که موضوع مهمی از قلم نیفتد؟",
           "patientText": "این یکی به ترس آسیب‌رسیدن به دیگران وصل است؛ نمی‌خواهم سطحی از کنارش بگذریم."
         },
         {
           "id": "P4-W6-NIM-12-Q01",
           "kind": "decision",
           "phase": "review",
-          "cue": "پیام کاری از نمونه داخل اتاق برایم سخت‌تر بود؛ می‌خواهم آن را هم توضیح بدهم.",
+          "cue": "درباره پیام کاری هنوز می‌ترسم زمان یا مخاطب را اشتباه نوشته باشم؛ می‌خواهم این نگرانی را هم توضیح بدهم.",
           "choices": [
             {
               "id": "P4-W6-NIM-12-Q01-P",
-              "text": "از همان موقعیتی بگویید که تا حد انجامش پیش رفتید یا جلوی شروعش را گرفت. کدام نگرانی بیشتر شما را به بررسی دوباره می‌کشاند؟",
+              "text": "درباره پیام کاری چه نگرانی‌ای بیشتر شما را به بررسی دوباره می‌کشاند؟ اگر امتحانش نکردید، از همان چیزی بگویید که جلوی شروع را گرفت.",
               "reply": "بیشتر از این می‌ترسم که زمان یا مخاطب را اشتباه نوشته باشم؛ حتی بعد از بررسی معمول دلم می‌خواهد دوباره از اول نگاه کنم.",
               "quality": "appropriate",
               "supervisorReason": "دو زمینه و داده واقعی تفکیک شدند؛ این سؤال هیچ نتیجه خانه تولید نمی‌کند.",
@@ -2912,7 +2972,7 @@
                 "notAgreed": "برای پیام واقعی توافق نکردم؛ نمی‌خواهم طوری ثبت شود که انگار فرستاده‌ام.",
                 "unknown": "درباره پیام بیرون جلسه جزئیات را دقیق یادم نیست؛ می‌شود اول یادداشتمان را ببینیم؟"
               },
-              "supervisorAlternative": "از همان موقعیتی بگویید که تا حد انجامش پیش رفتید یا جلوی شروعش را گرفت. کدام نگرانی بیشتر شما را به بررسی دوباره می‌کشاند؟"
+              "supervisorAlternative": "درباره پیام کاری چه نگرانی‌ای بیشتر شما را به بررسی دوباره می‌کشاند؟ اگر امتحانش نکردید، از همان چیزی بگویید که جلوی شروع را گرفت."
             },
             {
               "id": "P4-W6-NIM-12-Q01-C",
@@ -2924,7 +2984,7 @@
                 "store_selected_text_and_actual_reply",
                 "retain_for_weekly_review"
               ],
-              "supervisorAlternative": "از همان موقعیتی بگویید که تا حد انجامش پیش رفتید یا جلوی شروعش را گرفت. کدام نگرانی بیشتر شما را به بررسی دوباره می‌کشاند؟",
+              "supervisorAlternative": "درباره پیام کاری چه نگرانی‌ای بیشتر شما را به بررسی دوباره می‌کشاند؟ اگر امتحانش نکردید، از همان چیزی بگویید که جلوی شروع را گرفت.",
               "replyVariantsByEntry": {
                 "completed": "یک پیام بود؛ بعدش هنوز شک و مرور ذهنی داشتم.",
                 "partial": "من هنوز پیام واقعی نفرستادم؛ در نمونه ماندم.",
@@ -2943,7 +3003,7 @@
                 "store_selected_text_and_actual_reply",
                 "retain_for_weekly_review"
               ],
-              "supervisorAlternative": "از همان موقعیتی بگویید که تا حد انجامش پیش رفتید یا جلوی شروعش را گرفت. کدام نگرانی بیشتر شما را به بررسی دوباره می‌کشاند؟",
+              "supervisorAlternative": "درباره پیام کاری چه نگرانی‌ای بیشتر شما را به بررسی دوباره می‌کشاند؟ اگر امتحانش نکردید، از همان چیزی بگویید که جلوی شروع را گرفت.",
               "replyVariantsByEntry": {
                 "completed": "چرا باید چیزی را که تجربه کردم کنار بگذاریم؟ هنوز سؤال دارم.",
                 "partial": "همان نگرانی از ارسال واقعی است که می‌خواهم درباره‌اش حرف بزنم.",
@@ -2968,7 +3028,7 @@
           "id": "P4-W6-NIM-12-Q02",
           "kind": "decision",
           "phase": "clinical_work",
-          "cue": "عکس می‌گیرم، بعد می‌ترسم عکس مربوط به بار قبلی باشد.",
+          "cue": "در خانه بعد از خاموش‌کردن اجاق از آن عکس می‌گیرم؛ بعد می‌ترسم عکس مربوط به بار قبلی باشد.",
           "choices": [
             {
               "id": "P4-W6-NIM-12-Q02-P",
@@ -3384,7 +3444,19 @@
           }
         }
       },
-      "playerFocus": "فهمیدن چرخه عکس‌گرفتن و مرور صحنه در خانه؛ تمرین تازه روی وسیله واقعی فرض نمی‌شود."
+      "playerFocus": "فهمیدن چرخه عکس‌گرفتن و مرور صحنه در خانه؛ تمرین تازه روی وسیله واقعی فرض نمی‌شود.",
+      "openingReview": {
+        "round": 237,
+        "sequence": "general_interval_update_then_actual_prior_agreement_then_shared_focus",
+        "patientReport": "authored current report; no automatic improvement or homework completion",
+        "reviewStatus": "internal_authoring_review_not_independent_clinical_validation",
+        "additionalChecks": [
+          "five prior-agreement branches",
+          "main cue-choice-reply chain",
+          "case-specific task",
+          "actual appointment closing"
+        ]
+      }
     },
     {
       "id": "P4-NIM-ACTIVE-D43",
@@ -3400,7 +3472,7 @@
         "completed": {
           "record": "فقط پاسخ همین شاخه و داده آشکارشده ثبت شود؛ توافق، انجام، اثر و دوز یکی نیستند.",
           "patientText": "نمونه چرخه عکس را کوتاه نوشتم؛ دیدم بعد از نگاه به عکس در ذهنم هم برمی‌گردم.",
-          "therapistText": "از همان تجربه شروع کنیم. چه چیزی کمک کرد و کدام قسمت هنوز سخت بود؟"
+          "therapistText": "در همان تجربه چه پیش آمد و چه اثری روی شما داشت؟ کدام قسمت هنوز دشوار بود؟"
         },
         "partial": {
           "record": "فقط پاسخ همین شاخه و داده آشکارشده ثبت شود؛ توافق، انجام، اثر و دوز یکی نیستند.",
@@ -3414,7 +3486,7 @@
         },
         "notAgreed": {
           "record": "فقط پاسخ همین شاخه و داده آشکارشده ثبت شود؛ توافق، انجام، اثر و دوز یکی نیستند.",
-          "patientText": "هنوز حد آن تمرین برایم روشن نبود؛ برای انجامش تصمیم نگرفته بودم.",
+          "patientText": "درباره ثبت چرخه عکس هنوز تصمیم نگرفته بودم؛ نگران بودم خود نوشتن به یک کار تکراری دیگر تبدیل شود.",
           "therapistText": "درست است؛ هنوز به توافق نرسیده بودیم. قبل از برنامه تازه، همان نگرانی را روشن کنیم."
         },
         "unknown": {
@@ -3427,20 +3499,20 @@
         {
           "id": "P4-NIM-ACTIVE-D43-OPEN",
           "kind": "exchange",
-          "therapistText": "خوش آمدید. از هفته قبل چه تغییری در درگیری ذهنی و وقت خانه دیدید؟",
-          "patientText": "می‌خواهم روی همان لحظه بعد از کنترل معمول کار کنیم؛ حتی اگر عکس نبینم ممکن است صحنه را در ذهنم دوباره بسازم."
+          "therapistText": "نیما، خوش آمدید. از آخرین دیدار تا امروز حالتان و روزهایتان چطور بود؟",
+          "patientText": "بیشتر متوجه می‌شدم حتی وقتی سراغ عکس نمی‌روم، صحنه را در ذهنم دوباره می‌سازم. آن وقت از کارهای خانه عقب می‌مانم."
         },
         {
           "id": "P4-NIM-ACTIVE-D43-BRIDGE",
           "kind": "exchange",
-          "therapistText": "نمونه چرخه عکس و آخرین تمرین پذیرفته‌شده را جدا مرور کنیم؛ در هفته قبل هنوز اجرای تازه روی اجاق را فرض نکرده بودیم.",
+          "therapistText": "درباره چرخه عکس و تمرین قبلی چه چیزی را برای این فاصله انتخاب کرده بودید؟ اول تجربه همان قرار را بشنویم، نه اینکه اجرای تازه‌ای را فرض کنیم.",
           "patientTextFrom": "entryVariants[selected].patientText",
           "therapistFollowupFrom": "entryVariants[selected].therapistText"
         },
         {
           "id": "P4-NIM-ACTIVE-D43-AGENDA",
           "kind": "exchange",
-          "therapistText": "امروز پاسخ ذهنی و مسئولیت را دقیق‌تر بشناسیم و اگر شرایط روشن بود پله بعد را با انتخاب شما تعیین کنیم.",
+          "therapistText": "موافقید امروز همان مرور ذهنی بعد از کنترل را بررسی کنیم؟ درباره قدم بعد هم با توجه به آمادگی شما و شرایط واقعی تصمیم می‌گیریم.",
           "patientText": "بهتر است فقط عکس را هدف نگیریم و بقیه چرخه بماند."
         },
         {
@@ -3951,7 +4023,19 @@
           }
         }
       },
-      "playerFocus": "تفاوت آمدن فکر ناخواسته با دنبال‌کردن عمدی آن برای رسیدن به اطمینان."
+      "playerFocus": "تفاوت آمدن فکر ناخواسته با دنبال‌کردن عمدی آن برای رسیدن به اطمینان.",
+      "openingReview": {
+        "round": 237,
+        "sequence": "general_interval_update_then_actual_prior_agreement_then_shared_focus",
+        "patientReport": "authored current report; no automatic improvement or homework completion",
+        "reviewStatus": "internal_authoring_review_not_independent_clinical_validation",
+        "additionalChecks": [
+          "five prior-agreement branches",
+          "main cue-choice-reply chain",
+          "case-specific task",
+          "actual appointment closing"
+        ]
+      }
     },
     {
       "id": "P4-NIM-ACTIVE-D50",
@@ -3967,7 +4051,7 @@
         "completed": {
           "record": "فقط پاسخ همین شاخه و داده آشکارشده ثبت شود؛ توافق، انجام، اثر و دوز یکی نیستند.",
           "patientText": "در یک فرصت خانگی، بعد از کنترل معمول سراغ عکس اضافه نرفتم ولی میل به مرور ذهنی داشتم.",
-          "therapistText": "از همان تجربه شروع کنیم. چه چیزی کمک کرد و کدام قسمت هنوز سخت بود؟"
+          "therapistText": "در همان تجربه چه پیش آمد و چه اثری روی شما داشت؟ کدام قسمت هنوز دشوار بود؟"
         },
         "partial": {
           "record": "فقط پاسخ همین شاخه و داده آشکارشده ثبت شود؛ توافق، انجام، اثر و دوز یکی نیستند.",
@@ -3981,7 +4065,7 @@
         },
         "notAgreed": {
           "record": "فقط پاسخ همین شاخه و داده آشکارشده ثبت شود؛ توافق، انجام، اثر و دوز یکی نیستند.",
-          "patientText": "هنوز حد آن تمرین برایم روشن نبود؛ برای انجامش تصمیم نگرفته بودم.",
+          "patientText": "قدم تازه خانه را هنوز نپذیرفته بودم؛ می‌خواهم مرز ایمنی و کنترل معمول را اول روشن‌تر بفهمم.",
           "therapistText": "درست است؛ هنوز به توافق نرسیده بودیم. قبل از برنامه تازه، همان نگرانی را روشن کنیم."
         },
         "unknown": {
@@ -3994,20 +4078,20 @@
         {
           "id": "P4-NIM-ACTIVE-D50-OPEN",
           "kind": "exchange",
-          "therapistText": "خوش آمدید. پیش از جمع‌بندی این دوره، چه موضوعی از این هفته برایتان مهم است؟",
-          "patientText": "می‌خواهم تفاوت آنچه بهتر فهمیده‌ام با آنچه هنوز در عمل گیر می‌کند روشن باشد؛ مخصوصاً وقتی مسئولیت برایم سنگین می‌شود."
+          "therapistText": "خوش آمدید نیما. پیش از مرور ادامه درمان، این چند روز خودتان چطور بودید؟ چه چیزی بیشتر به چشم‌تان آمد؟",
+          "patientText": "هنوز بعضی وقت‌ها وقت زیادی در شک می‌مانم. می‌خواهم چیزهایی که سخت مانده را هم بگویم، نه فقط جاهایی که توانستم ادامه بدهم."
         },
         {
           "id": "P4-NIM-ACTIVE-D50-BRIDGE",
           "kind": "exchange",
-          "therapistText": "از آخرین قرار شروع می‌کنیم: پله خانه فقط اگر شرط‌ها روشن و پذیرفته شده بود؛ در غیر این صورت همان نمونه یا بررسی مانع.",
+          "therapistText": "پیش از جمع‌بندی، آخرین قرار را مرور کنیم: آنچه واقعاً انتخاب کردید و آنچه پیش آمد. اگر قدم خانگی هنوز روشن یا پذیرفته نبود، همان موضوع را نگه می‌داریم.",
           "patientTextFrom": "entryVariants[selected].patientText",
           "therapistFollowupFrom": "entryVariants[selected].therapistText"
         },
         {
           "id": "P4-NIM-ACTIVE-D50-AGENDA",
           "kind": "exchange",
-          "therapistText": "امروز هم دستاوردهای محدود و واقعی را می‌بینیم هم نیاز باقی؛ بعد ادامه را با هدف روشن می‌بندیم، نه با شماره تماس.",
+          "therapistText": "موافقید تغییرهایی را که در کار و خانه دیده‌اید کنار دشواری‌های باقی بگذاریم و برای ادامه هدف مشخصی انتخاب کنیم؟",
           "patientText": "این باعث می‌شود مجبور نباشم برای پایان ماه بگویم همه چیز خوب است."
         },
         {
@@ -4476,7 +4560,19 @@
           }
         }
       },
-      "playerFocus": "مرور اثر واقعی درمان در کار و خانه و انتخاب هدف مشخص ادامه."
+      "playerFocus": "مرور اثر واقعی درمان در کار و خانه و انتخاب هدف مشخص ادامه.",
+      "openingReview": {
+        "round": 237,
+        "sequence": "general_interval_update_then_actual_prior_agreement_then_shared_focus",
+        "patientReport": "authored current report; no automatic improvement or homework completion",
+        "reviewStatus": "internal_authoring_review_not_independent_clinical_validation",
+        "additionalChecks": [
+          "five prior-agreement branches",
+          "main cue-choice-reply chain",
+          "case-specific task",
+          "actual appointment closing"
+        ]
+      }
     }
   ],
   "personalizedHierarchy": {
@@ -4711,9 +4807,8 @@
     "newMohsenSceneBySceneSignoff": "not_claimed"
   },
   "editorialReview": {
-    "round": 236,
-    "scope": "All 32 assigned encounters reviewed for cue-choice-reply coherence; targeted spoken-language repairs, contextual openings and entry branches, task discussion and closing; IDs, guards and treatment scope retained.",
-    "clinicalValidation": "Internal content repair; independent clinician review remains open.",
-    "completed": "2026-11-18"
+    "round": 237,
+    "scope": "All 29 assigned sessions read for opening order and cue-choice-reply continuity; targeted repairs recorded in reports/round-237/b-edits.json",
+    "clinicalValidation": "Internal editorial review only; independent clinician review remains open."
   }
 }
