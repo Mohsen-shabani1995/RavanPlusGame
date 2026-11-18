@@ -1,0 +1,125 @@
+{
+  "chapter": "1",
+  "mode": "sampled_static_review",
+  "sources": [
+    {
+      "path": "docs/content/ai/THREE-TIER-CONTENT-POLICY.md",
+      "sha256": "34e2b8071c63da2e7525c61d8d4d8400433b787d8c3c893df4bbe0e1af2073d2",
+      "line_ranges": [
+        [
+          1,
+          65
+        ]
+      ],
+      "total_lines": 65
+    },
+    {
+      "path": "prototypes/phase-01-foundation/src/phaseOneClinical.round226.ts",
+      "sha256": "1319bc842de217043170b6f5f0d1bc7a1e9950bbca02be02c25c8c8a2ee9c0d3",
+      "line_ranges": [
+        [
+          1,
+          47
+        ],
+        [
+          111,
+          154
+        ]
+      ],
+      "total_lines": 154
+    },
+    {
+      "path": "prototypes/phase-01-foundation/src/clinicalDialogueR233.ts",
+      "sha256": "f235e2b55133b295c834c60f0c480d2e3bc04d359f9fc7e9ea781b7e28f9227c",
+      "line_ranges": [
+        [
+          1,
+          44
+        ],
+        [
+          93,
+          131
+        ]
+      ],
+      "total_lines": 131
+    },
+    {
+      "path": "prototypes/phase-01-foundation/src/phaseOneData.ts",
+      "sha256": "b22797d871994152aeb193c7e0f3a6b2c805e78435f3b1f0f16f10bc6c7534d4",
+      "line_ranges": [
+        [
+          1,
+          119
+        ],
+        [
+          418,
+          455
+        ]
+      ],
+      "total_lines": 455
+    },
+    {
+      "path": "prototypes/phase-01-foundation/src/initialClinical226.ts",
+      "sha256": "1a99c2c2298f236c0fb0b1ef24df087ccfada8906745148292a02930ab11f24b",
+      "line_ranges": [
+        [
+          1,
+          48
+        ]
+      ],
+      "total_lines": 48
+    },
+    {
+      "path": "prototypes/phase-01-foundation/src/phaseOneSupervision.round226.ts",
+      "sha256": "48559ceb6bb14353e9618339811fea94a1b26c9c45a53ff5243f0f244346a616",
+      "line_ranges": [
+        [
+          1,
+          32
+        ]
+      ],
+      "total_lines": 32
+    },
+    {
+      "path": "prototypes/phase-01-foundation/src/clinicalRuntime.ts",
+      "sha256": "ffa14c88cc264197c3ff75bb2684788b6885c4f05884a59ad188b4310bf7799c",
+      "line_ranges": [
+        [
+          1,
+          49
+        ]
+      ],
+      "total_lines": 49
+    },
+    {
+      "path": "prototypes/phase-01-foundation/src/chapterExperience.ts",
+      "sha256": "988f35e1c3ef5c33e1526a05c18e28e47fef33ca75135f207c3875094cb8ec89",
+      "line_ranges": [
+        [
+          1,
+          76
+        ]
+      ],
+      "total_lines": 76
+    }
+  ],
+  "input_characters": 68740,
+  "input_sha256": "2f1cb0c6ad5e9e7db060cfffdd15f726e463208501ea73c31541c4c0f47e5d1d",
+  "source_project_modified": false,
+  "status": "reviewed",
+  "model": "deepseek-ai/deepseek-v4.1-flash-1017",
+  "usage": {
+    "prompt_tokens": 25705,
+    "completion_tokens": 1499,
+    "total_tokens": 27204,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "finish_reason": "stop",
+  "elapsed_seconds": 44.02,
+  "complete": true
+}

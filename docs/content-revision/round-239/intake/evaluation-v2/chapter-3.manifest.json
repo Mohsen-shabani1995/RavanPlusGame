@@ -1,0 +1,159 @@
+{
+  "chapter": "3",
+  "mode": "sampled_static_review",
+  "sources": [
+    {
+      "path": "docs/content/ai/THREE-TIER-CONTENT-POLICY.md",
+      "sha256": "34e2b8071c63da2e7525c61d8d4d8400433b787d8c3c893df4bbe0e1af2073d2",
+      "line_ranges": [
+        [
+          1,
+          65
+        ]
+      ],
+      "total_lines": 65
+    },
+    {
+      "path": "prototypes/phase-01-foundation/src/phaseThreeClinicalVersions.ts",
+      "sha256": "9c129845b70fbd4e6f115763313b67579c7e246503c2775c079d124e762fc83f",
+      "line_ranges": [
+        [
+          1,
+          35
+        ]
+      ],
+      "total_lines": 35
+    },
+    {
+      "path": "prototypes/phase-01-foundation/src/phaseThreeRuntime.ts",
+      "sha256": "a04f869aac39162fbe556041dabd01279031df976f0c68dc5bb8b266ba0b8172",
+      "line_ranges": [
+        [
+          1,
+          94
+        ],
+        [
+          155,
+          204
+        ]
+      ],
+      "total_lines": 204
+    },
+    {
+      "path": "prototypes/phase-01-foundation/src/clinicalDialogueR233.ts",
+      "sha256": "f235e2b55133b295c834c60f0c480d2e3bc04d359f9fc7e9ea781b7e28f9227c",
+      "line_ranges": [
+        [
+          1,
+          44
+        ],
+        [
+          93,
+          131
+        ]
+      ],
+      "total_lines": 131
+    },
+    {
+      "path": "prototypes/phase-01-foundation/src/phaseThreeClinicalR226.ts",
+      "sha256": "adf2c24d2e84af4e4fc0e61d2aeef773b0dab84fa66cce02d7dfb7b26d586c0f",
+      "line_ranges": [
+        [
+          1,
+          143
+        ],
+        [
+          10192,
+          10281
+        ]
+      ],
+      "total_lines": 10281
+    },
+    {
+      "path": "prototypes/phase-01-foundation/src/phaseThreeDialogueR230Shiva.ts",
+      "sha256": "0b95a220514e191f5d419f4871c0f9b5d70f87e657357e5c1986dc10a0bb6485",
+      "line_ranges": [
+        [
+          1,
+          53
+        ],
+        [
+          102,
+          133
+        ]
+      ],
+      "total_lines": 133
+    },
+    {
+      "path": "prototypes/phase-01-foundation/src/phaseThreeDialogueR230Negar.ts",
+      "sha256": "3ce215eba55db5d2ee8715b30f5dde89e15075a5da98c0b15084e1f15a1c00b2",
+      "line_ranges": [
+        [
+          1,
+          87
+        ],
+        [
+          300,
+          330
+        ]
+      ],
+      "total_lines": 330
+    },
+    {
+      "path": "prototypes/phase-01-foundation/src/phaseThreeDialogueR230Depth.ts",
+      "sha256": "71501a0709d0080dd690247fb1fba0cf062c8bea968138e508ba19c063cd6ac2",
+      "line_ranges": [
+        [
+          1,
+          56
+        ],
+        [
+          216,
+          240
+        ]
+      ],
+      "total_lines": 240
+    },
+    {
+      "path": "prototypes/phase-01-foundation/src/phaseThreeSafety.ts",
+      "sha256": "b0a46eb7b7f3c52272a49c3be7772ca0d69ebc1128c45036bb32b451a719739f",
+      "line_ranges": [
+        [
+          1,
+          116
+        ]
+      ],
+      "total_lines": 116
+    },
+    {
+      "path": "prototypes/phase-01-foundation/src/phaseThreeStorage.ts",
+      "sha256": "294156b1e5b68a334e1e4c92a8b645c081f0a18bf2979d266a26f0a891fb5d14",
+      "line_ranges": [
+        [
+          1,
+          85
+        ]
+      ],
+      "total_lines": 85
+    }
+  ],
+  "input_characters": 110284,
+  "input_sha256": "4bf9a3165344560c9f109b5805b6aa51f1c91a4ebbedf841f2070cfbfa38aaf8",
+  "source_project_modified": false,
+  "status": "reviewed",
+  "model": "deepseek-ai/deepseek-v4.1-flash-1017",
+  "usage": {
+    "prompt_tokens": 40727,
+    "completion_tokens": 1132,
+    "total_tokens": 41859,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "finish_reason": "stop",
+  "elapsed_seconds": 38.92,
+  "complete": true
+}

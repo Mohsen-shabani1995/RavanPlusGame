@@ -1,0 +1,23 @@
+{
+  "status": "passed_structural_mapping_checks_not_clinical_validation",
+  "patients": 25,
+  "cards": 348,
+  "source_heading_anchors_verified": 222,
+  "unique_encounter_ids": 348,
+  "first_chapter5_due_overrides": 11,
+  "coordination_cards": 3,
+  "clinical_templates": 345,
+  "multiple_registry_references_same_service": 13,
+  "template_dates_without_exact_day": 198,
+  "received_care_unset": true,
+  "checks": [
+    "all file and source paths resolve",
+    "registry JSON pointers reproduce original objects",
+    "all later exact source-heading line anchors resolve",
+    "per-case day order is monotonic where source has a day",
+    "template candidate links are reciprocal",
+    "45-minute display applies to therapy, not coordination",
+    "received care is never fabricated",
+    "phase4-to5 bridge overrides preserved without another service"
+  ]
+}

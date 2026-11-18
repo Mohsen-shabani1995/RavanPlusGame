@@ -1,0 +1,331 @@
+{
+  "schema_version": "1.0",
+  "revision": "r239-authoring-map",
+  "status": "source-linked_map_not_final_dialogue_or_clinical_validation",
+  "baseline_head": "6e1eed4067b2ba26e0038a8a7b73316415538ff5",
+  "case_id": "CASE-P1-04-KIAN",
+  "display_name": "کیان",
+  "introduced_in": 1,
+  "canonical_case_bible": "docs/game-design/cases/CASE-P1-04-KIAN/CASE-BIBLE.md",
+  "clinical_scope_existing": "ارزیابی و پیگیری مسئله شخصی",
+  "method_and_source_sections": [],
+  "source_specific_continuity_rule": "دو تماس۱ و نیاز/برنامه واقعی ذخیره؛ در۲ نوبت خودکار ندارد. داده فقدان پیگیری مجهول می‌ماند، نه نتیجه مثبت.",
+  "prior_referrer_contacts_not_player_performance": 0,
+  "chapter_route_contract": [
+    {
+      "chapter": 1,
+      "legacy_template_slots": 2,
+      "coordination_templates": 0,
+      "route": "actual_state_and_due_not_slot_count",
+      "preserve_all_prior_notes_and_supervision": true
+    },
+    {
+      "chapter": 2,
+      "legacy_template_slots": 0,
+      "coordination_templates": 0,
+      "route": "actual_state_and_due_not_slot_count",
+      "preserve_all_prior_notes_and_supervision": true
+    },
+    {
+      "chapter": 3,
+      "legacy_template_slots": 0,
+      "coordination_templates": 0,
+      "route": "actual_state_and_due_not_slot_count",
+      "preserve_all_prior_notes_and_supervision": true
+    },
+    {
+      "chapter": 4,
+      "legacy_template_slots": 0,
+      "coordination_templates": 0,
+      "route": "actual_state_and_due_not_slot_count",
+      "preserve_all_prior_notes_and_supervision": true
+    },
+    {
+      "chapter": 5,
+      "legacy_template_slots": 0,
+      "coordination_templates": 0,
+      "route": "actual_state_and_due_not_slot_count",
+      "preserve_all_prior_notes_and_supervision": true
+    },
+    {
+      "chapter": 6,
+      "legacy_template_slots": 0,
+      "coordination_templates": 0,
+      "route": "actual_state_and_due_not_slot_count",
+      "preserve_all_prior_notes_and_supervision": true
+    },
+    {
+      "chapter": 7,
+      "legacy_template_slots": 0,
+      "coordination_templates": 0,
+      "route": "actual_state_and_due_not_slot_count",
+      "preserve_all_prior_notes_and_supervision": true
+    },
+    {
+      "chapter": 8,
+      "legacy_template_slots": 0,
+      "coordination_templates": 0,
+      "route": "actual_state_and_due_not_slot_count",
+      "preserve_all_prior_notes_and_supervision": true
+    },
+    {
+      "chapter": 9,
+      "legacy_template_slots": 0,
+      "coordination_templates": 0,
+      "route": "actual_state_and_due_not_slot_count",
+      "preserve_all_prior_notes_and_supervision": true
+    },
+    {
+      "chapter": 10,
+      "legacy_template_slots": 0,
+      "coordination_templates": 0,
+      "route": "actual_state_and_due_not_slot_count",
+      "preserve_all_prior_notes_and_supervision": true
+    },
+    {
+      "chapter": 11,
+      "legacy_template_slots": 0,
+      "coordination_templates": 0,
+      "route": "actual_state_and_due_not_slot_count",
+      "preserve_all_prior_notes_and_supervision": true
+    },
+    {
+      "chapter": 12,
+      "legacy_template_slots": 0,
+      "coordination_templates": 0,
+      "route": "actual_state_and_due_not_slot_count",
+      "preserve_all_prior_notes_and_supervision": true
+    }
+  ],
+  "received_care": {
+    "contact_count": null,
+    "method_minutes": null,
+    "do_not_infer_from_template_count": true
+  },
+  "chapter4_to_5_due_bridge": null,
+  "ending_rule_existing": "در۲ نوبت ندارد؛ سابقه محفوظ و نتیجه بر اساس جمع‌بندی واقعی.",
+  "dose_review_limit_existing": "دو تماس، اثبات درمان کامل نیست",
+  "canonical_states": {
+    "active_targeted": "continue_actual_target_method_due_and_consent",
+    "active_shared_care": "continue_defined_team_role_and_actual_received_care",
+    "spaced_review": "only_when_due_or_valid_current_need",
+    "ended_with_return_plan": "archive_no_automatic_reopening",
+    "transfer_pending": "interim_responsibility_until_acceptance_and_receipt",
+    "transferred_with_receipt": "no_player_treatment_without_new_role_referral_consent",
+    "disengaged_outcome_unknown": "proportionate_authorized_outreach_without_inferred_outcome",
+    "paused_medical": "current_medical_review_and_only_affected_components_on_hold",
+    "paused_safety": "proportionate_current_safety_action_not_whole_game_lock",
+    "unknown_legacy": "preserve_raw_and_reconcile_no_clinical_inference"
+  },
+  "encounters": [
+    {
+      "encounter_id": "P1-KIA-01",
+      "chapter": 1,
+      "case_id": "CASE-P1-04-KIAN",
+      "record_status": "authored_template_not_attendance",
+      "imported_proposal": {
+        "goal": "جدی‌گرفتن تجربه بدنی و روشن‌کردن مرز روان‌شناس و پزشک",
+        "opening": "نگرانی جسمی و ترستان هر دو مهم‌اند. از همان اتفاق پشت فرمان شروع کنیم؛ چه شد که دنبال کمک رفتید؟",
+        "next_review": "پیگیری پزشکی چه نتیجه‌ای داد و توصیه دقیق پزشک چه بود؟",
+        "supervision_question": "دکتر شعبانی می‌پرسد چطور از نتیجه‌گیری پزشکی پرهیز کردی و برنامه پیگیری چیست؟"
+      },
+      "canonical_focus": "رخداد شبه‌پانیک، کارکرد و مرز روان‌شناس/پزشک",
+      "planned_slot": {
+        "day": 18,
+        "week": 3,
+        "time": "۱۴:۰۰",
+        "session": 1
+      },
+      "source_refs": [
+        {
+          "source": "prototypes/phase-01-foundation/src/phaseOneData.ts",
+          "lookup": "P1-KIA-01"
+        }
+      ],
+      "source_ids": [],
+      "canonical_entry_guard": "Current game flow, source history, consent and existing safety/medical gates; metadata export is not a rendered branch.",
+      "source_predecessor": null,
+      "canonical_prior_notes": [],
+      "kind": "planned_conditional_clinical",
+      "method_component": null,
+      "last_actual_contact_requirement": {
+        "resolve_from": "same_campaign_same_canonical_case_completed_event_history",
+        "static_predecessor_is_only_candidate": true,
+        "required_fields": [
+          "latest_completed_contact_id_and_date",
+          "all_prior_case_notes_and_case_specific_supervision",
+          "current_case_status_and_responsible_clinician",
+          "last_proposed_task",
+          "patient_acceptance_or_decline",
+          "actual_in_session_component_and_duration",
+          "current_patient_report_of_between_session_execution",
+          "observed_or_reported_result_with_provenance",
+          "unresolved_formulation_questions",
+          "current_consent_and_method_eligibility"
+        ],
+        "absence_behavior": "Use unknown entry; do not synthesize completed previous contact, exercise, outcome, consent or receipt."
+      },
+      "runtime_entry_state_rules": {
+        "completed": "Only after matching prior agreement plus current patient report; improvement remains unproven unless reported.",
+        "partial": "Keep completed part and barrier separate; never replace partial with full or zero.",
+        "not_done": "Agreement is present but current report states nonexecution; explore barrier without blaming.",
+        "not_agreed": "Use only when refusal/no matching agreement is known; no outcome of task is invented.",
+        "unknown": "Unknown agreement/report stays unknown; clarify before task-specific interpretation."
+      },
+      "received_care": {
+        "contact_count": null,
+        "contact_minutes": null,
+        "method_minutes": null,
+        "source": "actual completed event and performed component only",
+        "unknown_is_not_zero": true,
+        "registry_numbers_never_create_received_care": true
+      },
+      "display_story_minutes": 45,
+      "display_is_not_dose": true,
+      "clinical_scope_reference": "ارزیابی و پیگیری مسئله شخصی",
+      "method_resolution": "Use the current dialogue selector and case bible; clinical scope alone is not a method or received component.",
+      "planned_slot_is_not_effective_due": true,
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "next_contact_requirement": {
+        "status": "conditional_on_actual_exit_and_due",
+        "no_new_visit_from_card": true,
+        "must_check": [
+          "current_need",
+          "patient_preference",
+          "recorded_due_date",
+          "role_and_consent",
+          "existing_method_safety_medical_gate"
+        ],
+        "closed_or_transferred": "Keep archive/return plan; require new valid reason/role/referral before reopening.",
+        "unknown_outcome": "Preserve unknown outcome; no recovery/failure inferred."
+      },
+      "supervision_transfer": {
+        "input": "actual frozen question, selected answer, patient reply, revealed evidence and relevant previous plan",
+        "output": "case-specific feedback, rationale and next decision in existing case note",
+        "no_error_path": "Reason about an appropriate decision or uncertainty; no forced error repair",
+        "next_review": "Read previous case-specific supervisor plan and only evaluate execution where an opportunity actually occurred."
+      },
+      "proposal_review_flags": [],
+      "planned_sequence_index_within_case": 1,
+      "previous_template_candidate": null,
+      "next_template_candidate": "P1-KIA-02",
+      "template_order_is_not_actual_history": true
+    },
+    {
+      "encounter_id": "P1-KIA-02",
+      "chapter": 1,
+      "case_id": "CASE-P1-04-KIAN",
+      "record_status": "authored_template_not_attendance",
+      "imported_proposal": {
+        "goal": "مرور پیگیری واقعی پزشکی و ساخت چرخه مشترک",
+        "opening": "وضعیت همین لحظه و آن رویداد کوتاه را روشن کنیم؛ الان چه حسی دارید و آخرین بار چه زمانی بود؟",
+        "next_review": "پزشک دقیقاً چه گفت و برای برگشت علائم چه توصیه‌ای داد؟",
+        "supervision_question": "دکتر شعبانی می‌پرسد چطور توصیه پزشک را حفظ کردی و مواجهه زنده را به ماه بعد موکول کردی؟"
+      },
+      "canonical_focus": "نتیجه واقعی پیگیری پزشکی، چرخه مشترک و برنامه زیر سوپرویژن",
+      "planned_slot": {
+        "day": 25,
+        "week": 4,
+        "time": "۱۴:۰۰",
+        "session": 2
+      },
+      "source_refs": [
+        {
+          "source": "prototypes/phase-01-foundation/src/phaseOneData.ts",
+          "lookup": "P1-KIA-02"
+        }
+      ],
+      "source_ids": [],
+      "canonical_entry_guard": "Current game flow, source history, consent and existing safety/medical gates; metadata export is not a rendered branch.",
+      "source_predecessor": null,
+      "canonical_prior_notes": [
+        {
+          "encounter": "جلسه ۱",
+          "date": "روز ۱۸",
+          "goal": "رخداد، کارکرد و مرز نقش",
+          "clientReport": "رخداد ناگهانی، پایش بدن و اجتناب رانندگی.",
+          "observation": "نگرانی پزشکی و روانی هم‌زمان مطرح شد.",
+          "formulation": "چرخه حس بدنی/خطر/ترس/پایش مقدماتی.",
+          "safety": "وضعیت همان جلسه؛ توصیه پزشکی زمان‌مند.",
+          "plan": "پیگیری پزشکی و مرور نتیجه واقعی.",
+          "supervisorNote": "علت پزشکی را نبند و مواجهه زنده شروع نکن."
+        }
+      ],
+      "kind": "planned_conditional_clinical",
+      "method_component": null,
+      "last_actual_contact_requirement": {
+        "resolve_from": "same_campaign_same_canonical_case_completed_event_history",
+        "static_predecessor_is_only_candidate": true,
+        "required_fields": [
+          "latest_completed_contact_id_and_date",
+          "all_prior_case_notes_and_case_specific_supervision",
+          "current_case_status_and_responsible_clinician",
+          "last_proposed_task",
+          "patient_acceptance_or_decline",
+          "actual_in_session_component_and_duration",
+          "current_patient_report_of_between_session_execution",
+          "observed_or_reported_result_with_provenance",
+          "unresolved_formulation_questions",
+          "current_consent_and_method_eligibility"
+        ],
+        "absence_behavior": "Use unknown entry; do not synthesize completed previous contact, exercise, outcome, consent or receipt."
+      },
+      "runtime_entry_state_rules": {
+        "completed": "Only after matching prior agreement plus current patient report; improvement remains unproven unless reported.",
+        "partial": "Keep completed part and barrier separate; never replace partial with full or zero.",
+        "not_done": "Agreement is present but current report states nonexecution; explore barrier without blaming.",
+        "not_agreed": "Use only when refusal/no matching agreement is known; no outcome of task is invented.",
+        "unknown": "Unknown agreement/report stays unknown; clarify before task-specific interpretation."
+      },
+      "received_care": {
+        "contact_count": null,
+        "contact_minutes": null,
+        "method_minutes": null,
+        "source": "actual completed event and performed component only",
+        "unknown_is_not_zero": true,
+        "registry_numbers_never_create_received_care": true
+      },
+      "display_story_minutes": 45,
+      "display_is_not_dose": true,
+      "clinical_scope_reference": "ارزیابی و پیگیری مسئله شخصی",
+      "method_resolution": "Use the current dialogue selector and case bible; clinical scope alone is not a method or received component.",
+      "planned_slot_is_not_effective_due": true,
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "next_contact_requirement": {
+        "status": "conditional_on_actual_exit_and_due",
+        "no_new_visit_from_card": true,
+        "must_check": [
+          "current_need",
+          "patient_preference",
+          "recorded_due_date",
+          "role_and_consent",
+          "existing_method_safety_medical_gate"
+        ],
+        "closed_or_transferred": "Keep archive/return plan; require new valid reason/role/referral before reopening.",
+        "unknown_outcome": "Preserve unknown outcome; no recovery/failure inferred."
+      },
+      "supervision_transfer": {
+        "input": "actual frozen question, selected answer, patient reply, revealed evidence and relevant previous plan",
+        "output": "case-specific feedback, rationale and next decision in existing case note",
+        "no_error_path": "Reason about an appropriate decision or uncertainty; no forced error repair",
+        "next_review": "Read previous case-specific supervisor plan and only evaluate execution where an opportunity actually occurred."
+      },
+      "proposal_review_flags": [],
+      "planned_sequence_index_within_case": 2,
+      "previous_template_candidate": "P1-KIA-01",
+      "next_template_candidate": null,
+      "template_order_is_not_actual_history": true
+    }
+  ],
+  "chapter12_nonattendance_rule": "Archival review preserves actual case status; recap is not a new clinical encounter."
+}

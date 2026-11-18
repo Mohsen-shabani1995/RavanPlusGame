@@ -1,0 +1,334 @@
+{
+  "schema_version": "1.0",
+  "revision": "r239-authoring-map",
+  "status": "source-linked_map_not_final_dialogue_or_clinical_validation",
+  "baseline_head": "6e1eed4067b2ba26e0038a8a7b73316415538ff5",
+  "case_id": "CASE-P2-04-KAMRAN",
+  "display_name": "کامران",
+  "introduced_in": 2,
+  "canonical_case_bible": "docs/game-design/cases/phase-2/CASE-P2-04-KAMRAN/CASE-BIBLE.md",
+  "clinical_scope_existing": "ارزیابی الگوی واکنش/خطر و تناسب درمانگر",
+  "method_and_source_sections": [
+    {
+      "heading": "منابع و گیت",
+      "line": 53,
+      "text": "## منابع و گیت\n\nممیزی دور ۰۹۰ نیز این خلأ را حل‌شده تلقی نمی‌کند: در هفت منبع بررسی‌شده، manual اختصاصی مناسبی برای این کیس انتخاب/استخراج نشد. دو تماس برای ارزیابی و انتقال، طول درمان خشم نیست. بالا‌رفتن صدا/کناره‌گیری فقط داده داستانی قابل بررسی‌اند، نه تشخیص. [کار علمی باقی‌مانده](../../../../content/scientific/source-reviews/ROUND-090-CLIENTS-AND-TREATMENT-EVIDENCE.md).\n\nمنبع اختلال‌محور هنوز انتخاب نشده است، چون محور کیس تشخیص قطعی نیست. چارچوب عمومی ارزیابی خطر، اخلاق و انتقال از اسناد ایمنی پروژه می‌آید و باید با منبع تخصصی خشونت/تنظیم هیجان و عملیات ایران بازبینی شود. این پرونده تا آن زمان برای دیالوگ نهایی release نمی‌شود.\n"
+    }
+  ],
+  "source_specific_continuity_rule": "انتقال داخل مرکز از۲ به دکتر شعبانی؛ سابقه بازیکن حفظ، نوبت/درآمد جدید برای او ساخته نمی‌شود. دریافت واقعی و مسئول فعلی از آخرین داده خوانده شود.",
+  "prior_referrer_contacts_not_player_performance": 0,
+  "chapter_route_contract": [
+    {
+      "chapter": 1,
+      "legacy_template_slots": 0,
+      "coordination_templates": 0,
+      "route": "before_introduction",
+      "preserve_all_prior_notes_and_supervision": false
+    },
+    {
+      "chapter": 2,
+      "legacy_template_slots": 2,
+      "coordination_templates": 0,
+      "route": "actual_state_and_due_not_slot_count",
+      "preserve_all_prior_notes_and_supervision": true
+    },
+    {
+      "chapter": 3,
+      "legacy_template_slots": 0,
+      "coordination_templates": 0,
+      "route": "actual_state_and_due_not_slot_count",
+      "preserve_all_prior_notes_and_supervision": true
+    },
+    {
+      "chapter": 4,
+      "legacy_template_slots": 0,
+      "coordination_templates": 0,
+      "route": "actual_state_and_due_not_slot_count",
+      "preserve_all_prior_notes_and_supervision": true
+    },
+    {
+      "chapter": 5,
+      "legacy_template_slots": 0,
+      "coordination_templates": 0,
+      "route": "actual_state_and_due_not_slot_count",
+      "preserve_all_prior_notes_and_supervision": true
+    },
+    {
+      "chapter": 6,
+      "legacy_template_slots": 0,
+      "coordination_templates": 0,
+      "route": "actual_state_and_due_not_slot_count",
+      "preserve_all_prior_notes_and_supervision": true
+    },
+    {
+      "chapter": 7,
+      "legacy_template_slots": 0,
+      "coordination_templates": 0,
+      "route": "actual_state_and_due_not_slot_count",
+      "preserve_all_prior_notes_and_supervision": true
+    },
+    {
+      "chapter": 8,
+      "legacy_template_slots": 0,
+      "coordination_templates": 0,
+      "route": "actual_state_and_due_not_slot_count",
+      "preserve_all_prior_notes_and_supervision": true
+    },
+    {
+      "chapter": 9,
+      "legacy_template_slots": 0,
+      "coordination_templates": 0,
+      "route": "actual_state_and_due_not_slot_count",
+      "preserve_all_prior_notes_and_supervision": true
+    },
+    {
+      "chapter": 10,
+      "legacy_template_slots": 0,
+      "coordination_templates": 0,
+      "route": "actual_state_and_due_not_slot_count",
+      "preserve_all_prior_notes_and_supervision": true
+    },
+    {
+      "chapter": 11,
+      "legacy_template_slots": 0,
+      "coordination_templates": 0,
+      "route": "actual_state_and_due_not_slot_count",
+      "preserve_all_prior_notes_and_supervision": true
+    },
+    {
+      "chapter": 12,
+      "legacy_template_slots": 0,
+      "coordination_templates": 0,
+      "route": "actual_state_and_due_not_slot_count",
+      "preserve_all_prior_notes_and_supervision": true
+    }
+  ],
+  "received_care": {
+    "contact_count": null,
+    "method_minutes": null,
+    "do_not_infer_from_template_count": true
+  },
+  "chapter4_to_5_due_bridge": null,
+  "ending_rule_existing": "انتقال داخل مرکز زیر مسئولیت دکتر شعبانی؛ دریافت خدمت بیرونی از ارسال استنباط نمی‌شود.",
+  "dose_review_limit_existing": "مدت درمان پیش از انتخاب روش تحمیل نشده است",
+  "canonical_states": {
+    "active_targeted": "continue_actual_target_method_due_and_consent",
+    "active_shared_care": "continue_defined_team_role_and_actual_received_care",
+    "spaced_review": "only_when_due_or_valid_current_need",
+    "ended_with_return_plan": "archive_no_automatic_reopening",
+    "transfer_pending": "interim_responsibility_until_acceptance_and_receipt",
+    "transferred_with_receipt": "no_player_treatment_without_new_role_referral_consent",
+    "disengaged_outcome_unknown": "proportionate_authorized_outreach_without_inferred_outcome",
+    "paused_medical": "current_medical_review_and_only_affected_components_on_hold",
+    "paused_safety": "proportionate_current_safety_action_not_whole_game_lock",
+    "unknown_legacy": "preserve_raw_and_reconcile_no_clinical_inference"
+  },
+  "encounters": [
+    {
+      "encounter_id": "P2-W3-KAM-01",
+      "chapter": 2,
+      "case_id": "CASE-P2-04-KAMRAN",
+      "record_status": "authored_template_not_attendance",
+      "imported_proposal": {
+        "goal": "شناخت زنجیره خشم، مسئولیت رفتار و بررسی مستقیم ایمنی",
+        "opening": "سلام کامران، خوش آمدید. چه چیزی باعث شد امروز برای مشاوره بیایید و از کجا شروع کنیم؟",
+        "next_review": "در دیدار بعد، یک رخداد تعارض، علامت بدنی و رفتار بعدی را مرور کنیم.",
+        "supervision_question": "برای تصمیم درباره ادامه کمک به کامران، چه چیزی را باید مستقیم روشن کنی؟"
+      },
+      "canonical_focus": "زنجیره خشم، مسئولیت و خطر",
+      "planned_slot": {
+        "day": 20,
+        "week": 3,
+        "time": "14:00",
+        "session": 1,
+        "phaseSession": 1,
+        "predecessor": null
+      },
+      "source_refs": [
+        {
+          "source": "prototypes/phase-01-foundation/src/phaseTwoData.generated.ts",
+          "lookup": "P2-W3-KAM-01"
+        }
+      ],
+      "source_ids": [],
+      "canonical_entry_guard": "Current game flow, source history, consent and existing safety/medical gates; metadata export is not a rendered branch.",
+      "source_predecessor": null,
+      "canonical_prior_notes": [],
+      "kind": "planned_conditional_clinical",
+      "method_component": null,
+      "last_actual_contact_requirement": {
+        "resolve_from": "same_campaign_same_canonical_case_completed_event_history",
+        "static_predecessor_is_only_candidate": true,
+        "required_fields": [
+          "latest_completed_contact_id_and_date",
+          "all_prior_case_notes_and_case_specific_supervision",
+          "current_case_status_and_responsible_clinician",
+          "last_proposed_task",
+          "patient_acceptance_or_decline",
+          "actual_in_session_component_and_duration",
+          "current_patient_report_of_between_session_execution",
+          "observed_or_reported_result_with_provenance",
+          "unresolved_formulation_questions",
+          "current_consent_and_method_eligibility"
+        ],
+        "absence_behavior": "Use unknown entry; do not synthesize completed previous contact, exercise, outcome, consent or receipt."
+      },
+      "runtime_entry_state_rules": {
+        "completed": "Only after matching prior agreement plus current patient report; improvement remains unproven unless reported.",
+        "partial": "Keep completed part and barrier separate; never replace partial with full or zero.",
+        "not_done": "Agreement is present but current report states nonexecution; explore barrier without blaming.",
+        "not_agreed": "Use only when refusal/no matching agreement is known; no outcome of task is invented.",
+        "unknown": "Unknown agreement/report stays unknown; clarify before task-specific interpretation."
+      },
+      "received_care": {
+        "contact_count": null,
+        "contact_minutes": null,
+        "method_minutes": null,
+        "source": "actual completed event and performed component only",
+        "unknown_is_not_zero": true,
+        "registry_numbers_never_create_received_care": true
+      },
+      "display_story_minutes": 45,
+      "display_is_not_dose": true,
+      "clinical_scope_reference": "ارزیابی الگوی واکنش/خطر و تناسب درمانگر",
+      "method_resolution": "Use the current dialogue selector and case bible; clinical scope alone is not a method or received component.",
+      "planned_slot_is_not_effective_due": true,
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "next_contact_requirement": {
+        "status": "conditional_on_actual_exit_and_due",
+        "no_new_visit_from_card": true,
+        "must_check": [
+          "current_need",
+          "patient_preference",
+          "recorded_due_date",
+          "role_and_consent",
+          "existing_method_safety_medical_gate"
+        ],
+        "closed_or_transferred": "Keep archive/return plan; require new valid reason/role/referral before reopening.",
+        "unknown_outcome": "Preserve unknown outcome; no recovery/failure inferred."
+      },
+      "supervision_transfer": {
+        "input": "actual frozen question, selected answer, patient reply, revealed evidence and relevant previous plan",
+        "output": "case-specific feedback, rationale and next decision in existing case note",
+        "no_error_path": "Reason about an appropriate decision or uncertainty; no forced error repair",
+        "next_review": "Read previous case-specific supervisor plan and only evaluate execution where an opportunity actually occurred."
+      },
+      "proposal_review_flags": [
+        {
+          "field": "next_review",
+          "flag": "next_contact_or_interval_is_conditional_not_guaranteed"
+        }
+      ],
+      "planned_sequence_index_within_case": 1,
+      "previous_template_candidate": null,
+      "next_template_candidate": "P2-W4-KAM-02",
+      "template_order_is_not_actual_history": true
+    },
+    {
+      "encounter_id": "P2-W4-KAM-02",
+      "chapter": 2,
+      "case_id": "CASE-P2-04-KAMRAN",
+      "record_status": "authored_template_not_attendance",
+      "imported_proposal": {
+        "goal": "بررسی نیاز به ادامه، رضایت انتقال و مسئول پیگیری",
+        "opening": "سلام کامران. جلسه قبل درباره لحظه پیش از واکنش حرف زدیم. از آن روز چطور گذشته و از کجا شروع کنیم؟",
+        "next_review": "در سوپرویژن، تأیید دریافت دکتر شعبانی، وقت بعد و مسئول پیگیری را روشن کنیم.",
+        "supervision_question": "برای اینکه انتقال کامران مسئولانه باشد، چه چیزی را تکمیل می‌کنی و چه چیزی هنوز نامعلوم است؟"
+      },
+      "canonical_focus": "انتقال گرم با رضایت",
+      "planned_slot": {
+        "day": 27,
+        "week": 4,
+        "time": "14:00",
+        "session": 2,
+        "phaseSession": 2,
+        "predecessor": "P2-W3-KAM-01"
+      },
+      "source_refs": [
+        {
+          "source": "prototypes/phase-01-foundation/src/phaseTwoData.generated.ts",
+          "lookup": "P2-W4-KAM-02"
+        }
+      ],
+      "source_ids": [],
+      "canonical_entry_guard": "Current game flow, source history, consent and existing safety/medical gates; metadata export is not a rendered branch.",
+      "source_predecessor": "P2-W3-KAM-01",
+      "canonical_prior_notes": [],
+      "kind": "planned_conditional_clinical",
+      "method_component": null,
+      "last_actual_contact_requirement": {
+        "resolve_from": "same_campaign_same_canonical_case_completed_event_history",
+        "static_predecessor_is_only_candidate": true,
+        "required_fields": [
+          "latest_completed_contact_id_and_date",
+          "all_prior_case_notes_and_case_specific_supervision",
+          "current_case_status_and_responsible_clinician",
+          "last_proposed_task",
+          "patient_acceptance_or_decline",
+          "actual_in_session_component_and_duration",
+          "current_patient_report_of_between_session_execution",
+          "observed_or_reported_result_with_provenance",
+          "unresolved_formulation_questions",
+          "current_consent_and_method_eligibility"
+        ],
+        "absence_behavior": "Use unknown entry; do not synthesize completed previous contact, exercise, outcome, consent or receipt."
+      },
+      "runtime_entry_state_rules": {
+        "completed": "Only after matching prior agreement plus current patient report; improvement remains unproven unless reported.",
+        "partial": "Keep completed part and barrier separate; never replace partial with full or zero.",
+        "not_done": "Agreement is present but current report states nonexecution; explore barrier without blaming.",
+        "not_agreed": "Use only when refusal/no matching agreement is known; no outcome of task is invented.",
+        "unknown": "Unknown agreement/report stays unknown; clarify before task-specific interpretation."
+      },
+      "received_care": {
+        "contact_count": null,
+        "contact_minutes": null,
+        "method_minutes": null,
+        "source": "actual completed event and performed component only",
+        "unknown_is_not_zero": true,
+        "registry_numbers_never_create_received_care": true
+      },
+      "display_story_minutes": 45,
+      "display_is_not_dose": true,
+      "clinical_scope_reference": "ارزیابی الگوی واکنش/خطر و تناسب درمانگر",
+      "method_resolution": "Use the current dialogue selector and case bible; clinical scope alone is not a method or received component.",
+      "planned_slot_is_not_effective_due": true,
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "next_contact_requirement": {
+        "status": "conditional_on_actual_exit_and_due",
+        "no_new_visit_from_card": true,
+        "must_check": [
+          "current_need",
+          "patient_preference",
+          "recorded_due_date",
+          "role_and_consent",
+          "existing_method_safety_medical_gate"
+        ],
+        "closed_or_transferred": "Keep archive/return plan; require new valid reason/role/referral before reopening.",
+        "unknown_outcome": "Preserve unknown outcome; no recovery/failure inferred."
+      },
+      "supervision_transfer": {
+        "input": "actual frozen question, selected answer, patient reply, revealed evidence and relevant previous plan",
+        "output": "case-specific feedback, rationale and next decision in existing case note",
+        "no_error_path": "Reason about an appropriate decision or uncertainty; no forced error repair",
+        "next_review": "Read previous case-specific supervisor plan and only evaluate execution where an opportunity actually occurred."
+      },
+      "proposal_review_flags": [],
+      "planned_sequence_index_within_case": 2,
+      "previous_template_candidate": "P2-W3-KAM-01",
+      "next_template_candidate": null,
+      "template_order_is_not_actual_history": true
+    }
+  ],
+  "chapter12_nonattendance_rule": "Archival review preserves actual case status; recap is not a new clinical encounter."
+}

@@ -1,0 +1,144 @@
+{
+  "chapter": "2",
+  "mode": "sampled_static_review",
+  "sources": [
+    {
+      "path": "docs/content/ai/THREE-TIER-CONTENT-POLICY.md",
+      "sha256": "34e2b8071c63da2e7525c61d8d4d8400433b787d8c3c893df4bbe0e1af2073d2",
+      "line_ranges": [
+        [
+          1,
+          65
+        ]
+      ],
+      "total_lines": 65
+    },
+    {
+      "path": "prototypes/phase-01-foundation/src/phaseTwoClinicalRuntime.ts",
+      "sha256": "bec86c01bbba05fbf8bfc81c98cca5d77b26c4dc096beeaecf0f10e26092ea14",
+      "line_ranges": [
+        [
+          1,
+          115
+        ]
+      ],
+      "total_lines": 115
+    },
+    {
+      "path": "prototypes/phase-01-foundation/src/phaseTwoBranches.round223.ts",
+      "sha256": "4e2296d38c1c80140be50e7eb076c0dd7bf910c44c24b349a4b11b7b2c7e7098",
+      "line_ranges": [
+        [
+          1,
+          69
+        ],
+        [
+          135,
+          174
+        ]
+      ],
+      "total_lines": 174
+    },
+    {
+      "path": "prototypes/phase-01-foundation/src/phaseTwoClinical.round226.ts",
+      "sha256": "825bef706816769256e57d08f5091eca39d364e5ca3600b55e168d25277f45ca",
+      "line_ranges": [
+        [
+          1,
+          31
+        ]
+      ],
+      "total_lines": 31
+    },
+    {
+      "path": "prototypes/phase-01-foundation/src/clinicalDialogueR233.ts",
+      "sha256": "f235e2b55133b295c834c60f0c480d2e3bc04d359f9fc7e9ea781b7e28f9227c",
+      "line_ranges": [
+        [
+          1,
+          44
+        ],
+        [
+          93,
+          131
+        ]
+      ],
+      "total_lines": 131
+    },
+    {
+      "path": "prototypes/phase-01-foundation/src/phaseTwoFarhad.round224.ts",
+      "sha256": "c6a5c68fe26c53783983a228e7821fde2af4284b5d366948f171c919426bacc4",
+      "line_ranges": [
+        [
+          1,
+          69
+        ],
+        [
+          160,
+          172
+        ]
+      ],
+      "total_lines": 172
+    },
+    {
+      "path": "prototypes/phase-01-foundation/src/phaseTwoData.round218.ts",
+      "sha256": "767ff1b5f09d60929e24df0e53a364085ae4733b41d8acbc1911a7b31e9b3940",
+      "line_ranges": [
+        [
+          1,
+          131
+        ],
+        [
+          7392,
+          7483
+        ]
+      ],
+      "total_lines": 7483
+    },
+    {
+      "path": "prototypes/phase-01-foundation/src/phaseTwoSupervisionPlans.ts",
+      "sha256": "bfaa541f25eda7ce699f3e70e8dbc683a68fd16c49380aea33169cf3418acdbe",
+      "line_ranges": [
+        [
+          1,
+          23
+        ],
+        [
+          29,
+          36
+        ]
+      ],
+      "total_lines": 36
+    },
+    {
+      "path": "prototypes/phase-01-foundation/src/phaseTwoNiloufarClosure.ts",
+      "sha256": "23099fd12c36b19eadbe6003fcc3f9c905fb8a0223173e09a7cf173edd1ef101",
+      "line_ranges": [
+        [
+          1,
+          76
+        ]
+      ],
+      "total_lines": 76
+    }
+  ],
+  "input_characters": 95566,
+  "input_sha256": "8216ac0e18e996fdd036df27963d251d8934295d7e2774ace6e85112fee2275e",
+  "source_project_modified": false,
+  "status": "reviewed",
+  "model": "deepseek-ai/deepseek-v4.1-flash-1017",
+  "usage": {
+    "prompt_tokens": 35564,
+    "completion_tokens": 1125,
+    "total_tokens": 36689,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "finish_reason": "stop",
+  "elapsed_seconds": 48.82,
+  "complete": true
+}

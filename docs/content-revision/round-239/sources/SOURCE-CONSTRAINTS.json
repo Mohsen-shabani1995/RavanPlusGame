@@ -1,0 +1,753 @@
+{
+  "schema_version": "1.0",
+  "revision": "R239",
+  "date": "2026-11-19",
+  "status": "source-informed authoring constraints; not clinical validation",
+  "scope": {
+    "cases": 25,
+    "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "all_books_read": false,
+    "all_dialogue_branches_validated": false,
+    "knowledge_base_writes": false
+  },
+  "document_reviews": [
+    "docs/quality/source-review/round-232/README.md",
+    "docs/quality/clinical-repairs/round-233/README.md",
+    "docs/quality/clinical-readiness/round-225/README.md",
+    "docs/game-design/systems/TWELVE-CHAPTER-CASE-CONTINUITY-R233.md",
+    "docs/game-design/systems/TWELVE-CHAPTER-CASE-ROUTES-R233.json",
+    "docs/game-design/phase-3-adult-individual/cases/ROUND224-NEW-CASE-REVIEW.md"
+  ],
+  "global_rules": [
+    {
+      "id": "G01",
+      "rule": "روش، دوز، تعداد مصوب و منطق ایمنی با ویرایش زبانی تغییر نمی‌کنند؛ ناسازگاری به تصمیم جدا منتقل شود."
+    },
+    {
+      "id": "G02",
+      "rule": "45دقیقه زمان نمایشی و تعداد گزینه‌ها/نوبت‌ها اثبات دریافت پروتکل نیست؛ تماس حمایتی، هماهنگی و مداخله فعال جدا هستند."
+    },
+    {
+      "id": "G03",
+      "rule": "آغاز با تغییر فاصله گذشته و دغدغه امروز؛ مرور واقعی توافق قبلی در صورت وجود؛ موضوع مشترک؛ کار مرتبط؛ بازخورد/جمع‌بندی و برنامه روشن. این ترتیب، قالب ثابت سؤال یا جمله تکراری نیست."
+    },
+    {
+      "id": "G04",
+      "rule": "سؤال به آخرین حرف پاسخ دهد؛ پرسش افتراقی با دلیل قابل فهم وارد شود. بازتاب/شنیدن میان سؤال‌ها باشد؛ پرسش‌نامه ماشینی یا جواب سخنرانی‌گونه ساخته نشود."
+    },
+    {
+      "id": "G05",
+      "rule": "شرط ورود، سابقه قابل اتکا، پاسخ متناسب انتخاب و خروجی هر نوبت روشن باشد. پیشنهاد، توافق، تمرین داخل اتاق، اجرای بیرون و نتیجه پنج وضعیت متفاوت‌اند."
+    },
+    {
+      "id": "G06",
+      "rule": "نامعلوم، نپذیرفته، فراموش‌شده، ناقص و انجام‌شده تفکیک شوند؛ پس از جمع‌بندی نهایی، افتتاحیه یا سؤال میانی دوباره تزریق نشود."
+    },
+    {
+      "id": "G07",
+      "rule": "بهبود از داده نشانه/کارکرد همان شاخه با عدم قطعیت استنباط شود؛ همزمانی علت قطعی نیست. بدترشدن، تردید و قطع ارتباط نیز مسیر معتبر دارند."
+    },
+    {
+      "id": "G08",
+      "rule": "توان تشخیص و مصاحبه بازیکن حفظ شود: فرصت شرح حال، فرضیه، افتراق و تصمیم بده؛ پاسخ صحیح/تشخیص را لو نده. گزینه ضعیف مرتبط و قابل فهم باشد."
+    },
+    {
+      "id": "G09",
+      "rule": "سوپرویژن هر مراجع یکجا: سؤال/نشانه واقعی، انتخاب بازیکن، پاسخ واقعی، دلیل قوت/اشکال، پاسخ بهتر و برنامه. بازیکن بدون خطا مجبور به اصلاح اشتباه ساختگی نشود."
+    },
+    {
+      "id": "G10",
+      "rule": "پرونده خلاصه بالینی دارد: شواهد مهم، فرضیه با درجه اطمینان، مداخله انجام‌شده، پاسخ، توافق و برنامه؛ کل چت جای خلاصه نمی‌نشیند. یادداشت سوپرویژن/رشد همان فرد بین فصل‌ها حفظ شود."
+    },
+    {
+      "id": "G11",
+      "rule": "DBT الگوی مهارت پرسیدن/حل مانع است نه جایگزین پروتکل هر اختلال. متن و تمرین کتاب عیناً کپی نشود."
+    },
+    {
+      "id": "G12",
+      "rule": "نظر مدل، کنترل ساختاری، منبع‌خوانی و تأیید محتوا، تأیید مستقل بالینی/اثربخشی آموزشی نیست. ایمنی موجود حفظ شود: نه اضطرار بی‌دلیل و نه حذف مسیر لازم."
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "INT2008",
+      "title": "Clinical Interviewing, Sommers-Flanagan & Sommers-Flanagan, fourth edition, 2008",
+      "location": "KB: کتاب‌های مرجع بالینی و آموزشی/سنجش و مصاحبه بالینی/John Sommers-Flanagan, Rita Sommers-Flanagan Clinical Interviewing, 4th edition  2008.pdf",
+      "read_this_round": "PDF112–113 / چاپی96–97؛ دو صفحه مستقیم",
+      "support": "پرسش مرتبط با دغدغه مراجع، مثال مشخص، بازتاب و شنیدن میان سؤال‌ها؛ توضیح بررسی حساس؛ ارزیابی فوری لازم عقب نمی‌افتد.",
+      "limit": "منبع مهارت مصاحبه است، نه معیار تشخیصی جاری یا تعیین پروتکل."
+    },
+    {
+      "source_id": "DBT2015",
+      "title": "Linehan, DBT Skills Training Manual, second edition, teaching packet, 2015",
+      "location": "C:/Users/Mohsen-Sh/Desktop/DBT Skill/lin-p-all-teaching.pdf",
+      "read_this_round": "PDF27–28 / چاپی147–148؛ متن مستقیم، با اختلال کدگذاری بعضی عنوان‌ها",
+      "support": "بررسی مانع مشخص انجام کار؛ روشن‌نبودن، نپذیرفتن، فراموشی و موانع عمل یکی نیستند؛ پس از یافتن مانع، سؤال نامربوط تکرار نشود.",
+      "limit": "یادگیری روش پرسیدن است؛ جایگزین ERP، CBT-I یا درمان تروما و معادل DBT جامع نیست. همه13فایل دوباره مطالعه نشدند."
+    },
+    {
+      "source_id": "BA2010",
+      "title": "Martell, Dimidjian & Herman-Dunn, Behavioral Activation for Depression, 2010",
+      "location": "KB: افسردگی، فرسودگی، و بی‌انگیزگی/منابع/Christopher R. Martell PhD, Sona Dimidjian PhD, Ruth Herman-Dunn Behavioral Activation for Depression A Clinicians Guide  2010.pdf",
+      "read_this_round": "PDF46,53 / چاپی27,34؛ صفحات مستقیم",
+      "support": "فعالیت به زمینه، ارزش/هدف، پیامد و مانع همان فرد وصل شود؛ توافق با انجام و نتیجه یکسان نیست.",
+      "limit": "یک کار کوچک عمومی، دوره کامل BA یا بهبود قطعی نیست."
+    },
+    {
+      "source_id": "OCD2007",
+      "title": "Antony/Purdon/Summerfeldt, Psychological Treatment of OCD: Fundamentals and Beyond, 2007",
+      "location": "KB: OCD و وسواس/منابع/Psychological Treatment of Obsessive-Compulsive Disorder Fundamentals And Beyond.pdf",
+      "read_this_round": "PDF89,91 / چاپی86,88؛ متن مستقیم",
+      "support": "منطق ERP با مثال شخصی؛ هدف قابل مدیریت و مرتبط؛ مواجهه و جلوگیری از اجبار/خنثی‌سازی از اطمینان‌دهی جداست.",
+      "limit": "منبع تاریخی روش است، نه معیار تشخیصی جاری؛ مواجهه یا دوز تازه و خطر واقعی شغلی اضافه نمی‌شود."
+    },
+    {
+      "source_id": "WHO2024",
+      "title": "WHO ICD-11 CDDR, 2024",
+      "location": "KB: work/ICD11.pdf",
+      "read_this_round": "PDF230,231,234,264,284,289,302,318,325,326,335,357,366,367,370؛ آغاز بخش‌های منتخب تا3400نویسه در هر صفحه",
+      "support": "سندرم، سیر زمانی، کارکرد، زمینه و افتراق باید روشن باشد؛ وجود حمله پانیک، خاطره حادثه یا اندوه به‌تنهایی تشخیص نمی‌دهد.",
+      "limit": "تمام ادامه هر بخش یا همه کتاب بررسی نشده؛ ICD-11 و DSM-5-TR قابل جایگزینی خودکار نیستند."
+    },
+    {
+      "source_id": "DSM2022",
+      "title": "APA DSM-5-TR, 2022",
+      "location": "KB: هسته‌ی اصلی و مرجع‌های پایه/طبقه‌بندی، تشخیص، و زبان بالینی/Diagnostic and Statistical Manual of Mental Disorders_ DSM-5-TR edition{American Psychiatric Association}(2022, American Psychiatric Association Publishing){111117721} libgen.li.pdf",
+      "read_this_round": "PDF481,482,590,1003,1004,1017,1018؛ آغاز بخش‌های منتخب تا3400نویسه در هر صفحه؛ مسیر بلند با read_bytes خوانده شد",
+      "support": "سوگ طولانی بزرگسال با آستانه زمانی DSM؛ بی‌خوابی با فرصت خواب؛ الگوی شخصیتی پایدار در زمینه‌های متعدد نه یک پاسخ.",
+      "limit": "این مطالعه گزیده2022 است؛ ممیزی تمام اصلاحیه‌های بعدی APA یا همه معیارهای تشخیصی ادعا نمی‌شود."
+    },
+    {
+      "source_id": "NICE-CG113",
+      "title": "NICE CG113, GAD and panic",
+      "location": "https://www.nice.org.uk/guidance/cg113/chapter/Recommendations",
+      "read_this_round": "متن نمایه‌شده رسمی: CBT پانیک و GAD؛ درخواست مستقیم403",
+      "support": "CBT پانیک حدود7–14ساعت، معمولاً جلسات هفتگی1–2ساعته؛ GAD معمولاً12–15جلسه یک‌ساعته با تعدیل بالینی.",
+      "limit": "صرفاً پرچم تطبیق دوز است؛ اجازه تغییر45دقیقه نمایشی یا روش مصوب نیست."
+    },
+    {
+      "source_id": "NICE-CG159",
+      "title": "NICE CG159, social anxiety",
+      "location": "https://www.nice.org.uk/guidance/cg159/resources/social-anxietydisorder-recognition-assessment-and-treatmentpdf-35109639699397",
+      "read_this_round": "گزیده رسمی PDF: ساختار مدل Heimberg",
+      "support": "مدل نام‌برده پانزده جلسه60دقیقه و یک جلسه90دقیقه مواجهه را حدود چهار ماه توصیف می‌کند.",
+      "limit": "تعداد کارت45دقیقه‌ای خودکار اجرای این مدل نیست؛ مدل‌ها برای جورشدن تقویم عوض نشوند."
+    },
+    {
+      "source_id": "NICE-CG31",
+      "title": "NICE CG31, OCD and BDD",
+      "location": "https://www.nice.org.uk/guidance/cg31/chapter/Recommendations",
+      "read_this_round": "گزیده رسمی: CBT/ERP، اجبار ذهنی، شدت/ساعت تماس و نظارت؛ درخواست اولیه403",
+      "support": "ERP به اجبار ذهنی نیز توجه دارد؛ آموزش/نظارت و تماس واقعی اهمیت دارند؛ CBT پرشدت‌تر در راهنما بیش از10ساعت تماس دارد.",
+      "limit": "این حد همگانی تمام موارد نیست؛ دستور دارو یا مواجهه خطرناک تازه ایجاد نمی‌کند."
+    },
+    {
+      "source_id": "NICE-NG116",
+      "title": "NICE NG116, PTSD",
+      "location": "https://www.nice.org.uk/guidance/ng116/chapter/recommendations",
+      "read_this_round": "گزیده رسمی توصیه1.6.16–1.6.17",
+      "support": "درمان متمرکز بر تروما دستیاریافته و با درمانگر آموزش‌دیده/سوپرویژن است؛ معمولاً8–12جلسه با نیاز بالینی؛ مدیریت نشانه تنها تمام درمان نیست.",
+      "limit": "تغییر خودکار CT-PTSD/CPT/PE/EMDR، پردازش عمیق یا فرض آمادگی/اتمام مجاز نیست."
+    },
+    {
+      "source_id": "NICE-NG222",
+      "title": "NICE NG222, depression",
+      "location": "https://www.nice.org.uk/guidance/ng222/chapter/Recommendations",
+      "read_this_round": "گزیده رسمی: further-line treatment و مواد ساختاریافته CBT/BA؛ درخواست اولیه403",
+      "support": "پاسخ محدود با بررسی دریافت واقعی درمان، موانع، نیاز و ترجیح مراجع تفسیر شود.",
+      "limit": "پاسخ محدود به مراقبت نامعلوم اثبات مقاومت یا مجوز تغییر دارو نیست."
+    },
+    {
+      "source_id": "AASM2021",
+      "title": "Edinger et al., AASM insomnia clinical practice guideline, 2021",
+      "location": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7853203/",
+      "read_this_round": "گزیده مقاله اصلی: توصیه CBT-I چندجزئی و sleep hygiene",
+      "support": "CBT-I چندجزئی توصیه می‌شود؛ بهداشت خواب تنها معادل آن نیست.",
+      "limit": "پارامتر شخصی محدودسازی خواب یا مجوز جسمی تازه از این مرور ساخته نشود."
+    },
+    {
+      "source_id": "NICE-CG78",
+      "title": "NICE CG78, borderline personality",
+      "location": "https://www.nice.org.uk/guidance/cg78/chapter/Recommendations",
+      "read_this_round": "گزیده رسمی بخش1.3.4: ساختار خدمت/تیم و مداخله کوتاه",
+      "support": "مراقبت ساختاریافته، انسجام درمان و نقش روشن تیم لازم است؛ کار کوتاه خارج چنین خدمت، درمان کامل اختصاصی معرفی نشود.",
+      "limit": "دامنه مصوب حمایت/ارزیابی خودکار DBT یا MBT جامع نمی‌شود."
+    },
+    {
+      "source_id": "NICE-NG193",
+      "title": "NICE NG193, chronic pain rationale",
+      "location": "https://www.nice.org.uk/guidance/ng193/chapter/Rationale-and-impact",
+      "read_this_round": "گزیده رسمی بخش روان‌درمانی ACT/CBT درد اولیه",
+      "support": "کار روان‌شناختی می‌تواند با درد و کارکرد مرتبط باشد؛ درد را غیرواقعی نمی‌کند.",
+      "limit": "درد اولیه با هر درد یکی نیست؛ تشخیص موجود یا پیگیری جسمی بی‌صدا عوض نشود."
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "CASE-P1-01-NILOUFAR",
+      "display_name": "نیلوفر",
+      "canonical_case_bible": "docs/game-design/cases/CASE-P1-01-NILOUFAR/CASE-BIBLE.md",
+      "existing_clinical_scope": "ارزیابی و کار هدف‌محور بر نگرانی/کارکرد",
+      "existing_continuity_rule": "خروج پایه پایان مشترک هدف محدود در۲؛ سابقه تمام۷تماس/سوپرویژن/برنامه بازگشت باقی است. اگر شرط پایان اجرا نشده، وضعیت واقعی و مسئول ادامه منتقل شود؛ نیلوفر خودکار در۳/۴ دیده نمی‌شود.",
+      "prior_referrer_contacts": 0,
+      "source_ids": [
+        "INT2008",
+        "DBT2015",
+        "WHO2024",
+        "NICE-CG113"
+      ],
+      "specific_source_sections_read": "WHO PDF284",
+      "formulation_and_dialogue_constraints": "نگرانی/کارکرد؛ پایان هدف محدود فصل2. شروع از تغییر واقعی؛ بهبود به رفتار/کارکرد ثبت‌شده وصل شود. جمع‌بندی مشترک، باقی‌مانده و راه بازگشت روشن باشد.",
+      "unresolved_dose_method_or_inference": "هفت تماس، دوره کامل GAD یا درمان قطعی نیست؛ پایان فقط با شرط واقعی.",
+      "method_policy": "preserve_existing",
+      "dose_policy": "preserve_existing_and_flag_conflict",
+      "safety_policy": "preserve_existing_conditions",
+      "clinical_validation": "independent_review_pending",
+      "all_global_rules_apply": true
+    },
+    {
+      "case_id": "CASE-P1-02-ARASH",
+      "display_name": "آرش",
+      "canonical_case_bible": "docs/game-design/cases/CASE-P1-02-ARASH/CASE-BIBLE.md",
+      "existing_clinical_scope": "سوگ پدر، کارکرد و نیاز جاری",
+      "existing_continuity_rule": "خروج۳: نمونه روز سخت/آسان، خواب/تمرکز و درخواست کمک واقعی؛ نتیجه همسر از نقش‌آفرینی ساخته نشود. در۴پس از D15، ادامه فعال در D28/42/55 محتوای مستقل دارد. پایان یا فاصله مشترک این تماس‌ها را حذف می‌کند. شماره تماس۵ پویاست.",
+      "prior_referrer_contacts": 0,
+      "source_ids": [
+        "INT2008",
+        "DBT2015",
+        "WHO2024",
+        "DSM2022"
+      ],
+      "specific_source_sections_read": "WHO PDF366–367؛ DSM PDF481–482",
+      "formulation_and_dialogue_constraints": "سوگ پدر و بازگشت به زندگی. ابتدا فاصله گذشته و حالش؛ سپس یادآور/توافق مشخص. خرید/غذا/کمک تنها با پیوند به سوگ و کارکرد؛ نقش‌آفرینی برابر اجرای بیرونی نیست.",
+      "unresolved_dose_method_or_inference": "اندوه به‌تنهایی PGD نیست؛ آستانه زمانی DSM/ICD متفاوت. فاصله‌گذاری فعال و پایان باید پشتوانه داشته باشد.",
+      "method_policy": "preserve_existing",
+      "dose_policy": "preserve_existing_and_flag_conflict",
+      "safety_policy": "preserve_existing_conditions",
+      "clinical_validation": "independent_review_pending",
+      "all_global_rules_apply": true
+    },
+    {
+      "case_id": "CASE-P1-03-RAHA",
+      "display_name": "رها",
+      "canonical_case_bible": "docs/game-design/cases/CASE-P1-03-RAHA/CASE-BIBLE.md",
+      "existing_clinical_scope": "ارزیابی اولیه و مسیر بعد",
+      "existing_continuity_rule": "علت مراجعه و یک تماس۱ محفوظ؛ نبود نوبت۲ به معنی درمان کامل نیست. فقط رویداد بازگشت معتبر، ارزیابی تازه و رضایت می‌تواند درمان بازیکن را باز کند.",
+      "prior_referrer_contacts": 0,
+      "source_ids": [
+        "INT2008",
+        "DBT2015",
+        "WHO2024",
+        "OCD2007",
+        "NICE-CG31"
+      ],
+      "specific_source_sections_read": "WHO PDF318؛ OCD PDF89,91",
+      "formulation_and_dialogue_constraints": "ارزیابی نخستین فکر مزاحم و پاسخ رفتاری؛ از دلیل مراجعه و مثال رها. معنای فکر/رفتار را بپرس، تشخیص را از پیش نده.",
+      "unresolved_dose_method_or_inference": "یک تماس یا نبود نوبت، درمان کامل/ERP/بهبود نیست.",
+      "method_policy": "preserve_existing",
+      "dose_policy": "preserve_existing_and_flag_conflict",
+      "safety_policy": "preserve_existing_conditions",
+      "clinical_validation": "independent_review_pending",
+      "all_global_rules_apply": true
+    },
+    {
+      "case_id": "CASE-P1-04-KIAN",
+      "display_name": "کیان",
+      "canonical_case_bible": "docs/game-design/cases/CASE-P1-04-KIAN/CASE-BIBLE.md",
+      "existing_clinical_scope": "ارزیابی و پیگیری مسئله شخصی",
+      "existing_continuity_rule": "دو تماس۱ و نیاز/برنامه واقعی ذخیره؛ در۲ نوبت خودکار ندارد. داده فقدان پیگیری مجهول می‌ماند، نه نتیجه مثبت.",
+      "prior_referrer_contacts": 0,
+      "source_ids": [
+        "INT2008",
+        "DBT2015",
+        "WHO2024",
+        "NICE-CG113"
+      ],
+      "specific_source_sections_read": "WHO PDF289",
+      "formulation_and_dialogue_constraints": "پانیک/اجتناب رانندگی. سیر احساس بدنی، برداشت، ترس و رفتار از رخداد کیان؛ شروع/تکرار/اثر بر زندگی روشن باشد.",
+      "unresolved_dose_method_or_inference": "نامه پزشکی زمان‌دار است؛ آموزش و ارزیابی محدود دوره کامل پانیک نیست.",
+      "method_policy": "preserve_existing",
+      "dose_policy": "preserve_existing_and_flag_conflict",
+      "safety_policy": "preserve_existing_conditions",
+      "clinical_validation": "independent_review_pending",
+      "all_global_rules_apply": true
+    },
+    {
+      "case_id": "CASE-P1-05-MAHTAB",
+      "display_name": "مهتاب",
+      "canonical_case_bible": "docs/game-design/cases/CASE-P1-05-MAHTAB/CASE-BIBLE.md",
+      "existing_clinical_scope": "افت حال و نیاز به کمک همان زمان",
+      "existing_continuity_rule": "مسئول حاضر و تحویل واقعیِ فصل۱ حفظ؛ ارسال یا درخواست کمک با دریافت یکی نیست. بازیکن درمان بعدی انجام‌نشده را به حساب خود نمی‌گذارد.",
+      "prior_referrer_contacts": 0,
+      "source_ids": [
+        "INT2008",
+        "DBT2015",
+        "WHO2024",
+        "BA2010",
+        "NICE-NG222"
+      ],
+      "specific_source_sections_read": "WHO PDF230–231؛ BA PDF46,53",
+      "formulation_and_dialogue_constraints": "خلق پایین و افت کارکرد؛ سؤال خواب/انرژی/علاقه به دغدغه‌اش مرتبط شود. افت در طول زمان و پاسخ به کمک ثبت شود. ایمنی متناسب داده همان شاخه محفوظ.",
+      "unresolved_dose_method_or_inference": "فعالیت کوچک یا پایان فصل، رفع افسردگی نیست.",
+      "method_policy": "preserve_existing",
+      "dose_policy": "preserve_existing_and_flag_conflict",
+      "safety_policy": "preserve_existing_conditions",
+      "clinical_validation": "independent_review_pending",
+      "all_global_rules_apply": true
+    },
+    {
+      "case_id": "CASE-P2-01-ROZHAN",
+      "display_name": "روژان",
+      "canonical_case_bible": "docs/game-design/cases/phase-2/CASE-P2-01-ROZHAN/CASE-BIBLE.md",
+      "existing_clinical_scope": "اضطراب اجتماعی؛ چرخه پیش‌بینی/خودتوجهی/ایمنی و تجربه رفتاری",
+      "existing_continuity_rule": "خروج۳: گفت‌وگوی کمترآشنا با آمادگی معمول و توجه به سؤال واقعی. رخداد مدیر در۴ اتفاق تازه است، نه تکلیف قبلیِ حتماً انجام‌شده. CBT اضطراب اجتماعی از مهارت DBT عمومی جدا؛ ادعای اجرای کامل Heimberg بدون تطبیق روش/دوز/فاصله ممنوع.",
+      "prior_referrer_contacts": 0,
+      "source_ids": [
+        "INT2008",
+        "DBT2015",
+        "WHO2024",
+        "NICE-CG159"
+      ],
+      "specific_source_sections_read": "WHO PDF302؛ NICE Heimberg schedule",
+      "formulation_and_dialogue_constraints": "ترس قضاوت، توجه به خود، رفتار ایمنی و مرور پس از موقعیت. شروع با تجربه واقعی؛ گفت‌وگوی کوتاه را ارائه بزرگ فرض نکن. پیش‌بینی، رفتار و واکنش مشاهده‌شده از ذهن‌خوانی جدا باشند. هدف مشارکت و کاهش محدودیت، نه مطلوب‌بودن اضطراب دائمی.",
+      "unresolved_dose_method_or_inference": "مدل مشخص CBT و زمان/اجزای واقعی باید با نمایش45دقیقه جدا تطبیق یابد.",
+      "method_policy": "preserve_existing",
+      "dose_policy": "preserve_existing_and_flag_conflict",
+      "safety_policy": "preserve_existing_conditions",
+      "clinical_validation": "independent_review_pending",
+      "all_global_rules_apply": true
+    },
+    {
+      "case_id": "CASE-P2-02-FARHAD",
+      "display_name": "فرهاد",
+      "canonical_case_bible": "docs/game-design/cases/phase-2/CASE-P2-02-FARHAD/CASE-BIBLE.md",
+      "existing_clinical_scope": "پانیک/اجتناب، بررسی جسمی و تناسب کمک؛ آغاز مترو≠تروما",
+      "existing_continuity_rule": "پانیک/اجتناب و وضعیت جسمی زمان‌مند؛ PTSD از ترس مترو ساخته نشود. خروج۳ هنوز نتیجه پزشکی تازه یا سفر فرضی ندارد. D44+14=D58ِ۴→D2ِ۵؛ تماس شرطی واقعی شماره بعد را تعیین می‌کند؛ slotروز۲۴ جایگزین موعد نیست.",
+      "prior_referrer_contacts": 0,
+      "source_ids": [
+        "INT2008",
+        "DBT2015",
+        "WHO2024",
+        "NICE-CG113"
+      ],
+      "specific_source_sections_read": "WHO PDF289,357",
+      "formulation_and_dialogue_constraints": "پانیک/اجتناب؛ رخداد مترو خودکار PTSD نیست. زمان شروع، حمله‌ها، ترس بدنی و محدودیت حفظ شود. از تجربه واقعی به برنامه مجاز برس؛ بحث پزشکی یا تمرین تازه ناگهانی نشود. نبود توافق گفت‌وگو را بی‌پاسخ نگذارد.",
+      "unresolved_dose_method_or_inference": "ارزیابی پزشکی نه مجوز دائمی مواجهه و نه توقف همه گفت‌وگوست. تماس حمایتی/تعداد کارت جای دوز CBT نیست.",
+      "method_policy": "preserve_existing",
+      "dose_policy": "preserve_existing_and_flag_conflict",
+      "safety_policy": "preserve_existing_conditions",
+      "clinical_validation": "independent_review_pending",
+      "all_global_rules_apply": true
+    },
+    {
+      "case_id": "CASE-P2-03-SHIVA",
+      "display_name": "شیوا",
+      "canonical_case_bible": "docs/game-design/cases/phase-2/CASE-P2-03-SHIVA/CASE-BIBLE.md",
+      "existing_clinical_scope": "خواب و افتراق؛ بخش‌های مناسب از طرح CBT-I تحت شرایط",
+      "existing_continuity_rule": "خروج۳: روشن‌کردن فوریت پیام کاری، داده خواب/روز و موضوع تعادل/دارو. دفترچه یا پاسخ محل کار فرض نشود. ادامه فعال۴ درD19/26/33/41/54 و مرورD47؛ فاصله۳۵روزه فقط با تصمیم موجه، نه پیش‌فرض.",
+      "prior_referrer_contacts": 0,
+      "source_ids": [
+        "INT2008",
+        "DBT2015",
+        "DSM2022",
+        "AASM2021"
+      ],
+      "specific_source_sections_read": "DSM PDF590؛ AASM recommendations",
+      "formulation_and_dialogue_constraints": "بی‌خوابی/فرصت خواب/کارکرد روز. داده خواب فاصله گذشته و اثر روزانه؛ هر جلسه توصیه عمومی دوباره نباشد. اجزای مجاز CBT-I و حدود سلامت حفظ شوند.",
+      "unresolved_dose_method_or_inference": "شب خوب نتیجه پایدار نیست؛ بهداشت خواب تنها CBT-I نیست؛ پارامتر محدودسازی خواب یا داروی تازه نساز.",
+      "method_policy": "preserve_existing",
+      "dose_policy": "preserve_existing_and_flag_conflict",
+      "safety_policy": "preserve_existing_conditions",
+      "clinical_validation": "independent_review_pending",
+      "all_global_rules_apply": true
+    },
+    {
+      "case_id": "CASE-P2-04-KAMRAN",
+      "display_name": "کامران",
+      "canonical_case_bible": "docs/game-design/cases/phase-2/CASE-P2-04-KAMRAN/CASE-BIBLE.md",
+      "existing_clinical_scope": "ارزیابی الگوی واکنش/خطر و تناسب درمانگر",
+      "existing_continuity_rule": "انتقال داخل مرکز از۲ به دکتر شعبانی؛ سابقه بازیکن حفظ، نوبت/درآمد جدید برای او ساخته نمی‌شود. دریافت واقعی و مسئول فعلی از آخرین داده خوانده شود.",
+      "prior_referrer_contacts": 0,
+      "source_ids": [
+        "INT2008",
+        "DBT2015"
+      ],
+      "specific_source_sections_read": "INT PDF112–113؛ DBT PDF27–28",
+      "formulation_and_dialogue_constraints": "ارزیابی واکنش/خطر/تناسب درمانگر؛ رخداد و پیامد بدون برچسب عجولانه. تحویل به شعبانی، پذیرش مسئولیت و جلسه انجام‌شده سه رویداد جدا با مسئول روشن هستند.",
+      "unresolved_dose_method_or_inference": "دو تماس ارزیابی دوره درمان خشم یا نتیجه کار شعبانی نیست.",
+      "method_policy": "preserve_existing",
+      "dose_policy": "preserve_existing_and_flag_conflict",
+      "safety_policy": "preserve_existing_conditions",
+      "clinical_validation": "independent_review_pending",
+      "all_global_rules_apply": true
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "display_name": "مهین",
+      "canonical_case_bible": "docs/game-design/cases/phase-2/CASE-P2-05-MAHIN/CASE-BIBLE.md",
+      "existing_clinical_scope": "افت خلق، خانواده و فعالیت متناسب",
+      "existing_continuity_rule": "چهار تماس۲، غیبت۳ با نتیجه نامعلوم، بازگشت۴ با پرسش بدون سرزنش. ادامه فعال D12/18/32/46 در کنار۴slotپایه؛ شمار بعد پویاست. رخداد همسر فقط پس از وقوع و به‌اندازه اطلاعات افشاشده بر رابطه/پرونده/SUP اثر دارد.",
+      "prior_referrer_contacts": 0,
+      "source_ids": [
+        "INT2008",
+        "DBT2015",
+        "WHO2024",
+        "BA2010"
+      ],
+      "specific_source_sections_read": "WHO PDF230–231؛ BA PDF46,53",
+      "formulation_and_dialogue_constraints": "خلق پایین/خانواده و کارکرد. جلسه اول شرح شروع و نگرانی خودش، نه مرور هفته درمان ناموجود. بازگشت پس از غیبت با وضعیت جاری و خواست او؛ فعالیت به ارزش/مانع واقعی وصل شود.",
+      "unresolved_dose_method_or_inference": "غیبت مساوی بهبود/شکست و بازگشت مساوی دوز پیوسته نیست؛ درخواست همسر مجوز افشا نمی‌دهد.",
+      "method_policy": "preserve_existing",
+      "dose_policy": "preserve_existing_and_flag_conflict",
+      "safety_policy": "preserve_existing_conditions",
+      "clinical_validation": "independent_review_pending",
+      "all_global_rules_apply": true
+    },
+    {
+      "case_id": "P3-REF-01",
+      "display_name": "نیما",
+      "canonical_case_bible": "docs/game-design/phase-3-adult-individual/cases/P3-REF-01-OCD-CASE-BIBLE-V1.md",
+      "existing_clinical_scope": "وسواس؛ ارزیابی/اجزای CBT و ERP با تناسب و دریافت واقعی",
+      "existing_continuity_rule": "سه تماس پیش از ارجاع جدا از عملکرد بازیکن؛ تمرین مختصر۳ فقط با اجرای واقعی شمرده شود. سلسله‌مراتب اختصاصی مسئولیت/وارسی در۴، ادامهD43/50؛ تماس۱۲ برچسب پروتکل کامل نیست. بودجه/دریافت ERP و رضایت جدا به۵–۱۲ می‌روند.",
+      "prior_referrer_contacts": 3,
+      "source_ids": [
+        "INT2008",
+        "DBT2015",
+        "WHO2024",
+        "OCD2007",
+        "NICE-CG31"
+      ],
+      "specific_source_sections_read": "WHO PDF318,325؛ OCD PDF89,91",
+      "formulation_and_dialogue_constraints": "نیما: مسئولیت/شک و اجبار آشکار/ذهنی؛ کنترل لازم شغلی محفوظ. سه یادداشت انتقال و نبود ERP قبلی حفظ شود. از شناخت چرخه به هدف مجاز ERP، مانع، تعمیم و لغزش پیش برو، نه سؤال تکراری وارسی.",
+      "unresolved_dose_method_or_inference": "موافقت/ملاقات برابر ERP دریافت‌شده نیست؛ خطر شغلی برای مواجهه ساخته نشود؛ اطمینان‌دهی درمان ترجیحی نباشد.",
+      "method_policy": "preserve_existing",
+      "dose_policy": "preserve_existing_and_flag_conflict",
+      "safety_policy": "preserve_existing_conditions",
+      "clinical_validation": "independent_review_pending",
+      "all_global_rules_apply": true
+    },
+    {
+      "case_id": "P3-REF-02",
+      "display_name": "پریسا",
+      "canonical_case_bible": "docs/game-design/phase-3-adult-individual/cases/P3-REF-02-PTSD-CASE-BIBLE-V1.md",
+      "existing_clinical_scope": "PTSD؛ دامنه درمان و تحویل مسئولیت",
+      "existing_continuity_rule": "دو تماس حمایت پیش از ارجاع درمان کامل نیست. مقایسه دانسته‌های هنگام حادثه/پس از آن در۳ مشروط بوده؛ در۴ مرور/تعمیم است، نه کشف دوباره. CT-PTSD با اختیار و اجزای واقعی؛ هماهنگی‌های۷/۸ درمان یا درآمد نیستند.",
+      "prior_referrer_contacts": 2,
+      "source_ids": [
+        "INT2008",
+        "DBT2015",
+        "WHO2024",
+        "NICE-NG116"
+      ],
+      "specific_source_sections_read": "WHO PDF357؛ NICE1.6.16–17",
+      "formulation_and_dialogue_constraints": "پریسا: حادثه/بازتجربه/اجتناب/تهدید. دو تماس حمایتی قبلی حفظ شود. بازگویی کامل حادثه هر جلسه لازم نیست؛ از ادامه واقعی و هدف کارکردی شروع شود.",
+      "unresolved_dose_method_or_inference": "حمایت/پایش تمام درمان تروما نیست؛ تغییر روش یا پردازش عمیق/صلاحیت تازه از بازنویسی نتیجه نشود.",
+      "method_policy": "preserve_existing",
+      "dose_policy": "preserve_existing_and_flag_conflict",
+      "safety_policy": "preserve_existing_conditions",
+      "clinical_validation": "independent_review_pending",
+      "all_global_rules_apply": true
+    },
+    {
+      "case_id": "P3-NEW-01",
+      "display_name": "سامان",
+      "canonical_case_bible": "docs/game-design/phase-3-adult-individual/cases/P3-NEW-01-RECURRENT-DEPRESSION-CASE-BIBLE-V1.md",
+      "existing_clinical_scope": "افسردگی چنددوره‌ای، فعالیت و پیشگیری متناسب",
+      "existing_continuity_rule": "خروج۳: متن یک کلاس پس از استراحت و مانع خودسرزنشی؛ نه پیاده‌روی یا همراهی دخترِ توافق‌نشده. حمایت/ایمنی از پاسخ جاری و سابقه به تناسب، نه وضعیت اضطراری خودکار؛ آینده از درمان فعال به حفظ فقط با شواهد و توافق؛ تماس فعال شرطی D25 وD53، سپس موعدP5D4.",
+      "prior_referrer_contacts": 0,
+      "source_ids": [
+        "INT2008",
+        "DBT2015",
+        "WHO2024",
+        "BA2010",
+        "NICE-NG222"
+      ],
+      "specific_source_sections_read": "WHO PDF230–231,264؛ BA PDF46,53",
+      "formulation_and_dialogue_constraints": "سامان: دوره‌های افسردگی و فعالیت/پیشگیری. سابقه دوره و فاصله واقعی؛ دوباره به‌تنهایی عود نیست. فعالیت به نقش معلم/پدر و مانع مشخص وصل شود؛ استراحت خودکار اجتناب نیست.",
+      "unresolved_dose_method_or_inference": "بهبود یک حوزه رفع کامل یا تضمین پیشگیری نیست؛ نه اضطرار خودکار و نه حذف بررسی لازم ایمنی.",
+      "method_policy": "preserve_existing",
+      "dose_policy": "preserve_existing_and_flag_conflict",
+      "safety_policy": "preserve_existing_conditions",
+      "clinical_validation": "independent_review_pending",
+      "all_global_rules_apply": true
+    },
+    {
+      "case_id": "P3-NEW-02",
+      "display_name": "نگار",
+      "canonical_case_bible": "docs/game-design/phase-3-adult-individual/cases/P3-NEW-02-HEALTH-ANXIETY-CASE-BIBLE-V1.md",
+      "existing_clinical_scope": "نگرانی سلامت؛ پیگیری جسمی از اطمینان‌خواهی جدا",
+      "existing_continuity_rule": "خروج۳: نگاه دوم تا پایان پرسش‌وپاسخ کوتاه کلاس و توجه به شاگرد. نگرانی سلامت/بدن/بیماری پدر از وسواس مسئولیت نیما جداست. علامت جسمی تازه بررسی متناسب می‌خواهد؛ نبود برگه پزشکی مساوی خطر حاد یا تعطیلی همه درمان نیست.",
+      "prior_referrer_contacts": 0,
+      "source_ids": [
+        "INT2008",
+        "DBT2015",
+        "WHO2024"
+      ],
+      "specific_source_sections_read": "WHO PDF335",
+      "formulation_and_dialogue_constraints": "نگار: تعبیر حس بدن و اطمینان‌خواهی سلامت؛ متمایز از مسئولیت نیما یا پانیک فرهاد. اثر کوتاه/درازمدت رفتار و محدودیت کلاس/زندگی بررسی شود.",
+      "unresolved_dose_method_or_inference": "نامه پزشکی سلامت همیشگی را ثابت نمی‌کند؛ نشانه جدید نباید صرفاً اضطراب نامیده شود.",
+      "method_policy": "preserve_existing",
+      "dose_policy": "preserve_existing_and_flag_conflict",
+      "safety_policy": "preserve_existing_conditions",
+      "clinical_validation": "independent_review_pending",
+      "all_global_rules_apply": true
+    },
+    {
+      "case_id": "P4-NEW-01",
+      "display_name": "حمید",
+      "canonical_case_bible": "docs/game-design/phase-4-adult-individual/cases/P4-NEW-01-CHRONIC-PAIN-CASE-BIBLE-V1.md",
+      "existing_clinical_scope": "درد/کارکرد و مقدار فعالیت متناسب",
+      "existing_continuity_rule": "۴۷ساله تعمیرکار لوازم خانگی؛ تماس۱ارزیابی+۳تماس اولیه۴، نه۴جلسه کامل یک روش. درد واقعی و کارکرد، علت/نوع درد هنوز تابع داده پزشکی؛ SSD یا درد اولیه از درد مزمن تنها نتیجه نشود.۵از دریافت واقعی ادامه می‌یابد.",
+      "prior_referrer_contacts": 0,
+      "source_ids": [
+        "INT2008",
+        "DBT2015",
+        "NICE-NG193"
+      ],
+      "specific_source_sections_read": "NICE pain psychological therapy rationale",
+      "formulation_and_dialogue_constraints": "حمید: درد مزمن/کارکرد و تنظیم فعالیت. درد معتبر؛ محدودیت جسمی، فشار درآمد و هدف خودش حفظ شود. کار روان‌شناختی برای امکان زندگی توضیح داده شود.",
+      "unresolved_dose_method_or_inference": "نه تضمین رفع درد و نه تبدیل خودکار درد موجود به درد اولیه؛ پیگیری پزشکی محفوظ.",
+      "method_policy": "preserve_existing",
+      "dose_policy": "preserve_existing_and_flag_conflict",
+      "safety_policy": "preserve_existing_conditions",
+      "clinical_validation": "independent_review_pending",
+      "all_global_rules_apply": true
+    },
+    {
+      "case_id": "P4-NEW-02",
+      "display_name": "مریم",
+      "canonical_case_bible": "docs/game-design/phase-4-adult-individual/cases/P4-NEW-02-PERFECTIONISM-CASE-BIBLE-V1.md",
+      "existing_clinical_scope": "کمال‌گرایی در ترجمه/ویرایش",
+      "existing_continuity_rule": "۳۲ساله مترجم/ویراستار مستقل؛ کمال‌گرایی فرایند است، نه تشخیص خودکار شخصیت/OCD. نقش‌آفرینی مذاکره با مذاکره انجام‌شده بیرون فرق دارد. در۵–۱۲ شغل و نتیجه تمرین ثابت بمانند.",
+      "prior_referrer_contacts": 0,
+      "source_ids": [
+        "INT2008",
+        "DBT2015",
+        "WHO2024"
+      ],
+      "specific_source_sections_read": "WHO PDF325",
+      "formulation_and_dialogue_constraints": "مریم: کمال‌گرایی ترجمه/ویرایش. معیار کافی‌بودن و هزینه بازبینی در کار واقعی؛ دقت حرفه‌ای اختلال نیست. تصمیم محدود و روشن درباره کیفیت/زمان همان کار.",
+      "unresolved_dose_method_or_inference": "کمال‌گرایی به‌تنهایی OCD یا شخصیت نیست؛ روش تازه اضافه نشود.",
+      "method_policy": "preserve_existing",
+      "dose_policy": "preserve_existing_and_flag_conflict",
+      "safety_policy": "preserve_existing_conditions",
+      "clinical_validation": "independent_review_pending",
+      "all_global_rules_apply": true
+    },
+    {
+      "case_id": "P5-NEW-01",
+      "display_name": "کیارش",
+      "canonical_case_bible": "docs/game-design/phase-5-adult-individual/cases/P5-NEW-01-KIARASH-BDD-CASE-BIBLE-V1.md",
+      "existing_clinical_scope": "نگرانی ظاهر/BDD؛ افتراق، وارسی و کارکرد",
+      "existing_continuity_rule": "آغاز۵: نگرانی ظاهر، رفتار/کارکرد/افتراق؛ تشخیص از تصویر چهره یا رضایت زیبایی نتیجه نشود. مسیر۵–۱۰ و ادامه۱۱ از هدف/دوز/نیاز واقعی؛ تماس‌های آینده شرطی‌اند.",
+      "prior_referrer_contacts": 0,
+      "source_ids": [
+        "INT2008",
+        "DBT2015",
+        "WHO2024",
+        "NICE-CG31"
+      ],
+      "specific_source_sections_read": "WHO PDF326؛ NICE CBT/ERP",
+      "formulation_and_dialogue_constraints": "کیارش: اشتغال ظاهر، پاسخ رفتاری و افت کارکرد. زمان/معنا/اثر روشن شود؛ نه تأیید زشتی و نه تضمین زیبایی. درجه باور و افتراق وزن/غذا/اجتماعی از داده واقعی.",
+      "unresolved_dose_method_or_inference": "یک تمرین درمان کامل BDD نیست؛ مواجهه/دوز تازه بدون روش مصوب نساز.",
+      "method_policy": "preserve_existing",
+      "dose_policy": "preserve_existing_and_flag_conflict",
+      "safety_policy": "preserve_existing_conditions",
+      "clinical_validation": "independent_review_pending",
+      "all_global_rules_apply": true
+    },
+    {
+      "case_id": "P5-NEW-02",
+      "display_name": "لاله",
+      "canonical_case_bible": "docs/game-design/phase-5-adult-individual/cases/P5-NEW-02-LALEH-DEPRESSION-RESPONSE-CASE-BIBLE-V1.md",
+      "existing_clinical_scope": "افسردگی با پاسخ محدود؛ کفایت درمان قبلی و تعدیل",
+      "existing_continuity_rule": "آغاز۵: بازسازی نوع/دوز/اجرای درمان قبلی و موانع، پیش از برچسب پاسخ‌ندادن یا مقاومت. تغییر دارو نقش بازیکن نیست؛ هماهنگی و دریافت تخصصی جدا ثبت شوند.",
+      "prior_referrer_contacts": 0,
+      "source_ids": [
+        "INT2008",
+        "DBT2015",
+        "WHO2024",
+        "BA2010",
+        "NICE-NG222"
+      ],
+      "specific_source_sections_read": "WHO PDF230–231؛ BA PDF53؛ NICE further-line",
+      "formulation_and_dialogue_constraints": "لاله: پاسخ محدود افسردگی. دریافت واقعی درمان، مانع و حوزه تغییرنکرده روشن شود؛ مراجع برای بهترنشدن مقصر نشود.",
+      "unresolved_dose_method_or_inference": "پاسخ محدود مقاومت قطعی/شکست همه روش‌ها نیست؛ دارو/دوز عوض نمی‌شود.",
+      "method_policy": "preserve_existing",
+      "dose_policy": "preserve_existing_and_flag_conflict",
+      "safety_policy": "preserve_existing_conditions",
+      "clinical_validation": "independent_review_pending",
+      "all_global_rules_apply": true
+    },
+    {
+      "case_id": "P6-NEW-01",
+      "display_name": "نازنین",
+      "canonical_case_bible": "docs/game-design/phase-6-adult-individual/cases/P6-NEW-01-NAZANIN-CASE-BIBLE-V1.md",
+      "existing_clinical_scope": "نگرانی و مراقبت دیابت؛ مهارت قابل استفاده",
+      "existing_continuity_rule": "نگرانی و مراقبت دیابت با برنامه پزشکی واقعی؛ تماس‌های۶/۷دریافت روش را خودکار ثابت نمی‌کنند. مراقبت ضروری بیماری با رفتار اطمینانی اشتباه نشود؛ مرور۸به‌بعد فقط با نیاز/موعد.",
+      "prior_referrer_contacts": 0,
+      "source_ids": [
+        "INT2008",
+        "DBT2015",
+        "WHO2024"
+      ],
+      "specific_source_sections_read": "WHO PDF284",
+      "formulation_and_dialogue_constraints": "نازنین: نگرانی همراه دیابت. برنامه مراقبت لازم از نگرانی افزوده جدا شود؛ پایش توصیه‌شده پزشکی را اجبار ننام. اثر عدم قطعیت بر زندگی بررسی شود.",
+      "unresolved_dose_method_or_inference": "کاهش مراقبت ضروری، تضمین سلامت یا دستور پزشکی تازه ممنوع است.",
+      "method_policy": "preserve_existing",
+      "dose_policy": "preserve_existing_and_flag_conflict",
+      "safety_policy": "preserve_existing_conditions",
+      "clinical_validation": "independent_review_pending",
+      "all_global_rules_apply": true
+    },
+    {
+      "case_id": "P6-NEW-02",
+      "display_name": "بهرام",
+      "canonical_case_bible": "docs/game-design/phase-6-adult-individual/cases/P6-NEW-02-BAHRAM-CASE-BIBLE-V1.md",
+      "existing_clinical_scope": "حمایت سوگ همسر و افتراق با زمینه فرهنگی",
+      "existing_continuity_rule": "سوگ همسر با فقدان۴ماه در ورود۶؛ حمایت/فرهنگ/کارکرد از تشخیص سوگ طولانی جدا. تقویم داستان مدت فقدان را ادامه می‌دهد؛ تفاوت مدت DSM/ICD و دیگر معیارها حفظ، پایان سوگ تحمیل نمی‌شود.",
+      "prior_referrer_contacts": 0,
+      "source_ids": [
+        "INT2008",
+        "DBT2015",
+        "WHO2024",
+        "DSM2022"
+      ],
+      "specific_source_sections_read": "WHO PDF366–367؛ DSM PDF481–482",
+      "formulation_and_dialogue_constraints": "بهرام: سوگ همسر با زمان، معنای رابطه، حمایت و زمینه فرهنگی خودش؛ تکرار داستان آرش نباشد. پذیرش فقدان فراموشی/قطع دلتنگی نیست.",
+      "unresolved_dose_method_or_inference": "اندوه تنها PGD/افسردگی نیست؛ آستانه‌ها و پایان مصنوعی مخلوط نشوند.",
+      "method_policy": "preserve_existing",
+      "dose_policy": "preserve_existing_and_flag_conflict",
+      "safety_policy": "preserve_existing_conditions",
+      "clinical_validation": "independent_review_pending",
+      "all_global_rules_apply": true
+    },
+    {
+      "case_id": "P7-NEW-01",
+      "display_name": "سروش",
+      "canonical_case_bible": "docs/game-design/phase-7-adult-individual/cases/P7-NEW-01-SOROUSH-CASE-BIBLE-V1.md",
+      "existing_clinical_scope": "ارزیابی طولی خلق و همکاری تخصصی",
+      "existing_continuity_rule": "آغاز۷ ارزیابی طولی خلق و همکاری تخصصی؛ نظر متخصص/دارو/ثبات بدون دریافت واقعی فرض نشود. active_shared_care در۸هم مسیر معتبر دارد؛ مرور۱۲در صورت نیاز واقعی.",
+      "prior_referrer_contacts": 0,
+      "source_ids": [
+        "INT2008",
+        "DBT2015",
+        "WHO2024"
+      ],
+      "specific_source_sections_read": "WHO PDF264",
+      "formulation_and_dialogue_constraints": "سروش: سیر خلق، خواب/انرژی و همکاری تخصصی. تغییر نسبت به خط پایه، مدت/شدت/اثر و ترتیب زمانی؛ کاهش نیاز خواب با بی‌خوابی/روز پرکار یکی نیست.",
+      "unresolved_dose_method_or_inference": "این دور معیار کامل مانیا/هیپومانیا را دوباره نخوانده؛ تشخیص یا روش/دوز تازه تصویب نمی‌شود.",
+      "method_policy": "preserve_existing",
+      "dose_policy": "preserve_existing_and_flag_conflict",
+      "safety_policy": "preserve_existing_conditions",
+      "clinical_validation": "independent_review_pending",
+      "all_global_rules_apply": true
+    },
+    {
+      "case_id": "P8-NEW-01",
+      "display_name": "مهسا",
+      "canonical_case_bible": "docs/game-design/phase-8-adult-individual/cases/P8-NEW-01-MAHSA-CASE-BIBLE-V1.md",
+      "existing_clinical_scope": "افت پس از فقدان شغل؛ خلق/سازگاری و هدف انتخابی",
+      "existing_continuity_rule": "آغاز۸ افت پس از فقدان شغل و افتراق خلق/سازگاری. استخدام شرط خودکار موفقیت نیست؛ موافقت/اجرا/عدم تغییر/ترمیم رابطه جدا؛ پایان۹یا مرور۱۲ شرطی.",
+      "prior_referrer_contacts": 0,
+      "source_ids": [
+        "INT2008",
+        "DBT2015",
+        "WHO2024",
+        "BA2010"
+      ],
+      "specific_source_sections_read": "WHO PDF230–231,370؛ BA PDF46,53",
+      "formulation_and_dialogue_constraints": "مهسا: افت خلق پس از بیکاری؛ افسردگی/سازگاری/واکنش قابل انتظار. فشار اقتصادی واقعی فکر غلط نیست؛ هدف خودش و شاخه نبود بهبود حفظ شود.",
+      "unresolved_dose_method_or_inference": "استرس افسردگی را رد نمی‌کند و به‌تنهایی اختلال سازگاری را ثابت نمی‌کند؛ شغل‌یابی تمام درمان نیست.",
+      "method_policy": "preserve_existing",
+      "dose_policy": "preserve_existing_and_flag_conflict",
+      "safety_policy": "preserve_existing_conditions",
+      "clinical_validation": "independent_review_pending",
+      "all_global_rules_apply": true
+    },
+    {
+      "case_id": "P9-NEW-01",
+      "display_name": "امیررضا",
+      "canonical_case_bible": "docs/game-design/phase-9-adult-individual/cases/P9-NEW-01-AMIRREZA-CASE-BIBLE-V1.md",
+      "existing_clinical_scope": "الگوی اجتنابی محتمل، اضطراب اجتماعی، رابطه و قدم مشترک",
+      "existing_continuity_rule": "ارزیابی الگوهای طولی/اضطراب اجتماعی/رابطه و افتراق، نه تشخیص شخصیت از یک صحنه.۱۲+۱۲+۶+۱slot۹–۱۲ پروتکل کامل شخصیت نیست؛ نیاز/روش/دوز/رابطه و پایان مستقل منتقل شوند.",
+      "prior_referrer_contacts": 0,
+      "source_ids": [
+        "INT2008",
+        "DBT2015",
+        "DSM2022"
+      ],
+      "specific_source_sections_read": "DSM PDF1017–1018",
+      "formulation_and_dialogue_constraints": "امیررضا: فرضیه الگوی اجتنابی پایدار. داده زمینه‌های مختلف و سیر طولانی؛ سکوت/ادب موافقت نیست. هدف بیان نظر/دوستی نه برون‌گرایی اجباری؛ تردید و مخالفت قابل بیان.",
+      "unresolved_dose_method_or_inference": "روش/دوز کامل شخصیت هنوز قفل نشده؛ تعداد تماس اتمام نیست؛ سابقه کودکی/آسیب تازه جعل نشود.",
+      "method_policy": "preserve_existing",
+      "dose_policy": "preserve_existing_and_flag_conflict",
+      "safety_policy": "preserve_existing_conditions",
+      "clinical_validation": "independent_review_pending",
+      "all_global_rules_apply": true
+    },
+    {
+      "case_id": "P10-NEW-01",
+      "display_name": "پویان",
+      "canonical_case_bible": "docs/game-design/phase-10-adult-individual/cases/P10-NEW-01-POUYAN-CASE-BIBLE-V1.md",
+      "existing_clinical_scope": "ارزیابی/حمایت ساختاریافته و همکاری تیم برای الگوی مرزی محتمل",
+      "existing_continuity_rule": "ورود۱۰ مسیر تیمی ساختارمند و ارزیابی الگوی مرزی؛۱۹تماس برنامه‌ای۱۰–۱۲ به معنی DBT جامع نیست. نقش تیم/پاسخ بحران/مشورت و دریافت واقعی محفوظ؛ پایان بازی پایان اجباری درمان نیست.",
+      "prior_referrer_contacts": 0,
+      "source_ids": [
+        "INT2008",
+        "DBT2015",
+        "DSM2022",
+        "NICE-CG78"
+      ],
+      "specific_source_sections_read": "DSM PDF1003–1004؛ NICE structured care",
+      "formulation_and_dialogue_constraints": "پویان: ارزیابی الگوی مرزی احتمالی و حمایت ساختاریافته. هیجان معتبر اما نیت دیگری واقعیت قطعی نیست. شخصیت مرزی خشونت/فریبکاری فرض نشود؛ حدود و مسئول تیم روشن.",
+      "unresolved_dose_method_or_inference": "حمایت مصوب DBT/MBT جامع نمی‌شود؛ تیم/ارجاع پیشنهادی تحویل پذیرفته‌شده نیست.",
+      "method_policy": "preserve_existing",
+      "dose_policy": "preserve_existing_and_flag_conflict",
+      "safety_policy": "preserve_existing_conditions",
+      "clinical_validation": "independent_review_pending",
+      "all_global_rules_apply": true
+    },
+    {
+      "case_id": "P11-NEW-01",
+      "display_name": "الهام",
+      "canonical_case_bible": "docs/game-design/phase-11-adult-individual/cases/P11-NEW-01-ELHAM-CASE-BIBLE-V1.md",
+      "existing_clinical_scope": "ارزیابی پانیک، اجتناب و آموزش اولیه",
+      "existing_continuity_rule": "ورود۱۱چهارتماس سپس عدم حضور و پیگیری محدود؛ هیچ بیمار حاضر یا نتیجه بهبود خیالی در۱۲ ساخته نشود. نتیجه نامعلوم، مسئولیت پیگیری و حق بازگشت محفوظ‌اند.",
+      "prior_referrer_contacts": 0,
+      "source_ids": [
+        "INT2008",
+        "DBT2015",
+        "WHO2024",
+        "NICE-CG113"
+      ],
+      "specific_source_sections_read": "WHO PDF289",
+      "formulation_and_dialogue_constraints": "الهام: پانیک/اجتناب و ارزیابی/آموزش اولیه؛ قطع ادامه با نتیجه نامعلوم. حمله و نگرانی پس از آن از سابقه واقعی؛ مترو سانحه فرض نشود. آخرین برنامه و راه ارتباط روشن.",
+      "unresolved_dose_method_or_inference": "چهار تماس دوره کامل CBT نیست؛ برای پایان خوش نتیجه بهبود جعل نشود.",
+      "method_policy": "preserve_existing",
+      "dose_policy": "preserve_existing_and_flag_conflict",
+      "safety_policy": "preserve_existing_conditions",
+      "clinical_validation": "independent_review_pending",
+      "all_global_rules_apply": true
+    }
+  ],
+  "limits": [
+    "Selected pages/sections only; earlier audits are not claimed as new full readings.",
+    "No source PDF or long quotation redistributed; clinical constraints are original paraphrase.",
+    "Model review and structural checks do not establish clinical validity or educational efficacy.",
+    "Exact method/dose adequacy remains separately reviewable; do not silently solve a calendar conflict by changing treatment."
+  ]
+}

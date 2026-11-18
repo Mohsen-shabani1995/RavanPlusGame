@@ -1,0 +1,38 @@
+{
+  "findings": [
+    {
+      "severity": "high",
+      "source": "prototypes/phase-01-foundation/src/phaseFourDialogue.ts",
+      "location": "L288-L291",
+      "quote": "effects:{shivaReferralStatus:'unanswered'}",
+      "observation": "در کنترل رضایت ارجاع شیوا، گزینهٔ «موافقید…» با پاسخ مثبت مراجع، وضعیت را «unanswered» ثبت می‌کند و گزینهٔ «تصمیم نگرفته‌ام» وضعیت را «declined» می‌گذارد؛ این برعکس معنای متن است و می‌تواند رضایت/عدم‌رضایت را در پرونده جابه‌جا کند.",
+      "verification": "demonstrated",
+      "counterevidence": "متن کامل شاخه‌های بعدی و مصرف‌کنندهٔ shivaReferralStatus در بخش‌های حذف‌شده (L99-L280) دیده نشد؛ ممکن است نگاشت در جای دیگری اصلاح شود.",
+      "suggestion": "برای بازبینی انسانی: نگاشت گزینهٔ request به agreed و گزینهٔ pending به unanswered/declined (مطابق متن) بررسی و اصلاح شود.",
+      "quote_verified": true
+    },
+    {
+      "severity": "medium",
+      "source": "prototypes/phase-01-foundation/src/phaseFourDialogue.ts",
+      "location": "L35-L43",
+      "quote": "return variants[hash(`${save?.runId??'review'}:${e.id}:patient-report`)%variants.length];",
+      "observation": "وضعیت ورودی بیمار (completed/partial/notDone) با هش از runId و شناسهٔ جلسه تعیین می‌شود، نه از توافق/گزارش واقعی؛ در حالی که فایل‌های authored (مثلاً case-arash.json) تصریح می‌کنند fixture وضعیت را مستقل از امتیاز و پیش از سؤال بازیکن تعیین می‌کند و انتخاب حرفه‌ای نباید completed بسازد. این می‌تواند گزارش «انجام‌شده» را بدون دادهٔ واقعی بسازد.",
+      "verification": "needs_test",
+      "counterevidence": "این تابع فقط وقتی prior.status==='agreed' و متن موجود است ادامه می‌دهد؛ ممکن است در جریان واقعی همیشه با توافق معتبر فراخوانی شود و هش صرفاً تنوع تألیفی باشد.",
+      "suggestion": "برای بازبینی انسانی: روشن شود آیا این هش فقط برای دادهٔ ساختگی/آزمون است یا در مسیر واقعی هم اجرا می‌شود؛ در صورت دوم، منبع گزارش واقعی جایگزین شود.",
+      "quote_verified": true
+    },
+    {
+      "severity": "medium",
+      "source": "prototypes/phase-01-foundation/src/phaseFourDialogue.ts",
+      "location": "L298-L303",
+      "quote": "const patient=unconfirmed?appointment.patientText:'بله، این زمان برایم مناسب است.';",
+      "observation": "در حالت پیش‌فرض، پاسخ بیمار «بله، این زمان برایم مناسب است» به‌صورت ثابت ساخته می‌شود و effects آن appointmentAgreed:true است؛ یعنی رضایت به نوبت بدون گزارش واقعی مراجع فرض می‌شود، در حالی که سیاست محتوا تأکید می‌کند پذیرش/توافق نباید مفروض باشد.",
+      "verification": "needs_test",
+      "counterevidence": "ممکن است این فریم در جریان واقعی فقط پس از تأیید بازیکن/مراجع نمایش داده شود و متن ثابت صرفاً نمایشی باشد؛ مسیر فراخوانی کامل دیده نشد.",
+      "suggestion": "برای بازبینی انسانی: بررسی شود آیا appointmentAgreed فقط از انتخاب/گزارش واقعی مراجع گرفته می‌شود و متن ثابت رضایت را جعل نمی‌کند.",
+      "quote_verified": true
+    }
+  ],
+  "limitations": "این بررسی نمونه‌ای و ایستا روی فایل‌های ارائه‌شده است؛ نه اجرای کد، نه playtest و نه اعتبارسنجی بالینی. بخش‌های حذف‌شده (phaseFourDialogue L99-L280، phaseFourStorage L48-L70، phaseFourSupervision L189-L957، phaseFourSource L74-L91) و دیالوگ میانی فایل‌های authored بررسی نشد. نسخه‌های قدیمی (r233/r236/legacy) و overlayها فقط از طریق انتخابگرها دیده شدند و به‌عنوان runtime جاری فرض نشدند. نبود فایل شاهد نبود قابلیت نیست. مسائل نیازمند داور مستقل بالینی در این گزارش داوری نشدند."
+}

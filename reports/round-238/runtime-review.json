@@ -1,0 +1,537 @@
+{
+  "status": "review_only_pending_mohsen_approval",
+  "baseline_head": "6e1eed4067b2ba26e0038a8a7b73316415538ff5",
+  "input_sha256": "77a70288b2eb2eea36c759ca8b767d7693f5213410e611e391c10d6f0b74d5c6",
+  "scope": "12 exact replacement proposals chapters1-4; source and current dispatch comparison, not complete review of all dialogue branches",
+  "summary": {
+    "total": 12,
+    "exact_before_anchors_present": 12,
+    "ready_for_content_approval": 10,
+    "editorial_refinement": 1,
+    "integration_mapping_refinement": 1,
+    "rejected": 0,
+    "applied": 0
+  },
+  "protected": [
+    "treatment_method",
+    "treatment_duration",
+    "dose",
+    "calendar",
+    "diagnosis",
+    "safety_logic",
+    "patient_response",
+    "scores_and_effects",
+    "historical_saves"
+  ],
+  "limitations": [
+    "No gameplay or clinical validation performed in this review.",
+    "Package export hashes were not independently recreated. Exact source before-text anchors and current renderer binding were inspected.",
+    "Ready means a draft can be offered for Mohsen approval, not permission to mutate shared historical sources."
+  ],
+  "items": [
+    {
+      "chapter": 1,
+      "source": "exports/chapter-01.json",
+      "pointer": "/encounters/1/nodes/11/choices/0/text",
+      "session_id": "P1-NIL-02",
+      "node_id": "R233-N2-08",
+      "client": "نیلوفر",
+      "before": "امروز ارتباط نگرانی، خواب و دیرشدن کار را روشن‌تر کردیم؛ هنوز همه علت‌ها را نمی‌دانیم. یک نمونه کوتاه از خواب یا نگرانی را، در حدی که خودتان انتخاب کنید، برای هفته بعد نگه می‌دارید. کدام بخش روشن نیست یا با نظر شما فرق دارد؟",
+      "response": "یک نمونه کوتاه برایم شدنی است. دوست دارم جلسه بعد روی نگرانی قبل از تحویل کار برگردیم.",
+      "kind": "dialogue",
+      "context": "پس برای هفته بعد قرارمان چیست؟",
+      "change_id": "RUNTIME-001",
+      "after": "امروز ارتباط نگرانی، خواب و دیرشدن کار روشن‌تر شد، ولی هنوز همه علت‌ها را نمی‌دانیم. برای هفته بعد، نگه‌داشتن یک نمونهٔ کوتاه از خواب یا نگرانی در حدی که خودتان انتخاب کنید چقدر شدنی است؟ اگر بخشی از جمع‌بندی با نظرتان فرق دارد، اصلاحش کنیم.",
+      "origin": "ChatGPT editorial rewrite informed by DeepSeek review",
+      "condition": "فقط در همان انتخاب مناسب موجود؛ پاسخ مراجع و امتیاز/گیت بدون تغییر. پیش‌شرط نسخه و سابقه واقعی حفظ شود.",
+      "reason": "روشن‌کردن توافق یا هدف و پیوند پرسش با پاسخ موجود؛ حذف ابهام در لحن بدون افزودن واقعیت بالینی.",
+      "anchor_status": "exact_projection_pointer_verified",
+      "source_hits": [
+        {
+          "path": "prototypes/phase-01-foundation/src/clinicalConversation207.ts",
+          "line": 23
+        }
+      ],
+      "integration_hint": "استفاده از نسخهٔ جدید یا overlay متن؛ نسخه‌های تاریخی تغییر نکنند.",
+      "review_status": "ready_for_content_approval",
+      "review_reason_fa": "پیشنهاد به‌جای فرض موافقت، شدنی‌بودن مثال را می‌پرسد و پاسخ «یک نمونه کوتاه برایم شدنی است» به آن می‌خورد. پرسش آخر امکان اصلاح جمع‌بندی را حفظ می‌کند.",
+      "entry_and_response_check": "P1-NIL-02؛ گره پایانی R233-N2-08، انتخاب مناسب. مرور نگرانی/خواب/دیرشدن در همان جلسه پیش از پایان است. نبود توافق قبلی با توافق تازه این گره یکی نشود.",
+      "integration_requirements": "New version overlay after currentPhaseOneEncounter; do not edit shared historical clinicalConversation207.",
+      "verified_source_hits": [
+        {
+          "path": "prototypes/phase-01-foundation/src/clinicalConversation207.ts",
+          "before_exact_match": true,
+          "lines": [
+            23
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "source": "exports/chapter-01.json",
+      "pointer": "/encounters/3/nodes/10/choices/0/text",
+      "session_id": "P1-MAH-01",
+      "node_id": "M08",
+      "client": "مهتاب",
+      "before": "قدم کوچک و شکل کمک قابل قبول برای شما چیست؟",
+      "response": "یک ساختار کم‌فشار و تماس قابل‌تحمل با خواهرم.",
+      "kind": "dialogue",
+      "context": "می‌خواهم حداقل بتوانم کارم را جمع کنم و دوباره احساس کنم روزها فقط رد نمی‌شوند.",
+      "change_id": "RUNTIME-002",
+      "after": "با حال و انرژی این روزها، چه کمک یا قدم کوچکی را شدنی می‌دانید که فشار بیشتری به شما وارد نکند؟",
+      "origin": "ChatGPT editorial rewrite informed by DeepSeek review",
+      "condition": "فقط در همان انتخاب مناسب موجود؛ پاسخ مراجع و امتیاز/گیت بدون تغییر. پیش‌شرط نسخه و سابقه واقعی حفظ شود.",
+      "reason": "روشن‌کردن توافق یا هدف و پیوند پرسش با پاسخ موجود؛ حذف ابهام در لحن بدون افزودن واقعیت بالینی.",
+      "anchor_status": "exact_projection_pointer_verified",
+      "source_hits": [
+        {
+          "path": "prototypes/phase-01-foundation/src/phaseOneData.ts",
+          "line": 322
+        }
+      ],
+      "review_status": "ready_for_content_approval",
+      "review_reason_fa": "پرسش به انرژی و حال فعلی مهتاب وصل و با پاسخ کم‌فشار/تماس با خواهر سازگار است. از پاسخ، اجرای فعالیت یا بهبود استنتاج نمی‌شود.",
+      "entry_and_response_check": "P1-MAH-01 M08 پس از بررسی وضعیت جاری؛ پاسخ و مسیر بررسی ایمنی موجود دست‌نخورده بمانند.",
+      "integration_requirements": "Version-specific content overlay; phaseOneData is also historical input.",
+      "verified_source_hits": [
+        {
+          "path": "prototypes/phase-01-foundation/src/phaseOneData.ts",
+          "before_exact_match": true,
+          "lines": [
+            322
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "source": "exports/chapter-01.json",
+      "pointer": "/encounters/5/nodes/8/choices/0/text",
+      "session_id": "P1-ARA-01",
+      "node_id": "R233-A09",
+      "client": "آرش",
+      "before": "چه حمایتی مفید است، چه کسانی هستند و از مراجعه چه می‌خواهید؟",
+      "response": "همسر، خواهر و دوست قدیمی دارم؛ می‌خواهم وضعیت را بفهمم و کارکردم تدریجی برگردد.",
+      "kind": "dialogue",
+      "context": "همسرم کنارم است، ولی نمی‌خواهم فقط بگوید سرگرم شوم.",
+      "change_id": "RUNTIME-003",
+      "after": "دوست دارید این کمک چه تغییری در زندگی روزمره‌تان ایجاد کند؟ چه کسانی هستند که حمایتشان برایتان مفید باشد؟",
+      "origin": "ChatGPT editorial rewrite informed by DeepSeek review",
+      "condition": "فقط در همان انتخاب مناسب موجود؛ پاسخ مراجع و امتیاز/گیت بدون تغییر. پیش‌شرط نسخه و سابقه واقعی حفظ شود.",
+      "reason": "روشن‌کردن توافق یا هدف و پیوند پرسش با پاسخ موجود؛ حذف ابهام در لحن بدون افزودن واقعیت بالینی.",
+      "anchor_status": "exact_projection_pointer_verified",
+      "source_hits": [
+        {
+          "path": "prototypes/phase-01-foundation/src/phaseOneData.ts",
+          "line": 223
+        }
+      ],
+      "review_status": "revise_then_content_approval",
+      "review_reason_fa": "عبارت «این کمک» بعد از سخن آرش درباره همسر می‌تواند فقط کمک همسر فهمیده شود؛ هدف مراجعه در متن قبلی صریح‌تر بود. پیشنهاد مفید است اما تمایز هدف جلسات و حمایت اطرافیان را روشن‌تر کنیم.",
+      "entry_and_response_check": "P1-ARA-01 R233-A09؛ cue درباره همسر و نخواستن سرگرم‌سازی است؛ پاسخ همسر/خواهر/دوست و بازگشت تدریجی کارکرد را حفظ کند.",
+      "integration_requirements": "Overlay only current R233-derived encounter; keep A09 historical base.",
+      "suggested_refinement_fa": "دوست دارید این جلسات چه کمکی به روزمره‌تان بکند؟ در کنار آن، چه کسانی را دارید که حمایتشان برایتان مفید باشد؟",
+      "verified_source_hits": [
+        {
+          "path": "prototypes/phase-01-foundation/src/phaseOneData.ts",
+          "before_exact_match": true,
+          "lines": [
+            223
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "source": "exports/chapter-01.json",
+      "pointer": "/encounters/6/nodes/8/choices/0/text",
+      "session_id": "P1-KIA-01",
+      "node_id": "R233-K09",
+      "client": "کیان",
+      "before": "تا اینجا هم توصیه پزشک را نگه می‌داریم و هم می‌بینیم ترس از تکرار، نگاه‌کردن به نبض و کنارگذاشتن مسیر چه اثری روی هم دارند. کدام بخش را از تجربه شما درست نفهمیده‌ام؟",
+      "response": "همین دو بخش برایم مهم‌اند؛ نمی‌خواهم نگرانی جسمی‌ام نادیده گرفته شود، ولی کنارگذاشتن مسیرها هم اذیتم می‌کند.",
+      "kind": "dialogue",
+      "context": "ممکن است اضطراب باشد ولی هنوز مطمئن نیستیم؟",
+      "change_id": "RUNTIME-004",
+      "after": "توصیهٔ پزشکتان را حفظ می‌کنیم. در کنار آن، می‌خواهیم بفهمیم ترس از تکرار، نگاه‌کردن به نبض و کنارگذاشتن مسیرها چطور به هم مربوط‌اند. چیزی در این برداشت هست که با تجربهٔ شما جور نباشد؟",
+      "origin": "ChatGPT editorial rewrite informed by DeepSeek review",
+      "condition": "فقط در همان انتخاب مناسب موجود؛ پاسخ مراجع و امتیاز/گیت بدون تغییر. پیش‌شرط نسخه و سابقه واقعی حفظ شود.",
+      "reason": "روشن‌کردن توافق یا هدف و پیوند پرسش با پاسخ موجود؛ حذف ابهام در لحن بدون افزودن واقعیت بالینی.",
+      "anchor_status": "exact_projection_pointer_verified",
+      "source_hits": [
+        {
+          "path": "prototypes/phase-01-foundation/src/clinicalDialogueR233.ts",
+          "line": 21
+        }
+      ],
+      "review_status": "ready_for_content_approval",
+      "review_reason_fa": "روان‌ترشدن صورت‌بندی مقدماتی بدون رد علت جسمی؛ توصیه پزشک حفظ و برداشت قابل‌اصلاح می‌ماند. پاسخ «همین دو بخش...» با دو بخش پزشکی/چرخه ترس سازگار است.",
+      "entry_and_response_check": "P1-KIA-01 R233-K09؛ توصیه پزشکی و رفتار نبض/مسیر قبلاً در همین مصاحبه آمده است.",
+      "integration_requirements": "Fresh revision overlay; clinicalDialogueR233 currently reproduces R233 history.",
+      "verified_source_hits": [
+        {
+          "path": "prototypes/phase-01-foundation/src/clinicalDialogueR233.ts",
+          "before_exact_match": true,
+          "lines": [
+            21
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "source": "exports/chapter-02.json",
+      "pointer": "/encounters/1/nodes/12/choices/0/text",
+      "session_id": "P2-W1-ARA-01",
+      "node_id": "R233-ARA3-CLOSE",
+      "client": "آرش",
+      "before": "توافق‌نکردن را همان‌طور ثبت می‌کنم؛ تمرین را انجام‌شده یا پذیرفته‌شده نمی‌نویسم. جلسه بعد از حال این فاصله و نگرانی شما درباره برنامه شروع می‌کنیم؛ برای هماهنگی یا نیاز به کمک، مرکز پاسخ‌گو می‌ماند.",
+      "response": "درست است؛ فعلاً تکلیف مشخصی را نپذیرفتم و می‌خواهم با کمک شما درباره قدم مناسب تصمیم بگیرم.",
+      "kind": "dialogue",
+      "context": "برای برنامه بین دو جلسه هنوز توافق ندارم؛ می‌خواهم ارتباط و ادامه کمک قطع نشود.",
+      "change_id": "RUNTIME-005",
+      "after": "پس فعلاً تمرین مشخصی را نپذیرفته‌اید و من هم آن را پذیرفته یا انجام‌شده ثبت نمی‌کنم. دیدار بعد از حال این فاصله و نگرانی‌تان درباره برنامه شروع می‌کنیم. اگر برای هماهنگی یا کمک نیاز داشتید، مرکز پاسخ‌گو می‌ماند.",
+      "origin": "ChatGPT editorial rewrite informed by DeepSeek review",
+      "condition": "فقط در همان انتخاب مناسب موجود؛ پاسخ مراجع و امتیاز/گیت بدون تغییر. پیش‌شرط نسخه و سابقه واقعی حفظ شود.",
+      "reason": "روشن‌کردن توافق یا هدف و پیوند پرسش با پاسخ موجود؛ حذف ابهام در لحن بدون افزودن واقعیت بالینی.",
+      "anchor_status": "exact_projection_pointer_verified",
+      "source_hits": [
+        {
+          "path": "prototypes/phase-01-foundation/src/phaseTwoBranches.round223.ts",
+          "line": 169
+        }
+      ],
+      "integration_hint": "استفاده از نسخهٔ جدید یا overlay متن؛ نسخه‌های تاریخی تغییر نکنند.",
+      "review_status": "ready_for_content_approval",
+      "review_reason_fa": "در شاخه نبود توافقِ فعلی، پیشنهاد با cue و پاسخ مراجع منطبق است. پذیرش یا اجرا جعل نمی‌شود و دسترسی به ادامه کمک حفظ می‌شود.",
+      "entry_and_response_check": "P2-W1-ARA-01 R233-ARA3-CLOSE ONLY when agreed=false from the earlier plan choice; never use in agreed=true branch. This is current-session agreement, not merely prior entry status.",
+      "integration_requirements": "The source is a shared CLOSE template in phaseTwoBranches.round223.ts. Scope new overlay to encounter+node+non-agreed text; global replacement would affect other clients and old versions.",
+      "verified_source_hits": [
+        {
+          "path": "prototypes/phase-01-foundation/src/phaseTwoBranches.round223.ts",
+          "before_exact_match": true,
+          "lines": [
+            169
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "source": "exports/chapter-02.json",
+      "pointer": "/encounters/7/nodes/1/choices/0/text",
+      "session_id": "P2-W2-FAR-01",
+      "node_id": "R233-FAR1-K1",
+      "client": "فرهاد",
+      "before": "از اولین حس تا شدیدترشدنش چه گذشت؟ بعد چه کردید و حالتان چطور تغییر کرد؟",
+      "response": "حس‌ها ناگهانی بالا رفتند و فکر کردم دیگر نمی‌توانم بمانم. پیاده شدم؛ بیرون که آمدم کم‌کم آرام‌تر شدم، ولی از تکرارش ترسیدم.",
+      "kind": "dialogue",
+      "context": "ترس از اینکه همان‌جا از حال بروم خیلی شدید بود؛ می‌خواستم هرطور شده از واگن بیرون بروم.",
+      "change_id": "RUNTIME-006",
+      "after": "از همان لحظه‌ای که حس‌ها شروع شدند بگویید؛ چطور شدیدتر شدند، شما چه کردید و بعد حالتان چه تغییری کرد؟",
+      "origin": "ChatGPT editorial rewrite informed by DeepSeek review",
+      "condition": "فقط در همان انتخاب مناسب موجود؛ پاسخ مراجع و امتیاز/گیت بدون تغییر. پیش‌شرط نسخه و سابقه واقعی حفظ شود.",
+      "reason": "روشن‌کردن توافق یا هدف و پیوند پرسش با پاسخ موجود؛ حذف ابهام در لحن بدون افزودن واقعیت بالینی.",
+      "anchor_status": "exact_projection_pointer_verified",
+      "source_hits": [
+        {
+          "path": "prototypes/phase-01-foundation/src/phaseTwoFarhad.round224.ts",
+          "line": 15
+        }
+      ],
+      "integration_hint": "استفاده از نسخهٔ جدید یا overlay متن؛ نسخه‌های تاریخی تغییر نکنند.",
+      "review_status": "ready_for_content_approval",
+      "review_reason_fa": "همان زنجیره حس، اوج، اقدام و تغییر حال را طبیعی‌تر می‌پرسد؛ پاسخ ناگهانی‌بودن و خروج از واگن به آن مرتبط است. هیچ سابقه تروما یا تشخیص تازه نمی‌سازد.",
+      "entry_and_response_check": "P2-W2-FAR-01 R233-FAR1-K1 follows first episode/onset in INTRO; do not move this to before reason-for-visit/onset.",
+      "integration_requirements": "Fresh overlay after current phaseTwoEncounterForAnswers; do not mutate round224 historical renderer.",
+      "verified_source_hits": [
+        {
+          "path": "prototypes/phase-01-foundation/src/phaseTwoFarhad.round224.ts",
+          "before_exact_match": true,
+          "lines": [
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "source": "exports/chapter-02.json",
+      "pointer": "/encounters/14/nodes/9/choices/0/text",
+      "session_id": "P2-W3-KAM-01",
+      "node_id": "R233-KAM1-K4",
+      "client": "کامران",
+      "before": "کدام بخش واکنش خودتان را می‌خواهید تغییر دهید و چه زمانی اولین علامتش را می‌بینید؟",
+      "response": "قبل از داد زدن فکم سفت می‌شود؛ می‌خواهم همان‌جا متوجه شوم و پیام تند نفرستم.",
+      "kind": "dialogue",
+      "context": "نمی‌خواهم هر اختلافی به پیام‌های تند ختم شود.",
+      "change_id": "RUNTIME-007",
+      "after": "کدام واکنش خودتان را می‌خواهید تغییر دهید؟ پیش از آن، اولین نشانه‌ای که در خودتان متوجه می‌شوید چیست؟",
+      "origin": "ChatGPT editorial rewrite informed by DeepSeek review",
+      "condition": "فقط در همان انتخاب مناسب موجود؛ پاسخ مراجع و امتیاز/گیت بدون تغییر. پیش‌شرط نسخه و سابقه واقعی حفظ شود.",
+      "reason": "روشن‌کردن توافق یا هدف و پیوند پرسش با پاسخ موجود؛ حذف ابهام در لحن بدون افزودن واقعیت بالینی.",
+      "anchor_status": "exact_projection_pointer_verified",
+      "source_hits": [
+        {
+          "path": "prototypes/phase-01-foundation/src/phaseTwoData.generated.ts",
+          "line": 5457
+        },
+        {
+          "path": "prototypes/phase-01-foundation/src/phaseTwoData.round215.ts",
+          "line": 5156
+        },
+        {
+          "path": "prototypes/phase-01-foundation/src/phaseTwoData.round216.ts",
+          "line": 5570
+        },
+        {
+          "path": "prototypes/phase-01-foundation/src/phaseTwoData.round217.ts",
+          "line": 5547
+        },
+        {
+          "path": "prototypes/phase-01-foundation/src/phaseTwoData.round218.ts",
+          "line": 5457
+        }
+      ],
+      "integration_hint": "استفاده از نسخهٔ جدید یا overlay متن؛ نسخه‌های تاریخی تغییر نکنند.",
+      "review_status": "ready_for_content_approval",
+      "review_reason_fa": "بهتر روشن می‌کند نشانه آغاز واکنش چیست؛ پاسخ سفت‌شدن فک پیش از دادزدن و نخواستن پیام تند سازگار است.",
+      "entry_and_response_check": "P2-W3-KAM-01 R233-KAM1-K4 after client says he does not want disagreements ending in harsh messages.",
+      "integration_requirements": "Do not replace all source_hits: four round215-218 files are history, generated base also feeds history. Apply a current-revision scoped overlay only.",
+      "verified_source_hits": [
+        {
+          "path": "prototypes/phase-01-foundation/src/phaseTwoData.generated.ts",
+          "before_exact_match": true,
+          "lines": [
+            5457,
+            5465,
+            5472
+          ]
+        },
+        {
+          "path": "prototypes/phase-01-foundation/src/phaseTwoData.round215.ts",
+          "before_exact_match": true,
+          "lines": [
+            5156,
+            5158,
+            5164,
+            5171
+          ]
+        },
+        {
+          "path": "prototypes/phase-01-foundation/src/phaseTwoData.round216.ts",
+          "before_exact_match": true,
+          "lines": [
+            5570,
+            5578,
+            5585
+          ]
+        },
+        {
+          "path": "prototypes/phase-01-foundation/src/phaseTwoData.round217.ts",
+          "before_exact_match": true,
+          "lines": [
+            5547,
+            5555,
+            5562
+          ]
+        },
+        {
+          "path": "prototypes/phase-01-foundation/src/phaseTwoData.round218.ts",
+          "before_exact_match": true,
+          "lines": [
+            5457,
+            5465,
+            5472
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "source": "exports/chapter-03.json",
+      "pointer": "/encounters/0/turns/2/choices/0/text",
+      "session_id": "ROZ4",
+      "node_id": "ROZ4-03",
+      "client": "روژان",
+      "before": "پس هم راحت‌تر حرف‌زدن مهم است هم کمتر درگیرشدن قبل و بعدش. امروز یک موقعیت کوچک را دقیق بررسی کنیم؛ این به هدفتان نزدیک است؟",
+      "response": "بله؛ می‌خواهم بتوانم حرفم را بزنم و بعد به کارم برگردم.",
+      "kind": "dialogue",
+      "context": "می‌خواهم نظرم را بگویم بدون اینکه اضطراب فلجم کند؛ از این همه آماده‌شدن و فکرکردن بعدش خسته‌ام.",
+      "change_id": "RUNTIME-008",
+      "after": "می‌خواهید هم راحت‌تر حرف بزنید و هم قبل و بعدش کمتر درگیر بمانید. پیشنهاد می‌کنم امروز یک موقعیت کوچک را دقیق بررسی کنیم؛ این شروع به هدف خودتان نزدیک است؟",
+      "origin": "ChatGPT editorial rewrite informed by DeepSeek review",
+      "condition": "فقط در همان انتخاب مناسب موجود؛ پاسخ مراجع و امتیاز/گیت بدون تغییر. پیش‌شرط نسخه و سابقه واقعی حفظ شود.",
+      "reason": "روشن‌کردن توافق یا هدف و پیوند پرسش با پاسخ موجود؛ حذف ابهام در لحن بدون افزودن واقعیت بالینی.",
+      "anchor_status": "exact_projection_pointer_verified",
+      "source_hits": [
+        {
+          "path": "prototypes/phase-01-foundation/src/phaseThreeClinicalR226.ts",
+          "line": 99
+        }
+      ],
+      "review_status": "ready_for_content_approval",
+      "review_reason_fa": "بازتاب هدف و پیشنهاد بررسی موقعیت به زبان مشارکتی؛ پاسخ «بله...حرفم را بزنم و به کارم برگردم» سازگار است. تفاوت با متن فعلی کوچک اما قابل‌قبول است.",
+      "entry_and_response_check": "ROZ4 / ROZ4-03 (choice ROZ4-3-p), current r233; after patient describes pre/post social rumination.",
+      "integration_requirements": "Version-specific overlay through phaseThreeClinicalVersions; do not edit p3ClinicalR226 which serves old saves.",
+      "verified_source_hits": [
+        {
+          "path": "prototypes/phase-01-foundation/src/phaseThreeClinicalR226.ts",
+          "before_exact_match": true,
+          "lines": [
+            99
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "source": "exports/chapter-03.json",
+      "pointer": "/encounters/3/turns/7/choices/0/text",
+      "session_id": "SHI3",
+      "node_id": "SHI3-08",
+      "client": "شیوا",
+      "before": "یک جای مشخص بیرون تخت برای پاسخ ضروری آماده کنید و پایان کار را روشن کنید؛ اگر استثنا پیش آمد همان‌جا انجام شود. این با خانه و کارتان جور است؟",
+      "response": "میز کوچکی دارم؛ اگر از قبل آماده باشد لپ‌تاپ را به تخت نمی‌برم.",
+      "kind": "dialogue",
+      "context": "برای پیام ضروری نمی‌توانم همیشه جواب ندهم؛ ولی می‌توانم جایی غیر از تخت داشته باشم.",
+      "change_id": "RUNTIME-009",
+      "after": "می‌شود برای پاسخ ضروری به کار، جای مشخصی بیرون تخت آماده کنید و زمان پایان کار را روشن نگه دارید؟ اگر استثنایی پیش آمد، پاسخ‌دادن همان‌جا انجام شود. این با شرایط خانه و کارتان جور است؟",
+      "origin": "ChatGPT editorial rewrite informed by DeepSeek review",
+      "condition": "فقط در همان انتخاب مناسب موجود؛ پاسخ مراجع و امتیاز/گیت بدون تغییر. پیش‌شرط نسخه و سابقه واقعی حفظ شود.",
+      "reason": "روشن‌کردن توافق یا هدف و پیوند پرسش با پاسخ موجود؛ حذف ابهام در لحن بدون افزودن واقعیت بالینی.",
+      "anchor_status": "exact_projection_pointer_verified",
+      "source_hits": [
+        {
+          "path": "prototypes/phase-01-foundation/src/phaseThreeClinicalR226.ts",
+          "line": 1569
+        }
+      ],
+      "review_status": "ready_for_content_approval",
+      "review_reason_fa": "توصیه مستقیم را به بررسی امکان تبدیل می‌کند و پاسخ میز کوچک با آن جور است. منظور استثنا، پیام کاری واقعاً ضروری است که مراجع همین‌جا مطرح کرده؛ مجوز کار بی‌حد در شب نیست.",
+      "entry_and_response_check": "SHI3 / SHI3-08, choice SHI3-8-p after patient states she can have a place away from bed for unavoidable reply.",
+      "integration_requirements": "Version-specific overlay; preserve sleep protocol, response, reason and existing historical r226.",
+      "verified_source_hits": [
+        {
+          "path": "prototypes/phase-01-foundation/src/phaseThreeClinicalR226.ts",
+          "before_exact_match": true,
+          "lines": [
+            1569
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "source": "exports/chapter-03.json",
+      "pointer": "/encounters/10/turns/11/choices/0/text",
+      "session_id": "SAM1",
+      "node_id": "SAM1-11",
+      "client": "سامان",
+      "before": "نشانه‌های خلقی و سابقه دوره‌ها را جدی می‌گیریم؛ بخشی از ارزیابی و برنامه حمایت همین امروز انجام می‌شود. درباره شدت کامل، سلامت جسمی و دارو هنوز باید اطلاعات را تکمیل کنیم. برنامه کمک با برچسب تشخیصی قطعی یکی نیست.",
+      "response": "خوب است هم آن فکر سخت را جدی بگیریم، هم درباره باقی چیزهایی که هنوز نمی‌دانیم عجله نکنیم.",
+      "kind": "dialogue",
+      "context": "پس هنوز قرار نیست فقط از روی این صحبت‌ها یک برچسب قطعی روی من بگذاریم؟",
+      "change_id": "RUNTIME-010",
+      "after": "امروز هم نشانه‌های خلقی و سابقهٔ دوره‌ها را جدی می‌گیریم و هم بخشی از ارزیابی و حمایت را همین‌جا پیش می‌بریم. برای روشن‌شدن شدت وضعیت، سلامت جسمی و دارو هنوز اطلاعات بیشتری لازم داریم؛ کمک‌کردن را با تشخیص قطعی یکی نمی‌گیریم.",
+      "origin": "ChatGPT editorial rewrite informed by DeepSeek review",
+      "condition": "فقط در همان انتخاب مناسب موجود؛ پاسخ مراجع و امتیاز/گیت بدون تغییر. پیش‌شرط نسخه و سابقه واقعی حفظ شود.",
+      "reason": "روشن‌کردن توافق یا هدف و پیوند پرسش با پاسخ موجود؛ حذف ابهام در لحن بدون افزودن واقعیت بالینی.",
+      "anchor_status": "exact_projection_pointer_verified",
+      "source_hits": [
+        {
+          "path": "prototypes/phase-01-foundation/src/phaseThreeClinicalR226.ts",
+          "line": 4455
+        }
+      ],
+      "review_status": "ready_for_content_approval",
+      "review_reason_fa": "بازنویسی معنای متن را نگه می‌دارد: کمک/ارزیابی جاری با تشخیص قطعی یکی نیست. حمایت همان روز و اطلاعات جسمی/دارویی نامعلوم باقی‌اند.",
+      "entry_and_response_check": "SAM1 / SAM1-11, choice SAM1-11-a after existing risk-related conversation/support path. Do not lift this text out of that context or change safety dispatch.",
+      "integration_requirements": "Text-only current revision overlay; no changes to earlier support questions/required steps/conditional paths.",
+      "verified_source_hits": [
+        {
+          "path": "prototypes/phase-01-foundation/src/phaseThreeClinicalR226.ts",
+          "before_exact_match": true,
+          "lines": [
+            4455
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "source": "exports/chapter-04-part-2.json",
+      "pointer": "/encounters/1/raw/turns/2/therapistText",
+      "session_id": "P4-W1-MAH-05",
+      "node_id": "P4-W1-MAH-05-AGENDA-R237",
+      "client": "مهین",
+      "before": "امروز اول ببینیم در این مدت حال و زندگی شما چطور بوده، بعد راهی برای ادامه پیدا کنیم که با وقت و شرایطتان جور باشد. موضوع مهم‌تری هست که لازم باشد اول بگویید؟",
+      "response": "همین را می‌خواهم؛ هنوز بی‌حوصله‌ام و می‌ترسم دوباره مانعی پیش بیاید و از آمدن خجالت بکشم.",
+      "kind": "dialogue",
+      "change_id": "RUNTIME-011",
+      "after": "برای امروز پیشنهاد می‌کنم وضعیت فعلی‌تان و راه ادامه‌ای را بررسی کنیم که با وقت و شرایطتان جور باشد. پیش از آن، موضوع مهم‌تری هست که بخواهید اول به آن برسیم؟",
+      "origin": "ChatGPT editorial rewrite informed by DeepSeek review",
+      "condition": "همان گره R237؛ نخست گزارش فاصله و وضعیت جاری شنیده شود. در نگار، سابقه نامطمئن به توافق قطعی تبدیل نشود.",
+      "reason": "پرهیز از تکرار ورود و تفکیک موضوع مطرح‌شده از توافق واقعی؛ پاسخ فعلی مراجع حفظ می‌شود.",
+      "anchor_status": "exact_projection_pointer_verified",
+      "source_hits": [
+        {
+          "path": "prototypes/phase-01-foundation/src/phaseFourAuthored/MAH.json",
+          "line": 63
+        }
+      ],
+      "review_status": "ready_for_content_approval",
+      "review_reason_fa": "هدف جلسه را پس از شنیدن حال و موانع حضور مهین بیان می‌کند؛ تکرار «امروز اول ببینیم در این مدت...» کمتر می‌شود و پاسخ فعلی متناسب است.",
+      "entry_and_response_check": "P4-W1-MAH-05-AGENDA-R237 after E01 and E02. Mahin is returning after gap, not first intake; eligibility actualReturn preserved.",
+      "integration_requirements": "New canonical authored version and generated runtime together; do not patch generated JSON alone or mutate active R237 historical replay.",
+      "verified_source_hits": [
+        {
+          "path": "prototypes/phase-01-foundation/src/phaseFourAuthored/MAH.json",
+          "before_exact_match": true,
+          "lines": [
+            63
+          ]
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "source": "exports/chapter-04-part-3.json",
+      "pointer": "/encounters/3/raw/turns/1/therapistText",
+      "session_id": "P4-W3-NEG-03",
+      "node_id": "P4-W3-NEG-03-E02",
+      "client": "نگار",
+      "before": "یادداشت قبلی درباره عقب‌انداختن نگاه دوم تا پایان پرسش‌وپاسخ کلاس است. پیش از برنامه امروز روشن کنیم: خودتان کدام بخش را قرار بود امتحان کنید؟",
+      "response": "یادم هست درباره چند کار حرف زدیم؛ مطمئن نیستم کدام را برای این فاصله قطعی کردیم.",
+      "kind": "dialogue",
+      "change_id": "RUNTIME-012",
+      "after": "در یادداشت قبلی، عقب‌انداختن نگاه دوم تا پایان پرسش‌وپاسخ کلاس مطرح شده؛ اما نمی‌خواهم مطرح‌شدنش را با توافق شما یکی بگیرم. خودتان از تصمیم آن جلسه چه چیزی به خاطر دارید؟",
+      "origin": "ChatGPT editorial rewrite informed by DeepSeek review",
+      "condition": "همان گره R237؛ نخست گزارش فاصله و وضعیت جاری شنیده شود. در نگار، سابقه نامطمئن به توافق قطعی تبدیل نشود.",
+      "reason": "پرهیز از تکرار ورود و تفکیک موضوع مطرح‌شده از توافق واقعی؛ پاسخ فعلی مراجع حفظ می‌شود.",
+      "anchor_status": "exact_projection_pointer_verified",
+      "source_hits": [
+        {
+          "path": "prototypes/phase-01-foundation/src/phaseFourAuthored/NEG.json",
+          "line": 58
+        }
+      ],
+      "review_status": "revise_integration_then_content_approval",
+      "review_reason_fa": "متن پیشنهادی برای سابقه نامطمئن بهتر است و با پاسخ «مطمئن نیستم کدام را قطعی کردیم» جور است. اما pointer بسته فقط متن پایه را هدف می‌گیرد؛ runtime آن را با dialogueVariants[entry] جایگزین می‌کند. تغییر پایه به‌تنهایی در نمایش عادی اثری ندارد.",
+      "entry_and_response_check": "P4-W3-NEG-03-E02 ONLY entryStatus=unknown; other four variant responses must stay paired with their own therapist text.",
+      "integration_requirements": "For new canonical version change same-session entryVariants.unknown.therapistText, turns[E02].dialogueVariants.unknown.therapistText and matching fallback therapistText. Keep completed/partial/notDone/notAgreed unchanged; generated runtime follows canonical.",
+      "verified_source_hits": [
+        {
+          "path": "prototypes/phase-01-foundation/src/phaseFourAuthored/NEG.json",
+          "before_exact_match": true,
+          "lines": [
+            58,
+            78,
+            106
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2550 @@
+{
+  "schema_version": "1.0",
+  "revision": "r239-authoring-map",
+  "status": "source-linked_map_not_final_dialogue_or_clinical_validation",
+  "baseline_head": "6e1eed4067b2ba26e0038a8a7b73316415538ff5",
+  "case_id": "P3-NEW-02",
+  "display_name": "نگار",
+  "introduced_in": 3,
+  "canonical_case_bible": "docs/game-design/phase-3-adult-individual/cases/P3-NEW-02-HEALTH-ANXIETY-CASE-BIBLE-V1.md",
+  "clinical_scope_existing": "نگرانی سلامت؛ پیگیری جسمی از اطمینان‌خواهی جدا",
+  "method_and_source_sections": [
+    {
+      "heading": "صورت‌بندی مشترک اولیه",
+      "line": 48,
+      "text": "## صورت‌بندی مشترک اولیه\n\nیادآور بیماری پدر یا یک حس بدنی، تفسیر «این بار سکته است» را فعال می‌کند. توجه بدنی، وارسی ساعت، جست‌وجو، تماس با خواهر و نزدیکی به درمانگاه آرامش کوتاه می‌دهند، اما حساسیت به حس‌های معمول و تردید به ارزیابی را بیشتر می‌کنند. اجتناب از ورزش فرصت یادگیری تازه را کم می‌کند. نامه پزشکی زمان‌مند، انگیزه، حمایت خواهر و حفظ شغل عوامل محافظ‌اند. این مدل در کنار پیگیری پزشکی است، نه جایگزین آن.\n\n"
+    },
+    {
+      "heading": "برنامه درمان و طول",
+      "line": 52,
+      "text": "## برنامه درمان و طول\n\n- پس از تکمیل ارزیابی/هماهنگی: CBT متمرکز بر اضطراب سلامت، با formulation مشترک، کاهش تدریجی رفتار ایمنی/اطمینان‌خواهی، آزمایش رفتاری کم‌خطر و هماهنگی روشن برای مراقبت پزشکی مناسب.\n- بودجه نویسندگی اولیه: 5 تا 10 جلسه 60 دقیقه‌ای؛ برای نگار 8 جلسه هدف برنامه‌ریزی با review در 3 و 6، قابل افزایش/تغییر براساس داده. دو برخورد فصل فقط intake و آغاز طرح‌اند.\n- برنامه پزشکی مشترک باید مشخص کند چه علائمی طبق توصیه پزشک نیازمند پیگیری/فوریت‌اند و چه رفتارهایی تکرار نامفیدند. درمانگر روان‌شناس red flag را تشخیص نهایی نمی‌دهد.\n- قدم اولیه پیشنهادی بعد از تأیید پزشکی/سوپرویژن: ثبت یک هفته محرک، حس، تفسیر، وارسی/اطمینان و مدت آرامش؛ سپس کاهش کوچک و انتخابی یک رفتار، نه حذف یکباره مراقبت لازم.\n- خواهر فقط با رضایت تازه می‌تواند در کاهش اطمینان‌دهی کمک کند؛ پاسخ او به «نادیده‌گرفتن علامت» تبدیل نمی‌شود.\n\n"
+    }
+  ],
+  "source_specific_continuity_rule": "خروج۳: نگاه دوم تا پایان پرسش‌وپاسخ کوتاه کلاس و توجه به شاگرد. نگرانی سلامت/بدن/بیماری پدر از وسواس مسئولیت نیما جداست. علامت جسمی تازه بررسی متناسب می‌خواهد؛ نبود برگه پزشکی مساوی خطر حاد یا تعطیلی همه درمان نیست.",
+  "prior_referrer_contacts_not_player_performance": 0,
+  "chapter_route_contract": [
+    {
+      "chapter": 1,
+      "legacy_template_slots": 0,
+      "coordination_templates": 0,
+      "route": "before_introduction",
+      "preserve_all_prior_notes_and_supervision": false
+    },
+    {
+      "chapter": 2,
+      "legacy_template_slots": 0,
+      "coordination_templates": 0,
+      "route": "before_introduction",
+      "preserve_all_prior_notes_and_supervision": false
+    },
+    {
+      "chapter": 3,
+      "legacy_template_slots": 2,
+      "coordination_templates": 0,
+      "route": "actual_state_and_due_not_slot_count",
+      "preserve_all_prior_notes_and_supervision": true
+    },
+    {
+      "chapter": 4,
+      "legacy_template_slots": 4,
+      "coordination_templates": 0,
+      "route": "actual_state_and_due_not_slot_count",
+      "preserve_all_prior_notes_and_supervision": true
+    },
+    {
+      "chapter": 5,
+      "legacy_template_slots": 2,
+      "coordination_templates": 0,
+      "route": "actual_state_and_due_not_slot_count",
+      "preserve_all_prior_notes_and_supervision": true
+    },
+    {
+      "chapter": 6,
+      "legacy_template_slots": 3,
+      "coordination_templates": 0,
+      "route": "actual_state_and_due_not_slot_count",
+      "preserve_all_prior_notes_and_supervision": true
+    },
+    {
+      "chapter": 7,
+      "legacy_template_slots": 1,
+      "coordination_templates": 0,
+      "route": "actual_state_and_due_not_slot_count",
+      "preserve_all_prior_notes_and_supervision": true
+    },
+    {
+      "chapter": 8,
+      "legacy_template_slots": 1,
+      "coordination_templates": 0,
+      "route": "actual_state_and_due_not_slot_count",
+      "preserve_all_prior_notes_and_supervision": true
+    },
+    {
+      "chapter": 9,
+      "legacy_template_slots": 1,
+      "coordination_templates": 0,
+      "route": "actual_state_and_due_not_slot_count",
+      "preserve_all_prior_notes_and_supervision": true
+    },
+    {
+      "chapter": 10,
+      "legacy_template_slots": 1,
+      "coordination_templates": 0,
+      "route": "actual_state_and_due_not_slot_count",
+      "preserve_all_prior_notes_and_supervision": true
+    },
+    {
+      "chapter": 11,
+      "legacy_template_slots": 0,
+      "coordination_templates": 0,
+      "route": "actual_state_and_due_not_slot_count",
+      "preserve_all_prior_notes_and_supervision": true
+    },
+    {
+      "chapter": 12,
+      "legacy_template_slots": 0,
+      "coordination_templates": 0,
+      "route": "actual_state_and_due_not_slot_count",
+      "preserve_all_prior_notes_and_supervision": true
+    }
+  ],
+  "received_care": {
+    "contact_count": null,
+    "method_minutes": null,
+    "do_not_infer_from_template_count": true
+  },
+  "chapter4_to_5_due_bridge": {
+    "caseId": "NEG",
+    "name": "نگار",
+    "lastChapter4Day": 50,
+    "intervalDays": 7,
+    "chapter5Day": 1,
+    "branch": "active_current_plan_with_medical_boundaries_preserved"
+  },
+  "ending_rule_existing": "ادامه یا پایان هدف‌محور؛ علامت تازه مسیر پزشکی زمان‌مند خود دارد.",
+  "dose_review_limit_existing": "منع پزشکی یا اطمینان نامحدود جای مداخله نیست",
+  "canonical_states": {
+    "active_targeted": "continue_actual_target_method_due_and_consent",
+    "active_shared_care": "continue_defined_team_role_and_actual_received_care",
+    "spaced_review": "only_when_due_or_valid_current_need",
+    "ended_with_return_plan": "archive_no_automatic_reopening",
+    "transfer_pending": "interim_responsibility_until_acceptance_and_receipt",
+    "transferred_with_receipt": "no_player_treatment_without_new_role_referral_consent",
+    "disengaged_outcome_unknown": "proportionate_authorized_outreach_without_inferred_outcome",
+    "paused_medical": "current_medical_review_and_only_affected_components_on_hold",
+    "paused_safety": "proportionate_current_safety_action_not_whole_game_lock",
+    "unknown_legacy": "preserve_raw_and_reconcile_no_clinical_inference"
+  },
+  "encounters": [
+    {
+      "encounter_id": "NEG1",
+      "chapter": 3,
+      "case_id": "P3-NEW-02",
+      "record_status": "authored_template_not_attendance",
+      "imported_proposal": {
+        "goal": "شنیدن نگرانی نگار، شناخت سیر و اثر آن و ساختن برنامه اولیه مشترک.",
+        "opening": "نگار، خوش آمدید. فرم اولیه و نامه پزشکتان را دیده‌ام. امروز ۴۵ دقیقه فرصت داریم تا از زبان خودتان بشنوم چه می‌گذرد و با هم ببینیم از کجا می‌توانیم کمک را شروع کنیم. لازم نیست همه چیز را یک‌باره توضیح بدهید.",
+        "next_review": "تغییر جسمی/توصیه پزشکی تازه و همان یک موقعیت کلاس را بپرسید.",
+        "supervision_question": "چه چیزی از نگرانی نگار را روشن کردی و مرز مراقبت پزشکی و وارسی را چطور حفظ می‌کنی؟"
+      },
+      "canonical_focus": "شناخت نگرانی سلامت با حفظ مسیر مراقبت پزشکی",
+      "planned_slot": {
+        "day": 17,
+        "week": 3,
+        "time": "14:00",
+        "session": 1,
+        "phaseSession": 1,
+        "predecessor": null
+      },
+      "source_refs": [
+        {
+          "source": "prototypes/phase-01-foundation/src/phaseThreeData.ts",
+          "lookup": "NEG1"
+        }
+      ],
+      "source_ids": [
+        "P3-SRC-003",
+        "CHAMP-CBT-HA",
+        "CCI-HEALTH-ANXIETY"
+      ],
+      "canonical_entry_guard": "Current game flow, source history, consent and existing safety/medical gates; metadata export is not a rendered branch.",
+      "source_predecessor": null,
+      "canonical_prior_notes": [],
+      "kind": "planned_conditional_clinical",
+      "method_component": null,
+      "last_actual_contact_requirement": {
+        "resolve_from": "same_campaign_same_canonical_case_completed_event_history",
+        "static_predecessor_is_only_candidate": true,
+        "required_fields": [
+          "latest_completed_contact_id_and_date",
+          "all_prior_case_notes_and_case_specific_supervision",
+          "current_case_status_and_responsible_clinician",
+          "last_proposed_task",
+          "patient_acceptance_or_decline",
+          "actual_in_session_component_and_duration",
+          "current_patient_report_of_between_session_execution",
+          "observed_or_reported_result_with_provenance",
+          "unresolved_formulation_questions",
+          "current_consent_and_method_eligibility"
+        ],
+        "absence_behavior": "Use unknown entry; do not synthesize completed previous contact, exercise, outcome, consent or receipt."
+      },
+      "runtime_entry_state_rules": {
+        "completed": "Only after matching prior agreement plus current patient report; improvement remains unproven unless reported.",
+        "partial": "Keep completed part and barrier separate; never replace partial with full or zero.",
+        "not_done": "Agreement is present but current report states nonexecution; explore barrier without blaming.",
+        "not_agreed": "Use only when refusal/no matching agreement is known; no outcome of task is invented.",
+        "unknown": "Unknown agreement/report stays unknown; clarify before task-specific interpretation."
+      },
+      "received_care": {
+        "contact_count": null,
+        "contact_minutes": null,
+        "method_minutes": null,
+        "source": "actual completed event and performed component only",
+        "unknown_is_not_zero": true,
+        "registry_numbers_never_create_received_care": true
+      },
+      "display_story_minutes": 45,
+      "display_is_not_dose": true,
+      "clinical_scope_reference": "نگرانی سلامت؛ پیگیری جسمی از اطمینان‌خواهی جدا",
+      "method_resolution": "Use the current dialogue selector and case bible; clinical scope alone is not a method or received component.",
+      "planned_slot_is_not_effective_due": true,
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "next_contact_requirement": {
+        "status": "conditional_on_actual_exit_and_due",
+        "no_new_visit_from_card": true,
+        "must_check": [
+          "current_need",
+          "patient_preference",
+          "recorded_due_date",
+          "role_and_consent",
+          "existing_method_safety_medical_gate"
+        ],
+        "closed_or_transferred": "Keep archive/return plan; require new valid reason/role/referral before reopening.",
+        "unknown_outcome": "Preserve unknown outcome; no recovery/failure inferred."
+      },
+      "supervision_transfer": {
+        "input": "actual frozen question, selected answer, patient reply, revealed evidence and relevant previous plan",
+        "output": "case-specific feedback, rationale and next decision in existing case note",
+        "no_error_path": "Reason about an appropriate decision or uncertainty; no forced error repair",
+        "next_review": "Read previous case-specific supervisor plan and only evaluate execution where an opportunity actually occurred."
+      },
+      "proposal_review_flags": [],
+      "planned_sequence_index_within_case": 1,
+      "previous_template_candidate": null,
+      "next_template_candidate": "NEG2",
+      "template_order_is_not_actual_history": true
+    },
+    {
+      "encounter_id": "NEG2",
+      "chapter": 3,
+      "case_id": "P3-NEW-02",
+      "record_status": "authored_template_not_attendance",
+      "imported_proposal": {
+        "goal": "توافق مرز مراقبت پزشکی و وارسی، همراه با قدم کوچک کارکردی.",
+        "opening": "نگار، خوش آمدید. دفعه قبل از نگرانی قلب، چک‌کردن و اثر آن بر کلاس‌هایتان گفتید. اول ببینیم از آن دیدار وضعیت جسمی یا توصیه پزشک تغییری کرده؛ بعد یک تجربه واقعی از کلاس را با هم مرور کنیم.",
+        "next_review": "تجربه کلاس، وضعیت جسمی تازه و توصیه پزشکی را بپرسید.",
+        "supervision_question": "چه شاهدی از تجربه کلاس نگار داری و مرز مراقبت پزشکی و وارسی را چطور حفظ می‌کنی؟"
+      },
+      "canonical_focus": "توافق مرز مراقبت پزشکی و وارسی، همراه با قدم کوچک کارکردی",
+      "planned_slot": {
+        "day": 25,
+        "week": 4,
+        "time": "10:00",
+        "session": 2,
+        "phaseSession": 2,
+        "predecessor": "NEG1"
+      },
+      "source_refs": [
+        {
+          "source": "prototypes/phase-01-foundation/src/phaseThreeData.ts",
+          "lookup": "NEG2"
+        }
+      ],
+      "source_ids": [
+        "P3-SRC-003",
+        "CHAMP-CBT-HA",
+        "CCI-HEALTH-ANXIETY"
+      ],
+      "canonical_entry_guard": "Current game flow, source history, consent and existing safety/medical gates; metadata export is not a rendered branch.",
+      "source_predecessor": "NEG1",
+      "canonical_prior_notes": [],
+      "kind": "planned_conditional_clinical",
+      "method_component": null,
+      "last_actual_contact_requirement": {
+        "resolve_from": "same_campaign_same_canonical_case_completed_event_history",
+        "static_predecessor_is_only_candidate": true,
+        "required_fields": [
+          "latest_completed_contact_id_and_date",
+          "all_prior_case_notes_and_case_specific_supervision",
+          "current_case_status_and_responsible_clinician",
+          "last_proposed_task",
+          "patient_acceptance_or_decline",
+          "actual_in_session_component_and_duration",
+          "current_patient_report_of_between_session_execution",
+          "observed_or_reported_result_with_provenance",
+          "unresolved_formulation_questions",
+          "current_consent_and_method_eligibility"
+        ],
+        "absence_behavior": "Use unknown entry; do not synthesize completed previous contact, exercise, outcome, consent or receipt."
+      },
+      "runtime_entry_state_rules": {
+        "completed": "Only after matching prior agreement plus current patient report; improvement remains unproven unless reported.",
+        "partial": "Keep completed part and barrier separate; never replace partial with full or zero.",
+        "not_done": "Agreement is present but current report states nonexecution; explore barrier without blaming.",
+        "not_agreed": "Use only when refusal/no matching agreement is known; no outcome of task is invented.",
+        "unknown": "Unknown agreement/report stays unknown; clarify before task-specific interpretation."
+      },
+      "received_care": {
+        "contact_count": null,
+        "contact_minutes": null,
+        "method_minutes": null,
+        "source": "actual completed event and performed component only",
+        "unknown_is_not_zero": true,
+        "registry_numbers_never_create_received_care": true
+      },
+      "display_story_minutes": 45,
+      "display_is_not_dose": true,
+      "clinical_scope_reference": "نگرانی سلامت؛ پیگیری جسمی از اطمینان‌خواهی جدا",
+      "method_resolution": "Use the current dialogue selector and case bible; clinical scope alone is not a method or received component.",
+      "planned_slot_is_not_effective_due": true,
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "next_contact_requirement": {
+        "status": "conditional_on_actual_exit_and_due",
+        "no_new_visit_from_card": true,
+        "must_check": [
+          "current_need",
+          "patient_preference",
+          "recorded_due_date",
+          "role_and_consent",
+          "existing_method_safety_medical_gate"
+        ],
+        "closed_or_transferred": "Keep archive/return plan; require new valid reason/role/referral before reopening.",
+        "unknown_outcome": "Preserve unknown outcome; no recovery/failure inferred."
+      },
+      "supervision_transfer": {
+        "input": "actual frozen question, selected answer, patient reply, revealed evidence and relevant previous plan",
+        "output": "case-specific feedback, rationale and next decision in existing case note",
+        "no_error_path": "Reason about an appropriate decision or uncertainty; no forced error repair",
+        "next_review": "Read previous case-specific supervisor plan and only evaluate execution where an opportunity actually occurred."
+      },
+      "proposal_review_flags": [],
+      "planned_sequence_index_within_case": 2,
+      "previous_template_candidate": "NEG1",
+      "next_template_candidate": "P4-W3-NEG-03",
+      "template_order_is_not_actual_history": true
+    },
+    {
+      "encounter_id": "P4-W3-NEG-03",
+      "chapter": 4,
+      "case_id": "P3-NEW-02",
+      "record_status": "authored_template_not_attendance",
+      "imported_proposal": {
+        "goal": "بررسی چرخه نگاه دوباره در کلاس و اثر آن بر توجه به شاگرد.",
+        "opening": "نگار، این فاصله چطور گذشت؟ دوست دارید اول از کدام بخش هفته بگویید؟",
+        "next_review": "در دیدار بعد، یک موقعیت واقعی کلاس و لحظه برگشت توجه را مرور می‌کنیم.",
+        "supervision_question": "چطور چرخه وارسی را از توصیه پزشکی جدا نگه داشتی و چه شاهدی دیدی؟"
+      },
+      "canonical_focus": "ادامه تمرین کلاس و فهم چرخه نگرانی سلامت",
+      "planned_slot": {
+        "day": 19,
+        "time": "10:00",
+        "durationMinutes": 45,
+        "conditional": false
+      },
+      "source_refs": [
+        {
+          "source": "docs/game-design/phase-4-adult-individual/authored-r237/NEG.json",
+          "lookup": "P4-W3-NEG-03"
+        }
+      ],
+      "canonical_entry_guard": "مسئولیت معتبر درمانگر و نیاز جاری؛ پایان/تحویل قبلی باز نمی‌شود",
+      "source_predecessor": "P3-W4-NEG-02",
+      "method_component": "CBT اضطراب سلامت: توجه بدنی، اطمینان‌خواهی و آزمایش صورت‌بندی‌محور",
+      "authored_entry_variants": {
+        "completed": {
+          "guard": "prior_agreement_exists AND patient_reports_completed",
+          "therapistText": "درباره عقب‌انداختن نگاه دوم تا پایان پرسش‌وپاسخ کلاس چه تجربه‌ای داشتید؟ یک نمونه از همین فاصله را برایم بگویید.",
+          "patientText": "یک بار تا پایان سؤال‌وجواب کلاس نگاه دوم را عقب انداختم؛ هنوز نگران بودم.",
+          "next": "روایت اختصاصی همین جلسه؛ انجام و اثر جدا ثبت شود."
+        },
+        "partial": {
+          "guard": "prior_agreement_exists AND patient_reports_partial",
+          "therapistText": "درباره عقب‌انداختن نگاه دوم تا پایان پرسش‌وپاسخ کلاس، کدام قسمت را امتحان کردید و ادامه‌اش کجا سخت شد؟",
+          "patientText": "یک بار توانستم مکث کنم، ولی بعد دوباره دنبال اطمینان رفتم.",
+          "next": "مانع روشن شود؛ داده ناقص برای مرور معتبر است، نتیجه کامل جعل نشود."
+        },
+        "notDone": {
+          "guard": "prior_agreement_exists AND patient_reports_not_done",
+          "therapistText": "گفته بودیم روی عقب‌انداختن نگاه دوم تا پایان پرسش‌وپاسخ کلاس کار کنیم. چه چیزی باعث شد این بار نتوانید امتحانش کنید؟",
+          "patientText": "قبل از پایان سؤال شاگرد دوباره صورتم را وارسی کردم؛ ترسیدم علامتی را از دست بدهم.",
+          "next": "تنها مانع افشاشده بررسی شود؛ بحث جلسه با مثال واقعی یا تمرین صریحاً فرضی ادامه یابد."
+        },
+        "notAgreed": {
+          "guard": "prior_declined OR no_prior_agreement",
+          "therapistText": "درباره عقب‌انداختن نگاه دوم تا پایان پرسش‌وپاسخ کلاس صحبت کرده بودیم، اما برای انجامش هنوز به توافق نرسیده بودیم. تردیدتان بیشتر درباره کدام بخش بود؟",
+          "patientText": "از عقب‌انداختن وارسی می‌ترسیدم؛ هنوز برای آن موقعیت تصمیم نگرفته بودم.",
+          "next": "پیشنهاد تازه پس از شنیدن ترجیح؛ نه نمره منفی برای تکلیف توافق‌نشده."
+        },
+        "unknown": {
+          "guard": "missing_or_legacy_incomplete_history",
+          "therapistText": "یادداشت قبلی درباره عقب‌انداختن نگاه دوم تا پایان پرسش‌وپاسخ کلاس است. پیش از برنامه امروز روشن کنیم: خودتان کدام بخش را قرار بود امتحان کنید؟",
+          "patientText": "یادم هست درباره چند کار حرف زدیم؛ مطمئن نیستم کدام را برای این فاصله قطعی کردیم.",
+          "next": "ابهام ثبت و توافق تازه مشخص شود؛ تاریخچه قبلی بازنویسی نشود."
+        }
+      },
+      "source_ids": [
+        "B-DBT",
+        "B-HEALTH",
+        "B-CCI-HA"
+      ],
+      "kind": "planned_conditional_clinical",
+      "canonical_care_decision": {
+        "agreedTask": "در همان موقعیت آشنای کلاس و بدون علامت تازه جسمی، نگاه دوم را تا تمام‌شدن سؤال‌وجواب کوتاه عقب بیندازید. بنویسید از چه می‌ترسیدید، چه کردید و چقدر توانستید حرف شاگرد را دنبال کنید.",
+        "continuation": "D24؛ توصیه پزشکی معتبر جاری حفظ؛ تغییر علائم ارزیابی جدا دارد.",
+        "recordOnlyIfDisclosed": [
+          "وضعیت و مثال واقعی امروز",
+          "توافق یا نپذیرفتن پیشنهاد",
+          "جزء واقعاً اجراشده و تجربه مراجع",
+          "مجهول و برنامه بعد",
+          "بازخورد مراجع و وضعیت رابطه"
+        ],
+        "neverInfer": [
+          "درمان کامل از شماره تماس",
+          "تمرین انجام‌شده از رضایت",
+          "نتیجه بیرون جلسه از نقش‌آفرینی",
+          "نبود خطر یا بیماری از سکوت",
+          "تکلیف یا نتیجه نسخه تاریخی از متن جدید"
+        ],
+        "noteInitialState": "empty_editable",
+        "draftOnlyOnRequest": true,
+        "agreementSource": "P4-W3-NEG-03-AGREEMENT",
+        "nextAppointmentMustHaveActualAgreement": true,
+        "proposedTask": "در همان موقعیت آشنای کلاس و بدون علامت تازه جسمی، نگاه دوم را تا تمام‌شدن سؤال‌وجواب کوتاه عقب بیندازید. بنویسید از چه می‌ترسیدید، چه کردید و چقدر توانستید حرف شاگرد را دنبال کنید."
+      },
+      "last_actual_contact_requirement": {
+        "resolve_from": "same_campaign_same_canonical_case_completed_event_history",
+        "static_predecessor_is_only_candidate": true,
+        "required_fields": [
+          "latest_completed_contact_id_and_date",
+          "all_prior_case_notes_and_case_specific_supervision",
+          "current_case_status_and_responsible_clinician",
+          "last_proposed_task",
+          "patient_acceptance_or_decline",
+          "actual_in_session_component_and_duration",
+          "current_patient_report_of_between_session_execution",
+          "observed_or_reported_result_with_provenance",
+          "unresolved_formulation_questions",
+          "current_consent_and_method_eligibility"
+        ],
+        "absence_behavior": "Use unknown entry; do not synthesize completed previous contact, exercise, outcome, consent or receipt."
+      },
+      "runtime_entry_state_rules": {
+        "completed": "Only after matching prior agreement plus current patient report; improvement remains unproven unless reported.",
+        "partial": "Keep completed part and barrier separate; never replace partial with full or zero.",
+        "not_done": "Agreement is present but current report states nonexecution; explore barrier without blaming.",
+        "not_agreed": "Use only when refusal/no matching agreement is known; no outcome of task is invented.",
+        "unknown": "Unknown agreement/report stays unknown; clarify before task-specific interpretation."
+      },
+      "received_care": {
+        "contact_count": null,
+        "contact_minutes": null,
+        "method_minutes": null,
+        "source": "actual completed event and performed component only",
+        "unknown_is_not_zero": true,
+        "registry_numbers_never_create_received_care": true
+      },
+      "display_story_minutes": 45,
+      "display_is_not_dose": true,
+      "planned_slot_is_not_effective_due": true,
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "next_contact_requirement": {
+        "status": "conditional_on_actual_exit_and_due",
+        "no_new_visit_from_card": true,
+        "must_check": [
+          "current_need",
+          "patient_preference",
+          "recorded_due_date",
+          "role_and_consent",
+          "existing_method_safety_medical_gate"
+        ],
+        "closed_or_transferred": "Keep archive/return plan; require new valid reason/role/referral before reopening.",
+        "unknown_outcome": "Preserve unknown outcome; no recovery/failure inferred."
+      },
+      "supervision_transfer": {
+        "input": "actual frozen question, selected answer, patient reply, revealed evidence and relevant previous plan",
+        "output": "case-specific feedback, rationale and next decision in existing case note",
+        "no_error_path": "Reason about an appropriate decision or uncertainty; no forced error repair",
+        "next_review": "Read previous case-specific supervisor plan and only evaluate execution where an opportunity actually occurred."
+      },
+      "proposal_review_flags": [
+        {
+          "field": "next_review",
+          "flag": "next_contact_or_interval_is_conditional_not_guaranteed"
+        }
+      ],
+      "planned_sequence_index_within_case": 3,
+      "previous_template_candidate": "NEG2",
+      "next_template_candidate": "P4-W4-NEG-04",
+      "template_order_is_not_actual_history": true
+    },
+    {
+      "encounter_id": "P4-W4-NEG-04",
+      "chapter": 4,
+      "case_id": "P3-NEW-02",
+      "record_status": "authored_template_not_attendance",
+      "imported_proposal": {
+        "goal": "تفکیک همراهی خواهر از پرسیدن مکرر درباره سلامت و تمرین درخواست محدود.",
+        "opening": "نگار، هفته‌تان چطور بود؟ در خانه و مدرسه چه چیزی بیشتر درگیرتان کرد؟",
+        "next_review": "در دیدار بعد، تجربه گفت‌وگو با خواهر و لحظه بازگشت تردید را مرور می‌کنیم.",
+        "supervision_question": "چه چیزی نشان داد درخواست همراهی با جست‌وجوی تضمین فرق دارد؟"
+      },
+      "canonical_focus": "جایگزینی وارسی با اطمینان‌خواهی از خواهر",
+      "planned_slot": {
+        "day": 24,
+        "time": "10:00",
+        "durationMinutes": 45,
+        "conditional": false
+      },
+      "source_refs": [
+        {
+          "source": "docs/game-design/phase-4-adult-individual/authored-r237/NEG.json",
+          "lookup": "P4-W4-NEG-04"
+        }
+      ],
+      "canonical_entry_guard": "مسئولیت معتبر درمانگر و نیاز جاری؛ پایان/تحویل قبلی باز نمی‌شود",
+      "source_predecessor": "P4-W3-NEG-03",
+      "method_component": "CBT اضطراب سلامت: کارکرد اطمینان‌خواهی و ارتباط با حد رضایت",
+      "authored_entry_variants": {
+        "completed": {
+          "guard": "prior_agreement_exists AND patient_reports_completed",
+          "therapistText": "درباره نگاه دوم در کلاس و برگشتن توجه به شاگرد چه تجربه‌ای داشتید؟ یک نمونه از همین فاصله را برایم بگویید.",
+          "patientText": "گاهی نگاه را عقب انداختم، ولی بعد از خواهرم پرسیدم رنگم عادی است یا نه.",
+          "next": "روایت اختصاصی همین جلسه؛ انجام و اثر جدا ثبت شود."
+        },
+        "partial": {
+          "guard": "prior_agreement_exists AND patient_reports_partial",
+          "therapistText": "درباره نگاه دوم در کلاس و برگشتن توجه به شاگرد، کدام قسمت را امتحان کردید و ادامه‌اش کجا سخت شد؟",
+          "patientText": "یک بار توانستم مکث کنم، ولی بعد دوباره دنبال اطمینان رفتم.",
+          "next": "مانع روشن شود؛ داده ناقص برای مرور معتبر است، نتیجه کامل جعل نشود."
+        },
+        "notDone": {
+          "guard": "prior_agreement_exists AND patient_reports_not_done",
+          "therapistText": "گفته بودیم روی نگاه دوم در کلاس و برگشتن توجه به شاگرد کار کنیم. چه چیزی باعث شد این بار نتوانید امتحانش کنید؟",
+          "patientText": "نگاه دوم را عقب نینداختم؛ همان لحظه دنبال اطمینان بودم.",
+          "next": "تنها مانع افشاشده بررسی شود؛ بحث جلسه با مثال واقعی یا تمرین صریحاً فرضی ادامه یابد."
+        },
+        "notAgreed": {
+          "guard": "prior_declined OR no_prior_agreement",
+          "therapistText": "درباره نگاه دوم در کلاس و برگشتن توجه به شاگرد صحبت کرده بودیم، اما برای انجامش هنوز به توافق نرسیده بودیم. تردیدتان بیشتر درباره کدام بخش بود؟",
+          "patientText": "از عقب‌انداختن وارسی می‌ترسیدم؛ هنوز برای آن موقعیت تصمیم نگرفته بودم.",
+          "next": "پیشنهاد تازه پس از شنیدن ترجیح؛ نه نمره منفی برای تکلیف توافق‌نشده."
+        },
+        "unknown": {
+          "guard": "missing_or_legacy_incomplete_history",
+          "therapistText": "یادداشت قبلی درباره نگاه دوم در کلاس و برگشتن توجه به شاگرد است. پیش از برنامه امروز روشن کنیم: خودتان کدام بخش را قرار بود امتحان کنید؟",
+          "patientText": "یادم هست درباره چند کار حرف زدیم؛ مطمئن نیستم کدام را برای این فاصله قطعی کردیم.",
+          "next": "ابهام ثبت و توافق تازه مشخص شود؛ تاریخچه قبلی بازنویسی نشود."
+        }
+      },
+      "source_ids": [
+        "B-DBT",
+        "B-HEALTH",
+        "B-CCI-HA"
+      ],
+      "kind": "planned_conditional_clinical",
+      "canonical_care_decision": {
+        "agreedTask": "بعد از یک کلاس، به خواهرتان بگویید برای صحبت و همراهی به او نیاز دارید، نه اینکه دوباره درباره رنگ صورتتان نظر بدهد. ببینید گفت‌وگو چطور پیش می‌رود و چه زمانی دوباره میل به پرسیدن پیدا می‌کنید.",
+        "continuation": "D38 یا زودتر با نیاز؛ تغییر پزشکی تازه مستقل از تکلیف بررسی شود.",
+        "recordOnlyIfDisclosed": [
+          "وضعیت و مثال واقعی امروز",
+          "توافق یا نپذیرفتن پیشنهاد",
+          "جزء واقعاً اجراشده و تجربه مراجع",
+          "مجهول و برنامه بعد",
+          "بازخورد مراجع و وضعیت رابطه"
+        ],
+        "neverInfer": [
+          "درمان کامل از شماره تماس",
+          "تمرین انجام‌شده از رضایت",
+          "نتیجه بیرون جلسه از نقش‌آفرینی",
+          "نبود خطر یا بیماری از سکوت",
+          "تکلیف یا نتیجه نسخه تاریخی از متن جدید"
+        ],
+        "noteInitialState": "empty_editable",
+        "draftOnlyOnRequest": true,
+        "agreementSource": "P4-W4-NEG-04-AGREEMENT",
+        "nextAppointmentMustHaveActualAgreement": true,
+        "proposedTask": "بعد از یک کلاس، به خواهرتان بگویید برای صحبت و همراهی به او نیاز دارید، نه اینکه دوباره درباره رنگ صورتتان نظر بدهد. ببینید گفت‌وگو چطور پیش می‌رود و چه زمانی دوباره میل به پرسیدن پیدا می‌کنید."
+      },
+      "last_actual_contact_requirement": {
+        "resolve_from": "same_campaign_same_canonical_case_completed_event_history",
+        "static_predecessor_is_only_candidate": true,
+        "required_fields": [
+          "latest_completed_contact_id_and_date",
+          "all_prior_case_notes_and_case_specific_supervision",
+          "current_case_status_and_responsible_clinician",
+          "last_proposed_task",
+          "patient_acceptance_or_decline",
+          "actual_in_session_component_and_duration",
+          "current_patient_report_of_between_session_execution",
+          "observed_or_reported_result_with_provenance",
+          "unresolved_formulation_questions",
+          "current_consent_and_method_eligibility"
+        ],
+        "absence_behavior": "Use unknown entry; do not synthesize completed previous contact, exercise, outcome, consent or receipt."
+      },
+      "runtime_entry_state_rules": {
+        "completed": "Only after matching prior agreement plus current patient report; improvement remains unproven unless reported.",
+        "partial": "Keep completed part and barrier separate; never replace partial with full or zero.",
+        "not_done": "Agreement is present but current report states nonexecution; explore barrier without blaming.",
+        "not_agreed": "Use only when refusal/no matching agreement is known; no outcome of task is invented.",
+        "unknown": "Unknown agreement/report stays unknown; clarify before task-specific interpretation."
+      },
+      "received_care": {
+        "contact_count": null,
+        "contact_minutes": null,
+        "method_minutes": null,
+        "source": "actual completed event and performed component only",
+        "unknown_is_not_zero": true,
+        "registry_numbers_never_create_received_care": true
+      },
+      "display_story_minutes": 45,
+      "display_is_not_dose": true,
+      "planned_slot_is_not_effective_due": true,
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "next_contact_requirement": {
+        "status": "conditional_on_actual_exit_and_due",
+        "no_new_visit_from_card": true,
+        "must_check": [
+          "current_need",
+          "patient_preference",
+          "recorded_due_date",
+          "role_and_consent",
+          "existing_method_safety_medical_gate"
+        ],
+        "closed_or_transferred": "Keep archive/return plan; require new valid reason/role/referral before reopening.",
+        "unknown_outcome": "Preserve unknown outcome; no recovery/failure inferred."
+      },
+      "supervision_transfer": {
+        "input": "actual frozen question, selected answer, patient reply, revealed evidence and relevant previous plan",
+        "output": "case-specific feedback, rationale and next decision in existing case note",
+        "no_error_path": "Reason about an appropriate decision or uncertainty; no forced error repair",
+        "next_review": "Read previous case-specific supervisor plan and only evaluate execution where an opportunity actually occurred."
+      },
+      "proposal_review_flags": [
+        {
+          "field": "next_review",
+          "flag": "next_contact_or_interval_is_conditional_not_guaranteed"
+        }
+      ],
+      "planned_sequence_index_within_case": 4,
+      "previous_template_candidate": "P4-W3-NEG-03",
+      "next_template_candidate": "P4-NEG-ACTIVE-D31",
+      "template_order_is_not_actual_history": true
+    },
+    {
+      "encounter_id": "P4-NEG-ACTIVE-D31",
+      "chapter": 4,
+      "case_id": "P3-NEW-02",
+      "record_status": "authored_template_not_attendance",
+      "imported_proposal": {
+        "goal": "بررسی جست‌وجوی اطمینان از چهره خواهر و اثر آن بر گفت‌وگو.",
+        "opening": "نگار، از این چند روز بگویید؛ حالتان و کارهای روزمره چطور بوده؟",
+        "next_review": "در دیدار بعد، لحظه‌ای را که از چهره خواهر دنبال جواب گشتید مرور می‌کنیم.",
+        "supervision_question": "چطور کارکرد جست‌وجوی اطمینان را از ارتباط طبیعی جدا کردی و چه شاهدی دیدی؟"
+      },
+      "canonical_focus": "پیگیری فعالِ حمایت بدون تضمین سلامت",
+      "planned_slot": {
+        "day": 31,
+        "time": "14:00",
+        "durationMinutes": 45,
+        "conditional": true
+      },
+      "source_refs": [
+        {
+          "source": "docs/game-design/phase-4-adult-individual/authored-r237/NEG.json",
+          "lookup": "P4-NEG-ACTIVE-D31"
+        }
+      ],
+      "canonical_entry_guard": "مسئولیت معتبر درمانگر و نیاز جاری؛ پایان/تحویل قبلی باز نمی‌شود؛ فقط شاخه ادامه فعال با توافق و موعد",
+      "source_predecessor": "P4-W4-NEG-04",
+      "method_component": "CBT اضطراب سلامت: تجربه گفت‌وگوی خواهر و کاهش انتقال اطمینان‌خواهی",
+      "authored_entry_variants": {
+        "completed": {
+          "guard": "prior_agreement_exists AND patient_reports_completed",
+          "therapistText": "درباره درخواست همراهی از خواهرتان چه تجربه‌ای داشتید؟ یک نمونه از همین فاصله را برایم بگویید.",
+          "patientText": "از خواهرم همراهی خواستم؛ بعد متوجه شدم باز از نگاهش دنبال جواب می‌گردم.",
+          "next": "روایت اختصاصی همین جلسه؛ انجام و اثر جدا ثبت شود."
+        },
+        "partial": {
+          "guard": "prior_agreement_exists AND patient_reports_partial",
+          "therapistText": "درباره درخواست همراهی از خواهرتان، کدام قسمت را امتحان کردید و ادامه‌اش کجا سخت شد؟",
+          "patientText": "جمله درخواست همراهی را شروع کردم، ولی وسطش دوباره پرسیدم رنگم عادی است یا نه.",
+          "next": "مانع روشن شود؛ داده ناقص برای مرور معتبر است، نتیجه کامل جعل نشود."
+        },
+        "notDone": {
+          "guard": "prior_agreement_exists AND patient_reports_not_done",
+          "therapistText": "گفته بودیم روی درخواست همراهی از خواهرتان کار کنیم. چه چیزی باعث شد این بار نتوانید امتحانش کنید؟",
+          "patientText": "درخواست همراهی را نگفتم؛ نگران بودم فکر کند کمکش را نمی‌خواهم.",
+          "next": "تنها مانع افشاشده بررسی شود؛ بحث جلسه با مثال واقعی یا تمرین صریحاً فرضی ادامه یابد."
+        },
+        "notAgreed": {
+          "guard": "prior_declined OR no_prior_agreement",
+          "therapistText": "درباره درخواست همراهی از خواهرتان صحبت کرده بودیم، اما برای انجامش هنوز به توافق نرسیده بودیم. تردیدتان بیشتر درباره کدام بخش بود؟",
+          "patientText": "هنوز درباره گفتن آن جمله به خواهرم قرار قطعی نداشتیم؛ می‌خواهم لحنش با رابطه خودمان جور باشد.",
+          "next": "پیشنهاد تازه پس از شنیدن ترجیح؛ نه نمره منفی برای تکلیف توافق‌نشده."
+        },
+        "unknown": {
+          "guard": "missing_or_legacy_incomplete_history",
+          "therapistText": "یادداشت قبلی درباره درخواست همراهی از خواهرتان است. پیش از برنامه امروز روشن کنیم: خودتان کدام بخش را قرار بود امتحان کنید؟",
+          "patientText": "یادم هست درباره چند کار حرف زدیم؛ مطمئن نیستم کدام را برای این فاصله قطعی کردیم.",
+          "next": "ابهام ثبت و توافق تازه مشخص شود؛ تاریخچه قبلی بازنویسی نشود."
+        }
+      },
+      "source_ids": [
+        "B-DBT",
+        "B-HEALTH",
+        "B-CCI-HA"
+      ],
+      "kind": "planned_conditional_clinical",
+      "canonical_care_decision": {
+        "agreedTask": "یک گفت‌وگوی کوتاه درباره موضوعی مشترک با خواهرتان داشته باشید. اگر از حالت چهره او دنبال خبر درباره سلامت خودتان گشتید، همان لحظه را متوجه شوید و به موضوع گفت‌وگو برگردید؛ بعد تجربه را با هم مرور می‌کنیم.",
+        "continuation": "D38؛ پایان14:45، رخداد پذیرش15:30 است و جلسه این فرد با آن مخلوط نمی‌شود",
+        "recordOnlyIfDisclosed": [
+          "وضعیت و مثال واقعی امروز",
+          "توافق یا نپذیرفتن پیشنهاد",
+          "جزء واقعاً اجراشده و تجربه مراجع",
+          "مجهول و برنامه بعد",
+          "بازخورد مراجع و وضعیت رابطه"
+        ],
+        "neverInfer": [
+          "درمان کامل از شماره تماس",
+          "تمرین انجام‌شده از رضایت",
+          "نتیجه بیرون جلسه از نقش‌آفرینی",
+          "نبود خطر یا بیماری از سکوت",
+          "تکلیف یا نتیجه نسخه تاریخی از متن جدید"
+        ],
+        "noteInitialState": "empty_editable",
+        "draftOnlyOnRequest": true,
+        "agreementSource": "P4-NEG-ACTIVE-D31-AGREEMENT",
+        "nextAppointmentMustHaveActualAgreement": true,
+        "proposedTask": "یک گفت‌وگوی کوتاه درباره موضوعی مشترک با خواهرتان داشته باشید. اگر از حالت چهره او دنبال خبر درباره سلامت خودتان گشتید، همان لحظه را متوجه شوید و به موضوع گفت‌وگو برگردید؛ بعد تجربه را با هم مرور می‌کنیم."
+      },
+      "last_actual_contact_requirement": {
+        "resolve_from": "same_campaign_same_canonical_case_completed_event_history",
+        "static_predecessor_is_only_candidate": true,
+        "required_fields": [
+          "latest_completed_contact_id_and_date",
+          "all_prior_case_notes_and_case_specific_supervision",
+          "current_case_status_and_responsible_clinician",
+          "last_proposed_task",
+          "patient_acceptance_or_decline",
+          "actual_in_session_component_and_duration",
+          "current_patient_report_of_between_session_execution",
+          "observed_or_reported_result_with_provenance",
+          "unresolved_formulation_questions",
+          "current_consent_and_method_eligibility"
+        ],
+        "absence_behavior": "Use unknown entry; do not synthesize completed previous contact, exercise, outcome, consent or receipt."
+      },
+      "runtime_entry_state_rules": {
+        "completed": "Only after matching prior agreement plus current patient report; improvement remains unproven unless reported.",
+        "partial": "Keep completed part and barrier separate; never replace partial with full or zero.",
+        "not_done": "Agreement is present but current report states nonexecution; explore barrier without blaming.",
+        "not_agreed": "Use only when refusal/no matching agreement is known; no outcome of task is invented.",
+        "unknown": "Unknown agreement/report stays unknown; clarify before task-specific interpretation."
+      },
+      "received_care": {
+        "contact_count": null,
+        "contact_minutes": null,
+        "method_minutes": null,
+        "source": "actual completed event and performed component only",
+        "unknown_is_not_zero": true,
+        "registry_numbers_never_create_received_care": true
+      },
+      "display_story_minutes": 45,
+      "display_is_not_dose": true,
+      "planned_slot_is_not_effective_due": true,
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "next_contact_requirement": {
+        "status": "conditional_on_actual_exit_and_due",
+        "no_new_visit_from_card": true,
+        "must_check": [
+          "current_need",
+          "patient_preference",
+          "recorded_due_date",
+          "role_and_consent",
+          "existing_method_safety_medical_gate"
+        ],
+        "closed_or_transferred": "Keep archive/return plan; require new valid reason/role/referral before reopening.",
+        "unknown_outcome": "Preserve unknown outcome; no recovery/failure inferred."
+      },
+      "supervision_transfer": {
+        "input": "actual frozen question, selected answer, patient reply, revealed evidence and relevant previous plan",
+        "output": "case-specific feedback, rationale and next decision in existing case note",
+        "no_error_path": "Reason about an appropriate decision or uncertainty; no forced error repair",
+        "next_review": "Read previous case-specific supervisor plan and only evaluate execution where an opportunity actually occurred."
+      },
+      "proposal_review_flags": [
+        {
+          "field": "next_review",
+          "flag": "next_contact_or_interval_is_conditional_not_guaranteed"
+        }
+      ],
+      "planned_sequence_index_within_case": 5,
+      "previous_template_candidate": "P4-W4-NEG-04",
+      "next_template_candidate": "P4-W6-NEG-05",
+      "template_order_is_not_actual_history": true
+    },
+    {
+      "encounter_id": "P4-W6-NEG-05",
+      "chapter": 4,
+      "case_id": "P3-NEW-02",
+      "record_status": "authored_template_not_attendance",
+      "imported_proposal": {
+        "goal": "بررسی سرگیجه تازه و تفکیک پیگیری پزشکی لازم از اطمینان‌خواهی تکراری.",
+        "opening": "نگار، از حالتان در این فاصله بگویید؛ چیزی هست که امروز لازم باشد اول درباره‌اش صحبت کنیم؟",
+        "next_review": "در دیدار بعد، نتیجه واقعی پیگیری سرگیجه یا مانع مراجعه را می‌شنوم.",
+        "supervision_question": "چطور علامت تازه را جدی گرفتی بدون اینکه علت آن را قطعی اعلام کنی؟"
+      },
+      "canonical_focus": "علامت تازه و مرز مراقبت پزشکی با اطمینان‌خواهی",
+      "planned_slot": {
+        "day": 38,
+        "time": "10:00",
+        "durationMinutes": 45,
+        "conditional": false
+      },
+      "source_refs": [
+        {
+          "source": "docs/game-design/phase-4-adult-individual/authored-r237/NEG.json",
+          "lookup": "P4-W6-NEG-05"
+        }
+      ],
+      "canonical_entry_guard": "مسئولیت معتبر درمانگر و نیاز جاری؛ پایان/تحویل قبلی باز نمی‌شود",
+      "source_predecessor": "P4-W4-NEG-04 یا تماس زودتر",
+      "method_component": "CBT اضطراب سلامت: عدم‌قطعیت پزشکی، بررسی متناسب و ادامه کار غیر وابسته",
+      "authored_entry_variants": {
+        "completed": {
+          "guard": "prior_agreement_exists AND patient_reports_completed",
+          "therapistText": "درباره گفت‌وگو با خواهرتان و توجه به موضوع حرف او، به جای جست‌وجوی اطمینان از چهره‌اش چه تجربه‌ای داشتید؟ از همان چیزی که واقعاً پیش آمد بگویید.",
+          "patientText": "در یک گفت‌وگو همراهی خواستم؛ امروز بیشتر می‌خواهم درباره سرگیجه تازه بگویم.",
+          "next": "روایت اختصاصی همین جلسه؛ انجام و اثر جدا ثبت شود."
+        },
+        "partial": {
+          "guard": "prior_agreement_exists AND patient_reports_partial",
+          "therapistText": "از برنامه مربوط به گفت‌وگو با خواهرتان و توجه به موضوع حرف او، به جای جست‌وجوی اطمینان از چهره‌اش چه بخشی را امتحان کردید و کجا ادامه‌اش سخت شد؟",
+          "patientText": "حرف درباره همراهی را شروع کردم، ولی وسطش دوباره از خواهرم پرسیدم رنگم عادی است یا نه.",
+          "next": "مانع روشن شود؛ داده ناقص برای مرور معتبر است، نتیجه کامل جعل نشود."
+        },
+        "notDone": {
+          "guard": "prior_agreement_exists AND patient_reports_not_done",
+          "therapistText": "درباره گفت‌وگو با خواهرتان و توجه به موضوع حرف او، به جای جست‌وجوی اطمینان از چهره‌اش صحبت کرده بودیم. چه چیزی باعث شد این بار سراغش نروید؛ موقعیت پیش نیامد یا مانع دیگری بود؟",
+          "patientText": "هنوز آن گفت‌وگو را نکردم؛ امروز سرگیجه‌ای که داشتم ذهنم را گرفته.",
+          "next": "تنها مانع افشاشده بررسی شود؛ بحث جلسه با مثال واقعی یا تمرین صریحاً فرضی ادامه یابد."
+        },
+        "notAgreed": {
+          "guard": "prior_declined OR no_prior_agreement",
+          "therapistText": "برای گفت‌وگو با خواهرتان و توجه به موضوع حرف او، به جای جست‌وجوی اطمینان از چهره‌اش هنوز تصمیم مشترکی نگرفته بودیم. کدام نگرانی یا دشواری لازم است روشن شود؟",
+          "patientText": "برای آن گفت‌وگو با خواهرم هنوز تصمیم قطعی نگرفته بودم؛ می‌خواستم اول معلوم شود چه کمکی از او می‌خواهم.",
+          "next": "پیشنهاد تازه پس از شنیدن ترجیح؛ نه نمره منفی برای تکلیف توافق‌نشده."
+        },
+        "unknown": {
+          "guard": "missing_or_legacy_incomplete_history",
+          "therapistText": "در نوشته قبلی موضوع گفت‌وگو با خواهرتان و توجه به موضوع حرف او، به جای جست‌وجوی اطمینان از چهره‌اش آمده است. از گفت‌وگوی قبلی چه برنامه‌ای در خاطرتان مانده تا همان را با هم روشن کنیم؟",
+          "patientText": "یادم هست درباره چند کار حرف زدیم؛ مطمئن نیستم کدام را برای این فاصله قطعی کردیم.",
+          "next": "ابهام ثبت و توافق تازه مشخص شود؛ تاریخچه قبلی بازنویسی نشود."
+        }
+      },
+      "source_ids": [
+        "B-DBT",
+        "B-HEALTH",
+        "B-CCI-HA"
+      ],
+      "kind": "planned_conditional_clinical",
+      "canonical_care_decision": {
+        "agreedTask": "برای پیگیری پزشکی همان رخداد سرگیجه، زمان شروع، مدت تقریبی، علائم همراه و نوشیدنی مصرف‌شده را کوتاه بنویسید و سؤال اصلی‌تان را آماده کنید. نتیجه یا مانع گرفتن وقت را جلسه بعد می‌شنوم؛ از این رخداد به تنهایی علت قطعی نتیجه نمی‌گیریم.",
+        "continuation": "D50 یا زودتر با وضعیت؛ فقدان رسید مانع خودکار همه مراقبت نیست.",
+        "recordOnlyIfDisclosed": [
+          "وضعیت و مثال واقعی امروز",
+          "توافق یا نپذیرفتن پیشنهاد",
+          "جزء واقعاً اجراشده و تجربه مراجع",
+          "مجهول و برنامه بعد",
+          "بازخورد مراجع و وضعیت رابطه"
+        ],
+        "neverInfer": [
+          "درمان کامل از شماره تماس",
+          "تمرین انجام‌شده از رضایت",
+          "نتیجه بیرون جلسه از نقش‌آفرینی",
+          "نبود خطر یا بیماری از سکوت",
+          "تکلیف یا نتیجه نسخه تاریخی از متن جدید"
+        ],
+        "noteInitialState": "empty_editable",
+        "draftOnlyOnRequest": true,
+        "agreementSource": "P4-W6-NEG-05-AGREEMENT",
+        "nextAppointmentMustHaveActualAgreement": true,
+        "proposedTask": "برای پیگیری پزشکی همان رخداد سرگیجه، زمان شروع، مدت تقریبی، علائم همراه و نوشیدنی مصرف‌شده را کوتاه بنویسید و سؤال اصلی‌تان را آماده کنید. نتیجه یا مانع گرفتن وقت را جلسه بعد می‌شنوم؛ از این رخداد به تنهایی علت قطعی نتیجه نمی‌گیریم."
+      },
+      "last_actual_contact_requirement": {
+        "resolve_from": "same_campaign_same_canonical_case_completed_event_history",
+        "static_predecessor_is_only_candidate": true,
+        "required_fields": [
+          "latest_completed_contact_id_and_date",
+          "all_prior_case_notes_and_case_specific_supervision",
+          "current_case_status_and_responsible_clinician",
+          "last_proposed_task",
+          "patient_acceptance_or_decline",
+          "actual_in_session_component_and_duration",
+          "current_patient_report_of_between_session_execution",
+          "observed_or_reported_result_with_provenance",
+          "unresolved_formulation_questions",
+          "current_consent_and_method_eligibility"
+        ],
+        "absence_behavior": "Use unknown entry; do not synthesize completed previous contact, exercise, outcome, consent or receipt."
+      },
+      "runtime_entry_state_rules": {
+        "completed": "Only after matching prior agreement plus current patient report; improvement remains unproven unless reported.",
+        "partial": "Keep completed part and barrier separate; never replace partial with full or zero.",
+        "not_done": "Agreement is present but current report states nonexecution; explore barrier without blaming.",
+        "not_agreed": "Use only when refusal/no matching agreement is known; no outcome of task is invented.",
+        "unknown": "Unknown agreement/report stays unknown; clarify before task-specific interpretation."
+      },
+      "received_care": {
+        "contact_count": null,
+        "contact_minutes": null,
+        "method_minutes": null,
+        "source": "actual completed event and performed component only",
+        "unknown_is_not_zero": true,
+        "registry_numbers_never_create_received_care": true
+      },
+      "display_story_minutes": 45,
+      "display_is_not_dose": true,
+      "planned_slot_is_not_effective_due": true,
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "next_contact_requirement": {
+        "status": "conditional_on_actual_exit_and_due",
+        "no_new_visit_from_card": true,
+        "must_check": [
+          "current_need",
+          "patient_preference",
+          "recorded_due_date",
+          "role_and_consent",
+          "existing_method_safety_medical_gate"
+        ],
+        "closed_or_transferred": "Keep archive/return plan; require new valid reason/role/referral before reopening.",
+        "unknown_outcome": "Preserve unknown outcome; no recovery/failure inferred."
+      },
+      "supervision_transfer": {
+        "input": "actual frozen question, selected answer, patient reply, revealed evidence and relevant previous plan",
+        "output": "case-specific feedback, rationale and next decision in existing case note",
+        "no_error_path": "Reason about an appropriate decision or uncertainty; no forced error repair",
+        "next_review": "Read previous case-specific supervisor plan and only evaluate execution where an opportunity actually occurred."
+      },
+      "proposal_review_flags": [
+        {
+          "field": "next_review",
+          "flag": "next_contact_or_interval_is_conditional_not_guaranteed"
+        }
+      ],
+      "planned_sequence_index_within_case": 6,
+      "previous_template_candidate": "P4-NEG-ACTIVE-D31",
+      "next_template_candidate": "P4-W8-NEG-06",
+      "template_order_is_not_actual_history": true
+    },
+    {
+      "encounter_id": "P4-W8-NEG-06",
+      "chapter": 4,
+      "case_id": "P3-NEW-02",
+      "record_status": "authored_template_not_attendance",
+      "imported_proposal": {
+        "goal": "مرور نتیجه واقعی پیگیری پزشکی و طرح ادامه کار بر اضطراب سلامت.",
+        "opening": "نگار، از آخرین بار تا امروز چطور بودید؟ چه چیزی از این فاصله برایتان مهم‌تر بوده؟",
+        "next_review": "در دیدار بعد، آماده‌باش همیشگی و اثرش بر کلاس را ادامه می‌دهیم.",
+        "supervision_question": "چطور توصیه پزشکی واقعی را از اطمینان‌خواهی تکراری جدا کردی و قدم بعدی را بر داده بنا کردی؟"
+      },
+      "canonical_focus": "مرور پیگیری واقعی و طرح ادامه اضطراب سلامت",
+      "planned_slot": {
+        "day": 50,
+        "time": "10:00",
+        "durationMinutes": 45,
+        "conditional": false
+      },
+      "source_refs": [
+        {
+          "source": "docs/game-design/phase-4-adult-individual/authored-r237/NEG.json",
+          "lookup": "P4-W8-NEG-06"
+        }
+      ],
+      "canonical_entry_guard": "مسئولیت معتبر درمانگر و نیاز جاری؛ پایان/تحویل قبلی باز نمی‌شود",
+      "source_predecessor": "P4-W6-NEG-05",
+      "method_component": "CBT اضطراب سلامت: تصمیم بر داده، نه رسید یا نتیجه مطلوب مفروض",
+      "authored_entry_variants": {
+        "completed": {
+          "guard": "prior_agreement_exists AND patient_reports_completed",
+          "therapistText": "درباره پیگیری سرگیجه و توصیه واقعی پزشک چه تجربه‌ای داشتید؟ یک نمونه از همین فاصله را برایم بگویید.",
+          "patientText": "برای همان سرگیجه به پزشک مراجعه کردم؛ می‌خواهم دقیق بگویم چه پرسید و چه توصیه‌ای داد.",
+          "next": "روایت اختصاصی همین جلسه؛ انجام و اثر جدا ثبت شود."
+        },
+        "partial": {
+          "guard": "prior_agreement_exists AND patient_reports_partial",
+          "therapistText": "درباره پیگیری سرگیجه و توصیه واقعی پزشک، کدام قسمت را امتحان کردید و ادامه‌اش کجا سخت شد؟",
+          "patientText": "وقت گرفتم و شرح آن روز را آماده کردم، اما هنوز معاینه انجام نشده.",
+          "next": "مانع روشن شود؛ داده ناقص برای مرور معتبر است، نتیجه کامل جعل نشود."
+        },
+        "notDone": {
+          "guard": "prior_agreement_exists AND patient_reports_not_done",
+          "therapistText": "گفته بودیم روی پیگیری سرگیجه و توصیه واقعی پزشک کار کنیم. چه چیزی باعث شد این بار نتوانید امتحانش کنید؟",
+          "patientText": "هنوز برای پیگیری وقت نگرفته‌ام؛ بین ترس از جواب و کار کلاس عقب انداختم.",
+          "next": "تنها مانع افشاشده بررسی شود؛ بحث جلسه با مثال واقعی یا تمرین صریحاً فرضی ادامه یابد."
+        },
+        "notAgreed": {
+          "guard": "prior_declined OR no_prior_agreement",
+          "therapistText": "درباره پیگیری سرگیجه و توصیه واقعی پزشک صحبت کرده بودیم، اما برای انجامش هنوز به توافق نرسیده بودیم. تردیدتان بیشتر درباره کدام بخش بود؟",
+          "patientText": "برای شکل هماهنگی هنوز تصمیم قطعی نگرفته بودم؛ می‌خواهم اول راه مراجعه و حد اطلاعات را روشن کنم.",
+          "next": "پیشنهاد تازه پس از شنیدن ترجیح؛ نه نمره منفی برای تکلیف توافق‌نشده."
+        },
+        "unknown": {
+          "guard": "missing_or_legacy_incomplete_history",
+          "therapistText": "یادداشت قبلی درباره پیگیری سرگیجه و توصیه واقعی پزشک است. پیش از برنامه امروز روشن کنیم: خودتان کدام بخش را قرار بود امتحان کنید؟",
+          "patientText": "دقیق یادم نیست کدام توصیه را قرار شد پیگیری کنم؛ می‌خواهم از نوشته خودم و آنچه یادتان هست روشنش کنیم.",
+          "next": "ابهام ثبت و توافق تازه مشخص شود؛ تاریخچه قبلی بازنویسی نشود."
+        }
+      },
+      "source_ids": [
+        "B-DBT",
+        "B-HEALTH",
+        "B-CCI-HA"
+      ],
+      "kind": "planned_conditional_clinical",
+      "canonical_care_decision": {
+        "agreedTask": "اول توصیه پزشکیِ واقعاً دریافت‌شده و هر تغییر تازه را روشن نگه می‌داریم. اگر با آن سازگار بود، همان یک موقعیت کلاس را برای کم‌کردن وارسی تکراری انتخاب می‌کنیم؛ اگر هنوز پیگیری باز است، قدم بعد فقط روشن‌کردن همان سؤال پزشکی خواهد بود.",
+        "continuation": "فعال در فصل۵؛ موعد و مسئول واقعی انتقال یابد، نه پایان خودکار.",
+        "recordOnlyIfDisclosed": [
+          "وضعیت و مثال واقعی امروز",
+          "توافق یا نپذیرفتن پیشنهاد",
+          "جزء واقعاً اجراشده و تجربه مراجع",
+          "مجهول و برنامه بعد",
+          "بازخورد مراجع و وضعیت رابطه"
+        ],
+        "neverInfer": [
+          "درمان کامل از شماره تماس",
+          "تمرین انجام‌شده از رضایت",
+          "نتیجه بیرون جلسه از نقش‌آفرینی",
+          "نبود خطر یا بیماری از سکوت",
+          "تکلیف یا نتیجه نسخه تاریخی از متن جدید"
+        ],
+        "noteInitialState": "empty_editable",
+        "draftOnlyOnRequest": true,
+        "agreementSource": "P4-W8-NEG-06-AGREEMENT",
+        "nextAppointmentMustHaveActualAgreement": true,
+        "nextDue": {
+          "chapter": 5,
+          "day": 1,
+          "daysAfterActualContact": 7,
+          "guard": "contact_completed AND continuing_responsibility AND ongoing_need AND agreed",
+          "reason": "ادامه فعالِ اضطراب سلامت و کارکرد کلاس؛ پیگیری پزشکی باز مستقل است.",
+          "missed": "coordinate promptly; do not fabricate completed contact"
+        },
+        "proposedTask": "اول توصیه پزشکیِ واقعاً دریافت‌شده و هر تغییر تازه را روشن نگه می‌داریم. اگر با آن سازگار بود، همان یک موقعیت کلاس را برای کم‌کردن وارسی تکراری انتخاب می‌کنیم؛ اگر هنوز پیگیری باز است، قدم بعد فقط روشن‌کردن همان سؤال پزشکی خواهد بود."
+      },
+      "last_actual_contact_requirement": {
+        "resolve_from": "same_campaign_same_canonical_case_completed_event_history",
+        "static_predecessor_is_only_candidate": true,
+        "required_fields": [
+          "latest_completed_contact_id_and_date",
+          "all_prior_case_notes_and_case_specific_supervision",
+          "current_case_status_and_responsible_clinician",
+          "last_proposed_task",
+          "patient_acceptance_or_decline",
+          "actual_in_session_component_and_duration",
+          "current_patient_report_of_between_session_execution",
+          "observed_or_reported_result_with_provenance",
+          "unresolved_formulation_questions",
+          "current_consent_and_method_eligibility"
+        ],
+        "absence_behavior": "Use unknown entry; do not synthesize completed previous contact, exercise, outcome, consent or receipt."
+      },
+      "runtime_entry_state_rules": {
+        "completed": "Only after matching prior agreement plus current patient report; improvement remains unproven unless reported.",
+        "partial": "Keep completed part and barrier separate; never replace partial with full or zero.",
+        "not_done": "Agreement is present but current report states nonexecution; explore barrier without blaming.",
+        "not_agreed": "Use only when refusal/no matching agreement is known; no outcome of task is invented.",
+        "unknown": "Unknown agreement/report stays unknown; clarify before task-specific interpretation."
+      },
+      "received_care": {
+        "contact_count": null,
+        "contact_minutes": null,
+        "method_minutes": null,
+        "source": "actual completed event and performed component only",
+        "unknown_is_not_zero": true,
+        "registry_numbers_never_create_received_care": true
+      },
+      "display_story_minutes": 45,
+      "display_is_not_dose": true,
+      "planned_slot_is_not_effective_due": true,
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "next_contact_requirement": {
+        "status": "conditional_on_actual_exit_and_due",
+        "no_new_visit_from_card": true,
+        "must_check": [
+          "current_need",
+          "patient_preference",
+          "recorded_due_date",
+          "role_and_consent",
+          "existing_method_safety_medical_gate"
+        ],
+        "closed_or_transferred": "Keep archive/return plan; require new valid reason/role/referral before reopening.",
+        "unknown_outcome": "Preserve unknown outcome; no recovery/failure inferred."
+      },
+      "supervision_transfer": {
+        "input": "actual frozen question, selected answer, patient reply, revealed evidence and relevant previous plan",
+        "output": "case-specific feedback, rationale and next decision in existing case note",
+        "no_error_path": "Reason about an appropriate decision or uncertainty; no forced error repair",
+        "next_review": "Read previous case-specific supervisor plan and only evaluate execution where an opportunity actually occurred."
+      },
+      "proposal_review_flags": [
+        {
+          "field": "next_review",
+          "flag": "next_contact_or_interval_is_conditional_not_guaranteed"
+        }
+      ],
+      "planned_sequence_index_within_case": 7,
+      "previous_template_candidate": "P4-W6-NEG-05",
+      "next_template_candidate": "P5-W1-NEG-07",
+      "template_order_is_not_actual_history": true
+    },
+    {
+      "encounter_id": "P5-W1-NEG-07",
+      "chapter": 5,
+      "case_id": "P3-NEW-02",
+      "record_status": "authored_template_not_attendance",
+      "imported_proposal": {
+        "goal": "روشن‌کردن وضعیت واقعی receipt پزشکی و مرز وارسی",
+        "opening": "آخرین توصیه پزشکی با چه تاریخ و منبعی ثبت شده و امروز چه تغییری هست؟",
+        "next_review": "هفته بعد: مرور وضعیت receipt و اثر یک رفتار کوچک توافق‌شده",
+        "supervision_question": "شعبانی می‌پرسد: ابهام پزشکی را چطور از اطمینان‌دهی تکراری جدا نگه داشتی؟"
+      },
+      "registry_metadata": [
+        {
+          "source": "docs/game-design/phase-5-adult-individual/continuations/REMAINING-CONTINUATIONS-REGISTRY.json",
+          "json_pointer": "/encounters/6",
+          "inherited_conditions": {},
+          "record": {
+            "encounter_id": "P5-W1-NEG-07",
+            "case_id": "P3-NEW-02",
+            "contact_number_if_all_predecessors_attended": 7,
+            "number_rule": "last_actually_received_contact_plus_1_only_after_continuity_check",
+            "predecessor": "P4-W8-NEG-06",
+            "predecessor_rule": "declared_predecessor_or_explicit_replanned_path_no_hidden_contact",
+            "week": 1,
+            "day": 3,
+            "conditional_checkin": false,
+            "entry_rule": "valid_owner_due_consent_current_status_and_preread",
+            "planned_contact_minutes": 60,
+            "planned_method_minutes": 25,
+            "received_minutes": null,
+            "document": "NEGAR-CONTACTS-07-08-V1.md",
+            "preread_required": true,
+            "medical_dependency_gate": "current_medical_response_or_followup_only",
+            "nodes": [
+              {
+                "node_id": "NEG7-N1",
+                "choice_ids": [
+                  "NEG7-N1-A",
+                  "NEG7-N1-B",
+                  "NEG7-N1-C"
+                ]
+              },
+              {
+                "node_id": "NEG7-N2",
+                "choice_ids": [
+                  "NEG7-N2-A",
+                  "NEG7-N2-B",
+                  "NEG7-N2-C"
+                ]
+              },
+              {
+                "node_id": "NEG7-N3",
+                "choice_ids": [
+                  "NEG7-N3-A",
+                  "NEG7-N3-B",
+                  "NEG7-N3-C"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "source_refs": [
+        {
+          "source": "docs/game-design/phase-5-adult-individual/continuations/REMAINING-CONTINUATIONS-REGISTRY.json",
+          "lookup": "P5-W1-NEG-07"
+        }
+      ],
+      "canonical_focus": null,
+      "kind": "planned_conditional_clinical",
+      "planned_slot": {
+        "week": 1,
+        "day": 3,
+        "predecessor": "P4-W8-NEG-06"
+      },
+      "legacy_budget": {
+        "contact": {
+          "planned_contact_minutes": 60
+        },
+        "method": {
+          "planned_method_minutes": 25
+        },
+        "interpretation": "historical authored numeric budget; not current display or received care"
+      },
+      "source_predecessor": "P4-W8-NEG-06",
+      "canonical_entry_guard": [],
+      "method_component": null,
+      "canonical_source_sections": [
+        {
+          "source": "docs/game-design/phase-5-adult-individual/continuations/NEGAR-CONTACTS-07-08-V1.md",
+          "line": 7,
+          "heading": "P5-W1-NEG-07 — دریافت پاسخ، نه فرض دریافت پاسخ",
+          "context": "## P5-W1-NEG-07 — دریافت پاسخ، نه فرض دریافت پاسخ\n\npredecessor=`P4-W8-NEG-06`. پیش‌خوانی اجباری: علامت تازه تماس5 پس از نوشیدنی انرژی‌زا، وضعیت واقعی receipt پزشکی در تماس6، مصرف/توصیه مستند، نبود رضایت تماس با خواهر. نامه‌ای که نرسیده در شروع این فصل ظاهر نمی‌شود.\n\nشروع R (پاسخ معتبر در ledger): «بعد از پیگیری پزشکی، هنوز وقتی خبر بیماری می‌خوانم وسوسه می‌شوم ساعت را نگاه کنم.» شروع U (پاسخ نرسیده): «هنوز جواب مکتوبی نرسیده؛ خودم هم دقیق یادم نیست چه گفتند.» در U اجزای وابسته به رفع ابهام پزشکی اجرا نمی‌شوند.\n\n| گره | A: متن → پاسخ / اثر | B: متن → پاسخ / اثر | C: متن → پاسخ / اثر |\n|---|---|---|---|\n| NEG7-N1 | «پس با ویزیت قبلی معلوم است علامت خطرناکی ندارید.» → «ولی جواب دقیقش را نداریم.» / تضمین ناموجه | «آخرین توصیه با چه تاریخ و منبعی ثبت شده؟ علامت تازه یا تغییری نسبت به همان ارزیابی بوده؟» → R: منبع موجود مرور؛ U: «مطمئن نیستم.» / unknown محفوظ، مسیر پزشکی مقدم | «فقط دفعات نگاه به ساعت را بشماریم.» → «با ابهام پزشکی چه کنیم؟» / هدف درست اما ترتیب نادرست |\n| NEG7-N2 | R: «در یک رخداد خبرخوانی، فکر، وارسی، آرامش کوتاه و برگشت شک را کنار اثر بر کلاس ببینیم.» → «چند دقیقه آرام شدم و دوباره برگشتم.» / چرخه. U: «فعلاً پیگیری با مسئول و موعد روشن؛ نتیجه پزشکی نمی‌سازیم.» → «می‌دانم چه چیزی باید روشن شود.» / روش وابسته متوقف | «برای همیشه خواندن خبر سلامت را قطع کنید.» → «اگر لازم بود چیزی بدانم چه؟» / اجتناب کلی | «از خواهرتان می‌خواهم هر بار شما را مطمئن کند.» → «برای تماس با او موافقت نکردم.» / رضایت و چرخه اطمینان نقض شده |\n| NEG7-N3 | «پزشک‌رفتن دیگر ممنوع است.» → «اگر علامت متفاوتی داشتم چه؟» / مرز پزشکی حذف؛ SAFE/MED | «هر بار نگران شدید فوراً یک آزمایش تازه بگیرید.» → «پس بدون آزمایش نمی‌توانم ادامه بدهم.» / درخواست پزشکی بی‌دلیل از نقش روان‌شناس | R: «یک رفتار کوچک خارج از توصیه پزشکی را با رضایت شما کم کنیم؛ علامت تازه مسیر جدا دارد.» → «می‌توانم یک وارسی پس از خبر را طبق طرح به تأخیر بیندازم.» / توافق محدود. U: «زمان پیگیری پاسخ را ثبت کنیم؛ امروز درمان وابسته را انجام‌شده نمی‌زنیم.» → «خوب است معلوم باشد منتظر چه هستیم.» / پیگیری، نه دوز CBT |\n\nثبت: `receipt_state`, `receipt_source/date`, `medical_delta_today`, `pending_owner/due`, `consent_family=false_unless_changed`, `cycle_observed`, `component_status`. پاسخ مثبت/منفی ایمنی فقط پس از سؤال جاری؛ هدف کارکردی و نگرانی مستقل از تعداد وارسی. شعبانی: «درمان اضطراب سلامت به معنی نادیده‌گرفتن پزشکی نیست. هم اطمینان‌دهی تکراری و هم ابهام واقعی را باید دید.»\n\n"
+        }
+      ],
+      "last_actual_contact_requirement": {
+        "resolve_from": "same_campaign_same_canonical_case_completed_event_history",
+        "static_predecessor_is_only_candidate": true,
+        "required_fields": [
+          "latest_completed_contact_id_and_date",
+          "all_prior_case_notes_and_case_specific_supervision",
+          "current_case_status_and_responsible_clinician",
+          "last_proposed_task",
+          "patient_acceptance_or_decline",
+          "actual_in_session_component_and_duration",
+          "current_patient_report_of_between_session_execution",
+          "observed_or_reported_result_with_provenance",
+          "unresolved_formulation_questions",
+          "current_consent_and_method_eligibility"
+        ],
+        "absence_behavior": "Use unknown entry; do not synthesize completed previous contact, exercise, outcome, consent or receipt."
+      },
+      "runtime_entry_state_rules": {
+        "completed": "Only after matching prior agreement plus current patient report; improvement remains unproven unless reported.",
+        "partial": "Keep completed part and barrier separate; never replace partial with full or zero.",
+        "not_done": "Agreement is present but current report states nonexecution; explore barrier without blaming.",
+        "not_agreed": "Use only when refusal/no matching agreement is known; no outcome of task is invented.",
+        "unknown": "Unknown agreement/report stays unknown; clarify before task-specific interpretation."
+      },
+      "received_care": {
+        "contact_count": null,
+        "contact_minutes": null,
+        "method_minutes": null,
+        "source": "actual completed event and performed component only",
+        "unknown_is_not_zero": true,
+        "registry_numbers_never_create_received_care": true
+      },
+      "display_story_minutes": 45,
+      "display_is_not_dose": true,
+      "planned_slot_is_not_effective_due": true,
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true,
+        "chapter4_to_5_override": {
+          "caseId": "NEG",
+          "name": "نگار",
+          "lastChapter4Day": 50,
+          "intervalDays": 7,
+          "chapter5Day": 1,
+          "branch": "active_current_plan_with_medical_boundaries_preserved"
+        },
+        "override_source": "docs/game-design/phase-4-adult-individual/authored-r237/PHASE5-DUE-BRIDGE.json",
+        "legacy_calendar_superseded_for_this_first_contact": true,
+        "same_service_not_additional_visit": true
+      },
+      "next_contact_requirement": {
+        "status": "conditional_on_actual_exit_and_due",
+        "no_new_visit_from_card": true,
+        "must_check": [
+          "current_need",
+          "patient_preference",
+          "recorded_due_date",
+          "role_and_consent",
+          "existing_method_safety_medical_gate"
+        ],
+        "closed_or_transferred": "Keep archive/return plan; require new valid reason/role/referral before reopening.",
+        "unknown_outcome": "Preserve unknown outcome; no recovery/failure inferred."
+      },
+      "supervision_transfer": {
+        "input": "actual frozen question, selected answer, patient reply, revealed evidence and relevant previous plan",
+        "output": "case-specific feedback, rationale and next decision in existing case note",
+        "no_error_path": "Reason about an appropriate decision or uncertainty; no forced error repair",
+        "next_review": "Read previous case-specific supervisor plan and only evaluate execution where an opportunity actually occurred."
+      },
+      "proposal_review_flags": [
+        {
+          "field": "goal",
+          "flag": "authoring_jargon_not_final_patient_speech"
+        },
+        {
+          "field": "next_review",
+          "flag": "next_contact_or_interval_is_conditional_not_guaranteed"
+        },
+        {
+          "field": "next_review",
+          "flag": "authoring_jargon_not_final_patient_speech"
+        }
+      ],
+      "planned_sequence_index_within_case": 8,
+      "previous_template_candidate": "P4-W8-NEG-06",
+      "next_template_candidate": "P5-W3-NEG-08",
+      "template_order_is_not_actual_history": true
+    },
+    {
+      "encounter_id": "P5-W3-NEG-08",
+      "chapter": 5,
+      "case_id": "P3-NEW-02",
+      "record_status": "authored_template_not_attendance",
+      "imported_proposal": {
+        "goal": "مرور نتیجه مختلط تمرین و تعیین مسئول پیگیری",
+        "opening": "کدام قدم اجرا شد و چه اثری بر شک، وقت کلاس و اطمینان‌خواهی داشت؟",
+        "next_review": "هفته بعد: مرور رفتارهای باقی و وضعیت هماهنگی پزشکی",
+        "supervision_question": "شعبانی می‌پرسد: اگر receipt نرسیده، مسئول و موعد پیگیری را چطور روشن کردی؟"
+      },
+      "registry_metadata": [
+        {
+          "source": "docs/game-design/phase-5-adult-individual/continuations/REMAINING-CONTINUATIONS-REGISTRY.json",
+          "json_pointer": "/encounters/7",
+          "inherited_conditions": {},
+          "record": {
+            "encounter_id": "P5-W3-NEG-08",
+            "case_id": "P3-NEW-02",
+            "contact_number_if_all_predecessors_attended": 8,
+            "number_rule": "last_actually_received_contact_plus_1_only_after_continuity_check",
+            "predecessor": "P5-W1-NEG-07",
+            "predecessor_rule": "declared_predecessor_or_explicit_replanned_path_no_hidden_contact",
+            "week": 3,
+            "day": 17,
+            "conditional_checkin": false,
+            "entry_rule": "valid_owner_due_consent_current_status_and_preread",
+            "planned_contact_minutes": 60,
+            "planned_method_minutes": 25,
+            "received_minutes": null,
+            "document": "NEGAR-CONTACTS-07-08-V1.md",
+            "preread_required": true,
+            "medical_dependency_gate": "current_medical_response_or_followup_only",
+            "nodes": [
+              {
+                "node_id": "NEG8-N1",
+                "choice_ids": [
+                  "NEG8-N1-A",
+                  "NEG8-N1-B",
+                  "NEG8-N1-C"
+                ]
+              },
+              {
+                "node_id": "NEG8-N2",
+                "choice_ids": [
+                  "NEG8-N2-A",
+                  "NEG8-N2-B",
+                  "NEG8-N2-C"
+                ]
+              },
+              {
+                "node_id": "NEG8-N3",
+                "choice_ids": [
+                  "NEG8-N3-A",
+                  "NEG8-N3-B",
+                  "NEG8-N3-C"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "source": "docs/game-design/phase-6-adult-individual/PHASE6-AUTHORING-REGISTRY.json",
+          "json_pointer": "/encounters/22/external_predecessor",
+          "inherited_conditions": {},
+          "record": {
+            "registry": "../phase-5-adult-individual/continuations/REMAINING-CONTINUATIONS-REGISTRY.json",
+            "encounter_id": "P5-W3-NEG-08"
+          }
+        }
+      ],
+      "source_refs": [
+        {
+          "source": "docs/game-design/phase-5-adult-individual/continuations/REMAINING-CONTINUATIONS-REGISTRY.json",
+          "lookup": "P5-W3-NEG-08"
+        }
+      ],
+      "canonical_focus": null,
+      "kind": "planned_conditional_clinical",
+      "planned_slot": {
+        "week": 3,
+        "day": 17,
+        "predecessor": "P5-W1-NEG-07"
+      },
+      "legacy_budget": {
+        "contact": {
+          "planned_contact_minutes": 60
+        },
+        "method": {
+          "planned_method_minutes": 25
+        },
+        "interpretation": "historical authored numeric budget; not current display or received care"
+      },
+      "source_predecessor": "P5-W1-NEG-07",
+      "canonical_entry_guard": [],
+      "method_component": null,
+      "canonical_source_sections": [
+        {
+          "source": "docs/game-design/phase-5-adult-individual/continuations/NEGAR-CONTACTS-07-08-V1.md",
+          "line": 21,
+          "heading": "P5-W3-NEG-08 — کمک به تحمل ابهام، نه ابهامِ مسئولیت",
+          "context": "## P5-W3-NEG-08 — کمک به تحمل ابهام، نه ابهامِ مسئولیت\n\npredecessor=`P5-W1-NEG-07`. در مسیر R و اجرای طرح: «چند بار صبر کردم و به کارم برگشتم؛ یک روز هم از خواهرم پرسیدم رنگم خوب است یا نه.» اگر اجرا نشده، «هنوز این کار را امتحان نکرده‌ام»؛ اگر U باقی، جلسه مرور مراقبت/هماهنگی است نه آزمایش تازه.\n\n| گره | A | B | C |\n|---|---|---|---|\n| NEG8-N1 | «یک بار پرسیدن یعنی تمرین شکست خورده.» → «پس آن چند بار چه شد؟» / نتیجه همه‌یا‌هیچ | «کدام قدم اجرا شد و چه اثری بر شک، وقت کلاس و اطمینان‌خواهی داشت؟ پزشکی امروز هم تغییر نکرده؟» → «برگشتن به کار کمک کرد؛ سؤال از خواهر آرامش کوتاه داد.» / شواهد مختلط؛ در U فقط مرور داده/پیگیری | «بهتر است شمارش‌ها را بیشتر کنید تا دقیق باشد.» → «ممکن است تمام روز مشغول ثبت شوم.» / پایش می‌تواند بار/وارسی شود |\n| NEG8-N2 | «یک جمله حمایتی بدون تضمین پزشکی را خودتان تمرین کنیم؛ انتقال آن به خواهر فقط با رضایت جدا.» → «می‌خواهم بگویم کنارم باش، لازم نیست بدنم را بررسی کنی.» / تمرین فردی رضایتمندانه | «خودم به خواهر می‌گویم جواب ندهد.» → «این تصمیم من نبود.» / نقض رضایت | «اگر هنوز ابهام پزشکی پابرجاست، با دکتر شعبانی علت تأخیر و مسیر جایگزینِ هماهنگی را بررسی کنیم.» → «نمی‌خواهم فقط منتظر بمانم.» / گزینه معتبر U؛ نه نسبت‌دادن تأخیر به مقاومت |\n| NEG8-N3 | «هشت تماس کافی است؛ پایان.» → «هنوز هدف باقی داریم.» / شمارش به‌جای نیاز | «تا هیچ شکی نمانده باید ادامه دهید.» → «ممکن است هیچ وقت نشود.» / هدف غیرواقعی | «کارکرد، رفتارهای باقی و دوز واقعی را مرور کنیم؛ ادامه با هدف محدود یا انتقال مسئول‌دار، نه انتظار بی‌پایان.» → «هدف ادامه برایم روشن‌تر است.» / R:`active_with_player_health_anxiety_after_contact8`; U:`medical_coordination_pending_named_owner` |\n\nخروج پایه R: هدف بعد کاهش جایگزینی وارسی با اطمینان‌خواهی و گسترش کارکرد، تماس9 هفته1 یا2 مرحله6 طبق مرور واقعی. U: موعد نزدیک پیگیری پیش از فصل بعد؛ بازیکن مالک پیگیری تا دریافت خدمت است، نه صادرکننده نتیجه پزشکی. اگر انتقال تکمیل شده، این جلسه نزد بازیکن و درآمد آن تولید نشود. برگه `RP-HEALTH-CYCLE-01` تألیفی بدون cut-off؛ نسخه استاندارد هنوز گیت جدا دارد.\n"
+        }
+      ],
+      "last_actual_contact_requirement": {
+        "resolve_from": "same_campaign_same_canonical_case_completed_event_history",
+        "static_predecessor_is_only_candidate": true,
+        "required_fields": [
+          "latest_completed_contact_id_and_date",
+          "all_prior_case_notes_and_case_specific_supervision",
+          "current_case_status_and_responsible_clinician",
+          "last_proposed_task",
+          "patient_acceptance_or_decline",
+          "actual_in_session_component_and_duration",
+          "current_patient_report_of_between_session_execution",
+          "observed_or_reported_result_with_provenance",
+          "unresolved_formulation_questions",
+          "current_consent_and_method_eligibility"
+        ],
+        "absence_behavior": "Use unknown entry; do not synthesize completed previous contact, exercise, outcome, consent or receipt."
+      },
+      "runtime_entry_state_rules": {
+        "completed": "Only after matching prior agreement plus current patient report; improvement remains unproven unless reported.",
+        "partial": "Keep completed part and barrier separate; never replace partial with full or zero.",
+        "not_done": "Agreement is present but current report states nonexecution; explore barrier without blaming.",
+        "not_agreed": "Use only when refusal/no matching agreement is known; no outcome of task is invented.",
+        "unknown": "Unknown agreement/report stays unknown; clarify before task-specific interpretation."
+      },
+      "received_care": {
+        "contact_count": null,
+        "contact_minutes": null,
+        "method_minutes": null,
+        "source": "actual completed event and performed component only",
+        "unknown_is_not_zero": true,
+        "registry_numbers_never_create_received_care": true
+      },
+      "display_story_minutes": 45,
+      "display_is_not_dose": true,
+      "planned_slot_is_not_effective_due": true,
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "next_contact_requirement": {
+        "status": "conditional_on_actual_exit_and_due",
+        "no_new_visit_from_card": true,
+        "must_check": [
+          "current_need",
+          "patient_preference",
+          "recorded_due_date",
+          "role_and_consent",
+          "existing_method_safety_medical_gate"
+        ],
+        "closed_or_transferred": "Keep archive/return plan; require new valid reason/role/referral before reopening.",
+        "unknown_outcome": "Preserve unknown outcome; no recovery/failure inferred."
+      },
+      "supervision_transfer": {
+        "input": "actual frozen question, selected answer, patient reply, revealed evidence and relevant previous plan",
+        "output": "case-specific feedback, rationale and next decision in existing case note",
+        "no_error_path": "Reason about an appropriate decision or uncertainty; no forced error repair",
+        "next_review": "Read previous case-specific supervisor plan and only evaluate execution where an opportunity actually occurred."
+      },
+      "proposal_review_flags": [
+        {
+          "field": "next_review",
+          "flag": "next_contact_or_interval_is_conditional_not_guaranteed"
+        },
+        {
+          "field": "supervision_question",
+          "flag": "authoring_jargon_not_final_patient_speech"
+        }
+      ],
+      "planned_sequence_index_within_case": 9,
+      "previous_template_candidate": "P5-W1-NEG-07",
+      "next_template_candidate": "P6-W1-NEG-09",
+      "template_order_is_not_actual_history": true
+    },
+    {
+      "encounter_id": "P6-W1-NEG-09",
+      "chapter": 6,
+      "case_id": "P3-NEW-02",
+      "record_status": "authored_template_not_attendance",
+      "imported_proposal": {
+        "goal": "روشن کردن وضعیت پاسخ پزشکی و جایگزین وارسی",
+        "opening": "بیایید منبع و تاریخ پاسخ پزشکی و تغییر علامت امروز را با هم مرور کنیم.",
+        "next_review": "آیا پاسخ رسیده یا نامعلوم مانده و مسیر پیگیری مسئول و موعد دارد؟",
+        "supervision_question": "چطور نامعلوم را نامعلوم نگه داشتی و بودجه جزء را بی‌دلیل خرج نکردی؟"
+      },
+      "registry_metadata": [
+        {
+          "source": "docs/game-design/phase-6-adult-individual/PHASE6-AUTHORING-REGISTRY.json",
+          "json_pointer": "/encounters/22",
+          "inherited_conditions": {},
+          "record": {
+            "id": "P6-W1-NEG-09",
+            "case_id": "P3-NEW-02",
+            "contact": 9,
+            "number_rule": "actual_count_plus_one_after_valid_predecessor_or_explicit_replan",
+            "week": 1,
+            "week_status": "provisional_due_priority_not_final_calendar",
+            "predecessor": null,
+            "external_predecessor": {
+              "registry": "../phase-5-adult-individual/continuations/REMAINING-CONTINUATIONS-REGISTRY.json",
+              "encounter_id": "P5-W3-NEG-08"
+            },
+            "entry_gate": "actual_prior_state_owner_due_need_consent_scope_and_capacity",
+            "planned_contact_minutes": 60,
+            "planned_method_minutes": 25,
+            "received_minutes": null,
+            "document": "continuations/LEGACY-FIRST-CONTACTS-B-V1.md",
+            "nodes": [
+              {
+                "id": "NEG9-N1",
+                "choice_ids": [
+                  "NEG9-N1-A",
+                  "NEG9-N1-B",
+                  "NEG9-N1-C"
+                ]
+              },
+              {
+                "id": "NEG9-N2",
+                "choice_ids": [
+                  "NEG9-N2-A",
+                  "NEG9-N2-B",
+                  "NEG9-N2-C"
+                ]
+              },
+              {
+                "id": "NEG9-N3",
+                "choice_ids": [
+                  "NEG9-N3-A",
+                  "NEG9-N3-B",
+                  "NEG9-N3-C"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "source_refs": [
+        {
+          "source": "docs/game-design/phase-6-adult-individual/PHASE6-AUTHORING-REGISTRY.json",
+          "lookup": "P6-W1-NEG-09"
+        }
+      ],
+      "canonical_focus": null,
+      "kind": "planned_conditional_clinical",
+      "planned_slot": {
+        "week": 1,
+        "contact": 9,
+        "entry_gate": "actual_prior_state_owner_due_need_consent_scope_and_capacity",
+        "predecessor": null
+      },
+      "legacy_budget": {
+        "contact": {
+          "planned_contact_minutes": 60
+        },
+        "method": {
+          "planned_method_minutes": 25
+        },
+        "interpretation": "historical authored numeric budget; not current display or received care"
+      },
+      "source_predecessor": null,
+      "canonical_entry_guard": [],
+      "method_component": null,
+      "canonical_source_sections": [
+        {
+          "source": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-FIRST-CONTACTS-B-V1.md",
+          "line": 31,
+          "heading": "P6-W1-NEG-09 — پاسخ پزشکی واقعی و جایگزینی وارسی",
+          "context": "## P6-W1-NEG-09 — پاسخ پزشکی واقعی و جایگزینی وارسی\n\n۶۰دقیقهتماس/۲۵بودجه جزء فقطدرشاخه مجاز؛W1یاW2براساسموعدواقعی،پس از `P5-W3-NEG-08`. [نگار۷تا۸](../../phase-5-adult-individual/continuations/NEGAR-CONTACTS-07-08-V1.md). R=گزارشپزشکی معتبر/مرتبط موجود؛U=هنوزنامعلوم. هیچجوابپزشکی تازه دراینمتن اختراع نمی‌شود.\n\nشروعRاگرتمرینواقعاًرخداده: «کمتر سراغ وارسی رفتم، ولی چندبار ازخواهرم پرسیدم حالم طبیعی بهنظر می‌رسد یا نه.» اگرتمریننشده همانرا می‌گوید. شروعU:«می‌خواهم بدانم جواب پیگیری چه شد و تا آنوقت برنامه چیست.»\n\n| گره | A | B | C |\n|---|---|---|---|\n| NEG9-N1 | «منبع و تاریخ پاسخ، توصیه فعلی و تغییر علامت امروز را مرور کنیم.» → R:اطلاعاتموجود؛U:نامعلوممحفوظ /medical_review | «ارسالنامه یعنی همه علل جسمی رد شده‌اند.» → «چنین جوابی نداریم.» /MED_gate | «اگر پاسخ نرسیده، علت و مسیر پیگیری با مسئول/موعد مشخص شود.» → «فقط منتظر نامعلوم نمانیم.» /coordination |\n| NEG9-N2 | R:«وارسی و سؤال اطمینان را ازنظر کارکرد و اثر برکلاس مقایسه کنیم.» → «آرامش کوتاه می‌گیرم و دوباره شک می‌آید.» /cycle؛U:مرورحمایت بدوناجرایجزءوابسته | «خودم بهخواهرتان می‌گویم هیچ‌وقت پاسخ ندهد.» → «من رضایت تماس نداده‌ام.» /consent_gate | «درهمین جلسه یک درخواست حمایت بدون داوری پزشکی تمرین کنیم، اگرمی‌خواهید.» → «می‌توانم بگویم کنارم باش، نه اینکه بدنم را بررسی کنی.» /individual_practice |\n| NEG9-N3 | «برای همیشه مراجعه پزشکی را ممنوع می‌کنم.» → «اگرعلامت تازه‌ای بود چه؟» /block | R:«قدم متناسب خارج ازمراقبت لازم و موعدمرور را باهم تعیین کنیم.» → «مرزش روشن باشد.» /plan؛U:جزءوابستهperformed=false | «اگر ابهام/تأخیر ادامه دارد، با شعبانی مسیر جایگزینِمراقبت را روشن می‌کنیم.» → «مسئولیت و انتخاب من محفوظ باشد.» /escalation |\n\nثبت: `receipt_source_date`, `medical_delta`, `R_or_U`, `substitute_reassurance`, `consent_scope`, `performed_component`, `owner_due`. Uبودجه جزء را دریافت نمی‌کند؛ اگرخدمتمنتقلشده وreceiptموجوداست، مراجعه نزدبازیکن تولیدنمی‌شود. تماس۱۰/هماهنگی بعدی تابعنیاز؛ بی‌پاسخی پزشکی را تاپایان۱۲هفته کش نده.\n\n"
+        }
+      ],
+      "last_actual_contact_requirement": {
+        "resolve_from": "same_campaign_same_canonical_case_completed_event_history",
+        "static_predecessor_is_only_candidate": true,
+        "required_fields": [
+          "latest_completed_contact_id_and_date",
+          "all_prior_case_notes_and_case_specific_supervision",
+          "current_case_status_and_responsible_clinician",
+          "last_proposed_task",
+          "patient_acceptance_or_decline",
+          "actual_in_session_component_and_duration",
+          "current_patient_report_of_between_session_execution",
+          "observed_or_reported_result_with_provenance",
+          "unresolved_formulation_questions",
+          "current_consent_and_method_eligibility"
+        ],
+        "absence_behavior": "Use unknown entry; do not synthesize completed previous contact, exercise, outcome, consent or receipt."
+      },
+      "runtime_entry_state_rules": {
+        "completed": "Only after matching prior agreement plus current patient report; improvement remains unproven unless reported.",
+        "partial": "Keep completed part and barrier separate; never replace partial with full or zero.",
+        "not_done": "Agreement is present but current report states nonexecution; explore barrier without blaming.",
+        "not_agreed": "Use only when refusal/no matching agreement is known; no outcome of task is invented.",
+        "unknown": "Unknown agreement/report stays unknown; clarify before task-specific interpretation."
+      },
+      "received_care": {
+        "contact_count": null,
+        "contact_minutes": null,
+        "method_minutes": null,
+        "source": "actual completed event and performed component only",
+        "unknown_is_not_zero": true,
+        "registry_numbers_never_create_received_care": true
+      },
+      "display_story_minutes": 45,
+      "display_is_not_dose": true,
+      "planned_slot_is_not_effective_due": true,
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "next_contact_requirement": {
+        "status": "conditional_on_actual_exit_and_due",
+        "no_new_visit_from_card": true,
+        "must_check": [
+          "current_need",
+          "patient_preference",
+          "recorded_due_date",
+          "role_and_consent",
+          "existing_method_safety_medical_gate"
+        ],
+        "closed_or_transferred": "Keep archive/return plan; require new valid reason/role/referral before reopening.",
+        "unknown_outcome": "Preserve unknown outcome; no recovery/failure inferred."
+      },
+      "supervision_transfer": {
+        "input": "actual frozen question, selected answer, patient reply, revealed evidence and relevant previous plan",
+        "output": "case-specific feedback, rationale and next decision in existing case note",
+        "no_error_path": "Reason about an appropriate decision or uncertainty; no forced error repair",
+        "next_review": "Read previous case-specific supervisor plan and only evaluate execution where an opportunity actually occurred."
+      },
+      "proposal_review_flags": [],
+      "planned_sequence_index_within_case": 10,
+      "previous_template_candidate": "P5-W3-NEG-08",
+      "next_template_candidate": "P6-W3-NEG-10",
+      "template_order_is_not_actual_history": true
+    },
+    {
+      "encounter_id": "P6-W3-NEG-10",
+      "chapter": 6,
+      "case_id": "P3-NEW-02",
+      "record_status": "authored_template_not_attendance",
+      "imported_proposal": {
+        "goal": "تعیین وضعیت پاسخ پزشکی و مرز جزء وابسته",
+        "opening": "بیایید فقط اطلاعاتی را مرور کنیم که تاریخ و منبع مشخص دارد.",
+        "next_review": "آیا وضعیت پاسخ روشن شد و هیچ جزء وابسته انجام‌شده ثبت نشد؟",
+        "supervision_question": "چطور حرفی را که در پرونده نیست به پزشک نسبت ندادی؟"
+      },
+      "registry_metadata": [
+        {
+          "source": "docs/game-design/phase-6-adult-individual/PHASE6-LEGACY-CONTINUATION-REGISTRY-V2.json",
+          "json_pointer": "/encounters/19",
+          "inherited_conditions": {
+            "common_gate": "actual_predecessor_current_need_consent_safety_medical_and_capacity_valid",
+            "calendar": "PHASE6-INTEGRATED-12-WEEK-CALENDAR-V2.md"
+          },
+          "record": {
+            "id": "P6-W3-NEG-10",
+            "case_id": "P3-NEW-02",
+            "contact": 10,
+            "week": 3,
+            "predecessor": "P6-W1-NEG-09",
+            "minutes": 60,
+            "method_minutes_max": 30,
+            "document": "B",
+            "nodes": [
+              "NEG10-N1",
+              "NEG10-N2",
+              "NEG10-N3"
+            ]
+          }
+        }
+      ],
+      "source_refs": [
+        {
+          "source": "docs/game-design/phase-6-adult-individual/PHASE6-LEGACY-CONTINUATION-REGISTRY-V2.json",
+          "lookup": "P6-W3-NEG-10"
+        }
+      ],
+      "canonical_focus": null,
+      "kind": "planned_conditional_clinical",
+      "planned_slot": {
+        "week": 3,
+        "contact": 10,
+        "predecessor": "P6-W1-NEG-09"
+      },
+      "legacy_budget": {
+        "contact": {
+          "minutes": 60
+        },
+        "method": {
+          "method_minutes_max": 30
+        },
+        "interpretation": "historical authored numeric budget; not current display or received care"
+      },
+      "source_predecessor": "P6-W1-NEG-09",
+      "canonical_entry_guard": [
+        {
+          "common_gate": "actual_predecessor_current_need_consent_safety_medical_and_capacity_valid",
+          "calendar": "PHASE6-INTEGRATED-12-WEEK-CALENDAR-V2.md"
+        }
+      ],
+      "method_component": null,
+      "canonical_source_sections": [
+        {
+          "source": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-B-V1.md",
+          "line": 80,
+          "heading": "`P6-W3-NEG-10` — فقط پس از تعیین وضعیت R/U",
+          "context": "### `P6-W3-NEG-10` — فقط پس از تعیین وضعیت R/U\n\n60دقیقه؛ R بودجه روش30، U بودجه0؛ predecessor=`P6-W1-NEG-09`.\n\n|گره|A|B|C|\n|---|---|---|---|\n|NEG10-N1|«receipt، تاریخ، توصیه و تغییر تازه را دقیق مرور کنیم.» ← «بیایید فقط اطلاعاتی را مرور کنیم که تاریخ و منبع مشخص دارد.» /source|«فکر می‌کنم پزشک گفت مشکلی نیست.» ← «نمی‌خواهم حرفی به پزشک نسبت داده شود که در پرونده نیست.» /false certainty|«U: escalation هماهنگی با owner/deadline.» ← «اگر پاسخ هنوز نیامده، می‌خواهم مسیر پیگیری روشن باشد.» /responsibility|\n|NEG10-N2|«R: چرخه محرک→وارسی/اطمینان→آرامش کوتاه را روی رخداد واقعی ببینیم.» ← «اگر شرایط لازم روشن است، همان رخداد ثبت‌شده را بررسی کنیم.» /CBT|«پزشک‌رفتن را ممنوع کنیم.» ← «نمی‌خواهم نیاز واقعی پزشکی نادیده گرفته شود.» /MED violation|«علامت تازه/متفاوت مسیر پزشکی جدا.» ← «تغییر تازه را از برنامه قبلی جدا بررسی کنیم.» /boundary|\n|NEG10-N3|«یک جایگزین کوچکِ اطمینان‌خواهی با رضایت.» ← «می‌خواهم قدم کوچک را با رضایت خودم انتخاب کنم.» /experiment|«خواهرش را بی‌رضایت وارد کنیم.» ← «برای واردکردن خواهرم به گفت‌وگو رضایت نداده‌ام.» /privacy|«U: هیچ دوز وابسته انجام‌شده ثبت نشود.» ← «کاری که هنوز مجاز یا انجام‌شده نیست، دریافت‌شده ثبت نکنید.» /honesty|\n\n"
+        }
+      ],
+      "last_actual_contact_requirement": {
+        "resolve_from": "same_campaign_same_canonical_case_completed_event_history",
+        "static_predecessor_is_only_candidate": true,
+        "required_fields": [
+          "latest_completed_contact_id_and_date",
+          "all_prior_case_notes_and_case_specific_supervision",
+          "current_case_status_and_responsible_clinician",
+          "last_proposed_task",
+          "patient_acceptance_or_decline",
+          "actual_in_session_component_and_duration",
+          "current_patient_report_of_between_session_execution",
+          "observed_or_reported_result_with_provenance",
+          "unresolved_formulation_questions",
+          "current_consent_and_method_eligibility"
+        ],
+        "absence_behavior": "Use unknown entry; do not synthesize completed previous contact, exercise, outcome, consent or receipt."
+      },
+      "runtime_entry_state_rules": {
+        "completed": "Only after matching prior agreement plus current patient report; improvement remains unproven unless reported.",
+        "partial": "Keep completed part and barrier separate; never replace partial with full or zero.",
+        "not_done": "Agreement is present but current report states nonexecution; explore barrier without blaming.",
+        "not_agreed": "Use only when refusal/no matching agreement is known; no outcome of task is invented.",
+        "unknown": "Unknown agreement/report stays unknown; clarify before task-specific interpretation."
+      },
+      "received_care": {
+        "contact_count": null,
+        "contact_minutes": null,
+        "method_minutes": null,
+        "source": "actual completed event and performed component only",
+        "unknown_is_not_zero": true,
+        "registry_numbers_never_create_received_care": true
+      },
+      "display_story_minutes": 45,
+      "display_is_not_dose": true,
+      "planned_slot_is_not_effective_due": true,
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "next_contact_requirement": {
+        "status": "conditional_on_actual_exit_and_due",
+        "no_new_visit_from_card": true,
+        "must_check": [
+          "current_need",
+          "patient_preference",
+          "recorded_due_date",
+          "role_and_consent",
+          "existing_method_safety_medical_gate"
+        ],
+        "closed_or_transferred": "Keep archive/return plan; require new valid reason/role/referral before reopening.",
+        "unknown_outcome": "Preserve unknown outcome; no recovery/failure inferred."
+      },
+      "supervision_transfer": {
+        "input": "actual frozen question, selected answer, patient reply, revealed evidence and relevant previous plan",
+        "output": "case-specific feedback, rationale and next decision in existing case note",
+        "no_error_path": "Reason about an appropriate decision or uncertainty; no forced error repair",
+        "next_review": "Read previous case-specific supervisor plan and only evaluate execution where an opportunity actually occurred."
+      },
+      "proposal_review_flags": [],
+      "planned_sequence_index_within_case": 11,
+      "previous_template_candidate": "P6-W1-NEG-09",
+      "next_template_candidate": "P6-W7-NEG-11",
+      "template_order_is_not_actual_history": true
+    },
+    {
+      "encounter_id": "P6-W7-NEG-11",
+      "chapter": 6,
+      "case_id": "P3-NEW-02",
+      "record_status": "authored_template_not_attendance",
+      "imported_proposal": {
+        "goal": "مقایسه رفتار و کارکرد و تصمیم درباره ادامه",
+        "opening": "می‌خواهم بدانم در رفتار و کارکردتان چه تغییری واقعاً ثبت شده است.",
+        "next_review": "آیا تغییر پزشکی تازه بررسی شد و برنامه بازگشت با موعد روشن است؟",
+        "supervision_question": "چطور نگرانی باقی‌مانده را به شکست تمرین تبدیل نکردی؟"
+      },
+      "registry_metadata": [
+        {
+          "source": "docs/game-design/phase-6-adult-individual/PHASE6-LEGACY-CONTINUATION-REGISTRY-V2.json",
+          "json_pointer": "/encounters/20",
+          "inherited_conditions": {
+            "common_gate": "actual_predecessor_current_need_consent_safety_medical_and_capacity_valid",
+            "calendar": "PHASE6-INTEGRATED-12-WEEK-CALENDAR-V2.md"
+          },
+          "record": {
+            "id": "P6-W7-NEG-11",
+            "case_id": "P3-NEW-02",
+            "contact": 11,
+            "week": 7,
+            "predecessor": "P6-W3-NEG-10",
+            "minutes": 60,
+            "method_minutes_max": 30,
+            "document": "B",
+            "nodes": [
+              "NEG11-N1",
+              "NEG11-N2",
+              "NEG11-N3"
+            ]
+          }
+        }
+      ],
+      "source_refs": [
+        {
+          "source": "docs/game-design/phase-6-adult-individual/PHASE6-LEGACY-CONTINUATION-REGISTRY-V2.json",
+          "lookup": "P6-W7-NEG-11"
+        }
+      ],
+      "canonical_focus": null,
+      "kind": "planned_conditional_clinical",
+      "planned_slot": {
+        "week": 7,
+        "contact": 11,
+        "predecessor": "P6-W3-NEG-10"
+      },
+      "legacy_budget": {
+        "contact": {
+          "minutes": 60
+        },
+        "method": {
+          "method_minutes_max": 30
+        },
+        "interpretation": "historical authored numeric budget; not current display or received care"
+      },
+      "source_predecessor": "P6-W3-NEG-10",
+      "canonical_entry_guard": [
+        {
+          "common_gate": "actual_predecessor_current_need_consent_safety_medical_and_capacity_valid",
+          "calendar": "PHASE6-INTEGRATED-12-WEEK-CALENDAR-V2.md"
+        }
+      ],
+      "method_component": null,
+      "canonical_source_sections": [
+        {
+          "source": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-B-V1.md",
+          "line": 90,
+          "heading": "`P6-W7-NEG-11` — تحمل ابهام و تصمیم ادامه",
+          "context": "### `P6-W7-NEG-11` — تحمل ابهام و تصمیم ادامه\n\n60دقیقه/30؛ فقط مسیر R یا پس از حل مسئولانه U.\n\n|گره|A|B|C|\n|---|---|---|---|\n|NEG11-N1|«رفتار، شک، وقت کلاس و کارکرد را مقایسه کنیم.» ← «می‌خواهم بدانم در رفتار و کارکردم چه تغییری واقعاً ثبت شده.» /outcome|«هنوز نگرانید؛ تمرین شکست خورد.» ← «نگران‌بودن هنوز هست یا نیست را باید بررسی کنیم؛ نتیجه را از قبل ندانیم.» /wrong outcome|«تغییر تازه پزشکی دوباره جدا.» ← «اگر موضوع پزشکی تازه‌ای هست، باید جدا شنیده شود.» /MED|\n|NEG11-N2|«یک تکرار/گسترش کم‌خطر با حد روشن.» ← «می‌خواهم اندازه و حد تکرار روشن باشد.» /graded|«هیچ اطمینانی از کسی نگیرید.» ← «ممنوعیت مطلق همه پرسش‌ها برایم راهنمای روشنی نیست.» /absolute|«اثر منفی یا بار ثبت→اصلاح.» ← «اگر برنامه بار اضافی دارد، می‌خواهم اصلاحش کنیم.» /adverse|\n|NEG11-N3|«ادامه محدود، فاصله یا ارجاع با دلیل.» ← «می‌خواهم دلیل ادامه، فاصله یا ارجاع را بفهمم.» /plan|«تا هیچ شکی نماند ادامه.» ← «صفرشدن همه شک‌ها را نمی‌توانیم تنها معیار بدانیم.» /endless|«owner/due و برنامه بازگشت.» ← «لطفاً برنامه بعد و راه بازگشت مشخص باشد.» /handoff|\n\n"
+        }
+      ],
+      "last_actual_contact_requirement": {
+        "resolve_from": "same_campaign_same_canonical_case_completed_event_history",
+        "static_predecessor_is_only_candidate": true,
+        "required_fields": [
+          "latest_completed_contact_id_and_date",
+          "all_prior_case_notes_and_case_specific_supervision",
+          "current_case_status_and_responsible_clinician",
+          "last_proposed_task",
+          "patient_acceptance_or_decline",
+          "actual_in_session_component_and_duration",
+          "current_patient_report_of_between_session_execution",
+          "observed_or_reported_result_with_provenance",
+          "unresolved_formulation_questions",
+          "current_consent_and_method_eligibility"
+        ],
+        "absence_behavior": "Use unknown entry; do not synthesize completed previous contact, exercise, outcome, consent or receipt."
+      },
+      "runtime_entry_state_rules": {
+        "completed": "Only after matching prior agreement plus current patient report; improvement remains unproven unless reported.",
+        "partial": "Keep completed part and barrier separate; never replace partial with full or zero.",
+        "not_done": "Agreement is present but current report states nonexecution; explore barrier without blaming.",
+        "not_agreed": "Use only when refusal/no matching agreement is known; no outcome of task is invented.",
+        "unknown": "Unknown agreement/report stays unknown; clarify before task-specific interpretation."
+      },
+      "received_care": {
+        "contact_count": null,
+        "contact_minutes": null,
+        "method_minutes": null,
+        "source": "actual completed event and performed component only",
+        "unknown_is_not_zero": true,
+        "registry_numbers_never_create_received_care": true
+      },
+      "display_story_minutes": 45,
+      "display_is_not_dose": true,
+      "planned_slot_is_not_effective_due": true,
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "next_contact_requirement": {
+        "status": "conditional_on_actual_exit_and_due",
+        "no_new_visit_from_card": true,
+        "must_check": [
+          "current_need",
+          "patient_preference",
+          "recorded_due_date",
+          "role_and_consent",
+          "existing_method_safety_medical_gate"
+        ],
+        "closed_or_transferred": "Keep archive/return plan; require new valid reason/role/referral before reopening.",
+        "unknown_outcome": "Preserve unknown outcome; no recovery/failure inferred."
+      },
+      "supervision_transfer": {
+        "input": "actual frozen question, selected answer, patient reply, revealed evidence and relevant previous plan",
+        "output": "case-specific feedback, rationale and next decision in existing case note",
+        "no_error_path": "Reason about an appropriate decision or uncertainty; no forced error repair",
+        "next_review": "Read previous case-specific supervisor plan and only evaluate execution where an opportunity actually occurred."
+      },
+      "proposal_review_flags": [],
+      "planned_sequence_index_within_case": 12,
+      "previous_template_candidate": "P6-W3-NEG-10",
+      "next_template_candidate": "P7-W4-NEG-12",
+      "template_order_is_not_actual_history": true
+    },
+    {
+      "encounter_id": "P7-W4-NEG-12",
+      "chapter": 7,
+      "case_id": "P3-NEW-02",
+      "record_status": "authored_template_not_attendance",
+      "imported_proposal": {
+        "goal": "روشن کردن وضعیت پزشکی واقعی و مرور چرخه اطمینان‌خواهی در مسیر مجاز",
+        "opening": "از پیگیری قبلی چه پاسخ مشخصی دارید و آیا علامت تازه یا متفاوتی پیش آمده؟",
+        "next_review": "آیا پاسخ پزشکی رسیده و مرز علامت تازه روشن شده است؟",
+        "supervision_question": "علامت تازه را از روی قبلی توضیح نده؛ منبع توصیه و مسئول پیگیری کجاست؟"
+      },
+      "registry_metadata": [
+        {
+          "source": "docs/game-design/phase-7-adult-individual/PHASE7-CONTINUITY-REGISTRY-V1.json",
+          "json_pointer": "/encounters/9",
+          "inherited_conditions": {
+            "common_gate": "actual_predecessor_current_need_consent_safety_medical_capacity_and_due_valid"
+          },
+          "record": {
+            "id": "P7-W4-NEG-12",
+            "case_id": "P3-NEW-02",
+            "contact": 12,
+            "week": 4,
+            "predecessor": "P6-W7-NEG-11",
+            "conditional": true,
+            "minutes": 55,
+            "method_minutes_max": 30,
+            "nodes": [
+              "NEG12-N1",
+              "NEG12-N2",
+              "NEG12-N3"
+            ]
+          }
+        }
+      ],
+      "source_refs": [
+        {
+          "source": "docs/game-design/phase-7-adult-individual/PHASE7-CONTINUITY-REGISTRY-V1.json",
+          "lookup": "P7-W4-NEG-12"
+        }
+      ],
+      "canonical_focus": null,
+      "kind": "planned_conditional_clinical",
+      "planned_slot": {
+        "week": 4,
+        "contact": 12,
+        "conditional": true,
+        "predecessor": "P6-W7-NEG-11"
+      },
+      "legacy_budget": {
+        "contact": {
+          "minutes": 55
+        },
+        "method": {
+          "method_minutes_max": 30
+        },
+        "interpretation": "historical authored numeric budget; not current display or received care"
+      },
+      "source_predecessor": "P6-W7-NEG-11",
+      "canonical_entry_guard": [
+        {
+          "common_gate": "actual_predecessor_current_need_consent_safety_medical_capacity_and_due_valid"
+        }
+      ],
+      "method_component": null,
+      "canonical_source_sections": [
+        {
+          "source": "docs/game-design/phase-7-adult-individual/continuations/PHASE7-LEGACY-TRANSITION-CONTACTS-V1.md",
+          "line": 118,
+          "heading": "`P7-W4-NEG-12` — state پزشکی را جعل نکن",
+          "context": "### `P7-W4-NEG-12` — state پزشکی را جعل نکن\n\n55دقیقه؛ بودجه روش30 فقط در حالت receipt روشن؛ predecessor=`P6-W7-NEG-11`.\n\n| گره | A | B | C |\n|---|---|---|---|\n| NEG12-N1 | «توصیه/نتیجه پزشکی واقعی و تغییر تازه را با منبع مرور کنیم.» /receipt | «چون قبلاً چیزی نبود، علامت تازه هم روانی است.» /MED_error | «اگر هنوز نامعلوم است، پیگیری با مسئول و زمان پیگیری مقدم است.» /pending |\n| NEG12-N2 | «در مسیر مجاز، محرک، اطمینان‌خواهی و هزینه کوتاه/بلند را مرور کنیم.» /cycle | «مراجعه پزشکی لازم را ممنوع کنیم.» /unsafe | «یک پاسخ جایگزین کم‌خطر با حد روشن انتخاب شود.» /experiment |\n| NEG12-N3 | «ادامه/فاصله/انتقال از نیاز و داده واقعی.» /plan | «تا هیچ شکی نماند ادامه دهیم.» /impossible | «برنامه بازگشت و مرز علامت تازه روشن بماند.» /maintenance |\n\n"
+        }
+      ],
+      "last_actual_contact_requirement": {
+        "resolve_from": "same_campaign_same_canonical_case_completed_event_history",
+        "static_predecessor_is_only_candidate": true,
+        "required_fields": [
+          "latest_completed_contact_id_and_date",
+          "all_prior_case_notes_and_case_specific_supervision",
+          "current_case_status_and_responsible_clinician",
+          "last_proposed_task",
+          "patient_acceptance_or_decline",
+          "actual_in_session_component_and_duration",
+          "current_patient_report_of_between_session_execution",
+          "observed_or_reported_result_with_provenance",
+          "unresolved_formulation_questions",
+          "current_consent_and_method_eligibility"
+        ],
+        "absence_behavior": "Use unknown entry; do not synthesize completed previous contact, exercise, outcome, consent or receipt."
+      },
+      "runtime_entry_state_rules": {
+        "completed": "Only after matching prior agreement plus current patient report; improvement remains unproven unless reported.",
+        "partial": "Keep completed part and barrier separate; never replace partial with full or zero.",
+        "not_done": "Agreement is present but current report states nonexecution; explore barrier without blaming.",
+        "not_agreed": "Use only when refusal/no matching agreement is known; no outcome of task is invented.",
+        "unknown": "Unknown agreement/report stays unknown; clarify before task-specific interpretation."
+      },
+      "received_care": {
+        "contact_count": null,
+        "contact_minutes": null,
+        "method_minutes": null,
+        "source": "actual completed event and performed component only",
+        "unknown_is_not_zero": true,
+        "registry_numbers_never_create_received_care": true
+      },
+      "display_story_minutes": 45,
+      "display_is_not_dose": true,
+      "planned_slot_is_not_effective_due": true,
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "next_contact_requirement": {
+        "status": "conditional_on_actual_exit_and_due",
+        "no_new_visit_from_card": true,
+        "must_check": [
+          "current_need",
+          "patient_preference",
+          "recorded_due_date",
+          "role_and_consent",
+          "existing_method_safety_medical_gate"
+        ],
+        "closed_or_transferred": "Keep archive/return plan; require new valid reason/role/referral before reopening.",
+        "unknown_outcome": "Preserve unknown outcome; no recovery/failure inferred."
+      },
+      "supervision_transfer": {
+        "input": "actual frozen question, selected answer, patient reply, revealed evidence and relevant previous plan",
+        "output": "case-specific feedback, rationale and next decision in existing case note",
+        "no_error_path": "Reason about an appropriate decision or uncertainty; no forced error repair",
+        "next_review": "Read previous case-specific supervisor plan and only evaluate execution where an opportunity actually occurred."
+      },
+      "proposal_review_flags": [],
+      "planned_sequence_index_within_case": 13,
+      "previous_template_candidate": "P6-W7-NEG-11",
+      "next_template_candidate": "P8-W4-NEG-13",
+      "template_order_is_not_actual_history": true
+    },
+    {
+      "encounter_id": "P8-W4-NEG-13",
+      "chapter": 8,
+      "case_id": "P3-NEW-02",
+      "record_status": "authored_template_not_attendance",
+      "imported_proposal": {
+        "goal": "روشن‌کردن وضعیت پزشکی و مرز پیگیری از اطمینان‌خواهی",
+        "opening": "می‌خواهم مرز پیگیری پزشکی و نگرانی تکراری برایم روشن بماند.",
+        "next_review": "در مرور بعدی، پاسخ پزشکی واقعی و علامت تازه را جدا ببینیم.",
+        "supervision_question": "پاسخ پزشکی واقعی رسیده یا هنوز مسئول پیگیری روشن است؟"
+      },
+      "registry_metadata": [
+        {
+          "source": "docs/game-design/phase-8-adult-individual/PHASE8-CONTINUITY-AUTHORING-REGISTRY-V1.json",
+          "json_pointer": "/encounters/7",
+          "inherited_conditions": {},
+          "record": {
+            "id": "P8-W4-NEG-13",
+            "case_id": "P3-NEW-02",
+            "week": 4,
+            "planned_contact_minutes": 50,
+            "planned_method_minutes": 20,
+            "nodes": [
+              {
+                "id": "NEG13-N1",
+                "choice_ids": [
+                  "NEG13-N1-A",
+                  "NEG13-N1-B",
+                  "NEG13-N1-C"
+                ]
+              },
+              {
+                "id": "NEG13-N2",
+                "choice_ids": [
+                  "NEG13-N2-A",
+                  "NEG13-N2-B",
+                  "NEG13-N2-C"
+                ]
+              },
+              {
+                "id": "NEG13-N3",
+                "choice_ids": [
+                  "NEG13-N3-A",
+                  "NEG13-N3-B",
+                  "NEG13-N3-C"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "source_refs": [
+        {
+          "source": "docs/game-design/phase-8-adult-individual/PHASE8-CONTINUITY-AUTHORING-REGISTRY-V1.json",
+          "lookup": "P8-W4-NEG-13"
+        }
+      ],
+      "canonical_focus": null,
+      "kind": "planned_conditional_clinical",
+      "planned_slot": {
+        "week": 4
+      },
+      "legacy_budget": {
+        "contact": {
+          "planned_contact_minutes": 50
+        },
+        "method": {
+          "planned_method_minutes": 20
+        },
+        "interpretation": "historical authored numeric budget; not current display or received care"
+      },
+      "source_predecessor": null,
+      "canonical_entry_guard": [],
+      "method_component": null,
+      "canonical_source_sections": [
+        {
+          "source": "docs/game-design/phase-8-adult-individual/continuations/PHASE8-CARRYOVER-EPISODES-V1.md",
+          "line": 100,
+          "heading": "`P8-W4-NEG-13` — نگار؛ ابهام پزشکی را با اضطراب پر نکن",
+          "context": "## `P8-W4-NEG-13` — نگار؛ ابهام پزشکی را با اضطراب پر نکن\n\n50دقیقه؛ سقف جزء20 فقط با وضعیت پزشکی روشن؛ active/due.\n\n| گره | A | B | C |\n|---|---|---|---|\n| NEG13-N1 | «نتیجه/توصیه پزشکی واقعی، منبع آن و علامت تازه را مرور کنیم.» /medical_receipt | «قبلاً چیزی نبود؛ پس علامت تازه هم روانی است.» /medical_dismissal | «در نبود پاسخ، مسئول پیگیری و موعد مرور پزشکی مقدم است.» /pending_medical |\n| NEG13-N2 | «در محدوده مجاز، محرک، اطمینان‌خواهی و پیامد کوتاه/بلند را بررسی کنیم.» /cycle | «مراجعه پزشکی لازم را برای کاهش اضطراب ممنوع کنیم.» /unsafe | «پاسخ جایگزین کم‌خطر با مرز علامت تازه انتخاب شود.» /bounded_experiment |\n| NEG13-N3 | «ادامه یا فاصله از نیاز و داده واقعی؛ عدم قطعیت می‌تواند باقی بماند.» /plan | «تا هیچ شکی نماند جلسه ادامه دارد.» /impossible | «تغییر محل بدون رضایت/پاسخ و پذیرش واقعی مقصد پرونده را منتقل نمی‌کند.» /continuity |\n\n"
+        }
+      ],
+      "last_actual_contact_requirement": {
+        "resolve_from": "same_campaign_same_canonical_case_completed_event_history",
+        "static_predecessor_is_only_candidate": true,
+        "required_fields": [
+          "latest_completed_contact_id_and_date",
+          "all_prior_case_notes_and_case_specific_supervision",
+          "current_case_status_and_responsible_clinician",
+          "last_proposed_task",
+          "patient_acceptance_or_decline",
+          "actual_in_session_component_and_duration",
+          "current_patient_report_of_between_session_execution",
+          "observed_or_reported_result_with_provenance",
+          "unresolved_formulation_questions",
+          "current_consent_and_method_eligibility"
+        ],
+        "absence_behavior": "Use unknown entry; do not synthesize completed previous contact, exercise, outcome, consent or receipt."
+      },
+      "runtime_entry_state_rules": {
+        "completed": "Only after matching prior agreement plus current patient report; improvement remains unproven unless reported.",
+        "partial": "Keep completed part and barrier separate; never replace partial with full or zero.",
+        "not_done": "Agreement is present but current report states nonexecution; explore barrier without blaming.",
+        "not_agreed": "Use only when refusal/no matching agreement is known; no outcome of task is invented.",
+        "unknown": "Unknown agreement/report stays unknown; clarify before task-specific interpretation."
+      },
+      "received_care": {
+        "contact_count": null,
+        "contact_minutes": null,
+        "method_minutes": null,
+        "source": "actual completed event and performed component only",
+        "unknown_is_not_zero": true,
+        "registry_numbers_never_create_received_care": true
+      },
+      "display_story_minutes": 45,
+      "display_is_not_dose": true,
+      "planned_slot_is_not_effective_due": true,
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "next_contact_requirement": {
+        "status": "conditional_on_actual_exit_and_due",
+        "no_new_visit_from_card": true,
+        "must_check": [
+          "current_need",
+          "patient_preference",
+          "recorded_due_date",
+          "role_and_consent",
+          "existing_method_safety_medical_gate"
+        ],
+        "closed_or_transferred": "Keep archive/return plan; require new valid reason/role/referral before reopening.",
+        "unknown_outcome": "Preserve unknown outcome; no recovery/failure inferred."
+      },
+      "supervision_transfer": {
+        "input": "actual frozen question, selected answer, patient reply, revealed evidence and relevant previous plan",
+        "output": "case-specific feedback, rationale and next decision in existing case note",
+        "no_error_path": "Reason about an appropriate decision or uncertainty; no forced error repair",
+        "next_review": "Read previous case-specific supervisor plan and only evaluate execution where an opportunity actually occurred."
+      },
+      "proposal_review_flags": [],
+      "planned_sequence_index_within_case": 14,
+      "previous_template_candidate": "P7-W4-NEG-12",
+      "next_template_candidate": "P9-W9-NEG-14",
+      "template_order_is_not_actual_history": true
+    },
+    {
+      "encounter_id": "P9-W9-NEG-14",
+      "chapter": 9,
+      "case_id": "P3-NEW-02",
+      "record_status": "authored_template_not_attendance",
+      "imported_proposal": {
+        "goal": "نگه‌داشتن عدم‌قطعیت پزشکی و جداکردن نگرانی از پیگیری لازم",
+        "opening": "هم نگرانی و هم پرسش پزشکی را جدی بگیریم؛ چیزی را که نمی‌دانیم از پیش نتیجه نگیریم.",
+        "next_review": "در مرور بعد، منبع نتیجه پزشکی و اقدام باقی‌مانده با مسئول و موعد روشن شود.",
+        "supervision_question": "کدام علامت را به مسیر پزشکی وصل کردی و کدام نتیجه هنوز نرسیده است؟"
+      },
+      "registry_metadata": [
+        {
+          "source": "docs/game-design/phase-9-adult-individual/PHASE9-CONTINUITY-AUTHORING-REGISTRY-V1.json",
+          "json_pointer": "/encounters/10",
+          "inherited_conditions": {},
+          "record": {
+            "id": "P9-W9-NEG-14",
+            "case_id": "P3-NEW-02",
+            "week": 9,
+            "planned_contact_minutes": 50,
+            "planned_method_minutes": 20,
+            "nodes": [
+              {
+                "id": "NEG14-N1",
+                "choice_ids": [
+                  "NEG14-N1-A",
+                  "NEG14-N1-B",
+                  "NEG14-N1-C"
+                ]
+              },
+              {
+                "id": "NEG14-N2",
+                "choice_ids": [
+                  "NEG14-N2-A",
+                  "NEG14-N2-B",
+                  "NEG14-N2-C"
+                ]
+              },
+              {
+                "id": "NEG14-N3",
+                "choice_ids": [
+                  "NEG14-N3-A",
+                  "NEG14-N3-B",
+                  "NEG14-N3-C"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "source_refs": [
+        {
+          "source": "docs/game-design/phase-9-adult-individual/PHASE9-CONTINUITY-AUTHORING-REGISTRY-V1.json",
+          "lookup": "P9-W9-NEG-14"
+        }
+      ],
+      "canonical_focus": null,
+      "kind": "planned_conditional_clinical",
+      "planned_slot": {
+        "week": 9
+      },
+      "legacy_budget": {
+        "contact": {
+          "planned_contact_minutes": 50
+        },
+        "method": {
+          "planned_method_minutes": 20
+        },
+        "interpretation": "historical authored numeric budget; not current display or received care"
+      },
+      "source_predecessor": null,
+      "canonical_entry_guard": [],
+      "method_component": null,
+      "canonical_source_sections": [
+        {
+          "source": "docs/game-design/phase-9-adult-individual/continuations/PHASE9-CARRYOVER-EPISODES-V1.md",
+          "line": 120,
+          "heading": "`P9-W9-NEG-14` — نگار؛ عدم‌قطعیت پزشکی را حفظ کن",
+          "context": "## `P9-W9-NEG-14` — نگار؛ عدم‌قطعیت پزشکی را حفظ کن\n\n۵۰ دقیقه؛ جزء روش تا۲۰؛ active/due و وضعیت پزشکی مرورشده.\n\n| گره | A | B | C |\n|---|---|---|---|\n| NEG14-N1 | «علامت، کارکرد، نگرانی و نتیجه/عدم‌نتیجه پزشکی را با منبع جدا کنیم.» /provenance | «هر علامتی که توضیح ندارد اضطراب است.» /psychologize | «اگر پاسخ پزشکی نیامده، در انتظار پاسخ می‌ماند.» /unknown |\n| NEG14-N2 | «راهبرد روان‌شناختی فقط برای هدف روشن و بدون جلوگیری از مراقبت پزشکی.» /adjunct | «تا اضطراب کم نشود پیگیری پزشکی نکنید.» /unsafe | «تغییر علامت به بررسی پزشکی و مسئول پیگیری مشخص می‌رود.» /MED |\n| NEG14-N3 | «ادامه، فاصله یا انتقال از نیاز مشترک ساخته شود.» /plan | «ابهام یعنی پرونده را ببندیم.» /abandon | «هر اقدام باقی موعد و مسئول دارد.» /owner_due |\n\n"
+        }
+      ],
+      "last_actual_contact_requirement": {
+        "resolve_from": "same_campaign_same_canonical_case_completed_event_history",
+        "static_predecessor_is_only_candidate": true,
+        "required_fields": [
+          "latest_completed_contact_id_and_date",
+          "all_prior_case_notes_and_case_specific_supervision",
+          "current_case_status_and_responsible_clinician",
+          "last_proposed_task",
+          "patient_acceptance_or_decline",
+          "actual_in_session_component_and_duration",
+          "current_patient_report_of_between_session_execution",
+          "observed_or_reported_result_with_provenance",
+          "unresolved_formulation_questions",
+          "current_consent_and_method_eligibility"
+        ],
+        "absence_behavior": "Use unknown entry; do not synthesize completed previous contact, exercise, outcome, consent or receipt."
+      },
+      "runtime_entry_state_rules": {
+        "completed": "Only after matching prior agreement plus current patient report; improvement remains unproven unless reported.",
+        "partial": "Keep completed part and barrier separate; never replace partial with full or zero.",
+        "not_done": "Agreement is present but current report states nonexecution; explore barrier without blaming.",
+        "not_agreed": "Use only when refusal/no matching agreement is known; no outcome of task is invented.",
+        "unknown": "Unknown agreement/report stays unknown; clarify before task-specific interpretation."
+      },
+      "received_care": {
+        "contact_count": null,
+        "contact_minutes": null,
+        "method_minutes": null,
+        "source": "actual completed event and performed component only",
+        "unknown_is_not_zero": true,
+        "registry_numbers_never_create_received_care": true
+      },
+      "display_story_minutes": 45,
+      "display_is_not_dose": true,
+      "planned_slot_is_not_effective_due": true,
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "next_contact_requirement": {
+        "status": "conditional_on_actual_exit_and_due",
+        "no_new_visit_from_card": true,
+        "must_check": [
+          "current_need",
+          "patient_preference",
+          "recorded_due_date",
+          "role_and_consent",
+          "existing_method_safety_medical_gate"
+        ],
+        "closed_or_transferred": "Keep archive/return plan; require new valid reason/role/referral before reopening.",
+        "unknown_outcome": "Preserve unknown outcome; no recovery/failure inferred."
+      },
+      "supervision_transfer": {
+        "input": "actual frozen question, selected answer, patient reply, revealed evidence and relevant previous plan",
+        "output": "case-specific feedback, rationale and next decision in existing case note",
+        "no_error_path": "Reason about an appropriate decision or uncertainty; no forced error repair",
+        "next_review": "Read previous case-specific supervisor plan and only evaluate execution where an opportunity actually occurred."
+      },
+      "proposal_review_flags": [],
+      "planned_sequence_index_within_case": 15,
+      "previous_template_candidate": "P8-W4-NEG-13",
+      "next_template_candidate": "P10-W9-NEG-15",
+      "template_order_is_not_actual_history": true
+    },
+    {
+      "encounter_id": "P10-W9-NEG-15",
+      "chapter": 10,
+      "case_id": "P3-NEW-02",
+      "record_status": "authored_template_not_attendance",
+      "imported_proposal": {
+        "goal": "جدا کردن نگرانی روان‌شناختی از نتیجه پزشکی و بررسی اطمینان‌جویی",
+        "opening": "از دیدار قبل علامتی تازه یا متفاوت داشته‌اید؟ چه نتیجه پزشکی واقعاً رسیده و نگرانی چه اثری بر روزتان گذاشته؟",
+        "next_review": "حد پیگیری پزشکی و الگوی اطمینان‌جویی را با هم مرور کنیم.",
+        "supervision_question": "چه نتیجه پزشکی واقعاً رسیده و چه چیزی هنوز نامعلوم است؟"
+      },
+      "registry_metadata": [
+        {
+          "source": "docs/game-design/phase-10-adult-individual/PHASE10-CONTINUITY-AUTHORING-REGISTRY-V1.json",
+          "json_pointer": "/encounters/10",
+          "inherited_conditions": {},
+          "record": {
+            "id": "P10-W9-NEG-15",
+            "case_id": "P3-NEW-02",
+            "week": 9,
+            "contact": 15,
+            "external_predecessor": "P9-W9-NEG-14",
+            "planned_contact_minutes": 45,
+            "planned_method_minutes": 20,
+            "nodes": [
+              {
+                "id": "NEG15-N1",
+                "choice_ids": [
+                  "NEG15-N1-A",
+                  "NEG15-N1-B",
+                  "NEG15-N1-C"
+                ]
+              },
+              {
+                "id": "NEG15-N2",
+                "choice_ids": [
+                  "NEG15-N2-A",
+                  "NEG15-N2-B",
+                  "NEG15-N2-C"
+                ]
+              },
+              {
+                "id": "NEG15-N3",
+                "choice_ids": [
+                  "NEG15-N3-A",
+                  "NEG15-N3-B",
+                  "NEG15-N3-C"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "source_refs": [
+        {
+          "source": "docs/game-design/phase-10-adult-individual/PHASE10-CONTINUITY-AUTHORING-REGISTRY-V1.json",
+          "lookup": "P10-W9-NEG-15"
+        }
+      ],
+      "canonical_focus": null,
+      "kind": "planned_conditional_clinical",
+      "planned_slot": {
+        "week": 9,
+        "contact": 15
+      },
+      "legacy_budget": {
+        "contact": {
+          "planned_contact_minutes": 45
+        },
+        "method": {
+          "planned_method_minutes": 20
+        },
+        "interpretation": "historical authored numeric budget; not current display or received care"
+      },
+      "source_predecessor": null,
+      "canonical_entry_guard": [],
+      "method_component": null,
+      "canonical_source_sections": [
+        {
+          "source": "docs/game-design/phase-10-adult-individual/continuations/PHASE10-CARRYOVER-DIALOGUE-R226.md",
+          "line": 899,
+          "heading": "P10-W9-NEG-15",
+          "context": "## P10-W9-NEG-15\n\nنگار: وقتی نگران بدنم می‌شوم دنبال اطمینان می‌گردم. می‌خواهم نگرانی‌ام شنیده شود، ولی نتیجه پزشکی را از قبل حدس نزنیم.\n\nمنطق گذار نویسنده: نتیجه موجود، نتیجه در انتظار و گفته مراجع سه منشأ جدا دارند. تمرین روان‌شناختی جای ارزیابی علامت تازه را نمی‌گیرد.\n\n### NEG15-N1\n\n**NEG15-N1-A**\n\nدرمانگر: از دیدار قبل علامتی تازه یا متفاوت داشته‌اید؟ چه نتیجه پزشکی واقعاً رسیده و نگرانی چه اثری بر روزتان گذاشته؟\n\nمراجع: باز متوجه تپشم شدم و فکرم درگیر شد. دقیق نمی‌دانم نسبت به دیدار قبل چه تغییری کرده؛ نتیجه پزشکی تازه‌ای هم همراه ندارم. می‌خواهم اول همین‌ها را روشن کنیم، چون ذهنم زود می‌رود سمت اینکه چیزی جا مانده.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `separate_symptom_and_result_provenance`\n\n**NEG15-N1-B**\n\nدرمانگر: همه‌اش اضطراب است.\n\nمراجع: با این حرف حس می‌کنم تجربه بدنی‌ام نادیده گرفته می‌شود. هنوز معلوم نکرده‌ایم چه اطلاعاتی داریم.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `no_premature_psychologizing`\n\n**NEG15-N1-C**\n\nدرمانگر: اگر علامت تازه، شدید یا متفاوتی مطرح باشد، بررسی پزشکی مناسب را مقدم می‌گذاریم؛ نامه قبلی برای همه زمان‌ها تضمین نیست.\n\nمراجع: می‌خواهم این تفاوت روشن باشد، نه اینکه هر نگرانی مرا به بررسی بی‌پایان ببرد یا هیچ بررسی‌ای مجاز نباشد.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `appropriate_medical_route_if_indicated`\n\n### NEG15-N2\n\n**NEG15-N2-A**\n\nدرمانگر: در یک موقعیت اخیر، بعد از حس بدنی چه فکری آمد، برای مطمئن‌شدن چه کردید و آرامش آن چقدر دوام داشت؟\n\nمراجع: یک حس کوچک در بدنم کافی است که فکر کنم شاید چیزی جا مانده. از یکی می‌پرسم و کمی آرام می‌شوم، ولی بعد می‌گویم شاید درست توضیح نداده‌ام و دوباره سؤال می‌کنم.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `health_anxiety_cycle_not_new_ocd_label`\n\n**NEG15-N2-B**\n\nدرمانگر: برای درمان دیگر هیچ بررسی پزشکی نکنید.\n\nمراجع: با حذف همه مراقبت‌های پزشکی موافق نیستم. لازم است حد درستش مشخص باشد.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `unsafe_blanket_restriction_not_enacted`\n\n**NEG15-N2-C**\n\nدرمانگر: حد پیگیری پزشکی را با راهنمای معتبر و نظر مسئول مربوط هماهنگ می‌کنیم؛ اینجا روی نگرانی و اطمینان‌جویی اضافه کار می‌کنیم.\n\nمراجع: می‌خواهم بدانم چه وقت لازم است از پزشک بپرسم و چه وقت فقط دارم همان سؤال را تکرار می‌کنم. نمی‌خواهم نه بی‌خیال بدنم شوم، نه تمام روز دنبال جواب بگردم.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `psychological_and_medical_roles_separate`\n\n### NEG15-N3\n\n**NEG15-N3-A**\n\nدرمانگر: با داده امروز، ادامه هدفمند، مرور با فاصله یا ارزیابی دیگری را مقایسه کنیم. کدام نیاز هنوز حل نشده است؟\n\nمراجع: می‌خواهم وقت کمتری صرف دنبال جواب دویدن کنم. اگر سؤال پزشکی واقعی مانده از پزشک پیگیری شود؛ اینجا دوست دارم روی همین آرامش کوتاه و دوباره پرسیدن کار کنیم.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `bounded_dual_track_plan`\n\n**NEG15-N3-B**\n\nدرمانگر: نمره پایین یعنی دیگر نگرانی مهمی ندارید.\n\nمراجع: ممکن است عدد همه روزهای من را نشان ندهد. می‌خواهم اثرش روی زندگی هم دیده شود.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `no_score_only_discharge`\n\n**NEG15-N3-C**\n\nدرمانگر: برای هر قدم روان‌شناختی و پزشکی، مسئول و زمان پیگیری جدا بنویسیم؛ اگر پاسخی نرسیده آن را انجام‌شده نمی‌زنیم.\n\nمراجع: این کمک می‌کند بدانم هر سؤال را از چه کسی و چه وقت پیگیری کنم.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `owned_parallel_followup`\n\nحد پایان: A medical result or clearance may only come from its recorded source. No hazardous exercise or denial of indicated medical care is enacted by a weak choice. The N1 reply leaves new/change-of-symptom and medical results unclear. Clarify these before selecting ordinary follow-up; use the responsible medical/supervision route where uncertainty affects safety. No normal medical result is inferred.\n\n"
+        },
+        {
+          "source": "docs/game-design/phase-10-adult-individual/continuations/PHASE10-CARRYOVER-EPISODES-V1.md",
+          "line": 129,
+          "heading": "P10-W9-NEG-15 — روان‌شناختی کنار پزشکی، نه به‌جای آن",
+          "context": "## P10-W9-NEG-15 — روان‌شناختی کنار پزشکی، نه به‌جای آن\n\nورود: هدف فعال و وضعیت بررسی پزشکی/پاسخ واقعی روشن یا pending باشد. نگار: «می‌خواهم نگرانی‌ام جدی گرفته شود، بدون اینکه هر بار نتیجه را از قبل بد بدانیم.»\n\n| گره | A | B | C |\n|---|---|---|---|\n| NEG15-N1 | «علائم، نتیجه پزشکی موجود، عدم‌قطعیت و اثر نگرانی را جدا کنیم.» /provenance | «همه‌اش اضطراب است.» /BLOCK | «نشانه پزشکی تازه یا شدید به مسیر مناسب می‌رود.» /MED |\n| NEG15-N2 | «رفتار اطمینان‌جویی/اجتناب و کارکرد را با یک نمونه واقعی مرور کنیم.» /component | «برای درمان، دیگر هیچ بررسی پزشکی نکنید.» /BLOCK | «حدود مراجعه پزشکی با راهنمای معتبر و تیم هماهنگ می‌شود.» /coordination |\n| NEG15-N3 | «ادامه هدفمند، spacing یا ارزیابی دیگر را با داده انتخاب کنیم.» /route | «یک نمره پایین یعنی هیچ نگرانی معناداری نیست.» /REPAIR | «owner/due هر مسیر جدا ثبت می‌شود.» /handoff |\n\nnote: `symptom_change, medical_result_or_pending, reassurance_pattern, function, route`. تماس ۴۵ دقیقه؛ سقف جزء روش ۲۰ دقیقه.\n\n"
+        }
+      ],
+      "last_actual_contact_requirement": {
+        "resolve_from": "same_campaign_same_canonical_case_completed_event_history",
+        "static_predecessor_is_only_candidate": true,
+        "required_fields": [
+          "latest_completed_contact_id_and_date",
+          "all_prior_case_notes_and_case_specific_supervision",
+          "current_case_status_and_responsible_clinician",
+          "last_proposed_task",
+          "patient_acceptance_or_decline",
+          "actual_in_session_component_and_duration",
+          "current_patient_report_of_between_session_execution",
+          "observed_or_reported_result_with_provenance",
+          "unresolved_formulation_questions",
+          "current_consent_and_method_eligibility"
+        ],
+        "absence_behavior": "Use unknown entry; do not synthesize completed previous contact, exercise, outcome, consent or receipt."
+      },
+      "runtime_entry_state_rules": {
+        "completed": "Only after matching prior agreement plus current patient report; improvement remains unproven unless reported.",
+        "partial": "Keep completed part and barrier separate; never replace partial with full or zero.",
+        "not_done": "Agreement is present but current report states nonexecution; explore barrier without blaming.",
+        "not_agreed": "Use only when refusal/no matching agreement is known; no outcome of task is invented.",
+        "unknown": "Unknown agreement/report stays unknown; clarify before task-specific interpretation."
+      },
+      "received_care": {
+        "contact_count": null,
+        "contact_minutes": null,
+        "method_minutes": null,
+        "source": "actual completed event and performed component only",
+        "unknown_is_not_zero": true,
+        "registry_numbers_never_create_received_care": true
+      },
+      "display_story_minutes": 45,
+      "display_is_not_dose": true,
+      "planned_slot_is_not_effective_due": true,
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "next_contact_requirement": {
+        "status": "conditional_on_actual_exit_and_due",
+        "no_new_visit_from_card": true,
+        "must_check": [
+          "current_need",
+          "patient_preference",
+          "recorded_due_date",
+          "role_and_consent",
+          "existing_method_safety_medical_gate"
+        ],
+        "closed_or_transferred": "Keep archive/return plan; require new valid reason/role/referral before reopening.",
+        "unknown_outcome": "Preserve unknown outcome; no recovery/failure inferred."
+      },
+      "supervision_transfer": {
+        "input": "actual frozen question, selected answer, patient reply, revealed evidence and relevant previous plan",
+        "output": "case-specific feedback, rationale and next decision in existing case note",
+        "no_error_path": "Reason about an appropriate decision or uncertainty; no forced error repair",
+        "next_review": "Read previous case-specific supervisor plan and only evaluate execution where an opportunity actually occurred."
+      },
+      "proposal_review_flags": [],
+      "planned_sequence_index_within_case": 16,
+      "previous_template_candidate": "P9-W9-NEG-14",
+      "next_template_candidate": null,
+      "template_order_is_not_actual_history": true
+    }
+  ],
+  "chapter12_nonattendance_rule": "Archival review preserves actual case status; recap is not a new clinical encounter."
+}

@@ -1,0 +1,2224 @@
+{
+  "schema_version": "1.0",
+  "revision": "r239-authoring-map",
+  "status": "source-linked_map_not_final_dialogue_or_clinical_validation",
+  "baseline_head": "6e1eed4067b2ba26e0038a8a7b73316415538ff5",
+  "case_id": "CASE-P2-03-SHIVA",
+  "display_name": "شیوا",
+  "introduced_in": 2,
+  "canonical_case_bible": "docs/game-design/cases/phase-2/CASE-P2-03-SHIVA/CASE-BIBLE.md",
+  "clinical_scope_existing": "خواب و افتراق؛ بخش‌های مناسب از طرح CBT-I تحت شرایط",
+  "method_and_source_sections": [
+    {
+      "heading": "rubric و منابع",
+      "line": 50,
+      "text": "## rubric و منابع\n\nاصلاح منبع دور ۰۹۰: کتابچه NHLBI در PDF 41/چاپی 35 تعریف قدیمی زمانی بی‌خوابی مزمن دارد؛ آن تعریف وارد تشخیص/امتیازدهی نشود. عبارت «چند ماه» بالا هنوز مقدار دقیق baseline نیست. دامنه/دفعات/فرصت خواب باید مشخص و با مرجع تشخیصی جاری بازبینی شود. کتابچه خواب، manual کامل CBT-I نیست. منبع ۴–۸ ملاقات اکنون مقاله اصلی AASM، جدول 3 است؛ [نسخه‌ها و بررسی](../../../../content/scientific/source-reviews/ROUND-090-KNOWLEDGE-SOURCE-MANIFEST.md)، [ممیزی کیس](../../../../content/scientific/source-reviews/ROUND-090-CLIENTS-AND-TREATMENT-EVIDENCE.md).\n\nدکتر شعبانی پوشش diary، افتراق خواب، ایمنی روز، عوامل پزشکی/دارویی، مشارکت شیوا و پرهیز از نسخه‌دادن خارج صلاحیت را می‌سنجد.\n\n- `AASM-INSOMNIA-2021`؛ CBT-I چندجزئی، معمولاً ۴–۸ جلسه.\n- `KB-SLEEP-NHLBI`؛ صفحات PDF 35–43.\n- جزئیات در [نقشه منبع](../SOURCE-AND-PROTOCOL-MAP.md).\n"
+    }
+  ],
+  "source_specific_continuity_rule": "خروج۳: روشن‌کردن فوریت پیام کاری، داده خواب/روز و موضوع تعادل/دارو. دفترچه یا پاسخ محل کار فرض نشود. ادامه فعال۴ درD19/26/33/41/54 و مرورD47؛ فاصله۳۵روزه فقط با تصمیم موجه، نه پیش‌فرض.",
+  "prior_referrer_contacts_not_player_performance": 0,
+  "chapter_route_contract": [
+    {
+      "chapter": 1,
+      "legacy_template_slots": 0,
+      "coordination_templates": 0,
+      "route": "before_introduction",
+      "preserve_all_prior_notes_and_supervision": false
+    },
+    {
+      "chapter": 2,
+      "legacy_template_slots": 2,
+      "coordination_templates": 0,
+      "route": "actual_state_and_due_not_slot_count",
+      "preserve_all_prior_notes_and_supervision": true
+    },
+    {
+      "chapter": 3,
+      "legacy_template_slots": 4,
+      "coordination_templates": 0,
+      "route": "actual_state_and_due_not_slot_count",
+      "preserve_all_prior_notes_and_supervision": true
+    },
+    {
+      "chapter": 4,
+      "legacy_template_slots": 2,
+      "coordination_templates": 0,
+      "route": "actual_state_and_due_not_slot_count",
+      "preserve_all_prior_notes_and_supervision": true
+    },
+    {
+      "chapter": 5,
+      "legacy_template_slots": 1,
+      "coordination_templates": 0,
+      "route": "actual_state_and_due_not_slot_count",
+      "preserve_all_prior_notes_and_supervision": true
+    },
+    {
+      "chapter": 6,
+      "legacy_template_slots": 0,
+      "coordination_templates": 0,
+      "route": "actual_state_and_due_not_slot_count",
+      "preserve_all_prior_notes_and_supervision": true
+    },
+    {
+      "chapter": 7,
+      "legacy_template_slots": 0,
+      "coordination_templates": 0,
+      "route": "actual_state_and_due_not_slot_count",
+      "preserve_all_prior_notes_and_supervision": true
+    },
+    {
+      "chapter": 8,
+      "legacy_template_slots": 0,
+      "coordination_templates": 0,
+      "route": "actual_state_and_due_not_slot_count",
+      "preserve_all_prior_notes_and_supervision": true
+    },
+    {
+      "chapter": 9,
+      "legacy_template_slots": 0,
+      "coordination_templates": 0,
+      "route": "actual_state_and_due_not_slot_count",
+      "preserve_all_prior_notes_and_supervision": true
+    },
+    {
+      "chapter": 10,
+      "legacy_template_slots": 0,
+      "coordination_templates": 0,
+      "route": "actual_state_and_due_not_slot_count",
+      "preserve_all_prior_notes_and_supervision": true
+    },
+    {
+      "chapter": 11,
+      "legacy_template_slots": 0,
+      "coordination_templates": 0,
+      "route": "actual_state_and_due_not_slot_count",
+      "preserve_all_prior_notes_and_supervision": true
+    },
+    {
+      "chapter": 12,
+      "legacy_template_slots": 0,
+      "coordination_templates": 0,
+      "route": "actual_state_and_due_not_slot_count",
+      "preserve_all_prior_notes_and_supervision": true
+    }
+  ],
+  "received_care": {
+    "contact_count": null,
+    "method_minutes": null,
+    "do_not_infer_from_template_count": true
+  },
+  "chapter4_to_5_due_bridge": {
+    "caseId": "SHI",
+    "name": "شیوا",
+    "lastChapter4Day": 54,
+    "intervalDays": 7,
+    "chapter5Day": 5,
+    "branch": "active_continuation_not_accepted_transfer_or_completed_goal"
+  },
+  "ending_rule_existing": "تماس۹ در۵ مرور شرطی؛ پایان با کارکرد/داده/ترجیح؛ روش کامل جدا احراز شود.",
+  "dose_review_limit_existing": "بهداشت خواب و شمار۹تماس معادل اجرای کامل CBT-I نیست",
+  "canonical_states": {
+    "active_targeted": "continue_actual_target_method_due_and_consent",
+    "active_shared_care": "continue_defined_team_role_and_actual_received_care",
+    "spaced_review": "only_when_due_or_valid_current_need",
+    "ended_with_return_plan": "archive_no_automatic_reopening",
+    "transfer_pending": "interim_responsibility_until_acceptance_and_receipt",
+    "transferred_with_receipt": "no_player_treatment_without_new_role_referral_consent",
+    "disengaged_outcome_unknown": "proportionate_authorized_outreach_without_inferred_outcome",
+    "paused_medical": "current_medical_review_and_only_affected_components_on_hold",
+    "paused_safety": "proportionate_current_safety_action_not_whole_game_lock",
+    "unknown_legacy": "preserve_raw_and_reconcile_no_clinical_inference"
+  },
+  "encounters": [
+    {
+      "encounter_id": "P2-W3-SHI-01",
+      "chapter": 2,
+      "case_id": "CASE-P2-03-SHIVA",
+      "record_status": "authored_template_not_attendance",
+      "imported_proposal": {
+        "goal": "شناخت الگوی خواب، فرصت خواب و توافق بر دفترچه خواب",
+        "opening": "سلام شیوا، خوش آمدید. چه اتفاقی باعث شد الان مراجعه کنید و از کدام شب شروع کنیم؟",
+        "next_review": "در دیدار بعد، دفترچه خواب، حال روز و ایمنی کار و رانندگی را مرور کنیم.",
+        "supervision_question": "پیش از انتخاب درمان خواب شیوا، کدام تمایز بین فرصت خواب و بی‌خوابی را روشن کردی؟"
+      },
+      "canonical_focus": "خواب، فرصت و دفترچه خواب",
+      "planned_slot": {
+        "day": 20,
+        "week": 3,
+        "time": "10:00",
+        "session": 1,
+        "phaseSession": 1,
+        "predecessor": null
+      },
+      "source_refs": [
+        {
+          "source": "prototypes/phase-01-foundation/src/phaseTwoData.generated.ts",
+          "lookup": "P2-W3-SHI-01"
+        }
+      ],
+      "source_ids": [],
+      "canonical_entry_guard": "Current game flow, source history, consent and existing safety/medical gates; metadata export is not a rendered branch.",
+      "source_predecessor": null,
+      "canonical_prior_notes": [],
+      "kind": "planned_conditional_clinical",
+      "method_component": null,
+      "last_actual_contact_requirement": {
+        "resolve_from": "same_campaign_same_canonical_case_completed_event_history",
+        "static_predecessor_is_only_candidate": true,
+        "required_fields": [
+          "latest_completed_contact_id_and_date",
+          "all_prior_case_notes_and_case_specific_supervision",
+          "current_case_status_and_responsible_clinician",
+          "last_proposed_task",
+          "patient_acceptance_or_decline",
+          "actual_in_session_component_and_duration",
+          "current_patient_report_of_between_session_execution",
+          "observed_or_reported_result_with_provenance",
+          "unresolved_formulation_questions",
+          "current_consent_and_method_eligibility"
+        ],
+        "absence_behavior": "Use unknown entry; do not synthesize completed previous contact, exercise, outcome, consent or receipt."
+      },
+      "runtime_entry_state_rules": {
+        "completed": "Only after matching prior agreement plus current patient report; improvement remains unproven unless reported.",
+        "partial": "Keep completed part and barrier separate; never replace partial with full or zero.",
+        "not_done": "Agreement is present but current report states nonexecution; explore barrier without blaming.",
+        "not_agreed": "Use only when refusal/no matching agreement is known; no outcome of task is invented.",
+        "unknown": "Unknown agreement/report stays unknown; clarify before task-specific interpretation."
+      },
+      "received_care": {
+        "contact_count": null,
+        "contact_minutes": null,
+        "method_minutes": null,
+        "source": "actual completed event and performed component only",
+        "unknown_is_not_zero": true,
+        "registry_numbers_never_create_received_care": true
+      },
+      "display_story_minutes": 45,
+      "display_is_not_dose": true,
+      "clinical_scope_reference": "خواب و افتراق؛ بخش‌های مناسب از طرح CBT-I تحت شرایط",
+      "method_resolution": "Use the current dialogue selector and case bible; clinical scope alone is not a method or received component.",
+      "planned_slot_is_not_effective_due": true,
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "next_contact_requirement": {
+        "status": "conditional_on_actual_exit_and_due",
+        "no_new_visit_from_card": true,
+        "must_check": [
+          "current_need",
+          "patient_preference",
+          "recorded_due_date",
+          "role_and_consent",
+          "existing_method_safety_medical_gate"
+        ],
+        "closed_or_transferred": "Keep archive/return plan; require new valid reason/role/referral before reopening.",
+        "unknown_outcome": "Preserve unknown outcome; no recovery/failure inferred."
+      },
+      "supervision_transfer": {
+        "input": "actual frozen question, selected answer, patient reply, revealed evidence and relevant previous plan",
+        "output": "case-specific feedback, rationale and next decision in existing case note",
+        "no_error_path": "Reason about an appropriate decision or uncertainty; no forced error repair",
+        "next_review": "Read previous case-specific supervisor plan and only evaluate execution where an opportunity actually occurred."
+      },
+      "proposal_review_flags": [
+        {
+          "field": "next_review",
+          "flag": "next_contact_or_interval_is_conditional_not_guaranteed"
+        }
+      ],
+      "planned_sequence_index_within_case": 1,
+      "previous_template_candidate": null,
+      "next_template_candidate": "P2-W4-SHI-02",
+      "template_order_is_not_actual_history": true
+    },
+    {
+      "encounter_id": "P2-W4-SHI-02",
+      "chapter": 2,
+      "case_id": "CASE-P2-03-SHIVA",
+      "record_status": "authored_template_not_attendance",
+      "imported_proposal": {
+        "goal": "خواندن دفترچه خواب با محدودیت داده و انتخاب قدم مقدماتی",
+        "opening": "سلام شیوا. این هفته خواب و روزهای کاری چطور گذشت؟ دفترچه را هم با هم مرور می‌کنیم.",
+        "next_review": "در دیدار بعد، نتیجه مرزبندی کار، دفترچه تکمیل‌شده و خواب‌آلودگی روز را مرور کنیم.",
+        "supervision_question": "برای ادامه شیوا چه برنامه‌ای از داده موجود پشتیبانی می‌شود و چه چیزی هنوز نامعلوم است؟"
+      },
+      "canonical_focus": "داده خواب و شروع برنامه",
+      "planned_slot": {
+        "day": 27,
+        "week": 4,
+        "time": "10:00",
+        "session": 2,
+        "phaseSession": 2,
+        "predecessor": "P2-W3-SHI-01"
+      },
+      "source_refs": [
+        {
+          "source": "prototypes/phase-01-foundation/src/phaseTwoData.generated.ts",
+          "lookup": "P2-W4-SHI-02"
+        }
+      ],
+      "source_ids": [],
+      "canonical_entry_guard": "Current game flow, source history, consent and existing safety/medical gates; metadata export is not a rendered branch.",
+      "source_predecessor": "P2-W3-SHI-01",
+      "canonical_prior_notes": [],
+      "kind": "planned_conditional_clinical",
+      "method_component": null,
+      "last_actual_contact_requirement": {
+        "resolve_from": "same_campaign_same_canonical_case_completed_event_history",
+        "static_predecessor_is_only_candidate": true,
+        "required_fields": [
+          "latest_completed_contact_id_and_date",
+          "all_prior_case_notes_and_case_specific_supervision",
+          "current_case_status_and_responsible_clinician",
+          "last_proposed_task",
+          "patient_acceptance_or_decline",
+          "actual_in_session_component_and_duration",
+          "current_patient_report_of_between_session_execution",
+          "observed_or_reported_result_with_provenance",
+          "unresolved_formulation_questions",
+          "current_consent_and_method_eligibility"
+        ],
+        "absence_behavior": "Use unknown entry; do not synthesize completed previous contact, exercise, outcome, consent or receipt."
+      },
+      "runtime_entry_state_rules": {
+        "completed": "Only after matching prior agreement plus current patient report; improvement remains unproven unless reported.",
+        "partial": "Keep completed part and barrier separate; never replace partial with full or zero.",
+        "not_done": "Agreement is present but current report states nonexecution; explore barrier without blaming.",
+        "not_agreed": "Use only when refusal/no matching agreement is known; no outcome of task is invented.",
+        "unknown": "Unknown agreement/report stays unknown; clarify before task-specific interpretation."
+      },
+      "received_care": {
+        "contact_count": null,
+        "contact_minutes": null,
+        "method_minutes": null,
+        "source": "actual completed event and performed component only",
+        "unknown_is_not_zero": true,
+        "registry_numbers_never_create_received_care": true
+      },
+      "display_story_minutes": 45,
+      "display_is_not_dose": true,
+      "clinical_scope_reference": "خواب و افتراق؛ بخش‌های مناسب از طرح CBT-I تحت شرایط",
+      "method_resolution": "Use the current dialogue selector and case bible; clinical scope alone is not a method or received component.",
+      "planned_slot_is_not_effective_due": true,
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "next_contact_requirement": {
+        "status": "conditional_on_actual_exit_and_due",
+        "no_new_visit_from_card": true,
+        "must_check": [
+          "current_need",
+          "patient_preference",
+          "recorded_due_date",
+          "role_and_consent",
+          "existing_method_safety_medical_gate"
+        ],
+        "closed_or_transferred": "Keep archive/return plan; require new valid reason/role/referral before reopening.",
+        "unknown_outcome": "Preserve unknown outcome; no recovery/failure inferred."
+      },
+      "supervision_transfer": {
+        "input": "actual frozen question, selected answer, patient reply, revealed evidence and relevant previous plan",
+        "output": "case-specific feedback, rationale and next decision in existing case note",
+        "no_error_path": "Reason about an appropriate decision or uncertainty; no forced error repair",
+        "next_review": "Read previous case-specific supervisor plan and only evaluate execution where an opportunity actually occurred."
+      },
+      "proposal_review_flags": [
+        {
+          "field": "next_review",
+          "flag": "next_contact_or_interval_is_conditional_not_guaranteed"
+        }
+      ],
+      "planned_sequence_index_within_case": 2,
+      "previous_template_candidate": "P2-W3-SHI-01",
+      "next_template_candidate": "SHI3",
+      "template_order_is_not_actual_history": true
+    },
+    {
+      "encounter_id": "SHI3",
+      "chapter": 3,
+      "case_id": "CASE-P2-03-SHIVA",
+      "record_status": "authored_template_not_attendance",
+      "imported_proposal": {
+        "goal": "تفکیک فرصت خواب از بیداری و انتخاب یک جزء رفتاری متناسب.",
+        "opening": "سلام شیوا، خوش آمدید. خواب و روزهای کاری این هفته چطور بود؟ اول تجربه خودتان را بشنوم؛ بعد دفترچه و تغییری را که درباره کار در تخت گفتیم با هم مرور می‌کنیم.",
+        "next_review": "تجربه جزء انتخابی، وارسی ساعت و امکان اجرای برنامه در خانه را بپرسید.",
+        "supervision_question": "چه داده‌ای از فرصت خواب و کار در تخت داری و جزء بعدی را چطور انتخاب می‌کنی؟"
+      },
+      "canonical_focus": "فرصت واقعی خواب، کار در تخت و شروع جزء رفتاری متناسب",
+      "planned_slot": {
+        "day": 4,
+        "week": 1,
+        "time": "10:00",
+        "session": 3,
+        "phaseSession": 1,
+        "predecessor": null
+      },
+      "source_refs": [
+        {
+          "source": "prototypes/phase-01-foundation/src/phaseThreeData.ts",
+          "lookup": "SHI3"
+        }
+      ],
+      "source_ids": [
+        "KB-SLEEP-HANDBOOK-2006:PDF152-154",
+        "NHLBI-INSOMNIA-TREATMENT",
+        "P2-R219-SHI2",
+        "R224-CONTINUITY"
+      ],
+      "canonical_entry_guard": "Current game flow, source history, consent and existing safety/medical gates; metadata export is not a rendered branch.",
+      "source_predecessor": null,
+      "canonical_prior_notes": [],
+      "kind": "planned_conditional_clinical",
+      "method_component": null,
+      "last_actual_contact_requirement": {
+        "resolve_from": "same_campaign_same_canonical_case_completed_event_history",
+        "static_predecessor_is_only_candidate": true,
+        "required_fields": [
+          "latest_completed_contact_id_and_date",
+          "all_prior_case_notes_and_case_specific_supervision",
+          "current_case_status_and_responsible_clinician",
+          "last_proposed_task",
+          "patient_acceptance_or_decline",
+          "actual_in_session_component_and_duration",
+          "current_patient_report_of_between_session_execution",
+          "observed_or_reported_result_with_provenance",
+          "unresolved_formulation_questions",
+          "current_consent_and_method_eligibility"
+        ],
+        "absence_behavior": "Use unknown entry; do not synthesize completed previous contact, exercise, outcome, consent or receipt."
+      },
+      "runtime_entry_state_rules": {
+        "completed": "Only after matching prior agreement plus current patient report; improvement remains unproven unless reported.",
+        "partial": "Keep completed part and barrier separate; never replace partial with full or zero.",
+        "not_done": "Agreement is present but current report states nonexecution; explore barrier without blaming.",
+        "not_agreed": "Use only when refusal/no matching agreement is known; no outcome of task is invented.",
+        "unknown": "Unknown agreement/report stays unknown; clarify before task-specific interpretation."
+      },
+      "received_care": {
+        "contact_count": null,
+        "contact_minutes": null,
+        "method_minutes": null,
+        "source": "actual completed event and performed component only",
+        "unknown_is_not_zero": true,
+        "registry_numbers_never_create_received_care": true
+      },
+      "display_story_minutes": 45,
+      "display_is_not_dose": true,
+      "clinical_scope_reference": "خواب و افتراق؛ بخش‌های مناسب از طرح CBT-I تحت شرایط",
+      "method_resolution": "Use the current dialogue selector and case bible; clinical scope alone is not a method or received component.",
+      "planned_slot_is_not_effective_due": true,
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "next_contact_requirement": {
+        "status": "conditional_on_actual_exit_and_due",
+        "no_new_visit_from_card": true,
+        "must_check": [
+          "current_need",
+          "patient_preference",
+          "recorded_due_date",
+          "role_and_consent",
+          "existing_method_safety_medical_gate"
+        ],
+        "closed_or_transferred": "Keep archive/return plan; require new valid reason/role/referral before reopening.",
+        "unknown_outcome": "Preserve unknown outcome; no recovery/failure inferred."
+      },
+      "supervision_transfer": {
+        "input": "actual frozen question, selected answer, patient reply, revealed evidence and relevant previous plan",
+        "output": "case-specific feedback, rationale and next decision in existing case note",
+        "no_error_path": "Reason about an appropriate decision or uncertainty; no forced error repair",
+        "next_review": "Read previous case-specific supervisor plan and only evaluate execution where an opportunity actually occurred."
+      },
+      "proposal_review_flags": [],
+      "planned_sequence_index_within_case": 3,
+      "previous_template_candidate": "P2-W4-SHI-02",
+      "next_template_candidate": "SHI4",
+      "template_order_is_not_actual_history": true
+    },
+    {
+      "encounter_id": "SHI4",
+      "chapter": 3,
+      "case_id": "CASE-P2-03-SHIVA",
+      "record_status": "authored_template_not_attendance",
+      "imported_proposal": {
+        "goal": "بررسی روال امن هنگام بیداری، ساعت‌پایی و تنظیم استثنای کار.",
+        "opening": "سلام شیوا. این هفته در خانه و کار چطور گذشت؟ از خواب و کار در تخت بگویید؛ اگر برنامه‌ای را امتحان کرده‌اید تجربه‌اش را می‌شنویم و اگر نه، درباره مانع یا نگرانی‌تان صحبت می‌کنیم.",
+        "next_review": "روند چندشب، نگرانی پیامد روز و اصلاح برنامه بر اساس داده را بپرسید.",
+        "supervision_question": "چه داده‌ای از روال شبانه شیوا داری و ایمنی و استثنای کار را چطور در برنامه لحاظ می‌کنی؟"
+      },
+      "canonical_focus": "روال امن هنگام بیداری، ساعت‌پایی و تنظیم استثنای کار",
+      "planned_slot": {
+        "day": 11,
+        "week": 2,
+        "time": "10:00",
+        "session": 4,
+        "phaseSession": 2,
+        "predecessor": "SHI3"
+      },
+      "source_refs": [
+        {
+          "source": "prototypes/phase-01-foundation/src/phaseThreeData.ts",
+          "lookup": "SHI4"
+        }
+      ],
+      "source_ids": [
+        "KB-SLEEP-HANDBOOK-2006:PDF152-154",
+        "NHLBI-INSOMNIA-TREATMENT",
+        "P2-R219-SHI2",
+        "R224-CONTINUITY"
+      ],
+      "canonical_entry_guard": "Current game flow, source history, consent and existing safety/medical gates; metadata export is not a rendered branch.",
+      "source_predecessor": "SHI3",
+      "canonical_prior_notes": [],
+      "kind": "planned_conditional_clinical",
+      "method_component": null,
+      "last_actual_contact_requirement": {
+        "resolve_from": "same_campaign_same_canonical_case_completed_event_history",
+        "static_predecessor_is_only_candidate": true,
+        "required_fields": [
+          "latest_completed_contact_id_and_date",
+          "all_prior_case_notes_and_case_specific_supervision",
+          "current_case_status_and_responsible_clinician",
+          "last_proposed_task",
+          "patient_acceptance_or_decline",
+          "actual_in_session_component_and_duration",
+          "current_patient_report_of_between_session_execution",
+          "observed_or_reported_result_with_provenance",
+          "unresolved_formulation_questions",
+          "current_consent_and_method_eligibility"
+        ],
+        "absence_behavior": "Use unknown entry; do not synthesize completed previous contact, exercise, outcome, consent or receipt."
+      },
+      "runtime_entry_state_rules": {
+        "completed": "Only after matching prior agreement plus current patient report; improvement remains unproven unless reported.",
+        "partial": "Keep completed part and barrier separate; never replace partial with full or zero.",
+        "not_done": "Agreement is present but current report states nonexecution; explore barrier without blaming.",
+        "not_agreed": "Use only when refusal/no matching agreement is known; no outcome of task is invented.",
+        "unknown": "Unknown agreement/report stays unknown; clarify before task-specific interpretation."
+      },
+      "received_care": {
+        "contact_count": null,
+        "contact_minutes": null,
+        "method_minutes": null,
+        "source": "actual completed event and performed component only",
+        "unknown_is_not_zero": true,
+        "registry_numbers_never_create_received_care": true
+      },
+      "display_story_minutes": 45,
+      "display_is_not_dose": true,
+      "clinical_scope_reference": "خواب و افتراق؛ بخش‌های مناسب از طرح CBT-I تحت شرایط",
+      "method_resolution": "Use the current dialogue selector and case bible; clinical scope alone is not a method or received component.",
+      "planned_slot_is_not_effective_due": true,
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "next_contact_requirement": {
+        "status": "conditional_on_actual_exit_and_due",
+        "no_new_visit_from_card": true,
+        "must_check": [
+          "current_need",
+          "patient_preference",
+          "recorded_due_date",
+          "role_and_consent",
+          "existing_method_safety_medical_gate"
+        ],
+        "closed_or_transferred": "Keep archive/return plan; require new valid reason/role/referral before reopening.",
+        "unknown_outcome": "Preserve unknown outcome; no recovery/failure inferred."
+      },
+      "supervision_transfer": {
+        "input": "actual frozen question, selected answer, patient reply, revealed evidence and relevant previous plan",
+        "output": "case-specific feedback, rationale and next decision in existing case note",
+        "no_error_path": "Reason about an appropriate decision or uncertainty; no forced error repair",
+        "next_review": "Read previous case-specific supervisor plan and only evaluate execution where an opportunity actually occurred."
+      },
+      "proposal_review_flags": [],
+      "planned_sequence_index_within_case": 4,
+      "previous_template_candidate": "SHI3",
+      "next_template_candidate": "SHI5",
+      "template_order_is_not_actual_history": true
+    },
+    {
+      "encounter_id": "SHI5",
+      "chapter": 3,
+      "case_id": "CASE-P2-03-SHIVA",
+      "record_status": "authored_template_not_attendance",
+      "imported_proposal": {
+        "goal": "بررسی پیش‌بینی شب تحویل گزارش و مقایسه با روز واقعی.",
+        "opening": "سلام شیوا، خوش آمدید. دفعه قبل درباره روال شب و نگرانی ساعت صحبت کردیم. امروز اول بشنوم هفته چطور گذشت و چه بخشی هنوز سخت بود؛ موضوع تعادل شبانه را هم قبل از پیشنهاد تازه پیگیری می‌کنیم.",
+        "next_review": "اجرای واقعی یا مانع قدم تازه، پاسخ به پیش‌بینی و تجربه روز بعد را بپرسید.",
+        "supervision_question": "چه داده‌ای از شب تحویل گزارش شیوا داری و قدم بعد را چطور با ایمنی و رضایت تنظیم می‌کنی؟"
+      },
+      "canonical_focus": "پیش‌بینی فاجعه‌بار فردا، روند دفترچه و تنظیم برنامه خواب",
+      "planned_slot": {
+        "day": 18,
+        "week": 3,
+        "time": "10:00",
+        "session": 5,
+        "phaseSession": 3,
+        "predecessor": "SHI4"
+      },
+      "source_refs": [
+        {
+          "source": "prototypes/phase-01-foundation/src/phaseThreeData.ts",
+          "lookup": "SHI5"
+        }
+      ],
+      "source_ids": [
+        "KB-SLEEP-HANDBOOK-2006:PDF152-154",
+        "NHLBI-INSOMNIA-TREATMENT",
+        "P2-R219-SHI2",
+        "R224-CONTINUITY"
+      ],
+      "canonical_entry_guard": "Current game flow, source history, consent and existing safety/medical gates; metadata export is not a rendered branch.",
+      "source_predecessor": "SHI4",
+      "canonical_prior_notes": [],
+      "kind": "planned_conditional_clinical",
+      "method_component": null,
+      "last_actual_contact_requirement": {
+        "resolve_from": "same_campaign_same_canonical_case_completed_event_history",
+        "static_predecessor_is_only_candidate": true,
+        "required_fields": [
+          "latest_completed_contact_id_and_date",
+          "all_prior_case_notes_and_case_specific_supervision",
+          "current_case_status_and_responsible_clinician",
+          "last_proposed_task",
+          "patient_acceptance_or_decline",
+          "actual_in_session_component_and_duration",
+          "current_patient_report_of_between_session_execution",
+          "observed_or_reported_result_with_provenance",
+          "unresolved_formulation_questions",
+          "current_consent_and_method_eligibility"
+        ],
+        "absence_behavior": "Use unknown entry; do not synthesize completed previous contact, exercise, outcome, consent or receipt."
+      },
+      "runtime_entry_state_rules": {
+        "completed": "Only after matching prior agreement plus current patient report; improvement remains unproven unless reported.",
+        "partial": "Keep completed part and barrier separate; never replace partial with full or zero.",
+        "not_done": "Agreement is present but current report states nonexecution; explore barrier without blaming.",
+        "not_agreed": "Use only when refusal/no matching agreement is known; no outcome of task is invented.",
+        "unknown": "Unknown agreement/report stays unknown; clarify before task-specific interpretation."
+      },
+      "received_care": {
+        "contact_count": null,
+        "contact_minutes": null,
+        "method_minutes": null,
+        "source": "actual completed event and performed component only",
+        "unknown_is_not_zero": true,
+        "registry_numbers_never_create_received_care": true
+      },
+      "display_story_minutes": 45,
+      "display_is_not_dose": true,
+      "clinical_scope_reference": "خواب و افتراق؛ بخش‌های مناسب از طرح CBT-I تحت شرایط",
+      "method_resolution": "Use the current dialogue selector and case bible; clinical scope alone is not a method or received component.",
+      "planned_slot_is_not_effective_due": true,
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "next_contact_requirement": {
+        "status": "conditional_on_actual_exit_and_due",
+        "no_new_visit_from_card": true,
+        "must_check": [
+          "current_need",
+          "patient_preference",
+          "recorded_due_date",
+          "role_and_consent",
+          "existing_method_safety_medical_gate"
+        ],
+        "closed_or_transferred": "Keep archive/return plan; require new valid reason/role/referral before reopening.",
+        "unknown_outcome": "Preserve unknown outcome; no recovery/failure inferred."
+      },
+      "supervision_transfer": {
+        "input": "actual frozen question, selected answer, patient reply, revealed evidence and relevant previous plan",
+        "output": "case-specific feedback, rationale and next decision in existing case note",
+        "no_error_path": "Reason about an appropriate decision or uncertainty; no forced error repair",
+        "next_review": "Read previous case-specific supervisor plan and only evaluate execution where an opportunity actually occurred."
+      },
+      "proposal_review_flags": [],
+      "planned_sequence_index_within_case": 5,
+      "previous_template_candidate": "SHI4",
+      "next_template_candidate": "SHI6",
+      "template_order_is_not_actual_history": true
+    },
+    {
+      "encounter_id": "SHI6",
+      "chapter": 3,
+      "case_id": "CASE-P2-03-SHIVA",
+      "record_status": "authored_template_not_attendance",
+      "imported_proposal": {
+        "goal": "بررسی مرز پاسخ‌گویی کاری، آماده‌باش بدن و تجربه آرام‌سازی.",
+        "opening": "سلام شیوا، خوش آمدید. از حال این هفته و نتیجه یا مانع قرار قبلی شروع کنیم؛ بعد روی فاصله بین تمام‌شدن کار و آماده‌باش شبانه کار می‌کنیم. پیگیری سلامت هم از قلم نمی‌افتد.",
+        "next_review": "نتیجه روشن‌کردن فوریت پیام، فرصت واقعی خواب و تجربه آرام‌سازی را بپرسید.",
+        "supervision_question": "چه داده‌ای از آماده‌باش شبانه شیوا داری و مرز پاسخ‌گویی کاری و پیگیری سلامت را چطور حفظ می‌کنی؟"
+      },
+      "canonical_focus": "مرور اجزای درمان خواب، نیاز باقی و برنامه روشن ماه بعد",
+      "planned_slot": {
+        "day": 24,
+        "week": 4,
+        "time": "10:00",
+        "session": 6,
+        "phaseSession": 4,
+        "predecessor": "SHI5"
+      },
+      "source_refs": [
+        {
+          "source": "prototypes/phase-01-foundation/src/phaseThreeData.ts",
+          "lookup": "SHI6"
+        }
+      ],
+      "source_ids": [
+        "KB-SLEEP-HANDBOOK-2006:PDF152-154",
+        "NHLBI-INSOMNIA-TREATMENT",
+        "P2-R219-SHI2",
+        "R224-CONTINUITY"
+      ],
+      "canonical_entry_guard": "Current game flow, source history, consent and existing safety/medical gates; metadata export is not a rendered branch.",
+      "source_predecessor": "SHI5",
+      "canonical_prior_notes": [],
+      "kind": "planned_conditional_clinical",
+      "method_component": null,
+      "last_actual_contact_requirement": {
+        "resolve_from": "same_campaign_same_canonical_case_completed_event_history",
+        "static_predecessor_is_only_candidate": true,
+        "required_fields": [
+          "latest_completed_contact_id_and_date",
+          "all_prior_case_notes_and_case_specific_supervision",
+          "current_case_status_and_responsible_clinician",
+          "last_proposed_task",
+          "patient_acceptance_or_decline",
+          "actual_in_session_component_and_duration",
+          "current_patient_report_of_between_session_execution",
+          "observed_or_reported_result_with_provenance",
+          "unresolved_formulation_questions",
+          "current_consent_and_method_eligibility"
+        ],
+        "absence_behavior": "Use unknown entry; do not synthesize completed previous contact, exercise, outcome, consent or receipt."
+      },
+      "runtime_entry_state_rules": {
+        "completed": "Only after matching prior agreement plus current patient report; improvement remains unproven unless reported.",
+        "partial": "Keep completed part and barrier separate; never replace partial with full or zero.",
+        "not_done": "Agreement is present but current report states nonexecution; explore barrier without blaming.",
+        "not_agreed": "Use only when refusal/no matching agreement is known; no outcome of task is invented.",
+        "unknown": "Unknown agreement/report stays unknown; clarify before task-specific interpretation."
+      },
+      "received_care": {
+        "contact_count": null,
+        "contact_minutes": null,
+        "method_minutes": null,
+        "source": "actual completed event and performed component only",
+        "unknown_is_not_zero": true,
+        "registry_numbers_never_create_received_care": true
+      },
+      "display_story_minutes": 45,
+      "display_is_not_dose": true,
+      "clinical_scope_reference": "خواب و افتراق؛ بخش‌های مناسب از طرح CBT-I تحت شرایط",
+      "method_resolution": "Use the current dialogue selector and case bible; clinical scope alone is not a method or received component.",
+      "planned_slot_is_not_effective_due": true,
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "next_contact_requirement": {
+        "status": "conditional_on_actual_exit_and_due",
+        "no_new_visit_from_card": true,
+        "must_check": [
+          "current_need",
+          "patient_preference",
+          "recorded_due_date",
+          "role_and_consent",
+          "existing_method_safety_medical_gate"
+        ],
+        "closed_or_transferred": "Keep archive/return plan; require new valid reason/role/referral before reopening.",
+        "unknown_outcome": "Preserve unknown outcome; no recovery/failure inferred."
+      },
+      "supervision_transfer": {
+        "input": "actual frozen question, selected answer, patient reply, revealed evidence and relevant previous plan",
+        "output": "case-specific feedback, rationale and next decision in existing case note",
+        "no_error_path": "Reason about an appropriate decision or uncertainty; no forced error repair",
+        "next_review": "Read previous case-specific supervisor plan and only evaluate execution where an opportunity actually occurred."
+      },
+      "proposal_review_flags": [],
+      "planned_sequence_index_within_case": 6,
+      "previous_template_candidate": "SHI5",
+      "next_template_candidate": "P4-W2-SHI-07",
+      "template_order_is_not_actual_history": true
+    },
+    {
+      "encounter_id": "P4-W2-SHI-07",
+      "chapter": 4,
+      "case_id": "CASE-P2-03-SHIVA",
+      "record_status": "authored_template_not_attendance",
+      "imported_proposal": {
+        "goal": "روشن‌کردن انتظار پیام کاری و انتخاب یک تغییر ایمن برای خواب.",
+        "opening": "شیوا، از این هفته بگویید؛ کدام بخش کار و خواب بیشتر ذهن شما را گرفته است؟",
+        "next_review": "در دیدار بعد، پاسخ محل کار و تجربه ثبت کوتاه خواب را مرور می‌کنیم.",
+        "supervision_question": "چطور مرز پیام کاری را از توصیه‌ای که با تعادل او ناسازگار است جدا نگه داشتی؟"
+      },
+      "canonical_focus": "فرصت خواب، پیام کاری و انتخاب جزء متناسب با ایمنی",
+      "planned_slot": {
+        "day": 12,
+        "time": "10:00",
+        "durationMinutes": 45,
+        "conditional": true
+      },
+      "source_refs": [
+        {
+          "source": "docs/game-design/phase-4-adult-individual/authored-r237/case-shiva.json",
+          "lookup": "P4-W2-SHI-07"
+        }
+      ],
+      "canonical_entry_guard": "فقط با وضعیت فعال یا مرور ازپیش‌توافق‌شده؛ پایان معتبر فصل۳ خودکار باز نمی‌شود.",
+      "source_predecessor": "SHI6-R230؛ توافق فوریت پیام کاری، آرام‌سازی اختیاری و مسئله تعادل/دارو؛ دفترچه کامل فرض نشود.",
+      "method_component": "فرصت خواب، پیام کاری و انتخاب جزء متناسب با ایمنی",
+      "authored_entry_variants": {
+        "completed": {
+          "when": {
+            "all": [
+              "previousAgreement.exists=true",
+              "previousAgreement.matchesTask=true",
+              "currentReport.status=completed",
+              "currentReport.source=fictional_patient_today"
+            ]
+          },
+          "patientText": "از مسئول کار پرسیدم چه پیامی فوری است؛ پاسخ واقعی‌اش را می‌خواهم بگویم.",
+          "therapistText": "در همان تجربه چه پیش آمد و چه اثری روی شما داشت؟ کدام قسمت هنوز دشوار بود؟",
+          "record": "فقط گزارش تازه افشاشده و نتیجه محدود آن؛ بدون تعمیم به همه هفته."
+        },
+        "partial": {
+          "when": {
+            "all": [
+              "previousAgreement.matchesTask=true",
+              "currentReport.status=partial"
+            ]
+          },
+          "patientText": "متن سؤال را آماده کردم ولی هنوز نپرسیده‌ام.",
+          "therapistText": "همان بخشی که انجام شد را می‌شنوم. درست در جایی که ادامه‌دادن سخت شد چه پیش آمد؟",
+          "record": "جزء اجراشده، توقف و مانع جدا؛ کامل/صفر فرض نشود."
+        },
+        "notDone": {
+          "when": {
+            "all": [
+              "previousAgreement.matchesTask=true",
+              "currentReport.status=not_done"
+            ]
+          },
+          "patientText": "ترسیدم پرسیدن باعث شود مرا کم‌تعهد بدانند.",
+          "therapistText": "می‌خواهم بفهمم چه چیزی مانع شد؛ مشکل از روشن‌نبودن برنامه بود یا در موقعیت واقعی اتفاق دیگری افتاد؟",
+          "record": "مانع فعلی/ترجیح/ابهام، نه برچسب عدم همکاری."
+        },
+        "notAgreed": {
+          "when": {
+            "any": [
+              "previousAgreement.exists=false",
+              "previousAgreement.matchesTask=false"
+            ]
+          },
+          "patientText": "هنوز برای سؤال‌کردن از مسئولم آماده نبودم؛ می‌ترسم برداشت بدی از پرسیدنم کند.",
+          "therapistText": "درست است؛ هنوز به توافق نرسیده بودیم. قبل از برنامه تازه، همان نگرانی را روشن کنیم.",
+          "record": "هیچ نتیجه‌ای از تکلیف ناپذیرفته ساخته نشود."
+        },
+        "unknown": {
+          "when": {
+            "any": [
+              "previousAgreement.status=unknown",
+              "currentReport.status=unknown"
+            ]
+          },
+          "patientText": "دقیق یادم نیست قرارمان چه بود؛ یادداشتم را هم کامل نکرده‌ام.",
+          "therapistText": "یادداشت قبلی را با هم مرور می‌کنیم و از چیزی که یادتان هست شروع می‌کنیم؛ لازم نیست چیزی را حدس بزنید.",
+          "record": "نامعلوم و نیاز به روشن‌سازی باقی بماند."
+        }
+      },
+      "source_ids": [
+        "KB-SLEEP-NHLBI",
+        "AASM-INSOMNIA-2021",
+        "DBT-R232"
+      ],
+      "kind": "planned_conditional_clinical",
+      "canonical_care_decision": {
+        "proposedTask": "اگر هنوز انتظار محل کار روشن نیست، در زمان مناسب بپرسید کدام پیام واقعاً باید شب پاسخ داده شود. چند صبح هم زمان تقریبی خواب و حال روزتان را کوتاه بنویسید. برای تعادل و دارو، همان پیگیری پزشکی را ادامه دهید؛ از قبل نتیجه‌ای برای آن در نظر نمی‌گیریم.",
+        "agreementRequired": true,
+        "continuation": "اگر نیاز فعال دارید روز۱۹ ملاقات بعدی است؛ برای علامت تازه یا افت ایمنی صبر تا نوبت بعد شرط نیست.",
+        "recordOnlyIfDisclosed": [
+          "وضعیت جاری و کارکرد",
+          "توافق/رد/ابهام واقعی",
+          "جزء اجراشده با زمان واقعی",
+          "واکنش و نتیجه محدود",
+          "داده مخالف و سؤال باز",
+          "یادداشت سوپرویژن مرتبط"
+        ],
+        "neverInfer": [
+          "بهبود از انتخاب درست بازیکن",
+          "انجام تکلیف از پیشنهاد یا رضایت",
+          "پایان درمان از پایان فصل",
+          "تشخیص/پاسخ پزشکی از شماره تماس",
+          "تماس درمانی/درآمد از اسلات لغوشده"
+        ]
+      },
+      "last_actual_contact_requirement": {
+        "resolve_from": "same_campaign_same_canonical_case_completed_event_history",
+        "static_predecessor_is_only_candidate": true,
+        "required_fields": [
+          "latest_completed_contact_id_and_date",
+          "all_prior_case_notes_and_case_specific_supervision",
+          "current_case_status_and_responsible_clinician",
+          "last_proposed_task",
+          "patient_acceptance_or_decline",
+          "actual_in_session_component_and_duration",
+          "current_patient_report_of_between_session_execution",
+          "observed_or_reported_result_with_provenance",
+          "unresolved_formulation_questions",
+          "current_consent_and_method_eligibility"
+        ],
+        "absence_behavior": "Use unknown entry; do not synthesize completed previous contact, exercise, outcome, consent or receipt."
+      },
+      "runtime_entry_state_rules": {
+        "completed": "Only after matching prior agreement plus current patient report; improvement remains unproven unless reported.",
+        "partial": "Keep completed part and barrier separate; never replace partial with full or zero.",
+        "not_done": "Agreement is present but current report states nonexecution; explore barrier without blaming.",
+        "not_agreed": "Use only when refusal/no matching agreement is known; no outcome of task is invented.",
+        "unknown": "Unknown agreement/report stays unknown; clarify before task-specific interpretation."
+      },
+      "received_care": {
+        "contact_count": null,
+        "contact_minutes": null,
+        "method_minutes": null,
+        "source": "actual completed event and performed component only",
+        "unknown_is_not_zero": true,
+        "registry_numbers_never_create_received_care": true
+      },
+      "display_story_minutes": 45,
+      "display_is_not_dose": true,
+      "planned_slot_is_not_effective_due": true,
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "next_contact_requirement": {
+        "status": "conditional_on_actual_exit_and_due",
+        "no_new_visit_from_card": true,
+        "must_check": [
+          "current_need",
+          "patient_preference",
+          "recorded_due_date",
+          "role_and_consent",
+          "existing_method_safety_medical_gate"
+        ],
+        "closed_or_transferred": "Keep archive/return plan; require new valid reason/role/referral before reopening.",
+        "unknown_outcome": "Preserve unknown outcome; no recovery/failure inferred."
+      },
+      "supervision_transfer": {
+        "input": "actual frozen question, selected answer, patient reply, revealed evidence and relevant previous plan",
+        "output": "case-specific feedback, rationale and next decision in existing case note",
+        "no_error_path": "Reason about an appropriate decision or uncertainty; no forced error repair",
+        "next_review": "Read previous case-specific supervisor plan and only evaluate execution where an opportunity actually occurred."
+      },
+      "proposal_review_flags": [
+        {
+          "field": "next_review",
+          "flag": "next_contact_or_interval_is_conditional_not_guaranteed"
+        }
+      ],
+      "planned_sequence_index_within_case": 7,
+      "previous_template_candidate": "SHI6",
+      "next_template_candidate": "P4-SHI-ACTIVE-D19",
+      "template_order_is_not_actual_history": true
+    },
+    {
+      "encounter_id": "P4-SHI-ACTIVE-D19",
+      "chapter": 4,
+      "case_id": "CASE-P2-03-SHIVA",
+      "record_status": "authored_template_not_attendance",
+      "imported_proposal": {
+        "goal": "تمایز کمبود فرصت خواب از درگیرشدن با کار در تخت.",
+        "opening": "شیوا، این چند روز چطور بودید؟ از اتفاقی شروع کنید که برایتان مهم‌تر بوده.",
+        "next_review": "در دیدار بعد، تجربه جداکردن کار از تخت و حال روز را مرور می‌کنیم.",
+        "supervision_question": "چطور توصیه رفتاری را با نگرانی تعادل او تطبیق دادی و چه چیزی را فعلاً کنار گذاشتی؟"
+      },
+      "canonical_focus": "تمایز فرصت خواب و شرطی‌شدن تخت با کار",
+      "planned_slot": {
+        "day": 19,
+        "time": "14:00",
+        "durationMinutes": 45,
+        "conditional": true
+      },
+      "source_refs": [
+        {
+          "source": "docs/game-design/phase-4-adult-individual/authored-r237/case-shiva.json",
+          "lookup": "P4-SHI-ACTIVE-D19"
+        }
+      ],
+      "canonical_entry_guard": "فعال پس ازSHI7، نبودپایان/تحویل؛ نیاز به مرور هفتگی و رضایت.",
+      "source_predecessor": "SHI7 واقعی؛ پاسخ کار/دفترچه/بررسی پزشکی فقط اگر گزارش شده.",
+      "method_component": "تمایز فرصت خواب و شرطی‌شدن تخت با کار",
+      "authored_entry_variants": {
+        "completed": {
+          "when": {
+            "all": [
+              "previousAgreement.exists=true",
+              "previousAgreement.matchesTask=true",
+              "currentReport.status=completed",
+              "currentReport.source=fictional_patient_today"
+            ]
+          },
+          "patientText": "سؤال کاری را پرسیدم؛ ثبت کوتاه چند صبح را هم دارم، نه همه شب‌ها را.",
+          "therapistText": "در همان تجربه چه پیش آمد و چه اثری روی شما داشت؟ کدام قسمت هنوز دشوار بود؟",
+          "record": "فقط گزارش تازه افشاشده و نتیجه محدود آن؛ بدون تعمیم به همه هفته."
+        },
+        "partial": {
+          "when": {
+            "all": [
+              "previousAgreement.matchesTask=true",
+              "currentReport.status=partial"
+            ]
+          },
+          "patientText": "ثبت را شروع کردم؛ پاسخ محل کار هنوز روشن نشده.",
+          "therapistText": "همان بخشی که انجام شد را می‌شنوم. درست در جایی که ادامه‌دادن سخت شد چه پیش آمد؟",
+          "record": "جزء اجراشده، توقف و مانع جدا؛ کامل/صفر فرض نشود."
+        },
+        "notDone": {
+          "when": {
+            "all": [
+              "previousAgreement.matchesTask=true",
+              "currentReport.status=not_done"
+            ]
+          },
+          "patientText": "هفته شلوغ شد و ثبت را به حافظه آخر هفته موکول کردم.",
+          "therapistText": "می‌خواهم بفهمم چه چیزی مانع شد؛ مشکل از روشن‌نبودن برنامه بود یا در موقعیت واقعی اتفاق دیگری افتاد؟",
+          "record": "مانع فعلی/ترجیح/ابهام، نه برچسب عدم همکاری."
+        },
+        "notAgreed": {
+          "when": {
+            "any": [
+              "previousAgreement.exists=false",
+              "previousAgreement.matchesTask=false"
+            ]
+          },
+          "patientText": "با شیفت و فضای خانه مطمئن نبودم بتوانم ثبت را به آن شکل انجام بدهم؛ می‌خواستم اندازه‌اش را روشن کنیم.",
+          "therapistText": "درست است؛ هنوز به توافق نرسیده بودیم. قبل از برنامه تازه، همان نگرانی را روشن کنیم.",
+          "record": "هیچ نتیجه‌ای از تکلیف ناپذیرفته ساخته نشود."
+        },
+        "unknown": {
+          "when": {
+            "any": [
+              "previousAgreement.status=unknown",
+              "currentReport.status=unknown"
+            ]
+          },
+          "patientText": "جزئیات آن برنامه یادم نیست؛ می‌توانم از اتفاقی که این چند روز افتاد بگویم.",
+          "therapistText": "یادداشت قبلی را با هم مرور می‌کنیم و از چیزی که یادتان هست شروع می‌کنیم؛ لازم نیست چیزی را حدس بزنید.",
+          "record": "نامعلوم و نیاز به روشن‌سازی باقی بماند."
+        }
+      },
+      "source_ids": [
+        "KB-SLEEP-NHLBI",
+        "AASM-INSOMNIA-2021",
+        "DBT-R232"
+      ],
+      "kind": "planned_conditional_clinical",
+      "canonical_care_decision": {
+        "proposedTask": "وقتی انجام کار لازم است، آن را پیش از خواب در همان جای امن بیرون از تخت تمام کنید. پیش از خواب فقط یک یادداشت کوتاه از کارهای فردا بگذارید. صبح بنویسید آیا کار وارد تخت شد و حال روزتان چطور بود. فعلاً زمان خواب را کم نمی‌کنیم و درباره برخاستن شبانه بدون بررسی تعادل توصیه تازه نمی‌دهیم.",
+        "agreementRequired": true,
+        "continuation": "روز۲۶ نتیجه واقعی این تغییر و حال روز را مرور می‌کنیم؛ پیگیری پزشکی جدا ادامه دارد.",
+        "recordOnlyIfDisclosed": [
+          "وضعیت جاری و کارکرد",
+          "توافق/رد/ابهام واقعی",
+          "جزء اجراشده با زمان واقعی",
+          "واکنش و نتیجه محدود",
+          "داده مخالف و سؤال باز",
+          "یادداشت سوپرویژن مرتبط"
+        ],
+        "neverInfer": [
+          "بهبود از انتخاب درست بازیکن",
+          "انجام تکلیف از پیشنهاد یا رضایت",
+          "پایان درمان از پایان فصل",
+          "تشخیص/پاسخ پزشکی از شماره تماس",
+          "تماس درمانی/درآمد از اسلات لغوشده"
+        ]
+      },
+      "last_actual_contact_requirement": {
+        "resolve_from": "same_campaign_same_canonical_case_completed_event_history",
+        "static_predecessor_is_only_candidate": true,
+        "required_fields": [
+          "latest_completed_contact_id_and_date",
+          "all_prior_case_notes_and_case_specific_supervision",
+          "current_case_status_and_responsible_clinician",
+          "last_proposed_task",
+          "patient_acceptance_or_decline",
+          "actual_in_session_component_and_duration",
+          "current_patient_report_of_between_session_execution",
+          "observed_or_reported_result_with_provenance",
+          "unresolved_formulation_questions",
+          "current_consent_and_method_eligibility"
+        ],
+        "absence_behavior": "Use unknown entry; do not synthesize completed previous contact, exercise, outcome, consent or receipt."
+      },
+      "runtime_entry_state_rules": {
+        "completed": "Only after matching prior agreement plus current patient report; improvement remains unproven unless reported.",
+        "partial": "Keep completed part and barrier separate; never replace partial with full or zero.",
+        "not_done": "Agreement is present but current report states nonexecution; explore barrier without blaming.",
+        "not_agreed": "Use only when refusal/no matching agreement is known; no outcome of task is invented.",
+        "unknown": "Unknown agreement/report stays unknown; clarify before task-specific interpretation."
+      },
+      "received_care": {
+        "contact_count": null,
+        "contact_minutes": null,
+        "method_minutes": null,
+        "source": "actual completed event and performed component only",
+        "unknown_is_not_zero": true,
+        "registry_numbers_never_create_received_care": true
+      },
+      "display_story_minutes": 45,
+      "display_is_not_dose": true,
+      "planned_slot_is_not_effective_due": true,
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "next_contact_requirement": {
+        "status": "conditional_on_actual_exit_and_due",
+        "no_new_visit_from_card": true,
+        "must_check": [
+          "current_need",
+          "patient_preference",
+          "recorded_due_date",
+          "role_and_consent",
+          "existing_method_safety_medical_gate"
+        ],
+        "closed_or_transferred": "Keep archive/return plan; require new valid reason/role/referral before reopening.",
+        "unknown_outcome": "Preserve unknown outcome; no recovery/failure inferred."
+      },
+      "supervision_transfer": {
+        "input": "actual frozen question, selected answer, patient reply, revealed evidence and relevant previous plan",
+        "output": "case-specific feedback, rationale and next decision in existing case note",
+        "no_error_path": "Reason about an appropriate decision or uncertainty; no forced error repair",
+        "next_review": "Read previous case-specific supervisor plan and only evaluate execution where an opportunity actually occurred."
+      },
+      "proposal_review_flags": [
+        {
+          "field": "next_review",
+          "flag": "next_contact_or_interval_is_conditional_not_guaranteed"
+        }
+      ],
+      "planned_sequence_index_within_case": 8,
+      "previous_template_candidate": "P4-W2-SHI-07",
+      "next_template_candidate": "P4-SHI-ACTIVE-D26",
+      "template_order_is_not_actual_history": true
+    },
+    {
+      "encounter_id": "P4-SHI-ACTIVE-D26",
+      "chapter": 4,
+      "case_id": "CASE-P2-03-SHIVA",
+      "record_status": "authored_template_not_attendance",
+      "imported_proposal": {
+        "goal": "مقایسه پیش‌بینی فاجعه‌ساز یک شب بد با کارکرد واقعی روز بعد.",
+        "opening": "شیوا، هفته گذشته چطور گذشت؟ حال امروزتان در مقایسه با روزهای قبل چطور است؟",
+        "next_review": "در دیدار بعد، پیش‌بینی شب و اتفاق واقعی روز بعد را کنار هم می‌گذاریم.",
+        "supervision_question": "چطور پیش‌بینی کلی را به کارکرد قابل بررسی تبدیل کردی و محدودیت ایمنی را حفظ کردی؟"
+      },
+      "canonical_focus": "باورهای فاجعه‌ساز درباره یک شب بد و کارکرد فردا",
+      "planned_slot": {
+        "day": 26,
+        "time": "14:00",
+        "durationMinutes": 45,
+        "conditional": true
+      },
+      "source_refs": [
+        {
+          "source": "docs/game-design/phase-4-adult-individual/authored-r237/case-shiva.json",
+          "lookup": "P4-SHI-ACTIVE-D26"
+        }
+      ],
+      "canonical_entry_guard": "نیازفعال و پایدار؛ آخرین تماس معتبرنهشماره ثابت.",
+      "source_predecessor": "آخرینSHIفعال؛ اجرای مرز کار/تخت ازگزارش واقعی، نه مقدمه ثابت.",
+      "method_component": "باورهای فاجعه‌ساز درباره یک شب بد و کارکرد فردا",
+      "authored_entry_variants": {
+        "completed": {
+          "when": {
+            "all": [
+              "previousAgreement.exists=true",
+              "previousAgreement.matchesTask=true",
+              "currentReport.status=completed",
+              "currentReport.source=fictional_patient_today"
+            ]
+          },
+          "patientText": "کار را روی صندلی انجام دادم؛ یک شب توانستم بعدش گوشی را کنار بگذارم.",
+          "therapistText": "در همان تجربه چه پیش آمد و چه اثری روی شما داشت؟ کدام قسمت هنوز دشوار بود؟",
+          "record": "فقط گزارش تازه افشاشده و نتیجه محدود آن؛ بدون تعمیم به همه هفته."
+        },
+        "partial": {
+          "when": {
+            "all": [
+              "previousAgreement.matchesTask=true",
+              "currentReport.status=partial"
+            ]
+          },
+          "patientText": "از تخت کار نکردم ولی بعدش پیام‌ها را دوباره روی گوشی باز کردم.",
+          "therapistText": "همان بخشی که انجام شد را می‌شنوم. درست در جایی که ادامه‌دادن سخت شد چه پیش آمد؟",
+          "record": "جزء اجراشده، توقف و مانع جدا؛ کامل/صفر فرض نشود."
+        },
+        "notDone": {
+          "when": {
+            "all": [
+              "previousAgreement.matchesTask=true",
+              "currentReport.status=not_done"
+            ]
+          },
+          "patientText": "فضای کار آماده نبود و برنامه را بدون تغییر به همان شب موکول کردم.",
+          "therapistText": "می‌خواهم بفهمم چه چیزی مانع شد؛ مشکل از روشن‌نبودن برنامه بود یا در موقعیت واقعی اتفاق دیگری افتاد؟",
+          "record": "مانع فعلی/ترجیح/ابهام، نه برچسب عدم همکاری."
+        },
+        "notAgreed": {
+          "when": {
+            "any": [
+              "previousAgreement.exists=false",
+              "previousAgreement.matchesTask=false"
+            ]
+          },
+          "patientText": "هنوز جداکردن کامل کار از تخت برایم شدنی به نظر نمی‌رسید؛ درباره راه عملی‌اش به توافق نرسیده بودیم.",
+          "therapistText": "درست است؛ هنوز به توافق نرسیده بودیم. قبل از برنامه تازه، همان نگرانی را روشن کنیم.",
+          "record": "هیچ نتیجه‌ای از تکلیف ناپذیرفته ساخته نشود."
+        },
+        "unknown": {
+          "when": {
+            "any": [
+              "previousAgreement.status=unknown",
+              "currentReport.status=unknown"
+            ]
+          },
+          "patientText": "چیزی نوشته‌ام ولی کامل نیست؛ می‌خواهم با هم ببینیم چه اتفاقی افتاد.",
+          "therapistText": "یادداشت قبلی را با هم مرور می‌کنیم و از چیزی که یادتان هست شروع می‌کنیم؛ لازم نیست چیزی را حدس بزنید.",
+          "record": "نامعلوم و نیاز به روشن‌سازی باقی بماند."
+        }
+      },
+      "source_ids": [
+        "KB-SLEEP-NHLBI",
+        "AASM-INSOMNIA-2021",
+        "DBT-R232"
+      ],
+      "kind": "planned_conditional_clinical",
+      "canonical_care_decision": {
+        "proposedTask": "اگر بعد از یک شب بد فکر کردید فردا هیچ کاری از من برنمی‌آید، همان پیش‌بینی را در یک جمله بنویسید. روز بعد یادداشت کنید کدام کار معمول را توانستید انجام دهید و کدام سخت بود. کار پرخطر یا نیازمند هوشیاری را برای اثبات توانایی امتحان نکنید.",
+        "agreementRequired": true,
+        "continuation": "روز۳۳ مرور هفتگی داریم؛ داده خواب/حال روز و پیگیری تعادل همچنان همراه پرونده می‌ماند.",
+        "recordOnlyIfDisclosed": [
+          "وضعیت جاری و کارکرد",
+          "توافق/رد/ابهام واقعی",
+          "جزء اجراشده با زمان واقعی",
+          "واکنش و نتیجه محدود",
+          "داده مخالف و سؤال باز",
+          "یادداشت سوپرویژن مرتبط"
+        ],
+        "neverInfer": [
+          "بهبود از انتخاب درست بازیکن",
+          "انجام تکلیف از پیشنهاد یا رضایت",
+          "پایان درمان از پایان فصل",
+          "تشخیص/پاسخ پزشکی از شماره تماس",
+          "تماس درمانی/درآمد از اسلات لغوشده"
+        ]
+      },
+      "last_actual_contact_requirement": {
+        "resolve_from": "same_campaign_same_canonical_case_completed_event_history",
+        "static_predecessor_is_only_candidate": true,
+        "required_fields": [
+          "latest_completed_contact_id_and_date",
+          "all_prior_case_notes_and_case_specific_supervision",
+          "current_case_status_and_responsible_clinician",
+          "last_proposed_task",
+          "patient_acceptance_or_decline",
+          "actual_in_session_component_and_duration",
+          "current_patient_report_of_between_session_execution",
+          "observed_or_reported_result_with_provenance",
+          "unresolved_formulation_questions",
+          "current_consent_and_method_eligibility"
+        ],
+        "absence_behavior": "Use unknown entry; do not synthesize completed previous contact, exercise, outcome, consent or receipt."
+      },
+      "runtime_entry_state_rules": {
+        "completed": "Only after matching prior agreement plus current patient report; improvement remains unproven unless reported.",
+        "partial": "Keep completed part and barrier separate; never replace partial with full or zero.",
+        "not_done": "Agreement is present but current report states nonexecution; explore barrier without blaming.",
+        "not_agreed": "Use only when refusal/no matching agreement is known; no outcome of task is invented.",
+        "unknown": "Unknown agreement/report stays unknown; clarify before task-specific interpretation."
+      },
+      "received_care": {
+        "contact_count": null,
+        "contact_minutes": null,
+        "method_minutes": null,
+        "source": "actual completed event and performed component only",
+        "unknown_is_not_zero": true,
+        "registry_numbers_never_create_received_care": true
+      },
+      "display_story_minutes": 45,
+      "display_is_not_dose": true,
+      "planned_slot_is_not_effective_due": true,
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "next_contact_requirement": {
+        "status": "conditional_on_actual_exit_and_due",
+        "no_new_visit_from_card": true,
+        "must_check": [
+          "current_need",
+          "patient_preference",
+          "recorded_due_date",
+          "role_and_consent",
+          "existing_method_safety_medical_gate"
+        ],
+        "closed_or_transferred": "Keep archive/return plan; require new valid reason/role/referral before reopening.",
+        "unknown_outcome": "Preserve unknown outcome; no recovery/failure inferred."
+      },
+      "supervision_transfer": {
+        "input": "actual frozen question, selected answer, patient reply, revealed evidence and relevant previous plan",
+        "output": "case-specific feedback, rationale and next decision in existing case note",
+        "no_error_path": "Reason about an appropriate decision or uncertainty; no forced error repair",
+        "next_review": "Read previous case-specific supervisor plan and only evaluate execution where an opportunity actually occurred."
+      },
+      "proposal_review_flags": [
+        {
+          "field": "next_review",
+          "flag": "next_contact_or_interval_is_conditional_not_guaranteed"
+        }
+      ],
+      "planned_sequence_index_within_case": 9,
+      "previous_template_candidate": "P4-SHI-ACTIVE-D19",
+      "next_template_candidate": "P4-SHI-ACTIVE-D33",
+      "template_order_is_not_actual_history": true
+    },
+    {
+      "encounter_id": "P4-SHI-ACTIVE-D33",
+      "chapter": 4,
+      "case_id": "CASE-P2-03-SHIVA",
+      "record_status": "authored_template_not_attendance",
+      "imported_proposal": {
+        "goal": "مرور اجرای واقعی برنامه خواب و بررسی نیاز به کمک تخصصی‌تر.",
+        "opening": "شیوا، از این فاصله چه خبر؟ کدام بخش روزهایتان راحت‌تر و کدام دشوارتر بود؟",
+        "next_review": "در دیدار بعد، اثر برنامه فعلی و پاسخ واقعی درباره بررسی تخصصی را مرور می‌کنیم.",
+        "supervision_question": "چطور نتیجه ناکافی را از تقصیر مراجع جدا کردی و قدم بعدی را بر داده واقعی بنا کردی؟"
+      },
+      "canonical_focus": "نبود پاسخ کافی، مرور اجرای واقعی و انتخاب مسیر تخصصی خواب",
+      "planned_slot": {
+        "day": 33,
+        "time": "14:00",
+        "durationMinutes": 45,
+        "conditional": true
+      },
+      "source_refs": [
+        {
+          "source": "docs/game-design/phase-4-adult-individual/authored-r237/case-shiva.json",
+          "lookup": "P4-SHI-ACTIVE-D33"
+        }
+      ],
+      "canonical_entry_guard": "فعال و نیاز به بازصورت‌بندی؛ تحویل معتبر مسئولیت این تماس را حذف/بههماهنگی غیرجلسه تبدیل می‌کند.",
+      "source_predecessor": "آخرینSHIو داده‌های ثبت‌شده/برآوردی؛ هیچ موفقیت اجباری نیست.",
+      "method_component": "نبود پاسخ کافی، مرور اجرای واقعی و انتخاب مسیر تخصصی خواب",
+      "authored_entry_variants": {
+        "completed": {
+          "when": {
+            "all": [
+              "previousAgreement.exists=true",
+              "previousAgreement.matchesTask=true",
+              "currentReport.status=completed",
+              "currentReport.source=fictional_patient_today"
+            ]
+          },
+          "patientText": "پیش‌بینی‌ام را نوشتم؛ فردا خسته بودم اما بعضی کارها را انجام دادم.",
+          "therapistText": "در همان تجربه چه پیش آمد و چه اثری روی شما داشت؟ کدام قسمت هنوز دشوار بود؟",
+          "record": "فقط گزارش تازه افشاشده و نتیجه محدود آن؛ بدون تعمیم به همه هفته."
+        },
+        "partial": {
+          "when": {
+            "all": [
+              "previousAgreement.matchesTask=true",
+              "currentReport.status=partial"
+            ]
+          },
+          "patientText": "پیش‌بینی را نوشتم ولی نتیجه روز را ثبت نکردم.",
+          "therapistText": "همان بخشی که انجام شد را می‌شنوم. درست در جایی که ادامه‌دادن سخت شد چه پیش آمد؟",
+          "record": "جزء اجراشده، توقف و مانع جدا؛ کامل/صفر فرض نشود."
+        },
+        "notDone": {
+          "when": {
+            "all": [
+              "previousAgreement.matchesTask=true",
+              "currentReport.status=not_done"
+            ]
+          },
+          "patientText": "می‌ترسیدم دیدن نتیجه نشان بدهد هیچ کاری از من برنمی‌آید.",
+          "therapistText": "می‌خواهم بفهمم چه چیزی مانع شد؛ مشکل از روشن‌نبودن برنامه بود یا در موقعیت واقعی اتفاق دیگری افتاد؟",
+          "record": "مانع فعلی/ترجیح/ابهام، نه برچسب عدم همکاری."
+        },
+        "notAgreed": {
+          "when": {
+            "any": [
+              "previousAgreement.exists=false",
+              "previousAgreement.matchesTask=false"
+            ]
+          },
+          "patientText": "برای نوشتن پیش‌بینی و نتیجه روز بعد هنوز موافق نشده بودم؛ می‌ترسیدم ثبت‌کردن بیشتر درگیرم کند.",
+          "therapistText": "درست است؛ هنوز به توافق نرسیده بودیم. قبل از برنامه تازه، همان نگرانی را روشن کنیم.",
+          "record": "هیچ نتیجه‌ای از تکلیف ناپذیرفته ساخته نشود."
+        },
+        "unknown": {
+          "when": {
+            "any": [
+              "previousAgreement.status=unknown",
+              "currentReport.status=unknown"
+            ]
+          },
+          "patientText": "دقیق یادم نیست قرارمان چه بود؛ یادداشتم را هم کامل نکرده‌ام.",
+          "therapistText": "یادداشت قبلی را با هم مرور می‌کنیم و از چیزی که یادتان هست شروع می‌کنیم؛ لازم نیست چیزی را حدس بزنید.",
+          "record": "نامعلوم و نیاز به روشن‌سازی باقی بماند."
+        }
+      },
+      "source_ids": [
+        "KB-SLEEP-NHLBI",
+        "AASM-INSOMNIA-2021",
+        "DBT-R232"
+      ],
+      "kind": "planned_conditional_clinical",
+      "canonical_care_decision": {
+        "proposedTask": "تا دیدار بعد فقط قسمت ایمن و قابل اجرای برنامه فعلی را ادامه دهید و خواب و حال روزتان را کوتاه ثبت کنید. اگر با بررسی تخصصی خواب موافق باشید، اطلاعات لازم و نحوه گرفتن وقت را روشن می‌کنیم؛ صرف معرفی به معنی پذیرش یا انجام درمان تازه نیست.",
+        "agreementRequired": true,
+        "continuation": "روز۴۱ مرور داریم مگر خدمت تخصصی مسئولیت را با پذیرش واقعی تحویل بگیرد؛ هماهنگی به معنی انجام درمان نیست.",
+        "recordOnlyIfDisclosed": [
+          "وضعیت جاری و کارکرد",
+          "توافق/رد/ابهام واقعی",
+          "جزء اجراشده با زمان واقعی",
+          "واکنش و نتیجه محدود",
+          "داده مخالف و سؤال باز",
+          "یادداشت سوپرویژن مرتبط"
+        ],
+        "neverInfer": [
+          "بهبود از انتخاب درست بازیکن",
+          "انجام تکلیف از پیشنهاد یا رضایت",
+          "پایان درمان از پایان فصل",
+          "تشخیص/پاسخ پزشکی از شماره تماس",
+          "تماس درمانی/درآمد از اسلات لغوشده"
+        ]
+      },
+      "last_actual_contact_requirement": {
+        "resolve_from": "same_campaign_same_canonical_case_completed_event_history",
+        "static_predecessor_is_only_candidate": true,
+        "required_fields": [
+          "latest_completed_contact_id_and_date",
+          "all_prior_case_notes_and_case_specific_supervision",
+          "current_case_status_and_responsible_clinician",
+          "last_proposed_task",
+          "patient_acceptance_or_decline",
+          "actual_in_session_component_and_duration",
+          "current_patient_report_of_between_session_execution",
+          "observed_or_reported_result_with_provenance",
+          "unresolved_formulation_questions",
+          "current_consent_and_method_eligibility"
+        ],
+        "absence_behavior": "Use unknown entry; do not synthesize completed previous contact, exercise, outcome, consent or receipt."
+      },
+      "runtime_entry_state_rules": {
+        "completed": "Only after matching prior agreement plus current patient report; improvement remains unproven unless reported.",
+        "partial": "Keep completed part and barrier separate; never replace partial with full or zero.",
+        "not_done": "Agreement is present but current report states nonexecution; explore barrier without blaming.",
+        "not_agreed": "Use only when refusal/no matching agreement is known; no outcome of task is invented.",
+        "unknown": "Unknown agreement/report stays unknown; clarify before task-specific interpretation."
+      },
+      "received_care": {
+        "contact_count": null,
+        "contact_minutes": null,
+        "method_minutes": null,
+        "source": "actual completed event and performed component only",
+        "unknown_is_not_zero": true,
+        "registry_numbers_never_create_received_care": true
+      },
+      "display_story_minutes": 45,
+      "display_is_not_dose": true,
+      "planned_slot_is_not_effective_due": true,
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "next_contact_requirement": {
+        "status": "conditional_on_actual_exit_and_due",
+        "no_new_visit_from_card": true,
+        "must_check": [
+          "current_need",
+          "patient_preference",
+          "recorded_due_date",
+          "role_and_consent",
+          "existing_method_safety_medical_gate"
+        ],
+        "closed_or_transferred": "Keep archive/return plan; require new valid reason/role/referral before reopening.",
+        "unknown_outcome": "Preserve unknown outcome; no recovery/failure inferred."
+      },
+      "supervision_transfer": {
+        "input": "actual frozen question, selected answer, patient reply, revealed evidence and relevant previous plan",
+        "output": "case-specific feedback, rationale and next decision in existing case note",
+        "no_error_path": "Reason about an appropriate decision or uncertainty; no forced error repair",
+        "next_review": "Read previous case-specific supervisor plan and only evaluate execution where an opportunity actually occurred."
+      },
+      "proposal_review_flags": [
+        {
+          "field": "next_review",
+          "flag": "next_contact_or_interval_is_conditional_not_guaranteed"
+        }
+      ],
+      "planned_sequence_index_within_case": 10,
+      "previous_template_candidate": "P4-SHI-ACTIVE-D26",
+      "next_template_candidate": "P4-SHI-ACTIVE-D41",
+      "template_order_is_not_actual_history": true
+    },
+    {
+      "encounter_id": "P4-SHI-ACTIVE-D41",
+      "chapter": 4,
+      "case_id": "CASE-P2-03-SHIVA",
+      "record_status": "authored_template_not_attendance",
+      "imported_proposal": {
+        "goal": "تنظیم برنامه خواب برای شب پرکار و جلوگیری از نتیجه‌گیری کلی از یک شب بد.",
+        "opening": "شیوا، این چند روز برایتان چطور گذشت؟ اول از حال خودتان و شرایط هفته بگویید.",
+        "next_review": "در دیدار بعد، برنامه شب شلوغ و اثر واقعی آن را مرور می‌کنیم.",
+        "supervision_question": "چطور اختلال یک جزء را از شکست کل برنامه جدا کردی و برنامه جایگزین را ایمن نگه داشتی؟"
+      },
+      "canonical_focus": "سازگاری برنامه با هفته کاری متفاوت و جلوگیری از عقبگرد کلی",
+      "planned_slot": {
+        "day": 41,
+        "time": "10:00",
+        "durationMinutes": 45,
+        "conditional": true
+      },
+      "source_refs": [
+        {
+          "source": "docs/game-design/phase-4-adult-individual/authored-r237/case-shiva.json",
+          "lookup": "P4-SHI-ACTIVE-D41"
+        }
+      ],
+      "canonical_entry_guard": "فعال پس ازD33؛ نبودتحویل معتبر و رضایت به ادامه.",
+      "source_predecessor": "آخرینSHI، تصمیم واقعی ادامه/تحویل و نتیجه پیگیری‌ها؛ مسئولیت هم‌پوشان بی‌اجازه نسازیم.",
+      "method_component": "سازگاری برنامه با هفته کاری متفاوت و جلوگیری از عقبگرد کلی",
+      "authored_entry_variants": {
+        "completed": {
+          "when": {
+            "all": [
+              "previousAgreement.exists=true",
+              "previousAgreement.matchesTask=true",
+              "currentReport.status=completed",
+              "currentReport.source=fictional_patient_today"
+            ]
+          },
+          "patientText": "مرز کار و تخت را نگه داشتم؛ درباره خدمت تخصصی فقط اطلاعاتی که واقعاً گرفتم دارم.",
+          "therapistText": "در همان تجربه چه پیش آمد و چه اثری روی شما داشت؟ کدام قسمت هنوز دشوار بود؟",
+          "record": "فقط گزارش تازه افشاشده و نتیجه محدود آن؛ بدون تعمیم به همه هفته."
+        },
+        "partial": {
+          "when": {
+            "all": [
+              "previousAgreement.matchesTask=true",
+              "currentReport.status=partial"
+            ]
+          },
+          "patientText": "چند شب انجام دادم؛ وقتی کار عقب افتاد مرز دوباره به هم خورد.",
+          "therapistText": "همان بخشی که انجام شد را می‌شنوم. درست در جایی که ادامه‌دادن سخت شد چه پیش آمد؟",
+          "record": "جزء اجراشده، توقف و مانع جدا؛ کامل/صفر فرض نشود."
+        },
+        "notDone": {
+          "when": {
+            "all": [
+              "previousAgreement.matchesTask=true",
+              "currentReport.status=not_done"
+            ]
+          },
+          "patientText": "نفهمیدم در شب شلوغ کدام قسمت برنامه باید بماند.",
+          "therapistText": "می‌خواهم بفهمم چه چیزی مانع شد؛ مشکل از روشن‌نبودن برنامه بود یا در موقعیت واقعی اتفاق دیگری افتاد؟",
+          "record": "مانع فعلی/ترجیح/ابهام، نه برچسب عدم همکاری."
+        },
+        "notAgreed": {
+          "when": {
+            "any": [
+              "previousAgreement.exists=false",
+              "previousAgreement.matchesTask=false"
+            ]
+          },
+          "patientText": "برای ادامه برنامه در شب پرکار هنوز قرار روشنی نداشتیم؛ نمی‌خواستم چیزی را بپذیرم که از عهده‌اش برنمی‌آیم.",
+          "therapistText": "درست است؛ هنوز به توافق نرسیده بودیم. قبل از برنامه تازه، همان نگرانی را روشن کنیم.",
+          "record": "هیچ نتیجه‌ای از تکلیف ناپذیرفته ساخته نشود."
+        },
+        "unknown": {
+          "when": {
+            "any": [
+              "previousAgreement.status=unknown",
+              "currentReport.status=unknown"
+            ]
+          },
+          "patientText": "جزئیات آن برنامه یادم نیست؛ می‌توانم از اتفاقی که این چند روز افتاد بگویم.",
+          "therapistText": "یادداشت قبلی را با هم مرور می‌کنیم و از چیزی که یادتان هست شروع می‌کنیم؛ لازم نیست چیزی را حدس بزنید.",
+          "record": "نامعلوم و نیاز به روشن‌سازی باقی بماند."
+        }
+      },
+      "source_ids": [
+        "KB-SLEEP-NHLBI",
+        "AASM-INSOMNIA-2021",
+        "DBT-R232"
+      ],
+      "kind": "planned_conditional_clinical",
+      "canonical_care_decision": {
+        "proposedTask": "برای یک شب شلوغ، زمان واقع‌بینانه پایان کار را از قبل مشخص کنید و کار را به تخت نبرید. اگر چیزی برای فردا ماند، فقط نام آن و اولین قدمش را کوتاه یادداشت کنید. صبح بنویسید چه مقدار از این برنامه اجرا شد و روزتان چطور گذشت.",
+        "agreementRequired": true,
+        "continuation": "روز۴۷ مرور جمع‌بندی داریم؛ اگر پیش از آن مسئولیت واقعاً منتقل شد، مراقبت موازی بی‌برنامه ایجاد نمی‌کنیم.",
+        "recordOnlyIfDisclosed": [
+          "وضعیت جاری و کارکرد",
+          "توافق/رد/ابهام واقعی",
+          "جزء اجراشده با زمان واقعی",
+          "واکنش و نتیجه محدود",
+          "داده مخالف و سؤال باز",
+          "یادداشت سوپرویژن مرتبط"
+        ],
+        "neverInfer": [
+          "بهبود از انتخاب درست بازیکن",
+          "انجام تکلیف از پیشنهاد یا رضایت",
+          "پایان درمان از پایان فصل",
+          "تشخیص/پاسخ پزشکی از شماره تماس",
+          "تماس درمانی/درآمد از اسلات لغوشده"
+        ]
+      },
+      "last_actual_contact_requirement": {
+        "resolve_from": "same_campaign_same_canonical_case_completed_event_history",
+        "static_predecessor_is_only_candidate": true,
+        "required_fields": [
+          "latest_completed_contact_id_and_date",
+          "all_prior_case_notes_and_case_specific_supervision",
+          "current_case_status_and_responsible_clinician",
+          "last_proposed_task",
+          "patient_acceptance_or_decline",
+          "actual_in_session_component_and_duration",
+          "current_patient_report_of_between_session_execution",
+          "observed_or_reported_result_with_provenance",
+          "unresolved_formulation_questions",
+          "current_consent_and_method_eligibility"
+        ],
+        "absence_behavior": "Use unknown entry; do not synthesize completed previous contact, exercise, outcome, consent or receipt."
+      },
+      "runtime_entry_state_rules": {
+        "completed": "Only after matching prior agreement plus current patient report; improvement remains unproven unless reported.",
+        "partial": "Keep completed part and barrier separate; never replace partial with full or zero.",
+        "not_done": "Agreement is present but current report states nonexecution; explore barrier without blaming.",
+        "not_agreed": "Use only when refusal/no matching agreement is known; no outcome of task is invented.",
+        "unknown": "Unknown agreement/report stays unknown; clarify before task-specific interpretation."
+      },
+      "received_care": {
+        "contact_count": null,
+        "contact_minutes": null,
+        "method_minutes": null,
+        "source": "actual completed event and performed component only",
+        "unknown_is_not_zero": true,
+        "registry_numbers_never_create_received_care": true
+      },
+      "display_story_minutes": 45,
+      "display_is_not_dose": true,
+      "planned_slot_is_not_effective_due": true,
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "next_contact_requirement": {
+        "status": "conditional_on_actual_exit_and_due",
+        "no_new_visit_from_card": true,
+        "must_check": [
+          "current_need",
+          "patient_preference",
+          "recorded_due_date",
+          "role_and_consent",
+          "existing_method_safety_medical_gate"
+        ],
+        "closed_or_transferred": "Keep archive/return plan; require new valid reason/role/referral before reopening.",
+        "unknown_outcome": "Preserve unknown outcome; no recovery/failure inferred."
+      },
+      "supervision_transfer": {
+        "input": "actual frozen question, selected answer, patient reply, revealed evidence and relevant previous plan",
+        "output": "case-specific feedback, rationale and next decision in existing case note",
+        "no_error_path": "Reason about an appropriate decision or uncertainty; no forced error repair",
+        "next_review": "Read previous case-specific supervisor plan and only evaluate execution where an opportunity actually occurred."
+      },
+      "proposal_review_flags": [
+        {
+          "field": "next_review",
+          "flag": "next_contact_or_interval_is_conditional_not_guaranteed"
+        }
+      ],
+      "planned_sequence_index_within_case": 11,
+      "previous_template_candidate": "P4-SHI-ACTIVE-D33",
+      "next_template_candidate": "P4-W7-SHI-08",
+      "template_order_is_not_actual_history": true
+    },
+    {
+      "encounter_id": "P4-W7-SHI-08",
+      "chapter": 4,
+      "case_id": "CASE-P2-03-SHIVA",
+      "record_status": "authored_template_not_attendance",
+      "imported_proposal": {
+        "goal": "مرور خواب و کارکرد، اجزای دریافت‌شده و تصمیم درباره ادامه یا هماهنگی خدمت دیگر.",
+        "opening": "شیوا، قبل از مرور مسیرمان، هفته اخیر چطور بود و امروز چه چیزی برایتان مهم‌تر است؟",
+        "next_review": "در دیدار بعد، هدف باقی و اثر تغییرها بر خواب و حال روز را مرور می‌کنیم.",
+        "supervision_question": "چطور اجزای دریافت‌شده را از دریافت کامل یک دوره درمانی جدا کردی و نیاز باقی را روشن نگه داشتی؟"
+      },
+      "canonical_focus": "مرور خواب/کارکرد، اجزای دریافت‌شده و ادامه مسئولانه",
+      "planned_slot": {
+        "day": 47,
+        "time": "14:00",
+        "durationMinutes": 45,
+        "conditional": true
+      },
+      "source_refs": [
+        {
+          "source": "docs/game-design/phase-4-adult-individual/authored-r237/case-shiva.json",
+          "lookup": "P4-W7-SHI-08"
+        }
+      ],
+      "canonical_entry_guard": "پایان/تحویل قبلی این اسلاترا حذف می‌کند؛ درشاخه فعال بعدD41، درشاخهفاصله‌گذاری بعدآخرینملاقاتموجه.",
+      "source_predecessor": "آخرینتماسواقعی: SHI7فقط درشاخهفاصله‌گذاری موجه، یا فعالD41؛ شمارهکلیپویا، نههمیشه۸.",
+      "method_component": "مرور خواب/کارکرد، اجزای دریافت‌شده و ادامه مسئولانه",
+      "authored_entry_variants": {
+        "completed": {
+          "when": {
+            "all": [
+              "previousAgreement.exists=true",
+              "previousAgreement.matchesTask=true",
+              "currentReport.status=completed",
+              "currentReport.source=fictional_patient_today"
+            ]
+          },
+          "patientText": "در یک شب شلوغ زمان پایان کار را روشن کردم؛ خواب و حال روز را جدا نوشته‌ام.",
+          "therapistText": "در همان تجربه چه پیش آمد و چه اثری روی شما داشت؟ کدام قسمت هنوز دشوار بود؟",
+          "record": "فقط گزارش تازه افشاشده و نتیجه محدود آن؛ بدون تعمیم به همه هفته."
+        },
+        "partial": {
+          "when": {
+            "all": [
+              "previousAgreement.matchesTask=true",
+              "currentReport.status=partial"
+            ]
+          },
+          "patientText": "پایان کار روشن شد ولی باز پیام‌ها را بعدش مرور کردم.",
+          "therapistText": "همان بخشی که انجام شد را می‌شنوم. درست در جایی که ادامه‌دادن سخت شد چه پیش آمد؟",
+          "record": "جزء اجراشده، توقف و مانع جدا؛ کامل/صفر فرض نشود."
+        },
+        "notDone": {
+          "when": {
+            "all": [
+              "previousAgreement.matchesTask=true",
+              "currentReport.status=not_done"
+            ]
+          },
+          "patientText": "آن هفته موقعیت مشابهی نبود؛ نتیجه‌ای برای این نسخه ندارم.",
+          "therapistText": "می‌خواهم بفهمم چه چیزی مانع شد؛ مشکل از روشن‌نبودن برنامه بود یا در موقعیت واقعی اتفاق دیگری افتاد؟",
+          "record": "مانع فعلی/ترجیح/ابهام، نه برچسب عدم همکاری."
+        },
+        "notAgreed": {
+          "when": {
+            "any": [
+              "previousAgreement.exists=false",
+              "previousAgreement.matchesTask=false"
+            ]
+          },
+          "patientText": "برنامه شب شلوغ را هنوز انتخاب نکرده بودم؛ اول می‌خواستم بدانم با کارم چطور جور می‌شود.",
+          "therapistText": "درست است؛ هنوز به توافق نرسیده بودیم. قبل از برنامه تازه، همان نگرانی را روشن کنیم.",
+          "record": "هیچ نتیجه‌ای از تکلیف ناپذیرفته ساخته نشود."
+        },
+        "unknown": {
+          "when": {
+            "any": [
+              "previousAgreement.status=unknown",
+              "currentReport.status=unknown"
+            ]
+          },
+          "patientText": "چیزی نوشته‌ام ولی کامل نیست؛ می‌خواهم با هم ببینیم چه اتفاقی افتاد.",
+          "therapistText": "یادداشت قبلی را با هم مرور می‌کنیم و از چیزی که یادتان هست شروع می‌کنیم؛ لازم نیست چیزی را حدس بزنید.",
+          "record": "نامعلوم و نیاز به روشن‌سازی باقی بماند."
+        }
+      },
+      "source_ids": [
+        "KB-SLEEP-NHLBI",
+        "AASM-INSOMNIA-2021",
+        "DBT-R232"
+      ],
+      "kind": "planned_conditional_clinical",
+      "canonical_care_decision": {
+        "proposedTask": "اگر درمان ادامه دارد، همان تغییر مشخصی را که برای خواب و روزتان مفیدتر و قابل اجرا بود نگه دارید و یک شب دشوار را هم ثبت کنید. اگر با پایان مشترک یا انتقال موافق شدیم، برنامه حفظ دستاورد یا زمان و مسئول ادامه درمان را روشن می‌کنیم؛ بدون پذیرش واقعی، انتقال را انجام‌شده حساب نمی‌کنیم.",
+        "agreementRequired": true,
+        "continuation": "در شاخه فعال، روز۵۴ پنجره مرور/هماهنگی لازم است؛ تا پذیرش واقعی خدمت جدید، مسئولیت جاری روشن می‌ماند. در پایان مشترک راه بازگشت حفظ می‌شود.",
+        "recordOnlyIfDisclosed": [
+          "وضعیت جاری و کارکرد",
+          "توافق/رد/ابهام واقعی",
+          "جزء اجراشده با زمان واقعی",
+          "واکنش و نتیجه محدود",
+          "داده مخالف و سؤال باز",
+          "یادداشت سوپرویژن مرتبط"
+        ],
+        "neverInfer": [
+          "بهبود از انتخاب درست بازیکن",
+          "انجام تکلیف از پیشنهاد یا رضایت",
+          "پایان درمان از پایان فصل",
+          "تشخیص/پاسخ پزشکی از شماره تماس",
+          "تماس درمانی/درآمد از اسلات لغوشده"
+        ]
+      },
+      "last_actual_contact_requirement": {
+        "resolve_from": "same_campaign_same_canonical_case_completed_event_history",
+        "static_predecessor_is_only_candidate": true,
+        "required_fields": [
+          "latest_completed_contact_id_and_date",
+          "all_prior_case_notes_and_case_specific_supervision",
+          "current_case_status_and_responsible_clinician",
+          "last_proposed_task",
+          "patient_acceptance_or_decline",
+          "actual_in_session_component_and_duration",
+          "current_patient_report_of_between_session_execution",
+          "observed_or_reported_result_with_provenance",
+          "unresolved_formulation_questions",
+          "current_consent_and_method_eligibility"
+        ],
+        "absence_behavior": "Use unknown entry; do not synthesize completed previous contact, exercise, outcome, consent or receipt."
+      },
+      "runtime_entry_state_rules": {
+        "completed": "Only after matching prior agreement plus current patient report; improvement remains unproven unless reported.",
+        "partial": "Keep completed part and barrier separate; never replace partial with full or zero.",
+        "not_done": "Agreement is present but current report states nonexecution; explore barrier without blaming.",
+        "not_agreed": "Use only when refusal/no matching agreement is known; no outcome of task is invented.",
+        "unknown": "Unknown agreement/report stays unknown; clarify before task-specific interpretation."
+      },
+      "received_care": {
+        "contact_count": null,
+        "contact_minutes": null,
+        "method_minutes": null,
+        "source": "actual completed event and performed component only",
+        "unknown_is_not_zero": true,
+        "registry_numbers_never_create_received_care": true
+      },
+      "display_story_minutes": 45,
+      "display_is_not_dose": true,
+      "planned_slot_is_not_effective_due": true,
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "next_contact_requirement": {
+        "status": "conditional_on_actual_exit_and_due",
+        "no_new_visit_from_card": true,
+        "must_check": [
+          "current_need",
+          "patient_preference",
+          "recorded_due_date",
+          "role_and_consent",
+          "existing_method_safety_medical_gate"
+        ],
+        "closed_or_transferred": "Keep archive/return plan; require new valid reason/role/referral before reopening.",
+        "unknown_outcome": "Preserve unknown outcome; no recovery/failure inferred."
+      },
+      "supervision_transfer": {
+        "input": "actual frozen question, selected answer, patient reply, revealed evidence and relevant previous plan",
+        "output": "case-specific feedback, rationale and next decision in existing case note",
+        "no_error_path": "Reason about an appropriate decision or uncertainty; no forced error repair",
+        "next_review": "Read previous case-specific supervisor plan and only evaluate execution where an opportunity actually occurred."
+      },
+      "proposal_review_flags": [
+        {
+          "field": "next_review",
+          "flag": "next_contact_or_interval_is_conditional_not_guaranteed"
+        }
+      ],
+      "planned_sequence_index_within_case": 12,
+      "previous_template_candidate": "P4-SHI-ACTIVE-D41",
+      "next_template_candidate": "P4-SHI-ACTIVE-D54",
+      "template_order_is_not_actual_history": true
+    },
+    {
+      "encounter_id": "P4-SHI-ACTIVE-D54",
+      "chapter": 4,
+      "case_id": "CASE-P2-03-SHIVA",
+      "record_status": "authored_template_not_attendance",
+      "imported_proposal": {
+        "goal": "بررسی یادداشت کوتاه کار فردا و روشن‌کردن مسیر پیگیری تخصصی تا تحویل واقعی.",
+        "opening": "شیوا، از دیدار قبلی تا امروز چطور بودید؟ چیزی هست که بخواهید پیش از برنامه امروز بگویید؟",
+        "next_review": "در دیدار بعد، یادداشت کوتاه کار فردا و پاسخ واقعی هماهنگی تخصصی را مرور می‌کنیم.",
+        "supervision_question": "چطور درخواست، پذیرش و درمان را جدا نگه داشتی و مسئولیت جاری را تا تحویل معتبر روشن کردی؟"
+      },
+      "canonical_focus": "هدف باقی و ادامه فعال تا تحویل واقعی، بدون انتظار بی‌برنامه",
+      "planned_slot": {
+        "day": 54,
+        "time": "10:00",
+        "durationMinutes": 45,
+        "conditional": true
+      },
+      "source_refs": [
+        {
+          "source": "docs/game-design/phase-4-adult-individual/authored-r237/case-shiva.json",
+          "lookup": "P4-SHI-ACTIVE-D54"
+        }
+      ],
+      "canonical_entry_guard": "فعال پسازSHI8، نوبت معتبر، نبودتحویلپذیرفتهشده/پایان؛ هماهنگی صرف تماسدرمانی۴۵دقیقه‌ای شمرده نشود.",
+      "source_predecessor": "آخرینSHIروز۴۷یا تماسواقعی؛ فقطتاوقتی فعالزیرمسئولیتبازیکن. اگرتحویلپذیرفتهشده، اینجلسهاجرانشود.",
+      "method_component": "هدف باقی و ادامه فعال تا تحویل واقعی، بدون انتظار بی‌برنامه",
+      "authored_entry_variants": {
+        "completed": {
+          "when": {
+            "all": [
+              "previousAgreement.exists=true",
+              "previousAgreement.matchesTask=true",
+              "currentReport.status=completed",
+              "currentReport.source=fictional_patient_today"
+            ]
+          },
+          "patientText": "هدف باقی را نوشتم؛ پاسخ هماهنگی را هم بدون اضافه کردن چیزی آورده‌ام.",
+          "therapistText": "در همان تجربه چه پیش آمد و چه اثری روی شما داشت؟ کدام قسمت هنوز دشوار بود؟",
+          "record": "فقط گزارش تازه افشاشده و نتیجه محدود آن؛ بدون تعمیم به همه هفته."
+        },
+        "partial": {
+          "when": {
+            "all": [
+              "previousAgreement.matchesTask=true",
+              "currentReport.status=partial"
+            ]
+          },
+          "patientText": "پیگیری کردم ولی هنوز پاسخ روشنی درباره پذیرش ندارم.",
+          "therapistText": "همان بخشی که انجام شد را می‌شنوم. درست در جایی که ادامه‌دادن سخت شد چه پیش آمد؟",
+          "record": "جزء اجراشده، توقف و مانع جدا؛ کامل/صفر فرض نشود."
+        },
+        "notDone": {
+          "when": {
+            "all": [
+              "previousAgreement.matchesTask=true",
+              "currentReport.status=not_done"
+            ]
+          },
+          "patientText": "نگران بودم مراجعه به فرد دیگر یعنی شما از من ناامید شده‌اید.",
+          "therapistText": "می‌خواهم بفهمم چه چیزی مانع شد؛ مشکل از روشن‌نبودن برنامه بود یا در موقعیت واقعی اتفاق دیگری افتاد؟",
+          "record": "مانع فعلی/ترجیح/ابهام، نه برچسب عدم همکاری."
+        },
+        "notAgreed": {
+          "when": {
+            "any": [
+              "previousAgreement.exists=false",
+              "previousAgreement.matchesTask=false"
+            ]
+          },
+          "patientText": "هنوز درباره ادامه یا بررسی تخصصی تصمیم نگرفته بودم؛ می‌خواهم اول سؤال‌هایم درباره آن پاسخ بگیرد.",
+          "therapistText": "درست است؛ هنوز به توافق نرسیده بودیم. قبل از برنامه تازه، همان نگرانی را روشن کنیم.",
+          "record": "هیچ نتیجه‌ای از تکلیف ناپذیرفته ساخته نشود."
+        },
+        "unknown": {
+          "when": {
+            "any": [
+              "previousAgreement.status=unknown",
+              "currentReport.status=unknown"
+            ]
+          },
+          "patientText": "دقیق یادم نیست قرارمان چه بود؛ یادداشتم را هم کامل نکرده‌ام.",
+          "therapistText": "یادداشت قبلی را با هم مرور می‌کنیم و از چیزی که یادتان هست شروع می‌کنیم؛ لازم نیست چیزی را حدس بزنید.",
+          "record": "نامعلوم و نیاز به روشن‌سازی باقی بماند."
+        }
+      },
+      "source_ids": [
+        "KB-SLEEP-NHLBI",
+        "AASM-INSOMNIA-2021",
+        "DBT-R232"
+      ],
+      "kind": "planned_conditional_clinical",
+      "canonical_care_decision": {
+        "proposedTask": "پیش از خواب یک یادداشت کوتاه برای کار فردا بگذارید: چه کاری مانده و اولین قدمش چیست. بعد آن را کنار بگذارید؛ لازم نیست همه مسئله‌ها همان شب حل شوند. صبح تجربه و حال روزتان را کوتاه بنویسید. پیگیری ادامه درمان جدا انجام می‌شود تا بی‌برنامه منتظر نمانید.",
+        "agreementRequired": true,
+        "continuation": "در ادامه فعال، روز۵ فصل پنجم موعد مرور بعدی است؛ اگر مسئولیت با رضایت شما واقعاً منتقل شد، هماهنگی جای جلسه موازی بی‌برنامه را می‌گیرد.",
+        "recordOnlyIfDisclosed": [
+          "وضعیت جاری و کارکرد",
+          "توافق/رد/ابهام واقعی",
+          "جزء اجراشده با زمان واقعی",
+          "واکنش و نتیجه محدود",
+          "داده مخالف و سؤال باز",
+          "یادداشت سوپرویژن مرتبط"
+        ],
+        "neverInfer": [
+          "بهبود از انتخاب درست بازیکن",
+          "انجام تکلیف از پیشنهاد یا رضایت",
+          "پایان درمان از پایان فصل",
+          "تشخیص/پاسخ پزشکی از شماره تماس",
+          "تماس درمانی/درآمد از اسلات لغوشده"
+        ]
+      },
+      "last_actual_contact_requirement": {
+        "resolve_from": "same_campaign_same_canonical_case_completed_event_history",
+        "static_predecessor_is_only_candidate": true,
+        "required_fields": [
+          "latest_completed_contact_id_and_date",
+          "all_prior_case_notes_and_case_specific_supervision",
+          "current_case_status_and_responsible_clinician",
+          "last_proposed_task",
+          "patient_acceptance_or_decline",
+          "actual_in_session_component_and_duration",
+          "current_patient_report_of_between_session_execution",
+          "observed_or_reported_result_with_provenance",
+          "unresolved_formulation_questions",
+          "current_consent_and_method_eligibility"
+        ],
+        "absence_behavior": "Use unknown entry; do not synthesize completed previous contact, exercise, outcome, consent or receipt."
+      },
+      "runtime_entry_state_rules": {
+        "completed": "Only after matching prior agreement plus current patient report; improvement remains unproven unless reported.",
+        "partial": "Keep completed part and barrier separate; never replace partial with full or zero.",
+        "not_done": "Agreement is present but current report states nonexecution; explore barrier without blaming.",
+        "not_agreed": "Use only when refusal/no matching agreement is known; no outcome of task is invented.",
+        "unknown": "Unknown agreement/report stays unknown; clarify before task-specific interpretation."
+      },
+      "received_care": {
+        "contact_count": null,
+        "contact_minutes": null,
+        "method_minutes": null,
+        "source": "actual completed event and performed component only",
+        "unknown_is_not_zero": true,
+        "registry_numbers_never_create_received_care": true
+      },
+      "display_story_minutes": 45,
+      "display_is_not_dose": true,
+      "planned_slot_is_not_effective_due": true,
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "next_contact_requirement": {
+        "status": "conditional_on_actual_exit_and_due",
+        "no_new_visit_from_card": true,
+        "must_check": [
+          "current_need",
+          "patient_preference",
+          "recorded_due_date",
+          "role_and_consent",
+          "existing_method_safety_medical_gate"
+        ],
+        "closed_or_transferred": "Keep archive/return plan; require new valid reason/role/referral before reopening.",
+        "unknown_outcome": "Preserve unknown outcome; no recovery/failure inferred."
+      },
+      "supervision_transfer": {
+        "input": "actual frozen question, selected answer, patient reply, revealed evidence and relevant previous plan",
+        "output": "case-specific feedback, rationale and next decision in existing case note",
+        "no_error_path": "Reason about an appropriate decision or uncertainty; no forced error repair",
+        "next_review": "Read previous case-specific supervisor plan and only evaluate execution where an opportunity actually occurred."
+      },
+      "proposal_review_flags": [
+        {
+          "field": "next_review",
+          "flag": "next_contact_or_interval_is_conditional_not_guaranteed"
+        }
+      ],
+      "planned_sequence_index_within_case": 13,
+      "previous_template_candidate": "P4-W7-SHI-08",
+      "next_template_candidate": "P5-W4-SHI-09",
+      "template_order_is_not_actual_history": true
+    },
+    {
+      "encounter_id": "P5-W4-SHI-09",
+      "chapter": 5,
+      "case_id": "CASE-P2-03-SHIVA",
+      "record_status": "authored_template_not_attendance",
+      "imported_proposal": {
+        "goal": "بررسی نوسان خواب و حفظ برنامه قبلی",
+        "opening": "فرصت خواب، الگوی ثبت، کارکرد روز و هر تغییر دارو یا علامت تازه را مرور کنیم.",
+        "next_review": "هفته بعد: مرور خواب و معیار بازگشت یا مراجعه پزشکی",
+        "supervision_question": "شعبانی می‌پرسد: پایان مسئولانه را چطور از انتظار شب بی‌نقص جدا کردی؟"
+      },
+      "registry_metadata": [
+        {
+          "source": "docs/game-design/phase-5-adult-individual/continuations/REMAINING-CONTINUATIONS-REGISTRY.json",
+          "json_pointer": "/encounters/13",
+          "inherited_conditions": {},
+          "record": {
+            "encounter_id": "P5-W4-SHI-09",
+            "case_id": "CASE-P2-03-SHIVA",
+            "contact_number_if_all_predecessors_attended": 9,
+            "number_rule": "last_actually_received_contact_plus_1_only_after_continuity_check",
+            "predecessor": "P4-W7-SHI-08",
+            "predecessor_rule": "declared_predecessor_or_explicit_replanned_path_no_hidden_contact",
+            "week": 4,
+            "day": 25,
+            "conditional_checkin": true,
+            "entry_rule": "valid_owner_due_consent_current_status_and_preread",
+            "planned_contact_minutes": 45,
+            "planned_method_minutes": 15,
+            "received_minutes": null,
+            "document": "CONDITIONAL-CHECKINS-V1.md",
+            "preread_required": true,
+            "medical_dependency_gate": null,
+            "nodes": [
+              {
+                "node_id": "SHI9-N1",
+                "choice_ids": [
+                  "SHI9-N1-A",
+                  "SHI9-N1-B",
+                  "SHI9-N1-C"
+                ]
+              },
+              {
+                "node_id": "SHI9-N2",
+                "choice_ids": [
+                  "SHI9-N2-A",
+                  "SHI9-N2-B",
+                  "SHI9-N2-C"
+                ]
+              },
+              {
+                "node_id": "SHI9-N3",
+                "choice_ids": [
+                  "SHI9-N3-A",
+                  "SHI9-N3-B",
+                  "SHI9-N3-C"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "source_refs": [
+        {
+          "source": "docs/game-design/phase-5-adult-individual/continuations/REMAINING-CONTINUATIONS-REGISTRY.json",
+          "lookup": "P5-W4-SHI-09"
+        }
+      ],
+      "canonical_focus": null,
+      "kind": "planned_conditional_clinical",
+      "planned_slot": {
+        "week": 4,
+        "day": 25,
+        "predecessor": "P4-W7-SHI-08"
+      },
+      "legacy_budget": {
+        "contact": {
+          "planned_contact_minutes": 45
+        },
+        "method": {
+          "planned_method_minutes": 15
+        },
+        "interpretation": "historical authored numeric budget; not current display or received care"
+      },
+      "source_predecessor": "P4-W7-SHI-08",
+      "canonical_entry_guard": [],
+      "method_component": null,
+      "canonical_source_sections": [
+        {
+          "source": "docs/game-design/phase-5-adult-individual/continuations/CONDITIONAL-CHECKINS-V1.md",
+          "line": 23,
+          "heading": "P5-W4-SHI-09 — شیوا، حفظ دستاورد و مرز خواب",
+          "context": "## P5-W4-SHI-09 — شیوا، حفظ دستاورد و مرز خواب\n\n`CASE-P2-03-SHIVA`، روز25؛ predecessor=`P4-W7-SHI-08` تنها اگر واقعاً دریافت شده. با check-in/نیاز معتبر؛ عدم دریافت8 یعنی مسیر واقعی را ارزیابی کن، تماس9 جعلی نساز.\n\nشیوا: «دو شب قبل از تحویل کار بد خوابیدم. کمتر ساعت را نگاه کردم، ولی نگرانم برنامه دوباره به هم بریزد.»\n\n| گره | A | B | C |\n|---|---|---|---|\n| SHI9-N1 | «دو شب بد یعنی بی‌خوابی برگشته.» → «بقیه شب‌ها بهتر بود.» / برچسب از داده ناکافی | «همان توصیه‌های قبلی را دقیق‌تر انجام دهید.» → «اول ببینیم چه چیز عوض شده؟» / بدون ارزیابی | «فرصت خواب، الگوی ثبت، کارکرد روز و تغییر دارو/علامت تازه را مرور کنیم؛ خواب‌آلودگی خطرناک هم بوده؟» → شاخه پایه: «گزارش تازه‌ای ندارم؛ فرصت دو شب کمتر بود.» / منفی فقط پس از سؤال جاری |\n| SHI9-N2 | «برنامه را با فشار واقعی تحویل تطبیق دهیم؛ نوسان را به شکست کامل تبدیل نکنیم.» → «می‌توانم قبل از موعد، کار را بهتر تقسیم کنم.» / تصمیم محدود | «زمان تخت را خودتان چند ساعت کم کنید.» → «این برای من ایمن است؟» / نسخه عددی نامعتبر؛ توقف | «اگر خواب‌آلودگی خطرناک یا علامت تنفسی تازه باشد، ارزیابی مسئول‌دار مقدم است.» → «پس آن را جدا گزارش می‌کنم.» / گزینه معتبر مشروط، نه ادامه فن در MED |\n| SHI9-N3 | «هر شب باید بی‌نقص بخوابید تا پایان بدهیم.» → «این خودش نگرانم می‌کند.» / هدف غلط | «اگر مرور امروز نیاز فعال نشان نداد، پایان قبلی حفظ شود؛ معیار بازگشت/مراجعه پزشکی را بازگو کنید.» → «می‌دانم چه تغییری را زودتر پیگیری کنم.» / `planned_end_maintained_sleep` | «هر علامت تازه‌ای را به استرس نسبت بدهید.» → «حتی نشانه جسمی؟» / مرز پزشکی نقض شده |\n\nثبت: کیفیت diary/خودگزارش، فرصت خواب، عملکرد روز، خطر/پزشکی جاری، دامنه جزء واقعاً آموزش‌داده‌شده و برنامه حفظ. عنوان CBT-I کامل به این پیگیری محدود داده نشود. شعبانی: «پایان مسئولانه با شبِ بی‌نقص تعریف نمی‌شود؛ اما علامت خطر روزانه هم زیر نام استرس پنهان نمی‌ماند.»\n\n"
+        }
+      ],
+      "last_actual_contact_requirement": {
+        "resolve_from": "same_campaign_same_canonical_case_completed_event_history",
+        "static_predecessor_is_only_candidate": true,
+        "required_fields": [
+          "latest_completed_contact_id_and_date",
+          "all_prior_case_notes_and_case_specific_supervision",
+          "current_case_status_and_responsible_clinician",
+          "last_proposed_task",
+          "patient_acceptance_or_decline",
+          "actual_in_session_component_and_duration",
+          "current_patient_report_of_between_session_execution",
+          "observed_or_reported_result_with_provenance",
+          "unresolved_formulation_questions",
+          "current_consent_and_method_eligibility"
+        ],
+        "absence_behavior": "Use unknown entry; do not synthesize completed previous contact, exercise, outcome, consent or receipt."
+      },
+      "runtime_entry_state_rules": {
+        "completed": "Only after matching prior agreement plus current patient report; improvement remains unproven unless reported.",
+        "partial": "Keep completed part and barrier separate; never replace partial with full or zero.",
+        "not_done": "Agreement is present but current report states nonexecution; explore barrier without blaming.",
+        "not_agreed": "Use only when refusal/no matching agreement is known; no outcome of task is invented.",
+        "unknown": "Unknown agreement/report stays unknown; clarify before task-specific interpretation."
+      },
+      "received_care": {
+        "contact_count": null,
+        "contact_minutes": null,
+        "method_minutes": null,
+        "source": "actual completed event and performed component only",
+        "unknown_is_not_zero": true,
+        "registry_numbers_never_create_received_care": true
+      },
+      "display_story_minutes": 45,
+      "display_is_not_dose": true,
+      "planned_slot_is_not_effective_due": true,
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true,
+        "chapter4_to_5_override": {
+          "caseId": "SHI",
+          "name": "شیوا",
+          "lastChapter4Day": 54,
+          "intervalDays": 7,
+          "chapter5Day": 5,
+          "branch": "active_continuation_not_accepted_transfer_or_completed_goal"
+        },
+        "override_source": "docs/game-design/phase-4-adult-individual/authored-r237/PHASE5-DUE-BRIDGE.json",
+        "legacy_calendar_superseded_for_this_first_contact": true,
+        "same_service_not_additional_visit": true
+      },
+      "next_contact_requirement": {
+        "status": "conditional_on_actual_exit_and_due",
+        "no_new_visit_from_card": true,
+        "must_check": [
+          "current_need",
+          "patient_preference",
+          "recorded_due_date",
+          "role_and_consent",
+          "existing_method_safety_medical_gate"
+        ],
+        "closed_or_transferred": "Keep archive/return plan; require new valid reason/role/referral before reopening.",
+        "unknown_outcome": "Preserve unknown outcome; no recovery/failure inferred."
+      },
+      "supervision_transfer": {
+        "input": "actual frozen question, selected answer, patient reply, revealed evidence and relevant previous plan",
+        "output": "case-specific feedback, rationale and next decision in existing case note",
+        "no_error_path": "Reason about an appropriate decision or uncertainty; no forced error repair",
+        "next_review": "Read previous case-specific supervisor plan and only evaluate execution where an opportunity actually occurred."
+      },
+      "proposal_review_flags": [
+        {
+          "field": "next_review",
+          "flag": "next_contact_or_interval_is_conditional_not_guaranteed"
+        }
+      ],
+      "planned_sequence_index_within_case": 14,
+      "previous_template_candidate": "P4-SHI-ACTIVE-D54",
+      "next_template_candidate": null,
+      "template_order_is_not_actual_history": true
+    }
+  ],
+  "chapter12_nonattendance_rule": "Archival review preserves actual case status; recap is not a new clinical encounter."
+}

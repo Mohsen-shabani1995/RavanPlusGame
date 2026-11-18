@@ -1,0 +1,1026 @@
+{
+  "schema_version": "1.0",
+  "revision": "r239-authoring-map",
+  "status": "source_linked_inventory_not_rewrite_completion",
+  "baseline_head": "6e1eed4067b2ba26e0038a8a7b73316415538ff5",
+  "input_handoff_sha256": "77a70288b2eb2eea36c759ca8b767d7693f5213410e611e391c10d6f0b74d5c6",
+  "coverage": {
+    "patients": 25,
+    "cards": 348,
+    "unique_ids": 348,
+    "chapters": {
+      "1": 12,
+      "2": 20,
+      "3": 26,
+      "4": 68,
+      "5": 32,
+      "6": 55,
+      "7": 29,
+      "8": 20,
+      "9": 26,
+      "10": 38,
+      "11": 16,
+      "12": 6
+    },
+    "kinds": {
+      "planned_conditional_clinical": 345,
+      "coordination": 3
+    },
+    "later_cards_exact_registry_match": 222,
+    "chapter4_exact_current_canonical_match": 68,
+    "early_runtime_metadata_matches": 58,
+    "received_sessions": null
+  },
+  "active_canonical_roles": [
+    {
+      "chapter": 1,
+      "role": "current ordinary clinical dialogue",
+      "inventory": "prototypes/phase-01-foundation/src/phaseOneData.ts#probationEncounters",
+      "selector": "prototypes/phase-01-foundation/src/phaseOneClinical.round226.ts#currentPhaseOneEncounter",
+      "layers": [
+        "phaseOneEncounterR226",
+        "clinicalDialogueR233.ts#phaseOneDialogueR233"
+      ],
+      "historical_rule": "phaseOneEncounterForAnswers pins saved node-ID revision; do not migrate past choices"
+    },
+    {
+      "chapter": 1,
+      "role": "first Niloufar encounter special flow",
+      "selector": "prototypes/phase-01-foundation/src/initialClinical226.ts#initialClinicalNodesFor",
+      "revision": "p1-nil1-r226",
+      "historical_rule": "initialClinicalHistorical.ts remains for saved old answers; ordinary probation export is not this separate rendered flow"
+    },
+    {
+      "chapter": 2,
+      "role": "current clinical dialogue",
+      "inventory": "prototypes/phase-01-foundation/src/phaseTwoData.generated.ts#phaseTwoEncounters",
+      "selector": "prototypes/phase-01-foundation/src/phaseTwoClinicalRuntime.ts#phaseTwoEncounterForAnswers",
+      "layers": [
+        "hasPhaseTwoRound226 ? phaseTwoRound226 : branchPhaseTwoEncounter",
+        "clinicalDialogueR233.ts#phaseTwoDialogueR233"
+      ],
+      "historical_rule": "R215/216/217/218/219/223/224-FAR/226 remain pinned by node IDs; base generated R219 is not the complete current script"
+    },
+    {
+      "chapter": 3,
+      "role": "current clinical dialogue",
+      "inventory": "prototypes/phase-01-foundation/src/phaseThreeData.ts#phaseThreeEncounters",
+      "selector": "prototypes/phase-01-foundation/src/phaseThreeClinicalVersions.ts#p3EncounterForSave",
+      "layers": [
+        "p3ClinicalR226",
+        "applyP3ContinuingR230",
+        "transformR230NewCases",
+        "phaseThreeDialogueR233"
+      ],
+      "revision": "r233",
+      "historical_rule": "saved r226/r230/r233 plus SHI6/SAM3 previous-revision adaptation; source inventory is not rendered branch"
+    },
+    {
+      "chapter": 4,
+      "role": "editable authored canonical source",
+      "source": "docs/game-design/phase-4-adult-individual/authored-r237/MANIFEST-R237.json",
+      "runtime_copy": "prototypes/phase-01-foundation/src/phaseFourAuthored/",
+      "selector": "prototypes/phase-01-foundation/src/phaseFourDialogue.ts#p4Frames",
+      "schedule": "docs/game-design/phase-4-adult-individual/authored-r237/SCHEDULE-R233.json",
+      "revision": "p4-r237",
+      "historical_rule": "p4-r233 and p4-r236 saved drafts replay their own versions; current text does not rewrite their history"
+    },
+    {
+      "chapters": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "role": "planned canonical authored docs; not implemented/rendered session claim",
+      "registry_index": "docs/quality/clinical-repairs/round-226/CASE-DOSE-SCOPE-LEDGER.json",
+      "case_routes": "docs/game-design/systems/TWELVE-CHAPTER-CASE-ROUTES-R233.json",
+      "precedence": "R233 continuity and exact P4→P5 due bridge supersede older static timing/count assumptions; preserve source numbers as historical budgets"
+    },
+    {
+      "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "role": "canonical state and provenance semantics",
+      "source": "docs/game-design/systems/TWELVE-CHAPTER-CASE-CONTINUITY-R233.md",
+      "states": "actual completed contact, shared agreement, execution report, result and method-received minutes are separate facts"
+    }
+  ],
+  "patients_index": [
+    {
+      "case_id": "CASE-P1-01-NILOUFAR",
+      "display_name": "نیلوفر",
+      "file": "CASE-P1-01-NILOUFAR.json",
+      "cards": 7,
+      "chapters": {
+        "1": 4,
+        "2": 3
+      },
+      "specific_rule": "خروج پایه پایان مشترک هدف محدود در۲؛ سابقه تمام۷تماس/سوپرویژن/برنامه بازگشت باقی است. اگر شرط پایان اجرا نشده، وضعیت واقعی و مسئول ادامه منتقل شود؛ نیلوفر خودکار در۳/۴ دیده نمی‌شود."
+    },
+    {
+      "case_id": "CASE-P1-02-ARASH",
+      "display_name": "آرش",
+      "file": "CASE-P1-02-ARASH.json",
+      "cards": 14,
+      "chapters": {
+        "1": 2,
+        "2": 3,
+        "3": 3,
+        "4": 5,
+        "5": 1
+      },
+      "specific_rule": "خروج۳: نمونه روز سخت/آسان، خواب/تمرکز و درخواست کمک واقعی؛ نتیجه همسر از نقش‌آفرینی ساخته نشود. در۴پس از D15، ادامه فعال در D28/42/55 محتوای مستقل دارد. پایان یا فاصله مشترک این تماس‌ها را حذف می‌کند. شماره تماس۵ پویاست."
+    },
+    {
+      "case_id": "CASE-P1-03-RAHA",
+      "display_name": "رها",
+      "file": "CASE-P1-03-RAHA.json",
+      "cards": 1,
+      "chapters": {
+        "1": 1
+      },
+      "specific_rule": "علت مراجعه و یک تماس۱ محفوظ؛ نبود نوبت۲ به معنی درمان کامل نیست. فقط رویداد بازگشت معتبر، ارزیابی تازه و رضایت می‌تواند درمان بازیکن را باز کند."
+    },
+    {
+      "case_id": "CASE-P1-04-KIAN",
+      "display_name": "کیان",
+      "file": "CASE-P1-04-KIAN.json",
+      "cards": 2,
+      "chapters": {
+        "1": 2
+      },
+      "specific_rule": "دو تماس۱ و نیاز/برنامه واقعی ذخیره؛ در۲ نوبت خودکار ندارد. داده فقدان پیگیری مجهول می‌ماند، نه نتیجه مثبت."
+    },
+    {
+      "case_id": "CASE-P1-05-MAHTAB",
+      "display_name": "مهتاب",
+      "file": "CASE-P1-05-MAHTAB.json",
+      "cards": 3,
+      "chapters": {
+        "1": 3
+      },
+      "specific_rule": "مسئول حاضر و تحویل واقعیِ فصل۱ حفظ؛ ارسال یا درخواست کمک با دریافت یکی نیست. بازیکن درمان بعدی انجام‌نشده را به حساب خود نمی‌گذارد."
+    },
+    {
+      "case_id": "CASE-P2-01-ROZHAN",
+      "display_name": "روژان",
+      "file": "CASE-P2-01-ROZHAN.json",
+      "cards": 24,
+      "chapters": {
+        "2": 3,
+        "3": 4,
+        "4": 5,
+        "5": 2,
+        "6": 4,
+        "7": 2,
+        "8": 1,
+        "9": 1,
+        "10": 1,
+        "12": 1
+      },
+      "specific_rule": "خروج۳: گفت‌وگوی کمترآشنا با آمادگی معمول و توجه به سؤال واقعی. رخداد مدیر در۴ اتفاق تازه است، نه تکلیف قبلیِ حتماً انجام‌شده. CBT اضطراب اجتماعی از مهارت DBT عمومی جدا؛ ادعای اجرای کامل Heimberg بدون تطبیق روش/دوز/فاصله ممنوع."
+    },
+    {
+      "case_id": "CASE-P2-02-FARHAD",
+      "display_name": "فرهاد",
+      "file": "CASE-P2-02-FARHAD.json",
+      "cards": 22,
+      "chapters": {
+        "2": 3,
+        "3": 4,
+        "4": 7,
+        "5": 1,
+        "6": 3,
+        "7": 1,
+        "8": 1,
+        "9": 1,
+        "10": 1
+      },
+      "specific_rule": "پانیک/اجتناب و وضعیت جسمی زمان‌مند؛ PTSD از ترس مترو ساخته نشود. خروج۳ هنوز نتیجه پزشکی تازه یا سفر فرضی ندارد. D44+14=D58ِ۴→D2ِ۵؛ تماس شرطی واقعی شماره بعد را تعیین می‌کند؛ slotروز۲۴ جایگزین موعد نیست."
+    },
+    {
+      "case_id": "CASE-P2-03-SHIVA",
+      "display_name": "شیوا",
+      "file": "CASE-P2-03-SHIVA.json",
+      "cards": 14,
+      "chapters": {
+        "2": 2,
+        "3": 4,
+        "4": 7,
+        "5": 1
+      },
+      "specific_rule": "خروج۳: روشن‌کردن فوریت پیام کاری، داده خواب/روز و موضوع تعادل/دارو. دفترچه یا پاسخ محل کار فرض نشود. ادامه فعال۴ درD19/26/33/41/54 و مرورD47؛ فاصله۳۵روزه فقط با تصمیم موجه، نه پیش‌فرض."
+    },
+    {
+      "case_id": "CASE-P2-04-KAMRAN",
+      "display_name": "کامران",
+      "file": "CASE-P2-04-KAMRAN.json",
+      "cards": 2,
+      "chapters": {
+        "2": 2
+      },
+      "specific_rule": "انتقال داخل مرکز از۲ به دکتر شعبانی؛ سابقه بازیکن حفظ، نوبت/درآمد جدید برای او ساخته نمی‌شود. دریافت واقعی و مسئول فعلی از آخرین داده خوانده شود."
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "display_name": "مهین",
+      "file": "CASE-P2-05-MAHIN.json",
+      "cards": 20,
+      "chapters": {
+        "2": 4,
+        "4": 8,
+        "5": 2,
+        "6": 2,
+        "7": 1,
+        "8": 1,
+        "9": 1,
+        "10": 1
+      },
+      "specific_rule": "چهار تماس۲، غیبت۳ با نتیجه نامعلوم، بازگشت۴ با پرسش بدون سرزنش. ادامه فعال D12/18/32/46 در کنار۴slotپایه؛ شمار بعد پویاست. رخداد همسر فقط پس از وقوع و به‌اندازه اطلاعات افشاشده بر رابطه/پرونده/SUP اثر دارد."
+    },
+    {
+      "case_id": "P3-REF-01",
+      "display_name": "نیما",
+      "file": "P3-REF-01.json",
+      "cards": 24,
+      "chapters": {
+        "3": 3,
+        "4": 8,
+        "5": 4,
+        "6": 4,
+        "7": 1,
+        "8": 1,
+        "9": 1,
+        "10": 1,
+        "12": 1
+      },
+      "specific_rule": "سه تماس پیش از ارجاع جدا از عملکرد بازیکن؛ تمرین مختصر۳ فقط با اجرای واقعی شمرده شود. سلسله‌مراتب اختصاصی مسئولیت/وارسی در۴، ادامهD43/50؛ تماس۱۲ برچسب پروتکل کامل نیست. بودجه/دریافت ERP و رضایت جدا به۵–۱۲ می‌روند."
+    },
+    {
+      "case_id": "P3-REF-02",
+      "display_name": "پریسا",
+      "file": "P3-REF-02.json",
+      "cards": 21,
+      "chapters": {
+        "3": 3,
+        "4": 7,
+        "5": 4,
+        "6": 4,
+        "7": 2,
+        "8": 1
+      },
+      "specific_rule": "دو تماس حمایت پیش از ارجاع درمان کامل نیست. مقایسه دانسته‌های هنگام حادثه/پس از آن در۳ مشروط بوده؛ در۴ مرور/تعمیم است، نه کشف دوباره. CT-PTSD با اختیار و اجزای واقعی؛ هماهنگی‌های۷/۸ درمان یا درآمد نیستند."
+    },
+    {
+      "case_id": "P3-NEW-01",
+      "display_name": "سامان",
+      "file": "P3-NEW-01.json",
+      "cards": 17,
+      "chapters": {
+        "3": 3,
+        "4": 7,
+        "5": 1,
+        "6": 2,
+        "7": 1,
+        "8": 1,
+        "9": 1,
+        "10": 1
+      },
+      "specific_rule": "خروج۳: متن یک کلاس پس از استراحت و مانع خودسرزنشی؛ نه پیاده‌روی یا همراهی دخترِ توافق‌نشده. حمایت/ایمنی از پاسخ جاری و سابقه به تناسب، نه وضعیت اضطراری خودکار؛ آینده از درمان فعال به حفظ فقط با شواهد و توافق؛ تماس فعال شرطی D25 وD53، سپس موعدP5D4."
+    },
+    {
+      "case_id": "P3-NEW-02",
+      "display_name": "نگار",
+      "file": "P3-NEW-02.json",
+      "cards": 16,
+      "chapters": {
+        "3": 2,
+        "4": 5,
+        "5": 2,
+        "6": 3,
+        "7": 1,
+        "8": 1,
+        "9": 1,
+        "10": 1
+      },
+      "specific_rule": "خروج۳: نگاه دوم تا پایان پرسش‌وپاسخ کوتاه کلاس و توجه به شاگرد. نگرانی سلامت/بدن/بیماری پدر از وسواس مسئولیت نیما جداست. علامت جسمی تازه بررسی متناسب می‌خواهد؛ نبود برگه پزشکی مساوی خطر حاد یا تعطیلی همه درمان نیست."
+    },
+    {
+      "case_id": "P4-NEW-01",
+      "display_name": "حمید",
+      "file": "P4-NEW-01.json",
+      "cards": 16,
+      "chapters": {
+        "4": 5,
+        "5": 3,
+        "6": 4,
+        "7": 1,
+        "8": 1,
+        "9": 1,
+        "10": 1
+      },
+      "specific_rule": "۴۷ساله تعمیرکار لوازم خانگی؛ تماس۱ارزیابی+۳تماس اولیه۴، نه۴جلسه کامل یک روش. درد واقعی و کارکرد، علت/نوع درد هنوز تابع داده پزشکی؛ SSD یا درد اولیه از درد مزمن تنها نتیجه نشود.۵از دریافت واقعی ادامه می‌یابد."
+    },
+    {
+      "case_id": "P4-NEW-02",
+      "display_name": "مریم",
+      "file": "P4-NEW-02.json",
+      "cards": 14,
+      "chapters": {
+        "4": 4,
+        "5": 3,
+        "6": 3,
+        "7": 1,
+        "8": 1,
+        "9": 1,
+        "10": 1
+      },
+      "specific_rule": "۳۲ساله مترجم/ویراستار مستقل؛ کمال‌گرایی فرایند است، نه تشخیص خودکار شخصیت/OCD. نقش‌آفرینی مذاکره با مذاکره انجام‌شده بیرون فرق دارد. در۵–۱۲ شغل و نتیجه تمرین ثابت بمانند."
+    },
+    {
+      "case_id": "P5-NEW-01",
+      "display_name": "کیارش",
+      "file": "P5-NEW-01.json",
+      "cards": 14,
+      "chapters": {
+        "5": 4,
+        "6": 5,
+        "7": 2,
+        "8": 1,
+        "9": 1,
+        "10": 1
+      },
+      "specific_rule": "آغاز۵: نگرانی ظاهر، رفتار/کارکرد/افتراق؛ تشخیص از تصویر چهره یا رضایت زیبایی نتیجه نشود. مسیر۵–۱۰ و ادامه۱۱ از هدف/دوز/نیاز واقعی؛ تماس‌های آینده شرطی‌اند."
+    },
+    {
+      "case_id": "P5-NEW-02",
+      "display_name": "لاله",
+      "file": "P5-NEW-02.json",
+      "cards": 14,
+      "chapters": {
+        "5": 4,
+        "6": 5,
+        "7": 2,
+        "8": 1,
+        "9": 1,
+        "10": 1
+      },
+      "specific_rule": "آغاز۵: بازسازی نوع/دوز/اجرای درمان قبلی و موانع، پیش از برچسب پاسخ‌ندادن یا مقاومت. تغییر دارو نقش بازیکن نیست؛ هماهنگی و دریافت تخصصی جدا ثبت شوند."
+    },
+    {
+      "case_id": "P6-NEW-01",
+      "display_name": "نازنین",
+      "file": "P6-NEW-01.json",
+      "cards": 18,
+      "chapters": {
+        "6": 10,
+        "7": 5,
+        "8": 1,
+        "9": 1,
+        "10": 1
+      },
+      "specific_rule": "نگرانی و مراقبت دیابت با برنامه پزشکی واقعی؛ تماس‌های۶/۷دریافت روش را خودکار ثابت نمی‌کنند. مراقبت ضروری بیماری با رفتار اطمینانی اشتباه نشود؛ مرور۸به‌بعد فقط با نیاز/موعد."
+    },
+    {
+      "case_id": "P6-NEW-02",
+      "display_name": "بهرام",
+      "file": "P6-NEW-02.json",
+      "cards": 10,
+      "chapters": {
+        "6": 6,
+        "7": 1,
+        "8": 1,
+        "9": 1,
+        "10": 1
+      },
+      "specific_rule": "سوگ همسر با فقدان۴ماه در ورود۶؛ حمایت/فرهنگ/کارکرد از تشخیص سوگ طولانی جدا. تقویم داستان مدت فقدان را ادامه می‌دهد؛ تفاوت مدت DSM/ICD و دیگر معیارها حفظ، پایان سوگ تحمیل نمی‌شود."
+    },
+    {
+      "case_id": "P7-NEW-01",
+      "display_name": "سروش",
+      "file": "P7-NEW-01.json",
+      "cards": 12,
+      "chapters": {
+        "7": 8,
+        "8": 1,
+        "9": 1,
+        "10": 1,
+        "12": 1
+      },
+      "specific_rule": "آغاز۷ ارزیابی طولی خلق و همکاری تخصصی؛ نظر متخصص/دارو/ثبات بدون دریافت واقعی فرض نشود. active_shared_care در۸هم مسیر معتبر دارد؛ مرور۱۲در صورت نیاز واقعی."
+    },
+    {
+      "case_id": "P8-NEW-01",
+      "display_name": "مهسا",
+      "file": "P8-NEW-01.json",
+      "cards": 9,
+      "chapters": {
+        "8": 6,
+        "9": 1,
+        "10": 1,
+        "12": 1
+      },
+      "specific_rule": "آغاز۸ افت پس از فقدان شغل و افتراق خلق/سازگاری. استخدام شرط خودکار موفقیت نیست؛ موافقت/اجرا/عدم تغییر/ترمیم رابطه جدا؛ پایان۹یا مرور۱۲ شرطی."
+    },
+    {
+      "case_id": "P9-NEW-01",
+      "display_name": "امیررضا",
+      "file": "P9-NEW-01.json",
+      "cards": 31,
+      "chapters": {
+        "9": 12,
+        "10": 12,
+        "11": 6,
+        "12": 1
+      },
+      "specific_rule": "ارزیابی الگوهای طولی/اضطراب اجتماعی/رابطه و افتراق، نه تشخیص شخصیت از یک صحنه.۱۲+۱۲+۶+۱slot۹–۱۲ پروتکل کامل شخصیت نیست؛ نیاز/روش/دوز/رابطه و پایان مستقل منتقل شوند."
+    },
+    {
+      "case_id": "P10-NEW-01",
+      "display_name": "پویان",
+      "file": "P10-NEW-01.json",
+      "cards": 19,
+      "chapters": {
+        "10": 12,
+        "11": 6,
+        "12": 1
+      },
+      "specific_rule": "ورود۱۰ مسیر تیمی ساختارمند و ارزیابی الگوی مرزی؛۱۹تماس برنامه‌ای۱۰–۱۲ به معنی DBT جامع نیست. نقش تیم/پاسخ بحران/مشورت و دریافت واقعی محفوظ؛ پایان بازی پایان اجباری درمان نیست."
+    },
+    {
+      "case_id": "P11-NEW-01",
+      "display_name": "الهام",
+      "file": "P11-NEW-01.json",
+      "cards": 4,
+      "chapters": {
+        "11": 4
+      },
+      "specific_rule": "ورود۱۱چهارتماس سپس عدم حضور و پیگیری محدود؛ هیچ بیمار حاضر یا نتیجه بهبود خیالی در۱۲ ساخته نشود. نتیجه نامعلوم، مسئولیت پیگیری و حق بازگشت محفوظ‌اند."
+    }
+  ],
+  "duplicate_card_ids": [],
+  "multiple_registry_references_same_service": [
+    {
+      "encounter_id": "P5-W4-NIM-16",
+      "references": 2,
+      "sources": [
+        "docs/game-design/phase-5-adult-individual/continuations/NIMA-PARISA-REGISTRY.json",
+        "docs/game-design/phase-6-adult-individual/PHASE6-AUTHORING-REGISTRY.json"
+      ]
+    },
+    {
+      "encounter_id": "P5-W4-PAR-14",
+      "references": 2,
+      "sources": [
+        "docs/game-design/phase-5-adult-individual/continuations/NIMA-PARISA-REGISTRY.json",
+        "docs/game-design/phase-6-adult-individual/PHASE6-AUTHORING-REGISTRY.json"
+      ]
+    },
+    {
+      "encounter_id": "P5-W3-HAM-07",
+      "references": 2,
+      "sources": [
+        "docs/game-design/phase-5-adult-individual/continuations/REMAINING-CONTINUATIONS-REGISTRY.json",
+        "docs/game-design/phase-6-adult-individual/PHASE6-AUTHORING-REGISTRY.json"
+      ]
+    },
+    {
+      "encounter_id": "P5-W4-MAR-07",
+      "references": 2,
+      "sources": [
+        "docs/game-design/phase-5-adult-individual/continuations/REMAINING-CONTINUATIONS-REGISTRY.json",
+        "docs/game-design/phase-6-adult-individual/PHASE6-AUTHORING-REGISTRY.json"
+      ]
+    },
+    {
+      "encounter_id": "P5-W3-NEG-08",
+      "references": 2,
+      "sources": [
+        "docs/game-design/phase-5-adult-individual/continuations/REMAINING-CONTINUATIONS-REGISTRY.json",
+        "docs/game-design/phase-6-adult-individual/PHASE6-AUTHORING-REGISTRY.json"
+      ]
+    },
+    {
+      "encounter_id": "P5-W3-MAH-10",
+      "references": 2,
+      "sources": [
+        "docs/game-design/phase-5-adult-individual/continuations/REMAINING-CONTINUATIONS-REGISTRY.json",
+        "docs/game-design/phase-6-adult-individual/PHASE6-AUTHORING-REGISTRY.json"
+      ]
+    },
+    {
+      "encounter_id": "P5-W4-ROZ-14",
+      "references": 2,
+      "sources": [
+        "docs/game-design/phase-5-adult-individual/continuations/REMAINING-CONTINUATIONS-REGISTRY.json",
+        "docs/game-design/phase-6-adult-individual/PHASE6-AUTHORING-REGISTRY.json"
+      ]
+    },
+    {
+      "encounter_id": "P5-W1-SAM-09",
+      "references": 2,
+      "sources": [
+        "docs/game-design/phase-5-adult-individual/continuations/REMAINING-CONTINUATIONS-REGISTRY.json",
+        "docs/game-design/phase-6-adult-individual/PHASE6-AUTHORING-REGISTRY.json"
+      ]
+    },
+    {
+      "encounter_id": "P5-W4-FAR-FU",
+      "references": 2,
+      "sources": [
+        "docs/game-design/phase-5-adult-individual/continuations/REMAINING-CONTINUATIONS-REGISTRY.json",
+        "docs/game-design/phase-6-adult-individual/PHASE6-AUTHORING-REGISTRY.json"
+      ]
+    },
+    {
+      "encounter_id": "P5-W4-KIA-04",
+      "references": 2,
+      "sources": [
+        "docs/game-design/phase-5-adult-individual/sessions/NEW-CONTACTS-REGISTRY.json",
+        "docs/game-design/phase-6-adult-individual/PHASE6-AUTHORING-REGISTRY.json"
+      ]
+    },
+    {
+      "encounter_id": "P5-W4-LAL-04",
+      "references": 2,
+      "sources": [
+        "docs/game-design/phase-5-adult-individual/sessions/NEW-CONTACTS-REGISTRY.json",
+        "docs/game-design/phase-6-adult-individual/PHASE6-AUTHORING-REGISTRY.json"
+      ]
+    },
+    {
+      "encounter_id": "P6-W12-NAZ-10",
+      "references": 2,
+      "sources": [
+        "docs/game-design/phase-6-adult-individual/PHASE6-AUTHORING-REGISTRY.json",
+        "docs/game-design/phase-7-adult-individual/PHASE7-AUTHORING-REGISTRY.json"
+      ]
+    },
+    {
+      "encounter_id": "P9-W12-AMI-12",
+      "references": 2,
+      "sources": [
+        "docs/game-design/phase-10-adult-individual/PHASE10-AUTHORING-REGISTRY.json",
+        "docs/game-design/phase-9-adult-individual/PHASE9-AUTHORING-REGISTRY.json"
+      ]
+    }
+  ],
+  "historical_duplicate_budget_conflicts": [],
+  "unresolved_exact_heading_anchors": [],
+  "rules": [
+    "348 is template/coordination-card inventory, not delivered sessions or mandatory campaign count.",
+    "Imported proposed start/goal is not an observed patient fact.",
+    "Previous/next template candidates do not replace actual history or actual due.",
+    "Methods, diagnoses, dose, safety gates and calendar have not been changed.",
+    "Only new authoring artifacts written; runtime/history unaffected."
+  ],
+  "limits": [
+    "No full clinical validation or all-branch dialogue review in this mapping task.",
+    "Knowledge-base books were not reread for this structural map; existing source citations retained and root source-review work remains separate.",
+    "Method budget conflicts are historical source data; no normalization or sufficiency claim.",
+    "Later exact appointment dates remain state-dependent; no weekly cadence is fabricated from the presence of a template.",
+    "Static early metadata is not the latest rendered dialogue. Use the active selector/source map and the root current-rendered export for sentence-level work."
+  ],
+  "source_manifest": [
+    {
+      "path": "docs/game-design/cases/CASE-P1-01-NILOUFAR/CASE-BIBLE.md",
+      "sha256": "c92c6eced26555588686ec8093e17297d9616bb750e81ef05c383ca99e8cde73"
+    },
+    {
+      "path": "docs/game-design/cases/CASE-P1-02-ARASH/CASE-BIBLE.md",
+      "sha256": "916c39709809c9a87b4adaeb2f3a088ac93fbe37380c780956a8f02bb89071ac"
+    },
+    {
+      "path": "docs/game-design/cases/CASE-P1-03-RAHA/CASE-BIBLE.md",
+      "sha256": "9e2a5041fb841ba6c42b3dbc3f57cb770dea963335824c1ec54ef5debabf1132"
+    },
+    {
+      "path": "docs/game-design/cases/CASE-P1-04-KIAN/CASE-BIBLE.md",
+      "sha256": "043f9068015dede40c65516c0e8bdc8bad42c3747d1c3c2bb09228229a15943c"
+    },
+    {
+      "path": "docs/game-design/cases/CASE-P1-05-MAHTAB/CASE-BIBLE.md",
+      "sha256": "569977d9119fc24fb9ea7db14d921ba95f6f475631a58647949f12cb5b102d11"
+    },
+    {
+      "path": "docs/game-design/cases/phase-2/CASE-P2-01-ROZHAN/CASE-BIBLE.md",
+      "sha256": "b903ac6f4489266ee2e0bf4397ec850a40879c4519236a3abc77db406e80a438"
+    },
+    {
+      "path": "docs/game-design/cases/phase-2/CASE-P2-02-FARHAD/CASE-BIBLE.md",
+      "sha256": "fd0344ea36de2b414ba214a183d03557b4c76e2900c66bd0466d49817c793af3"
+    },
+    {
+      "path": "docs/game-design/cases/phase-2/CASE-P2-03-SHIVA/CASE-BIBLE.md",
+      "sha256": "65453c5fce5f4a8e291ebc2c98b5e64e659e73db61eded6064bb0129e7620eae"
+    },
+    {
+      "path": "docs/game-design/cases/phase-2/CASE-P2-04-KAMRAN/CASE-BIBLE.md",
+      "sha256": "685493ecc357fad014e21ebe01805fd925c75d1eefd161f5e54d6ba4691cea8d"
+    },
+    {
+      "path": "docs/game-design/cases/phase-2/CASE-P2-05-MAHIN/CASE-BIBLE.md",
+      "sha256": "11180c9a474a26903264b377b1a12c79a5656ccc7df7ba4ac361525b085c25f2"
+    },
+    {
+      "path": "docs/game-design/phase-10-adult-individual/PHASE10-AUTHORING-REGISTRY.json",
+      "sha256": "cfe646a18366f1e8adb403e61e58561aee7af6d2503843d7dc09ec1798863803"
+    },
+    {
+      "path": "docs/game-design/phase-10-adult-individual/PHASE10-CONTINUITY-AUTHORING-REGISTRY-V1.json",
+      "sha256": "943b0c1f2c9af99592b373936b58d4be2e3f58429889048c75c70d33da7fa47f"
+    },
+    {
+      "path": "docs/game-design/phase-10-adult-individual/cases/P10-NEW-01-POUYAN-CASE-BIBLE-V1.md",
+      "sha256": "660aad0627f9d9641f443bc9ae5a703da7cbc8b9d3a0e9a953d2c83c2d1bb447"
+    },
+    {
+      "path": "docs/game-design/phase-10-adult-individual/continuations/PHASE10-CARRYOVER-DIALOGUE-R226.md",
+      "sha256": "19ed8c5e57f67148a721902f12935870f236de60e8e630ea51d3c4b99bd89ca5"
+    },
+    {
+      "path": "docs/game-design/phase-10-adult-individual/continuations/PHASE10-CARRYOVER-EPISODES-V1.md",
+      "sha256": "568ee98151a6458853bd693c16b4e445e1737db7455bb0bbfcdb719806cd01b9"
+    },
+    {
+      "path": "docs/game-design/phase-10-adult-individual/sessions/AMIRREZA-CONTACTS-13-24-V1.md",
+      "sha256": "ad1598a2d1491473f33776927c03af0c8151349a605f2090ff9994330e0980ad"
+    },
+    {
+      "path": "docs/game-design/phase-10-adult-individual/sessions/POUYAN-CONTACTS-01-12-V1.md",
+      "sha256": "0603613d8dea62be112da55437582e489684a35fa3f2dd690c37f4d8a527a8c8"
+    },
+    {
+      "path": "docs/game-design/phase-11-adult-individual/PHASE11-AUTHORING-REGISTRY-V1.json",
+      "sha256": "e6ab45dfc9dd36ebdcbbc66932feee240243f0d86c0ef8273830f9b876b7b95e"
+    },
+    {
+      "path": "docs/game-design/phase-11-adult-individual/cases/P11-NEW-01-ELHAM-CASE-BIBLE-V1.md",
+      "sha256": "bd0988de7c74dd4a40a092f82e4438ea4a98a88ab3d8b674bb390a8a4d501723"
+    },
+    {
+      "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-CONTACTS-01-04-AND-DISENGAGEMENT-V1.md",
+      "sha256": "d62ba50060d2c03728777dd441c2a3cc97fef4195942fd1898262726e63f53e9"
+    },
+    {
+      "path": "docs/game-design/phase-11-adult-individual/sessions/POUYAN-13-18-AND-AMIRREZA-25-30-V1.md",
+      "sha256": "7f4e34cf4fd45b293e13ff1c49c5200ec85759021eee920851ef5c1a1092abe6"
+    },
+    {
+      "path": "docs/game-design/phase-12-adult-individual/PHASE12-AUTHORING-REGISTRY-V1.json",
+      "sha256": "3d8cea7b9e5a458e39780313907454b57b9ab9c271831cf3f32e54ef50ebe0f9"
+    },
+    {
+      "path": "docs/game-design/phase-12-adult-individual/clinical/PHASE12-FINAL-CLINICAL-ENCOUNTERS-V1.md",
+      "sha256": "cd1a8b3bfd60fad6a9711ff11843d3f910c02773e04edea5007b1e15779bdec8"
+    },
+    {
+      "path": "docs/game-design/phase-3-adult-individual/cases/P3-NEW-01-RECURRENT-DEPRESSION-CASE-BIBLE-V1.md",
+      "sha256": "7a689b0301ce60fc2b79d5855573084dbeb70df7eb4ea58ed244509f0be53c57"
+    },
+    {
+      "path": "docs/game-design/phase-3-adult-individual/cases/P3-NEW-02-HEALTH-ANXIETY-CASE-BIBLE-V1.md",
+      "sha256": "96b1487691b0845260555a6ba98fae6a4c250390747da7e08ff0a3289474fb94"
+    },
+    {
+      "path": "docs/game-design/phase-3-adult-individual/cases/P3-REF-01-OCD-CASE-BIBLE-V1.md",
+      "sha256": "fc8ad2f3fd158267751a28512fef607391adbd487200ef3e6fdcc69d6623cbf3"
+    },
+    {
+      "path": "docs/game-design/phase-3-adult-individual/cases/P3-REF-02-PTSD-CASE-BIBLE-V1.md",
+      "sha256": "997c3c19d3a7ec47eca8bd6dbbc80c28c14a8c249769c8caf16fd044911bd823"
+    },
+    {
+      "path": "docs/game-design/phase-4-adult-individual/authored-r237/HAM.json",
+      "sha256": "37152d0402cfd569947d40625d0b4a5972db2331b97c2f70e20dba1882d0cc1a"
+    },
+    {
+      "path": "docs/game-design/phase-4-adult-individual/authored-r237/MAH.json",
+      "sha256": "010f52bef76e8756c609600c506a74a6a6da702b82423252301d18758a0e57cf"
+    },
+    {
+      "path": "docs/game-design/phase-4-adult-individual/authored-r237/MANIFEST-R237.json",
+      "sha256": "c4c306b2f3a437aeae5f7d580764c077fed3397c9f00b6c088e6e81da133ddf3"
+    },
+    {
+      "path": "docs/game-design/phase-4-adult-individual/authored-r237/MAR.json",
+      "sha256": "fc040212fce1d14a0a87a3392ad7485dd0cfc4d4decbe39473719230c4287a1b"
+    },
+    {
+      "path": "docs/game-design/phase-4-adult-individual/authored-r237/NEG.json",
+      "sha256": "0162396894d31ad9d5c8023e22e3160a38c12f8fc47978081407562c3ab3f36d"
+    },
+    {
+      "path": "docs/game-design/phase-4-adult-individual/authored-r237/PAR.json",
+      "sha256": "f9fff27de51920d93732d87fe3207bccd7d41b6ccb6227dad0c0e2a18387a572"
+    },
+    {
+      "path": "docs/game-design/phase-4-adult-individual/authored-r237/PHASE5-DUE-BRIDGE.json",
+      "sha256": "7e08b42d32b4d06b98b44113d7552d7e61d984fda180676469a6a76cbcc7db94"
+    },
+    {
+      "path": "docs/game-design/phase-4-adult-individual/authored-r237/SAM.json",
+      "sha256": "0269a63755217073492c02346d0cb32486927e5beedc0e7de6f006dc9a1381c9"
+    },
+    {
+      "path": "docs/game-design/phase-4-adult-individual/authored-r237/SCHEDULE-R233.json",
+      "sha256": "0f691043e963007803b81616b49c503966423578b0cf1450b8b301f938bcfa23"
+    },
+    {
+      "path": "docs/game-design/phase-4-adult-individual/authored-r237/case-arash.json",
+      "sha256": "a6ff0a4567f3eac1e44e6bbd162a3621d6faa7a6014141b81de568755d4128bf"
+    },
+    {
+      "path": "docs/game-design/phase-4-adult-individual/authored-r237/case-farhad.json",
+      "sha256": "d22a05972a62b078ddc1981e30983877202b411ef3d2423b2d4eff5d4c05fb45"
+    },
+    {
+      "path": "docs/game-design/phase-4-adult-individual/authored-r237/case-nima.json",
+      "sha256": "1af3d6e2bec047926b2f45275e2411e24a433637e9b99efbd72ec940302db179"
+    },
+    {
+      "path": "docs/game-design/phase-4-adult-individual/authored-r237/case-rozhan.json",
+      "sha256": "ec4fd71d696cd7a137b85dff77914303ac478bf400378c620333f38372896f0c"
+    },
+    {
+      "path": "docs/game-design/phase-4-adult-individual/authored-r237/case-shiva.json",
+      "sha256": "8206e3f382032fc511936da2364316d1723467dbf9e71374f0c8dd848216b69b"
+    },
+    {
+      "path": "docs/game-design/phase-4-adult-individual/cases/NEW-CASES-DIALOGUE-REGISTRY.json",
+      "sha256": "16cdedffd0ddf113384dd8d13f2f4bf63a5d21801108007d3541dfdfa68deef2"
+    },
+    {
+      "path": "docs/game-design/phase-4-adult-individual/cases/P4-NEW-01-CHRONIC-PAIN-CASE-BIBLE-V1.md",
+      "sha256": "ab640c7d1dbbc61d3f6636b76277e2272015fd7c8aa64bb0e119161d95265fb5"
+    },
+    {
+      "path": "docs/game-design/phase-4-adult-individual/cases/P4-NEW-02-PERFECTIONISM-CASE-BIBLE-V1.md",
+      "sha256": "1dfbe9cffce45e6ebda7811b2e25511f5921e99201160860e5458f3f664a591a"
+    },
+    {
+      "path": "docs/game-design/phase-4-adult-individual/continuations/P4-CONTINUATION-PACK-A-REGISTRY.json",
+      "sha256": "b93507d7be3bc37f7887ca8792e7f337ac3a9c0f025723fe4b80ed8b9c44570c"
+    },
+    {
+      "path": "docs/game-design/phase-4-adult-individual/continuations/P4-CONTINUATION-PACK-B-REGISTRY.json",
+      "sha256": "dd60b0a96863581d8f064483e8ddd6ee240e53ab245e87186c56441461a5102d"
+    },
+    {
+      "path": "docs/game-design/phase-4-adult-individual/continuations/P4-CONTINUATION-PACK-C-REGISTRY.json",
+      "sha256": "702bf46fd818afd748c2c97c9c9d9b0b3f7ac5cbae7883af271cbf693acbac43"
+    },
+    {
+      "path": "docs/game-design/phase-4-adult-individual/continuations/P4-CONTINUATION-PACK-D-REGISTRY.json",
+      "sha256": "aed438758f0979f56d305af9c6bc5b359c54d3f0b981a1d66f053a44efbe5487"
+    },
+    {
+      "path": "docs/game-design/phase-5-adult-individual/PHASE5-ASSESSMENT-TRAINING-REGISTRY.json",
+      "sha256": "64420cf0bb72e67d7d3a8d73d119edf11bfffa472843385c340ed7182743b3df"
+    },
+    {
+      "path": "docs/game-design/phase-5-adult-individual/cases/NEW-CASE-REGISTRY.json",
+      "sha256": "dbca282c20201afda06bbf969569a235d0fe536fe812127dad9c34aacb2afc09"
+    },
+    {
+      "path": "docs/game-design/phase-5-adult-individual/cases/P5-NEW-01-KIARASH-BDD-CASE-BIBLE-V1.md",
+      "sha256": "25f8138b35b25b52313374bbe2b3ad273786f889310ee061acc23e7a83314afc"
+    },
+    {
+      "path": "docs/game-design/phase-5-adult-individual/cases/P5-NEW-02-LALEH-DEPRESSION-RESPONSE-CASE-BIBLE-V1.md",
+      "sha256": "c0a027eeed3ff034e6f731e1278f6f137f76b659b06840bbe8dac23ca48b0a7e"
+    },
+    {
+      "path": "docs/game-design/phase-5-adult-individual/continuations/CONDITIONAL-CHECKINS-V1.md",
+      "sha256": "5590b8400e2277156baf55bd5bee55580873dba4356e8eacfa2727ffe003f3ee"
+    },
+    {
+      "path": "docs/game-design/phase-5-adult-individual/continuations/HAMID-CONTACTS-05-07-V1.md",
+      "sha256": "69c7974b4da53d99da1e1410040b93d4008ae64821d201c21496a9255e95989e"
+    },
+    {
+      "path": "docs/game-design/phase-5-adult-individual/continuations/MAHIN-CONTACTS-09-10-V1.md",
+      "sha256": "51c385fcc53c3e908c56439d1d13b60b795fd585352f8bcb6ef83aa895462c68"
+    },
+    {
+      "path": "docs/game-design/phase-5-adult-individual/continuations/MARYAM-CONTACTS-05-07-V1.md",
+      "sha256": "6256b59cc2e51e9b82bdd4536cc3dfb4e4ee6124515fd341c7abda47ba718363"
+    },
+    {
+      "path": "docs/game-design/phase-5-adult-individual/continuations/NEGAR-CONTACTS-07-08-V1.md",
+      "sha256": "cb4c4849b0868710e29cec7096f26fba6c90b1fb5cea9c9dfe852dc7b9fd47b3"
+    },
+    {
+      "path": "docs/game-design/phase-5-adult-individual/continuations/NIMA-CONTACTS-13-16-V1.md",
+      "sha256": "1ff4ac857eba9a2e027f7a4084465361780d0496195c193faf44646f24673d0f"
+    },
+    {
+      "path": "docs/game-design/phase-5-adult-individual/continuations/NIMA-PARISA-REGISTRY.json",
+      "sha256": "09f9e2f366bbcdf17664d0bdf1b47370f3e186a4e2cc610ec7d1f815245dc0a4"
+    },
+    {
+      "path": "docs/game-design/phase-5-adult-individual/continuations/PARISA-CONTACTS-11-14-V1.md",
+      "sha256": "9b10d77a67e1348914105e694dc5147c2089d5cd9184f924d341375e5f42bfb6"
+    },
+    {
+      "path": "docs/game-design/phase-5-adult-individual/continuations/REMAINING-CONTINUATIONS-REGISTRY.json",
+      "sha256": "fc4bada74f0f69d6f4c310223a927a65202f2c66f447abb695889dcc690fb3fa"
+    },
+    {
+      "path": "docs/game-design/phase-5-adult-individual/continuations/ROZHAN-CONTACTS-13-14-V1.md",
+      "sha256": "75c1fa6e5dfdcc44225506d4ebd140795d0463e049c962f0df089ac4c8c61ca1"
+    },
+    {
+      "path": "docs/game-design/phase-5-adult-individual/sessions/KIARASH-CONTACTS-01-04-V1.md",
+      "sha256": "f7aafb14ff7c2c60a4adb4a5f814b0df10a04a079edb2f8da76c881fa0401e7a"
+    },
+    {
+      "path": "docs/game-design/phase-5-adult-individual/sessions/LALEH-CONTACTS-01-04-V1.md",
+      "sha256": "6a75ab2ecb4a9cad9eac5202d15c91729ba4341194d9503ebff6ff31d0329342"
+    },
+    {
+      "path": "docs/game-design/phase-5-adult-individual/sessions/NEW-CONTACTS-REGISTRY.json",
+      "sha256": "0eb4221356bb3f95606802bcf90450076bf835f00de262fc2fdf5222922d85aa"
+    },
+    {
+      "path": "docs/game-design/phase-6-adult-individual/PHASE6-AUTHORING-REGISTRY.json",
+      "sha256": "594f0967db059318d6f9eeda9fa16b2695627aae7269b827154cf2dcfb1e377a"
+    },
+    {
+      "path": "docs/game-design/phase-6-adult-individual/PHASE6-LEGACY-CONTINUATION-REGISTRY-V2.json",
+      "sha256": "374692417a5c8417ed9fa543eb6ad4b797686db00789258e3053ed2e7b08b31a"
+    },
+    {
+      "path": "docs/game-design/phase-6-adult-individual/cases/P6-NEW-01-NAZANIN-CASE-BIBLE-V1.md",
+      "sha256": "c610025892cea881dc17780750d212bb5c7b37d1b453196ca59c3692ff75cbea"
+    },
+    {
+      "path": "docs/game-design/phase-6-adult-individual/cases/P6-NEW-02-BAHRAM-CASE-BIBLE-V1.md",
+      "sha256": "2108353b87a5919eefe626dde608bcb1e0731eaa502ff01f00662d3a05b08dcf"
+    },
+    {
+      "path": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-FIRST-CONTACTS-A-V1.md",
+      "sha256": "a0bd77983a5d04fb64cc2bf0159c0c030a41ec8f1444bc620b0e3a51053bb427"
+    },
+    {
+      "path": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-FIRST-CONTACTS-B-V1.md",
+      "sha256": "da08b17ac1cd5626eb3bc3cde7ec105e3ad547fd93e8a7e2d7a64ecd7848c6af"
+    },
+    {
+      "path": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-FIRST-CONTACTS-C-V1.md",
+      "sha256": "f50ed30e332fa45faa262f45c7a646a89241ec5ba2d6c90b5085bd23f97424b9"
+    },
+    {
+      "path": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-A-V1.md",
+      "sha256": "59d696886e182363983b673aad712b7786a9c55055847b16a8371e780eff3d62"
+    },
+    {
+      "path": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-B-V1.md",
+      "sha256": "dbdd41e16405fc286e91fe0726a8818bd61a294a891e087af22bef22690dde12"
+    },
+    {
+      "path": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-C-V1.md",
+      "sha256": "ca92e6b5df235266e9445ceb6b0a612517b5c11df879a043c1bd8e04bf35aa34"
+    },
+    {
+      "path": "docs/game-design/phase-6-adult-individual/sessions/BAHRAM-CONTACTS-03-06-V1.md",
+      "sha256": "9ed3047aedc1c33a7b7b916225842fee7475543823f537e78ad090f44ac3fdfb"
+    },
+    {
+      "path": "docs/game-design/phase-6-adult-individual/sessions/INITIAL-FOUR-CONTACTS-V1.md",
+      "sha256": "91043854a4fa898831d8b605ea064cb16582ca43ca491d82cfe05fd552d04413"
+    },
+    {
+      "path": "docs/game-design/phase-6-adult-individual/sessions/NAZANIN-CONTACTS-03-10-V1.md",
+      "sha256": "75c97fb6c7b8604e2ca7312dc97b2720c44b0fe0bc86da94948624bb5f47d8e6"
+    },
+    {
+      "path": "docs/game-design/phase-7-adult-individual/PHASE7-AUTHORING-REGISTRY.json",
+      "sha256": "f2a16e59e128b2ac2051f7ddd6c6074ed7b329e68df666b68d2c4f65291dff97"
+    },
+    {
+      "path": "docs/game-design/phase-7-adult-individual/PHASE7-CONTINUITY-REGISTRY-V1.json",
+      "sha256": "c816bcf035292e953e924099c70db32d79544fec7b7999bb4615080f54c08008"
+    },
+    {
+      "path": "docs/game-design/phase-7-adult-individual/cases/P7-NEW-01-SOROUSH-CASE-BIBLE-V1.md",
+      "sha256": "51d8d18687f708aa4e9d7d0c85a5cbd3eb9e8886b8aaee4f10fab7073aca2916"
+    },
+    {
+      "path": "docs/game-design/phase-7-adult-individual/continuations/PHASE7-LEGACY-TRANSITION-CONTACTS-V1.md",
+      "sha256": "c5c23241ecb2f168cee685dc0d51b6f5270c57738c9589812ca021e6932d22cb"
+    },
+    {
+      "path": "docs/game-design/phase-7-adult-individual/sessions/NAZANIN-CONTACTS-11-15-V1.md",
+      "sha256": "caa8139e3b0b6e3b79521e1322754177fa343e80161ec2cb7a3ccf9d80983918"
+    },
+    {
+      "path": "docs/game-design/phase-7-adult-individual/sessions/SOROUSH-CONTACTS-01-08-V1.md",
+      "sha256": "97a89b15fbf6c64831c25c08f35e0ebce6bb047bcc8392e809eae06cffbad265"
+    },
+    {
+      "path": "docs/game-design/phase-8-adult-individual/PHASE8-AUTHORING-REGISTRY.json",
+      "sha256": "dca94582aaeb6d3a4a5ebf978746b8d80b1a38615b586af3a6e46246e56f0102"
+    },
+    {
+      "path": "docs/game-design/phase-8-adult-individual/PHASE8-CONTINUITY-AUTHORING-REGISTRY-V1.json",
+      "sha256": "7a115e7cc46c5873fd94c21b848bcef54f51ea51ba8b45bc501779f1ff3c2767"
+    },
+    {
+      "path": "docs/game-design/phase-8-adult-individual/cases/P8-NEW-01-MAHSA-CASE-BIBLE-V1.md",
+      "sha256": "c457c37ec6198883f017c1bde21a21b1f6c07f7be0c9becbcdfbeb250bb78e8e"
+    },
+    {
+      "path": "docs/game-design/phase-8-adult-individual/continuations/PHASE8-CARRYOVER-EPISODES-V1.md",
+      "sha256": "28bb4a0b8b681361d4a6b193a886058015ea2b5d3e9ffc2038e65a454116ddce"
+    },
+    {
+      "path": "docs/game-design/phase-8-adult-individual/sessions/MAHSA-CONTACTS-01-06-V1.md",
+      "sha256": "9846953fa4c78f0f85a39a091ed89f76700c5b8c3e377e794f091d33d9468aff"
+    },
+    {
+      "path": "docs/game-design/phase-9-adult-individual/PHASE9-AUTHORING-REGISTRY.json",
+      "sha256": "801fd00209c67844d7519fa91744afed724a1df9b25e781a89ad0fb1ebbfb7c4"
+    },
+    {
+      "path": "docs/game-design/phase-9-adult-individual/PHASE9-CONTINUITY-AUTHORING-REGISTRY-V1.json",
+      "sha256": "ec6ba70d11b1f17fa3ecdedb6802032303e3c530dec99b9a5bb7fb836bcab202"
+    },
+    {
+      "path": "docs/game-design/phase-9-adult-individual/cases/P9-NEW-01-AMIRREZA-CASE-BIBLE-V1.md",
+      "sha256": "496cf67d61c74728a62fe213a328b364f12901f3def6a54e9d28b681b45dbe7c"
+    },
+    {
+      "path": "docs/game-design/phase-9-adult-individual/continuations/PHASE9-CARRYOVER-EPISODES-V1.md",
+      "sha256": "fcbf97ba5ab65abdf921c4ae033790cb3ac8ee4bc460fd9e07711ea28f56a99a"
+    },
+    {
+      "path": "docs/game-design/phase-9-adult-individual/sessions/AMIRREZA-CONTACTS-01-12-V1.md",
+      "sha256": "4ac02623bafa2bc48323e4ebba399b9a437e7825b9b3992d9dd9dd8bb7279c41"
+    },
+    {
+      "path": "docs/game-design/systems/CASE-ID-ALIASES-R233.json",
+      "sha256": "a93bbadcfab0681ed9e3ab7494f340c9011ad9a1b9a2e47082bee4ac7050089c"
+    },
+    {
+      "path": "docs/game-design/systems/TWELVE-CHAPTER-CASE-CONTINUITY-R233.md",
+      "sha256": "c676ad6c51d66a74e632b2181a61430d4aa44f42c5dc25fe91f17ed161f47b62"
+    },
+    {
+      "path": "docs/game-design/systems/TWELVE-CHAPTER-CASE-ROUTES-R233.json",
+      "sha256": "81fda220e9a53df5c9f3a42ce2c1ffad5652647f0fa692499e23add7c3343ece"
+    },
+    {
+      "path": "docs/quality/clinical-repairs/round-226/CASE-DOSE-SCOPE-LEDGER.json",
+      "sha256": "4319ae8164c585a51acd8f960a2d2c4a7ebf5c7a9f8dcf253611f897a77aadb1"
+    },
+    {
+      "path": "prototypes/phase-01-foundation/src/initialClinical226.ts",
+      "sha256": "1a99c2c2298f236c0fb0b1ef24df087ccfada8906745148292a02930ab11f24b"
+    },
+    {
+      "path": "prototypes/phase-01-foundation/src/phaseFourDialogue.ts",
+      "sha256": "71f93f58d3195477a82262cdd539865c58a057f3ffcf96db80e59222cfeb3707"
+    },
+    {
+      "path": "prototypes/phase-01-foundation/src/phaseOneClinical.round226.ts",
+      "sha256": "1319bc842de217043170b6f5f0d1bc7a1e9950bbca02be02c25c8c8a2ee9c0d3"
+    },
+    {
+      "path": "prototypes/phase-01-foundation/src/phaseOneData.ts",
+      "sha256": "b22797d871994152aeb193c7e0f3a6b2c805e78435f3b1f0f16f10bc6c7534d4"
+    },
+    {
+      "path": "prototypes/phase-01-foundation/src/phaseThreeClinicalVersions.ts",
+      "sha256": "9c129845b70fbd4e6f115763313b67579c7e246503c2775c079d124e762fc83f"
+    },
+    {
+      "path": "prototypes/phase-01-foundation/src/phaseThreeData.ts",
+      "sha256": "3e6aef5c6ed9840eadaee60c3e50228d7edead16e7767a4a06b06da339a5310a"
+    },
+    {
+      "path": "prototypes/phase-01-foundation/src/phaseTwoClinicalRuntime.ts",
+      "sha256": "bec86c01bbba05fbf8bfc81c98cca5d77b26c4dc096beeaecf0f10e26092ea14"
+    },
+    {
+      "path": "prototypes/phase-01-foundation/src/phaseTwoData.generated.ts",
+      "sha256": "f5a436180e20d33179ef28797e1e5e3561e9a8d910b32ea30e4a7cc047b9b3b3"
+    }
+  ]
+}
