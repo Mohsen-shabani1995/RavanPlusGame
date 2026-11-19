@@ -1,0 +1,669 @@
+{
+  "case_id": "CASE-P2-05-MAHIN",
+  "status": "editorial_proposals_not_runtime_or_clinically_validated",
+  "reviewed_encounter_ids": [
+    "P2-W1-MAH-01",
+    "P2-W2-MAH-02",
+    "P2-W3-MAH-03",
+    "P2-W4-MAH-04",
+    "P4-W1-MAH-05",
+    "P4-MAH-ACTIVE-D12",
+    "P4-MAH-ACTIVE-D18",
+    "P4-W4-MAH-06",
+    "P4-MAH-ACTIVE-D32",
+    "P4-W6-MAH-07",
+    "P4-MAH-ACTIVE-D46",
+    "P4-W8-MAH-08",
+    "P5-W1-MAH-09",
+    "P5-W3-MAH-10",
+    "P6-W2-MAH-11",
+    "P6-W6-MAH-12",
+    "P7-W2-MAH-13",
+    "P8-W5-MAHIN-14",
+    "P9-W3-MAHIN-15",
+    "P10-W3-MAHIN-16"
+  ],
+  "patches": [
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "json_pointer": "/current_early_dialogue/0/base/nodes/9/choices/0/text",
+      "before": "این هدف از طرف خود شماست. برای شروع فقط یک تماس کوتاه یا حتی ثبت یک روز را انتخاب کنیم؛ کدام با انرژی این هفته‌تان جورتر است؟",
+      "after": "دوست دارید برای خودتان هم وقتی بماند. با انرژی این هفته، یک تماس کوتاه با خواهرتان شدنی‌تر است یا فعلاً فقط ببینیم روزتان چطور می‌گذرد؟",
+      "reason": "Offer the existing alternatives in ordinary speech, not an author comment about goal ownership.",
+      "preserve": [
+        "method",
+        "dose",
+        "safety",
+        "choice_quality",
+        "effects",
+        "entry_guard",
+        "calendar"
+      ],
+      "application_rule": "Exact field only; divergent variants require their own patch.",
+      "status": "authoring_draft_not_runtime"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "json_pointer": "/current_early_dialogue/0/base/nodes/11/choices/0/response",
+      "before": "این انتظار واقعی‌تر است؛ تجربه‌ام را همان‌طور که بود می‌نویسم.",
+      "after": "پس اگر بعدش هم ناراحت بودم، همان را می‌گویم؛ لازم نیست بنویسم حتماً خوشحال شده‌ام.",
+      "reason": "Patient voice; do not promise an immediate mood change.",
+      "preserve": [
+        "method",
+        "dose",
+        "safety",
+        "choice_quality",
+        "effects",
+        "entry_guard",
+        "calendar"
+      ],
+      "application_rule": "Exact field only; divergent variants require their own patch.",
+      "status": "authoring_draft_not_runtime"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "json_pointer": "/current_early_dialogue/1/base/nodes/2/choices/0/text",
+      "before": "پس اثر خودِ ارتباط با اثر فکری که بعدش آمد فرق داشت؛ این تفاوت کمک می‌کند بفهمیم کجا نیاز به کار داریم.",
+      "after": "خود تماس کمی آرامتان کرد، اما بعد با فکرِ مزاحم‌شدن تنها ماندید. دوست دارم این دو قسمت را جدا ببینیم تا خودِ ارتباط را زود کنار نگذاریم.",
+      "reason": "Retain reflection here; subsequent K2 explores the maintaining cycle, not a second identical question.",
+      "preserve": [
+        "method",
+        "dose",
+        "safety",
+        "choice_quality",
+        "effects",
+        "entry_guard",
+        "calendar"
+      ],
+      "application_rule": "Exact field only; divergent variants require their own patch.",
+      "status": "authoring_draft_not_runtime"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "json_pointer": "/current_early_dialogue/1/base/nodes/4/choices/0/text",
+      "before": "در زندگی واقعی آیا آن شرط تمام می‌شود؟ چه فعالیت کوچکی هم ارزش شخصی شما را حفظ می‌کند و هم شدنی است؟",
+      "after": "اگر منتظر تمام‌شدن همه کارهای خانه بمانید، فرصتی برای خودتان می‌ماند؟ برای یک تماس کوتاه چه شکلی از برنامه شدنی‌تر است؟",
+      "reason": "Use the chosen relationship goal and yes/no opening matching the patient reply; exact hour is not falsely established.",
+      "preserve": [
+        "method",
+        "dose",
+        "safety",
+        "choice_quality",
+        "effects",
+        "entry_guard",
+        "calendar"
+      ],
+      "application_rule": "Exact field only; divergent variants require their own patch.",
+      "status": "authoring_draft_not_runtime"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "json_pointer": "/current_early_dialogue/1/base/nodes/9/choices/0/text",
+      "before": "ثبت را به سه زمان کوتاه در یک روز معمولی محدود می‌کنیم: کار یا ارتباط، و حالتان. چه روشی کمک می‌کند یادتان بماند؟",
+      "after": "همان سه زمان کوتاه در یک روز را نگه داریم؛ فقط چند کلمه درباره کار و حالتان. برگه کجا باشد که همان موقع یادتان بماند؟",
+      "reason": "Concrete recording aid without increasing monitoring burden.",
+      "preserve": [
+        "method",
+        "dose",
+        "safety",
+        "choice_quality",
+        "effects",
+        "entry_guard",
+        "calendar"
+      ],
+      "application_rule": "Exact field only; divergent variants require their own patch.",
+      "status": "authoring_draft_not_runtime"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "json_pointer": "/current_early_dialogue/1/base/nodes/12/choices/0/response",
+      "before": "فعلاً نه؛ خوب است که تعداد جلسه قولِ خوب‌شدن قطعی نیست.",
+      "after": "خوب است بدانم چه برنامه‌ای داریم؛ اگر حالم طبق انتظار جلو نرفت، می‌خواهم همان را با هم بررسی کنیم.",
+      "reason": "Remove a patient lecture about treatment-dose guarantees while retaining uncertainty.",
+      "preserve": [
+        "method",
+        "dose",
+        "safety",
+        "choice_quality",
+        "effects",
+        "entry_guard",
+        "calendar"
+      ],
+      "application_rule": "Exact field only; divergent variants require their own patch.",
+      "status": "authoring_draft_not_runtime"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "json_pointer": "/current_early_dialogue/2/base/nodes/0/choices/0/text",
+      "before": "همین دو نمونه واقعی را می‌بینیم؛ ننوشتنِ بقیه روزها هم می‌تواند مانعی را نشان بدهد، نه کم‌ارزشیِ تلاش شما.",
+      "after": "خوش آمدید مهین. این هفته چطور بودید؟ همان دو نمونه‌ای را که نوشته‌اید می‌بینیم؛ دوست دارم از آنچه سخت شد هم بشنوم.",
+      "reason": "Broad interval opening followed by actual notes, without blaming missing entries.",
+      "preserve": [
+        "method",
+        "dose",
+        "safety",
+        "choice_quality",
+        "effects",
+        "entry_guard",
+        "calendar"
+      ],
+      "application_rule": "Exact field only; divergent variants require their own patch.",
+      "status": "authoring_draft_not_runtime"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "json_pointer": "/current_early_dialogue/2/base/nodes/9/choices/0/text",
+      "before": "در کنار انجام‌شدن، اثر آن بر حال و حس اختیار شما را هم مرور کنیم؛ برای آمدن جلسه بعد مانعی هست؟",
+      "after": "برای آمدن به جلسه بعد چه مانعی پیش رو دارید؟ دوست دارم قبل از گذاشتن قرار، وقت و رفت‌وآمدتان را هم در نظر بگیریم.",
+      "reason": "Respond directly to attendance barrier; activity effects were already discussed.",
+      "preserve": [
+        "method",
+        "dose",
+        "safety",
+        "choice_quality",
+        "effects",
+        "entry_guard",
+        "calendar"
+      ],
+      "application_rule": "Exact field only; divergent variants require their own patch.",
+      "status": "authoring_draft_not_runtime"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "json_pointer": "/current_early_dialogue/2/base/nodes/11/choices/0/text",
+      "before": "زمان، نسخه کوچک‌تر و چیزی که ثبت می‌کنید را جمع‌بندی می‌کنید؟",
+      "after": "برای اینکه روشن باشد، با زبان خودتان بگویید چه وقت به گلدان می‌رسید، اگر خیلی خسته بودید چه می‌کنید و از تجربه‌تان چه چیزی می‌نویسید؟",
+      "reason": "Replace technical labels with the actual selected activity.",
+      "preserve": [
+        "method",
+        "dose",
+        "safety",
+        "choice_quality",
+        "effects",
+        "entry_guard",
+        "calendar"
+      ],
+      "application_rule": "Exact field only; divergent variants require their own patch.",
+      "status": "authoring_draft_not_runtime"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "json_pointer": "/current_early_dialogue/3/base/nodes/2/choices/0/text",
+      "before": "معنای شخصی و عجله می‌توانند تجربه را متفاوت کنند؛ از این دو نمونه به‌تنهایی درباره همه روزها نتیجه نمی‌گیریم.",
+      "after": "آن چند دقیقه وقتی انتخاب خودتان بود تجربه دیگری داشت. این تفاوت را نگه می‌داریم؛ از همین دو بار هم درباره همه روزها نتیجه نمی‌گیریم.",
+      "reason": "Acknowledge meaning once before broader review; no new outcome.",
+      "preserve": [
+        "method",
+        "dose",
+        "safety",
+        "choice_quality",
+        "effects",
+        "entry_guard",
+        "calendar"
+      ],
+      "application_rule": "Exact field only; divergent variants require their own patch.",
+      "status": "authoring_draft_not_runtime"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "json_pointer": "/current_early_dialogue/3/base/nodes/7/choices/0/text",
+      "before": "برنامه را با این داده چطور تنظیم کنیم و چه کمک/بررسی دیگری نیاز دارید؟",
+      "after": "در ادامه می‌توانیم روی جاگرفتن همین وقتِ خودتان و سرزنشی که بعدش می‌آید کار کنیم. خستگی و پیگیری جسمی هم کنار گذاشته نمی‌شود. اندازه این برنامه برایتان مناسب است یا چیزی باید عوض شود؟",
+      "reason": "Answer why continuing may help before asking preference; preserve BA and medical review.",
+      "preserve": [
+        "method",
+        "dose",
+        "safety",
+        "choice_quality",
+        "effects",
+        "entry_guard",
+        "calendar"
+      ],
+      "application_rule": "Exact field only; divergent variants require their own patch.",
+      "status": "authoring_draft_not_runtime"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "json_pointer": "/current_early_dialogue/3/base/nodes/9/choices/0/text",
+      "before": "برای ادامه و اگرآمدن سخت شد، وقت و راه تماس خصوصی‌مان را مرور کنیم؛ ترجیح فعلی‌تان چیست؟",
+      "after": "الان ترجیح می‌دهید ادامه بدهید؟ برای هماهنگی وقت، از چه راهی فقط با خودتان تماس بگیریم و اگر مانعی بود چطور خبر می‌دهید؟",
+      "reason": "Ask current continuation and contact preference that the source reply actually supplies; exact appointment remains pending reception coordination.",
+      "preserve": [
+        "method",
+        "dose",
+        "safety",
+        "choice_quality",
+        "effects",
+        "entry_guard",
+        "calendar"
+      ],
+      "application_rule": "Exact field only; divergent variants require their own patch.",
+      "status": "authoring_draft_not_runtime"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/0/turns/7/choices/1/text",
+      "before": "بعد از این فکر چه می‌کنید و چه چیزی در کوتاه‌مدت و بعدتر عوض می‌شود؟",
+      "after": "وقتی با خودتان می‌گویید خودخواه شده‌اید، با خواسته‌تان چه می‌کنید؟ همان موقع چه می‌شود و بعد حال خودتان چطور است؟",
+      "reason": "Plain functional inquiry tied to current cue.",
+      "preserve": [
+        "method",
+        "dose",
+        "safety",
+        "choice_quality",
+        "effects",
+        "entry_guard",
+        "calendar"
+      ],
+      "application_rule": "Exact field only; divergent variants require their own patch.",
+      "status": "authoring_draft_not_runtime"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/0/turns/7/choices/2/reply",
+      "before": "هنوز معلوم نیست کجا و چگونه.",
+      "after": "گفتنش برایم سخت است؛ می‌ترسم دوباره خودم را مقصر بدانم.",
+      "reason": "Human response to premature assertiveness advice; no new history.",
+      "preserve": [
+        "method",
+        "dose",
+        "safety",
+        "choice_quality",
+        "effects",
+        "entry_guard",
+        "calendar"
+      ],
+      "application_rule": "Exact field only; divergent variants require their own patch.",
+      "status": "authoring_draft_not_runtime"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/0/turns/10/choices/2/text",
+      "before": "با پیام خنثی به خودتان و وقت قابل‌اجرا موافقید؟ محتوای جلسه برای خانواده فرستاده نمی‌شود.",
+      "after": "برای هماهنگی، فقط پیام وقت به تلفن خودتان بفرستیم؟ جزئیات جلسه در آن نمی‌آید. اگر آن زمان مناسب نبود، با پذیرش درباره زمان دیگری صحبت می‌کنید.",
+      "reason": "Clarify neutral message; preserve existing limited consent.",
+      "preserve": [
+        "method",
+        "dose",
+        "safety",
+        "choice_quality",
+        "effects",
+        "entry_guard",
+        "calendar"
+      ],
+      "application_rule": "Exact field only; divergent variants require their own patch.",
+      "status": "authoring_draft_not_runtime"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/1/turns/7/choices/2/reply",
+      "before": "می‌خواهم کوتاه و محترمانه باشد، نه عذرخواهی طولانی.",
+      "after": "«برای یک قرار شخصی لازم است این کار را کمی دیرتر انجام بدهم. می‌شود زمانش را جابه‌جا کنیم؟» همین اندازه کوتاه برایم راحت‌تر است.",
+      "reason": "Actual current in-room rehearsal, not a statement that home request happened.",
+      "preserve": [
+        "method",
+        "dose",
+        "safety",
+        "choice_quality",
+        "effects",
+        "entry_guard",
+        "calendar"
+      ],
+      "application_rule": "Exact field only; divergent variants require their own patch.",
+      "status": "authoring_draft_not_runtime"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/1/turns/9/choices/0/text",
+      "before": "چه چیزی را برای تماس بعد بررسی می‌کنیم؟",
+      "after": "جلسه بعد ببینیم درخواست جابه‌جایی را مطرح کردید یا نه، چه پاسخی گرفتید و اگر نشد چه مانعی ماند. از این برنامه چه برداشتی دارید؟",
+      "reason": "Concrete teach-back target rather than a vague question about next contact.",
+      "preserve": [
+        "method",
+        "dose",
+        "safety",
+        "choice_quality",
+        "effects",
+        "entry_guard",
+        "calendar"
+      ],
+      "application_rule": "Exact field only; divergent variants require their own patch.",
+      "status": "authoring_draft_not_runtime"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/2/turns/3/choices/2/text",
+      "before": "پیش از این دوره چه کاری، هرچند ساده، برای خودتان معنا داشت؟",
+      "after": "قبلاً از تماس با خواهرتان و گلدان‌ها گفتید. امروز هم این‌ها برایتان معنا دارند یا چیز دیگری را ترجیح می‌دهید؟",
+      "reason": "Remember disclosed interests instead of restarting intake.",
+      "preserve": [
+        "method",
+        "dose",
+        "safety",
+        "choice_quality",
+        "effects",
+        "entry_guard",
+        "calendar"
+      ],
+      "application_rule": "Exact field only; divergent variants require their own patch.",
+      "status": "authoring_draft_not_runtime"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/2/turns/9/choices/2/reply",
+      "before": "فقط چند دقیقه بودنش نیست؛ دلم می‌خواهد احساس کنم برای خودم هم وقتی گذاشته‌ام.",
+      "after": "می‌خواهم فقط دقیقه‌ها را نشماریم؛ مهم است موقع تماس احساس کنم حرف خودم هم جایی دارد.",
+      "reason": "Natural patient voice; preserve objection to minutes-only outcome.",
+      "preserve": [
+        "method",
+        "dose",
+        "safety",
+        "choice_quality",
+        "effects",
+        "entry_guard",
+        "calendar"
+      ],
+      "application_rule": "Exact field only; divergent variants require their own patch.",
+      "status": "authoring_draft_not_runtime"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/3/turns/8/choices/1/reply",
+      "before": "زمان تماس را مشخص می‌گویم و از توضیح طولانی دفاعی کم می‌کنم.",
+      "after": "«بعد از این کار ضروری، می‌خواهم کمی با خواهرم صحبت کنم.» می‌خواهم همین را بگویم؛ لازم نیست بابتش کلی عذرخواهی کنم.",
+      "reason": "Spoken rehearsal occurs now; not evidence family accepted it.",
+      "preserve": [
+        "method",
+        "dose",
+        "safety",
+        "choice_quality",
+        "effects",
+        "entry_guard",
+        "calendar"
+      ],
+      "application_rule": "Exact field only; divergent variants require their own patch.",
+      "status": "authoring_draft_not_runtime"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/3/turns/9/choices/1/reply",
+      "before": "برگشتنش را نمی‌توانم با فرمان کنترل کنم.",
+      "after": "کاش به همین راحتی بود؛ بعد از گفتن خواسته‌ام باز با خودم فکر می‌کنم بی‌احترامی کردم.",
+      "reason": "Ground the reaction in the thought already disclosed.",
+      "preserve": [
+        "method",
+        "dose",
+        "safety",
+        "choice_quality",
+        "effects",
+        "entry_guard",
+        "calendar"
+      ],
+      "application_rule": "Exact field only; divergent variants require their own patch.",
+      "status": "authoring_draft_not_runtime"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/4/turns/3/cue",
+      "before": "اعتمادم به روشن‌بودن مرزها وابسته است.",
+      "after": "تا ندانم حرف‌های اینجا پیش چه کسی می‌ماند، نمی‌توانم راحت صحبت کنم.",
+      "reason": "Human wording of confidentiality concern; actual disclosure facts remain separate.",
+      "preserve": [
+        "method",
+        "dose",
+        "safety",
+        "choice_quality",
+        "effects",
+        "entry_guard",
+        "calendar"
+      ],
+      "application_rule": "Exact field only; divergent variants require their own patch.",
+      "status": "authoring_draft_not_runtime"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/4/turns/4/choices/1/reply",
+      "before": "این کمک می‌کند اختیارم را حس کنم.",
+      "after": "فعلاً همین را لازم دارم؛ نمی‌خواهم قبل از روشن‌شدنش از من بخواهید سراغ موضوع دیگری بروم.",
+      "reason": "Respond to offered priority without claiming restored trust.",
+      "preserve": [
+        "method",
+        "dose",
+        "safety",
+        "choice_quality",
+        "effects",
+        "entry_guard",
+        "calendar"
+      ],
+      "application_rule": "Exact field only; divergent variants require their own patch.",
+      "status": "authoring_draft_not_runtime"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/4/turns/5/choices/0/reply",
+      "before": "همان مسیر محدود را می‌خواهم.",
+      "after": "فقط به تلفن خودم پیام وقت بدهید؛ جزئیات جلسه در پیام نباشد.",
+      "reason": "Repeat specific permitted contact scope, not generic limited route.",
+      "preserve": [
+        "method",
+        "dose",
+        "safety",
+        "choice_quality",
+        "effects",
+        "entry_guard",
+        "calendar"
+      ],
+      "application_rule": "Exact field only; divergent variants require their own patch.",
+      "status": "authoring_draft_not_runtime"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/5/turns/3/choices/2/text",
+      "before": "چه چیزی الآن به شما کمک می‌کند حد اطلاعات و اختیار ادامه را روشن‌تر ببینید؟",
+      "after": "از سؤال‌هایی که درباره اطلاعاتتان داشتید کدام هنوز بی‌پاسخ مانده؟ همان اتفاقی را که واقعاً افتاده روشن می‌کنیم؛ لازم نیست برای ادامه نگرانی‌تان را کنار بگذارید.",
+      "reason": "Use actual disclosure record; no automatic breach or repair success.",
+      "preserve": [
+        "method",
+        "dose",
+        "safety",
+        "choice_quality",
+        "effects",
+        "entry_guard",
+        "calendar"
+      ],
+      "application_rule": "Exact field only; divergent variants require their own patch.",
+      "status": "authoring_draft_not_runtime"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/5/turns/11/choices/1/text",
+      "before": "امروز کدام قسمت را درست فهمیدم و کدام قسمت از تجربه شما هنوز خوب شنیده نشده؟",
+      "after": "امروز از گفتن خواسته‌تان در خانه و احساس گناه بعدش حرف زدیم. نگرانی درباره حرف‌های اینجا هم جدا باقی است. کدام قسمت را درست نفهمیدم یا لازم است در یادداشت دقیق‌تر بنویسم؟",
+      "reason": "Specific recap supports patient correction without claiming improvement.",
+      "preserve": [
+        "method",
+        "dose",
+        "safety",
+        "choice_quality",
+        "effects",
+        "entry_guard",
+        "calendar"
+      ],
+      "application_rule": "Exact field only; divergent variants require their own patch.",
+      "status": "authoring_draft_not_runtime"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/6/turns/5/choices/0/text",
+      "before": "این شرم چه پیش‌بینی‌ای درباره واکنش مرکز دارد؟",
+      "after": "وقتی می‌خواهید به پذیرش بگویید وقت نمی‌رسید، فکر می‌کنید چه جوابی می‌شنوید؟",
+      "reason": "Translate shame/prediction jargon into the actual scene.",
+      "preserve": [
+        "method",
+        "dose",
+        "safety",
+        "choice_quality",
+        "effects",
+        "entry_guard",
+        "calendar"
+      ],
+      "application_rule": "Exact field only; divergent variants require their own patch.",
+      "status": "authoring_draft_not_runtime"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/6/turns/7/choices/2/reply",
+      "before": "می‌گویم مانع زمانی دارم و برای زمان دیگر درخواست می‌کنم.",
+      "after": "«برای این نوبت مانع زمانی دارم. لطفاً بگویید چه زمان دیگری ممکن است.» همین را می‌نویسم، بدون توضیح مسائل خانه.",
+      "reason": "Actual draft message only; does not claim sent, received or rescheduled.",
+      "preserve": [
+        "method",
+        "dose",
+        "safety",
+        "choice_quality",
+        "effects",
+        "entry_guard",
+        "calendar"
+      ],
+      "application_rule": "Exact field only; divergent variants require their own patch.",
+      "status": "authoring_draft_not_runtime"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/6/turns/9/choices/0/text",
+      "before": "کدام نشانه را برای مرور جلسه بعد نگه می‌داریم؟",
+      "after": "جلسه بعد هم می‌شنوم هماهنگی چه شد، هم حال و توانتان را مرور می‌کنیم. فقط رسیدن به نوبت را به معنی خوب‌شدن حساب نمی‌کنیم. با زبان خودتان بگویید چه چیزهایی را با هم مرور خواهیم کرد؟",
+      "reason": "Separate access and clinical outcome; patient reply names the intended review, not a completed result.",
+      "preserve": [
+        "method",
+        "dose",
+        "safety",
+        "choice_quality",
+        "effects",
+        "entry_guard",
+        "calendar"
+      ],
+      "application_rule": "Exact field only; divergent variants require their own patch.",
+      "status": "authoring_draft_not_runtime"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/7/turns/7/choices/1/text",
+      "before": "کدام نسخه کوتاه از فعالیت انتخابی هنوز ارزش خودش را دارد؟",
+      "after": "در روزی که خیلی درگیر مراقبت هستید، چه اندازه از همان ارتباطی که خودتان انتخاب کرده‌اید هنوز شدنی است؟",
+      "reason": "Case-specific scaled activity, not a generic small-task prescription.",
+      "preserve": [
+        "method",
+        "dose",
+        "safety",
+        "choice_quality",
+        "effects",
+        "entry_guard",
+        "calendar"
+      ],
+      "application_rule": "Exact field only; divergent variants require their own patch.",
+      "status": "authoring_draft_not_runtime"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/7/turns/9/choices/0/text",
+      "before": "بر اساس نیاز باقی و ترجیح شما انتخاب می‌کنیم؛ فعلاً کدام هدف هنوز کار فعال می‌خواهد؟",
+      "after": "پیش از فاصله‌دادن یا ادامه نزدیک‌تر، ببینیم کدام مشکل هنوز به کار منظم نیاز دارد. خودتان بیشتر برای چه چیزی کمک می‌خواهید؟",
+      "reason": "Explain the decision without predetermining termination or a new calendar.",
+      "preserve": [
+        "method",
+        "dose",
+        "safety",
+        "choice_quality",
+        "effects",
+        "entry_guard",
+        "calendar"
+      ],
+      "application_rule": "Exact field only; divergent variants require their own patch.",
+      "status": "authoring_draft_not_runtime"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/2/turns/8/choices/0/clinicalReason",
+      "before": "تماس پشت‌سرهم حق و شرایط دوست را نادیده می‌گیرد و ممکن است رابطه را تحت فشار بگذارد.",
+      "after": "تماس پشت‌سرهم حق و شرایط خواهر را نادیده می‌گیرد و ممکن است رابطه را تحت فشار بگذارد.",
+      "reason": "Accepted DeepSeek07 issue after source check: interlocutor in this exact node is her sister. Quality/effects unchanged.",
+      "preserve": [
+        "method",
+        "dose",
+        "safety",
+        "choice_quality",
+        "effects",
+        "entry_guard",
+        "calendar"
+      ],
+      "application_rule": "Exact field only; divergent variants require their own patch.",
+      "status": "authoring_draft_not_runtime"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/2/turns/8/choices/0/supervisorReason",
+      "before": "تماس پشت‌سرهم حق و شرایط دوست را نادیده می‌گیرد و ممکن است رابطه را تحت فشار بگذارد. در همین موقعیت، پاسخ پیشنهادی زیر موضوع را دقیق‌تر دنبال می‌کند؛ دلیل انتخابت را با حرفی که مراجع واقعاً زد مقایسه کن.",
+      "after": "تماس پشت‌سرهم حق و شرایط خواهر را نادیده می‌گیرد و ممکن است رابطه را تحت فشار بگذارد. در همین موقعیت، پاسخ پیشنهادی زیر موضوع را دقیق‌تر دنبال می‌کند؛ دلیل انتخابت را با حرفی که مراجع واقعاً زد مقایسه کن.",
+      "reason": "Accepted DeepSeek07 issue after source check: interlocutor in this exact node is her sister. Quality/effects unchanged.",
+      "preserve": [
+        "method",
+        "dose",
+        "safety",
+        "choice_quality",
+        "effects",
+        "entry_guard",
+        "calendar"
+      ],
+      "application_rule": "Exact field only; divergent variants require their own patch.",
+      "status": "authoring_draft_not_runtime"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/2/turns/8/choices/2/clinicalReason",
+      "before": "جواب‌ندادن دوست، شکست تلاش مهین یا بی‌ارزشی رابطه را ثابت نمی‌کند.",
+      "after": "جواب‌ندادن خواهر، شکست تلاش مهین یا بی‌ارزشی رابطه را ثابت نمی‌کند.",
+      "reason": "Accepted DeepSeek07 issue after source check: interlocutor in this exact node is her sister. Quality/effects unchanged.",
+      "preserve": [
+        "method",
+        "dose",
+        "safety",
+        "choice_quality",
+        "effects",
+        "entry_guard",
+        "calendar"
+      ],
+      "application_rule": "Exact field only; divergent variants require their own patch.",
+      "status": "authoring_draft_not_runtime"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/2/turns/8/choices/2/supervisorReason",
+      "before": "جواب‌ندادن دوست، شکست تلاش مهین یا بی‌ارزشی رابطه را ثابت نمی‌کند. در همین موقعیت، پاسخ پیشنهادی زیر موضوع را دقیق‌تر دنبال می‌کند؛ دلیل انتخابت را با حرفی که مراجع واقعاً زد مقایسه کن.",
+      "after": "جواب‌ندادن خواهر، شکست تلاش مهین یا بی‌ارزشی رابطه را ثابت نمی‌کند. در همین موقعیت، پاسخ پیشنهادی زیر موضوع را دقیق‌تر دنبال می‌کند؛ دلیل انتخابت را با حرفی که مراجع واقعاً زد مقایسه کن.",
+      "reason": "Accepted DeepSeek07 issue after source check: interlocutor in this exact node is her sister. Quality/effects unchanged.",
+      "preserve": [
+        "method",
+        "dose",
+        "safety",
+        "choice_quality",
+        "effects",
+        "entry_guard",
+        "calendar"
+      ],
+      "application_rule": "Exact field only; divergent variants require their own patch.",
+      "status": "authoring_draft_not_runtime"
+    }
+  ],
+  "model_reports": [
+    "07-case-p2-05-mahin-01",
+    "07-case-p2-05-mahin-05",
+    "07-case-p2-05-mahin-08"
+  ],
+  "adjudication": "Model observations are proposals; not every branch was sent. Preserve lapse, current functioning, privacy consent and actual selected history. No new API calls after token-management instruction.",
+  "remaining_integration_checks": [
+    "Update matched supervisorAlternative and rendered feedback snapshots with each changed option.",
+    "Do not use activity-homework entry variants for privacy-review encounters; actual event-state selector must take precedence.",
+    "Never turn template numbers into received treatment or unknown health results into clearance."
+  ]
+}

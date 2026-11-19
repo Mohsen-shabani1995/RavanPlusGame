@@ -1,0 +1,849 @@
+{
+  "scope": "Only fresh DeepSeek consultations with stored provider usage in round239; not Codex/chat tokens and not provider billing.",
+  "no_new_requests_after_user_token_management_instruction": true,
+  "requests": 52,
+  "statuses": {
+    "complete": 49,
+    "incomplete": 3
+  },
+  "reported_usage": {
+    "prompt_tokens": 970554,
+    "completion_tokens": 232394,
+    "total_tokens": 1202948
+  },
+  "actual_currency_charge": "unknown_not_inferred",
+  "reports": [
+    {
+      "file": "01-twelve-chapter-authoring-contract.json",
+      "status": "complete",
+      "inputSha256": "b98a9467132ec02c704a695c362d288a787412bf131786c4b780f571709bd92d",
+      "usage": {
+        "prompt_tokens": 9003,
+        "completion_tokens": 6471,
+        "total_tokens": 15474,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "file": "02-amirreza-01-04-draft.json",
+      "status": "complete",
+      "inputSha256": "6b656dd3cd4a0b4e89ed11121dfec550280ce2682d601041f6f8472a94993a73",
+      "usage": {
+        "prompt_tokens": 13469,
+        "completion_tokens": 6076,
+        "total_tokens": 19545,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "file": "030-case-p1-03-raha.json",
+      "status": "incomplete",
+      "inputSha256": "89e93481112eb5e000f3c7f338c1d209047c241fd4b7d5d5d5937a2591357d67",
+      "usage": {
+        "prompt_tokens": 12013,
+        "completion_tokens": 12000,
+        "total_tokens": 24013,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "file": "031-case-p1-04-kian.json",
+      "status": "incomplete",
+      "inputSha256": "773f8fdee84825b4236f751dac89a63704f4a3fe37d4178ee8e5eeae01064491",
+      "usage": {
+        "prompt_tokens": 20866,
+        "completion_tokens": 12000,
+        "total_tokens": 32866,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "file": "032-case-p1-05-mahtab.json",
+      "status": "incomplete",
+      "inputSha256": "d1adcb888497d195a5ec83bf9dcc57dc072c5a9985983c9f95adabf4f81ee278",
+      "usage": {
+        "prompt_tokens": 32603,
+        "completion_tokens": 12000,
+        "total_tokens": 44603,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "file": "04-p10-new-01-01.json",
+      "status": "complete",
+      "inputSha256": "57a6d2c6f34dbf7cd0fcf688c81cfdbfdcaeebf274a537f009f0f1fae5848d18",
+      "usage": {
+        "prompt_tokens": 9924,
+        "completion_tokens": 6893,
+        "total_tokens": 16817,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "file": "04-p10-new-01-02.json",
+      "status": "complete",
+      "inputSha256": "85223cbb4d5e15ed53713b0b4636e4cf8102648cf785171285d66421799a2624",
+      "usage": {
+        "prompt_tokens": 9805,
+        "completion_tokens": 5678,
+        "total_tokens": 15483,
+        "prompt_tokens_details": {
+          "cached_tokens": 4608
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "file": "04-p10-new-01-03.json",
+      "status": "complete",
+      "inputSha256": "8df42f5349edee11e64c5abaf16c8c42978caae1856b150f93b93aced29d4587",
+      "usage": {
+        "prompt_tokens": 9932,
+        "completion_tokens": 6619,
+        "total_tokens": 16551,
+        "prompt_tokens_details": {
+          "cached_tokens": 5120
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "file": "04-p10-new-01-04.json",
+      "status": "complete",
+      "inputSha256": "dcca4abb1354787c095c1698e26a7b7754ce5b2964919ef29654ce4777ed3312",
+      "usage": {
+        "prompt_tokens": 7987,
+        "completion_tokens": 3886,
+        "total_tokens": 11873,
+        "prompt_tokens_details": {
+          "cached_tokens": 1792
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "file": "04-p10-new-01-05.json",
+      "status": "complete",
+      "inputSha256": "3afa633f551d19be89f664c891fd09db3ffbb442a58fce4f60db1db2520b76a0",
+      "usage": {
+        "prompt_tokens": 7800,
+        "completion_tokens": 4293,
+        "total_tokens": 12093,
+        "prompt_tokens_details": {
+          "cached_tokens": 5120
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "file": "04-p11-new-01-01.json",
+      "status": "complete",
+      "inputSha256": "e91a0a6bf1cd4a3127e4ec1349804aab23283a32384623eb08d2e09f81435811",
+      "usage": {
+        "prompt_tokens": 6320,
+        "completion_tokens": 5782,
+        "total_tokens": 12102,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "file": "04-p8-new-01-01.json",
+      "status": "complete",
+      "inputSha256": "7ae1b43e567071041dff57c754f36977b827f6821827a774c1533644b67182ca",
+      "usage": {
+        "prompt_tokens": 11751,
+        "completion_tokens": 6012,
+        "total_tokens": 17763,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "file": "04-p8-new-01-02.json",
+      "status": "complete",
+      "inputSha256": "dc07e39ccffea0e603dc6d64458d773f59aa7698982e391cc59ef1b416bc8c29",
+      "usage": {
+        "prompt_tokens": 12183,
+        "completion_tokens": 6785,
+        "total_tokens": 18968,
+        "prompt_tokens_details": {
+          "cached_tokens": 1792
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "file": "04-p8-new-01-03.json",
+      "status": "complete",
+      "inputSha256": "2c7a290a6b80bc3c98fb92fdc14394774ac6a666ed066db21fcea146961b995c",
+      "usage": {
+        "prompt_tokens": 7835,
+        "completion_tokens": 1961,
+        "total_tokens": 9796,
+        "prompt_tokens_details": {
+          "cached_tokens": 512
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "file": "05-p5-new-01.json",
+      "status": "complete",
+      "inputSha256": "4edb4b067bb92aba8c337e5ebb5fa47b5db0e85b4bcf505fa9540bbcebe73ec2",
+      "usage": {
+        "prompt_tokens": 19998,
+        "completion_tokens": 3603,
+        "total_tokens": 23601,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "file": "05-p5-new-02.json",
+      "status": "complete",
+      "inputSha256": "41214776a0ea16cc2a922cb19e96734aaa6bfa878ac5e17402b5bc91ad06b276",
+      "usage": {
+        "prompt_tokens": 19092,
+        "completion_tokens": 3372,
+        "total_tokens": 22464,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "file": "05-p6-new-01.json",
+      "status": "complete",
+      "inputSha256": "d562aff9752eaae577edaa4ee7368c4c54df51f7760c7feea6b978fecbd9cb7f",
+      "usage": {
+        "prompt_tokens": 24409,
+        "completion_tokens": 5135,
+        "total_tokens": 29544,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "file": "05-p6-new-02.json",
+      "status": "complete",
+      "inputSha256": "0462ac5fc45fa9efd61c28b681a6fbc042e79c4f263e82241890c351da5b9b40",
+      "usage": {
+        "prompt_tokens": 13638,
+        "completion_tokens": 4172,
+        "total_tokens": 17810,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "file": "05-p7-new-01.json",
+      "status": "complete",
+      "inputSha256": "62013c240cfea9bfd83286793576dabd099bb279a95f7a7f1bf5a9621bf41144",
+      "usage": {
+        "prompt_tokens": 17292,
+        "completion_tokens": 4221,
+        "total_tokens": 21513,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "file": "06-case-p2-03-shiva-01.json",
+      "status": "complete",
+      "inputSha256": "dd6b0678aae53ad0f6308b53c9771fa18145e60a5e3c450917496d29823bde57",
+      "usage": {
+        "prompt_tokens": 24936,
+        "completion_tokens": 3541,
+        "total_tokens": 28477,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "file": "06-case-p2-03-shiva-04.json",
+      "status": "complete",
+      "inputSha256": "b340de17eebdaaf41cb498f513ac1d0c702306845e04c85dfaedb8a6b5be5a50",
+      "usage": {
+        "prompt_tokens": 22271,
+        "completion_tokens": 4323,
+        "total_tokens": 26594,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "file": "06-case-p2-03-shiva-06.json",
+      "status": "complete",
+      "inputSha256": "fee0f48a019dcd28fa3d028cb03fab0e9fd06ae9527892a22cf2ec98b637d7de",
+      "usage": {
+        "prompt_tokens": 16291,
+        "completion_tokens": 4877,
+        "total_tokens": 21168,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "file": "06-p3-new-01-01.json",
+      "status": "complete",
+      "inputSha256": "50a05267180cebd6406d356e17c9ea60c0fb3a0d1e51b20d4a77eb94e8051ef7",
+      "usage": {
+        "prompt_tokens": 16068,
+        "completion_tokens": 3826,
+        "total_tokens": 19894,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "file": "06-p3-new-01-03.json",
+      "status": "complete",
+      "inputSha256": "f0eab0dcb7d887097c18f9682695405b2458e4d98ddd9709dc6ab595a7fded11",
+      "usage": {
+        "prompt_tokens": 23999,
+        "completion_tokens": 2710,
+        "total_tokens": 26709,
+        "prompt_tokens_details": {
+          "cached_tokens": 3328
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "file": "06-p3-new-01-05.json",
+      "status": "complete",
+      "inputSha256": "af24978e3b5a2ecd811a223e924220d1f3bcfd01d56ae4006e620fd38e9f8e5a",
+      "usage": {
+        "prompt_tokens": 21277,
+        "completion_tokens": 4146,
+        "total_tokens": 25423,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "file": "06-p3-ref-01-01.json",
+      "status": "complete",
+      "inputSha256": "d0c4dfbcd3abeebda85b9d1b383ee99e6a034178ad20fec947583066fc6f5a88",
+      "usage": {
+        "prompt_tokens": 27373,
+        "completion_tokens": 2852,
+        "total_tokens": 30225,
+        "prompt_tokens_details": {
+          "cached_tokens": 4608
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "file": "06-p3-ref-01-03.json",
+      "status": "complete",
+      "inputSha256": "a00243693ca501b3aaa5d44c3efb15a22693725c4c4d65c75a15f944571437f4",
+      "usage": {
+        "prompt_tokens": 21055,
+        "completion_tokens": 2502,
+        "total_tokens": 23557,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "file": "06-p3-ref-01-05.json",
+      "status": "complete",
+      "inputSha256": "c3a95feea5bb34184351525352476419dfe4b76baa73f9ae24cb7030a497732c",
+      "usage": {
+        "prompt_tokens": 27678,
+        "completion_tokens": 4243,
+        "total_tokens": 31921,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "file": "07-case-p1-01-niloufar-01.json",
+      "status": "complete",
+      "inputSha256": "bee2e43a8930fe2fa2136bf1c173f790eb7274aede64a4f933a80f78037a49c6",
+      "usage": {
+        "prompt_tokens": 21750,
+        "completion_tokens": 3594,
+        "total_tokens": 25344,
+        "prompt_tokens_details": {
+          "cached_tokens": 2560
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "file": "07-case-p1-01-niloufar-02.json",
+      "status": "complete",
+      "inputSha256": "e4e80ebbf278f70cedbeed3e468e93399bfd9a6cfc8e909660cdb91b0b8d8207",
+      "usage": {
+        "prompt_tokens": 9273,
+        "completion_tokens": 3603,
+        "total_tokens": 12876,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "file": "07-case-p1-01-niloufar-03.json",
+      "status": "complete",
+      "inputSha256": "dfa979dadd8ee47d057f6ad64516fc07819c2880065987f31102a9dfb9da8842",
+      "usage": {
+        "prompt_tokens": 19279,
+        "completion_tokens": 2810,
+        "total_tokens": 22089,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "file": "07-case-p1-01-niloufar-04.json",
+      "status": "complete",
+      "inputSha256": "7596258b2969250964eabd328ac40ddb1204fd7a5072010ed2c75d49941f59e2",
+      "usage": {
+        "prompt_tokens": 19338,
+        "completion_tokens": 2944,
+        "total_tokens": 22282,
+        "prompt_tokens_details": {
+          "cached_tokens": 2560
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "file": "07-case-p2-04-kamran-01.json",
+      "status": "complete",
+      "inputSha256": "63b6055f8f6e9abd5bc30eac5785a3f27b3185f8a2d1f8a016bddc47bd3fb18f",
+      "usage": {
+        "prompt_tokens": 8864,
+        "completion_tokens": 3012,
+        "total_tokens": 11876,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "file": "07-case-p2-04-kamran-02.json",
+      "status": "complete",
+      "inputSha256": "4998bd98a6848e557fbb2f4cba9a533d8bd8366aff63e9af56cb8f4a62aa4716",
+      "usage": {
+        "prompt_tokens": 18973,
+        "completion_tokens": 3501,
+        "total_tokens": 22474,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "file": "07-case-p2-05-mahin-01.json",
+      "status": "complete",
+      "inputSha256": "b110b250d52b37c85179cc748a742d6616369a0ffc5fca1bb5ebfa2f078cddb3",
+      "usage": {
+        "prompt_tokens": 25029,
+        "completion_tokens": 3200,
+        "total_tokens": 28229,
+        "prompt_tokens_details": {
+          "cached_tokens": 2560
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "file": "07-case-p2-05-mahin-05.json",
+      "status": "complete",
+      "inputSha256": "67bb8cc5af33b0050fb0ae149e3491dec1cae1dcfe5154a9700647a42ebd3d9d",
+      "usage": {
+        "prompt_tokens": 22156,
+        "completion_tokens": 3471,
+        "total_tokens": 25627,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "file": "07-case-p2-05-mahin-08.json",
+      "status": "complete",
+      "inputSha256": "b3d469f9c4c8e210b2cbeff3e3b6d9a950958832c686bc5c893716273fc8594d",
+      "usage": {
+        "prompt_tokens": 10173,
+        "completion_tokens": 2360,
+        "total_tokens": 12533,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "file": "08-ara-rewritten.json",
+      "status": "complete",
+      "inputSha256": "e117f6b6f8a3838d00a90fe8159b46377c1651d8caa4506778faecbd5ed999e0",
+      "usage": {
+        "prompt_tokens": 5654,
+        "completion_tokens": 3337,
+        "total_tokens": 8991,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "file": "08-far-rewritten.json",
+      "status": "complete",
+      "inputSha256": "a6e54077a34f69b83347696b32b540f845b96c6ded52cd644ae521d6f1f13df7",
+      "usage": {
+        "prompt_tokens": 37312,
+        "completion_tokens": 3662,
+        "total_tokens": 40974,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "file": "08-roz-rewritten.json",
+      "status": "complete",
+      "inputSha256": "965756f20f346bd9ff0a3e349118565d2dd47e7ad33a6dc049c3dbeb7888539f",
+      "usage": {
+        "prompt_tokens": 54860,
+        "completion_tokens": 3383,
+        "total_tokens": 58243,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "file": "09-p3-new-02-01.json",
+      "status": "complete",
+      "inputSha256": "85dd652ca0e0984890abfd39190aad53c4ca4e4c9bde4d3573ba10117988e37f",
+      "usage": {
+        "prompt_tokens": 25166,
+        "completion_tokens": 3751,
+        "total_tokens": 28917,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "file": "09-p3-new-02-03.json",
+      "status": "complete",
+      "inputSha256": "6d48fdc09a36ba4e2f55dd1de184926a92caba637f3ae9205c5177ed3796f2d8",
+      "usage": {
+        "prompt_tokens": 14695,
+        "completion_tokens": 3544,
+        "total_tokens": 18239,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "file": "09-p3-new-02-04.json",
+      "status": "complete",
+      "inputSha256": "872085b1f0ff6edc68c911082027cc03fe01cd3170d13d83be78bb5c6fc86b9b",
+      "usage": {
+        "prompt_tokens": 24303,
+        "completion_tokens": 3783,
+        "total_tokens": 28086,
+        "prompt_tokens_details": {
+          "cached_tokens": 3328
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "file": "09-p3-ref-02-01.json",
+      "status": "complete",
+      "inputSha256": "98ec004f82cd362e672d14c74e3aa26318978a49104bf278dc2424e857737c64",
+      "usage": {
+        "prompt_tokens": 17580,
+        "completion_tokens": 3775,
+        "total_tokens": 21355,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "file": "09-p3-ref-02-04.json",
+      "status": "complete",
+      "inputSha256": "34da2774c98f81d4b6f2ef8a35ac02af499933739ecf2176347a5b8db7644e17",
+      "usage": {
+        "prompt_tokens": 16989,
+        "completion_tokens": 3394,
+        "total_tokens": 20383,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "file": "09-p3-ref-02-07.json",
+      "status": "complete",
+      "inputSha256": "a4453786efba06fddb1853c5f75d67a7c3f367f5f7af0d9c32751e10e3e5adc0",
+      "usage": {
+        "prompt_tokens": 14814,
+        "completion_tokens": 2856,
+        "total_tokens": 17670,
+        "prompt_tokens_details": {
+          "cached_tokens": 4608
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "file": "09-p4-new-01-01.json",
+      "status": "complete",
+      "inputSha256": "e0d079429a146c6fc50892b1120ccd834a56fd31f9e52c12817fed45ce599cf4",
+      "usage": {
+        "prompt_tokens": 23960,
+        "completion_tokens": 4021,
+        "total_tokens": 27981,
+        "prompt_tokens_details": {
+          "cached_tokens": 3328
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "file": "09-p4-new-01-02.json",
+      "status": "complete",
+      "inputSha256": "00857b8e792d8591d819cc898deb6e91a07b2e856b97d43fdbe4bf8462755db7",
+      "usage": {
+        "prompt_tokens": 25200,
+        "completion_tokens": 3578,
+        "total_tokens": 28778,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "file": "09-p4-new-01-03.json",
+      "status": "complete",
+      "inputSha256": "3e1b537e340de7fa4e9a962a1edd8c3806a0e66e6f04fc9d8ad11829fd557d64",
+      "usage": {
+        "prompt_tokens": 24758,
+        "completion_tokens": 4992,
+        "total_tokens": 29750,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "file": "09-p4-new-02-01.json",
+      "status": "complete",
+      "inputSha256": "6897908456a1b398fec91936b05a84a78549d8ec050de54386b29e913e4877f5",
+      "usage": {
+        "prompt_tokens": 23960,
+        "completion_tokens": 3513,
+        "total_tokens": 27473,
+        "prompt_tokens_details": {
+          "cached_tokens": 256
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "file": "09-p4-new-02-02.json",
+      "status": "complete",
+      "inputSha256": "307aaefc70476a364f0fa88119d78428ffbb7ce4f8bf508da0a41861ee2cc375",
+      "usage": {
+        "prompt_tokens": 14644,
+        "completion_tokens": 2866,
+        "total_tokens": 17510,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    },
+    {
+      "file": "09-p4-new-02-03.json",
+      "status": "complete",
+      "inputSha256": "c726f54e68f408a3ee7eeabc2743c16beef276d137aa5bb58f4440b10d66862a",
+      "usage": {
+        "prompt_tokens": 24956,
+        "completion_tokens": 3465,
+        "total_tokens": 28421,
+        "prompt_tokens_details": {
+          "cached_tokens": 1024
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      }
+    }
+  ]
+}

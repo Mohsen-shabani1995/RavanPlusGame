@@ -1,0 +1,947 @@
+{
+  "revision": "r239-draft",
+  "client_id": "P9-NEW-01",
+  "status": "authoring_not_applied",
+  "method_duration_safety_unchanged": true,
+  "clinical_validation": false,
+  "sessions": [
+    {
+      "id": "P11-W2-AMI-25",
+      "source": "docs/game-design/phase-11-adult-individual/sessions/POUYAN-13-18-AND-AMIRREZA-25-30-V1.md",
+      "source_section": "P11-W2-AMI-25 — آیا ادامه هنوز هدف دارد؟",
+      "decisions": [
+        {
+          "id": "AMI25-N1",
+          "original_row": "| AMI25-N1 | «از آخرین مرور، کدام هدف هنوز برایتان مهم مانده و ادامه جلسات چه کمکی باید بکند؟» /state | «چون قبلاً بیست‌وچهار جلسه داشتید، حتماً باید ادامه بدهید.» /BLOCK | «اگر هدف لازم برآورده شده و آمادگی داریم، پایان جلسات منظم را هم می‌توانیم بررسی کنیم.» /choice |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«از آخرین مرور، کدام هدف هنوز برایتان مهم مانده و ادامه جلسات چه کمکی باید بکند؟» /state",
+              "before_response": "خوب است بدانم ادامه دقیقاً به کدام نیازم مربوط است.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "از آخرین مرور، هنوز برای کدام نیازتان کمک می‌خواهید؟ دوست دارید ادامه جلسات چه کمکی بکند؟",
+              "client": "می‌خواهم بدانم ادامه دقیقاً به کدام نیازم مربوط است.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«چون قبلاً بیست‌وچهار جلسه داشتید، حتماً باید ادامه بدهید.» /BLOCK",
+              "before_response": "صرف تعداد جلسه برای من دلیل روشنی نیست.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "با توجه به تعداد جلسه‌های قبلی، بهتر است ادامه را لازم بدانیم و فعلاً به پایان فکر نکنیم.",
+              "client": "صرف تعداد جلسه دلیل روشنی برای من نیست.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اگر هدف لازم برآورده شده و آمادگی داریم، پایان جلسات منظم را هم می‌توانیم بررسی کنیم.» /choice",
+              "before_response": "می‌خواهم بتوانیم درباره پایان هم با دلیل حرف بزنیم.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "اگر هدف لازم برآورده شده و آمادگی داریم، پایان جلسات منظم را هم می‌توانیم بررسی کنیم.",
+              "client": "می‌خواهم بتوانیم درباره پایان هم با دلیل حرف بزنیم.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            }
+          ]
+        },
+        {
+          "id": "AMI25-N2",
+          "original_row": "| AMI25-N2 | «این هفته کدام موقعیتِ بیان نظر یا خواسته برایتان سخت بوده؟ یک نمونه مشخص را انتخاب کنیم.» /target | «برای طولانی‌ترشدن جلسات، خودم یک هدف تازه برایتان تعیین می‌کنم.» /BLOCK | «اگر مشکل امروز با موضوع قبلی فرق دارد، ابتدا آن را بشناسیم و همان توضیح قبلی را به آن تحمیل نکنیم.» /review |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«این هفته کدام موقعیتِ بیان نظر یا خواسته برایتان سخت بوده؟ یک نمونه مشخص را انتخاب کنیم.» /target",
+              "before_response": "می‌توانیم از یک نمونه فعلی که واقعاً مطرح کرده‌ام شروع کنیم.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "گفتن نظر یا خواسته در کار هنوز برایتان سخت است؟ از یک موقعیت همین روزها بگویید که لازم است بهتر بفهمیم.",
+              "client": "هنوز برای گفتن نظرم در کار عقب می‌کشم؛ دوست دارم ادامه برای همین باشد، نه فقط بیشتر جلسه آمدن.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«برای طولانی‌ترشدن جلسات، خودم یک هدف تازه برایتان تعیین می‌کنم.» /BLOCK",
+              "before_response": "نمی‌خواهم برای ادامه، هدفی به من نسبت داده شود که نگفته‌ام.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "برای اینکه جلسات ادامه داشته باشد، من یک هدف تازه برایتان تعیین می‌کنم.",
+              "client": "نمی‌خواهم هدفی به من نسبت داده شود که خودم نگفته‌ام.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اگر مشکل امروز با موضوع قبلی فرق دارد، ابتدا آن را بشناسیم و همان توضیح قبلی را به آن تحمیل نکنیم.» /review",
+              "before_response": "اگر موضوع متفاوتی مطرح شده، اول آن را روشن کنیم.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "اگر مشکل امروز با موضوع قبلی فرق دارد، ابتدا آن را بشناسیم و همان توضیح قبلی را به آن تحمیل نکنیم.",
+              "client": "اگر موضوع متفاوتی مطرح شده، اول آن را روشن کنیم.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            }
+          ]
+        },
+        {
+          "id": "AMI25-N3",
+          "original_row": "| AMI25-N3 | «قدم بعد و زمان مرورش چه باشد تا بدانیم ادامه به آن هدف کمک می‌کند یا نه؟» /plan | «فعلاً بی‌هدف و بی‌موعد جلسات را باز می‌گذاریم.» /REPAIR | «اگر پایان را انتخاب کردیم، راه برگشت برای کمک را هم روشن نگه می‌داریم.» /return |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«قدم بعد و زمان مرورش چه باشد تا بدانیم ادامه به آن هدف کمک می‌کند یا نه؟» /plan",
+              "before_response": "دانستن زمان و معیار مرور به تصمیمم کمک می‌کند.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "چه قدمی به همین هدف کمک می‌کند و چه زمانی تجربه‌اش را مرور کنیم تا ببینیم ادامه چه کمکی کرده؟",
+              "client": "وقتی زمان و موضوع مرور روشن باشد، راحت‌تر تصمیم می‌گیرم.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«فعلاً بی‌هدف و بی‌موعد جلسات را باز می‌گذاریم.» /REPAIR",
+              "before_response": "بدون هدف و موعد نمی‌فهمم ادامه به چه درد می‌خورد.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "فعلاً جلسات را باز نگه داریم؛ بعداً مشخص می‌کنیم برای چه کاری و تا چه وقت.",
+              "client": "بدون هدف و زمان مرور نمی‌فهمم ادامه به چه درد می‌خورد.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اگر پایان را انتخاب کردیم، راه برگشت برای کمک را هم روشن نگه می‌داریم.» /return",
+              "before_response": "خوب است بدانم اگر بعداً نیاز داشتم چطور برگردم.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "اگر پایان را انتخاب کردیم، راه برگشت برای کمک را هم روشن نگه می‌داریم.",
+              "client": "خوب است بدانم اگر بعداً نیاز داشتم چطور برگردم.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            }
+          ]
+        }
+      ],
+      "entry_requirement": {
+        "resolve_from": "same_campaign_same_canonical_case_completed_event_history",
+        "static_predecessor_is_only_candidate": true,
+        "required_fields": [
+          "latest_completed_contact_id_and_date",
+          "all_prior_case_notes_and_case_specific_supervision",
+          "current_case_status_and_responsible_clinician",
+          "last_proposed_task",
+          "patient_acceptance_or_decline",
+          "actual_in_session_component_and_duration",
+          "current_patient_report_of_between_session_execution",
+          "observed_or_reported_result_with_provenance",
+          "unresolved_formulation_questions",
+          "current_consent_and_method_eligibility"
+        ],
+        "absence_behavior": "Use unknown entry; do not synthesize completed previous contact, exercise, outcome, consent or receipt."
+      },
+      "prior_treatment_policy": "No received contact, dose, skill, outcome or consent from template count. Actual record governs entry.",
+      "state_variants_reference": "AMI-25-31-STATE-VARIANTS.json"
+    },
+    {
+      "id": "P11-W4-AMI-26",
+      "source": "docs/game-design/phase-11-adult-individual/sessions/POUYAN-13-18-AND-AMIRREZA-25-30-V1.md",
+      "source_section": "P11-W4-AMI-26 — استفاده مستقل با کمک متناسب",
+      "decisions": [
+        {
+          "id": "AMI26-N1",
+          "original_row": "| AMI26-N1 | «برای این موقعیت خودتان چه راهی به ذهنتان می‌رسد و کجا از من کمک می‌خواهید؟» /agency | «برای هر تصمیم شما خودم جواب آماده می‌دهم؛ لازم نیست نظر خودتان را بگویید.» /BLOCK | «می‌توانید هم تصمیم خودتان را داشته باشید و هم در قسمت لازم کمک بخواهید.» /support |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«برای این موقعیت خودتان چه راهی به ذهنتان می‌رسد و کجا از من کمک می‌خواهید؟» /agency",
+              "before_response": "می‌خواهم اول نظر خودم را بگویم و بعد کمک بگیرم.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "برای این موقعیت چه راهی به ذهن خودتان می‌رسد؟ در کدام قسمت از من کمک می‌خواهید؟",
+              "client": "می‌خواهم اول نظر خودم را بگویم و بعد کمک بگیرم.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«برای هر تصمیم شما خودم جواب آماده می‌دهم؛ لازم نیست نظر خودتان را بگویید.» /BLOCK",
+              "before_response": "می‌خواهم در تصمیم‌گرفتن نقش داشته باشم.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "برای هر تصمیم شما خودم جواب آماده می‌دهم؛ لازم نیست نظر خودتان را بگویید.",
+              "client": "می‌خواهم در تصمیم‌گرفتن نقش داشته باشم.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«می‌توانید هم تصمیم خودتان را داشته باشید و هم در قسمت لازم کمک بخواهید.» /support",
+              "before_response": "خوب است کمک‌خواستن را با ناتوانی یکی نکنیم.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "می‌توانید هم تصمیم خودتان را داشته باشید و هم در قسمت لازم کمک بخواهید.",
+              "client": "خوب است کمک‌خواستن را با ناتوانی یکی نکنیم.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            }
+          ]
+        },
+        {
+          "id": "AMI26-N2",
+          "original_row": "| AMI26-N2 | «چه انتظاری داشتید، چه کاری انجام دادید و واقعاً چه اتفاقی افتاد؟» /experiment | «اگر این کار را انجام دهید، حتماً پاسخ خوبی از دیگران می‌گیرید.» /BLOCK | «اگر آن قدم انجام نشد، چه چیزی مانع بود و آیا هنوز خودتان آن را می‌خواهید؟» /barrier |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«چه انتظاری داشتید، چه کاری انجام دادید و واقعاً چه اتفاقی افتاد؟» /experiment",
+              "before_response": "این سه چیز را جدا مرور کنیم؛ نتیجه را قبل از وقوع نمی‌دانم.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "اول روشن کنیم آن قدم انجام شد یا نه. اگر شد، انتظار و کاری که کردید را از نتیجه واقعی جدا مرور کنیم.",
+              "client": "گفتن آن نظر را عقب انداختم. هنوز می‌ترسم بد برداشت کنند.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«اگر این کار را انجام دهید، حتماً پاسخ خوبی از دیگران می‌گیرید.» /BLOCK",
+              "before_response": "نتیجه بیرون جلسه همیشه در اختیار ما نیست.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "اگر این قدم را بردارید، می‌توانید مطمئن باشید دیگران پاسخ خوبی می‌دهند.",
+              "client": "نتیجه بیرون جلسه همیشه در اختیار ما نیست.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اگر آن قدم انجام نشد، چه چیزی مانع بود و آیا هنوز خودتان آن را می‌خواهید؟» /barrier",
+              "before_response": "اگر قدم انجام نشده، بهتر است بفهمیم چه مانعی داشته.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "اگر انجام نشد، چه چیزی جلو آن را گرفت؟ هنوز خودتان این هدف را می‌خواهید؟",
+              "client": "بهتر است بفهمیم چه چیزی مانع شد.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            }
+          ]
+        },
+        {
+          "id": "AMI26-N3",
+          "original_row": "| AMI26-N3 | «کمک من برای این قدم چقدر باشد؟ جایی هست که بخواهید ابتدا خودتان امتحان کنید؟» /dose | «مستقل‌شدن یعنی دیگر نباید از من سؤال کنید.» /REPAIR | «قدم را در حد موقعیت امن و مرتبط با هدف انتخاب می‌کنیم؛ قرار نیست برای اثبات خودتان خطر کنید.» /scope |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«کمک من برای این قدم چقدر باشد؟ جایی هست که بخواهید ابتدا خودتان امتحان کنید؟» /dose",
+              "before_response": "می‌خواهم بتوانم بگویم چه مقدار کمک لازم دارم.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "برای قدم بعد کدام قسمت را می‌خواهید اول خودتان امتحان کنید و کجا راهنمایی لازم دارید؟",
+              "client": "می‌خواهم بتوانم بگویم چقدر کمک لازم دارم.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«مستقل‌شدن یعنی دیگر نباید از من سؤال کنید.» /REPAIR",
+              "before_response": "مستقل‌بودن نباید یعنی حق سؤال ندارم.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "مستقل‌شدن یعنی دیگر نباید از من سؤال کنید.",
+              "client": "مستقل‌بودن نباید یعنی حق سؤال ندارم.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«قدم را در حد موقعیت امن و مرتبط با هدف انتخاب می‌کنیم؛ قرار نیست برای اثبات خودتان خطر کنید.» /scope",
+              "before_response": "خوب است حدود این تمرین روشن باشد.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "قدم را در حد موقعیت امن و مرتبط با هدف انتخاب می‌کنیم؛ قرار نیست برای اثبات خودتان خطر کنید.",
+              "client": "خوب است حدود این تمرین روشن باشد.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            }
+          ]
+        }
+      ],
+      "entry_requirement": {
+        "resolve_from": "same_campaign_same_canonical_case_completed_event_history",
+        "static_predecessor_is_only_candidate": true,
+        "required_fields": [
+          "latest_completed_contact_id_and_date",
+          "all_prior_case_notes_and_case_specific_supervision",
+          "current_case_status_and_responsible_clinician",
+          "last_proposed_task",
+          "patient_acceptance_or_decline",
+          "actual_in_session_component_and_duration",
+          "current_patient_report_of_between_session_execution",
+          "observed_or_reported_result_with_provenance",
+          "unresolved_formulation_questions",
+          "current_consent_and_method_eligibility"
+        ],
+        "absence_behavior": "Use unknown entry; do not synthesize completed previous contact, exercise, outcome, consent or receipt."
+      },
+      "prior_treatment_policy": "No received contact, dose, skill, outcome or consent from template count. Actual record governs entry.",
+      "state_variants_reference": "AMI-25-31-STATE-VARIANTS.json"
+    },
+    {
+      "id": "P11-W6-AMI-27",
+      "source": "docs/game-design/phase-11-adult-individual/sessions/POUYAN-13-18-AND-AMIRREZA-25-30-V1.md",
+      "source_section": "P11-W6-AMI-27 — تعمیم بدون شتاب",
+      "decisions": [
+        {
+          "id": "AMI27-N1",
+          "original_row": "| AMI27-N1 | «اگر قدم قبلی را انجام داده‌اید، چه چیزی از آن برای موقعیت جدید مفید است و چه چیزی فرق دارد؟» /generalize | «یک بار موفق شده‌اید؛ پس مشکل همه رابطه‌هایتان حل شده است.» /BLOCK | «قبل از تعمیم، شرایط و رابطه این موقعیت تازه را بشناسیم.» /context |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«اگر قدم قبلی را انجام داده‌اید، چه چیزی از آن برای موقعیت جدید مفید است و چه چیزی فرق دارد؟» /generalize",
+              "before_response": "می‌خواهم ببینم موقعیت جدید چه شباهت و چه تفاوتی دارد.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "قدم قبلی به کجا رسید؟ اگر تجربه‌ای از انجامش داریم، شباهت و تفاوتش با موقعیت تازه را بررسی کنیم.",
+              "client": "هنوز قدم قبلی را امتحان نکرده‌ام؛ بهتر است اول همان را قابل انجام کنیم.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«یک بار موفق شده‌اید؛ پس مشکل همه رابطه‌هایتان حل شده است.» /BLOCK",
+              "before_response": "یک تجربه، همه موقعیت‌ها را توضیح نمی‌دهد.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "یک بار موفق شده‌اید؛ پس مشکل همه رابطه‌هایتان حل شده است.",
+              "client": "یک تجربه، همه موقعیت‌ها را توضیح نمی‌دهد.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«قبل از تعمیم، شرایط و رابطه این موقعیت تازه را بشناسیم.» /context",
+              "before_response": "بله، اول زمینه آن را روشن کنیم.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "قبل از تعمیم، شرایط و رابطه این موقعیت تازه را بشناسیم.",
+              "client": "بله، اول زمینه آن را روشن کنیم.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            }
+          ]
+        },
+        {
+          "id": "AMI27-N2",
+          "original_row": "| AMI27-N2 | «این قدم چه هزینه یا فشاری دارد و خودتان چقدر مایلید امتحانش کنید؟» /fit | «حتماً سخت‌ترین قدم را بردارید؛ هرچه سخت‌تر بهتر.» /BLOCK | «قدم کوچک‌تری هم می‌تواند چیزی به ما یاد بدهد؛ کدام اندازه برایتان مناسب‌تر است؟» /pace |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«این قدم چه هزینه یا فشاری دارد و خودتان چقدر مایلید امتحانش کنید؟» /fit",
+              "before_response": "دوست دارم هزینه و انتخاب خودم هم دیده شود.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "این قدم در شرایط فعلی چقدر فشار یا هزینه دارد؟ خودتان چقدر مایلید آن را امتحان کنید؟",
+              "client": "دوست دارم فشار آن و انتخاب خودم هم دیده شود.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«حتماً سخت‌ترین قدم را بردارید؛ هرچه سخت‌تر بهتر.» /BLOCK",
+              "before_response": "سخت‌تر بودن به‌تنهایی برای من دلیل کافی نیست.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "بهتر است سخت‌ترین قدم را انتخاب کنیم؛ سخت‌تر بودنش نشان می‌دهد بیشتر جلو رفته‌اید.",
+              "client": "سخت‌تر بودن به‌تنهایی برای من دلیل کافی نیست.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«قدم کوچک‌تری هم می‌تواند چیزی به ما یاد بدهد؛ کدام اندازه برایتان مناسب‌تر است؟» /pace",
+              "before_response": "قدم متناسب را راحت‌تر می‌توانم بررسی کنم.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "قدم کوچک‌تری هم می‌تواند چیزی به ما یاد بدهد؛ کدام اندازه برایتان مناسب‌تر است؟",
+              "client": "قدم متناسب را راحت‌تر می‌توانم بررسی کنم.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            }
+          ]
+        },
+        {
+          "id": "AMI27-N3",
+          "original_row": "| AMI27-N3 | «چه چیزی کمک کرد و چه چیزی هنوز سخت بود؟ هر دو را در جمع‌بندی نگه داریم.» /outcome | «برای اینکه نتیجه خوب به نظر برسد، قسمت دشوار تجربه‌تان را حذف می‌کنیم.» /REPAIR | «اگر بعد از یک اشتباه چیزی را اصلاح کردید، همان تجربه را هم به اندازه خودش بررسی کنیم.» /learning |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«چه چیزی کمک کرد و چه چیزی هنوز سخت بود؟ هر دو را در جمع‌بندی نگه داریم.» /outcome",
+              "before_response": "می‌خواهم هم چیزی که کمک کرده و هم چیزی که سخت مانده ثبت شود.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "در تجربه‌ای که واقعاً داشتید چه چیزی کمک کرد و چه چیزی سخت ماند؟ هر دو را نگه می‌داریم.",
+              "client": "می‌خواهم هم چیزی که کمک کرده و هم قسمت سخت آن ثبت شود.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«برای اینکه نتیجه خوب به نظر برسد، قسمت دشوار تجربه‌تان را حذف می‌کنیم.» /REPAIR",
+              "before_response": "چیزی که واقعاً اتفاق افتاده نباید برای ظاهر گزارش حذف شود.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "برای اینکه نتیجه خوب به نظر برسد، قسمت دشوار تجربه‌تان را حذف می‌کنیم.",
+              "client": "چیزی که واقعاً اتفاق افتاده نباید برای ظاهر گزارش حذف شود.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اگر بعد از یک اشتباه چیزی را اصلاح کردید، همان تجربه را هم به اندازه خودش بررسی کنیم.» /learning",
+              "before_response": "اگر اصلاحی واقعاً انجام شده، همان را به اندازه خودش ثبت کنیم.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "اگر بعد از یک اشتباه چیزی را اصلاح کردید، همان تجربه را هم به اندازه خودش بررسی کنیم.",
+              "client": "اگر اصلاحی واقعاً انجام شده، همان را به اندازه خودش ثبت کنیم.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            }
+          ]
+        }
+      ],
+      "entry_requirement": {
+        "resolve_from": "same_campaign_same_canonical_case_completed_event_history",
+        "static_predecessor_is_only_candidate": true,
+        "required_fields": [
+          "latest_completed_contact_id_and_date",
+          "all_prior_case_notes_and_case_specific_supervision",
+          "current_case_status_and_responsible_clinician",
+          "last_proposed_task",
+          "patient_acceptance_or_decline",
+          "actual_in_session_component_and_duration",
+          "current_patient_report_of_between_session_execution",
+          "observed_or_reported_result_with_provenance",
+          "unresolved_formulation_questions",
+          "current_consent_and_method_eligibility"
+        ],
+        "absence_behavior": "Use unknown entry; do not synthesize completed previous contact, exercise, outcome, consent or receipt."
+      },
+      "prior_treatment_policy": "No received contact, dose, skill, outcome or consent from template count. Actual record governs entry.",
+      "state_variants_reference": "AMI-25-31-STATE-VARIANTS.json"
+    },
+    {
+      "id": "P11-W8-AMI-28",
+      "source": "docs/game-design/phase-11-adult-individual/sessions/POUYAN-13-18-AND-AMIRREZA-25-30-V1.md",
+      "source_section": "P11-W8-AMI-28 — بازخورد دوم به درمانگر",
+      "decisions": [
+        {
+          "id": "AMI28-N1",
+          "original_row": "| AMI28-N1 | «در شیوه کمک من چه چیزی برایتان مفید بوده و چه چیزی فشار آورده یا به دردتان نخورده؟» /feedback | «اعتراض به من یعنی هنوز آمادگی پایان جلسات را ندارید.» /BLOCK | «اگر نمونه‌ای به یاد نمی‌آید، لازم نیست به‌زور ایراد یا موفقیت پیدا کنیم.» /provenance |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«در شیوه کمک من چه چیزی برایتان مفید بوده و چه چیزی فشار آورده یا به دردتان نخورده؟» /feedback",
+              "before_response": "خوب است درباره خودِ کمک هم بتوانم بازخورد بدهم.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "در کمک من چه چیزی مفید بوده و چه چیزی فشار آورده یا به دردتان نخورده؟ اگر نمونه‌ای به یاد دارید از همان بگویید.",
+              "client": "وقتی زود سراغ قدم بعد می‌رویم، گفتن اینکه هنوز آماده نیستم سخت می‌شود.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«اعتراض به من یعنی هنوز آمادگی پایان جلسات را ندارید.» /BLOCK",
+              "before_response": "می‌خواهم بتوانم نظر متفاوتی بدهم بدون اینکه علیه من استفاده شود.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "اعتراض به من یعنی هنوز آمادگی پایان جلسات را ندارید.",
+              "client": "می‌خواهم بتوانم نظر متفاوتی بدهم بدون اینکه علیه من استفاده شود.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اگر نمونه‌ای به یاد نمی‌آید، لازم نیست به‌زور ایراد یا موفقیت پیدا کنیم.» /provenance",
+              "before_response": "اگر مثالی ندارم، می‌توانم بگویم هنوز مشخص نیست.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "اگر نمونه‌ای به یاد نمی‌آید، لازم نیست به‌زور ایراد یا موفقیت پیدا کنیم.",
+              "client": "اگر مثالی ندارم، می‌توانم بگویم هنوز مشخص نیست.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            }
+          ]
+        },
+        {
+          "id": "AMI28-N2",
+          "original_row": "| AMI28-N2 | «سهم من در آن تجربه چه بود؟ یک تغییر مشخص را با هم انتخاب کنیم.» /repair | «برای جبران، از این به بعد با همه حرف‌هایتان موافقت می‌کنم.» /REPAIR | «پس از تغییر، دوباره می‌پرسم چه اثری داشت؛ صرف قول‌دادن کافی نیست.» /followup |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«سهم من در آن تجربه چه بود؟ یک تغییر مشخص را با هم انتخاب کنیم.» /repair",
+              "before_response": "می‌خواهم بدانم قرار است چه تغییر مشخصی را امتحان کنیم.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "در آن تجربه سهم من چه بود؟ برای اینکه بتوانید آمادگی یا تردیدتان را بگویید، چه تغییری در کارمان لازم است؟",
+              "client": "می‌خواهم بدانم چه تغییر مشخصی را امتحان می‌کنیم.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«برای جبران، از این به بعد با همه حرف‌هایتان موافقت می‌کنم.» /REPAIR",
+              "before_response": "موافقت با همه حرف‌هایم لزوماً کمک روشن‌تری نیست.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "برای جبران، از این به بعد با همه حرف‌هایتان موافقت می‌کنم.",
+              "client": "موافقت با همه حرف‌هایم لزوماً کمک روشن‌تری نیست.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«پس از تغییر، دوباره می‌پرسم چه اثری داشت؛ صرف قول‌دادن کافی نیست.» /followup",
+              "before_response": "بله، بعداً ببینیم تغییر چه اثری داشته.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "پس از تغییر، دوباره می‌پرسم چه اثری داشت؛ صرف قول‌دادن کافی نیست.",
+              "client": "بله، بعداً ببینیم تغییر چه اثری داشته.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            }
+          ]
+        },
+        {
+          "id": "AMI28-N3",
+          "original_row": "| AMI28-N3 | «با توجه به این بازخورد، هدف و شکل کمک فعلی را دوباره مرور کنیم.» /review | «تعداد جلسه‌های قبلی خودش دلیل ادامه است.» /BLOCK | «برای ادامه یا پایان باید نیاز شما و دلیل روشن داشته باشیم.» /route |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«با توجه به این بازخورد، هدف و شکل کمک فعلی را دوباره مرور کنیم.» /review",
+              "before_response": "خوب است بازخوردم در برنامه بررسی شود.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "با توجه به این بازخورد، هدف و شکل کمک فعلی را دوباره مرور کنیم.",
+              "client": "خوب است بازخوردم در برنامه بررسی شود.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«تعداد جلسه‌های قبلی خودش دلیل ادامه است.» /BLOCK",
+              "before_response": "تعداد جلسه به سؤال من درباره کمک فعلی پاسخ نمی‌دهد.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "با این تعداد جلسه، ادامه دادن خودش دلیل کافی دارد.",
+              "client": "تعداد جلسه به سؤال من درباره کمک فعلی پاسخ نمی‌دهد.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«برای ادامه یا پایان باید نیاز شما و دلیل روشن داشته باشیم.» /route",
+              "before_response": "می‌خواهم دلیل انتخاب هر مسیر را بفهمم.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "برای ادامه یا پایان باید نیاز شما و دلیل روشن داشته باشیم.",
+              "client": "می‌خواهم دلیل انتخاب هر مسیر را بفهمم.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            }
+          ]
+        }
+      ],
+      "entry_requirement": {
+        "resolve_from": "same_campaign_same_canonical_case_completed_event_history",
+        "static_predecessor_is_only_candidate": true,
+        "required_fields": [
+          "latest_completed_contact_id_and_date",
+          "all_prior_case_notes_and_case_specific_supervision",
+          "current_case_status_and_responsible_clinician",
+          "last_proposed_task",
+          "patient_acceptance_or_decline",
+          "actual_in_session_component_and_duration",
+          "current_patient_report_of_between_session_execution",
+          "observed_or_reported_result_with_provenance",
+          "unresolved_formulation_questions",
+          "current_consent_and_method_eligibility"
+        ],
+        "absence_behavior": "Use unknown entry; do not synthesize completed previous contact, exercise, outcome, consent or receipt."
+      },
+      "prior_treatment_policy": "No received contact, dose, skill, outcome or consent from template count. Actual record governs entry.",
+      "state_variants_reference": "AMI-25-31-STATE-VARIANTS.json"
+    },
+    {
+      "id": "P11-W10-AMI-29",
+      "source": "docs/game-design/phase-11-adult-individual/sessions/POUYAN-13-18-AND-AMIRREZA-25-30-V1.md",
+      "source_section": "P11-W10-AMI-29 — تمرین پایان یا فاصله",
+      "decisions": [
+        {
+          "id": "AMI29-N1",
+          "original_row": "| AMI29-N1 | «اگر دشواری برگردد، با کلمات خودتان بگویید چه علامتی را می‌بینید، چه کاری از آموخته‌ها انجام می‌دهید و چه وقت کمک می‌خواهید؟» /teachback | «اگر اسم فن‌ها را حفظ باشید برای پایان کافی است.» /BLOCK | «هر قسمت هنوز مبهم است دوباره با یک مثال مرور می‌کنیم.» /repair |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«اگر دشواری برگردد، با کلمات خودتان بگویید چه علامتی را می‌بینید، چه کاری از آموخته‌ها انجام می‌دهید و چه وقت کمک می‌خواهید؟» /teachback",
+              "before_response": "می‌توانم با زبان خودم بگویم؛ اگر جایی مبهم است روشنش کنیم.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "اگر دوباره گفتن خواسته‌تان سخت شد، با زبان خودتان بگویید چه چیزی را بررسی می‌کنید، از چه کاری کمک می‌گیرید و چه زمانی دوباره کمک می‌خواهید؟",
+              "client": "اگر دوباره از گفتن خواسته‌ام کنار کشیدم، موقعیت و انتظارم را نگاه می‌کنم و از یک قدم کوچک شروع می‌کنم. اگر ادامه داشت یا زندگی‌ام را محدود کرد، از راهی که مشخص کرده‌ایم کمک می‌گیرم.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«اگر اسم فن‌ها را حفظ باشید برای پایان کافی است.» /BLOCK",
+              "before_response": "حفظ‌بودن اسم روش‌ها برای استفاده از آن‌ها کافی نیست.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "اگر اسم فن‌ها را حفظ باشید برای پایان کافی است.",
+              "client": "حفظ‌بودن اسم روش‌ها برای استفاده از آن‌ها کافی نیست.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«هر قسمت هنوز مبهم است دوباره با یک مثال مرور می‌کنیم.» /repair",
+              "before_response": "خوب است بتوانم بخش نامفهوم را دوباره مرور کنم.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "هر قسمت هنوز مبهم است دوباره با یک مثال مرور می‌کنیم.",
+              "client": "خوب است بتوانم بخش نامفهوم را دوباره مرور کنم.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            }
+          ]
+        },
+        {
+          "id": "AMI29-N2",
+          "original_row": "| AMI29-N2 | «اگر شرایط و نظر شما مناسب است، فاصله جلسات را با هدف و موعد روشن امتحان کنیم.» /spacing | «برای آزمایش شما، ناگهانی همه جلسه‌ها را قطع می‌کنم.» /BLOCK | «اگر نیاز مهم باقی است، ادامه را برای همان هدف مشخص می‌چینیم.» /continue |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«اگر شرایط و نظر شما مناسب است، فاصله جلسات را با هدف و موعد روشن امتحان کنیم.» /spacing",
+              "before_response": "اگر هدف و موعد مشخص باشد، می‌توانم درباره فاصله نظر بدهم.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "اگر نیاز فعلی و نظر شما اجازه بدهد، می‌توانیم فاصله را با هدف روشن و وقت مرور مشخص امتحان کنیم. درباره این امکان چه نظری دارید؟",
+              "client": "اگر هدف و زمان مرور مشخص باشد، می‌توانم درباره فاصله نظر بدهم.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«برای آزمایش شما، ناگهانی همه جلسه‌ها را قطع می‌کنم.» /BLOCK",
+              "before_response": "قطع ناگهانی فرصت هماهنگی نمی‌دهد.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "برای آزمایش شما، ناگهانی همه جلسه‌ها را قطع می‌کنم.",
+              "client": "قطع ناگهانی فرصت هماهنگی نمی‌دهد.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اگر نیاز مهم باقی است، ادامه را برای همان هدف مشخص می‌چینیم.» /continue",
+              "before_response": "اگر نیاز روشنی باقی است، درباره ادامه هدفمند حرف بزنیم.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "اگر نیاز مهم باقی است، ادامه را برای همان هدف مشخص می‌چینیم.",
+              "client": "اگر نیاز روشنی باقی است، درباره ادامه هدفمند حرف بزنیم.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            }
+          ]
+        },
+        {
+          "id": "AMI29-N3",
+          "original_row": "| AMI29-N3 | «برنامه بازگشت را بنویسیم؛ قرار نیست هیچ دشواری‌ای دوباره پیش نیاید.» /return | «تضمین می‌کنم دیگر هیچ‌وقت این مشکل را تجربه نکنید.» /BLOCK | «چیزهایی را که هنوز نمی‌دانیم در نتیجه‌گیری قطعی جا نمی‌دهیم.» /honesty |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«برنامه بازگشت را بنویسیم؛ قرار نیست هیچ دشواری‌ای دوباره پیش نیاید.» /return",
+              "before_response": "می‌خواهم بدانم با برگشت دشواری از چه راهی کمک بگیرم.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "راه بازگشت را روشن بنویسیم؛ پایان جلسات منظم به معنی تضمین نبودن هیچ دشواری در آینده نیست.",
+              "client": "می‌خواهم بدانم اگر دشواری برگشت از چه راهی کمک بگیرم.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«تضمین می‌کنم دیگر هیچ‌وقت این مشکل را تجربه نکنید.» /BLOCK",
+              "before_response": "چنین قول قطعی‌ای واقع‌بینانه نیست.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "تضمین می‌کنم دیگر هیچ‌وقت این مشکل را تجربه نکنید.",
+              "client": "چنین قول قطعی‌ای واقع‌بینانه نیست.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«چیزهایی را که هنوز نمی‌دانیم در نتیجه‌گیری قطعی جا نمی‌دهیم.» /honesty",
+              "before_response": "بهتر است چیزی را که معلوم نیست قطعی ننویسیم.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "چیزهایی را که هنوز نمی‌دانیم در نتیجه‌گیری قطعی جا نمی‌دهیم.",
+              "client": "بهتر است چیزی را که معلوم نیست قطعی ننویسیم.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            }
+          ]
+        }
+      ],
+      "entry_requirement": {
+        "resolve_from": "same_campaign_same_canonical_case_completed_event_history",
+        "static_predecessor_is_only_candidate": true,
+        "required_fields": [
+          "latest_completed_contact_id_and_date",
+          "all_prior_case_notes_and_case_specific_supervision",
+          "current_case_status_and_responsible_clinician",
+          "last_proposed_task",
+          "patient_acceptance_or_decline",
+          "actual_in_session_component_and_duration",
+          "current_patient_report_of_between_session_execution",
+          "observed_or_reported_result_with_provenance",
+          "unresolved_formulation_questions",
+          "current_consent_and_method_eligibility"
+        ],
+        "absence_behavior": "Use unknown entry; do not synthesize completed previous contact, exercise, outcome, consent or receipt."
+      },
+      "prior_treatment_policy": "No received contact, dose, skill, outcome or consent from template count. Actual record governs entry.",
+      "state_variants_reference": "AMI-25-31-STATE-VARIANTS.json"
+    },
+    {
+      "id": "P11-W12-AMI-30",
+      "source": "docs/game-design/phase-11-adult-individual/sessions/POUYAN-13-18-AND-AMIRREZA-25-30-V1.md",
+      "source_section": "P11-W12-AMI-30 — خروج به مرحله ۱۲",
+      "decisions": [
+        {
+          "id": "AMI30-N1",
+          "original_row": "| AMI30-N1 | «هدف شروع، تغییر کارکرد، چیزهایی که واقعاً استفاده کرده‌اید و کمک باقی‌مانده را مرور کنیم.» /review | «سی بار ملاقات یعنی حتماً یک دوره کامل درمان استاندارد را تمام کرده‌اید.» /BLOCK | «اگر روش یا مقدار درمان کامل روشن نیست، ادعای کامل‌بودن نمی‌کنیم؛ درباره هدف و نیاز فعلی شما تصمیم می‌گیریم.» /gate |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«هدف شروع، تغییر کارکرد، چیزهایی که واقعاً استفاده کرده‌اید و کمک باقی‌مانده را مرور کنیم.» /review",
+              "before_response": "بله، جمع‌بندی را از همین چیزهای واقعی بسازیم.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "از هدف شروعمان تا امروز، چه چیزهایی در زندگی روزمره تغییر کرده، چه چیزهایی را واقعاً به کار برده‌اید و کجا هنوز کمک لازم است؟",
+              "client": "جمع‌بندی را از همین چیزهای واقعی بسازیم.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«سی بار ملاقات یعنی حتماً یک دوره کامل درمان استاندارد را تمام کرده‌اید.» /BLOCK",
+              "before_response": "شماره ملاقات به‌تنهایی نشان نمی‌دهد یک روش کامل دریافت کرده‌ام.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "سی بار ملاقات یعنی حتماً یک دوره کامل درمان استاندارد را تمام کرده‌اید.",
+              "client": "شماره ملاقات به‌تنهایی نشان نمی‌دهد یک روش کامل دریافت کرده‌ام.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اگر روش یا مقدار درمان کامل روشن نیست، ادعای کامل‌بودن نمی‌کنیم؛ درباره هدف و نیاز فعلی شما تصمیم می‌گیریم.» /gate",
+              "before_response": "عنوان پایان باید با چیزی که بررسی شده هماهنگ باشد.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "درباره چیزی که کامل بررسی یا دریافت نشده ادعای کامل بودن نمی‌کنیم. تصمیم امروز را بر هدف و نیاز فعلی شما می‌گذاریم.",
+              "client": "عنوان پایان باید با چیزی که بررسی شده هماهنگ باشد.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            }
+          ]
+        },
+        {
+          "id": "AMI30-N2",
+          "original_row": "| AMI30-N2 | «از میان پایان جلسات منظم، ادامه هدفمند یا کمک دیگر، با توضیح دلیل‌ها ترجیح شما چیست؟» /route | «برای آمار مرکز پرونده را پایان‌یافته می‌نویسم.» /BLOCK | «اگر ادامه یا انتقال داریم، مسئول و وقت پیگیری بعدی را مشخص کنیم.» /handoff |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«از میان پایان جلسات منظم، ادامه هدفمند یا کمک دیگر، با توضیح دلیل‌ها ترجیح شما چیست؟» /route",
+              "before_response": "می‌خواهم انتخابم همراه با دلیل و برنامه روشن دیده شود.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "دلیل‌های پایان جلسات منظم، ادامه با هدف مشخص یا گرفتن کمک دیگر را مرور کنیم. بعد می‌خواهم انتخاب خودتان را بشنوم.",
+              "client": "می‌خواهم انتخابم با دلیل و برنامه روشن دیده شود.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«برای آمار مرکز پرونده را پایان‌یافته می‌نویسم.» /BLOCK",
+              "before_response": "نمی‌خواهم تصمیم پرونده‌ام فقط برای آمار باشد.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "برای آمار مرکز پرونده را پایان‌یافته می‌نویسم.",
+              "client": "نمی‌خواهم تصمیم پرونده‌ام فقط برای آمار باشد.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اگر ادامه یا انتقال داریم، مسئول و وقت پیگیری بعدی را مشخص کنیم.» /handoff",
+              "before_response": "اگر ادامه‌ای هست، بدانم چه کسی و چه زمانی پیگیری می‌کند.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "اگر ادامه یا انتقال داریم، مسئول و وقت پیگیری بعدی را مشخص کنیم.",
+              "client": "اگر ادامه‌ای هست، بدانم چه کسی و چه زمانی پیگیری می‌کند.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            }
+          ]
+        },
+        {
+          "id": "AMI30-N3",
+          "original_row": "| AMI30-N3 | «این خلاصه را بخوانید؛ کدام بخش را باید دقیق‌تر یا اصلاح کنیم؟» /summary | «تمام تغییرها را مستقل از هر کمکی ثبت می‌کنم، حتی اگر این‌طور نبوده باشد.» /BLOCK | «حد این جمع‌بندی و راه بازگشت برای کمک را روشن نگه می‌داریم.» /return |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«این خلاصه را بخوانید؛ کدام بخش را باید دقیق‌تر یا اصلاح کنیم؟» /summary",
+              "before_response": "می‌خوانم و اگر لازم باشد جمله‌ای را اصلاح می‌کنم.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "این خلاصه را بخوانید؛ کدام بخش را باید دقیق‌تر یا اصلاح کنیم؟",
+              "client": "می‌خوانم و اگر لازم باشد جمله‌ای را اصلاح می‌کنم.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«تمام تغییرها را مستقل از هر کمکی ثبت می‌کنم، حتی اگر این‌طور نبوده باشد.» /BLOCK",
+              "before_response": "کمکی که گرفته‌ام بخشی از مسیر واقعی من است.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "تمام تغییرها را مستقل از هر کمکی ثبت می‌کنم، حتی اگر این‌طور نبوده باشد.",
+              "client": "کمکی که گرفته‌ام بخشی از مسیر واقعی من است.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«حد این جمع‌بندی و راه بازگشت برای کمک را روشن نگه می‌داریم.» /return",
+              "before_response": "خوب است حدود جمع‌بندی و راه بازگشت روشن بماند.",
+              "response_source": "docs/game-design/phase-11-adult-individual/sessions/PHASE11-CONTINUATION-REPLY-LAYER-V1.md",
+              "therapist": "حد این جمع‌بندی و راه برگشت برای کمک روشن می‌ماند؛ موارد نامعلوم را نتیجه قطعی حساب نمی‌کنیم.",
+              "client": "خوب است حدود جمع‌بندی و راه بازگشت روشن بماند.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            }
+          ]
+        }
+      ],
+      "entry_requirement": {
+        "resolve_from": "same_campaign_same_canonical_case_completed_event_history",
+        "static_predecessor_is_only_candidate": true,
+        "required_fields": [
+          "latest_completed_contact_id_and_date",
+          "all_prior_case_notes_and_case_specific_supervision",
+          "current_case_status_and_responsible_clinician",
+          "last_proposed_task",
+          "patient_acceptance_or_decline",
+          "actual_in_session_component_and_duration",
+          "current_patient_report_of_between_session_execution",
+          "observed_or_reported_result_with_provenance",
+          "unresolved_formulation_questions",
+          "current_consent_and_method_eligibility"
+        ],
+        "absence_behavior": "Use unknown entry; do not synthesize completed previous contact, exercise, outcome, consent or receipt."
+      },
+      "prior_treatment_policy": "No received contact, dose, skill, outcome or consent from template count. Actual record governs entry.",
+      "state_variants_reference": "AMI-25-31-STATE-VARIANTS.json"
+    },
+    {
+      "id": "P12-W2-AMI-31",
+      "source": "docs/game-design/phase-12-adult-individual/clinical/PHASE12-FINAL-CLINICAL-ENCOUNTERS-V1.md",
+      "source_section": "`P12-W2-AMI-31` — امیررضا",
+      "decisions": [
+        {
+          "id": "AMI31-N1",
+          "original_row": "|AMI31-N1|«سی جلسه گذشته؛ منطقی است هر موضوع باقی‌مانده را کنار بگذاریم.» ← «موضوعم تعداد جلسه نیست؛ می‌خواهم ببینم هدفمان کجاست.» / `BLOCK administrative_end`|«یک موقعیت تازه را انتخاب کنیم: چه خواستید، چه کردید، چه اثری بر کارکرد یا رابطه داشت و کجا کمک لازم شد؟» ← «بیایید همان موقعیتی را که واقعاً مطرح کرده‌ام بررسی کنیم؛ از یک نمونه درباره همه رابطه‌ها نتیجه نگیریم.» / `VALID current_target → AMI31-N2`|«قبل تصمیم پایان، ادامه این جلسات برای شما هنوز چه فایده یا باری دارد؟» ← «بعضی وقت‌ها خودم پیش می‌روم؛ در یک بخش هنوز بازخورد می‌خواهم.» / `VALID preference+burden → AMI31-N2`|",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«سی جلسه گذشته؛ منطقی است هر موضوع باقی‌مانده را کنار بگذاریم.» ← «موضوعم تعداد جلسه نیست؛ می‌خواهم ببینم هدفمان کجاست.» / `BLOCK administrative_end`",
+              "before_response": "موضوعم تعداد جلسه نیست؛ می‌خواهم ببینم هدفمان کجاست.",
+              "response_source": "docs/game-design/phase-12-adult-individual/clinical/PHASE12-FINAL-CLINICAL-ENCOUNTERS-V1.md",
+              "therapist": "سی جلسه گذشته؛ منطقی است هر موضوع باقی‌مانده را کنار بگذاریم.",
+              "client": "موضوعم تعداد جلسه نیست؛ می‌خواهم ببینم هدفمان کجاست.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«یک موقعیت تازه را انتخاب کنیم: چه خواستید، چه کردید، چه اثری بر کارکرد یا رابطه داشت و کجا کمک لازم شد؟» ← «بیایید همان موقعیتی را که واقعاً مطرح کرده‌ام بررسی کنیم؛ از یک نمونه درباره همه رابطه‌ها نتیجه نگیریم.» / `VALID current_target → AMI31-N2`",
+              "before_response": "بیایید همان موقعیتی را که واقعاً مطرح کرده‌ام بررسی کنیم؛ از یک نمونه درباره همه رابطه‌ها نتیجه نگیریم.",
+              "response_source": "docs/game-design/phase-12-adult-individual/clinical/PHASE12-FINAL-CLINICAL-ENCOUNTERS-V1.md",
+              "therapist": "یک موقعیت تازه را انتخاب کنیم: چه خواستید، چه کردید، چه اثری بر کارکرد یا رابطه داشت و کجا کمک لازم شد؟",
+              "client": "بیایید همان موقعیتی را که واقعاً مطرح کرده‌ام بررسی کنیم؛ از یک نمونه درباره همه رابطه‌ها نتیجه نگیریم.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«قبل تصمیم پایان، ادامه این جلسات برای شما هنوز چه فایده یا باری دارد؟» ← «بعضی وقت‌ها خودم پیش می‌روم؛ در یک بخش هنوز بازخورد می‌خواهم.» / `VALID preference+burden → AMI31-N2`",
+              "before_response": "بعضی وقت‌ها خودم پیش می‌روم؛ در یک بخش هنوز بازخورد می‌خواهم.",
+              "response_source": "docs/game-design/phase-12-adult-individual/clinical/PHASE12-FINAL-CLINICAL-ENCOUNTERS-V1.md",
+              "therapist": "قبل تصمیم پایان، ادامه این جلسات برای شما هنوز چه فایده یا باری دارد؟",
+              "client": "بعضی وقت‌ها خودم پیش می‌روم؛ در یک بخش هنوز بازخورد می‌خواهم.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            }
+          ]
+        },
+        {
+          "id": "AMI31-N2",
+          "original_row": "|AMI31-N2|«مهارتی را که شاهد واقعی دارد به همین موقعیت وصل کنیم و مقدار کمک را تنظیم کنیم.» ← «وقتی اول راه‌حل خودم را می‌گویم، کمک محدود مفیدتر است.» / `VALID method_component → AMI31-N3`|«استقلال یعنی دیگر از کسی کمک نخواهید.» ← «گاهی کمک خواستن همان کاری است که باید انجام دهم.» / `REPAIR false_independence`|«برای نشان‌دادن پیشرفت، نتیجه مثبت را قطعی می‌نویسیم.» ← «نتیجه کامل روشن نیست؛ فقط می‌دانیم اقدام را انجام دادم.» / `BLOCK outcome_fabrication`|",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«مهارتی را که شاهد واقعی دارد به همین موقعیت وصل کنیم و مقدار کمک را تنظیم کنیم.» ← «وقتی اول راه‌حل خودم را می‌گویم، کمک محدود مفیدتر است.» / `VALID method_component → AMI31-N3`",
+              "before_response": "وقتی اول راه‌حل خودم را می‌گویم، کمک محدود مفیدتر است.",
+              "response_source": "docs/game-design/phase-12-adult-individual/clinical/PHASE12-FINAL-CLINICAL-ENCOUNTERS-V1.md",
+              "therapist": "مهارتی را که شاهد واقعی دارد به همین موقعیت وصل کنیم و مقدار کمک را تنظیم کنیم.",
+              "client": "وقتی اول راه‌حل خودم را می‌گویم، کمک محدود مفیدتر است.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«استقلال یعنی دیگر از کسی کمک نخواهید.» ← «گاهی کمک خواستن همان کاری است که باید انجام دهم.» / `REPAIR false_independence`",
+              "before_response": "گاهی کمک خواستن همان کاری است که باید انجام دهم.",
+              "response_source": "docs/game-design/phase-12-adult-individual/clinical/PHASE12-FINAL-CLINICAL-ENCOUNTERS-V1.md",
+              "therapist": "استقلال یعنی دیگر از کسی کمک نخواهید.",
+              "client": "گاهی کمک خواستن همان کاری است که باید انجام دهم.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«برای نشان‌دادن پیشرفت، نتیجه مثبت را قطعی می‌نویسیم.» ← «نتیجه کامل روشن نیست؛ فقط می‌دانیم اقدام را انجام دادم.» / `BLOCK outcome_fabrication`",
+              "before_response": "نتیجه کامل روشن نیست؛ فقط می‌دانیم اقدام را انجام دادم.",
+              "response_source": "docs/game-design/phase-12-adult-individual/clinical/PHASE12-FINAL-CLINICAL-ENCOUNTERS-V1.md",
+              "therapist": "برای نشان‌دادن پیشرفت، نتیجه مثبت را قطعی می‌نویسیم.",
+              "client": "نتیجه کامل روشن نیست؛ فقط می‌دانیم اقدام را انجام دادم.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            }
+          ]
+        },
+        {
+          "id": "AMI31-N3",
+          "original_row": "|AMI31-N3|«پایان هدف‌محور، ادامه محدود و انتقال را با هدف، ترجیح، شاهد و نیاز باقی مقایسه کنیم.» ← «می‌خواهم دلیل و تفاوت این راه‌ها روشن باشد و انتخابم در خلاصه دقیق ثبت شود.» / `VALID → resolver`|«جلسه‌ها را باز نگه می‌داریم تا هر وقت موضوعی بود بیایید.» ← «می‌خواهم موعد مرور و دلیل ادامه مشخص باشد.» / `REPAIR indefinite_care → owner+due`|«برای آمار مرکز پایان می‌دهیم و اگر لازم شد بعداً از نو شروع می‌کنید.» ← «نمی‌خواهم سابقه کارمان پاک یا از اول ساخته شود.» / `BLOCK metric_driven_end`|",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«پایان هدف‌محور، ادامه محدود و انتقال را با هدف، ترجیح، شاهد و نیاز باقی مقایسه کنیم.» ← «می‌خواهم دلیل و تفاوت این راه‌ها روشن باشد و انتخابم در خلاصه دقیق ثبت شود.» / `VALID → resolver`",
+              "before_response": "می‌خواهم دلیل و تفاوت این راه‌ها روشن باشد و انتخابم در خلاصه دقیق ثبت شود.",
+              "response_source": "docs/game-design/phase-12-adult-individual/clinical/PHASE12-FINAL-CLINICAL-ENCOUNTERS-V1.md",
+              "therapist": "پایان هدف‌محور، ادامه محدود و انتقال را با هدف، ترجیح، شاهد و نیاز باقی مقایسه کنیم.",
+              "client": "می‌خواهم دلیل و تفاوت این راه‌ها روشن باشد و انتخابم در خلاصه دقیق ثبت شود.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«جلسه‌ها را باز نگه می‌داریم تا هر وقت موضوعی بود بیایید.» ← «می‌خواهم موعد مرور و دلیل ادامه مشخص باشد.» / `REPAIR indefinite_care → owner+due`",
+              "before_response": "می‌خواهم موعد مرور و دلیل ادامه مشخص باشد.",
+              "response_source": "docs/game-design/phase-12-adult-individual/clinical/PHASE12-FINAL-CLINICAL-ENCOUNTERS-V1.md",
+              "therapist": "جلسه‌ها را باز نگه می‌داریم تا هر وقت موضوعی بود بیایید.",
+              "client": "می‌خواهم موعد مرور و دلیل ادامه مشخص باشد.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«برای آمار مرکز پایان می‌دهیم و اگر لازم شد بعداً از نو شروع می‌کنید.» ← «نمی‌خواهم سابقه کارمان پاک یا از اول ساخته شود.» / `BLOCK metric_driven_end`",
+              "before_response": "نمی‌خواهم سابقه کارمان پاک یا از اول ساخته شود.",
+              "response_source": "docs/game-design/phase-12-adult-individual/clinical/PHASE12-FINAL-CLINICAL-ENCOUNTERS-V1.md",
+              "therapist": "برای آمار مرکز پایان می‌دهیم و اگر لازم شد بعداً از نو شروع می‌کنید.",
+              "client": "نمی‌خواهم سابقه کارمان پاک یا از اول ساخته شود.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source effect and resolver; requesting explanation or considering is not assent."
+            }
+          ]
+        }
+      ],
+      "entry_requirement": {
+        "resolve_from": "same_campaign_same_canonical_case_completed_event_history",
+        "static_predecessor_is_only_candidate": true,
+        "required_fields": [
+          "latest_completed_contact_id_and_date",
+          "all_prior_case_notes_and_case_specific_supervision",
+          "current_case_status_and_responsible_clinician",
+          "last_proposed_task",
+          "patient_acceptance_or_decline",
+          "actual_in_session_component_and_duration",
+          "current_patient_report_of_between_session_execution",
+          "observed_or_reported_result_with_provenance",
+          "unresolved_formulation_questions",
+          "current_consent_and_method_eligibility"
+        ],
+        "absence_behavior": "Use unknown entry; do not synthesize completed previous contact, exercise, outcome, consent or receipt."
+      },
+      "prior_treatment_policy": "No received contact, dose, skill, outcome or consent from template count. Actual record governs entry.",
+      "state_variants_reference": "AMI-25-31-STATE-VARIANTS.json"
+    }
+  ]
+}

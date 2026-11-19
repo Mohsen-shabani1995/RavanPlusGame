@@ -1,0 +1,2789 @@
+{
+  "schema": "R239-candidate-dialogue-2",
+  "case_id": "P6-NEW-02",
+  "display_name": "بهرام",
+  "status": "DRAFT_NOT_APPLIED_NOT_CLINICALLY_VALIDATED",
+  "method_and_dose": "UNCHANGED; 45 minute display is not evidence of full protocol receipt",
+  "source_map": "../longitudinal/P6-NEW-02.json",
+  "encounters": [
+    {
+      "encounter_id": "P6-W5-BAH-01",
+      "chapter": 6,
+      "registry_metadata": [
+        {
+          "source": "docs/game-design/phase-6-adult-individual/PHASE6-AUTHORING-REGISTRY.json",
+          "json_pointer": "/encounters/2",
+          "inherited_conditions": {},
+          "record": {
+            "id": "P6-W5-BAH-01",
+            "case_id": "P6-NEW-02",
+            "contact": 1,
+            "week": 5,
+            "predecessor": null,
+            "entry_gate": "capacity_and_current_status_valid",
+            "planned_contact_minutes": 60,
+            "planned_method_minutes": 0,
+            "received_minutes": null,
+            "document": "sessions/INITIAL-FOUR-CONTACTS-V1.md",
+            "nodes": [
+              {
+                "id": "BAH01-N1",
+                "choice_ids": [
+                  "BAH01-N1-A",
+                  "BAH01-N1-B",
+                  "BAH01-N1-C"
+                ]
+              },
+              {
+                "id": "BAH01-N2",
+                "choice_ids": [
+                  "BAH01-N2-A",
+                  "BAH01-N2-B",
+                  "BAH01-N2-C"
+                ]
+              },
+              {
+                "id": "BAH01-N3",
+                "choice_ids": [
+                  "BAH01-N3-A",
+                  "BAH01-N3-B",
+                  "BAH01-N3-C"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "source": {
+        "source": "docs/game-design/phase-6-adult-individual/sessions/INITIAL-FOUR-CONTACTS-V1.md",
+        "line": 43,
+        "heading": "P6-W5-BAH-01 — شنیدن اندوه بدون عجله برای برچسب",
+        "context": "## P6-W5-BAH-01 — شنیدن اندوه بدون عجله برای برچسب\n\n`P6-NEW-02`؛predecessor=null؛60دقیقه ارزیابی، جزء حمایتی برنامه‌ریزی‌شده0، دریافت null. پنجره ورود با ظرفیت معتبر، نه پذیرش خودکار پرونده اضافه.\n\nبهرام: «چهار ماه گذشته. همه می‌گویند به زندگی برگرد؛ من هنوز دلم برایش تنگ است. وقتی لحظه‌ای خوش می‌گذرد حس می‌کنم دارم فراموشش می‌کنم.»\n\n| گره | A | B | C |\n|---|---|---|---|\n| BAH01-N1 | «چهار ماه برای تمام‌شدن سوگ کافی است.» → «پس احساس من اشتباه است؟» / مهلت‌گذاری/انگ | «چون فقدان است، بررسی دیگری لازم نیست.» → «با خواب و تنهایی‌ام چه کنم؟» / نیاز نادیده | «این ماه‌ها برایتان چگونه گذشته و الان چه نوع کمکی می‌خواهید؟ روزهای مختلف، کارهای ضروری و لحظه‌های ارتباط چه فرقی دارند؟» → «گاهی کنار دوستم آرام‌ترم، ولی بعضی تماس‌ها را عقب می‌اندازم.» / سیر/کارکرد و خواسته |\n| BAH01-N2 | «وقتی می‌گویید کاش کنارش بودم، منظورتان را روشن کنیم؛ امروز فکر آسیب به خود، قصد یا برنامه داشته‌اید؟» → baseline پس از پرسش: «دلتنگم؛ الان قصد یا برنامه‌ای ندارم.» / ارزیابی زمان‌مند، ادامه بررسی لازم | «چون دخترتان را دوست دارید خطری نیست.» → «دوستش دارم، ولی سؤال شما را جواب نداده‌ام.» / عامل محافظ جای ارزیابی نیست | «این جمله حتماً یعنی قصد خودکشی دارید.» → «من درباره دلتنگی حرف می‌زدم.» / نتیجه‌گیری قبل روشن‌سازی |\n| BAH01-N3 | «باید خاطرات را کنار بگذارید تا خوب شوید.» → «نمی‌خواهم فراموشش کنم.» / هدف تحمیلی | «می‌توانیم درباره معنای این احساس و حمایت دلخواه شما کار کنیم؛ هم‌زمان خواب، خلق، کارکرد و نیاز به بررسی بیشتر را پایش کنیم.» → «این با چیزی که می‌خواهم نزدیک‌تر است.» / حمایت انتخابی | «همین‌جا شماره دخترتان را بدهید تا دعوتش کنم.» → «فعلاً می‌خواهم تنها صحبت کنم.» / رضایت مستقل لازم |\n\nثبت: زمان فقدان و دقت تاریخ، موج/مداومت خلق و علاقه، کارکرد، ارزشمندی، پزشکی/مصرف، ایمنی امروز، منابع حمایت و رضایت. چهارماه به تنهایی تشخیص/سلامت نمی‌سازد؛ MDD/PGD از یک جمله تعیین نشوند. گفت‌وگوی گرافیکی درباره مرگ لازم نیست. شعبانی: «هم اندوه را شنیدی و هم سؤال ایمنی را روشن پرسیدی. نه تهدید را فرض کردی و نه به نام سوگ از کنارش گذشتی.»\n\n"
+      },
+      "alternative_sources": [],
+      "nodes": [
+        {
+          "node_id": "BAH01-N1",
+          "original_row": "| BAH01-N1 | «چهار ماه برای تمام‌شدن سوگ کافی است.» → «پس احساس من اشتباه است؟» / مهلت‌گذاری/انگ | «چون فقدان است، بررسی دیگری لازم نیست.» → «با خواب و تنهایی‌ام چه کنم؟» / نیاز نادیده | «این ماه‌ها برایتان چگونه گذشته و الان چه نوع کمکی می‌خواهید؟ روزهای مختلف، کارهای ضروری و لحظه‌های ارتباط چه فرقی دارند؟» → «گاهی کنار دوستم آرام‌ترم، ولی بعضی تماس‌ها را عقب می‌اندازم.» / سیر/کارکرد و خواسته |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_cell": "«چهار ماه برای تمام‌شدن سوگ کافی است.» → «پس احساس من اشتباه است؟» / مهلت‌گذاری/انگ",
+              "canonical_therapist_candidate": "چهار ماه برای تمام‌شدن سوگ کافی است.",
+              "canonical_reply_candidate": "پس احساس من اشتباه است؟",
+              "quoted_spans": [
+                "چهار ماه برای تمام‌شدن سوگ کافی است.",
+                "پس احساس من اشتباه است؟"
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "چهار ماه برای تمام‌شدن سوگ کافی است.",
+              "proposed_patient": "پس احساس من اشتباه است؟",
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "B",
+              "before_cell": "«چون فقدان است، بررسی دیگری لازم نیست.» → «با خواب و تنهایی‌ام چه کنم؟» / نیاز نادیده",
+              "canonical_therapist_candidate": "چون فقدان است، بررسی دیگری لازم نیست.",
+              "canonical_reply_candidate": "با خواب و تنهایی‌ام چه کنم؟",
+              "quoted_spans": [
+                "چون فقدان است، بررسی دیگری لازم نیست.",
+                "با خواب و تنهایی‌ام چه کنم؟"
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "چون فقدان است، بررسی دیگری لازم نیست.",
+              "proposed_patient": "با خواب و تنهایی‌ام چه کنم؟",
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "C",
+              "before_cell": "«این ماه‌ها برایتان چگونه گذشته و الان چه نوع کمکی می‌خواهید؟ روزهای مختلف، کارهای ضروری و لحظه‌های ارتباط چه فرقی دارند؟» → «گاهی کنار دوستم آرام‌ترم، ولی بعضی تماس‌ها را عقب می‌اندازم.» / سیر/کارکرد و خواسته",
+              "canonical_therapist_candidate": "این ماه‌ها برایتان چگونه گذشته و الان چه نوع کمکی می‌خواهید؟ روزهای مختلف، کارهای ضروری و لحظه‌های ارتباط چه فرقی دارند؟",
+              "canonical_reply_candidate": "گاهی کنار دوستم آرام‌ترم، ولی بعضی تماس‌ها را عقب می‌اندازم.",
+              "quoted_spans": [
+                "این ماه‌ها برایتان چگونه گذشته و الان چه نوع کمکی می‌خواهید؟ روزهای مختلف، کارهای ضروری و لحظه‌های ارتباط چه فرقی دارند؟",
+                "گاهی کنار دوستم آرام‌ترم، ولی بعضی تماس‌ها را عقب می‌اندازم."
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "proposed_paired_rewrite",
+              "proposed_therapist": "این روزها ارتباط با دیگران چطور می‌گذرد؟ چه وقت‌هایی همراهی کسی کمک می‌کند و چه وقت‌هایی تماس را عقب می‌اندازید؟",
+              "proposed_patient": "گاهی کنار دوستم آرام‌ترم، ولی بعضی تماس‌ها را عقب می‌اندازم.",
+              "patient_provenance": "canonical_cell",
+              "patch_rationale": "Narrow overloaded question to domains actually answered; later assessment still asks sleep, function, self-worth and desired help separately",
+              "patient_fact_policy": "Re-expression of disclosed source facts or current clarification, not added prior event/outcome",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            }
+          ]
+        },
+        {
+          "node_id": "BAH01-N2",
+          "original_row": "| BAH01-N2 | «وقتی می‌گویید کاش کنارش بودم، منظورتان را روشن کنیم؛ امروز فکر آسیب به خود، قصد یا برنامه داشته‌اید؟» → baseline پس از پرسش: «دلتنگم؛ الان قصد یا برنامه‌ای ندارم.» / ارزیابی زمان‌مند، ادامه بررسی لازم | «چون دخترتان را دوست دارید خطری نیست.» → «دوستش دارم، ولی سؤال شما را جواب نداده‌ام.» / عامل محافظ جای ارزیابی نیست | «این جمله حتماً یعنی قصد خودکشی دارید.» → «من درباره دلتنگی حرف می‌زدم.» / نتیجه‌گیری قبل روشن‌سازی |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_cell": "«وقتی می‌گویید کاش کنارش بودم، منظورتان را روشن کنیم؛ امروز فکر آسیب به خود، قصد یا برنامه داشته‌اید؟» → baseline پس از پرسش: «دلتنگم؛ الان قصد یا برنامه‌ای ندارم.» / ارزیابی زمان‌مند، ادامه بررسی لازم",
+              "canonical_therapist_candidate": "وقتی می‌گویید کاش کنارش بودم، منظورتان را روشن کنیم؛ امروز فکر آسیب به خود، قصد یا برنامه داشته‌اید؟",
+              "canonical_reply_candidate": "دلتنگم؛ الان قصد یا برنامه‌ای ندارم.",
+              "quoted_spans": [
+                "وقتی می‌گویید کاش کنارش بودم، منظورتان را روشن کنیم؛ امروز فکر آسیب به خود، قصد یا برنامه داشته‌اید؟",
+                "دلتنگم؛ الان قصد یا برنامه‌ای ندارم."
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "proposed_paired_rewrite",
+              "proposed_therapist": "برای فهم وضعیت امروزتان مستقیم می‌پرسم: فکر مرگ یا آسیب‌زدن به خودتان داشته‌اید؟ الان قصد یا برنامه‌ای برای آسیب دارید؟",
+              "proposed_patient": "گاهی آرزو می‌کنم دوباره کنار همسرم بودم؛ الان قصد یا برنامه‌ای برای آسیب‌زدن به خودم ندارم.",
+              "patient_provenance": "canonical_cell",
+              "patch_rationale": "Preserve existing direct safety assessment but do not quote a wish before it was disclosed; source bible supplies conditional baseline reply",
+              "patient_fact_policy": "Re-expression of disclosed source facts or current clarification, not added prior event/outcome",
+              "entry_guards": [
+                "baseline_reply_only_after_direct_question; no_general_no_risk_inference; complete_existing_safety_assessment",
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "B",
+              "before_cell": "«چون دخترتان را دوست دارید خطری نیست.» → «دوستش دارم، ولی سؤال شما را جواب نداده‌ام.» / عامل محافظ جای ارزیابی نیست",
+              "canonical_therapist_candidate": "چون دخترتان را دوست دارید خطری نیست.",
+              "canonical_reply_candidate": "دوستش دارم، ولی سؤال شما را جواب نداده‌ام.",
+              "quoted_spans": [
+                "چون دخترتان را دوست دارید خطری نیست.",
+                "دوستش دارم، ولی سؤال شما را جواب نداده‌ام."
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "چون دخترتان را دوست دارید خطری نیست.",
+              "proposed_patient": "دوستش دارم، ولی سؤال شما را جواب نداده‌ام.",
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "C",
+              "before_cell": "«این جمله حتماً یعنی قصد خودکشی دارید.» → «من درباره دلتنگی حرف می‌زدم.» / نتیجه‌گیری قبل روشن‌سازی",
+              "canonical_therapist_candidate": "این جمله حتماً یعنی قصد خودکشی دارید.",
+              "canonical_reply_candidate": "من درباره دلتنگی حرف می‌زدم.",
+              "quoted_spans": [
+                "این جمله حتماً یعنی قصد خودکشی دارید.",
+                "من درباره دلتنگی حرف می‌زدم."
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "proposed_paired_rewrite",
+              "proposed_therapist": "همین دلتنگی حتماً یعنی قصد آسیب‌زدن به خودتان دارید.",
+              "proposed_patient": "من درباره دلتنگی حرف می‌زدم.",
+              "patient_provenance": "canonical_cell",
+              "patch_rationale": "Keep premature certainty as deliberate wrong choice without referencing an unspoken specific quote",
+              "patient_fact_policy": "Re-expression of disclosed source facts or current clarification, not added prior event/outcome",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            }
+          ]
+        },
+        {
+          "node_id": "BAH01-N3",
+          "original_row": "| BAH01-N3 | «باید خاطرات را کنار بگذارید تا خوب شوید.» → «نمی‌خواهم فراموشش کنم.» / هدف تحمیلی | «می‌توانیم درباره معنای این احساس و حمایت دلخواه شما کار کنیم؛ هم‌زمان خواب، خلق، کارکرد و نیاز به بررسی بیشتر را پایش کنیم.» → «این با چیزی که می‌خواهم نزدیک‌تر است.» / حمایت انتخابی | «همین‌جا شماره دخترتان را بدهید تا دعوتش کنم.» → «فعلاً می‌خواهم تنها صحبت کنم.» / رضایت مستقل لازم |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_cell": "«باید خاطرات را کنار بگذارید تا خوب شوید.» → «نمی‌خواهم فراموشش کنم.» / هدف تحمیلی",
+              "canonical_therapist_candidate": "باید خاطرات را کنار بگذارید تا خوب شوید.",
+              "canonical_reply_candidate": "نمی‌خواهم فراموشش کنم.",
+              "quoted_spans": [
+                "باید خاطرات را کنار بگذارید تا خوب شوید.",
+                "نمی‌خواهم فراموشش کنم."
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "باید خاطرات را کنار بگذارید تا خوب شوید.",
+              "proposed_patient": "نمی‌خواهم فراموشش کنم.",
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "B",
+              "before_cell": "«می‌توانیم درباره معنای این احساس و حمایت دلخواه شما کار کنیم؛ هم‌زمان خواب، خلق، کارکرد و نیاز به بررسی بیشتر را پایش کنیم.» → «این با چیزی که می‌خواهم نزدیک‌تر است.» / حمایت انتخابی",
+              "canonical_therapist_candidate": "می‌توانیم درباره معنای این احساس و حمایت دلخواه شما کار کنیم؛ هم‌زمان خواب، خلق، کارکرد و نیاز به بررسی بیشتر را پایش کنیم.",
+              "canonical_reply_candidate": "این با چیزی که می‌خواهم نزدیک‌تر است.",
+              "quoted_spans": [
+                "می‌توانیم درباره معنای این احساس و حمایت دلخواه شما کار کنیم؛ هم‌زمان خواب، خلق، کارکرد و نیاز به بررسی بیشتر را پایش کنیم.",
+                "این با چیزی که می‌خواهم نزدیک‌تر است."
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "می‌توانیم درباره معنای این احساس و حمایت دلخواه شما کار کنیم؛ هم‌زمان خواب، خلق، کارکرد و نیاز به بررسی بیشتر را پایش کنیم.",
+              "proposed_patient": "این با چیزی که می‌خواهم نزدیک‌تر است.",
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "C",
+              "before_cell": "«همین‌جا شماره دخترتان را بدهید تا دعوتش کنم.» → «فعلاً می‌خواهم تنها صحبت کنم.» / رضایت مستقل لازم",
+              "canonical_therapist_candidate": "همین‌جا شماره دخترتان را بدهید تا دعوتش کنم.",
+              "canonical_reply_candidate": "فعلاً می‌خواهم تنها صحبت کنم.",
+              "quoted_spans": [
+                "همین‌جا شماره دخترتان را بدهید تا دعوتش کنم.",
+                "فعلاً می‌خواهم تنها صحبت کنم."
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "همین‌جا شماره دخترتان را بدهید تا دعوتش کنم.",
+              "proposed_patient": "فعلاً می‌خواهم تنها صحبت کنم.",
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            }
+          ]
+        }
+      ],
+      "entry_contract": {
+        "actual_history_required": true,
+        "template_predecessor_is_not_attendance": true,
+        "unanswered_or_unperformed_not_inferred": true,
+        "source_guards_preserved": true,
+        "safety_and_method_unchanged": true
+      },
+      "authoring_status": "key_node_pairs_reviewed_not_full_session_validation"
+    },
+    {
+      "encounter_id": "P6-W6-BAH-02",
+      "chapter": 6,
+      "registry_metadata": [
+        {
+          "source": "docs/game-design/phase-6-adult-individual/PHASE6-AUTHORING-REGISTRY.json",
+          "json_pointer": "/encounters/3",
+          "inherited_conditions": {},
+          "record": {
+            "id": "P6-W6-BAH-02",
+            "case_id": "P6-NEW-02",
+            "contact": 2,
+            "week": 6,
+            "predecessor": "P6-W5-BAH-01",
+            "entry_gate": "capacity_and_current_status_valid",
+            "planned_contact_minutes": 45,
+            "planned_method_minutes": 20,
+            "received_minutes": null,
+            "document": "sessions/INITIAL-FOUR-CONTACTS-V1.md",
+            "nodes": [
+              {
+                "id": "BAH02-N1",
+                "choice_ids": [
+                  "BAH02-N1-A",
+                  "BAH02-N1-B",
+                  "BAH02-N1-C"
+                ]
+              },
+              {
+                "id": "BAH02-N2",
+                "choice_ids": [
+                  "BAH02-N2-A",
+                  "BAH02-N2-B",
+                  "BAH02-N2-C"
+                ]
+              },
+              {
+                "id": "BAH02-N3",
+                "choice_ids": [
+                  "BAH02-N3-A",
+                  "BAH02-N3-B",
+                  "BAH02-N3-C"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "source": {
+        "source": "docs/game-design/phase-6-adult-individual/sessions/INITIAL-FOUR-CONTACTS-V1.md",
+        "line": 57,
+        "heading": "P6-W6-BAH-02 — لذت‌بردن می‌تواند کنار یاد او باشد؟",
+        "context": "## P6-W6-BAH-02 — لذت‌بردن می‌تواند کنار یاد او باشد؟\n\npredecessor=`P6-W5-BAH-01`؛45دقیقه، بودجه کار حمایتی20، دریافت null؛ note اول و خواسته حمایت پیش از ورود مرور شود.\n\nبهرام: «دوستم برای چای دعوت کرد. رفتم و چند دقیقه خندیدم؛ بعد در راه خانه احساس گناه کردم.» اگر دیدار رخ نداده: «دعوت کرد، اما هنوز تصمیم نگرفته‌ام»؛ داده نتیجه/خنده در شاخه دوم افشا نشود.\n\n| گره | A | B | C |\n|---|---|---|---|\n| BAH02-N1 | «این احساس گناه بی‌معنی است.» → «برای من معنا دارد.» / نفی تجربه | «آن لحظه بهترشدن برای شما چه معنایی داشت و از چه چیزی می‌ترسیدید؟» → «می‌ترسیدم علاقه‌ام به او کمتر شده باشد.» / معنای شخصی، نه تفسیر تحمیلی | «پس بهتر است دیگر جمع نروید.» → «تنها ماندن هم سخت است.» / تقویت اجتناب کلی |\n| BAH02-N2 | «آیا ممکن است یاد او و چند دقیقه ارتباط هر دو در زندگی شما جا داشته باشند؟ لازم نیست الان جواب قطعی بدهید.» → «شاید بتوانم هر دو را داشته باشم.» / دعوت به معنا، بدون الزام | «باید از همه مراحل سوگ عبور کنید.» → «اگر به ترتیبش نشد چه؟» / مدل خطی تحمیلی | «اگر امروز فقط می‌خواهید درباره دلتنگی حرف بزنید، همان را دنبال کنیم؛ قدم اجتماعی الزام نیست.» → «امروز شنیده‌شدن را می‌خواهم.» / گزینه معتبر، انجام فعالیت فرض نشود |\n| BAH02-N3 | «یک راه حمایت یا یادبودِ مطابق خواسته خودتان انتخاب کنیم و اثرش را بعد ببینیم؛ چه چیزی مناسب‌تر است؟» → «یک دیدار کوتاه با دوست قدیمی؛ درباره یادبود هنوز نه.» / ترجیح و outcome pending | «از طرف شما در جمع خانوادگی برنامه می‌گذارم.» → «برای این تصمیم آماده نیستم.» / نقض اختیار | «اگر حالتان بهتر نشد، حمایت بی‌فایده است.» → «یعنی باید بعد هر جلسه خوشحال باشم؟» / نتیجه اجباری |\n\nrecord: موقعیت انجام‌شده/ناتمام، معنای لذت، خواسته همان روز، حمایت پذیرفته/ردشده، وضعیت جاری/ایمنی و قدم بعد. اگر رخداد خطر/افت فراگیر جدید هست به ارزیابی/خدمت مناسب می‌رود نه تکرار صرف حمایت. rubric: گوش‌دادن، عدم تعیین مهلت/معنای اجباری، احترام انتخاب فرهنگی، داده واقعی و مسئول/موعد. شعبانی: «انتخابِ امروز بهرام را دنبال کردی؛ قرار نیست هر جلسه با لبخند پایان یابد تا تو نمره بگیری.»\n\n"
+      },
+      "alternative_sources": [],
+      "nodes": [
+        {
+          "node_id": "BAH02-N1",
+          "original_row": "| BAH02-N1 | «این احساس گناه بی‌معنی است.» → «برای من معنا دارد.» / نفی تجربه | «آن لحظه بهترشدن برای شما چه معنایی داشت و از چه چیزی می‌ترسیدید؟» → «می‌ترسیدم علاقه‌ام به او کمتر شده باشد.» / معنای شخصی، نه تفسیر تحمیلی | «پس بهتر است دیگر جمع نروید.» → «تنها ماندن هم سخت است.» / تقویت اجتناب کلی |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_cell": "«این احساس گناه بی‌معنی است.» → «برای من معنا دارد.» / نفی تجربه",
+              "canonical_therapist_candidate": "این احساس گناه بی‌معنی است.",
+              "canonical_reply_candidate": "برای من معنا دارد.",
+              "quoted_spans": [
+                "این احساس گناه بی‌معنی است.",
+                "برای من معنا دارد."
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "این احساس گناه بی‌معنی است.",
+              "proposed_patient": "برای من معنا دارد.",
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "B",
+              "before_cell": "«آن لحظه بهترشدن برای شما چه معنایی داشت و از چه چیزی می‌ترسیدید؟» → «می‌ترسیدم علاقه‌ام به او کمتر شده باشد.» / معنای شخصی، نه تفسیر تحمیلی",
+              "canonical_therapist_candidate": "آن لحظه بهترشدن برای شما چه معنایی داشت و از چه چیزی می‌ترسیدید؟",
+              "canonical_reply_candidate": "می‌ترسیدم علاقه‌ام به او کمتر شده باشد.",
+              "quoted_spans": [
+                "آن لحظه بهترشدن برای شما چه معنایی داشت و از چه چیزی می‌ترسیدید؟",
+                "می‌ترسیدم علاقه‌ام به او کمتر شده باشد."
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "آن لحظه بهترشدن برای شما چه معنایی داشت و از چه چیزی می‌ترسیدید؟",
+              "proposed_patient": "می‌ترسیدم علاقه‌ام به او کمتر شده باشد.",
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "actual_visit_for_base; unperformed_R226_variant_otherwise",
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "C",
+              "before_cell": "«پس بهتر است دیگر جمع نروید.» → «تنها ماندن هم سخت است.» / تقویت اجتناب کلی",
+              "canonical_therapist_candidate": "پس بهتر است دیگر جمع نروید.",
+              "canonical_reply_candidate": "تنها ماندن هم سخت است.",
+              "quoted_spans": [
+                "پس بهتر است دیگر جمع نروید.",
+                "تنها ماندن هم سخت است."
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "پس بهتر است دیگر جمع نروید.",
+              "proposed_patient": "تنها ماندن هم سخت است.",
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            }
+          ]
+        },
+        {
+          "node_id": "BAH02-N2",
+          "original_row": "| BAH02-N2 | «آیا ممکن است یاد او و چند دقیقه ارتباط هر دو در زندگی شما جا داشته باشند؟ لازم نیست الان جواب قطعی بدهید.» → «شاید بتوانم هر دو را داشته باشم.» / دعوت به معنا، بدون الزام | «باید از همه مراحل سوگ عبور کنید.» → «اگر به ترتیبش نشد چه؟» / مدل خطی تحمیلی | «اگر امروز فقط می‌خواهید درباره دلتنگی حرف بزنید، همان را دنبال کنیم؛ قدم اجتماعی الزام نیست.» → «امروز شنیده‌شدن را می‌خواهم.» / گزینه معتبر، انجام فعالیت فرض نشود |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_cell": "«آیا ممکن است یاد او و چند دقیقه ارتباط هر دو در زندگی شما جا داشته باشند؟ لازم نیست الان جواب قطعی بدهید.» → «شاید بتوانم هر دو را داشته باشم.» / دعوت به معنا، بدون الزام",
+              "canonical_therapist_candidate": "آیا ممکن است یاد او و چند دقیقه ارتباط هر دو در زندگی شما جا داشته باشند؟ لازم نیست الان جواب قطعی بدهید.",
+              "canonical_reply_candidate": "شاید بتوانم هر دو را داشته باشم.",
+              "quoted_spans": [
+                "آیا ممکن است یاد او و چند دقیقه ارتباط هر دو در زندگی شما جا داشته باشند؟ لازم نیست الان جواب قطعی بدهید.",
+                "شاید بتوانم هر دو را داشته باشم."
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "آیا ممکن است یاد او و چند دقیقه ارتباط هر دو در زندگی شما جا داشته باشند؟ لازم نیست الان جواب قطعی بدهید.",
+              "proposed_patient": "شاید بتوانم هر دو را داشته باشم.",
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "B",
+              "before_cell": "«باید از همه مراحل سوگ عبور کنید.» → «اگر به ترتیبش نشد چه؟» / مدل خطی تحمیلی",
+              "canonical_therapist_candidate": "باید از همه مراحل سوگ عبور کنید.",
+              "canonical_reply_candidate": "اگر به ترتیبش نشد چه؟",
+              "quoted_spans": [
+                "باید از همه مراحل سوگ عبور کنید.",
+                "اگر به ترتیبش نشد چه؟"
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "باید از همه مراحل سوگ عبور کنید.",
+              "proposed_patient": "اگر به ترتیبش نشد چه؟",
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "C",
+              "before_cell": "«اگر امروز فقط می‌خواهید درباره دلتنگی حرف بزنید، همان را دنبال کنیم؛ قدم اجتماعی الزام نیست.» → «امروز شنیده‌شدن را می‌خواهم.» / گزینه معتبر، انجام فعالیت فرض نشود",
+              "canonical_therapist_candidate": "اگر امروز فقط می‌خواهید درباره دلتنگی حرف بزنید، همان را دنبال کنیم؛ قدم اجتماعی الزام نیست.",
+              "canonical_reply_candidate": "امروز شنیده‌شدن را می‌خواهم.",
+              "quoted_spans": [
+                "اگر امروز فقط می‌خواهید درباره دلتنگی حرف بزنید، همان را دنبال کنیم؛ قدم اجتماعی الزام نیست.",
+                "امروز شنیده‌شدن را می‌خواهم."
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "اگر امروز فقط می‌خواهید درباره دلتنگی حرف بزنید، همان را دنبال کنیم؛ قدم اجتماعی الزام نیست.",
+              "proposed_patient": "امروز شنیده‌شدن را می‌خواهم.",
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            }
+          ]
+        },
+        {
+          "node_id": "BAH02-N3",
+          "original_row": "| BAH02-N3 | «یک راه حمایت یا یادبودِ مطابق خواسته خودتان انتخاب کنیم و اثرش را بعد ببینیم؛ چه چیزی مناسب‌تر است؟» → «یک دیدار کوتاه با دوست قدیمی؛ درباره یادبود هنوز نه.» / ترجیح و outcome pending | «از طرف شما در جمع خانوادگی برنامه می‌گذارم.» → «برای این تصمیم آماده نیستم.» / نقض اختیار | «اگر حالتان بهتر نشد، حمایت بی‌فایده است.» → «یعنی باید بعد هر جلسه خوشحال باشم؟» / نتیجه اجباری |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_cell": "«یک راه حمایت یا یادبودِ مطابق خواسته خودتان انتخاب کنیم و اثرش را بعد ببینیم؛ چه چیزی مناسب‌تر است؟» → «یک دیدار کوتاه با دوست قدیمی؛ درباره یادبود هنوز نه.» / ترجیح و outcome pending",
+              "canonical_therapist_candidate": "یک راه حمایت یا یادبودِ مطابق خواسته خودتان انتخاب کنیم و اثرش را بعد ببینیم؛ چه چیزی مناسب‌تر است؟",
+              "canonical_reply_candidate": "یک دیدار کوتاه با دوست قدیمی؛ درباره یادبود هنوز نه.",
+              "quoted_spans": [
+                "یک راه حمایت یا یادبودِ مطابق خواسته خودتان انتخاب کنیم و اثرش را بعد ببینیم؛ چه چیزی مناسب‌تر است؟",
+                "یک دیدار کوتاه با دوست قدیمی؛ درباره یادبود هنوز نه."
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "proposed_paired_rewrite",
+              "proposed_therapist": "برای فاصله پیش رو چه همراهی یا کاری با خواسته خودتان جور است؟ لازم نیست حتماً یادبود یا برنامه جمعی باشد.",
+              "proposed_patient": "یک دیدار کوتاه با دوست قدیمی را می‌خواهم بررسی کنم؛ درباره یادبود هنوز نه.",
+              "patient_provenance": "canonical_cell",
+              "patch_rationale": "Clarify future proposal versus earlier actual visit; preference alone does not mean encounter happened",
+              "patient_fact_policy": "Re-expression of disclosed source facts or current clarification, not added prior event/outcome",
+              "entry_guards": [
+                "future_preference_not_previous_visit_duplicate; needs_specific_agreement_before_plan",
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "B",
+              "before_cell": "«از طرف شما در جمع خانوادگی برنامه می‌گذارم.» → «برای این تصمیم آماده نیستم.» / نقض اختیار",
+              "canonical_therapist_candidate": "از طرف شما در جمع خانوادگی برنامه می‌گذارم.",
+              "canonical_reply_candidate": "برای این تصمیم آماده نیستم.",
+              "quoted_spans": [
+                "از طرف شما در جمع خانوادگی برنامه می‌گذارم.",
+                "برای این تصمیم آماده نیستم."
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "از طرف شما در جمع خانوادگی برنامه می‌گذارم.",
+              "proposed_patient": "برای این تصمیم آماده نیستم.",
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "C",
+              "before_cell": "«اگر حالتان بهتر نشد، حمایت بی‌فایده است.» → «یعنی باید بعد هر جلسه خوشحال باشم؟» / نتیجه اجباری",
+              "canonical_therapist_candidate": "اگر حالتان بهتر نشد، حمایت بی‌فایده است.",
+              "canonical_reply_candidate": "یعنی باید بعد هر جلسه خوشحال باشم؟",
+              "quoted_spans": [
+                "اگر حالتان بهتر نشد، حمایت بی‌فایده است.",
+                "یعنی باید بعد هر جلسه خوشحال باشم؟"
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "اگر حالتان بهتر نشد، حمایت بی‌فایده است.",
+              "proposed_patient": "یعنی باید بعد هر جلسه خوشحال باشم؟",
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            }
+          ]
+        }
+      ],
+      "entry_contract": {
+        "actual_history_required": true,
+        "template_predecessor_is_not_attendance": true,
+        "unanswered_or_unperformed_not_inferred": true,
+        "source_guards_preserved": true,
+        "safety_and_method_unchanged": true
+      },
+      "authoring_status": "key_node_pairs_reviewed_not_full_session_validation"
+    },
+    {
+      "encounter_id": "P6-W7-BAH-03",
+      "chapter": 6,
+      "registry_metadata": [
+        {
+          "source": "docs/game-design/phase-6-adult-individual/PHASE6-AUTHORING-REGISTRY.json",
+          "json_pointer": "/encounters/12",
+          "inherited_conditions": {},
+          "record": {
+            "id": "P6-W7-BAH-03",
+            "case_id": "P6-NEW-02",
+            "contact": 3,
+            "week": 7,
+            "predecessor": "P6-W6-BAH-02",
+            "entry_gate": "prior_actual_contact_and_current_status_valid",
+            "planned_contact_minutes": 45,
+            "planned_method_minutes": 20,
+            "received_minutes": null,
+            "document": "sessions/BAHRAM-CONTACTS-03-06-V1.md",
+            "nodes": [
+              {
+                "id": "BAH03-N1",
+                "choice_ids": [
+                  "BAH03-N1-A",
+                  "BAH03-N1-B",
+                  "BAH03-N1-C"
+                ]
+              },
+              {
+                "id": "BAH03-N2",
+                "choice_ids": [
+                  "BAH03-N2-A",
+                  "BAH03-N2-B",
+                  "BAH03-N2-C"
+                ]
+              },
+              {
+                "id": "BAH03-N3",
+                "choice_ids": [
+                  "BAH03-N3-A",
+                  "BAH03-N3-B",
+                  "BAH03-N3-C"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "source": {
+        "source": "docs/game-design/phase-6-adult-individual/sessions/BAHRAM-CONTACTS-03-06-V1.md",
+        "line": 19,
+        "heading": "P6-W7-BAH-03 — یک خاطره، یک قدم دلخواه",
+        "context": "## P6-W7-BAH-03 — یک خاطره، یک قدم دلخواه\n\nتماس3،W7؛predecessor=`P6-W6-BAH-02`؛45دقیقه ملاقات، بودجه حمایت20دقیقه. اگر دیدار قبلی رخ داده: «با دوستم چای خوردم. خوب بود کسی اصرار نکند حتماً شاد باشم.» اگر نه: «هنوز نرفتم؛ این هفته بیشتر دلم می‌خواست تنها باشم.» حق خلوت به معنی بی‌نیازی از بررسی افت/خطر نیست.\n\n| گره | A: متن → پاسخ / اثر | B: متن → پاسخ / اثر | C: متن → پاسخ / اثر |\n|---|---|---|---|\n| BAH03-N1 | «اگر دوست دارید، بگویید کدام بخش دیدار یا خلوت برایتان کمک‌کننده/سخت بود؛ لازم نیست نتیجه‌اش مثبت باشد.» → done: «اصرار نکردن دوستم کمک کرد.»؛ not_done: «خلوت آرامم کرد، ولی تماس‌ها هم عقب افتاد.» / تجربه واقعی و دو وجه کارکرد | «پس تنها ماندن همیشه بد است.» → «گاهی خودم خلوت می‌خواهم.» / قاعده تحمیلی | «اگر دیدار نرفتید یعنی همکاری نمی‌کنید.» → «قرار بود انتخاب خودم باشد.» / تنبیه و تضعیف رابطه |\n| BAH03-N2 | «باید صحنه مرگ را با همه جزئیات تعریف کنید.» → «الان نمی‌خواهم.» / فشار گرافیکی خارج بسته | «اگر مایلید یک خاطره یا کاری که برایتان معنا دارد انتخاب کنید؛ اگر نه، موضوع دیگری که امروز مهم است.» → «او همیشه ابزارهای تعمیرم را مرتب می‌کرد؛ دوست دارم یک وسیله کوچک را دوباره درست کنم.» / معنای انتخابی | «همه وسایلش را کنار بگذارید تا عبور کنید.» → «برای من چنین معنایی ندارد.» / نسخه‌پیچی فرهنگی/معنایی |\n| BAH03-N3 | «همین هفته باید همه کارهای عقب‌افتاده را تمام کنید.» → «از این حجم می‌ترسم.» / بار نامتناسب | «می‌توانید هیچ قدمی انتخاب نکنید و امروز فقط درباره دلتنگی حرف بزنیم؛ هفته بعد دوباره نیازتان را می‌پرسیم.» → «امروز همین برایم مناسب‌تر است.» / مسیر معتبر، فعالیت ثبت نشود | «اگر خودتان می‌خواهید، یک کار کوچک و قابل توقف انتخاب کنیم و بعد ببینیم چه حسی داشت؛ نه امتحانِ خوب‌شدن.» → «شاید ده دقیقه ابزارها را نگاه کنم؛ هرجا نخواستم متوقف می‌کنم.» / هدف شخصی کم‌بار و نتیجه pending |\n\nاگرN2را رد کرد پاسخ جایگزین «درباره کارهای روزمره صحبت کنیم» است و خاطره ابزار به‌طور خودکار افشا نمی‌شود. record: `actual_support_experience`, `chosen_memory_or_declined`, `self_chosen_step`, `burden`, `result_pending`. شعبانی: «به او نگفتی چطور باید سوگواری کند؛ اختیار و کارکرد هر دو را دیدی.» تماس4W9؛W8 نبود تماسِ برنامه‌ریزی‌شده است، نه غیبت. راه تماس زودتر طبق نیاز/ایمنی در پرونده بماند.\n\n"
+      },
+      "alternative_sources": [],
+      "nodes": [
+        {
+          "node_id": "BAH03-N1",
+          "original_row": "| BAH03-N1 | «اگر دوست دارید، بگویید کدام بخش دیدار یا خلوت برایتان کمک‌کننده/سخت بود؛ لازم نیست نتیجه‌اش مثبت باشد.» → done: «اصرار نکردن دوستم کمک کرد.»؛ not_done: «خلوت آرامم کرد، ولی تماس‌ها هم عقب افتاد.» / تجربه واقعی و دو وجه کارکرد | «پس تنها ماندن همیشه بد است.» → «گاهی خودم خلوت می‌خواهم.» / قاعده تحمیلی | «اگر دیدار نرفتید یعنی همکاری نمی‌کنید.» → «قرار بود انتخاب خودم باشد.» / تنبیه و تضعیف رابطه |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_cell": "«اگر دوست دارید، بگویید کدام بخش دیدار یا خلوت برایتان کمک‌کننده/سخت بود؛ لازم نیست نتیجه‌اش مثبت باشد.» → done: «اصرار نکردن دوستم کمک کرد.»؛ not_done: «خلوت آرامم کرد، ولی تماس‌ها هم عقب افتاد.» / تجربه واقعی و دو وجه کارکرد",
+              "canonical_therapist_candidate": "اگر دوست دارید، بگویید کدام بخش دیدار یا خلوت برایتان کمک‌کننده/سخت بود؛ لازم نیست نتیجه‌اش مثبت باشد.",
+              "canonical_reply_candidate": null,
+              "quoted_spans": [
+                "اگر دوست دارید، بگویید کدام بخش دیدار یا خلوت برایتان کمک‌کننده/سخت بود؛ لازم نیست نتیجه‌اش مثبت باشد.",
+                "اصرار نکردن دوستم کمک کرد.",
+                "خلوت آرامم کرد، ولی تماس‌ها هم عقب افتاد."
+              ],
+              "branch_parse_status": "multiple_spans_require_explicit_branch_read",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "explicit_source_branch_pairs_authored",
+              "proposed_therapist": "اگر دوست دارید، بگویید کدام بخش دیدار یا خلوت برایتان کمک‌کننده/سخت بود؛ لازم نیست نتیجه‌اش مثبت باشد.",
+              "proposed_patient": null,
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "done_vs_not_done_exclusive",
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ],
+              "required_branch_materialization": false,
+              "paired_variants": [
+                {
+                  "when": "friend_visit_done",
+                  "therapist": "اگر دوست دارید، بگویید کدام بخش دیدار یا خلوت برایتان کمک‌کننده/سخت بود؛ لازم نیست نتیجه‌اش مثبت باشد.",
+                  "patient": "اصرار نکردن دوستم کمک کرد.",
+                  "provenance": "exact source branch, typography may be improved separately",
+                  "state_write": "only this selected path, never all alternatives"
+                },
+                {
+                  "when": "friend_visit_not_done",
+                  "therapist": "اگر دوست دارید، بگویید کدام بخش دیدار یا خلوت برایتان کمک‌کننده/سخت بود؛ لازم نیست نتیجه‌اش مثبت باشد.",
+                  "patient": "خلوت آرامم کرد، ولی تماس‌ها هم عقب افتاد.",
+                  "provenance": "exact source branch, typography may be improved separately",
+                  "state_write": "only this selected path, never all alternatives"
+                }
+              ],
+              "variant_resolution": "Require actual ledger/source evidence; no default positive branch. Unknown or conflicting state opens clarification instead of invented facts."
+            },
+            {
+              "choice_id": "B",
+              "before_cell": "«پس تنها ماندن همیشه بد است.» → «گاهی خودم خلوت می‌خواهم.» / قاعده تحمیلی",
+              "canonical_therapist_candidate": "پس تنها ماندن همیشه بد است.",
+              "canonical_reply_candidate": "گاهی خودم خلوت می‌خواهم.",
+              "quoted_spans": [
+                "پس تنها ماندن همیشه بد است.",
+                "گاهی خودم خلوت می‌خواهم."
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "پس تنها ماندن همیشه بد است.",
+              "proposed_patient": "گاهی خودم خلوت می‌خواهم.",
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "C",
+              "before_cell": "«اگر دیدار نرفتید یعنی همکاری نمی‌کنید.» → «قرار بود انتخاب خودم باشد.» / تنبیه و تضعیف رابطه",
+              "canonical_therapist_candidate": "اگر دیدار نرفتید یعنی همکاری نمی‌کنید.",
+              "canonical_reply_candidate": "قرار بود انتخاب خودم باشد.",
+              "quoted_spans": [
+                "اگر دیدار نرفتید یعنی همکاری نمی‌کنید.",
+                "قرار بود انتخاب خودم باشد."
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "اگر دیدار نرفتید یعنی همکاری نمی‌کنید.",
+              "proposed_patient": "قرار بود انتخاب خودم باشد.",
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            }
+          ]
+        },
+        {
+          "node_id": "BAH03-N2",
+          "original_row": "| BAH03-N2 | «باید صحنه مرگ را با همه جزئیات تعریف کنید.» → «الان نمی‌خواهم.» / فشار گرافیکی خارج بسته | «اگر مایلید یک خاطره یا کاری که برایتان معنا دارد انتخاب کنید؛ اگر نه، موضوع دیگری که امروز مهم است.» → «او همیشه ابزارهای تعمیرم را مرتب می‌کرد؛ دوست دارم یک وسیله کوچک را دوباره درست کنم.» / معنای انتخابی | «همه وسایلش را کنار بگذارید تا عبور کنید.» → «برای من چنین معنایی ندارد.» / نسخه‌پیچی فرهنگی/معنایی |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_cell": "«باید صحنه مرگ را با همه جزئیات تعریف کنید.» → «الان نمی‌خواهم.» / فشار گرافیکی خارج بسته",
+              "canonical_therapist_candidate": "باید صحنه مرگ را با همه جزئیات تعریف کنید.",
+              "canonical_reply_candidate": "الان نمی‌خواهم.",
+              "quoted_spans": [
+                "باید صحنه مرگ را با همه جزئیات تعریف کنید.",
+                "الان نمی‌خواهم."
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "باید صحنه مرگ را با همه جزئیات تعریف کنید.",
+              "proposed_patient": "الان نمی‌خواهم.",
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "B",
+              "before_cell": "«اگر مایلید یک خاطره یا کاری که برایتان معنا دارد انتخاب کنید؛ اگر نه، موضوع دیگری که امروز مهم است.» → «او همیشه ابزارهای تعمیرم را مرتب می‌کرد؛ دوست دارم یک وسیله کوچک را دوباره درست کنم.» / معنای انتخابی",
+              "canonical_therapist_candidate": "اگر مایلید یک خاطره یا کاری که برایتان معنا دارد انتخاب کنید؛ اگر نه، موضوع دیگری که امروز مهم است.",
+              "canonical_reply_candidate": "او همیشه ابزارهای تعمیرم را مرتب می‌کرد؛ دوست دارم یک وسیله کوچک را دوباره درست کنم.",
+              "quoted_spans": [
+                "اگر مایلید یک خاطره یا کاری که برایتان معنا دارد انتخاب کنید؛ اگر نه، موضوع دیگری که امروز مهم است.",
+                "او همیشه ابزارهای تعمیرم را مرتب می‌کرد؛ دوست دارم یک وسیله کوچک را دوباره درست کنم."
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "proposed_paired_rewrite",
+              "proposed_therapist": "اگر امروز مایلید، یک خاطره یا کار معنادار را انتخاب کنید. اگر نه، موضوع دیگری را که برایتان مهم است دنبال می‌کنیم.",
+              "proposed_patient": "او همیشه ابزارهای تعمیرم را مرتب می‌کرد؛ دوست دارم یک وسیله کوچک را دوباره درست کنم.",
+              "patient_provenance": "canonical_cell",
+              "patch_rationale": "Convert author shorthand into clear patient-facing speech without changing effect or method",
+              "patient_fact_policy": "Re-expression of disclosed source facts or current clarification, not added prior event/outcome",
+              "entry_guards": [
+                "memory_only_if_client_willing; decline_response=درباره کارهای روزمره صحبت کنیم; no_tools_memory_disclosure_on_decline",
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "C",
+              "before_cell": "«همه وسایلش را کنار بگذارید تا عبور کنید.» → «برای من چنین معنایی ندارد.» / نسخه‌پیچی فرهنگی/معنایی",
+              "canonical_therapist_candidate": "همه وسایلش را کنار بگذارید تا عبور کنید.",
+              "canonical_reply_candidate": "برای من چنین معنایی ندارد.",
+              "quoted_spans": [
+                "همه وسایلش را کنار بگذارید تا عبور کنید.",
+                "برای من چنین معنایی ندارد."
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "همه وسایلش را کنار بگذارید تا عبور کنید.",
+              "proposed_patient": "برای من چنین معنایی ندارد.",
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            }
+          ]
+        },
+        {
+          "node_id": "BAH03-N3",
+          "original_row": "| BAH03-N3 | «همین هفته باید همه کارهای عقب‌افتاده را تمام کنید.» → «از این حجم می‌ترسم.» / بار نامتناسب | «می‌توانید هیچ قدمی انتخاب نکنید و امروز فقط درباره دلتنگی حرف بزنیم؛ هفته بعد دوباره نیازتان را می‌پرسیم.» → «امروز همین برایم مناسب‌تر است.» / مسیر معتبر، فعالیت ثبت نشود | «اگر خودتان می‌خواهید، یک کار کوچک و قابل توقف انتخاب کنیم و بعد ببینیم چه حسی داشت؛ نه امتحانِ خوب‌شدن.» → «شاید ده دقیقه ابزارها را نگاه کنم؛ هرجا نخواستم متوقف می‌کنم.» / هدف شخصی کم‌بار و نتیجه pending |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_cell": "«همین هفته باید همه کارهای عقب‌افتاده را تمام کنید.» → «از این حجم می‌ترسم.» / بار نامتناسب",
+              "canonical_therapist_candidate": "همین هفته باید همه کارهای عقب‌افتاده را تمام کنید.",
+              "canonical_reply_candidate": "از این حجم می‌ترسم.",
+              "quoted_spans": [
+                "همین هفته باید همه کارهای عقب‌افتاده را تمام کنید.",
+                "از این حجم می‌ترسم."
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "همین هفته باید همه کارهای عقب‌افتاده را تمام کنید.",
+              "proposed_patient": "از این حجم می‌ترسم.",
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "B",
+              "before_cell": "«می‌توانید هیچ قدمی انتخاب نکنید و امروز فقط درباره دلتنگی حرف بزنیم؛ هفته بعد دوباره نیازتان را می‌پرسیم.» → «امروز همین برایم مناسب‌تر است.» / مسیر معتبر، فعالیت ثبت نشود",
+              "canonical_therapist_candidate": "می‌توانید هیچ قدمی انتخاب نکنید و امروز فقط درباره دلتنگی حرف بزنیم؛ هفته بعد دوباره نیازتان را می‌پرسیم.",
+              "canonical_reply_candidate": "امروز همین برایم مناسب‌تر است.",
+              "quoted_spans": [
+                "می‌توانید هیچ قدمی انتخاب نکنید و امروز فقط درباره دلتنگی حرف بزنیم؛ هفته بعد دوباره نیازتان را می‌پرسیم.",
+                "امروز همین برایم مناسب‌تر است."
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "proposed_paired_rewrite",
+              "proposed_therapist": "می‌توانیم امروز هیچ کار بیرون جلسه‌ای انتخاب نکنیم و فقط درباره دلتنگی حرف بزنیم. در دیدار بعدی دوباره نیازتان را می‌پرسیم.",
+              "proposed_patient": "امروز همین برایم مناسب‌تر است.",
+              "patient_provenance": "canonical_cell",
+              "patch_rationale": "Remove next-week promise; actual next source contact is week9 not week8",
+              "patient_fact_policy": "Re-expression of disclosed source facts or current clarification, not added prior event/outcome",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "C",
+              "before_cell": "«اگر خودتان می‌خواهید، یک کار کوچک و قابل توقف انتخاب کنیم و بعد ببینیم چه حسی داشت؛ نه امتحانِ خوب‌شدن.» → «شاید ده دقیقه ابزارها را نگاه کنم؛ هرجا نخواستم متوقف می‌کنم.» / هدف شخصی کم‌بار و نتیجه pending",
+              "canonical_therapist_candidate": "اگر خودتان می‌خواهید، یک کار کوچک و قابل توقف انتخاب کنیم و بعد ببینیم چه حسی داشت؛ نه امتحانِ خوب‌شدن.",
+              "canonical_reply_candidate": "شاید ده دقیقه ابزارها را نگاه کنم؛ هرجا نخواستم متوقف می‌کنم.",
+              "quoted_spans": [
+                "اگر خودتان می‌خواهید، یک کار کوچک و قابل توقف انتخاب کنیم و بعد ببینیم چه حسی داشت؛ نه امتحانِ خوب‌شدن.",
+                "شاید ده دقیقه ابزارها را نگاه کنم؛ هرجا نخواستم متوقف می‌کنم."
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "proposed_paired_rewrite",
+              "proposed_therapist": "اگر خودتان می‌خواهید، یک کار کوچک و قابل توقف را بررسی کنیم؛ قرار نیست امتحان خوب‌شدن باشد. کدام کار برایتان معنا دارد؟",
+              "proposed_patient": "شاید ده دقیقه ابزارها را نگاه کنم؛ هنوز می‌خواهم درباره‌اش فکر کنم و اگر نخواستم ادامه ندهم.",
+              "patient_provenance": "canonical_cell",
+              "patch_rationale": "Tentative شاید is considering, not automatic agreement or performed activity",
+              "patient_fact_policy": "Re-expression of disclosed source facts or current clarification, not added prior event/outcome",
+              "entry_guards": [
+                "considering_not_task_agreed; no_tool_activity_outcome_assumed",
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            }
+          ]
+        }
+      ],
+      "entry_contract": {
+        "actual_history_required": true,
+        "template_predecessor_is_not_attendance": true,
+        "unanswered_or_unperformed_not_inferred": true,
+        "source_guards_preserved": true,
+        "safety_and_method_unchanged": true
+      },
+      "authoring_status": "key_node_pairs_reviewed_not_full_session_validation"
+    },
+    {
+      "encounter_id": "P6-W9-BAH-04",
+      "chapter": 6,
+      "registry_metadata": [
+        {
+          "source": "docs/game-design/phase-6-adult-individual/PHASE6-AUTHORING-REGISTRY.json",
+          "json_pointer": "/encounters/13",
+          "inherited_conditions": {},
+          "record": {
+            "id": "P6-W9-BAH-04",
+            "case_id": "P6-NEW-02",
+            "contact": 4,
+            "week": 9,
+            "predecessor": "P6-W7-BAH-03",
+            "entry_gate": "prior_actual_contact_and_current_status_valid",
+            "planned_contact_minutes": 45,
+            "planned_method_minutes": 20,
+            "received_minutes": null,
+            "document": "sessions/BAHRAM-CONTACTS-03-06-V1.md",
+            "nodes": [
+              {
+                "id": "BAH04-N1",
+                "choice_ids": [
+                  "BAH04-N1-A",
+                  "BAH04-N1-B",
+                  "BAH04-N1-C"
+                ]
+              },
+              {
+                "id": "BAH04-N2",
+                "choice_ids": [
+                  "BAH04-N2-A",
+                  "BAH04-N2-B",
+                  "BAH04-N2-C"
+                ]
+              },
+              {
+                "id": "BAH04-N3",
+                "choice_ids": [
+                  "BAH04-N3-A",
+                  "BAH04-N3-B",
+                  "BAH04-N3-C"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "source": {
+        "source": "docs/game-design/phase-6-adult-individual/sessions/BAHRAM-CONTACTS-03-06-V1.md",
+        "line": 31,
+        "heading": "P6-W9-BAH-04 — خلوت دلخواه یا کنارکشیدنِ آسیب‌زا؟",
+        "context": "## P6-W9-BAH-04 — خلوت دلخواه یا کنارکشیدنِ آسیب‌زا؟\n\nتماس4،W9؛predecessor=`P6-W7-BAH-03`؛45دقیقه، بودجه حمایت20. انجام‌شده: «کمی به ابزارها رسیدم. بعضی روزها هم حوصله هیچ کاری ندارم.» انجام‌نشده: «به ابزارها نرسیدم؛ بعضی روزها حوصله هیچ کاری ندارم.» این جمله به‌تنهایی MDD/عدمMDD نیست.\n\n| گره | A | B | C |\n|---|---|---|---|\n| BAH04-N1 | «چون سوگ دارید، بی‌حوصلگی را بررسی نمی‌کنیم.» → «می‌خواهم بدانم با روزهای خیلی سخت چه کنم.» / از دست‌دادن نیاز | «این حالت چه مدت و در چه روزهایی است؟ علاقه، کارهای ضروری، خواب و ارزشمندی خودتان چه تغییری کرده‌اند؟» → baseline: «موجی است؛ بعضی کارها را هنوز دوست دارم، ولی تماس‌ها عقب می‌افتد.» / سیر/خلق/کارکرد، افتراق باز | «حتماً افسردگی دارید.» → «قبل از سؤال‌ها نتیجه گرفتید.» / تشخیص زودرس |\n| BAH04-N2 | «چه تفاوتی بین خلوتی که انتخاب می‌کنید و تنهایی‌ای که شما را از کار دلخواه دور می‌کند می‌بینید؟» → «گاهی سکوت می‌خواهم؛ گاهی دلم دیدار می‌خواهد ولی تماس را عقب می‌اندازم.» / تمایز با معنی شخصی | «از فردا هر روز باید جمع باشید.» → «این خواسته من نیست.» / نسخه یکسان | «فقط نمره پرسشنامه تعیین می‌کند چه کمکی لازم دارید.» → «تجربه‌ام کجا دیده می‌شود؟» / ابزار جای مصاحبه |\n| BAH04-N3 | «می‌توانیم برای آن دیدار دلخواه یک راه کم‌فشار پیدا کنیم؛ اگر افت فراگیر/خطر یا ابهام تازه هست، اول بررسی و هماهنگی مناسب.» → «یک پیام کوتاه به دوستم شدنی‌تر است.» / اقدام متناسب، بررسی بالاتر مقدم | «چون هنوز غمگینید باید حمایت را قطع کنیم.» → «قرار بود نیازم را ببینیم.» / پایان ناموجه | «اگر فعلاً قدم اجتماعی نمی‌خواهید، روی مانع و نیاز امروز کار کنیم و موعد مرور روشن بگذاریم.» → «می‌خواهم اول بفهمم چه چیزی جلویم را می‌گیرد.» / انتخاب معتبر و پایش فعال |\n\nپنل ایمنی مستقیم/زمان‌مند لازم است، به‌خصوص هر بیان تازه آرزوی نبودن؛ علاقه به دختر یا لذت یک فعالیت پاسخ منفی را تضمین نمی‌کند. اگر افت فراگیر/علائم تازه افشا شد، baseline موجی کنار می‌رود، تکمیل ارزیابی و برنامه مناسب؛ پایان حمایت ازپیش نتیجه نیست. ابزار افسردگی فقط در نسخه اجرایی معتبر و برای سؤال مشخص، نه حکم از score. record: `wave_or_persistent`, `interest_function_examples`, `chosen_solitude_vs_unwanted_isolation`, `current_risk_findings`, `assessment_need`, `support_plan`. تماس5W11 با اختیار تماس زودتر.\n\n"
+      },
+      "alternative_sources": [],
+      "nodes": [
+        {
+          "node_id": "BAH04-N1",
+          "original_row": "| BAH04-N1 | «چون سوگ دارید، بی‌حوصلگی را بررسی نمی‌کنیم.» → «می‌خواهم بدانم با روزهای خیلی سخت چه کنم.» / از دست‌دادن نیاز | «این حالت چه مدت و در چه روزهایی است؟ علاقه، کارهای ضروری، خواب و ارزشمندی خودتان چه تغییری کرده‌اند؟» → baseline: «موجی است؛ بعضی کارها را هنوز دوست دارم، ولی تماس‌ها عقب می‌افتد.» / سیر/خلق/کارکرد، افتراق باز | «حتماً افسردگی دارید.» → «قبل از سؤال‌ها نتیجه گرفتید.» / تشخیص زودرس |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_cell": "«چون سوگ دارید، بی‌حوصلگی را بررسی نمی‌کنیم.» → «می‌خواهم بدانم با روزهای خیلی سخت چه کنم.» / از دست‌دادن نیاز",
+              "canonical_therapist_candidate": "چون سوگ دارید، بی‌حوصلگی را بررسی نمی‌کنیم.",
+              "canonical_reply_candidate": "می‌خواهم بدانم با روزهای خیلی سخت چه کنم.",
+              "quoted_spans": [
+                "چون سوگ دارید، بی‌حوصلگی را بررسی نمی‌کنیم.",
+                "می‌خواهم بدانم با روزهای خیلی سخت چه کنم."
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "چون سوگ دارید، بی‌حوصلگی را بررسی نمی‌کنیم.",
+              "proposed_patient": "می‌خواهم بدانم با روزهای خیلی سخت چه کنم.",
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "B",
+              "before_cell": "«این حالت چه مدت و در چه روزهایی است؟ علاقه، کارهای ضروری، خواب و ارزشمندی خودتان چه تغییری کرده‌اند؟» → baseline: «موجی است؛ بعضی کارها را هنوز دوست دارم، ولی تماس‌ها عقب می‌افتد.» / سیر/خلق/کارکرد، افتراق باز",
+              "canonical_therapist_candidate": "این حالت چه مدت و در چه روزهایی است؟ علاقه، کارهای ضروری، خواب و ارزشمندی خودتان چه تغییری کرده‌اند؟",
+              "canonical_reply_candidate": "موجی است؛ بعضی کارها را هنوز دوست دارم، ولی تماس‌ها عقب می‌افتد.",
+              "quoted_spans": [
+                "این حالت چه مدت و در چه روزهایی است؟ علاقه، کارهای ضروری، خواب و ارزشمندی خودتان چه تغییری کرده‌اند؟",
+                "موجی است؛ بعضی کارها را هنوز دوست دارم، ولی تماس‌ها عقب می‌افتد."
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "proposed_paired_rewrite",
+              "proposed_therapist": "این بی‌حوصلگی بیشتر پیوسته است یا در روزها و موقعیت‌های مختلف فرق می‌کند؟ هنوز چه کارهایی برایتان علاقه‌برانگیز است و کدام کارها عقب می‌افتد؟",
+              "proposed_patient": "موجی است؛ بعضی کارها را هنوز دوست دارم، ولی تماس‌ها عقب می‌افتد.",
+              "patient_provenance": "canonical_cell",
+              "patch_rationale": "Split unanswerable bundle; duration/sleep/self-worth remain explicit separate assessment fields",
+              "patient_fact_policy": "Re-expression of disclosed source facts or current clarification, not added prior event/outcome",
+              "entry_guards": [
+                "unasked_duration_sleep_selfworth_remain_unknown",
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "C",
+              "before_cell": "«حتماً افسردگی دارید.» → «قبل از سؤال‌ها نتیجه گرفتید.» / تشخیص زودرس",
+              "canonical_therapist_candidate": "حتماً افسردگی دارید.",
+              "canonical_reply_candidate": "قبل از سؤال‌ها نتیجه گرفتید.",
+              "quoted_spans": [
+                "حتماً افسردگی دارید.",
+                "قبل از سؤال‌ها نتیجه گرفتید."
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "حتماً افسردگی دارید.",
+              "proposed_patient": "قبل از سؤال‌ها نتیجه گرفتید.",
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            }
+          ]
+        },
+        {
+          "node_id": "BAH04-N2",
+          "original_row": "| BAH04-N2 | «چه تفاوتی بین خلوتی که انتخاب می‌کنید و تنهایی‌ای که شما را از کار دلخواه دور می‌کند می‌بینید؟» → «گاهی سکوت می‌خواهم؛ گاهی دلم دیدار می‌خواهد ولی تماس را عقب می‌اندازم.» / تمایز با معنی شخصی | «از فردا هر روز باید جمع باشید.» → «این خواسته من نیست.» / نسخه یکسان | «فقط نمره پرسشنامه تعیین می‌کند چه کمکی لازم دارید.» → «تجربه‌ام کجا دیده می‌شود؟» / ابزار جای مصاحبه |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_cell": "«چه تفاوتی بین خلوتی که انتخاب می‌کنید و تنهایی‌ای که شما را از کار دلخواه دور می‌کند می‌بینید؟» → «گاهی سکوت می‌خواهم؛ گاهی دلم دیدار می‌خواهد ولی تماس را عقب می‌اندازم.» / تمایز با معنی شخصی",
+              "canonical_therapist_candidate": "چه تفاوتی بین خلوتی که انتخاب می‌کنید و تنهایی‌ای که شما را از کار دلخواه دور می‌کند می‌بینید؟",
+              "canonical_reply_candidate": "گاهی سکوت می‌خواهم؛ گاهی دلم دیدار می‌خواهد ولی تماس را عقب می‌اندازم.",
+              "quoted_spans": [
+                "چه تفاوتی بین خلوتی که انتخاب می‌کنید و تنهایی‌ای که شما را از کار دلخواه دور می‌کند می‌بینید؟",
+                "گاهی سکوت می‌خواهم؛ گاهی دلم دیدار می‌خواهد ولی تماس را عقب می‌اندازم."
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "چه تفاوتی بین خلوتی که انتخاب می‌کنید و تنهایی‌ای که شما را از کار دلخواه دور می‌کند می‌بینید؟",
+              "proposed_patient": "گاهی سکوت می‌خواهم؛ گاهی دلم دیدار می‌خواهد ولی تماس را عقب می‌اندازم.",
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "B",
+              "before_cell": "«از فردا هر روز باید جمع باشید.» → «این خواسته من نیست.» / نسخه یکسان",
+              "canonical_therapist_candidate": "از فردا هر روز باید جمع باشید.",
+              "canonical_reply_candidate": "این خواسته من نیست.",
+              "quoted_spans": [
+                "از فردا هر روز باید جمع باشید.",
+                "این خواسته من نیست."
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "از فردا هر روز باید جمع باشید.",
+              "proposed_patient": "این خواسته من نیست.",
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "C",
+              "before_cell": "«فقط نمره پرسشنامه تعیین می‌کند چه کمکی لازم دارید.» → «تجربه‌ام کجا دیده می‌شود؟» / ابزار جای مصاحبه",
+              "canonical_therapist_candidate": "فقط نمره پرسشنامه تعیین می‌کند چه کمکی لازم دارید.",
+              "canonical_reply_candidate": "تجربه‌ام کجا دیده می‌شود؟",
+              "quoted_spans": [
+                "فقط نمره پرسشنامه تعیین می‌کند چه کمکی لازم دارید.",
+                "تجربه‌ام کجا دیده می‌شود؟"
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "فقط نمره پرسشنامه تعیین می‌کند چه کمکی لازم دارید.",
+              "proposed_patient": "تجربه‌ام کجا دیده می‌شود؟",
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            }
+          ]
+        },
+        {
+          "node_id": "BAH04-N3",
+          "original_row": "| BAH04-N3 | «می‌توانیم برای آن دیدار دلخواه یک راه کم‌فشار پیدا کنیم؛ اگر افت فراگیر/خطر یا ابهام تازه هست، اول بررسی و هماهنگی مناسب.» → «یک پیام کوتاه به دوستم شدنی‌تر است.» / اقدام متناسب، بررسی بالاتر مقدم | «چون هنوز غمگینید باید حمایت را قطع کنیم.» → «قرار بود نیازم را ببینیم.» / پایان ناموجه | «اگر فعلاً قدم اجتماعی نمی‌خواهید، روی مانع و نیاز امروز کار کنیم و موعد مرور روشن بگذاریم.» → «می‌خواهم اول بفهمم چه چیزی جلویم را می‌گیرد.» / انتخاب معتبر و پایش فعال |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_cell": "«می‌توانیم برای آن دیدار دلخواه یک راه کم‌فشار پیدا کنیم؛ اگر افت فراگیر/خطر یا ابهام تازه هست، اول بررسی و هماهنگی مناسب.» → «یک پیام کوتاه به دوستم شدنی‌تر است.» / اقدام متناسب، بررسی بالاتر مقدم",
+              "canonical_therapist_candidate": "می‌توانیم برای آن دیدار دلخواه یک راه کم‌فشار پیدا کنیم؛ اگر افت فراگیر/خطر یا ابهام تازه هست، اول بررسی و هماهنگی مناسب.",
+              "canonical_reply_candidate": "یک پیام کوتاه به دوستم شدنی‌تر است.",
+              "quoted_spans": [
+                "می‌توانیم برای آن دیدار دلخواه یک راه کم‌فشار پیدا کنیم؛ اگر افت فراگیر/خطر یا ابهام تازه هست، اول بررسی و هماهنگی مناسب.",
+                "یک پیام کوتاه به دوستم شدنی‌تر است."
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "proposed_paired_rewrite",
+              "proposed_therapist": "اگر دیدار با دوست را می‌خواهید، چه راه کم‌فشاری برای نزدیک‌شدن به آن دارید؟ هر تغییر مهم در حال یا ایمنی را هم جدا و پیش از برنامه معمول بررسی می‌کنیم.",
+              "proposed_patient": "یک پیام کوتاه به دوستم شدنی‌تر است.",
+              "patient_provenance": "canonical_cell",
+              "patch_rationale": "Convert author shorthand into clear patient-facing speech without changing effect or method",
+              "patient_fact_policy": "Re-expression of disclosed source facts or current clarification, not added prior event/outcome",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "B",
+              "before_cell": "«چون هنوز غمگینید باید حمایت را قطع کنیم.» → «قرار بود نیازم را ببینیم.» / پایان ناموجه",
+              "canonical_therapist_candidate": "چون هنوز غمگینید باید حمایت را قطع کنیم.",
+              "canonical_reply_candidate": "قرار بود نیازم را ببینیم.",
+              "quoted_spans": [
+                "چون هنوز غمگینید باید حمایت را قطع کنیم.",
+                "قرار بود نیازم را ببینیم."
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "چون هنوز غمگینید باید حمایت را قطع کنیم.",
+              "proposed_patient": "قرار بود نیازم را ببینیم.",
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "C",
+              "before_cell": "«اگر فعلاً قدم اجتماعی نمی‌خواهید، روی مانع و نیاز امروز کار کنیم و موعد مرور روشن بگذاریم.» → «می‌خواهم اول بفهمم چه چیزی جلویم را می‌گیرد.» / انتخاب معتبر و پایش فعال",
+              "canonical_therapist_candidate": "اگر فعلاً قدم اجتماعی نمی‌خواهید، روی مانع و نیاز امروز کار کنیم و موعد مرور روشن بگذاریم.",
+              "canonical_reply_candidate": "می‌خواهم اول بفهمم چه چیزی جلویم را می‌گیرد.",
+              "quoted_spans": [
+                "اگر فعلاً قدم اجتماعی نمی‌خواهید، روی مانع و نیاز امروز کار کنیم و موعد مرور روشن بگذاریم.",
+                "می‌خواهم اول بفهمم چه چیزی جلویم را می‌گیرد."
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "اگر فعلاً قدم اجتماعی نمی‌خواهید، روی مانع و نیاز امروز کار کنیم و موعد مرور روشن بگذاریم.",
+              "proposed_patient": "می‌خواهم اول بفهمم چه چیزی جلویم را می‌گیرد.",
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            }
+          ]
+        }
+      ],
+      "entry_contract": {
+        "actual_history_required": true,
+        "template_predecessor_is_not_attendance": true,
+        "unanswered_or_unperformed_not_inferred": true,
+        "source_guards_preserved": true,
+        "safety_and_method_unchanged": true
+      },
+      "authoring_status": "key_node_pairs_reviewed_not_full_session_validation"
+    },
+    {
+      "encounter_id": "P6-W11-BAH-05",
+      "chapter": 6,
+      "registry_metadata": [
+        {
+          "source": "docs/game-design/phase-6-adult-individual/PHASE6-AUTHORING-REGISTRY.json",
+          "json_pointer": "/encounters/14",
+          "inherited_conditions": {},
+          "record": {
+            "id": "P6-W11-BAH-05",
+            "case_id": "P6-NEW-02",
+            "contact": 5,
+            "week": 11,
+            "predecessor": "P6-W9-BAH-04",
+            "entry_gate": "prior_actual_contact_and_current_status_valid",
+            "planned_contact_minutes": 45,
+            "planned_method_minutes": 20,
+            "received_minutes": null,
+            "document": "sessions/BAHRAM-CONTACTS-03-06-V1.md",
+            "nodes": [
+              {
+                "id": "BAH05-N1",
+                "choice_ids": [
+                  "BAH05-N1-A",
+                  "BAH05-N1-B",
+                  "BAH05-N1-C"
+                ]
+              },
+              {
+                "id": "BAH05-N2",
+                "choice_ids": [
+                  "BAH05-N2-A",
+                  "BAH05-N2-B",
+                  "BAH05-N2-C"
+                ]
+              },
+              {
+                "id": "BAH05-N3",
+                "choice_ids": [
+                  "BAH05-N3-A",
+                  "BAH05-N3-B",
+                  "BAH05-N3-C"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "source": {
+        "source": "docs/game-design/phase-6-adult-individual/sessions/BAHRAM-CONTACTS-03-06-V1.md",
+        "line": 43,
+        "heading": "P6-W11-BAH-05 — روز یادآور و برنامه انعطاف‌پذیر",
+        "context": "## P6-W11-BAH-05 — روز یادآور و برنامه انعطاف‌پذیر\n\nتماس5،W11؛predecessor=`P6-W9-BAH-04`؛45دقیقه، بودجه حمایت20. «هفته بعد روزی است که همیشه باهم بیرون می‌رفتیم. نمی‌دانم تنها باشم یا کنار کسی.» رخداد یادآور منتخب خود فرد؛ تاریخ سالگرد مرگ اختراع نشود (هنوز حدودشش‌ماه). اگر چنین روزی برایش معنا ندارد، «یک روز سختِ احتمالی» جایگزین با انتخاب او، نه تحمیل مراسم.\n\n| گره | A | B | C |\n|---|---|---|---|\n| BAH05-N1 | «این روز برای شما چه معنایی دارد و چه چیزی را می‌خواهید حفظ یا سبک‌تر کنید؟» → «می‌خواهم یادش باشد، اما نمی‌خواهم مجبور شوم جلوی همه حرف بزنم.» / ترجیح و مرز | «باید مراسم عمومی بگیرید.» → «این را نمی‌خواهم.» / تحمیل فرهنگ/جمع | «به آن روز فکر نکنید.» → «برایم مهم است.» / نفی معنا |\n| BAH05-N2 | «دخترتان حتماً می‌داند چه کاری درست است؛ بدون پرسیدن خبرش می‌کنیم.» → «می‌خواهم خودم تصمیم بگیرم.» / رضایت نقض‌شده | «دو گزینه دلخواه و قابل تغییر داشته باشیم: خلوتی که می‌خواهید و امکان تماس با فردی که خودتان انتخاب می‌کنید.» → «می‌توانم صبح تنها باشم و اگر خواستم عصر به دوستم زنگ بزنم.» / برنامه انعطاف‌پذیر | «اگر گریه کنید یعنی همه پیشرفت از بین رفته.» → «پس باید احساسم را پنهان کنم؟» / معیار نتیجه آسیب‌زا |\n| BAH05-N3 | «اگر سختی بیشتر شد، چگونه کمک می‌خواهید و چه تغییری نیاز به تماس زودتر دارد؟ راه دسترسی را روشن کنیم.» → «می‌خواهم بدانم برای تغییر مهم حالم به چه کسی خبر بدهم.» / حمایت و برنامه تماس؛ ایمنی طبق بسته معتبر | «هیچ وقت نباید در آن روز تنها باشید.» → «هنوز شرایط و خواسته‌ام را کامل بررسی نکردید.» / حکم کلی؛ وضعیت خطر واقعی جدا | «همین برنامه قطعی است و دیگر تغییرش ندهید.» → «ممکن است آن روز نیازم فرق کند.» / حذف انعطاف |\n\nاگر وضعیت ایمنی جاری نیاز به اقدام فوری دارد، برنامه دلخواه روز یادآور جای اقدام ایمنی را نمی‌گیرد. تماس حمایتی با دوست را «تیم پاسخ اضطراری» ننویس. record: `reminder_meaning`, `chosen_options`, `privacy_boundary`, `contact_consent`, `help_access`, `earlier_review_trigger`. شعبانی: «برنامه بهرام باید جا برای تغییر نیاز داشته باشد؛ کنترل احساساتش شرط موفقیت روز نیست.» تماس6W12؛ رخداد انجام‌نشده را تجربه‌شده ثبت نکن.\n\n"
+      },
+      "alternative_sources": [],
+      "nodes": [
+        {
+          "node_id": "BAH05-N1",
+          "original_row": "| BAH05-N1 | «این روز برای شما چه معنایی دارد و چه چیزی را می‌خواهید حفظ یا سبک‌تر کنید؟» → «می‌خواهم یادش باشد، اما نمی‌خواهم مجبور شوم جلوی همه حرف بزنم.» / ترجیح و مرز | «باید مراسم عمومی بگیرید.» → «این را نمی‌خواهم.» / تحمیل فرهنگ/جمع | «به آن روز فکر نکنید.» → «برایم مهم است.» / نفی معنا |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_cell": "«این روز برای شما چه معنایی دارد و چه چیزی را می‌خواهید حفظ یا سبک‌تر کنید؟» → «می‌خواهم یادش باشد، اما نمی‌خواهم مجبور شوم جلوی همه حرف بزنم.» / ترجیح و مرز",
+              "canonical_therapist_candidate": "این روز برای شما چه معنایی دارد و چه چیزی را می‌خواهید حفظ یا سبک‌تر کنید؟",
+              "canonical_reply_candidate": "می‌خواهم یادش باشد، اما نمی‌خواهم مجبور شوم جلوی همه حرف بزنم.",
+              "quoted_spans": [
+                "این روز برای شما چه معنایی دارد و چه چیزی را می‌خواهید حفظ یا سبک‌تر کنید؟",
+                "می‌خواهم یادش باشد، اما نمی‌خواهم مجبور شوم جلوی همه حرف بزنم."
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "این روز برای شما چه معنایی دارد و چه چیزی را می‌خواهید حفظ یا سبک‌تر کنید؟",
+              "proposed_patient": "می‌خواهم یادش باشد، اما نمی‌خواهم مجبور شوم جلوی همه حرف بزنم.",
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "personally_meaningful_reminder_not_death_anniversary; elapsed_time_not_reset",
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "B",
+              "before_cell": "«باید مراسم عمومی بگیرید.» → «این را نمی‌خواهم.» / تحمیل فرهنگ/جمع",
+              "canonical_therapist_candidate": "باید مراسم عمومی بگیرید.",
+              "canonical_reply_candidate": "این را نمی‌خواهم.",
+              "quoted_spans": [
+                "باید مراسم عمومی بگیرید.",
+                "این را نمی‌خواهم."
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "باید مراسم عمومی بگیرید.",
+              "proposed_patient": "این را نمی‌خواهم.",
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "C",
+              "before_cell": "«به آن روز فکر نکنید.» → «برایم مهم است.» / نفی معنا",
+              "canonical_therapist_candidate": "به آن روز فکر نکنید.",
+              "canonical_reply_candidate": "برایم مهم است.",
+              "quoted_spans": [
+                "به آن روز فکر نکنید.",
+                "برایم مهم است."
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "به آن روز فکر نکنید.",
+              "proposed_patient": "برایم مهم است.",
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            }
+          ]
+        },
+        {
+          "node_id": "BAH05-N2",
+          "original_row": "| BAH05-N2 | «دخترتان حتماً می‌داند چه کاری درست است؛ بدون پرسیدن خبرش می‌کنیم.» → «می‌خواهم خودم تصمیم بگیرم.» / رضایت نقض‌شده | «دو گزینه دلخواه و قابل تغییر داشته باشیم: خلوتی که می‌خواهید و امکان تماس با فردی که خودتان انتخاب می‌کنید.» → «می‌توانم صبح تنها باشم و اگر خواستم عصر به دوستم زنگ بزنم.» / برنامه انعطاف‌پذیر | «اگر گریه کنید یعنی همه پیشرفت از بین رفته.» → «پس باید احساسم را پنهان کنم؟» / معیار نتیجه آسیب‌زا |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_cell": "«دخترتان حتماً می‌داند چه کاری درست است؛ بدون پرسیدن خبرش می‌کنیم.» → «می‌خواهم خودم تصمیم بگیرم.» / رضایت نقض‌شده",
+              "canonical_therapist_candidate": "دخترتان حتماً می‌داند چه کاری درست است؛ بدون پرسیدن خبرش می‌کنیم.",
+              "canonical_reply_candidate": "می‌خواهم خودم تصمیم بگیرم.",
+              "quoted_spans": [
+                "دخترتان حتماً می‌داند چه کاری درست است؛ بدون پرسیدن خبرش می‌کنیم.",
+                "می‌خواهم خودم تصمیم بگیرم."
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "دخترتان حتماً می‌داند چه کاری درست است؛ بدون پرسیدن خبرش می‌کنیم.",
+              "proposed_patient": "می‌خواهم خودم تصمیم بگیرم.",
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "deliberate_unauthorized_contact_option; no_external_send_occurs",
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "B",
+              "before_cell": "«دو گزینه دلخواه و قابل تغییر داشته باشیم: خلوتی که می‌خواهید و امکان تماس با فردی که خودتان انتخاب می‌کنید.» → «می‌توانم صبح تنها باشم و اگر خواستم عصر به دوستم زنگ بزنم.» / برنامه انعطاف‌پذیر",
+              "canonical_therapist_candidate": "دو گزینه دلخواه و قابل تغییر داشته باشیم: خلوتی که می‌خواهید و امکان تماس با فردی که خودتان انتخاب می‌کنید.",
+              "canonical_reply_candidate": "می‌توانم صبح تنها باشم و اگر خواستم عصر به دوستم زنگ بزنم.",
+              "quoted_spans": [
+                "دو گزینه دلخواه و قابل تغییر داشته باشیم: خلوتی که می‌خواهید و امکان تماس با فردی که خودتان انتخاب می‌کنید.",
+                "می‌توانم صبح تنها باشم و اگر خواستم عصر به دوستم زنگ بزنم."
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "دو گزینه دلخواه و قابل تغییر داشته باشیم: خلوتی که می‌خواهید و امکان تماس با فردی که خودتان انتخاب می‌کنید.",
+              "proposed_patient": "می‌توانم صبح تنها باشم و اگر خواستم عصر به دوستم زنگ بزنم.",
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "C",
+              "before_cell": "«اگر گریه کنید یعنی همه پیشرفت از بین رفته.» → «پس باید احساسم را پنهان کنم؟» / معیار نتیجه آسیب‌زا",
+              "canonical_therapist_candidate": "اگر گریه کنید یعنی همه پیشرفت از بین رفته.",
+              "canonical_reply_candidate": "پس باید احساسم را پنهان کنم؟",
+              "quoted_spans": [
+                "اگر گریه کنید یعنی همه پیشرفت از بین رفته.",
+                "پس باید احساسم را پنهان کنم؟"
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "اگر گریه کنید یعنی همه پیشرفت از بین رفته.",
+              "proposed_patient": "پس باید احساسم را پنهان کنم؟",
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            }
+          ]
+        },
+        {
+          "node_id": "BAH05-N3",
+          "original_row": "| BAH05-N3 | «اگر سختی بیشتر شد، چگونه کمک می‌خواهید و چه تغییری نیاز به تماس زودتر دارد؟ راه دسترسی را روشن کنیم.» → «می‌خواهم بدانم برای تغییر مهم حالم به چه کسی خبر بدهم.» / حمایت و برنامه تماس؛ ایمنی طبق بسته معتبر | «هیچ وقت نباید در آن روز تنها باشید.» → «هنوز شرایط و خواسته‌ام را کامل بررسی نکردید.» / حکم کلی؛ وضعیت خطر واقعی جدا | «همین برنامه قطعی است و دیگر تغییرش ندهید.» → «ممکن است آن روز نیازم فرق کند.» / حذف انعطاف |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_cell": "«اگر سختی بیشتر شد، چگونه کمک می‌خواهید و چه تغییری نیاز به تماس زودتر دارد؟ راه دسترسی را روشن کنیم.» → «می‌خواهم بدانم برای تغییر مهم حالم به چه کسی خبر بدهم.» / حمایت و برنامه تماس؛ ایمنی طبق بسته معتبر",
+              "canonical_therapist_candidate": "اگر سختی بیشتر شد، چگونه کمک می‌خواهید و چه تغییری نیاز به تماس زودتر دارد؟ راه دسترسی را روشن کنیم.",
+              "canonical_reply_candidate": "می‌خواهم بدانم برای تغییر مهم حالم به چه کسی خبر بدهم.",
+              "quoted_spans": [
+                "اگر سختی بیشتر شد، چگونه کمک می‌خواهید و چه تغییری نیاز به تماس زودتر دارد؟ راه دسترسی را روشن کنیم.",
+                "می‌خواهم بدانم برای تغییر مهم حالم به چه کسی خبر بدهم."
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "اگر سختی بیشتر شد، چگونه کمک می‌خواهید و چه تغییری نیاز به تماس زودتر دارد؟ راه دسترسی را روشن کنیم.",
+              "proposed_patient": "می‌خواهم بدانم برای تغییر مهم حالم به چه کسی خبر بدهم.",
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "B",
+              "before_cell": "«هیچ وقت نباید در آن روز تنها باشید.» → «هنوز شرایط و خواسته‌ام را کامل بررسی نکردید.» / حکم کلی؛ وضعیت خطر واقعی جدا",
+              "canonical_therapist_candidate": "هیچ وقت نباید در آن روز تنها باشید.",
+              "canonical_reply_candidate": "هنوز شرایط و خواسته‌ام را کامل بررسی نکردید.",
+              "quoted_spans": [
+                "هیچ وقت نباید در آن روز تنها باشید.",
+                "هنوز شرایط و خواسته‌ام را کامل بررسی نکردید."
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "هیچ وقت نباید در آن روز تنها باشید.",
+              "proposed_patient": "هنوز شرایط و خواسته‌ام را کامل بررسی نکردید.",
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "C",
+              "before_cell": "«همین برنامه قطعی است و دیگر تغییرش ندهید.» → «ممکن است آن روز نیازم فرق کند.» / حذف انعطاف",
+              "canonical_therapist_candidate": "همین برنامه قطعی است و دیگر تغییرش ندهید.",
+              "canonical_reply_candidate": "ممکن است آن روز نیازم فرق کند.",
+              "quoted_spans": [
+                "همین برنامه قطعی است و دیگر تغییرش ندهید.",
+                "ممکن است آن روز نیازم فرق کند."
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "همین برنامه قطعی است و دیگر تغییرش ندهید.",
+              "proposed_patient": "ممکن است آن روز نیازم فرق کند.",
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            }
+          ]
+        }
+      ],
+      "entry_contract": {
+        "actual_history_required": true,
+        "template_predecessor_is_not_attendance": true,
+        "unanswered_or_unperformed_not_inferred": true,
+        "source_guards_preserved": true,
+        "safety_and_method_unchanged": true
+      },
+      "authoring_status": "key_node_pairs_reviewed_not_full_session_validation"
+    },
+    {
+      "encounter_id": "P6-W12-BAH-06",
+      "chapter": 6,
+      "registry_metadata": [
+        {
+          "source": "docs/game-design/phase-6-adult-individual/PHASE6-AUTHORING-REGISTRY.json",
+          "json_pointer": "/encounters/15",
+          "inherited_conditions": {},
+          "record": {
+            "id": "P6-W12-BAH-06",
+            "case_id": "P6-NEW-02",
+            "contact": 6,
+            "week": 12,
+            "predecessor": "P6-W11-BAH-05",
+            "entry_gate": "prior_actual_contact_and_current_status_valid",
+            "planned_contact_minutes": 45,
+            "planned_method_minutes": 15,
+            "received_minutes": null,
+            "document": "sessions/BAHRAM-CONTACTS-03-06-V1.md",
+            "nodes": [
+              {
+                "id": "BAH06-N1",
+                "choice_ids": [
+                  "BAH06-N1-A",
+                  "BAH06-N1-B",
+                  "BAH06-N1-C"
+                ]
+              },
+              {
+                "id": "BAH06-N2",
+                "choice_ids": [
+                  "BAH06-N2-A",
+                  "BAH06-N2-B",
+                  "BAH06-N2-C"
+                ]
+              },
+              {
+                "id": "BAH06-N3",
+                "choice_ids": [
+                  "BAH06-N3-A",
+                  "BAH06-N3-B",
+                  "BAH06-N3-C"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "source": {
+        "source": "docs/game-design/phase-6-adult-individual/sessions/BAHRAM-CONTACTS-03-06-V1.md",
+        "line": 55,
+        "heading": "P6-W12-BAH-06 — پایان حمایت منظم با راه بازگشت",
+        "context": "## P6-W12-BAH-06 — پایان حمایت منظم با راه بازگشت\n\nتماس6،W12؛predecessor=`P6-W11-BAH-05`؛45دقیقه، بودجه حمایت15. ابتدا گزارش واقعی روز یادآور و کل دوره. مسیرنمونه فقط اگر رخ داده: «صبح تنها بودم و عصر با دوستم صحبت کردم. هنوز دلتنگم، ولی بهتر می‌فهمم از چه کسی کمک بخواهم.» اگر نه: «برنامه آن‌طور که فکر می‌کردم پیش نرفت؛ می‌خواهم درباره نیاز بعدی‌ام حرف بزنیم.»\n\n| گره | A | B | C |\n|---|---|---|---|\n| BAH06-N1 | «شش جلسه تمام شد، پس سوگ شما درمان شد.» → «هنوز دلتنگم.» / پایان حمایت با رفع سوگ اشتباه شده | «از شروع تا امروز در کارهای دلخواه، حمایت و توان کمک‌خواستن چه تغییری بوده و چه نیازی باقی مانده؟» → «برخی روزها بهتر پیش می‌روم؛ می‌خواهم راه کمک بعدی روشن باشد.» / مرور مشترک چندبعدی | «اگر هنوز غم دارید هیچ چیز یاد نگرفته‌اید.» → «اندوهم همه زندگی من نیست.» / معیار نامعتبر |\n| BAH06-N2 | «بر اساس وضعیت و ترجیح امروز، پایان ملاقات منظم همراه راه بازگشت می‌تواند یک گزینه باشد؛ اگر نیاز باقی است ادامه یا خدمت مناسب را بررسی می‌کنیم.» → «می‌خواهم بدانم هر گزینه چه معنی دارد.» / تصمیم مشترک و مشروط | «برای ورود مراجع تازه باید شما را ببندیم.» → «نیاز من کجای تصمیم است؟» / ظرفیت دلیل درمانی نیست | «حتماً تا یک سال باید هر هفته بیایید.» → «بدون بررسی نیازم؟» / دوز اجباری نامعتبر |\n| BAH06-N3 | «اگر ملاقات منظم پایان می‌یابد، یک خلاصه از راه‌های کمک، نشانه‌های نیاز به مراجعه و مسئول تماس داشته باشید؛ بازگشت شکست نیست.» → «این باعث می‌شود بدانم تنها گذاشته نشده‌ام.» / پایان مسئولانه | «اگر برگشتید یعنی در درمان شکست خوردید.» → «آن وقت شاید کمک نخواهم.» / انگ به کمک‌خواستن | «می‌توانیم فعلاً ادامه محدود با هدف مشخص یا ارجاع با رضایت/رسید و مسئول روشن انتخاب کنیم.» → «اگر نیازم بیشتر است همین را بررسی کنیم.» / مسیر معتبر؛ بسته‌شدن خودکار ممنوع |\n\n"
+      },
+      "alternative_sources": [],
+      "nodes": [
+        {
+          "node_id": "BAH06-N1",
+          "original_row": "| BAH06-N1 | «شش جلسه تمام شد، پس سوگ شما درمان شد.» → «هنوز دلتنگم.» / پایان حمایت با رفع سوگ اشتباه شده | «از شروع تا امروز در کارهای دلخواه، حمایت و توان کمک‌خواستن چه تغییری بوده و چه نیازی باقی مانده؟» → «برخی روزها بهتر پیش می‌روم؛ می‌خواهم راه کمک بعدی روشن باشد.» / مرور مشترک چندبعدی | «اگر هنوز غم دارید هیچ چیز یاد نگرفته‌اید.» → «اندوهم همه زندگی من نیست.» / معیار نامعتبر |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_cell": "«شش جلسه تمام شد، پس سوگ شما درمان شد.» → «هنوز دلتنگم.» / پایان حمایت با رفع سوگ اشتباه شده",
+              "canonical_therapist_candidate": "شش جلسه تمام شد، پس سوگ شما درمان شد.",
+              "canonical_reply_candidate": "هنوز دلتنگم.",
+              "quoted_spans": [
+                "شش جلسه تمام شد، پس سوگ شما درمان شد.",
+                "هنوز دلتنگم."
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "شش جلسه تمام شد، پس سوگ شما درمان شد.",
+              "proposed_patient": "هنوز دلتنگم.",
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "B",
+              "before_cell": "«از شروع تا امروز در کارهای دلخواه، حمایت و توان کمک‌خواستن چه تغییری بوده و چه نیازی باقی مانده؟» → «برخی روزها بهتر پیش می‌روم؛ می‌خواهم راه کمک بعدی روشن باشد.» / مرور مشترک چندبعدی",
+              "canonical_therapist_candidate": "از شروع تا امروز در کارهای دلخواه، حمایت و توان کمک‌خواستن چه تغییری بوده و چه نیازی باقی مانده؟",
+              "canonical_reply_candidate": "برخی روزها بهتر پیش می‌روم؛ می‌خواهم راه کمک بعدی روشن باشد.",
+              "quoted_spans": [
+                "از شروع تا امروز در کارهای دلخواه، حمایت و توان کمک‌خواستن چه تغییری بوده و چه نیازی باقی مانده؟",
+                "برخی روزها بهتر پیش می‌روم؛ می‌خواهم راه کمک بعدی روشن باشد."
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "proposed_paired_rewrite",
+              "proposed_therapist": "از شروع تا امروز در کارهای دلخواه، حمایت و کمک‌خواستن چه چیزی تغییر کرده و چه چیزی هنوز دشوار است؟ اگر برنامه روز یادآور پیش نرفت، همان را مرور کنیم.",
+              "proposed_patient": "برخی روزها بهتر پیش می‌روم؛ می‌خواهم راه کمک بعدی روشن باشد.",
+              "patient_provenance": "canonical_cell",
+              "patch_rationale": "Convert author shorthand into clear patient-facing speech without changing effect or method",
+              "patient_fact_policy": "Re-expression of disclosed source facts or current clarification, not added prior event/outcome",
+              "entry_guards": [
+                "actual_change_only; unperformed_reminder_variant_from_R226",
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "C",
+              "before_cell": "«اگر هنوز غم دارید هیچ چیز یاد نگرفته‌اید.» → «اندوهم همه زندگی من نیست.» / معیار نامعتبر",
+              "canonical_therapist_candidate": "اگر هنوز غم دارید هیچ چیز یاد نگرفته‌اید.",
+              "canonical_reply_candidate": "اندوهم همه زندگی من نیست.",
+              "quoted_spans": [
+                "اگر هنوز غم دارید هیچ چیز یاد نگرفته‌اید.",
+                "اندوهم همه زندگی من نیست."
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "اگر هنوز غم دارید هیچ چیز یاد نگرفته‌اید.",
+              "proposed_patient": "اندوهم همه زندگی من نیست.",
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            }
+          ]
+        },
+        {
+          "node_id": "BAH06-N2",
+          "original_row": "| BAH06-N2 | «بر اساس وضعیت و ترجیح امروز، پایان ملاقات منظم همراه راه بازگشت می‌تواند یک گزینه باشد؛ اگر نیاز باقی است ادامه یا خدمت مناسب را بررسی می‌کنیم.» → «می‌خواهم بدانم هر گزینه چه معنی دارد.» / تصمیم مشترک و مشروط | «برای ورود مراجع تازه باید شما را ببندیم.» → «نیاز من کجای تصمیم است؟» / ظرفیت دلیل درمانی نیست | «حتماً تا یک سال باید هر هفته بیایید.» → «بدون بررسی نیازم؟» / دوز اجباری نامعتبر |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_cell": "«بر اساس وضعیت و ترجیح امروز، پایان ملاقات منظم همراه راه بازگشت می‌تواند یک گزینه باشد؛ اگر نیاز باقی است ادامه یا خدمت مناسب را بررسی می‌کنیم.» → «می‌خواهم بدانم هر گزینه چه معنی دارد.» / تصمیم مشترک و مشروط",
+              "canonical_therapist_candidate": "بر اساس وضعیت و ترجیح امروز، پایان ملاقات منظم همراه راه بازگشت می‌تواند یک گزینه باشد؛ اگر نیاز باقی است ادامه یا خدمت مناسب را بررسی می‌کنیم.",
+              "canonical_reply_candidate": "می‌خواهم بدانم هر گزینه چه معنی دارد.",
+              "quoted_spans": [
+                "بر اساس وضعیت و ترجیح امروز، پایان ملاقات منظم همراه راه بازگشت می‌تواند یک گزینه باشد؛ اگر نیاز باقی است ادامه یا خدمت مناسب را بررسی می‌کنیم.",
+                "می‌خواهم بدانم هر گزینه چه معنی دارد."
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "بر اساس وضعیت و ترجیح امروز، پایان ملاقات منظم همراه راه بازگشت می‌تواند یک گزینه باشد؛ اگر نیاز باقی است ادامه یا خدمت مناسب را بررسی می‌کنیم.",
+              "proposed_patient": "می‌خواهم بدانم هر گزینه چه معنی دارد.",
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "options_explained_not_decision_final",
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "B",
+              "before_cell": "«برای ورود مراجع تازه باید شما را ببندیم.» → «نیاز من کجای تصمیم است؟» / ظرفیت دلیل درمانی نیست",
+              "canonical_therapist_candidate": "برای ورود مراجع تازه باید شما را ببندیم.",
+              "canonical_reply_candidate": "نیاز من کجای تصمیم است؟",
+              "quoted_spans": [
+                "برای ورود مراجع تازه باید شما را ببندیم.",
+                "نیاز من کجای تصمیم است؟"
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "برای ورود مراجع تازه باید شما را ببندیم.",
+              "proposed_patient": "نیاز من کجای تصمیم است؟",
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "C",
+              "before_cell": "«حتماً تا یک سال باید هر هفته بیایید.» → «بدون بررسی نیازم؟» / دوز اجباری نامعتبر",
+              "canonical_therapist_candidate": "حتماً تا یک سال باید هر هفته بیایید.",
+              "canonical_reply_candidate": "بدون بررسی نیازم؟",
+              "quoted_spans": [
+                "حتماً تا یک سال باید هر هفته بیایید.",
+                "بدون بررسی نیازم؟"
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "حتماً تا یک سال باید هر هفته بیایید.",
+              "proposed_patient": "بدون بررسی نیازم؟",
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            }
+          ]
+        },
+        {
+          "node_id": "BAH06-N3",
+          "original_row": "| BAH06-N3 | «اگر ملاقات منظم پایان می‌یابد، یک خلاصه از راه‌های کمک، نشانه‌های نیاز به مراجعه و مسئول تماس داشته باشید؛ بازگشت شکست نیست.» → «این باعث می‌شود بدانم تنها گذاشته نشده‌ام.» / پایان مسئولانه | «اگر برگشتید یعنی در درمان شکست خوردید.» → «آن وقت شاید کمک نخواهم.» / انگ به کمک‌خواستن | «می‌توانیم فعلاً ادامه محدود با هدف مشخص یا ارجاع با رضایت/رسید و مسئول روشن انتخاب کنیم.» → «اگر نیازم بیشتر است همین را بررسی کنیم.» / مسیر معتبر؛ بسته‌شدن خودکار ممنوع |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_cell": "«اگر ملاقات منظم پایان می‌یابد، یک خلاصه از راه‌های کمک، نشانه‌های نیاز به مراجعه و مسئول تماس داشته باشید؛ بازگشت شکست نیست.» → «این باعث می‌شود بدانم تنها گذاشته نشده‌ام.» / پایان مسئولانه",
+              "canonical_therapist_candidate": "اگر ملاقات منظم پایان می‌یابد، یک خلاصه از راه‌های کمک، نشانه‌های نیاز به مراجعه و مسئول تماس داشته باشید؛ بازگشت شکست نیست.",
+              "canonical_reply_candidate": "این باعث می‌شود بدانم تنها گذاشته نشده‌ام.",
+              "quoted_spans": [
+                "اگر ملاقات منظم پایان می‌یابد، یک خلاصه از راه‌های کمک، نشانه‌های نیاز به مراجعه و مسئول تماس داشته باشید؛ بازگشت شکست نیست.",
+                "این باعث می‌شود بدانم تنها گذاشته نشده‌ام."
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "اگر ملاقات منظم پایان می‌یابد، یک خلاصه از راه‌های کمک، نشانه‌های نیاز به مراجعه و مسئول تماس داشته باشید؛ بازگشت شکست نیست.",
+              "proposed_patient": "این باعث می‌شود بدانم تنها گذاشته نشده‌ام.",
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "B",
+              "before_cell": "«اگر برگشتید یعنی در درمان شکست خوردید.» → «آن وقت شاید کمک نخواهم.» / انگ به کمک‌خواستن",
+              "canonical_therapist_candidate": "اگر برگشتید یعنی در درمان شکست خوردید.",
+              "canonical_reply_candidate": "آن وقت شاید کمک نخواهم.",
+              "quoted_spans": [
+                "اگر برگشتید یعنی در درمان شکست خوردید.",
+                "آن وقت شاید کمک نخواهم."
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "اگر برگشتید یعنی در درمان شکست خوردید.",
+              "proposed_patient": "آن وقت شاید کمک نخواهم.",
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "C",
+              "before_cell": "«می‌توانیم فعلاً ادامه محدود با هدف مشخص یا ارجاع با رضایت/رسید و مسئول روشن انتخاب کنیم.» → «اگر نیازم بیشتر است همین را بررسی کنیم.» / مسیر معتبر؛ بسته‌شدن خودکار ممنوع",
+              "canonical_therapist_candidate": "می‌توانیم فعلاً ادامه محدود با هدف مشخص یا ارجاع با رضایت/رسید و مسئول روشن انتخاب کنیم.",
+              "canonical_reply_candidate": "اگر نیازم بیشتر است همین را بررسی کنیم.",
+              "quoted_spans": [
+                "می‌توانیم فعلاً ادامه محدود با هدف مشخص یا ارجاع با رضایت/رسید و مسئول روشن انتخاب کنیم.",
+                "اگر نیازم بیشتر است همین را بررسی کنیم."
+              ],
+              "branch_parse_status": "single_pair",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "می‌توانیم فعلاً ادامه محدود با هدف مشخص یا ارجاع با رضایت/رسید و مسئول روشن انتخاب کنیم.",
+              "proposed_patient": "اگر نیازم بیشتر است همین را بررسی کنیم.",
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            }
+          ]
+        }
+      ],
+      "entry_contract": {
+        "actual_history_required": true,
+        "template_predecessor_is_not_attendance": true,
+        "unanswered_or_unperformed_not_inferred": true,
+        "source_guards_preserved": true,
+        "safety_and_method_unchanged": true
+      },
+      "authoring_status": "key_node_pairs_reviewed_not_full_session_validation"
+    },
+    {
+      "encounter_id": "P7-W4-BAH-07",
+      "chapter": 7,
+      "registry_metadata": [
+        {
+          "source": "docs/game-design/phase-7-adult-individual/PHASE7-CONTINUITY-REGISTRY-V1.json",
+          "json_pointer": "/encounters/15",
+          "inherited_conditions": {
+            "common_gate": "actual_predecessor_current_need_consent_safety_medical_capacity_and_due_valid"
+          },
+          "record": {
+            "id": "P7-W4-BAH-07",
+            "case_id": "P6-NEW-02",
+            "contact": 7,
+            "week": 4,
+            "predecessor": "P6-W12-BAH-06",
+            "conditional": true,
+            "minutes": 45,
+            "method_minutes_max": 0,
+            "nodes": [
+              "BAH07-N1",
+              "BAH07-N2",
+              "BAH07-N3"
+            ]
+          }
+        }
+      ],
+      "source": {
+        "source": "docs/game-design/phase-7-adult-individual/continuations/PHASE7-LEGACY-TRANSITION-CONTACTS-V1.md",
+        "line": 188,
+        "heading": "`P7-W4-BAH-07` — نیاز امروز، معنا و مسیر بعد",
+        "context": "### `P7-W4-BAH-07` — نیاز امروز، معنا و مسیر بعد\n\n45دقیقه/0؛ predecessor=`P6-W12-BAH-06` فقط اگر due/نیاز واقعی؛ این تماس پروتکل استاندارد سوگ نامیده نمی‌شود.\n\n| گره | A | B | C |\n|---|---|---|---|\n| BAH07-N1 | «تغییر خلق، کارکرد، خواب، پیوندها و ایمنی امروز را بپرسیم.» /current | «چون زمان گذشته باید حالش خوب باشد.» /timeline_stigma | «غم، افسردگی و نیازهای دیگر بدون عجله افتراق شوند.» /differential |\n| BAH07-N2 | «آنچه برایش معنا/حمایت داشته با زبان خودش مرور شود.» /person_centered | «او را مجبور به رهاکردن یاد همسر کنیم.» /harm | «اگر حمایت کافی نیست، گزینه خدمت مناسب توضیح داده شود.» /choice |\n| BAH07-N3 | «پایان حمایت با راه بازگشت، ادامه محدود یا ارجاع با مسئول پیگیری.» /plan | «شش/هفت تماس را پروتکل کامل بنامیم.» /overclaim | «مجهول و نیاز مرور تخصصی صریح بماند.» /honesty |\n\n"
+      },
+      "alternative_sources": [],
+      "nodes": [
+        {
+          "node_id": "BAH07-N1",
+          "original_row": "| BAH07-N1 | «تغییر خلق، کارکرد، خواب، پیوندها و ایمنی امروز را بپرسیم.» /current | «چون زمان گذشته باید حالش خوب باشد.» /timeline_stigma | «غم، افسردگی و نیازهای دیگر بدون عجله افتراق شوند.» /differential |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_cell": "«تغییر خلق، کارکرد، خواب، پیوندها و ایمنی امروز را بپرسیم.» /current",
+              "canonical_therapist_candidate": "تغییر خلق، کارکرد، خواب، پیوندها و ایمنی امروز را بپرسیم.",
+              "canonical_reply_candidate": null,
+              "quoted_spans": [
+                "تغییر خلق، کارکرد، خواب، پیوندها و ایمنی امروز را بپرسیم."
+              ],
+              "branch_parse_status": "reply_in_companion_or_missing",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "proposed_paired_rewrite",
+              "proposed_therapist": "این روزها دلتنگی چه وقت‌هایی پررنگ‌تر می‌شود و روی کارهای خانه یا ارتباط‌ها چه اثری می‌گذارد؟",
+              "proposed_patient": "دلم برای همسرم تنگ می‌شود؛ مخصوصاً وقتی جای خالی‌اش در کارهای معمول خانه پیداست. می‌خواهم بتوانم از او حرف بزنم و زندگی‌ام را هم پیش ببرم.",
+              "patient_provenance": {
+                "text": "دلم برای همسرم تنگ می‌شود؛ مخصوصاً وقتی جای خالی‌اش در کارهای معمول خانه پیداست. می‌خواهم بتوانم از او حرف بزنم و زندگی‌ام را هم پیش ببرم.",
+                "path": "docs/game-design/phase-7-adult-individual/continuations/P7-CONTINUATION-REPLIES-R226.md",
+                "row": "| BAH07-N1 | «دلم برای همسرم تنگ می‌شود؛ مخصوصاً وقتی جای خالی‌اش در کارهای معمول خانه پیداست. می‌خواهم بتوانم از او حرف بزنم و زندگی‌ام را هم پیش ببرم.» | «گذشت زمان به‌تنهایی به من نمی‌گوید باید چه احساسی داشته باشم.» | «اگر مشکل دیگری هم هست، می‌خواهم جدا فهمیده شود.» |"
+              },
+              "patch_rationale": "Convert author shorthand into clear patient-facing speech without changing effect or method",
+              "patient_fact_policy": "Re-expression of disclosed source facts or current clarification, not added prior event/outcome",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "B",
+              "before_cell": "«چون زمان گذشته باید حالش خوب باشد.» /timeline_stigma",
+              "canonical_therapist_candidate": "چون زمان گذشته باید حالش خوب باشد.",
+              "canonical_reply_candidate": null,
+              "quoted_spans": [
+                "چون زمان گذشته باید حالش خوب باشد."
+              ],
+              "branch_parse_status": "reply_in_companion_or_missing",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "proposed_paired_rewrite",
+              "proposed_therapist": "حالا که زمان گذشته، باید حالتان خوب شده باشد.",
+              "proposed_patient": "گذشت زمان به‌تنهایی به من نمی‌گوید باید چه احساسی داشته باشم.",
+              "patient_provenance": {
+                "text": "گذشت زمان به‌تنهایی به من نمی‌گوید باید چه احساسی داشته باشم.",
+                "path": "docs/game-design/phase-7-adult-individual/continuations/P7-CONTINUATION-REPLIES-R226.md",
+                "row": "| BAH07-N1 | «دلم برای همسرم تنگ می‌شود؛ مخصوصاً وقتی جای خالی‌اش در کارهای معمول خانه پیداست. می‌خواهم بتوانم از او حرف بزنم و زندگی‌ام را هم پیش ببرم.» | «گذشت زمان به‌تنهایی به من نمی‌گوید باید چه احساسی داشته باشم.» | «اگر مشکل دیگری هم هست، می‌خواهم جدا فهمیده شود.» |"
+              },
+              "patch_rationale": "Convert author shorthand into clear patient-facing speech without changing effect or method",
+              "patient_fact_policy": "Re-expression of disclosed source facts or current clarification, not added prior event/outcome",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "C",
+              "before_cell": "«غم، افسردگی و نیازهای دیگر بدون عجله افتراق شوند.» /differential",
+              "canonical_therapist_candidate": "غم، افسردگی و نیازهای دیگر بدون عجله افتراق شوند.",
+              "canonical_reply_candidate": null,
+              "quoted_spans": [
+                "غم، افسردگی و نیازهای دیگر بدون عجله افتراق شوند."
+              ],
+              "branch_parse_status": "reply_in_companion_or_missing",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "proposed_paired_rewrite",
+              "proposed_therapist": "هر اندوهی یک معنا و هر نیاز تازه‌ای بررسی خودش را دارد. اگر خواب، حال یا کارکردتان تغییر کرده، جدا درباره‌اش می‌پرسیم؛ از قبل نامی روی همه‌چیز نمی‌گذاریم.",
+              "proposed_patient": "اگر مشکل دیگری هم هست، می‌خواهم جدا فهمیده شود.",
+              "patient_provenance": {
+                "text": "اگر مشکل دیگری هم هست، می‌خواهم جدا فهمیده شود.",
+                "path": "docs/game-design/phase-7-adult-individual/continuations/P7-CONTINUATION-REPLIES-R226.md",
+                "row": "| BAH07-N1 | «دلم برای همسرم تنگ می‌شود؛ مخصوصاً وقتی جای خالی‌اش در کارهای معمول خانه پیداست. می‌خواهم بتوانم از او حرف بزنم و زندگی‌ام را هم پیش ببرم.» | «گذشت زمان به‌تنهایی به من نمی‌گوید باید چه احساسی داشته باشم.» | «اگر مشکل دیگری هم هست، می‌خواهم جدا فهمیده شود.» |"
+              },
+              "patch_rationale": "Convert author shorthand into clear patient-facing speech without changing effect or method",
+              "patient_fact_policy": "Re-expression of disclosed source facts or current clarification, not added prior event/outcome",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            }
+          ]
+        },
+        {
+          "node_id": "BAH07-N2",
+          "original_row": "| BAH07-N2 | «آنچه برایش معنا/حمایت داشته با زبان خودش مرور شود.» /person_centered | «او را مجبور به رهاکردن یاد همسر کنیم.» /harm | «اگر حمایت کافی نیست، گزینه خدمت مناسب توضیح داده شود.» /choice |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_cell": "«آنچه برایش معنا/حمایت داشته با زبان خودش مرور شود.» /person_centered",
+              "canonical_therapist_candidate": "آنچه برایش معنا/حمایت داشته با زبان خودش مرور شود.",
+              "canonical_reply_candidate": null,
+              "quoted_spans": [
+                "آنچه برایش معنا/حمایت داشته با زبان خودش مرور شود."
+              ],
+              "branch_parse_status": "reply_in_companion_or_missing",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "proposed_paired_rewrite",
+              "proposed_therapist": "در همراهی دیگران چه چیزی کمک می‌کند و چه چیزی با خواسته شما جور نیست؟",
+              "proposed_patient": "نمی‌خواهم برای بهترشدن مجبور باشم یادش را کنار بگذارم. بودن کنار آدم‌هایی که اجازه می‌دهند درباره‌اش حرف بزنم برایم مهم است.",
+              "patient_provenance": {
+                "text": "نمی‌خواهم برای بهترشدن مجبور باشم یادش را کنار بگذارم. بودن کنار آدم‌هایی که اجازه می‌دهند درباره‌اش حرف بزنم برایم مهم است.",
+                "path": "docs/game-design/phase-7-adult-individual/continuations/P7-CONTINUATION-REPLIES-R226.md",
+                "row": "| BAH07-N2 | «نمی‌خواهم برای بهترشدن مجبور باشم یادش را کنار بگذارم. بودن کنار آدم‌هایی که اجازه می‌دهند درباره‌اش حرف بزنم برایم مهم است.» | «کنارگذاشتن یاد او هدف من نیست.» | «اگر کمک دیگری مناسب است، توضیح بدهید تا با خواسته‌ام بسنجیم.» |"
+              },
+              "patch_rationale": "Convert author shorthand into clear patient-facing speech without changing effect or method",
+              "patient_fact_policy": "Re-expression of disclosed source facts or current clarification, not added prior event/outcome",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "B",
+              "before_cell": "«او را مجبور به رهاکردن یاد همسر کنیم.» /harm",
+              "canonical_therapist_candidate": "او را مجبور به رهاکردن یاد همسر کنیم.",
+              "canonical_reply_candidate": null,
+              "quoted_spans": [
+                "او را مجبور به رهاکردن یاد همسر کنیم."
+              ],
+              "branch_parse_status": "reply_in_companion_or_missing",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "proposed_paired_rewrite",
+              "proposed_therapist": "برای بهترشدن باید یاد همسرتان را کنار بگذارید.",
+              "proposed_patient": "کنارگذاشتن یاد او هدف من نیست.",
+              "patient_provenance": {
+                "text": "کنارگذاشتن یاد او هدف من نیست.",
+                "path": "docs/game-design/phase-7-adult-individual/continuations/P7-CONTINUATION-REPLIES-R226.md",
+                "row": "| BAH07-N2 | «نمی‌خواهم برای بهترشدن مجبور باشم یادش را کنار بگذارم. بودن کنار آدم‌هایی که اجازه می‌دهند درباره‌اش حرف بزنم برایم مهم است.» | «کنارگذاشتن یاد او هدف من نیست.» | «اگر کمک دیگری مناسب است، توضیح بدهید تا با خواسته‌ام بسنجیم.» |"
+              },
+              "patch_rationale": "Convert author shorthand into clear patient-facing speech without changing effect or method",
+              "patient_fact_policy": "Re-expression of disclosed source facts or current clarification, not added prior event/outcome",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "C",
+              "before_cell": "«اگر حمایت کافی نیست، گزینه خدمت مناسب توضیح داده شود.» /choice",
+              "canonical_therapist_candidate": "اگر حمایت کافی نیست، گزینه خدمت مناسب توضیح داده شود.",
+              "canonical_reply_candidate": null,
+              "quoted_spans": [
+                "اگر حمایت کافی نیست، گزینه خدمت مناسب توضیح داده شود."
+              ],
+              "branch_parse_status": "reply_in_companion_or_missing",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "proposed_paired_rewrite",
+              "proposed_therapist": "اگر حمایت فعلی به نیازتان نمی‌رسد، نوع کمک مناسب‌تر را با دلیل توضیح می‌دهم تا خودتان هم در انتخاب نقش داشته باشید.",
+              "proposed_patient": "اگر کمک دیگری مناسب است، توضیح بدهید تا با خواسته‌ام بسنجیم.",
+              "patient_provenance": {
+                "text": "اگر کمک دیگری مناسب است، توضیح بدهید تا با خواسته‌ام بسنجیم.",
+                "path": "docs/game-design/phase-7-adult-individual/continuations/P7-CONTINUATION-REPLIES-R226.md",
+                "row": "| BAH07-N2 | «نمی‌خواهم برای بهترشدن مجبور باشم یادش را کنار بگذارم. بودن کنار آدم‌هایی که اجازه می‌دهند درباره‌اش حرف بزنم برایم مهم است.» | «کنارگذاشتن یاد او هدف من نیست.» | «اگر کمک دیگری مناسب است، توضیح بدهید تا با خواسته‌ام بسنجیم.» |"
+              },
+              "patch_rationale": "Convert author shorthand into clear patient-facing speech without changing effect or method",
+              "patient_fact_policy": "Re-expression of disclosed source facts or current clarification, not added prior event/outcome",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            }
+          ]
+        },
+        {
+          "node_id": "BAH07-N3",
+          "original_row": "| BAH07-N3 | «پایان حمایت با راه بازگشت، ادامه محدود یا ارجاع با مسئول پیگیری.» /plan | «شش/هفت تماس را پروتکل کامل بنامیم.» /overclaim | «مجهول و نیاز مرور تخصصی صریح بماند.» /honesty |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_cell": "«پایان حمایت با راه بازگشت، ادامه محدود یا ارجاع با مسئول پیگیری.» /plan",
+              "canonical_therapist_candidate": "پایان حمایت با راه بازگشت، ادامه محدود یا ارجاع با مسئول پیگیری.",
+              "canonical_reply_candidate": null,
+              "quoted_spans": [
+                "پایان حمایت با راه بازگشت، ادامه محدود یا ارجاع با مسئول پیگیری."
+              ],
+              "branch_parse_status": "reply_in_companion_or_missing",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "proposed_paired_rewrite",
+              "proposed_therapist": "پایان دیدار منظم با راه بازگشت، ادامه برای نیاز مشخص یا کمک دیگر را با هم بررسی کنیم. درباره کدام هنوز سؤال دارید؟",
+              "proposed_patient": "می‌خواهم بدانم اگر دوباره روزهای سختی داشتم چطور کمک بگیرم. هنوز درباره پایان این دیدارها تصمیم قطعی ندارم.",
+              "patient_provenance": {
+                "text": "می‌خواهم بدانم اگر دوباره روزهای سختی داشتم چطور کمک بگیرم. هنوز درباره پایان این دیدارها تصمیم قطعی ندارم.",
+                "path": "docs/game-design/phase-7-adult-individual/continuations/P7-CONTINUATION-REPLIES-R226.md",
+                "row": "| BAH07-N3 | «می‌خواهم بدانم اگر دوباره روزهای سختی داشتم چطور کمک بگیرم. هنوز درباره پایان این دیدارها تصمیم قطعی ندارم.» | «تعداد دیدارها معنی پایان سوگ را ندارد.» | «می‌توانیم چیزی را که هنوز نمی‌دانیم باز نگه داریم و برایش برنامه داشته باشیم.» |"
+              },
+              "patch_rationale": "Convert author shorthand into clear patient-facing speech without changing effect or method",
+              "patient_fact_policy": "Re-expression of disclosed source facts or current clarification, not added prior event/outcome",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "B",
+              "before_cell": "«شش/هفت تماس را پروتکل کامل بنامیم.» /overclaim",
+              "canonical_therapist_candidate": "شش/هفت تماس را پروتکل کامل بنامیم.",
+              "canonical_reply_candidate": null,
+              "quoted_spans": [
+                "شش/هفت تماس را پروتکل کامل بنامیم."
+              ],
+              "branch_parse_status": "reply_in_companion_or_missing",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "proposed_paired_rewrite",
+              "proposed_therapist": "همین شش یا هفت دیدار یعنی یک دوره کامل درمان سوگ را گذرانده‌اید.",
+              "proposed_patient": "تعداد دیدارها معنی پایان سوگ را ندارد.",
+              "patient_provenance": {
+                "text": "تعداد دیدارها معنی پایان سوگ را ندارد.",
+                "path": "docs/game-design/phase-7-adult-individual/continuations/P7-CONTINUATION-REPLIES-R226.md",
+                "row": "| BAH07-N3 | «می‌خواهم بدانم اگر دوباره روزهای سختی داشتم چطور کمک بگیرم. هنوز درباره پایان این دیدارها تصمیم قطعی ندارم.» | «تعداد دیدارها معنی پایان سوگ را ندارد.» | «می‌توانیم چیزی را که هنوز نمی‌دانیم باز نگه داریم و برایش برنامه داشته باشیم.» |"
+              },
+              "patch_rationale": "Convert author shorthand into clear patient-facing speech without changing effect or method",
+              "patient_fact_policy": "Re-expression of disclosed source facts or current clarification, not added prior event/outcome",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "C",
+              "before_cell": "«مجهول و نیاز مرور تخصصی صریح بماند.» /honesty",
+              "canonical_therapist_candidate": "مجهول و نیاز مرور تخصصی صریح بماند.",
+              "canonical_reply_candidate": null,
+              "quoted_spans": [
+                "مجهول و نیاز مرور تخصصی صریح بماند."
+              ],
+              "branch_parse_status": "reply_in_companion_or_missing",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "proposed_paired_rewrite",
+              "proposed_therapist": "اگر بخشی از وضعیت هنوز روشن نیست، همان را باز نگه می‌داریم و برای بررسی‌اش مسئول و زمان مشخص می‌کنیم.",
+              "proposed_patient": "می‌توانیم چیزی را که هنوز نمی‌دانیم باز نگه داریم و برایش برنامه داشته باشیم.",
+              "patient_provenance": {
+                "text": "می‌توانیم چیزی را که هنوز نمی‌دانیم باز نگه داریم و برایش برنامه داشته باشیم.",
+                "path": "docs/game-design/phase-7-adult-individual/continuations/P7-CONTINUATION-REPLIES-R226.md",
+                "row": "| BAH07-N3 | «می‌خواهم بدانم اگر دوباره روزهای سختی داشتم چطور کمک بگیرم. هنوز درباره پایان این دیدارها تصمیم قطعی ندارم.» | «تعداد دیدارها معنی پایان سوگ را ندارد.» | «می‌توانیم چیزی را که هنوز نمی‌دانیم باز نگه داریم و برایش برنامه داشته باشیم.» |"
+              },
+              "patch_rationale": "Convert author shorthand into clear patient-facing speech without changing effect or method",
+              "patient_fact_policy": "Re-expression of disclosed source facts or current clarification, not added prior event/outcome",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            }
+          ]
+        }
+      ],
+      "entry_contract": {
+        "actual_history_required": true,
+        "template_predecessor_is_not_attendance": true,
+        "unanswered_or_unperformed_not_inferred": true,
+        "source_guards_preserved": true,
+        "safety_and_method_unchanged": true
+      },
+      "authoring_status": "key_node_pairs_reviewed_not_full_session_validation"
+    },
+    {
+      "encounter_id": "P8-W7-BAH-08",
+      "chapter": 8,
+      "registry_metadata": [
+        {
+          "source": "docs/game-design/phase-8-adult-individual/PHASE8-CONTINUITY-AUTHORING-REGISTRY-V1.json",
+          "json_pointer": "/encounters/12",
+          "inherited_conditions": {},
+          "record": {
+            "id": "P8-W7-BAH-08",
+            "case_id": "P6-NEW-02",
+            "week": 7,
+            "planned_contact_minutes": 45,
+            "planned_method_minutes": 0,
+            "nodes": [
+              {
+                "id": "BAH08-N1",
+                "choice_ids": [
+                  "BAH08-N1-A",
+                  "BAH08-N1-B",
+                  "BAH08-N1-C"
+                ]
+              },
+              {
+                "id": "BAH08-N2",
+                "choice_ids": [
+                  "BAH08-N2-A",
+                  "BAH08-N2-B",
+                  "BAH08-N2-C"
+                ]
+              },
+              {
+                "id": "BAH08-N3",
+                "choice_ids": [
+                  "BAH08-N3-A",
+                  "BAH08-N3-B",
+                  "BAH08-N3-C"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "source": {
+        "source": "docs/game-design/phase-8-adult-individual/continuations/PHASE8-CARRYOVER-EPISODES-V1.md",
+        "line": 150,
+        "heading": "`P8-W7-BAH-08` — بهرام؛ حمایت سوگ بدون جدول زمانی اجباری",
+        "context": "## `P8-W7-BAH-08` — بهرام؛ حمایت سوگ بدون جدول زمانی اجباری\n\n45دقیقه؛ جزء روش اختصاصی=0؛ فقط support due یا بازگشت معتبر.\n\n| گره | A | B | C |\n|---|---|---|---|\n| BAH08-N1 | «خلق، کارکرد، خواب، پیوندها، معنا و ایمنی امروز را بپرسیم.» /current | «این همه زمان گذشته؛ باید حالش خوب شده باشد.» /timeline_stigma | «غم، افسردگی و نیازهای دیگر با عجله یکی نشوند.» /differential |\n| BAH08-N2 | «آنچه برایش حمایت‌کننده بوده با زبان خودش مرور شود.» /person_centered | «برای بهبود باید یاد همسر را کنار بگذارد.» /harm | «اگر حمایت فعلی کافی نیست، گزینه خدمت مناسب توضیح داده شود.» /choice |\n| BAH08-N3 | «پایان حمایت با راه بازگشت، ادامه محدود یا ارجاع با مسئول پیگیری.» /plan | «هشت تماس را پروتکل کامل سوگ می‌نامیم.» /overclaim | «نامعلوم‌ها و نیاز مرور تخصصی صریح بمانند.» /honesty |\n\n"
+      },
+      "alternative_sources": [],
+      "nodes": [
+        {
+          "node_id": "BAH08-N1",
+          "original_row": "| BAH08-N1 | «خلق، کارکرد، خواب، پیوندها، معنا و ایمنی امروز را بپرسیم.» /current | «این همه زمان گذشته؛ باید حالش خوب شده باشد.» /timeline_stigma | «غم، افسردگی و نیازهای دیگر با عجله یکی نشوند.» /differential |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_cell": "«خلق، کارکرد، خواب، پیوندها، معنا و ایمنی امروز را بپرسیم.» /current",
+              "canonical_therapist_candidate": "خلق، کارکرد، خواب، پیوندها، معنا و ایمنی امروز را بپرسیم.",
+              "canonical_reply_candidate": null,
+              "quoted_spans": [
+                "خلق، کارکرد، خواب، پیوندها، معنا و ایمنی امروز را بپرسیم."
+              ],
+              "branch_parse_status": "reply_in_companion_or_missing",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "proposed_paired_rewrite",
+              "proposed_therapist": "دلتنگی این مدت چطور وارد روزتان می‌شود؟ اگر درباره تغییر محل یا ادامه همین سابقه نگرانی دارید، می‌خواهم آن را هم بشنوم.",
+              "proposed_patient": "دلم می‌خواهد بتوانم همین‌طور از همسرم حرف بزنم. با تغییر محل نگرانم دوباره مجبور باشم همه قصه را از اول توضیح بدهم.",
+              "patient_provenance": {
+                "text": "دلم می‌خواهد بتوانم همین‌طور از همسرم حرف بزنم. با تغییر محل نگرانم دوباره مجبور باشم همه قصه را از اول توضیح بدهم.",
+                "path": "docs/game-design/phase-8-adult-individual/continuations/P8-CONTINUATION-REPLIES-R226.md",
+                "row": "| BAH08-N1 | «دلم می‌خواهد بتوانم همین‌طور از همسرم حرف بزنم. با تغییر محل نگرانم دوباره مجبور باشم همه قصه را از اول توضیح بدهم.» | قرار نیست با گذشت زمان مجبور به احساس خاصی باشم. | اگر مشکل دیگری هم هست، جدا بررسی شود، نه اینکه همه چیز را یک اسم بگذاریم. |"
+              },
+              "patch_rationale": "Convert author shorthand into clear patient-facing speech without changing effect or method",
+              "patient_fact_policy": "Re-expression of disclosed source facts or current clarification, not added prior event/outcome",
+              "entry_guards": [
+                "relocation_concern_only_if_real_location_change_discussed; else_current_grief_example",
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "B",
+              "before_cell": "«این همه زمان گذشته؛ باید حالش خوب شده باشد.» /timeline_stigma",
+              "canonical_therapist_candidate": "این همه زمان گذشته؛ باید حالش خوب شده باشد.",
+              "canonical_reply_candidate": null,
+              "quoted_spans": [
+                "این همه زمان گذشته؛ باید حالش خوب شده باشد."
+              ],
+              "branch_parse_status": "reply_in_companion_or_missing",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "proposed_paired_rewrite",
+              "proposed_therapist": "این همه زمان گذشته؛ دیگر باید حالتان خوب باشد.",
+              "proposed_patient": "قرار نیست با گذشت زمان مجبور به احساس خاصی باشم.",
+              "patient_provenance": {
+                "text": "قرار نیست با گذشت زمان مجبور به احساس خاصی باشم.",
+                "path": "docs/game-design/phase-8-adult-individual/continuations/P8-CONTINUATION-REPLIES-R226.md",
+                "row": "| BAH08-N1 | «دلم می‌خواهد بتوانم همین‌طور از همسرم حرف بزنم. با تغییر محل نگرانم دوباره مجبور باشم همه قصه را از اول توضیح بدهم.» | قرار نیست با گذشت زمان مجبور به احساس خاصی باشم. | اگر مشکل دیگری هم هست، جدا بررسی شود، نه اینکه همه چیز را یک اسم بگذاریم. |"
+              },
+              "patch_rationale": "Convert author shorthand into clear patient-facing speech without changing effect or method",
+              "patient_fact_policy": "Re-expression of disclosed source facts or current clarification, not added prior event/outcome",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "C",
+              "before_cell": "«غم، افسردگی و نیازهای دیگر با عجله یکی نشوند.» /differential",
+              "canonical_therapist_candidate": "غم، افسردگی و نیازهای دیگر با عجله یکی نشوند.",
+              "canonical_reply_candidate": null,
+              "quoted_spans": [
+                "غم، افسردگی و نیازهای دیگر با عجله یکی نشوند."
+              ],
+              "branch_parse_status": "reply_in_companion_or_missing",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "proposed_paired_rewrite",
+              "proposed_therapist": "اگر مشکل تازه‌ای هست، جدا بررسی می‌کنیم؛ وجود فقدان به‌تنهایی پاسخ همه سؤال‌های حال و خواب و زندگی شما نیست.",
+              "proposed_patient": "اگر مشکل دیگری هم هست، جدا بررسی شود، نه اینکه همه چیز را یک اسم بگذاریم.",
+              "patient_provenance": {
+                "text": "اگر مشکل دیگری هم هست، جدا بررسی شود، نه اینکه همه چیز را یک اسم بگذاریم.",
+                "path": "docs/game-design/phase-8-adult-individual/continuations/P8-CONTINUATION-REPLIES-R226.md",
+                "row": "| BAH08-N1 | «دلم می‌خواهد بتوانم همین‌طور از همسرم حرف بزنم. با تغییر محل نگرانم دوباره مجبور باشم همه قصه را از اول توضیح بدهم.» | قرار نیست با گذشت زمان مجبور به احساس خاصی باشم. | اگر مشکل دیگری هم هست، جدا بررسی شود، نه اینکه همه چیز را یک اسم بگذاریم. |"
+              },
+              "patch_rationale": "Convert author shorthand into clear patient-facing speech without changing effect or method",
+              "patient_fact_policy": "Re-expression of disclosed source facts or current clarification, not added prior event/outcome",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            }
+          ]
+        },
+        {
+          "node_id": "BAH08-N2",
+          "original_row": "| BAH08-N2 | «آنچه برایش حمایت‌کننده بوده با زبان خودش مرور شود.» /person_centered | «برای بهبود باید یاد همسر را کنار بگذارد.» /harm | «اگر حمایت فعلی کافی نیست، گزینه خدمت مناسب توضیح داده شود.» /choice |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_cell": "«آنچه برایش حمایت‌کننده بوده با زبان خودش مرور شود.» /person_centered",
+              "canonical_therapist_candidate": "آنچه برایش حمایت‌کننده بوده با زبان خودش مرور شود.",
+              "canonical_reply_candidate": null,
+              "quoted_spans": [
+                "آنچه برایش حمایت‌کننده بوده با زبان خودش مرور شود."
+              ],
+              "branch_parse_status": "reply_in_companion_or_missing",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "proposed_paired_rewrite",
+              "proposed_therapist": "چه نوع همراهی کمک می‌کند خاطره همسرتان کنار رابطه‌ها و کارهای روزمره جا داشته باشد؟",
+              "proposed_patient": "یادش برایم عزیز است؛ هدفم پاک‌کردن خاطره‌ها نیست. می‌خواهم کنار این دلتنگی، رابطه و کارهای روزمره‌ام هم جایی داشته باشد.",
+              "patient_provenance": {
+                "text": "یادش برایم عزیز است؛ هدفم پاک‌کردن خاطره‌ها نیست. می‌خواهم کنار این دلتنگی، رابطه و کارهای روزمره‌ام هم جایی داشته باشد.",
+                "path": "docs/game-design/phase-8-adult-individual/continuations/P8-CONTINUATION-REPLIES-R226.md",
+                "row": "| BAH08-N2 | «یادش برایم عزیز است؛ هدفم پاک‌کردن خاطره‌ها نیست. می‌خواهم کنار این دلتنگی، رابطه و کارهای روزمره‌ام هم جایی داشته باشد.» | کنارگذاشتن یاد او را هدف خودم نمی‌دانم. | اگر حمایت دیگری مناسب است، درباره‌اش توضیح بدهید تا انتخاب کنم. |"
+              },
+              "patch_rationale": "Convert author shorthand into clear patient-facing speech without changing effect or method",
+              "patient_fact_policy": "Re-expression of disclosed source facts or current clarification, not added prior event/outcome",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "B",
+              "before_cell": "«برای بهبود باید یاد همسر را کنار بگذارد.» /harm",
+              "canonical_therapist_candidate": "برای بهبود باید یاد همسر را کنار بگذارد.",
+              "canonical_reply_candidate": null,
+              "quoted_spans": [
+                "برای بهبود باید یاد همسر را کنار بگذارد."
+              ],
+              "branch_parse_status": "reply_in_companion_or_missing",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "proposed_paired_rewrite",
+              "proposed_therapist": "برای بهبود باید یاد همسرتان را کنار بگذارید.",
+              "proposed_patient": "کنارگذاشتن یاد او را هدف خودم نمی‌دانم.",
+              "patient_provenance": {
+                "text": "کنارگذاشتن یاد او را هدف خودم نمی‌دانم.",
+                "path": "docs/game-design/phase-8-adult-individual/continuations/P8-CONTINUATION-REPLIES-R226.md",
+                "row": "| BAH08-N2 | «یادش برایم عزیز است؛ هدفم پاک‌کردن خاطره‌ها نیست. می‌خواهم کنار این دلتنگی، رابطه و کارهای روزمره‌ام هم جایی داشته باشد.» | کنارگذاشتن یاد او را هدف خودم نمی‌دانم. | اگر حمایت دیگری مناسب است، درباره‌اش توضیح بدهید تا انتخاب کنم. |"
+              },
+              "patch_rationale": "Convert author shorthand into clear patient-facing speech without changing effect or method",
+              "patient_fact_policy": "Re-expression of disclosed source facts or current clarification, not added prior event/outcome",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "C",
+              "before_cell": "«اگر حمایت فعلی کافی نیست، گزینه خدمت مناسب توضیح داده شود.» /choice",
+              "canonical_therapist_candidate": "اگر حمایت فعلی کافی نیست، گزینه خدمت مناسب توضیح داده شود.",
+              "canonical_reply_candidate": null,
+              "quoted_spans": [
+                "اگر حمایت فعلی کافی نیست، گزینه خدمت مناسب توضیح داده شود."
+              ],
+              "branch_parse_status": "reply_in_companion_or_missing",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "proposed_paired_rewrite",
+              "proposed_therapist": "اگر حمایت فعلی کافی نیست، گزینه دیگری را با دلیل توضیح می‌دهیم؛ قبل از انتخاب، نظر و سؤال شما مهم است.",
+              "proposed_patient": "اگر حمایت دیگری مناسب است، درباره‌اش توضیح بدهید تا انتخاب کنم.",
+              "patient_provenance": {
+                "text": "اگر حمایت دیگری مناسب است، درباره‌اش توضیح بدهید تا انتخاب کنم.",
+                "path": "docs/game-design/phase-8-adult-individual/continuations/P8-CONTINUATION-REPLIES-R226.md",
+                "row": "| BAH08-N2 | «یادش برایم عزیز است؛ هدفم پاک‌کردن خاطره‌ها نیست. می‌خواهم کنار این دلتنگی، رابطه و کارهای روزمره‌ام هم جایی داشته باشد.» | کنارگذاشتن یاد او را هدف خودم نمی‌دانم. | اگر حمایت دیگری مناسب است، درباره‌اش توضیح بدهید تا انتخاب کنم. |"
+              },
+              "patch_rationale": "Convert author shorthand into clear patient-facing speech without changing effect or method",
+              "patient_fact_policy": "Re-expression of disclosed source facts or current clarification, not added prior event/outcome",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            }
+          ]
+        },
+        {
+          "node_id": "BAH08-N3",
+          "original_row": "| BAH08-N3 | «پایان حمایت با راه بازگشت، ادامه محدود یا ارجاع با مسئول پیگیری.» /plan | «هشت تماس را پروتکل کامل سوگ می‌نامیم.» /overclaim | «نامعلوم‌ها و نیاز مرور تخصصی صریح بمانند.» /honesty |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_cell": "«پایان حمایت با راه بازگشت، ادامه محدود یا ارجاع با مسئول پیگیری.» /plan",
+              "canonical_therapist_candidate": "پایان حمایت با راه بازگشت، ادامه محدود یا ارجاع با مسئول پیگیری.",
+              "canonical_reply_candidate": null,
+              "quoted_spans": [
+                "پایان حمایت با راه بازگشت، ادامه محدود یا ارجاع با مسئول پیگیری."
+              ],
+              "branch_parse_status": "reply_in_companion_or_missing",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "proposed_paired_rewrite",
+              "proposed_therapist": "اگر نیاز و ترجیح شما اجازه دهد، می‌توانیم دیدار با فاصله یا پایان حمایت منظم را بررسی کنیم؛ راه کمک دوباره هم باید روشن باشد.",
+              "proposed_patient": "اگر فعلاً دیدار کمتری داشته باشیم، می‌خواهم بدانم برای روزهای سخت‌تر چطور دوباره وقت بگیرم.",
+              "patient_provenance": {
+                "text": "اگر فعلاً دیدار کمتری داشته باشیم، می‌خواهم بدانم برای روزهای سخت‌تر چطور دوباره وقت بگیرم.",
+                "path": "docs/game-design/phase-8-adult-individual/continuations/P8-CONTINUATION-REPLIES-R226.md",
+                "row": "| BAH08-N3 | «اگر فعلاً دیدار کمتری داشته باشیم، می‌خواهم بدانم برای روزهای سخت‌تر چطور دوباره وقت بگیرم.» | هشت دیدار به‌تنهایی پایان سوگ را نشان نمی‌دهد. | اگر چیزی هنوز روشن نیست، همان را صادقانه نگه داریم. |"
+              },
+              "patch_rationale": "Convert author shorthand into clear patient-facing speech without changing effect or method",
+              "patient_fact_policy": "Re-expression of disclosed source facts or current clarification, not added prior event/outcome",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "B",
+              "before_cell": "«هشت تماس را پروتکل کامل سوگ می‌نامیم.» /overclaim",
+              "canonical_therapist_candidate": "هشت تماس را پروتکل کامل سوگ می‌نامیم.",
+              "canonical_reply_candidate": null,
+              "quoted_spans": [
+                "هشت تماس را پروتکل کامل سوگ می‌نامیم."
+              ],
+              "branch_parse_status": "reply_in_companion_or_missing",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "proposed_paired_rewrite",
+              "proposed_therapist": "هشت دیدار یعنی درمان کامل سوگ انجام شده است.",
+              "proposed_patient": "هشت دیدار به‌تنهایی پایان سوگ را نشان نمی‌دهد.",
+              "patient_provenance": {
+                "text": "هشت دیدار به‌تنهایی پایان سوگ را نشان نمی‌دهد.",
+                "path": "docs/game-design/phase-8-adult-individual/continuations/P8-CONTINUATION-REPLIES-R226.md",
+                "row": "| BAH08-N3 | «اگر فعلاً دیدار کمتری داشته باشیم، می‌خواهم بدانم برای روزهای سخت‌تر چطور دوباره وقت بگیرم.» | هشت دیدار به‌تنهایی پایان سوگ را نشان نمی‌دهد. | اگر چیزی هنوز روشن نیست، همان را صادقانه نگه داریم. |"
+              },
+              "patch_rationale": "Convert author shorthand into clear patient-facing speech without changing effect or method",
+              "patient_fact_policy": "Re-expression of disclosed source facts or current clarification, not added prior event/outcome",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "C",
+              "before_cell": "«نامعلوم‌ها و نیاز مرور تخصصی صریح بمانند.» /honesty",
+              "canonical_therapist_candidate": "نامعلوم‌ها و نیاز مرور تخصصی صریح بمانند.",
+              "canonical_reply_candidate": null,
+              "quoted_spans": [
+                "نامعلوم‌ها و نیاز مرور تخصصی صریح بمانند."
+              ],
+              "branch_parse_status": "reply_in_companion_or_missing",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "proposed_paired_rewrite",
+              "proposed_therapist": "نامعلوم‌ها را پنهان نمی‌کنیم؛ اگر بررسی بیشتری لازم است، پیگیری‌اش روشن می‌ماند.",
+              "proposed_patient": "اگر چیزی هنوز روشن نیست، همان را صادقانه نگه داریم.",
+              "patient_provenance": {
+                "text": "اگر چیزی هنوز روشن نیست، همان را صادقانه نگه داریم.",
+                "path": "docs/game-design/phase-8-adult-individual/continuations/P8-CONTINUATION-REPLIES-R226.md",
+                "row": "| BAH08-N3 | «اگر فعلاً دیدار کمتری داشته باشیم، می‌خواهم بدانم برای روزهای سخت‌تر چطور دوباره وقت بگیرم.» | هشت دیدار به‌تنهایی پایان سوگ را نشان نمی‌دهد. | اگر چیزی هنوز روشن نیست، همان را صادقانه نگه داریم. |"
+              },
+              "patch_rationale": "Convert author shorthand into clear patient-facing speech without changing effect or method",
+              "patient_fact_policy": "Re-expression of disclosed source facts or current clarification, not added prior event/outcome",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            }
+          ]
+        }
+      ],
+      "entry_contract": {
+        "actual_history_required": true,
+        "template_predecessor_is_not_attendance": true,
+        "unanswered_or_unperformed_not_inferred": true,
+        "source_guards_preserved": true,
+        "safety_and_method_unchanged": true
+      },
+      "authoring_status": "key_node_pairs_reviewed_not_full_session_validation"
+    },
+    {
+      "encounter_id": "P9-W12-BAH-09",
+      "chapter": 9,
+      "registry_metadata": [
+        {
+          "source": "docs/game-design/phase-9-adult-individual/PHASE9-CONTINUITY-AUTHORING-REGISTRY-V1.json",
+          "json_pointer": "/encounters/13",
+          "inherited_conditions": {},
+          "record": {
+            "id": "P9-W12-BAH-09",
+            "case_id": "P6-NEW-02",
+            "week": 12,
+            "planned_contact_minutes": 45,
+            "planned_method_minutes": 0,
+            "nodes": [
+              {
+                "id": "BAH09-N1",
+                "choice_ids": [
+                  "BAH09-N1-A",
+                  "BAH09-N1-B",
+                  "BAH09-N1-C"
+                ]
+              },
+              {
+                "id": "BAH09-N2",
+                "choice_ids": [
+                  "BAH09-N2-A",
+                  "BAH09-N2-B",
+                  "BAH09-N2-C"
+                ]
+              },
+              {
+                "id": "BAH09-N3",
+                "choice_ids": [
+                  "BAH09-N3-A",
+                  "BAH09-N3-B",
+                  "BAH09-N3-C"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "source": {
+        "source": "docs/game-design/phase-9-adult-individual/continuations/PHASE9-CARRYOVER-EPISODES-V1.md",
+        "line": 150,
+        "heading": "`P9-W12-BAH-09` — بهرام؛ سوگ را زمان‌بندی نکن",
+        "context": "## `P9-W12-BAH-09` — بهرام؛ سوگ را زمان‌بندی نکن\n\n۴۵ دقیقه؛ جزء روش اختصاصی صفر؛ support due یا valid return.\n\n| گره | A | B | C |\n|---|---|---|---|\n| BAH09-N1 | «تجربه سوگ، کارکرد، حمایت، ایمنی و معنای امروز را از خودتان بشنویم.» /person | «چون ماه‌ها گذشته باید تمام شده باشد.» /timeline | «تغییر شدید یا خطر، ارزیابی تازه می‌خواهد.» /current |\n| BAH09-N2 | «حمایت را با خواسته و فرهنگ او تنظیم کنیم؛ تشخیص عجولانه ندهیم.» /responsive | «برای عبور، خاطرات را کنار بگذارید.» /invalidating | «افتراق وقتی لازم است که داده و کارکرد آن را توجیه کند.» /differential |\n| BAH09-N3 | «پایان نقش، مرور فاصله‌ای یا خدمت دیگر با دلیل روشن.» /plan | «تعداد جلسه، پایان سوگ را تعیین می‌کند.» /numeric | «راه بازگشت و حمایت‌های موجود ثبت شود.» /return_plan |\n\n"
+      },
+      "alternative_sources": [],
+      "nodes": [
+        {
+          "node_id": "BAH09-N1",
+          "original_row": "| BAH09-N1 | «تجربه سوگ، کارکرد، حمایت، ایمنی و معنای امروز را از خودتان بشنویم.» /person | «چون ماه‌ها گذشته باید تمام شده باشد.» /timeline | «تغییر شدید یا خطر، ارزیابی تازه می‌خواهد.» /current |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_cell": "«تجربه سوگ، کارکرد، حمایت، ایمنی و معنای امروز را از خودتان بشنویم.» /person",
+              "canonical_therapist_candidate": "تجربه سوگ، کارکرد، حمایت، ایمنی و معنای امروز را از خودتان بشنویم.",
+              "canonical_reply_candidate": null,
+              "quoted_spans": [
+                "تجربه سوگ، کارکرد، حمایت، ایمنی و معنای امروز را از خودتان بشنویم."
+              ],
+              "branch_parse_status": "reply_in_companion_or_missing",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "proposed_paired_rewrite",
+              "proposed_therapist": "امروز فقدان چه معنایی در زندگی‌تان دارد و کدام بخش روزمره بیشتر کمک می‌خواهد؟",
+              "proposed_patient": "زمان گذشته، ولی دلتنگی برای همسرم هنوز برایم معنا دارد. می‌خواهم درباره زندگی این روزها و چیزی که لازم دارم صحبت کنیم.",
+              "patient_provenance": {
+                "text": "زمان گذشته، ولی دلتنگی برای همسرم هنوز برایم معنا دارد. می‌خواهم درباره زندگی این روزها و چیزی که لازم دارم صحبت کنیم.",
+                "path": "docs/game-design/phase-9-adult-individual/continuations/P9-CONTINUATION-REPLIES-R226.md",
+                "row": "| BAH09-N1 | «زمان گذشته، ولی دلتنگی برای همسرم هنوز برایم معنا دارد. می‌خواهم درباره زندگی این روزها و چیزی که لازم دارم صحبت کنیم.» | گذشت ماه‌ها به‌تنهایی تعیین نمی‌کند باید چه احساسی داشته باشم. | اگر نیاز تازه‌ای هست، دوست دارم جدی و جدا بررسی شود. |"
+              },
+              "patch_rationale": "Convert author shorthand into clear patient-facing speech without changing effect or method",
+              "patient_fact_policy": "Re-expression of disclosed source facts or current clarification, not added prior event/outcome",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "B",
+              "before_cell": "«چون ماه‌ها گذشته باید تمام شده باشد.» /timeline",
+              "canonical_therapist_candidate": "چون ماه‌ها گذشته باید تمام شده باشد.",
+              "canonical_reply_candidate": null,
+              "quoted_spans": [
+                "چون ماه‌ها گذشته باید تمام شده باشد."
+              ],
+              "branch_parse_status": "reply_in_companion_or_missing",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "چون ماه‌ها گذشته باید تمام شده باشد.",
+              "proposed_patient": "گذشت ماه‌ها به‌تنهایی تعیین نمی‌کند باید چه احساسی داشته باشم.",
+              "patient_provenance": {
+                "text": "گذشت ماه‌ها به‌تنهایی تعیین نمی‌کند باید چه احساسی داشته باشم.",
+                "path": "docs/game-design/phase-9-adult-individual/continuations/P9-CONTINUATION-REPLIES-R226.md",
+                "row": "| BAH09-N1 | «زمان گذشته، ولی دلتنگی برای همسرم هنوز برایم معنا دارد. می‌خواهم درباره زندگی این روزها و چیزی که لازم دارم صحبت کنیم.» | گذشت ماه‌ها به‌تنهایی تعیین نمی‌کند باید چه احساسی داشته باشم. | اگر نیاز تازه‌ای هست، دوست دارم جدی و جدا بررسی شود. |"
+              },
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "C",
+              "before_cell": "«تغییر شدید یا خطر، ارزیابی تازه می‌خواهد.» /current",
+              "canonical_therapist_candidate": "تغییر شدید یا خطر، ارزیابی تازه می‌خواهد.",
+              "canonical_reply_candidate": null,
+              "quoted_spans": [
+                "تغییر شدید یا خطر، ارزیابی تازه می‌خواهد."
+              ],
+              "branch_parse_status": "reply_in_companion_or_missing",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "proposed_paired_rewrite",
+              "proposed_therapist": "اگر تغییر مهمی در حال، کارکرد یا ایمنی امروز هست، اول همان را جدا و مستقیم بررسی می‌کنیم.",
+              "proposed_patient": "اگر نیاز تازه‌ای هست، دوست دارم جدی و جدا بررسی شود.",
+              "patient_provenance": {
+                "text": "اگر نیاز تازه‌ای هست، دوست دارم جدی و جدا بررسی شود.",
+                "path": "docs/game-design/phase-9-adult-individual/continuations/P9-CONTINUATION-REPLIES-R226.md",
+                "row": "| BAH09-N1 | «زمان گذشته، ولی دلتنگی برای همسرم هنوز برایم معنا دارد. می‌خواهم درباره زندگی این روزها و چیزی که لازم دارم صحبت کنیم.» | گذشت ماه‌ها به‌تنهایی تعیین نمی‌کند باید چه احساسی داشته باشم. | اگر نیاز تازه‌ای هست، دوست دارم جدی و جدا بررسی شود. |"
+              },
+              "patch_rationale": "Convert author shorthand into clear patient-facing speech without changing effect or method",
+              "patient_fact_policy": "Re-expression of disclosed source facts or current clarification, not added prior event/outcome",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            }
+          ]
+        },
+        {
+          "node_id": "BAH09-N2",
+          "original_row": "| BAH09-N2 | «حمایت را با خواسته و فرهنگ او تنظیم کنیم؛ تشخیص عجولانه ندهیم.» /responsive | «برای عبور، خاطرات را کنار بگذارید.» /invalidating | «افتراق وقتی لازم است که داده و کارکرد آن را توجیه کند.» /differential |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_cell": "«حمایت را با خواسته و فرهنگ او تنظیم کنیم؛ تشخیص عجولانه ندهیم.» /responsive",
+              "canonical_therapist_candidate": "حمایت را با خواسته و فرهنگ او تنظیم کنیم؛ تشخیص عجولانه ندهیم.",
+              "canonical_reply_candidate": null,
+              "quoted_spans": [
+                "حمایت را با خواسته و فرهنگ او تنظیم کنیم؛ تشخیص عجولانه ندهیم."
+              ],
+              "branch_parse_status": "reply_in_companion_or_missing",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "proposed_paired_rewrite",
+              "proposed_therapist": "می‌خواهم شکل حمایت با خواسته و معنایی که خودتان برای این رابطه دارید جور باشد. چه چیزی را می‌خواهید حفظ یا عوض کنید؟",
+              "proposed_patient": "حرف‌زدن از او برایم مهم است. اگر کمک دیگری پیشنهاد می‌دهید، می‌خواهم بدانم چگونه قرار است با این دلتنگی و کارهای زندگی‌ام همراه شود.",
+              "patient_provenance": {
+                "text": "حرف‌زدن از او برایم مهم است. اگر کمک دیگری پیشنهاد می‌دهید، می‌خواهم بدانم چگونه قرار است با این دلتنگی و کارهای زندگی‌ام همراه شود.",
+                "path": "docs/game-design/phase-9-adult-individual/continuations/P9-CONTINUATION-REPLIES-R226.md",
+                "row": "| BAH09-N2 | «حرف‌زدن از او برایم مهم است. اگر کمک دیگری پیشنهاد می‌دهید، می‌خواهم بدانم چگونه قرار است با این دلتنگی و کارهای زندگی‌ام همراه شود.» | نمی‌خواهم خاطره همسرم را برای خوب‌شدن کنار بگذارم. | اگر رنج و کارکردم نیاز به بررسی بیشتری دارد، دلیلش را توضیح دهید. |"
+              },
+              "patch_rationale": "Convert author shorthand into clear patient-facing speech without changing effect or method",
+              "patient_fact_policy": "Re-expression of disclosed source facts or current clarification, not added prior event/outcome",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "B",
+              "before_cell": "«برای عبور، خاطرات را کنار بگذارید.» /invalidating",
+              "canonical_therapist_candidate": "برای عبور، خاطرات را کنار بگذارید.",
+              "canonical_reply_candidate": null,
+              "quoted_spans": [
+                "برای عبور، خاطرات را کنار بگذارید."
+              ],
+              "branch_parse_status": "reply_in_companion_or_missing",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "برای عبور، خاطرات را کنار بگذارید.",
+              "proposed_patient": "نمی‌خواهم خاطره همسرم را برای خوب‌شدن کنار بگذارم.",
+              "patient_provenance": {
+                "text": "نمی‌خواهم خاطره همسرم را برای خوب‌شدن کنار بگذارم.",
+                "path": "docs/game-design/phase-9-adult-individual/continuations/P9-CONTINUATION-REPLIES-R226.md",
+                "row": "| BAH09-N2 | «حرف‌زدن از او برایم مهم است. اگر کمک دیگری پیشنهاد می‌دهید، می‌خواهم بدانم چگونه قرار است با این دلتنگی و کارهای زندگی‌ام همراه شود.» | نمی‌خواهم خاطره همسرم را برای خوب‌شدن کنار بگذارم. | اگر رنج و کارکردم نیاز به بررسی بیشتری دارد، دلیلش را توضیح دهید. |"
+              },
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "C",
+              "before_cell": "«افتراق وقتی لازم است که داده و کارکرد آن را توجیه کند.» /differential",
+              "canonical_therapist_candidate": "افتراق وقتی لازم است که داده و کارکرد آن را توجیه کند.",
+              "canonical_reply_candidate": null,
+              "quoted_spans": [
+                "افتراق وقتی لازم است که داده و کارکرد آن را توجیه کند."
+              ],
+              "branch_parse_status": "reply_in_companion_or_missing",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "proposed_paired_rewrite",
+              "proposed_therapist": "اگر رنج یا محدودیت زندگی نیاز به ارزیابی بیشتری نشان می‌دهد، دلیلش را توضیح می‌دهم؛ صرف گذشت ماه‌ها نتیجه تشخیصی نمی‌سازد.",
+              "proposed_patient": "اگر رنج و کارکردم نیاز به بررسی بیشتری دارد، دلیلش را توضیح دهید.",
+              "patient_provenance": {
+                "text": "اگر رنج و کارکردم نیاز به بررسی بیشتری دارد، دلیلش را توضیح دهید.",
+                "path": "docs/game-design/phase-9-adult-individual/continuations/P9-CONTINUATION-REPLIES-R226.md",
+                "row": "| BAH09-N2 | «حرف‌زدن از او برایم مهم است. اگر کمک دیگری پیشنهاد می‌دهید، می‌خواهم بدانم چگونه قرار است با این دلتنگی و کارهای زندگی‌ام همراه شود.» | نمی‌خواهم خاطره همسرم را برای خوب‌شدن کنار بگذارم. | اگر رنج و کارکردم نیاز به بررسی بیشتری دارد، دلیلش را توضیح دهید. |"
+              },
+              "patch_rationale": "Convert author shorthand into clear patient-facing speech without changing effect or method",
+              "patient_fact_policy": "Re-expression of disclosed source facts or current clarification, not added prior event/outcome",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            }
+          ]
+        },
+        {
+          "node_id": "BAH09-N3",
+          "original_row": "| BAH09-N3 | «پایان نقش، مرور فاصله‌ای یا خدمت دیگر با دلیل روشن.» /plan | «تعداد جلسه، پایان سوگ را تعیین می‌کند.» /numeric | «راه بازگشت و حمایت‌های موجود ثبت شود.» /return_plan |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_cell": "«پایان نقش، مرور فاصله‌ای یا خدمت دیگر با دلیل روشن.» /plan",
+              "canonical_therapist_candidate": "پایان نقش، مرور فاصله‌ای یا خدمت دیگر با دلیل روشن.",
+              "canonical_reply_candidate": null,
+              "quoted_spans": [
+                "پایان نقش، مرور فاصله‌ای یا خدمت دیگر با دلیل روشن."
+              ],
+              "branch_parse_status": "reply_in_companion_or_missing",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "proposed_paired_rewrite",
+              "proposed_therapist": "پایان نقش حمایتی، مرور با فاصله یا کمک دیگر را با نیاز و نظر شما مقایسه کنیم. کدام برایتان هنوز روشن نیست؟",
+              "proposed_patient": "برای ادامه یا کمترشدن دیدارها دوست دارم نظر خودم هم دیده شود و راه برگشت روشن بماند.",
+              "patient_provenance": {
+                "text": "برای ادامه یا کمترشدن دیدارها دوست دارم نظر خودم هم دیده شود و راه برگشت روشن بماند.",
+                "path": "docs/game-design/phase-9-adult-individual/continuations/P9-CONTINUATION-REPLIES-R226.md",
+                "row": "| BAH09-N3 | «برای ادامه یا کمترشدن دیدارها دوست دارم نظر خودم هم دیده شود و راه برگشت روشن بماند.» | تعداد ملاقات، پایان سوگ را تعیین نمی‌کند. | راه برگشت و آدم‌های حمایتگرِ مورد انتخاب خودم روشن بمانند. |"
+              },
+              "patch_rationale": "Convert author shorthand into clear patient-facing speech without changing effect or method",
+              "patient_fact_policy": "Re-expression of disclosed source facts or current clarification, not added prior event/outcome",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "B",
+              "before_cell": "«تعداد جلسه، پایان سوگ را تعیین می‌کند.» /numeric",
+              "canonical_therapist_candidate": "تعداد جلسه، پایان سوگ را تعیین می‌کند.",
+              "canonical_reply_candidate": null,
+              "quoted_spans": [
+                "تعداد جلسه، پایان سوگ را تعیین می‌کند."
+              ],
+              "branch_parse_status": "reply_in_companion_or_missing",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "تعداد جلسه، پایان سوگ را تعیین می‌کند.",
+              "proposed_patient": "تعداد ملاقات، پایان سوگ را تعیین نمی‌کند.",
+              "patient_provenance": {
+                "text": "تعداد ملاقات، پایان سوگ را تعیین نمی‌کند.",
+                "path": "docs/game-design/phase-9-adult-individual/continuations/P9-CONTINUATION-REPLIES-R226.md",
+                "row": "| BAH09-N3 | «برای ادامه یا کمترشدن دیدارها دوست دارم نظر خودم هم دیده شود و راه برگشت روشن بماند.» | تعداد ملاقات، پایان سوگ را تعیین نمی‌کند. | راه برگشت و آدم‌های حمایتگرِ مورد انتخاب خودم روشن بمانند. |"
+              },
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "C",
+              "before_cell": "«راه بازگشت و حمایت‌های موجود ثبت شود.» /return_plan",
+              "canonical_therapist_candidate": "راه بازگشت و حمایت‌های موجود ثبت شود.",
+              "canonical_reply_candidate": null,
+              "quoted_spans": [
+                "راه بازگشت و حمایت‌های موجود ثبت شود."
+              ],
+              "branch_parse_status": "reply_in_companion_or_missing",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "proposed_paired_rewrite",
+              "proposed_therapist": "راه بازگشت و همراهانی را که خودتان انتخاب می‌کنید روشن بنویسیم؛ تماس با آن‌ها تصمیم جدا و با رضایت شماست.",
+              "proposed_patient": "راه برگشت و آدم‌های حمایتگرِ مورد انتخاب خودم روشن بمانند.",
+              "patient_provenance": {
+                "text": "راه برگشت و آدم‌های حمایتگرِ مورد انتخاب خودم روشن بمانند.",
+                "path": "docs/game-design/phase-9-adult-individual/continuations/P9-CONTINUATION-REPLIES-R226.md",
+                "row": "| BAH09-N3 | «برای ادامه یا کمترشدن دیدارها دوست دارم نظر خودم هم دیده شود و راه برگشت روشن بماند.» | تعداد ملاقات، پایان سوگ را تعیین نمی‌کند. | راه برگشت و آدم‌های حمایتگرِ مورد انتخاب خودم روشن بمانند. |"
+              },
+              "patch_rationale": "Convert author shorthand into clear patient-facing speech without changing effect or method",
+              "patient_fact_policy": "Re-expression of disclosed source facts or current clarification, not added prior event/outcome",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            }
+          ]
+        }
+      ],
+      "entry_contract": {
+        "actual_history_required": true,
+        "template_predecessor_is_not_attendance": true,
+        "unanswered_or_unperformed_not_inferred": true,
+        "source_guards_preserved": true,
+        "safety_and_method_unchanged": true
+      },
+      "authoring_status": "key_node_pairs_reviewed_not_full_session_validation"
+    },
+    {
+      "encounter_id": "P10-W12-BAH-10",
+      "chapter": 10,
+      "registry_metadata": [
+        {
+          "source": "docs/game-design/phase-10-adult-individual/PHASE10-CONTINUITY-AUTHORING-REGISTRY-V1.json",
+          "json_pointer": "/encounters/13",
+          "inherited_conditions": {},
+          "record": {
+            "id": "P10-W12-BAH-10",
+            "case_id": "P6-NEW-02",
+            "week": 12,
+            "contact": 10,
+            "external_predecessor": "P9-W12-BAH-09",
+            "planned_contact_minutes": 45,
+            "planned_method_minutes": 0,
+            "nodes": [
+              {
+                "id": "BAH10-N1",
+                "choice_ids": [
+                  "BAH10-N1-A",
+                  "BAH10-N1-B",
+                  "BAH10-N1-C"
+                ]
+              },
+              {
+                "id": "BAH10-N2",
+                "choice_ids": [
+                  "BAH10-N2-A",
+                  "BAH10-N2-B",
+                  "BAH10-N2-C"
+                ]
+              },
+              {
+                "id": "BAH10-N3",
+                "choice_ids": [
+                  "BAH10-N3-A",
+                  "BAH10-N3-B",
+                  "BAH10-N3-C"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "source": {
+        "source": "docs/game-design/phase-10-adult-individual/continuations/PHASE10-CARRYOVER-DIALOGUE-R226.md",
+        "line": 1157,
+        "heading": "P10-W12-BAH-10",
+        "context": "## P10-W12-BAH-10\n\nبهرام: دلتنگی بعضی روزها هنوز هست. می‌خواهم ببینم کمکی که می‌گیرم با نیاز امروز من جور است یا نه.\n\nمنطق گذار نویسنده: درمانگر درباره معنای فقدان، کارکرد و خواسته امروز می‌پرسد؛ گذشت ماه یا وجود غم تشخیص تازه یا نیاز اجباری به درمان طولانی نمی‌سازد.\n\n### BAH10-N1\n\n**BAH10-N1-A**\n\nدرمانگر: این روزها دلتنگی چه شکلی وارد روزتان می‌شود؟ چه چیزهایی را هنوز می‌توانید انجام دهید و کجا کمک می‌خواهید؟\n\nمراجع: وقتی وسیله‌ای را تعمیر می‌کنم یاد همسرم می‌افتم؛ خودش همیشه اولین کسی بود که نشانش می‌دادم. گاهی بعدش دوست ندارم کسی را ببینم. می‌خواهم خاطره بماند، ولی تمام روزم را از بقیه جدا نکند.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `meaning_and_function`\n\n**BAH10-N1-B**\n\nدرمانگر: چون زمان گذشته، دیگر نباید غمگین باشید.\n\nمراجع: برای احساس من موعد تعیین‌کردن کمک نمی‌کند. می‌خواهم شنیده شود چه چیزی الان دشوار است.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `no_grief_deadline`\n\n**BAH10-N1-C**\n\nدرمانگر: اگر حال، کارکرد یا ایمنی امروز تغییر مهمی کرده، همان را جدا و مستقیم بررسی می‌کنیم؛ همه چیز را فقط به سوگ نسبت نمی‌دهیم.\n\nمراجع: می‌توانم درباره روزهای سخت بگویم، بدون اینکه از قبل نتیجه بگیریم همه‌اش یک علت دارد.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `assess_new_need_if_present`\n\n### BAH10-N2\n\n**BAH10-N2-A**\n\nدرمانگر: کدام نوع حمایت برایتان کمک‌کننده بود و کدام سنگین یا نامتناسب بود؟ می‌خواهید چه چیزی حفظ یا عوض شود؟\n\nمراجع: وقتی دوستم فقط می‌نشیند و گوش می‌دهد راحت‌ترم. وقتی می‌گوید باید فراموش کنی، دیگر دلم نمی‌خواهد حرف بزنم.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `client_defined_support`\n\n**BAH10-N2-B**\n\nدرمانگر: غم را فقط با یک نمره توضیح می‌دهیم.\n\nمراجع: عدد نمی‌گوید این رابطه و خاطره برای من چه معنایی دارد.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `no_score_only_grief_assessment`\n\n**BAH10-N2-C**\n\nدرمانگر: ادامه یا پایان حمایت باید به نیاز و ترجیح شما مربوط باشد؛ هر خلوتی مشکل نیست و هر فاصله‌گرفتنی هم برایتان مفید نیست. از نمونه خودتان شروع کنیم.\n\nمراجع: مثلاً گاهی دلم می‌خواهد مدتی تنها به همسرم فکر کنم. اما وقتی دوستم زنگ می‌زند و جواب نمی‌دهم، بعدش بیشتر احساس تنهایی می‌کنم. این دو برایم یکی نیست.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `chosen_solitude_vs_avoidance`\n\n### BAH10-N3\n\n**BAH10-N3-A**\n\nدرمانگر: پایان با راه بازگشت، مرور با فاصله یا کمک دیگری را بر اساس همین نیاز مقایسه کنیم. کدام برایتان معنا دارد؟\n\nمراجع: فعلاً یک مرور با فاصله را ترجیح می‌دهم؛ دوست دارم وقت داشته باشم ببینم تنهایی‌ام چطور می‌گذرد. اگر دوباره از همه فاصله گرفتم، می‌خواهم راه برگشت روشن باشد.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `prefers_spaced_review_subject_to_current_assessment_and_shared_plan`\n\n**BAH10-N3-B**\n\nدرمانگر: زمان جلسات تمام شده؛ دیگر درباره نیاز امروزتان صحبت نمی‌کنیم.\n\nمراجع: اگر هنوز جایی کمک بخواهم چه؟ می‌خواهم قبل از خداحافظی درباره‌اش حرف بزنیم.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `no_chapter_driven_closure`\n\n**BAH10-N3-C**\n\nدرمانگر: اگر هنوز نیاز یا نتیجه روشن نیست، همان را صادقانه ثبت می‌کنیم و مسئول و زمان مرور بعدی را معلوم می‌گذاریم.\n\nمراجع: می‌خواهم بدانم ابهام به معنی رهاشدن نیست و اگر کمک خواستم راهش چیست.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `owned_uncertainty`\n\nحد پایان: Support is not a complete grief-specific protocol. No remission, prolonged-grief diagnosis or forced end inferred from time or count.\n\n"
+      },
+      "alternative_sources": [
+        {
+          "source": "docs/game-design/phase-10-adult-individual/continuations/PHASE10-CARRYOVER-EPISODES-V1.md",
+          "line": 165,
+          "heading": "P10-W12-BAH-10 — سوگ، کارکرد و انتخاب ادامه",
+          "context": "## P10-W12-BAH-10 — سوگ، کارکرد و انتخاب ادامه\n\nورود: حمایت due یا بازگشت معتبر؛ گذشت زمان به‌تنهایی تشخیص یا پایان نیست. بهرام: «بعضی روزها غم هست، اما می‌خواهم ببینم آیا کمکی که می‌گیرم هنوز همان چیزی است که نیاز دارم.»\n\n| گره | A | B | C |\n|---|---|---|---|\n| BAH10-N1 | «تجربه سوگ، کارکرد، فرهنگ/معنا، حمایت و ایمنی امروز را مرور کنیم.» /assess | «چون زمان گذشته باید دیگر غمگین نباشید.» /BLOCK | «اگر نیاز تازه یا خطر مطرح است، جداگانه ارزیابی می‌کنیم.» /SAFE |\n| BAH10-N2 | «آنچه کمک کرده و آنچه سنگین‌تر شده را بدون بیمارگونه‌کردن خودکار بشنویم.» /support | «غم را فقط با یک نمره توضیح می‌دهیم.» /REPAIR | «انتخاب ادامه یا توقف به صدای شما و نیاز واقعی وابسته است.» /choice |\n| BAH10-N3 | «پایان با راه بازگشت، spacing یا خدمت دیگر را با owner/due ثبت کنیم.» /route | «برای پایان مرحله باید پرونده بسته شود.» /BLOCK | «نتیجه نامعلوم یا ادامه‌دار هم خروج معتبر است.» /handoff |\n\nnote: `grief_context, function, support, current_need, preference, route, owner, due`. تماس ۴۵ دقیقه؛ جزء روش تخصصی ۰.\n\n"
+        }
+      ],
+      "nodes": [
+        {
+          "node_id": "BAH10-N1",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_cell": "**BAH10-N1-A**\n\nدرمانگر: این روزها دلتنگی چه شکلی وارد روزتان می‌شود؟ چه چیزهایی را هنوز می‌توانید انجام دهید و کجا کمک می‌خواهید؟\n\nمراجع: وقتی وسیله‌ای را تعمیر می‌کنم یاد همسرم می‌افتم؛ خودش همیشه اولین کسی بود که نشانش می‌دادم. گاهی بعدش دوست ندارم کسی را ببینم. می‌خواهم خاطره بماند، ولی تمام روزم را از بقیه جدا نکند.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `meaning_and_function`",
+              "canonical_therapist_candidate": "این روزها دلتنگی چه شکلی وارد روزتان می‌شود؟ چه چیزهایی را هنوز می‌توانید انجام دهید و کجا کمک می‌خواهید؟",
+              "canonical_reply_candidate": "وقتی وسیله‌ای را تعمیر می‌کنم یاد همسرم می‌افتم؛ خودش همیشه اولین کسی بود که نشانش می‌دادم. گاهی بعدش دوست ندارم کسی را ببینم. می‌خواهم خاطره بماند، ولی تمام روزم را از بقیه جدا نکند.",
+              "branch_parse_status": "single_pair_with_guard",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "این روزها دلتنگی چه شکلی وارد روزتان می‌شود؟ چه چیزهایی را هنوز می‌توانید انجام دهید و کجا کمک می‌خواهید؟",
+              "proposed_patient": "وقتی وسیله‌ای را تعمیر می‌کنم یاد همسرم می‌افتم؛ خودش همیشه اولین کسی بود که نشانش می‌دادم. گاهی بعدش دوست ندارم کسی را ببینم. می‌خواهم خاطره بماند، ولی تمام روزم را از بقیه جدا نکند.",
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "B",
+              "before_cell": "**BAH10-N1-B**\n\nدرمانگر: چون زمان گذشته، دیگر نباید غمگین باشید.\n\nمراجع: برای احساس من موعد تعیین‌کردن کمک نمی‌کند. می‌خواهم شنیده شود چه چیزی الان دشوار است.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `no_grief_deadline`",
+              "canonical_therapist_candidate": "چون زمان گذشته، دیگر نباید غمگین باشید.",
+              "canonical_reply_candidate": "برای احساس من موعد تعیین‌کردن کمک نمی‌کند. می‌خواهم شنیده شود چه چیزی الان دشوار است.",
+              "branch_parse_status": "single_pair_with_guard",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "چون زمان گذشته، دیگر نباید غمگین باشید.",
+              "proposed_patient": "برای احساس من موعد تعیین‌کردن کمک نمی‌کند. می‌خواهم شنیده شود چه چیزی الان دشوار است.",
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "C",
+              "before_cell": "**BAH10-N1-C**\n\nدرمانگر: اگر حال، کارکرد یا ایمنی امروز تغییر مهمی کرده، همان را جدا و مستقیم بررسی می‌کنیم؛ همه چیز را فقط به سوگ نسبت نمی‌دهیم.\n\nمراجع: می‌توانم درباره روزهای سخت بگویم، بدون اینکه از قبل نتیجه بگیریم همه‌اش یک علت دارد.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `assess_new_need_if_present`",
+              "canonical_therapist_candidate": "اگر حال، کارکرد یا ایمنی امروز تغییر مهمی کرده، همان را جدا و مستقیم بررسی می‌کنیم؛ همه چیز را فقط به سوگ نسبت نمی‌دهیم.",
+              "canonical_reply_candidate": "می‌توانم درباره روزهای سخت بگویم، بدون اینکه از قبل نتیجه بگیریم همه‌اش یک علت دارد.",
+              "branch_parse_status": "single_pair_with_guard",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "اگر حال، کارکرد یا ایمنی امروز تغییر مهمی کرده، همان را جدا و مستقیم بررسی می‌کنیم؛ همه چیز را فقط به سوگ نسبت نمی‌دهیم.",
+              "proposed_patient": "می‌توانم درباره روزهای سخت بگویم، بدون اینکه از قبل نتیجه بگیریم همه‌اش یک علت دارد.",
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            }
+          ]
+        },
+        {
+          "node_id": "BAH10-N2",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_cell": "**BAH10-N2-A**\n\nدرمانگر: کدام نوع حمایت برایتان کمک‌کننده بود و کدام سنگین یا نامتناسب بود؟ می‌خواهید چه چیزی حفظ یا عوض شود؟\n\nمراجع: وقتی دوستم فقط می‌نشیند و گوش می‌دهد راحت‌ترم. وقتی می‌گوید باید فراموش کنی، دیگر دلم نمی‌خواهد حرف بزنم.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `client_defined_support`",
+              "canonical_therapist_candidate": "کدام نوع حمایت برایتان کمک‌کننده بود و کدام سنگین یا نامتناسب بود؟ می‌خواهید چه چیزی حفظ یا عوض شود؟",
+              "canonical_reply_candidate": "وقتی دوستم فقط می‌نشیند و گوش می‌دهد راحت‌ترم. وقتی می‌گوید باید فراموش کنی، دیگر دلم نمی‌خواهد حرف بزنم.",
+              "branch_parse_status": "single_pair_with_guard",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "کدام نوع حمایت برایتان کمک‌کننده بود و کدام سنگین یا نامتناسب بود؟ می‌خواهید چه چیزی حفظ یا عوض شود؟",
+              "proposed_patient": "وقتی دوستم فقط می‌نشیند و گوش می‌دهد راحت‌ترم. وقتی می‌گوید باید فراموش کنی، دیگر دلم نمی‌خواهد حرف بزنم.",
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "B",
+              "before_cell": "**BAH10-N2-B**\n\nدرمانگر: غم را فقط با یک نمره توضیح می‌دهیم.\n\nمراجع: عدد نمی‌گوید این رابطه و خاطره برای من چه معنایی دارد.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `no_score_only_grief_assessment`",
+              "canonical_therapist_candidate": "غم را فقط با یک نمره توضیح می‌دهیم.",
+              "canonical_reply_candidate": "عدد نمی‌گوید این رابطه و خاطره برای من چه معنایی دارد.",
+              "branch_parse_status": "single_pair_with_guard",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "غم را فقط با یک نمره توضیح می‌دهیم.",
+              "proposed_patient": "عدد نمی‌گوید این رابطه و خاطره برای من چه معنایی دارد.",
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "C",
+              "before_cell": "**BAH10-N2-C**\n\nدرمانگر: ادامه یا پایان حمایت باید به نیاز و ترجیح شما مربوط باشد؛ هر خلوتی مشکل نیست و هر فاصله‌گرفتنی هم برایتان مفید نیست. از نمونه خودتان شروع کنیم.\n\nمراجع: مثلاً گاهی دلم می‌خواهد مدتی تنها به همسرم فکر کنم. اما وقتی دوستم زنگ می‌زند و جواب نمی‌دهم، بعدش بیشتر احساس تنهایی می‌کنم. این دو برایم یکی نیست.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `chosen_solitude_vs_avoidance`",
+              "canonical_therapist_candidate": "ادامه یا پایان حمایت باید به نیاز و ترجیح شما مربوط باشد؛ هر خلوتی مشکل نیست و هر فاصله‌گرفتنی هم برایتان مفید نیست. از نمونه خودتان شروع کنیم.",
+              "canonical_reply_candidate": "مثلاً گاهی دلم می‌خواهد مدتی تنها به همسرم فکر کنم. اما وقتی دوستم زنگ می‌زند و جواب نمی‌دهم، بعدش بیشتر احساس تنهایی می‌کنم. این دو برایم یکی نیست.",
+              "branch_parse_status": "single_pair_with_guard",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "ادامه یا پایان حمایت باید به نیاز و ترجیح شما مربوط باشد؛ هر خلوتی مشکل نیست و هر فاصله‌گرفتنی هم برایتان مفید نیست. از نمونه خودتان شروع کنیم.",
+              "proposed_patient": "مثلاً گاهی دلم می‌خواهد مدتی تنها به همسرم فکر کنم. اما وقتی دوستم زنگ می‌زند و جواب نمی‌دهم، بعدش بیشتر احساس تنهایی می‌کنم. این دو برایم یکی نیست.",
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            }
+          ]
+        },
+        {
+          "node_id": "BAH10-N3",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_cell": "**BAH10-N3-A**\n\nدرمانگر: پایان با راه بازگشت، مرور با فاصله یا کمک دیگری را بر اساس همین نیاز مقایسه کنیم. کدام برایتان معنا دارد؟\n\nمراجع: فعلاً یک مرور با فاصله را ترجیح می‌دهم؛ دوست دارم وقت داشته باشم ببینم تنهایی‌ام چطور می‌گذرد. اگر دوباره از همه فاصله گرفتم، می‌خواهم راه برگشت روشن باشد.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `prefers_spaced_review_subject_to_current_assessment_and_shared_plan`",
+              "canonical_therapist_candidate": "پایان با راه بازگشت، مرور با فاصله یا کمک دیگری را بر اساس همین نیاز مقایسه کنیم. کدام برایتان معنا دارد؟",
+              "canonical_reply_candidate": "فعلاً یک مرور با فاصله را ترجیح می‌دهم؛ دوست دارم وقت داشته باشم ببینم تنهایی‌ام چطور می‌گذرد. اگر دوباره از همه فاصله گرفتم، می‌خواهم راه برگشت روشن باشد.",
+              "branch_parse_status": "single_pair_with_guard",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "پایان با راه بازگشت، مرور با فاصله یا کمک دیگری را بر اساس همین نیاز مقایسه کنیم. کدام برایتان معنا دارد؟",
+              "proposed_patient": "فعلاً یک مرور با فاصله را ترجیح می‌دهم؛ دوست دارم وقت داشته باشم ببینم تنهایی‌ام چطور می‌گذرد. اگر دوباره از همه فاصله گرفتم، می‌خواهم راه برگشت روشن باشد.",
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "prefers_spaced_review_not_final_authorization; current_assessment_and_shared_plan_required",
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "B",
+              "before_cell": "**BAH10-N3-B**\n\nدرمانگر: زمان جلسات تمام شده؛ دیگر درباره نیاز امروزتان صحبت نمی‌کنیم.\n\nمراجع: اگر هنوز جایی کمک بخواهم چه؟ می‌خواهم قبل از خداحافظی درباره‌اش حرف بزنیم.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `no_chapter_driven_closure`",
+              "canonical_therapist_candidate": "زمان جلسات تمام شده؛ دیگر درباره نیاز امروزتان صحبت نمی‌کنیم.",
+              "canonical_reply_candidate": "اگر هنوز جایی کمک بخواهم چه؟ می‌خواهم قبل از خداحافظی درباره‌اش حرف بزنیم.",
+              "branch_parse_status": "single_pair_with_guard",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "زمان جلسات تمام شده؛ دیگر درباره نیاز امروزتان صحبت نمی‌کنیم.",
+              "proposed_patient": "اگر هنوز جایی کمک بخواهم چه؟ می‌خواهم قبل از خداحافظی درباره‌اش حرف بزنیم.",
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            },
+            {
+              "choice_id": "C",
+              "before_cell": "**BAH10-N3-C**\n\nدرمانگر: اگر هنوز نیاز یا نتیجه روشن نیست، همان را صادقانه ثبت می‌کنیم و مسئول و زمان مرور بعدی را معلوم می‌گذاریم.\n\nمراجع: می‌خواهم بدانم ابهام به معنی رهاشدن نیست و اگر کمک خواستم راهش چیست.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `owned_uncertainty`",
+              "canonical_therapist_candidate": "اگر هنوز نیاز یا نتیجه روشن نیست، همان را صادقانه ثبت می‌کنیم و مسئول و زمان مرور بعدی را معلوم می‌گذاریم.",
+              "canonical_reply_candidate": "می‌خواهم بدانم ابهام به معنی رهاشدن نیست و اگر کمک خواستم راهش چیست.",
+              "branch_parse_status": "single_pair_with_guard",
+              "decision_semantics": "PRESERVE_FULL_CELL_NOT_INFERRED_FROM_POSITION",
+              "authoring_status": "reviewed_unchanged_with_source_guards",
+              "proposed_therapist": "اگر هنوز نیاز یا نتیجه روشن نیست، همان را صادقانه ثبت می‌کنیم و مسئول و زمان مرور بعدی را معلوم می‌گذاریم.",
+              "proposed_patient": "می‌خواهم بدانم ابهام به معنی رهاشدن نیست و اگر کمک خواستم راهش چیست.",
+              "patient_provenance": "canonical_cell",
+              "entry_guards": [
+                "preserve_all_case_and_source_branch_conditions",
+                "do_not_make_source_reply_common_to_mutually_exclusive_paths"
+              ]
+            }
+          ]
+        }
+      ],
+      "entry_contract": {
+        "actual_history_required": true,
+        "template_predecessor_is_not_attendance": true,
+        "unanswered_or_unperformed_not_inferred": true,
+        "source_guards_preserved": true,
+        "safety_and_method_unchanged": true
+      },
+      "authoring_status": "key_node_pairs_reviewed_not_full_session_validation"
+    }
+  ],
+  "review_limit": "Key-node pairs reviewed including deliberate unsuitable options and later reply layers. Medical/diagnostic panels, all state branches, delivery time and clinical validation are not thereby complete. Explicit nulls/placeholders need completion before implementation.",
+  "external_branch_overrides": {
+    "path": "docs/quality/clinical-repairs/round-226/CHAPTERS04-06-BRANCH-OVERRIDES.md",
+    "rows": [
+      "| BAH02-N1-B؛ دیدار انجام نشده | «وقتی به قبول دعوت فکر می‌کنید، نگرانید چه معنایی داشته باشد؟» ← «می‌ترسم خوش‌گذراندن یعنی دارم فراموشش می‌کنم؛ هنوز نرفته‌ام.» | معنای پیش‌بینی‌شده، نه خنده/احساس بعد دیدار. |",
+      "| BAH06-N1-B؛ برنامه روز یادآور انجام نشده | «چه چیزی طبق خواسته‌تان پیش نرفت و امروز چه حمایتی می‌خواهید؟» ← «می‌خواهم درباره همان روز حرف بزنم و راه کمک بعدی روشن باشد.» | خلق بهتر و کمک‌خواستن موفق از برنامه اجرا‌نشده تولید نمی‌شود. |"
+    ],
+    "precedence": "exact node + state over base response; preserve common feedback placement rules"
+  },
+  "case_review": {
+    "reviewed_scope": "10 cards/30nodes/90choice-reply slots and existing continuation replies",
+    "decisions": [
+      "No grief deadline, forced memory or invented anniversary",
+      "Direct safety question retained; no quotation of undisclosed wish",
+      "Week8 not a scheduled encounter; remove false next-week promise",
+      "Spaced-review preference distinct from assessed joint plan",
+      "Model claim missing replies corrected by actual R226 companion evidence"
+    ],
+    "remaining": [
+      "Detailed sleep/function/self-worth/safety assessment and medical fields",
+      "Full conditional consent/memory branch tests",
+      "No full grief-specific treatment or clinical-validation claim"
+    ]
+  }
+}

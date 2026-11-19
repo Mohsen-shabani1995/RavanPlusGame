@@ -1,0 +1,43 @@
+import json,hashlib
+from pathlib import Path
+BASE=Path('docs/content-revision/round-239'); O=BASE/'sources/rewrites'
+patches=json.loads((O/'NIMA-SAMAN-SHIVA-TARGETED-PATCHES.json').read_text(encoding='utf-8'))
+units=json.loads((O/'VARIANT-READ-UNITS.json').read_text(encoding='utf-8'))
+coverage={'revision':'R239','status':'independent editorial reading; not clinical validation or dynamic execution proof','reviewer':'scientific_source_map','cases':[],'variant_unique_strings_read':len(units),'variant_occurrences':sum(len(x['uses'])for x in units),'additional_referral_read':'P4-SHI-ACTIVE-D54-Q06: five mutually exclusive referral alternatives, fifteen option/reply pairs','scope_limit':'All supplied spoken main dialogue read; 588 deduplicated entry, task, consent, practice and exit strings separately read. Source supervision explanations read selectively, not all independently clinically validated. Missing original replies in NIM21–23 were identified as missing and newly authored, not represented as historical source content.','protected':['method','dose','safety','quality/effect','actual-history'],'integration_pending':True}
+for case in ['P3-REF-01','P3-NEW-01','CASE-P2-03-SHIVA']:
+ p=BASE/'consultation-inputs'/f'{case}.json';d=json.loads(p.read_text(encoding='utf-8'))
+ coverage['cases'].append({'case_id':case,'input_sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'encounters':[{'id':x['encounter_id'],'spoken_dialogue_read':True,'clinical_validation':False,'dynamic_branches_tested':False}for x in d['planned_encounters']]})
+(O/'READ-COVERAGE.json').write_text(json.dumps(coverage,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+# Indexes below refer to zero-based issues in the unchanged model responses. No model pointer is applied blindly.
+rules={
+'06-p3-ref-01-01':{0:('accepted_modified','اصلاح عبارت مدت روزانه؛ لنگر دقیق در بسته دقیق بازنویسی.'),3:('accepted','نماینده به نمونه برای زبان روشن؛ روش ثابت.'),4:('rejected','حذف فقط یک بار می‌تواند بسامد توافق قبلی را تغییر دهد؛ نگارش نباید دوز را حذف کند.')},
+'06-p3-ref-01-03':{0:('rejected_model_after_own_fix','پیشنهاد مدل شرط منفی ناسازگار دارد؛ اصلاح مستقل و روشن در بسته اعمال شد.'),3:('rejected','فقط با خستگی بیشتر رابطه علّی انحصاری تازه می‌سازد.'),4:('accepted_modified','انتظار اضطراب صفر به زبان طبیعی بیان شد.'),6:('rejected','همان اندازه سخت ماندن شدت ثابتِ اثبات‌نشده می‌سازد.'),9:('accepted_modified','تغییر واقعی ساعت از وارسی جدا می‌ماند؛ پاسخ مستقل کوتاه‌تر است.')},
+'06-p3-ref-01-05':{9:('accepted_modified','واژه ledger باید به یادداشت دریافت واقعی درمان ترجمه شود؛ تغییر روش نیست.'),10:('accepted_modified','hierarchy باید با زبان روشن فهرست پله‌های توافق‌شده گفته شود؛ نه تغییر پله/دامنه.')},
+'06-p3-new-01-01':{0:('retained_source_pending_history_reconciliation','جزئیات زمان‌های سابقه فقط با پرونده مستند قابل افزودن است؛ این بسته همان متن فعلی را نگه می‌دارد.'),1:('not_applied_safety_history','افزودن بسامد فکر مرگ نیاز به تطبیق منبع دقیق دارد؛ منطق ایمنی فعلی تغییر نکرد.'),2:('rejected','نبود سابقه اقدام از نبود اطلاعات نتیجه نمی‌شود؛ ناشناخته باید ناشناخته بماند.'),4:('retained','گزینه نامناسب عمدی است؛ جایگزین، شرط خطای آموزشی را عوض می‌کند.')},
+'06-p3-new-01-03':{2:('accepted_issue_own_fix','پاسخ قبل از تمرین نتیجه‌گیری زودرس و نفی گیج‌کننده داشت؛ به هدفِ یادگرفتن تبدیل شد، نه ادعای آموختن.')},
+'06-p3-new-01-05':{},
+'06-case-p2-03-shiva-01':{3:('retained','افزودن ثبت تغییرات پزشکی تکلیف تازه است و برای ویرایش گفتار لازم نیست.'),11:('rejected','ندیدن ساعت با نامعلوم‌بودن برآورد صبحگاهی یکسان نیست؛ نباید وارسی ساعت تقویت شود.')},
+'06-case-p2-03-shiva-04':{4:('accepted_issue_own_fix','واکنش درباره خواب‌آلودگی و تعادل شرطی و انسانی شد؛ وضعیت جسمی تازه فرض نشد.'),9:('accepted_modified','تفاوت شب کاری و شب آزاد به زبان مراجع روشن شد.'),10:('rejected','مراجع نباید درس کامل نبودن پروتکل CBT-I یا ممیزی تعداد جلسات را بیان کند.')},
+'06-case-p2-03-shiva-06':{0:('rejected','گسترش guard پایه، شاخه بی‌پاسخ را با پذیرش خدمت مخلوط می‌کند؛ شاخه‌های جایگزین مستقل موجودند.'),1:('rejected','شاخه requested_unanswered شرط requestLogged=true دارد؛ وضعیت requestLogged=false خودکار عضو آن نیست.'),2:('accepted_modified','بازخورد به انتخاب واقعی و خطای نسبت‌دادن پذیرش از سکوت وصل شد.'),3:('accepted_modified','بازخورد ناشناخته به بررسی منبع و حفظ عدم قطعیت وصل شد.'),4:('accepted_modified','بازخورد اختصاصی محدودکردن مسئله.'),5:('accepted_modified','بازخورد اختصاصی تقلیل مشکل به کار.'),6:('accepted_modified','بازخورد اختصاصی رد کلی یادداشت.'),7:('accepted_modified','بازخورد اختصاصی گسترش بی‌هدف جزئیات.'),8:('accepted_modified','بازخورد اختصاصی شرط آرامش کامل.'),9:('accepted_modified','بازخورد اختصاصی برچسب موفقیت بدون شاهد.')}
+}
+conflict_notes={
+'06-p3-ref-01-05':'ارجاع شستن دست در گزینه غلط NIMF با پرونده وارسی تناسب نداشت؛ در اصلاح مستقل به وارسی پوشه تبدیل شده و غلط‌بودن گزینه حفظ است. تقدم متن تفصیلی R226 بر جدول تاریخی باید در ادغام رعایت شود.',
+'06-p3-new-01-05':'تاریخ P5روز4 در موعد قبلی و اسلات روز5 نیاز به تطبیق تقویم دارد؛ دوز عوض نشده. predecessor تهی به‌تنهایی شکست پیوستگی نیست وقتی قانون آخرین تماس واقعی وجود دارد. برنامه ایمنی و تماس همان‌روز SAM15 از متن جاری R226 است و به علت نبود در case bible حذف نمی‌شود. دانسته‌های شاخه انتخاب‌نشده نباید به شاخه دیگر منتقل شوند.',
+'06-case-p2-03-shiva-01':'عبارت ماه بعد به‌تنهایی فاصله35روز را اثبات نمی‌کند. فاصله از روز واقعی دو فصل محاسبه شود. محدودیت پزشکی/ایمنی موجود حفظ است.',
+'06-case-p2-03-shiva-04':'شروع طبیعی پیش از مرور تکلیف تضاد بالینی نیست. شاخه موعد تأییدنشده/ردشده باید در اجرا از وضعیت واقعی انتخاب شود؛ این هشدار آزمون است، نه اثبات باگ از متن پایه.',
+'06-case-p2-03-shiva-06':'گزینه بازگشت قطعی بی‌خوابی در SHI9 گزینه نامناسب آموزشی است، نه تشخیص قطعی راوی؛ حذف آن به‌عنوان تناقض درست نیست. شاخه‌های ارجاع جدا باید مطابق when خود اجرا شوند.',
+'06-p3-new-01-03':'یادآوری‌های مدل درباره رضایت و اجرای واقعی عمدتاً قواعد موجودند؛ اجرای شاخه‌ها جدا باید آزموده شود.'}
+reports=[]
+for p in sorted(Path('reports/round-239/deepseek').glob('06-*.json')):
+ outer=json.loads(p.read_text(encoding='utf-8')); raw=outer['response'];r,end=json.JSONDecoder().raw_decode(raw); key=p.stem
+ issues=[]
+ for i,x in enumerate(r.get('issues',[])):
+  same=x.get('before')==x.get('after')
+  status,reason=rules.get(key,{}).get(i,('no_change' if same else 'retained','متن قبل و بعد یکی است؛ تغییر محسوب نمی‌شود.' if same else 'پیشنهاد بررسی شد؛ متن موجود حفظ شد چون عمدتاً توضیح اضافه/لحن معلم‌وار مراجع است و اصلاح ضروری یا شاهد تازه‌ای ایجاد نمی‌کند.'))
+  issues.append({'issue_index':i,'encounter_id':x.get('encounter_id'),'node_id':x.get('node_id'),'decision':status,'reason':reason,'model_pointer_applied':False})
+ reports.append({'file':p.as_posix(),'sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'case_id':r.get('case_id'),'model_reviewed_ids':r.get('reviewed_ids'),'issues':issues,'continuity_conflicts_reviewed':len(r.get('continuity_conflicts',[])),'conflict_adjudication':conflict_notes.get(key,'قواعد حفظ تاریخچه واقعی، رضایت و تقدم منبع جاری رعایت شود؛ تغییر روش/دوز/ایمنی از این گزارش پذیرفته نشده است.'),'parse_tail_present':bool(raw[end:].strip()),'parse_note':'First complete JSON object parsed; trailing malformed continuation retained in original report, not executed.' if raw[end:].strip() else None})
+out={'status':'human-authored model-advice adjudication; not clinical validation','scope':'Only nine indexed model shards; not a claim that DeepSeek read all55 encounter routes. Independent source reading has its separate ledger.','reports':reports,'exact_editorial_patch_file':'NIMA-SAMAN-SHIVA-TARGETED-PATCHES.json','clinical_rules_changed':False}
+(O/'DEEPSEEK-06-ADJUDICATION.json').write_text(json.dumps(out,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+md=['# مرور نیما، سامان و شیوا در دور۲۳۹','','متن گفتاری موجود در۵۵ کارت خوانده شد؛۵۸۸ متن یکتای ورود، رضایت، تمرین، تکلیف و خاتمه نیز جدا بررسی شد. متن سوپرویژن موجود به‌صورت انتخابی بررسی شده؛ این بسته ادعای تأیید بالینی مستقل یا آزمون تمام حالت‌های اجرای بازی ندارد.','',f"{len(patches["patches"])} جایگزینی با لنگر دقیق و حفظ نسخه قبلی تهیه شد. برای نیما۲۱تا۲۳، پاسخ‌های غایب و۹گره تکمیلی نوشته شده‌اند؛ مجموع۵۴جفت گفتار این بسته جدید، با برچسب جزئیات داستانی همین صحنه ثبت است. اینها اجرای واقعی ERP یا سابقه انجام تمرین نیستند.",'','۹خروجی دیپ‌سیک بررسی و پیشنهادهای فاقد شاهد رد شدند؛ از جمله ساختن نبود سابقه اقدام برای سامان، گسترش نادرست شرط ارجاع شیوا، و نسبت‌دادن بهبود/شدت بدون شاهد. مدت، روش و منطق ایمنی عوض نشده‌اند.','','جزئیات: READ-COVERAGE.json، DEEPSEEK-06-ADJUDICATION.json و NIMA-21-23-CURRENT-SCENE-PACKAGE.json.']
+(O/'READ-COVERAGE.md').write_text('\n'.join(md)+'\n',encoding='utf-8')
+print(json.dumps({'encounters':sum(len(x['encounters'])for x in coverage['cases']),'variants':len(units),'model_reports':len(reports)}))

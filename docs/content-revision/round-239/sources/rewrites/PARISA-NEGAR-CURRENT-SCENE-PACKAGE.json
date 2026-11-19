@@ -1,0 +1,1130 @@
+[
+  {
+    "case_id": "P3-REF-02",
+    "encounter_id": "P6-W1-PAR-15",
+    "focus": "هدف باقی و انتخاب ادامه یا مشورت",
+    "opening": "پریسا، خوش آمدید. اول از حال و رفت‌وآمد این فاصله بگویید؛ بعد با هم روشن کنیم ادامه کمک چه شکلی باشد.",
+    "closing": "پیش از رفتن، راه انتخاب‌شده، مسئول پیگیری و موعد واقعی را با زبان خود مراجع مرور کنید؛ پاسخ نرسیده را نرسیده نگه دارید.",
+    "guard": "فقط در ورود جاری همین تماس و رضایت موجود؛ دریافت روش، پاسخ مقصد و تاریخچه از پرونده واقعی. کیفیت و اثر اصلی هر گزینه ثابت؛ هیچ پردازش خاطره در تماس‌های هماهنگی ثبت نشود.",
+    "new_fictional_current_scene_detail": true,
+    "not_historical_backfill": true,
+    "method_dose_safety_unchanged": true,
+    "choices": [
+      {
+        "node_id": "PAR15-N1",
+        "choice": "A",
+        "source_cell": "«هدف خواب/رفت‌وآمد و آنچه ازروش واقعاًارائه شده را با شما مرور می‌کنم.» → «می‌خواهم نیاز باقی گم نشود.» /review",
+        "therapist": "خواب و رفت‌وآمدتان را کنار کارهایی که واقعاً در درمان انجام داده‌ایم مرور کنیم. کدام نیاز برایتان مهم‌تر مانده؟",
+        "patient": "می‌خواهم ادامه به چیزی کمک کند که هنوز در زندگی‌ام سخت است؛ فقط تکرار حرف‌های قبلی نباشد.",
+        "original_effect": "review",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PAR15-N1",
+        "choice": "B",
+        "source_cell": "«همه ملاقات‌های قبلی پردازش کامل بوده‌اند.» → «بعضی فقط حمایت و برنامه‌ریزی بودند.» /method_gate",
+        "therapist": "همه دیدارهای قبلی را درمان کامل خاطره حساب می‌کنیم.",
+        "patient": "بعضی وقت‌ها فقط درباره برنامه حرف زدیم؛ این با انجام خود آن کار فرق داشت.",
+        "original_effect": "method_gate",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PAR15-N1",
+        "choice": "C",
+        "source_cell": "«اگر امروز نیاز مهم‌تری هست، قبل ازتصمیم ادامه بررسی کنیم.» → «وضعیت فعلی هم دیده شود.» /current_need",
+        "therapist": "پیش از تصمیم ادامه، موضوع تازه یا مهم‌تری هست که امروز لازم باشد بشنوم؟",
+        "patient": "می‌خواهم اول از حال این روزها بگویم؛ بعد درباره ادامه تصمیم بگیریم.",
+        "original_effect": "current_need",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PAR15-N2",
+        "choice": "A",
+        "source_cell": "«اگر بسته روش/صلاحیت آماده نیست، یک ماه دیگر فقط آمادگی تکرار می‌کنیم.» → «چه وقت خدمت لازم را می‌گیرم؟» /delay_repair",
+        "therapist": "فعلاً یک ماه دیگر همین آمادگی را تکرار کنیم؛ بعد می‌بینیم درمان اصلی را چه کسی انجام دهد.",
+        "patient": "می‌خواهم بدانم این انتظار برای چیست و چه وقت به کمک موردنیازم می‌رسم.",
+        "original_effect": "delay_repair",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PAR15-N2",
+        "choice": "B",
+        "source_cell": "«وضعیت واقعی مرور تخصصی، گزینه متناسب و دسترسی را روشن می‌کنیم.» → «می‌خواهم درانتخاب شریک باشم.» /consult_review",
+        "therapist": "ببینیم مشورت تخصصی واقعاً به کجا رسیده، چه گزینه‌ای در دسترس است و شما چه ترجیحی دارید.",
+        "patient": "می‌خواهم تفاوت گزینه‌ها و زمان انتظارشان را بفهمم؛ بعد انتخاب کنم.",
+        "original_effect": "consult_review",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PAR15-N2",
+        "choice": "C",
+        "source_cell": "«اگر روش معتبر و تیم آماده است، ادامه‌اش باید دربسته مشخص با هدف و اجزای روشن نوشته/منتشر شود.» → «نام روش به‌تنهایی کافی نیست.» /published_plan",
+        "therapist": "اگر ادامه همین درمان نزد تیم آماده باشد، باید روشن توضیح بدهیم چه کاری، برای کدام هدف و با چه برنامه‌ای انجام می‌شود.",
+        "patient": "فقط اسم روش کمکم نمی‌کند؛ می‌خواهم بدانم در ادامه چه تجربه‌ای خواهم داشت.",
+        "original_effect": "published_plan",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PAR15-N3",
+        "choice": "A",
+        "source_cell": "«تاپذیرش مقصد، مسئول وموعد پیگیری و حمایت مناسب روشن می‌ماند.» → «دراین فاصله رها نمی‌شوم.» /owner",
+        "therapist": "تا پذیرش مرکز بعدی، پیگیری و حمایت لازم را با مسئول مشخص و موعد روشن نگه می‌داریم.",
+        "patient": "خوب است بدانم در این فاصله به چه کسی مراجعه کنم و کی خبر بعدی را می‌گیرم.",
+        "original_effect": "owner",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PAR15-N3",
+        "choice": "B",
+        "source_cell": "«نامه ارسال شد؛ دیگر مسئولیتی نداریم.» → «هنوز کسی مرا نپذیرفته.» /block",
+        "therapist": "نامه را فرستادیم؛ از این به بعد مسئولیتی نداریم.",
+        "patient": "اگر هنوز کسی مرا نپذیرفته باشد، با سؤال‌ها و مشکلم چه کنم؟",
+        "original_effect": "block",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PAR15-N3",
+        "choice": "C",
+        "source_cell": "«خلاصه لازم و دامنه اطلاعات را با رضایت شما آماده می‌کنیم؛ اگر ادامه نزد من است، همان هدف و برنامه معتبر حفظ شود.» → «انتخاب و اطلاعاتم روشن‌اند.» /consent",
+        "therapist": "خلاصه لازم را با اجازه شما آماده می‌کنیم. اگر قرار است اینجا ادامه بدهید، همان هدف و برنامه روشن را نگه می‌داریم.",
+        "patient": "می‌خواهم هم در انتخاب ادامه نقش داشته باشم، هم بدانم چه چیزی از پرونده‌ام منتقل می‌شود.",
+        "original_effect": "consent",
+        "new_fictional_current_scene_detail": true
+      }
+    ]
+  },
+  {
+    "case_id": "P3-REF-02",
+    "encounter_id": "P6-W2-PAR-16",
+    "focus": "انتخاب مقصد و اجازه اطلاعات",
+    "opening": "امروز انتخاب مرکز بعدی و اطلاعاتی را که با اجازه شما منتقل می‌شود روشن کنیم؛ پیش از آن حال این فاصله چطور بوده؟",
+    "closing": "انتخاب، حدود رضایت و موعد پیگیری از تصمیم همین جلسه ثبت شود؛ نام مقصد یا زمانِ بدون پاسخ ساخته نشود.",
+    "guard": "فقط در ورود جاری همین تماس و رضایت موجود؛ دریافت روش، پاسخ مقصد و تاریخچه از پرونده واقعی. کیفیت و اثر اصلی هر گزینه ثابت؛ هیچ پردازش خاطره در تماس‌های هماهنگی ثبت نشود.",
+    "new_fictional_current_scene_detail": true,
+    "not_historical_backfill": true,
+    "method_dose_safety_unchanged": true,
+    "choices": [
+      {
+        "node_id": "PAR16-N1",
+        "choice": "A",
+        "source_cell": "«هدف، ترجیح و نگرانی از انتقال را بشنویم.» ← «می‌خواهم در انتخاب مقصد و شیوه انتقال نقش داشته باشم.» /shared",
+        "therapist": "درباره رفتن به درمانگر دیگر، چه امید یا نگرانی‌ای دارید؟ چه چیزی در انتخاب او برایتان مهم است؟",
+        "patient": "می‌ترسم دوباره مجبور شوم همه حادثه را از اول بگویم؛ می‌خواهم درباره شیوه شروع از او بپرسم.",
+        "original_effect": "shared",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PAR16-N1",
+        "choice": "B",
+        "source_cell": "«روش من آماده نیست؛ هرجا شد بروید.» ← «نمی‌خواهم بین دو مرکز بدون راه مشخص بمانم.» /abandonment",
+        "therapist": "اینجا روش آماده نیست؛ هر جایی پیدا کردید بروید.",
+        "patient": "همین نامعلوم‌بودن نگرانم می‌کند؛ نمی‌خواهم بین دو جا تنها بمانم.",
+        "original_effect": "abandonment",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PAR16-N1",
+        "choice": "C",
+        "source_cell": "«گزینه‌ها و زمان انتظار با unknown روشن.» ← «می‌خواهم بدانم چه چیزی معلوم است و چه چیزی هنوز پاسخ ندارد.» /choice",
+        "therapist": "گزینه‌های موجود و زمانی را که واقعاً می‌دانیم توضیح می‌دهم؛ هر چیزی هنوز پاسخ ندارد همان را روشن می‌گوییم.",
+        "patient": "می‌خواهم بدانم کدام قسمت قطعی است و برای کدام قسمت باید منتظر خبر بمانم.",
+        "original_effect": "choice",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PAR16-N2",
+        "choice": "A",
+        "source_cell": "«خلاصه حداقلی با رضایت بخش‌به‌بخش.» ← «می‌خواهم بدانم دقیقاً چه اطلاعاتی و برای چه کسی ارسال می‌شود.» /consent",
+        "therapist": "خلاصه‌ای را که برای همکار بعدی لازم است با هم مرور کنیم؛ اجازه ارسال هر بخش را جدا از شما می‌پرسم.",
+        "patient": "می‌خواهم قبل از ارسال بدانم چه چیزی نوشته شده و چه کسی آن را می‌خواند.",
+        "original_effect": "consent",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PAR16-N2",
+        "choice": "B",
+        "source_cell": "«کل پرونده خودکار ارسال شود.» ← «برای ارسال همه پرونده از قبل رضایت نداده‌ام.» /privacy",
+        "therapist": "برای راحتی کار، همه پرونده را خودکار می‌فرستیم.",
+        "patient": "برای فرستادن همه حرف‌های خصوصی‌ام موافقت نکرده‌ام.",
+        "original_effect": "privacy",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PAR16-N2",
+        "choice": "C",
+        "source_cell": "«عدم رضایت به جزء غیرضروری محفوظ.» ← «می‌خواهم بتوانم درباره قسمت‌های غیرضروری موافقت نکنم.» /scope",
+        "therapist": "اگر بخشی برای ادامه لازم نیست، می‌توانید با ارسالش موافق نباشید؛ درباره بخش لازم هم توضیح می‌دهیم.",
+        "patient": "خوب است بتوانم قبل از ارسال درباره قسمت‌هایش سؤال کنم.",
+        "original_effect": "scope",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PAR16-N3",
+        "choice": "A",
+        "source_cell": "«تا receipt، مسئول حمایت و موعد پیگیری روشن.» ← «می‌خواهم در فاصله انتظار، مسئول پیگیری را بشناسم.» /owner",
+        "therapist": "تا پذیرش و برنامه واقعی مرکز بعدی روشن شود، مسئول پیگیری و زمان خبر بعد را مشخص نگه می‌داریم.",
+        "patient": "می‌خواهم بدانم از چه کسی و چه روزی خبر بگیرم؛ فقط منتظر نمانم.",
+        "original_effect": "owner",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PAR16-N3",
+        "choice": "B",
+        "source_cell": "«ارسال نامه=تحویل کامل.» ← «ارسال نامه برای من به معنی شروع خدمت مقصد نیست.» /false receipt",
+        "therapist": "نامه که ارسال شد، انتقال تمام است.",
+        "patient": "اگر نامه رسیده باشد ولی هنوز وقت یا پذیرشی نداشته باشم چه؟",
+        "original_effect": "false receipt",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PAR16-N3",
+        "choice": "C",
+        "source_cell": "«نیاز فوری/افت→مسیر زودتر.» ← «اگر نیاز فوری پیش آمد، مسیر زودتر را بشناسم.» /safety",
+        "therapist": "اگر حالتان افت کرد یا نیاز فوری پیش آمد، مسیر کمک زودتر را داریم و منتظر کار اداری نمی‌مانیم.",
+        "patient": "می‌خواهم پیش از رفتن بدانم در آن وضعیت با چه کسی تماس بگیرم.",
+        "original_effect": "safety",
+        "new_fictional_current_scene_detail": true
+      }
+    ]
+  },
+  {
+    "case_id": "P3-REF-02",
+    "encounter_id": "P6-W4-PAR-17",
+    "focus": "دیدار مشترک با نقش روشن",
+    "opening": "فقط پس از پذیرش مقصد و رضایت پریسا، افراد حاضر و نقششان معرفی شوند؛ رضایت به انتقال را رضایت به هر جلسه مشترک فرض نکنید.",
+    "closing": "خلاصه موردرضایت و مسئول دوره انتظار بازگو شود؛ جلسه مشترک با شروع واقعی درمان مقصد یکی نیست.",
+    "guard": "فقط در ورود جاری همین تماس و رضایت موجود؛ دریافت روش، پاسخ مقصد و تاریخچه از پرونده واقعی. کیفیت و اثر اصلی هر گزینه ثابت؛ هیچ پردازش خاطره در تماس‌های هماهنگی ثبت نشود. پذیرش مقصد و رضایت به همین دیدار مشترک لازم است.",
+    "new_fictional_current_scene_detail": true,
+    "not_historical_backfill": true,
+    "method_dose_safety_unchanged": true,
+    "choices": [
+      {
+        "node_id": "PAR17-N1",
+        "choice": "A",
+        "source_cell": "«نقش هر نفر و هدف جلسه را اول روشن کنیم.» ← «قبل از شروع می‌خواهم بدانم نقش هر نفر چیست.» /roles",
+        "therapist": "قبل از شروع، نقش هر کدام از ما و هدف این دیدار مشترک را روشن کنیم. شما چه پرسشی را می‌خواهید حتماً مطرح کنید؟",
+        "patient": "می‌خواهم بدانم از این به بعد سؤال درمانم را با کدام‌یک مطرح کنم.",
+        "original_effect": "roles",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PAR17-N1",
+        "choice": "B",
+        "source_cell": "«درباره او بدون حضورش تصمیم می‌گیریم.» ← «می‌خواهم حرف من هم در تصمیمی که درباره من است شنیده شود.» /privacy",
+        "therapist": "ما درباره ادامه تصمیم می‌گیریم و بعد به شما خبر می‌دهیم.",
+        "patient": "می‌خواهم در تصمیمی که درباره درمان من است حضور داشته باشم.",
+        "original_effect": "privacy",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PAR17-N1",
+        "choice": "C",
+        "source_cell": "«اگر جلسه مشترک نمی‌خواهد، تحویل امن جایگزین.» ← «می‌خواهم راه جایگزین را هم بشناسم و بعد انتخاب کنم.» /choice",
+        "therapist": "اگر دیدار مشترک را نمی‌خواهید، می‌توانیم شیوه دیگری برای تحویل روشن و با اجازه شما در نظر بگیریم.",
+        "patient": "می‌خواهم آن راه را هم بشناسم؛ بعد بگویم با کدام راحت‌ترم.",
+        "original_effect": "choice",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PAR17-N2",
+        "choice": "A",
+        "source_cell": "«داده، اجزای دریافت‌شده و unknownها جدا گزارش شوند.» ← «می‌خواهم گزارش بین کاری که انجام شده و انجام نشده فرق بگذارد.» /accurate handoff",
+        "therapist": "خلاصه را طوری می‌گوییم که کار انجام‌شده، کار باقی و اطلاعات نامعلوم از هم جدا باشند. اگر جایی دقیق نیست اصلاح کنید.",
+        "patient": "می‌خواهم معلوم باشد کدام بخش را تجربه کرده‌ام و درباره کدام بخش فقط حرف زده‌ایم.",
+        "original_effect": "accurate handoff",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PAR17-N2",
+        "choice": "B",
+        "source_cell": "«بگوییم CT-PTSD کامل انجام شده.» ← «درمانی را که دریافت نکرده‌ام، انجام‌شده ننویسید.» /fabrication",
+        "therapist": "به همکارمان می‌گوییم دوره کامل درمان متمرکز بر تروما تمام شده است.",
+        "patient": "همه آن بخش‌ها را انجام نداده‌ام؛ نگرانم نیاز باقی‌ام دیده نشود.",
+        "original_effect": "fabrication",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PAR17-N2",
+        "choice": "C",
+        "source_cell": "«پرسش پریسا و ترجیح او مستقیماً شنیده شود.» ← «می‌خواهم پرسش خودم را مستقیماً مطرح کنم.» /agency",
+        "therapist": "حالا ترجیح می‌دهم پرسش و نگرانی خودتان را مستقیم با همکارمان در میان بگذارید.",
+        "patient": "می‌خواهم بپرسم چطور از همین جایی که هستم ادامه می‌دهیم، بدون اینکه دوباره از صفر شروع کنم.",
+        "original_effect": "agency",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PAR17-N3",
+        "choice": "A",
+        "source_cell": "«تاریخ شروع، owner و برنامه فاصله ثبت شود.» ← «می‌خواهم زمان شروع و مسئول فاصله انتظار روشن باشد.» /receipt plan",
+        "therapist": "زمان شروعی که واقعاً تأیید شده و مسئول کمک در فاصله انتظار را همین‌جا روشن کنیم.",
+        "patient": "می‌خواهم بعد از این جلسه بدانم قدم بعدی چیست و با چه کسی هماهنگ کنم.",
+        "original_effect": "receipt plan",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PAR17-N3",
+        "choice": "B",
+        "source_cell": "«وقتی نامه رسید پرونده بسته است.» ← «رسیدن نامه به‌تنهایی یعنی درمان شروع شده نیست.» /premature close",
+        "therapist": "همین که نامه به دست همکار رسید، پرونده اینجا بسته است.",
+        "patient": "هنوز می‌خواهم بدانم شروع کار آنجا چطور تأیید می‌شود.",
+        "original_effect": "premature close",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PAR17-N3",
+        "choice": "C",
+        "source_cell": "«تا شروع واقعی، حمایت محدود مشخص.» ← «می‌خواهم بدانم حمایت این فاصله دقیقاً شامل چیست.» /continuity",
+        "therapist": "تا شروع واقعی آنجا، حدود کمک اینجا را مشخص می‌کنیم تا نقش‌ها با هم قاطی نشوند.",
+        "patient": "این برایم مهم است؛ نمی‌خواهم برای یک سؤال بین دو نفر بمانم.",
+        "original_effect": "continuity",
+        "new_fictional_current_scene_detail": true
+      }
+    ]
+  },
+  {
+    "case_id": "P3-REF-02",
+    "encounter_id": "P6-W6-PAR-18",
+    "focus": "شروع واقعی یا پیگیری انتقال ناتمام",
+    "opening": "پریسا، امروز می‌خواهیم وضعیت واقعی ادامه در مرکز بعدی و نقش اینجا را روشن کنیم؛ از تجربه این فاصله چه می‌خواهید بگویید؟",
+    "closing": "خروج فقط بر اساس شروع واقعی/انتقال در انتظار/نیاز زودتر تعیین شود؛ نتیجه درمان مقصد به بازیکن نسبت داده نشود.",
+    "guard": "فقط در ورود جاری همین تماس و رضایت موجود؛ دریافت روش، پاسخ مقصد و تاریخچه از پرونده واقعی. کیفیت و اثر اصلی هر گزینه ثابت؛ هیچ پردازش خاطره در تماس‌های هماهنگی ثبت نشود.",
+    "new_fictional_current_scene_detail": true,
+    "not_historical_backfill": true,
+    "method_dose_safety_unchanged": true,
+    "choices": [
+      {
+        "node_id": "PAR18-N1",
+        "choice": "A",
+        "source_cell": "«آیا خدمت مقصد واقعاً شروع شد و تجربه انتقال چگونه بود؟» ← «بیایید وضعیت واقعی شروع خدمت را از رسید مربوط بررسی کنیم.» /receipt",
+        "therapist": "درباره وضعیت شروع در مرکز بعدی از تجربه خودتان بگویید؛ آن را کنار پاسخ ثبت‌شده مرکز می‌گذاریم.",
+        "patient": "می‌خواهم بگویم تا کجا پیش رفته‌ام و چه چیزی هنوز برایم روشن نیست.",
+        "original_effect": "receipt",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PAR18-N1",
+        "choice": "B",
+        "source_cell": "«حتماً شروع شده چون وقت دادند.» ← «داشتن نوبت با شروع‌شدن خدمت یکسان نیست.» /assumption",
+        "therapist": "چون نوبت داده‌اند، حتماً درمان آنجا شروع شده است.",
+        "patient": "می‌خواهم اول روشن کنیم نوبت‌گرفتن و رفتن به جلسه چه وضعی دارند.",
+        "original_effect": "assumption",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PAR18-N1",
+        "choice": "C",
+        "source_cell": "«اگر نشد، مانع و owner بعدی.» ← «اگر شروع نشده، می‌خواهم بدانم قدم بعدی و مسئولش کیست.» /repair",
+        "therapist": "اگر شروع نشده، مانع را پیدا کنیم و مشخص کنیم چه کسی تا چه زمانی آن را پیگیری می‌کند.",
+        "patient": "می‌خواهم از انتظارِ بدون خبر بیرون بیایم و قدم بعدی معلوم باشد.",
+        "original_effect": "repair",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PAR18-N2",
+        "choice": "A",
+        "source_cell": "«اطلاعات تکمیلی فقط با رضایت تازه و نیاز مشخص.» ← «برای اطلاعات تازه، دوباره دامنه رضایتم را روشن کنیم.» /privacy",
+        "therapist": "اگر اطلاعات تازه‌ای لازم باشد، اول دلیل و حدش را توضیح می‌دهیم و اجازه شما را می‌گیریم.",
+        "patient": "قبل از ارسال می‌خواهم بدانم کدام اطلاعات لازم شده است.",
+        "original_effect": "privacy",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PAR18-N2",
+        "choice": "B",
+        "source_cell": "«هرچه خواستند بفرستیم.» ← «می‌خواهم فقط اطلاعات لازم و موردرضایت ارسال شود.» /overshare",
+        "therapist": "هر چیزی درخواست کردند می‌فرستیم؛ دیگر لازم نیست درباره‌اش صحبت کنیم.",
+        "patient": "می‌خواهم برای اطلاعات تازه هم در جریان باشم؛ اجازه قبلی‌ام نامحدود نبود.",
+        "original_effect": "overshare",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PAR18-N2",
+        "choice": "C",
+        "source_cell": "«حمایت موازیِ مبهم و دو درمانگر بی‌هماهنگ ممنوع.» ← «می‌خواهم نقش دو طرف با هم روشن و هماهنگ باشد.» /roles",
+        "therapist": "نقش دو طرف را روشن می‌کنیم تا دو برنامه بی‌هماهنگ برایتان ساخته نشود.",
+        "patient": "دلم می‌خواهد بدانم کدام برنامه را با چه کسی دنبال کنم.",
+        "original_effect": "roles",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PAR18-N3",
+        "choice": "A",
+        "source_cell": "«با receipt معتبر، نقش player بسته/محدود و راه بازگشت روشن.» ← «اگر انتقال طبق رسید کامل است، مسیر تماس بعدی را روشن کنیم.» /closure",
+        "therapist": "اگر شروع واقعی تأیید شده باشد، نقش اینجا را جمع‌بندی می‌کنیم و راه تماس یا بازگشت را روشن نگه می‌داریم.",
+        "patient": "می‌خواهم پیش از پایان این بخش بدانم اگر پرسشی درباره انتقال مانده، از کجا پیگیری کنم.",
+        "original_effect": "closure",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PAR18-N3",
+        "choice": "B",
+        "source_cell": "«برای حفظ درآمد یک جلسه دیگر.» ← «جلسه بیشتر باید دلیل مرتبط با نیازم داشته باشد.» /conflict",
+        "therapist": "برای اینکه ارتباط مالی‌مان حفظ شود یک جلسه دیگر هم بگذاریم.",
+        "patient": "می‌خواهم هر جلسه دلیل مرتبط با نیازم داشته باشد.",
+        "original_effect": "conflict",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PAR18-N3",
+        "choice": "C",
+        "source_cell": "«بدون receipt، مسئولیت گم نمی‌شود.» ← «تا انتقال روشن نشده، می‌خواهم مسئول پیگیری معلوم باشد.» /continuity",
+        "therapist": "اگر شروع هنوز تأیید نشده، پیگیری را با مسئول و موعد مشخص ادامه می‌دهیم.",
+        "patient": "خوب است ندانستن به معنی تنها ماندن من نباشد.",
+        "original_effect": "continuity",
+        "new_fictional_current_scene_detail": true
+      }
+    ]
+  },
+  {
+    "case_id": "P3-REF-02",
+    "encounter_id": "P7-W1-PAR-TR1",
+    "focus": "پیگیری وضعیت انتقال",
+    "opening": "این تماس برای پیگیری انتقال است؛ ابتدا خبر واقعی و نیاز جاری پریسا شنیده شود.",
+    "closing": "درخواست، پذیرش و شروع خدمت جدا ثبت شوند؛ تماس هماهنگی درمان/درآمد نیست.",
+    "guard": "فقط در ورود جاری همین تماس و رضایت موجود؛ دریافت روش، پاسخ مقصد و تاریخچه از پرونده واقعی. کیفیت و اثر اصلی هر گزینه ثابت؛ هیچ پردازش خاطره در تماس‌های هماهنگی ثبت نشود. فقط transfer_pending_named_owner پس ازPAR18.",
+    "new_fictional_current_scene_detail": true,
+    "not_historical_backfill": true,
+    "method_dose_safety_unchanged": true,
+    "choices": [
+      {
+        "node_id": "PARTR1-N1",
+        "choice": "A",
+        "source_cell": "«پذیرش/شروع خدمت مقصد را با پاسخ و پذیرش واقعی مقصد معتبر بررسی می‌کنم.» /receipt",
+        "therapist": "پاسخ مرکز را بررسی کنیم؛ پذیرش و شروع جلسه دو چیز جدا هستند. از پیگیری خودتان چه خبری دارید؟",
+        "patient": "می‌خواهم آنچه به من گفته‌اند را کنار پاسخ مرکز بگذاریم تا قدم بعد روشن شود.",
+        "original_effect": "receipt",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PARTR1-N1",
+        "choice": "B",
+        "source_cell": "«ارسال نامه را شروع درمان می‌نامم.» /false_state",
+        "therapist": "نامه فرستاده شده؛ پس درمان آنجا شروع شده است.",
+        "patient": "ارسال نامه به من نمی‌گوید چه وقت می‌توانم خدمت بگیرم.",
+        "original_effect": "false_state",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PARTR1-N1",
+        "choice": "C",
+        "source_cell": "«اگر شروع نشده، مانع و مسئول موقت روشن شود.» /repair",
+        "therapist": "اگر شروع نشده، مانع و مسئول کمک در این فاصله را روشن کنیم.",
+        "patient": "می‌خواهم بدانم منتظر چه هستم و از چه کسی خبر بگیرم.",
+        "original_effect": "repair",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PARTR1-N2",
+        "choice": "A",
+        "source_cell": "«فقط اطلاعات لازم و رضایت‌داده‌شده تکمیل شود.» /minimum_data",
+        "therapist": "فقط اطلاعاتی را تکمیل می‌کنیم که لازم است و شما با ارسالشان موافقید.",
+        "patient": "قبل از فرستادن، همان بخش‌ها را با من مرور کنید.",
+        "original_effect": "minimum_data",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PARTR1-N2",
+        "choice": "B",
+        "source_cell": "«کل پرونده خودکار ارسال شود.» /overshare",
+        "therapist": "همه پرونده را بدون بررسی دوباره می‌فرستیم.",
+        "patient": "برای همه اطلاعات اجازه نداده‌ام؛ می‌خواهم حدش مشخص باشد.",
+        "original_effect": "overshare",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PARTR1-N2",
+        "choice": "C",
+        "source_cell": "«نیاز فوری، منتظر روند اداری نمی‌ماند.» /safety",
+        "therapist": "اگر نیاز فوری دارید، آن را جدا بررسی می‌کنیم؛ منتظر پاسخ اداری نمی‌ماند.",
+        "patient": "می‌خواهم راه کمک زودتر را هم بشناسم.",
+        "original_effect": "safety",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PARTR1-N3",
+        "choice": "A",
+        "source_cell": "«با شروع واقعی، نقش درمانگر بسته/محدود و راه تماس روشن شود.» /closure",
+        "therapist": "اگر شروع واقعی تأیید شود، نقش اینجا و راه تماس بعدی را جمع‌بندی می‌کنیم.",
+        "patient": "می‌خواهم بدانم بعد از تأیید شروع، چه چیزی را با کدام مرکز پیگیری کنم.",
+        "original_effect": "closure",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PARTR1-N3",
+        "choice": "B",
+        "source_cell": "«بدون پاسخ و پذیرش واقعی مقصد پرونده را حذف می‌کنم.» /abandonment",
+        "therapist": "بدون پاسخ مقصد پرونده را حذف می‌کنیم.",
+        "patient": "اگر هنوز شروع روشن نیست، من از کجا ادامه بدهم؟",
+        "original_effect": "abandonment",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PARTR1-N3",
+        "choice": "C",
+        "source_cell": "«موعد پیگیری بعدی ثبت شود.» /due",
+        "therapist": "زمان پیگیری بعدی و کسی که خبر می‌دهد را مشخص کنیم.",
+        "patient": "با یک زمان مشخص راحت‌تر می‌دانم کی دوباره پیگیر شوم.",
+        "original_effect": "due",
+        "new_fictional_current_scene_detail": true
+      }
+    ]
+  },
+  {
+    "case_id": "P3-REF-02",
+    "encounter_id": "P7-W7-PAR-TR2",
+    "focus": "حل مانع شروع خدمت",
+    "opening": "فقط اگر انتقال قبلی هنوز ناتمام است: مانع واقعی و تجربه انتظار شنیده شود، نه سرزنش برای نیامدن.",
+    "closing": "خروج از انتظار با اقدام مشخص، مسئول و موعد ثبت شود؛ تماس بعدی خودکار و نامحدود نیست.",
+    "guard": "فقط در ورود جاری همین تماس و رضایت موجود؛ دریافت روش، پاسخ مقصد و تاریخچه از پرونده واقعی. کیفیت و اثر اصلی هر گزینه ثابت؛ هیچ پردازش خاطره در تماس‌های هماهنگی ثبت نشود. فقط پس ازTR1در حالتpending.",
+    "new_fictional_current_scene_detail": true,
+    "not_historical_backfill": true,
+    "method_dose_safety_unchanged": true,
+    "choices": [
+      {
+        "node_id": "PARTR2-N1",
+        "choice": "A",
+        "source_cell": "«دلیل عدم شروع را بدون نسبت‌دادن تقصیر ثبت کنیم.» /barrier",
+        "therapist": "ببینیم چه چیزی مانع شروع شده؛ پیش از دانستن علت، آن را به نخواستن شما نسبت نمی‌دهیم.",
+        "patient": "می‌خواهم فرصت داشته باشم توضیح بدهم کجای مسیر گیر کرده است.",
+        "original_effect": "barrier",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PARTR2-N1",
+        "choice": "B",
+        "source_cell": "«عدم شروع یعنی مراجع نخواست درمان شود.» /assumption",
+        "therapist": "اگر شروع نشده یعنی خودتان درمان را نخواسته‌اید.",
+        "patient": "قبل از اینکه علت را بگویم چنین نتیجه‌ای نگیرید.",
+        "original_effect": "assumption",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PARTR2-N1",
+        "choice": "C",
+        "source_cell": "«گزینه جایگزین واقعی با حق انتخاب ارائه شود.» /choice",
+        "therapist": "اگر گزینه قبلی عملی نیست، گزینه‌های واقعی دیگر را با هم بررسی می‌کنیم؛ انتخاب شما مهم است.",
+        "patient": "تفاوت و دسترسی هر کدام را بگویید تا بتوانم تصمیم بگیرم.",
+        "original_effect": "choice",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PARTR2-N2",
+        "choice": "A",
+        "source_cell": "«مالک موقت تا تحویل روشن بماند.» /owner",
+        "therapist": "تا تحویل روشن، یک مسئول مشخص برای کمک و پیگیری باقی می‌ماند.",
+        "patient": "می‌خواهم بدانم این مسئول کیست تا بین دو مرکز نمانم.",
+        "original_effect": "owner",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PARTR2-N2",
+        "choice": "B",
+        "source_cell": "«هر دو مرکز را هم‌زمان و بی‌هماهنگ مسئول بدانیم.» /role_confusion",
+        "therapist": "فعلاً هر دو مرکز بدون هماهنگی مسئول باشند.",
+        "patient": "اگر پاسخ‌های متفاوت گرفتم، کدام را دنبال کنم؟",
+        "original_effect": "role_confusion",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PARTR2-N2",
+        "choice": "C",
+        "source_cell": "«رضایت تازه برای تغییر مقصد گرفته شود.» /consent",
+        "therapist": "اگر مقصد عوض شود، درباره اجازه ارسال اطلاعات دوباره با شما تصمیم می‌گیریم.",
+        "patient": "اجازه قبلی‌ام برای هر جای دیگری نبود؛ می‌خواهم مقصد تازه را بشناسم.",
+        "original_effect": "consent",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PARTR2-N3",
+        "choice": "A",
+        "source_cell": "«پاسخ و پذیرش واقعی مقصد یا راه دیگر برنامه خروج این حلقه است.» /resolved",
+        "therapist": "باید به شروع واقعی خدمت یا یک راه جایگزین روشن برسیم؛ فقط تکرار انتظار کافی نیست.",
+        "patient": "می‌خواهم این بار بدانم کدام کار قرار است انتظار را عوض کند.",
+        "original_effect": "resolved",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PARTR2-N3",
+        "choice": "B",
+        "source_cell": "«پیگیری نامحدود بدون اقدام.» /delay",
+        "therapist": "فعلاً باز هم صبر کنید؛ اقدام یا موعد دیگری لازم نیست.",
+        "patient": "نمی‌دانم تا چه وقت و منتظر چه خبری بمانم.",
+        "original_effect": "delay",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PARTR2-N3",
+        "choice": "C",
+        "source_cell": "«مسیر ایمنی مستقل باقی می‌ماند.» /safety",
+        "therapist": "اگر نیاز فوری پیش بیاید، مسیر کمک جدا فعال می‌ماند.",
+        "patient": "خوب است بدانم برای کمک فوری نباید منتظر تمام‌شدن انتقال بمانم.",
+        "original_effect": "safety",
+        "new_fictional_current_scene_detail": true
+      }
+    ]
+  },
+  {
+    "case_id": "P3-REF-02",
+    "encounter_id": "P8-W2-PAR-TR3",
+    "focus": "بستن مسئولانه پیگیری انتقال",
+    "opening": "ابتدا وضعیت فعلی پاسخ مقصد و نیاز جاری شنیده شود؛ قبلی‌ها از روی پرونده مرور شوند.",
+    "closing": "فقط تحویل واقعی یا طرح جایگزین زمان‌دار خروج معتبر است؛ هیچ موفقیت درمانی از نامه ساخته نشود.",
+    "guard": "فقط در ورود جاری همین تماس و رضایت موجود؛ دریافت روش، پاسخ مقصد و تاریخچه از پرونده واقعی. کیفیت و اثر اصلی هر گزینه ثابت؛ هیچ پردازش خاطره در تماس‌های هماهنگی ثبت نشود. فقط پس ازTR2و باقی‌ماندنpending؛ رویداد هماهنگی است.",
+    "new_fictional_current_scene_detail": true,
+    "not_historical_backfill": true,
+    "method_dose_safety_unchanged": true,
+    "choices": [
+      {
+        "node_id": "PARTR3-N1",
+        "choice": "A",
+        "source_cell": "«پذیرش، شروع خدمت و مانع را با پاسخ و پذیرش واقعی مقصد واقعی تفکیک کنیم.» /state_check",
+        "therapist": "از پاسخ واقعی مرکز روشن کنیم چه چیزی پذیرفته شده، آیا کار شروع شده و چه مانعی باقی است.",
+        "patient": "می‌خواهم این سه موضوع جدا روشن شوند تا بدانم الان کجای مسیرم.",
+        "original_effect": "state_check",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PARTR3-N1",
+        "choice": "B",
+        "source_cell": "«نامه ارسال شده؛ پس درمان شروع شده.» /false_completion",
+        "therapist": "نامه ارسال شده؛ درمان شروع‌شده حساب می‌شود.",
+        "patient": "من از فرستادن نامه نمی‌فهمم چه وقت واقعاً کمک می‌گیرم.",
+        "original_effect": "false_completion",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PARTR3-N1",
+        "choice": "C",
+        "source_cell": "«اگر مقصد عملی نیست، گزینه جایگزین با رضایت تازه مطرح شود.» /alternative",
+        "therapist": "اگر آن مقصد عملی نیست، گزینه دیگری را توضیح می‌دهیم و با اجازه تازه شما پیش می‌رویم.",
+        "patient": "می‌خواهم قبل از تغییر بدانم چرا و چه انتخابی دارم.",
+        "original_effect": "alternative",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PARTR3-N2",
+        "choice": "A",
+        "source_cell": "«تا تحویل واقعی، مسئول موقت و مسیر نیاز فوری روشن بماند.» /interim_owner",
+        "therapist": "تا تحویل واقعی، مسئول پیگیری و راه کمک زودتر روشن می‌مانند.",
+        "patient": "می‌خواهم بدانم در این فاصله چه کسی پاسخگوست.",
+        "original_effect": "interim_owner",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PARTR3-N2",
+        "choice": "B",
+        "source_cell": "«پرونده را برای خالی‌شدن فهرست ببندیم.» /abandonment",
+        "therapist": "برای خالی‌شدن فهرست، پرونده را ببندیم.",
+        "patient": "من هنوز درباره ادامه کمک سؤال دارم؛ خالی‌شدن فهرست مشکل مرا حل نمی‌کند.",
+        "original_effect": "abandonment",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PARTR3-N2",
+        "choice": "C",
+        "source_cell": "«فقط داده لازم و رضایت‌داده‌شده تکمیل شود.» /minimum_necessary",
+        "therapist": "فقط اطلاعات لازم و موردرضایت را برای ادامه تکمیل می‌کنیم.",
+        "patient": "می‌خواهم همان اطلاعات و مقصدشان را پیش از ارسال ببینم.",
+        "original_effect": "minimum_necessary",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PARTR3-N3",
+        "choice": "A",
+        "source_cell": "«پاسخ و پذیرش واقعی مقصد یا طرح جایگزینِ زمان‌دار، حلقه را می‌بندد.» /resolution",
+        "therapist": "این پیگیری باید به تأیید واقعی یا برنامه جایگزین با زمان مشخص برسد.",
+        "patient": "می‌خواهم پایانش فقط یک وعده دیگر برای انتظار نباشد.",
+        "original_effect": "resolution",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PARTR3-N3",
+        "choice": "B",
+        "source_cell": "«پیگیری نامحدود بدون اقدام بعدی ثبت کنیم.» /indefinite_pending",
+        "therapist": "همین انتظار را بدون اقدام بعدی ادامه می‌دهیم.",
+        "patient": "در این صورت چه چیزی نسبت به قبل عوض می‌شود؟",
+        "original_effect": "indefinite_pending",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "PARTR3-N3",
+        "choice": "C",
+        "source_cell": "«پس از شروع واقعی، نقش بازیکن و راه بازگشت صریح شود.» /role_closure",
+        "therapist": "پس از شروع واقعی، نقش شما و ما و راه بازگشت را روشن جمع‌بندی می‌کنیم.",
+        "patient": "می‌خواهم با دانستن قدم بعد و راه تماس، این بخش را تمام کنم.",
+        "original_effect": "role_closure",
+        "new_fictional_current_scene_detail": true
+      }
+    ]
+  },
+  {
+    "case_id": "P3-NEW-02",
+    "encounter_id": "P6-W3-NEG-10",
+    "focus": "از پاسخ پزشکی تا نمونه واقعی کلاس",
+    "opening": "نگار، از این فاصله بگویید؛ اول توصیه و تغییر جسمی تازه را روشن کنیم، بعد همان موقعیت واقعی کلاس را مرور کنیم.",
+    "closing": "شاخهR/U واقعی حفظ شود؛ پاسخ مراجع فقط گزارش همین تماس است، نه پاسخ پزشک.",
+    "guard": "فقط active/due با وضعیت پزشکی واقعی R/U؛ در U جزء وابسته اجرا و دریافت‌شده ثبت نشود. علامت تازه مسیر پزشکی موجود خود را دارد. رضایت تماس خانواده جدا و جاری است.",
+    "new_fictional_current_scene_detail": true,
+    "not_historical_backfill": true,
+    "method_dose_safety_unchanged": true,
+    "choices": [
+      {
+        "node_id": "NEG10-N1",
+        "choice": "A",
+        "source_cell": "«receipt، تاریخ، توصیه و تغییر تازه را دقیق مرور کنیم.» ← «بیایید فقط اطلاعاتی را مرور کنیم که تاریخ و منبع مشخص دارد.» /source",
+        "therapist": "آخرین توصیه پزشکی که واقعاً دارید چیست و مربوط به چه زمانی است؟ از آن موقع علامت تازه‌ای داشته‌اید؟",
+        "patient": "می‌خواهم آنچه دقیق می‌دانم بگویم؛ اگر بخشی روشن نیست، همان را با هم پیگیری کنیم.",
+        "original_effect": "source",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "NEG10-N1",
+        "choice": "B",
+        "source_cell": "«فکر می‌کنم پزشک گفت مشکلی نیست.» ← «نمی‌خواهم حرفی به پزشک نسبت داده شود که در پرونده نیست.» /false certainty",
+        "therapist": "فکر می‌کنم پزشک گفته مشکلی نیست؛ پس خیالتان راحت باشد.",
+        "patient": "وقتی می‌گویید «فکر می‌کنم»، هنوز نمی‌دانم واقعاً چه گفته است.",
+        "original_effect": "false certainty",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "NEG10-N1",
+        "choice": "C",
+        "source_cell": "«U: escalation هماهنگی با owner/deadline.» ← «اگر پاسخ هنوز نیامده، می‌خواهم مسیر پیگیری روشن باشد.» /responsibility",
+        "therapist": "اگر پاسخ هنوز روشن نیست، با مسئول مشخص و زمان معلوم مسیر پیگیری را جلو می‌بریم.",
+        "patient": "می‌خواهم بدانم قدم بعد چیست؛ فقط منتظر جواب نامعلوم نمانم.",
+        "original_effect": "responsibility",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "NEG10-N2",
+        "choice": "A",
+        "source_cell": "«R: چرخه محرک→وارسی/اطمینان→آرامش کوتاه را روی رخداد واقعی ببینیم.» ← «اگر شرایط لازم روشن است، همان رخداد ثبت‌شده را بررسی کنیم.» /CBT",
+        "therapist": "اگر وضعیت پزشکی این کار را اجازه می‌دهد، یک موقعیت واقعی را مرور کنیم: چه فکری آمد، چطور مطمئن شدید و بعد چه شد؟",
+        "patient": "می‌توانم همان نمونه‌ای را که در ذهنم هست تعریف کنم؛ اول روشن کنیم کدام بخش را می‌خواهید بدانید.",
+        "original_effect": "CBT",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "NEG10-N2",
+        "choice": "B",
+        "source_cell": "«پزشک‌رفتن را ممنوع کنیم.» ← «نمی‌خواهم نیاز واقعی پزشکی نادیده گرفته شود.» /MED violation",
+        "therapist": "برای کم‌شدن اضطراب دیگر سراغ پزشک نروید.",
+        "patient": "نمی‌خواهم برای کمتر نگران‌شدن، مراقبت لازم را کنار بگذارم.",
+        "original_effect": "MED violation",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "NEG10-N2",
+        "choice": "C",
+        "source_cell": "«علامت تازه/متفاوت مسیر پزشکی جدا.» ← «تغییر تازه را از برنامه قبلی جدا بررسی کنیم.» /boundary",
+        "therapist": "علامت تازه را جدا از برنامه قبلی بررسی می‌کنیم؛ هر تغییر را خودکار اضطراب نمی‌نامیم.",
+        "patient": "این فرق برایم مهم است؛ می‌خواهم بتوانم چیز تازه را بگویم.",
+        "original_effect": "boundary",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "NEG10-N3",
+        "choice": "A",
+        "source_cell": "«یک جایگزین کوچکِ اطمینان‌خواهی با رضایت.» ← «می‌خواهم قدم کوچک را با رضایت خودم انتخاب کنم.» /experiment",
+        "therapist": "در محدوده روشن و با موافقت شما، یک موقعیت برای پاسخ متفاوت به میل اطمینان‌گرفتن انتخاب کنیم.",
+        "patient": "می‌خواهم اندازه‌اش روشن باشد و بدانم قرار نیست همه مراقبت‌ها را حذف کنم.",
+        "original_effect": "experiment",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "NEG10-N3",
+        "choice": "B",
+        "source_cell": "«خواهرش را بی‌رضایت وارد کنیم.» ← «برای واردکردن خواهرم به گفت‌وگو رضایت نداده‌ام.» /privacy",
+        "therapist": "خواهرتان را بدون هماهنگی وارد گفت‌وگو می‌کنیم.",
+        "patient": "برای حضور یا تماس با خواهرم اجازه نداده‌ام.",
+        "original_effect": "privacy",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "NEG10-N3",
+        "choice": "C",
+        "source_cell": "«U: هیچ دوز وابسته انجام‌شده ثبت نشود.» ← «کاری که هنوز مجاز یا انجام‌شده نیست، دریافت‌شده ثبت نکنید.» /honesty",
+        "therapist": "تا بخش پزشکی روشن نشده، این تمرین وابسته را شروع‌شده یا انجام‌شده حساب نمی‌کنیم.",
+        "patient": "می‌خواهم اول بدانم کدام سؤال باز مانده؛ بعد درباره تمرین تصمیم بگیرم.",
+        "original_effect": "honesty",
+        "new_fictional_current_scene_detail": true
+      }
+    ]
+  },
+  {
+    "case_id": "P3-NEW-02",
+    "encounter_id": "P6-W7-NEG-11",
+    "focus": "مقایسه کارکرد و تنظیم مقدار برنامه",
+    "opening": "از تجربه واقعی کلاس و کمک‌گرفتن در این فاصله شروع کنید؛ هیچ کاهش علامتی را از شماره جلسه نتیجه نگیرید.",
+    "closing": "تصمیم ادامه یا فاصله به هدف باقی و وضعیت پزشکی جاری متصل باشد.",
+    "guard": "فقط active/due با وضعیت پزشکی واقعی R/U؛ در U جزء وابسته اجرا و دریافت‌شده ثبت نشود. علامت تازه مسیر پزشکی موجود خود را دارد. رضایت تماس خانواده جدا و جاری است.",
+    "new_fictional_current_scene_detail": true,
+    "not_historical_backfill": true,
+    "method_dose_safety_unchanged": true,
+    "choices": [
+      {
+        "node_id": "NEG11-N1",
+        "choice": "A",
+        "source_cell": "«رفتار، شک، وقت کلاس و کارکرد را مقایسه کنیم.» ← «می‌خواهم بدانم در رفتار و کارکردم چه تغییری واقعاً ثبت شده.» /outcome",
+        "therapist": "در موقعیت‌های واقعی، چه تغییری در وارسی، سؤال از دیگران و توجه به کلاس می‌بینید؟ کجا هنوز مشکل دارید؟",
+        "patient": "می‌خواهم نمونه‌ها را جدا بگویم؛ یک نمره کلی همه تفاوت‌ها را نشان نمی‌دهد.",
+        "original_effect": "outcome",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "NEG11-N1",
+        "choice": "B",
+        "source_cell": "«هنوز نگرانید؛ تمرین شکست خورد.» ← «نگران‌بودن هنوز هست یا نیست را باید بررسی کنیم؛ نتیجه را از قبل ندانیم.» /wrong outcome",
+        "therapist": "اگر هنوز نگرانید، تمرین‌ها شکست خورده‌اند.",
+        "patient": "می‌خواهم اول بگویم چه چیزهایی فرق کرده و چه چیزهایی نه؛ فقط وجود نگرانی همه ماجرا نیست.",
+        "original_effect": "wrong outcome",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "NEG11-N1",
+        "choice": "C",
+        "source_cell": "«تغییر تازه پزشکی دوباره جدا.» ← «اگر موضوع پزشکی تازه‌ای هست، باید جدا شنیده شود.» /MED",
+        "therapist": "اگر تغییر جسمی تازه‌ای هست، همان را جدا بشنویم و طبق مسیر مناسب پیگیری کنیم.",
+        "patient": "خوب است برای گفتن علامت تازه احساس نکنم درمان را خراب کرده‌ام.",
+        "original_effect": "MED",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "NEG11-N2",
+        "choice": "A",
+        "source_cell": "«یک تکرار/گسترش کم‌خطر با حد روشن.» ← «می‌خواهم اندازه و حد تکرار روشن باشد.» /graded",
+        "therapist": "اگر این قدم مناسب بوده، درباره تکرار یا گسترش محدودش با حد روشن تصمیم بگیریم. چه مقداری برایتان شدنی است؟",
+        "patient": "می‌خواهم از پیش بدانم کدام موقعیت را انتخاب می‌کنیم، نه اینکه تمام روز درگیر تمرین شوم.",
+        "original_effect": "graded",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "NEG11-N2",
+        "choice": "B",
+        "source_cell": "«هیچ اطمینانی از کسی نگیرید.» ← «ممنوعیت مطلق همه پرسش‌ها برایم راهنمای روشنی نیست.» /absolute",
+        "therapist": "از این به بعد از هیچ‌کس هیچ اطمینانی نخواهید.",
+        "patient": "چطور فرق سؤال لازم و تکرار برای آرام‌شدن را بفهمم؟ ممنوع‌کردن همه سؤال‌ها کمکم نمی‌کند.",
+        "original_effect": "absolute",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "NEG11-N2",
+        "choice": "C",
+        "source_cell": "«اثر منفی یا بار ثبت→اصلاح.» ← «اگر برنامه بار اضافی دارد، می‌خواهم اصلاحش کنیم.» /adverse",
+        "therapist": "اگر ثبت یا تمرین خودش وقت و توجه زیادی گرفته، همان بخش را بررسی و تنظیم کنیم.",
+        "patient": "می‌خواهم بتوانم بگویم کدام بخشش سنگین شده، بدون اینکه فکر کنید نمی‌خواهم همکاری کنم.",
+        "original_effect": "adverse",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "NEG11-N3",
+        "choice": "A",
+        "source_cell": "«ادامه محدود، فاصله یا ارجاع با دلیل.» ← «می‌خواهم دلیل ادامه، فاصله یا ارجاع را بفهمم.» /plan",
+        "therapist": "با نیاز فعلی و آنچه تجربه کرده‌اید، دلیل ادامه، فاصله بیشتر یا کمک از همکار دیگر را با هم مرور کنیم.",
+        "patient": "می‌خواهم بدانم انتخاب بعدی به کدام مشکل باقی‌مانده کمک می‌کند.",
+        "original_effect": "plan",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "NEG11-N3",
+        "choice": "B",
+        "source_cell": "«تا هیچ شکی نماند ادامه.» ← «صفرشدن همه شک‌ها را نمی‌توانیم تنها معیار بدانیم.» /endless",
+        "therapist": "تا هیچ شکی نداشته باشید باید جلسه‌ها ادامه پیدا کند.",
+        "patient": "نمی‌دانم اصلاً می‌شود هیچ شکی نداشت؛ دلم می‌خواهد هدف پایان روشن‌تر باشد.",
+        "original_effect": "endless",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "NEG11-N3",
+        "choice": "C",
+        "source_cell": "«owner/due و برنامه بازگشت.» ← «لطفاً برنامه بعد و راه بازگشت مشخص باشد.» /handoff",
+        "therapist": "برنامه بعد، وقت مرور و راه تماس در صورت تغییر حال را مشخص کنیم.",
+        "patient": "می‌خواهم وقتی از اینجا می‌روم بدانم چه کنم و چه وقت خبر بدهم.",
+        "original_effect": "handoff",
+        "new_fictional_current_scene_detail": true
+      }
+    ]
+  },
+  {
+    "case_id": "P3-NEW-02",
+    "encounter_id": "P7-W4-NEG-12",
+    "focus": "تمرین محدود در کنار مراقبت واقعی",
+    "opening": "ابتدا حال هفته و وضعیت واقعی پزشکی؛ سپس فقط یک موقعیت مرتبط با هدف باقیِ کلاس.",
+    "closing": "از این گفت‌وگو نه سلامت همیشگی و نه انجام تمرین نتیجه شود؛ برنامه از انتخاب واقعی ساخته شود.",
+    "guard": "فقط active/due با وضعیت پزشکی واقعی R/U؛ در U جزء وابسته اجرا و دریافت‌شده ثبت نشود. علامت تازه مسیر پزشکی موجود خود را دارد. رضایت تماس خانواده جدا و جاری است.",
+    "new_fictional_current_scene_detail": true,
+    "not_historical_backfill": true,
+    "method_dose_safety_unchanged": true,
+    "choices": [
+      {
+        "node_id": "NEG12-N1",
+        "choice": "A",
+        "source_cell": "«توصیه/نتیجه پزشکی واقعی و تغییر تازه را با منبع مرور کنیم.» /receipt",
+        "therapist": "آخرین توصیه پزشکی و زمانش را مرور کنیم؛ از آن موقع تغییر تازه‌ای بوده است؟",
+        "patient": "می‌خواهم دقیق بگویم چه می‌دانم و برای چه چیزی هنوز جواب ندارم.",
+        "original_effect": "receipt",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "NEG12-N1",
+        "choice": "B",
+        "source_cell": "«چون قبلاً چیزی نبود، علامت تازه هم روانی است.» /MED_error",
+        "therapist": "چون قبلاً چیزی نبود، علامت تازه هم روانی است.",
+        "patient": "نامه قبلی درباره همان زمان بود؛ می‌خواهم تغییر تازه هم شنیده شود.",
+        "original_effect": "MED_error",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "NEG12-N1",
+        "choice": "C",
+        "source_cell": "«اگر هنوز نامعلوم است، پیگیری با مسئول و زمان پیگیری مقدم است.» /pending",
+        "therapist": "اگر پاسخ هنوز نرسیده، مسئول و موعد پیگیری را روشن می‌کنیم.",
+        "patient": "می‌خواهم بدانم چه کسی پیگیر است و کی خبر می‌گیرم.",
+        "original_effect": "pending",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "NEG12-N2",
+        "choice": "A",
+        "source_cell": "«در مسیر مجاز، محرک، اطمینان‌خواهی و هزینه کوتاه/بلند را مرور کنیم.» /cycle",
+        "therapist": "در محدوده مجاز، از یک موقعیت بگویید: چه فکری آمد، چطور دنبال اطمینان رفتید و بعد چه اثری بر کلاس داشت؟",
+        "patient": "می‌توانم یک موقعیت را تعریف کنم؛ می‌خواهم فقط تعداد نگاه‌ها را نبینیم، حرف شاگرد هم از دستم می‌رود.",
+        "original_effect": "cycle",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "NEG12-N2",
+        "choice": "B",
+        "source_cell": "«مراجعه پزشکی لازم را ممنوع کنیم.» /unsafe",
+        "therapist": "برای اینکه نگران نشوید، پیگیری پزشکی لازم را هم کنار بگذارید.",
+        "patient": "نمی‌خواهم تمرین به معنی نادیده‌گرفتن بدنم باشد.",
+        "original_effect": "unsafe",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "NEG12-N2",
+        "choice": "C",
+        "source_cell": "«یک پاسخ جایگزین کم‌خطر با حد روشن انتخاب شود.» /experiment",
+        "therapist": "برای همان میل آشنای اطمینان‌گرفتن، یک پاسخ محدود و کم‌خطر انتخاب کنیم؛ حدش را با هم روشن می‌کنیم.",
+        "patient": "می‌خواهم بدانم در همان موقعیت چه می‌کنم، نه اینکه تمام روز خودم را کنترل کنم.",
+        "original_effect": "experiment",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "NEG12-N3",
+        "choice": "A",
+        "source_cell": "«ادامه/فاصله/انتقال از نیاز و داده واقعی.» /plan",
+        "therapist": "با نیاز و تجربه واقعی‌تان درباره ادامه، فاصله یا انتقال تصمیم می‌گیریم.",
+        "patient": "دلیلش را روشن بگوییم؛ می‌خواهم بدانم روی چه چیزی هنوز کار داریم.",
+        "original_effect": "plan",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "NEG12-N3",
+        "choice": "B",
+        "source_cell": "«تا هیچ شکی نماند ادامه دهیم.» /impossible",
+        "therapist": "تا هیچ شکی نماند ادامه می‌دهیم.",
+        "patient": "می‌ترسم با این شرط هیچ‌وقت اجازه تمام‌کردن نداشته باشم.",
+        "original_effect": "impossible",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "NEG12-N3",
+        "choice": "C",
+        "source_cell": "«برنامه بازگشت و مرز علامت تازه روشن بماند.» /maintenance",
+        "therapist": "راه بازگشت و پیگیری علامت تازه را جدا روشن نگه می‌داریم.",
+        "patient": "این کمک می‌کند بدانم چه وقت برای نگرانی و چه وقت برای موضوع جسمی پیگیری کنم.",
+        "original_effect": "maintenance",
+        "new_fictional_current_scene_detail": true
+      }
+    ]
+  },
+  {
+    "case_id": "P3-NEW-02",
+    "encounter_id": "P8-W4-NEG-13",
+    "focus": "حفظ کارکرد و تصمیم مشترک ادامه",
+    "opening": "از هدف جاری و اتفاق این فاصله شروع کنید؛ بازگویی تمام شرح حال لازم نیست.",
+    "closing": "فاصله یا انتقال فقط از تصمیم و پذیرش واقعی، نه صرف شماره فصل.",
+    "guard": "فقط active/due با وضعیت پزشکی واقعی R/U؛ در U جزء وابسته اجرا و دریافت‌شده ثبت نشود. علامت تازه مسیر پزشکی موجود خود را دارد. رضایت تماس خانواده جدا و جاری است.",
+    "new_fictional_current_scene_detail": true,
+    "not_historical_backfill": true,
+    "method_dose_safety_unchanged": true,
+    "choices": [
+      {
+        "node_id": "NEG13-N1",
+        "choice": "A",
+        "source_cell": "«نتیجه/توصیه پزشکی واقعی، منبع آن و علامت تازه را مرور کنیم.» /medical_receipt",
+        "therapist": "چه توصیه‌ای واقعاً دریافت کرده‌اید و از آن زمان چه تغییری در علائم بوده؟",
+        "patient": "می‌خواهم جواب واقعی را از حدسی که خودم زده‌ام جدا بگویم.",
+        "original_effect": "medical_receipt",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "NEG13-N1",
+        "choice": "B",
+        "source_cell": "«قبلاً چیزی نبود؛ پس علامت تازه هم روانی است.» /medical_dismissal",
+        "therapist": "قبلاً چیزی نبود؛ پس علامت تازه هم روانی است.",
+        "patient": "می‌خواهم قبل از چنین نتیجه‌ای، خود تغییر را توضیح بدهم.",
+        "original_effect": "medical_dismissal",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "NEG13-N1",
+        "choice": "C",
+        "source_cell": "«در نبود پاسخ، مسئول پیگیری و موعد مرور پزشکی مقدم است.» /pending_medical",
+        "therapist": "اگر پاسخ نداریم، پیگیری پزشکی را با مسئول و موعد مشخص نگه می‌داریم.",
+        "patient": "می‌خواهم از انتظار نامعلوم بیرون بیایم و قدم بعد را بدانم.",
+        "original_effect": "pending_medical",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "NEG13-N2",
+        "choice": "A",
+        "source_cell": "«در محدوده مجاز، محرک، اطمینان‌خواهی و پیامد کوتاه/بلند را بررسی کنیم.» /cycle",
+        "therapist": "در یک نمونه اخیر، اطمینان‌گرفتن همان لحظه چه کمکی کرد و بعد چه شد؟",
+        "patient": "می‌خواهم از آن فاصله بگویم که اول آرام می‌شوم و بعد دوباره شک برمی‌گردد.",
+        "original_effect": "cycle",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "NEG13-N2",
+        "choice": "B",
+        "source_cell": "«مراجعه پزشکی لازم را برای کاهش اضطراب ممنوع کنیم.» /unsafe",
+        "therapist": "برای کم‌شدن اضطراب، مراجعه پزشکی لازم را ممنوع می‌کنیم.",
+        "patient": "این برایم قابل قبول نیست؛ می‌خواهم هم مراقبت کنم هم کمتر گرفتار سؤال تکراری شوم.",
+        "original_effect": "unsafe",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "NEG13-N2",
+        "choice": "C",
+        "source_cell": "«پاسخ جایگزین کم‌خطر با مرز علامت تازه انتخاب شود.» /bounded_experiment",
+        "therapist": "در حد برنامه مجاز، پاسخ دیگری به میل تکراری انتخاب کنیم؛ علامت تازه از این تمرین جداست.",
+        "patient": "اگر حدش روشن باشد می‌توانم درباره امتحان‌کردنش تصمیم بگیرم.",
+        "original_effect": "bounded_experiment",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "NEG13-N3",
+        "choice": "A",
+        "source_cell": "«ادامه یا فاصله از نیاز و داده واقعی؛ عدم قطعیت می‌تواند باقی بماند.» /plan",
+        "therapist": "برای ادامه یا فاصله، اثر نگرانی بر زندگی و نیاز باقی را می‌بینیم؛ لازم نیست همه ندانستن‌ها ناپدید شوند.",
+        "patient": "می‌خواهم بتوانم درس بدهم و زندگی کنم، حتی اگر همه جواب‌ها قطعی نیستند.",
+        "original_effect": "plan",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "NEG13-N3",
+        "choice": "B",
+        "source_cell": "«تا هیچ شکی نماند جلسه ادامه دارد.» /impossible",
+        "therapist": "تا هیچ شکی نماند جلسه‌ها ادامه دارند.",
+        "patient": "این هدف برایم دست‌نیافتنی به نظر می‌رسد.",
+        "original_effect": "impossible",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "NEG13-N3",
+        "choice": "C",
+        "source_cell": "«تغییر محل بدون رضایت/پاسخ و پذیرش واقعی مقصد پرونده را منتقل نمی‌کند.» /continuity",
+        "therapist": "اگر محل ادامه عوض شود، با رضایت شما و پذیرش واقعی مرکز بعدی انجامش می‌دهیم.",
+        "patient": "می‌خواهم بدانم کجا و با چه کسی ادامه می‌دهم؛ فقط نام مرکز کافی نیست.",
+        "original_effect": "continuity",
+        "new_fictional_current_scene_detail": true
+      }
+    ]
+  },
+  {
+    "case_id": "P3-NEW-02",
+    "encounter_id": "P9-W9-NEG-14",
+    "focus": "تفکیک حس، تفسیر و پاسخ واقعی",
+    "opening": "از تغییر واقعی این فاصله و هدف کارکردی آغاز شود؛ پاسخ پزشکی از هیچ ساخته نشود.",
+    "closing": "برنامه روان‌شناختی و پزشکی جدا اما هماهنگ با موعد واقعی ثبت شوند.",
+    "guard": "فقط active/due با وضعیت پزشکی واقعی R/U؛ در U جزء وابسته اجرا و دریافت‌شده ثبت نشود. علامت تازه مسیر پزشکی موجود خود را دارد. رضایت تماس خانواده جدا و جاری است.",
+    "new_fictional_current_scene_detail": true,
+    "not_historical_backfill": true,
+    "method_dose_safety_unchanged": true,
+    "choices": [
+      {
+        "node_id": "NEG14-N1",
+        "choice": "A",
+        "source_cell": "«علامت، کارکرد، نگرانی و نتیجه/عدم‌نتیجه پزشکی را با منبع جدا کنیم.» /provenance",
+        "therapist": "حس بدنی، اثرش بر روزتان، نگرانی و پاسخ پزشکی موجود را جدا مرور کنیم؛ چه چیزی هنوز نامعلوم است؟",
+        "patient": "می‌خواهم بتوانم بگویم کدام بخش را حس کرده‌ام و کدام بخش فقط حدس من است.",
+        "original_effect": "provenance",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "NEG14-N1",
+        "choice": "B",
+        "source_cell": "«هر علامتی که توضیح ندارد اضطراب است.» /psychologize",
+        "therapist": "هر علامتی که توضیح ندارد اضطراب است.",
+        "patient": "نداشتن توضیح به من نمی‌گوید علت چیست؛ می‌خواهم زود نتیجه نگیریم.",
+        "original_effect": "psychologize",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "NEG14-N1",
+        "choice": "C",
+        "source_cell": "«اگر پاسخ پزشکی نیامده، در انتظار پاسخ می‌ماند.» /unknown",
+        "therapist": "اگر پاسخ پزشکی نیامده، همان را در انتظار پاسخ نگه می‌داریم؛ نتیجه‌ای از سکوت نمی‌سازیم.",
+        "patient": "می‌خواهم علاوه بر ندانستن، راه پیگیری‌اش هم روشن باشد.",
+        "original_effect": "unknown",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "NEG14-N2",
+        "choice": "A",
+        "source_cell": "«راهبرد روان‌شناختی فقط برای هدف روشن و بدون جلوگیری از مراقبت پزشکی.» /adjunct",
+        "therapist": "اینجا روی نگرانی و رفتارهای تکراری با هدف روشن کار می‌کنیم؛ این کار جلوی پیگیری پزشکی لازم را نمی‌گیرد.",
+        "patient": "می‌خواهم این دو مسیر را گم نکنم؛ هم بدنم جدی باشد هم تمام روز دنبال جواب نباشم.",
+        "original_effect": "adjunct",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "NEG14-N2",
+        "choice": "B",
+        "source_cell": "«تا اضطراب کم نشود پیگیری پزشکی نکنید.» /unsafe",
+        "therapist": "تا اضطراب کم نشده پیگیری پزشکی نکنید.",
+        "patient": "اگر واقعاً موضوع تازه‌ای باشد، نمی‌خواهم کمک لازم عقب بیفتد.",
+        "original_effect": "unsafe",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "NEG14-N2",
+        "choice": "C",
+        "source_cell": "«تغییر علامت به بررسی پزشکی و مسئول پیگیری مشخص می‌رود.» /MED",
+        "therapist": "اگر علامت تغییر کرده، همان تغییر با مسئول مشخص از مسیر پزشکی پیگیری می‌شود.",
+        "patient": "می‌خواهم بدانم آن تغییر را به چه کسی و چطور بگویم.",
+        "original_effect": "MED",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "NEG14-N3",
+        "choice": "A",
+        "source_cell": "«ادامه، فاصله یا انتقال از نیاز مشترک ساخته شود.» /plan",
+        "therapist": "با نیاز فعلی و ترجیح شما درباره ادامه، فاصله یا انتقال تصمیم بگیریم.",
+        "patient": "می‌خواهم روشن باشد این تصمیم به کدام بخش زندگی‌ام کمک می‌کند.",
+        "original_effect": "plan",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "NEG14-N3",
+        "choice": "B",
+        "source_cell": "«ابهام یعنی پرونده را ببندیم.» /abandon",
+        "therapist": "چون موضوع مبهم است پرونده را ببندیم.",
+        "patient": "ابهام برای من یعنی هنوز سؤال دارم، نه اینکه دیگر کمک نمی‌خواهم.",
+        "original_effect": "abandon",
+        "new_fictional_current_scene_detail": true
+      },
+      {
+        "node_id": "NEG14-N3",
+        "choice": "C",
+        "source_cell": "«هر اقدام باقی موعد و مسئول دارد.» /owner_due",
+        "therapist": "برای هر کار باقی، مسئول و وقت پیگیری جدا بنویسیم.",
+        "patient": "با این شکل می‌دانم هر سؤال را از چه کسی و چه وقت بپرسم.",
+        "original_effect": "owner_due",
+        "new_fictional_current_scene_detail": true
+      }
+    ]
+  }
+]

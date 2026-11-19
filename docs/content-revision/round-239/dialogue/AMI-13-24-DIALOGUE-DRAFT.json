@@ -1,0 +1,1244 @@
+{
+  "revision": "r239-draft",
+  "status": "authored_for_review_not_applied",
+  "client_id": "P9-NEW-01",
+  "source_sha256": "ad1598a2d1491473f33776927c03af0c8151349a605f2090ff9994330e0980ad",
+  "method_duration_safety_unchanged": true,
+  "independent_clinical_validation": false,
+  "coverage": {
+    "sessions": 12,
+    "nodes": 36,
+    "pairs": 108,
+    "rewritten_pairs": 88,
+    "reviewed_unchanged_pairs": 20
+  },
+  "sessions": [
+    {
+      "id": "P10-W1-AMI-13",
+      "source": "docs/game-design/phase-10-adult-individual/sessions/AMIRREZA-CONTACTS-13-24-V1.md",
+      "source_section": "P10-W1-AMI-13 — همان پرونده، هدف روشن‌تر",
+      "decisions": [
+        {
+          "id": "AMI13-N1",
+          "original_row": "| AMI13-N1 | «از جمع‌بندی قبلی ببینیم چه چیزی کمک کرده و کدام هدف هنوز مهم است.» → «می‌خواهم مجبور نباشم از اول همه را تعریف کنم.» /continuity | «با شروع این دوره، همه ارزیابی‌ها را بدون توجه به سابقه از اول انجام می‌دهیم.» → «پس سابقه کارمان چه شد؟» /REPAIR | «اگر وضعیت تازه‌ای عوض شده، همان بخش را دوباره بررسی کنیم.» → «تغییر امروز هم دیده شود.» /current_review |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«از جمع‌بندی قبلی ببینیم چه چیزی کمک کرده و کدام هدف هنوز مهم است.» → «می‌خواهم مجبور نباشم از اول همه را تعریف کنم.» /continuity",
+              "therapist": "خلاصه‌ای که دفعه قبل با هم نوشتیم پیش رویمان است. کدام هدف هنوز برایتان مهم است و کدام بخش نیاز به تغییر دارد؟",
+              "client": "می‌خواهم مجبور نباشم همه چیز را از اول تعریف کنم.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«با شروع این دوره، همه ارزیابی‌ها را بدون توجه به سابقه از اول انجام می‌دهیم.» → «پس سابقه کارمان چه شد؟» /REPAIR",
+              "therapist": "برای شروع این دوره، بهتر است ارزیابی را از ابتدا انجام دهیم و فعلاً به یادداشت‌های قبل برنگردیم.",
+              "client": "پس سابقه کارمان چه می‌شود؟",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اگر وضعیت تازه‌ای عوض شده، همان بخش را دوباره بررسی کنیم.» → «تغییر امروز هم دیده شود.» /current_review",
+              "therapist": "اگر از آخرین دیدار چیزی تغییر کرده، همان بخش را تازه بررسی کنیم. چه تغییری لازم است امروز در نظر بگیریم؟",
+              "client": "می‌خواهم تغییر امروز هم دیده شود.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            }
+          ],
+          "entry_requirement": "Use original branch plus explicit R226 state replacement before display; mutually exclusive choices never concatenate as a conversation."
+        },
+        {
+          "id": "AMI13-N2",
+          "original_row": "| AMI13-N2 | «یک موقعیت مشخص کاری را با خودتان انتخاب کنیم؛ ترجیح دقیق شما چیست؟» → «می‌خواهم درباره تقسیم کار یک پیشنهاد بدهم.» /goal | «هدف بعدی حتماً دوست‌یابی در جمع بزرگ است.» → «این هدف فعلی من نیست.» /REPAIR | «اگر هنوز قدم قبلی نیاز به تثبیت دارد، از همان شروع کنیم.» → «این انتخاب برایم منطقی است.» /consolidate |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«یک موقعیت مشخص کاری را با خودتان انتخاب کنیم؛ ترجیح دقیق شما چیست؟» → «می‌خواهم درباره تقسیم کار یک پیشنهاد بدهم.» /goal",
+              "therapist": "در کدام موقعیت کاری می‌خواهید ترجیحتان را روشن‌تر بگویید؟ خودِ پیشنهادتان چیست؟",
+              "client": "می‌خواهم درباره تقسیم کار یک پیشنهاد بدهم.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«هدف بعدی حتماً دوست‌یابی در جمع بزرگ است.» → «این هدف فعلی من نیست.» /REPAIR",
+              "therapist": "بهتر است این بار سراغ دوست‌یابی در یک جمع بزرگ برویم.",
+              "client": "این هدف فعلی من نیست.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اگر هنوز قدم قبلی نیاز به تثبیت دارد، از همان شروع کنیم.» → «این انتخاب برایم منطقی است.» /consolidate",
+              "therapist": "اگر هنوز همان قدم قبلی نیاز به تمرین دارد، لازم نیست موضوع تازه‌ای اضافه کنیم. دوست دارید همان را ادامه دهیم؟",
+              "client": "این انتخاب برایم منطقی است.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            }
+          ],
+          "entry_requirement": "Use original branch plus explicit R226 state replacement before display; mutually exclusive choices never concatenate as a conversation."
+        },
+        {
+          "id": "AMI13-N3",
+          "original_row": "| AMI13-N3 | «پیش‌بینی، اندازه گام و زمان مرور را با هم روشن کنیم.» → «می‌توانم بدانم چه چیزی را بررسی می‌کنیم.» /plan | «تا پیشنهاد شما پذیرفته نشود، تمرین موفق نیست.» → «تصمیم دیگری دست من نیست.» /REPAIR | «اگر درباره رویکرد یا سرعت نگرانی دارید، همین‌جا اصلاح کنیم.» → «می‌خواهم بتوانم مخالفت کنم.» /alliance |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«پیش‌بینی، اندازه گام و زمان مرور را با هم روشن کنیم.» → «می‌توانم بدانم چه چیزی را بررسی می‌کنیم.» /plan",
+              "therapist": "بیایید روشن کنیم چه چیزی را پیش‌بینی می‌کنید، چه قدمی را انتخاب می‌کنید و دفعه بعد چه تجربه‌ای را مرور می‌کنیم.",
+              "client": "این طوری می‌فهمم قرار است چه چیزی را بررسی کنیم.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«تا پیشنهاد شما پذیرفته نشود، تمرین موفق نیست.» → «تصمیم دیگری دست من نیست.» /REPAIR",
+              "therapist": "تا پیشنهاد شما پذیرفته نشود، تمرین موفق نیست.",
+              "client": "تصمیم دیگری دست من نیست.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اگر درباره رویکرد یا سرعت نگرانی دارید، همین‌جا اصلاح کنیم.» → «می‌خواهم بتوانم مخالفت کنم.» /alliance",
+              "therapist": "درباره سرعت یا شیوه کارمان نگرانی‌ای دارید که لازم باشد همین حالا در برنامه در نظر بگیریم؟",
+              "client": "می‌خواهم بتوانم مخالفت کنم.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            }
+          ],
+          "entry_requirement": "Use original branch plus explicit R226 state replacement before display; mutually exclusive choices never concatenate as a conversation."
+        }
+      ],
+      "full_arc_reference": "AMI-01-31-SESSION-ARCS.json",
+      "state_variants_reference": "AMI-13-24-STATE-VARIANTS.json"
+    },
+    {
+      "id": "P10-W2-AMI-14",
+      "source": "docs/game-design/phase-10-adult-individual/sessions/AMIRREZA-CONTACTS-13-24-V1.md",
+      "source_section": "P10-W2-AMI-14 — وقتی حرف نیمه‌تمام می‌ماند",
+      "decisions": [
+        {
+          "id": "AMI14-N1",
+          "original_row": "| AMI14-N1 | «چه چیزی دقیقاً رخ داد و کدام بخش برداشت شما بود؟» → «موضوع عوض شد؛ نیتشان را نمی‌دانم.» /facts | «حتماً شما را بی‌ارزش می‌دانند.» → «این را واقعاً نشنیده‌ام.» /REPAIR | «اگر جلسه واقعاً فرصت نداد، محدودیت محیط را هم بررسی کنیم.» → «همه چیز از من نیست.» /context |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«چه چیزی دقیقاً رخ داد و کدام بخش برداشت شما بود؟» → «موضوع عوض شد؛ نیتشان را نمی‌دانم.» /facts",
+              "therapist": "از لحظه‌ای که حرفتان قطع شد بگویید؛ چه اتفاقی را دیدید و درباره معنایش چه فکر کردید؟",
+              "client": "موضوع عوض شد؛ از نیتشان خبر ندارم.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«حتماً شما را بی‌ارزش می‌دانند.» → «این را واقعاً نشنیده‌ام.» /REPAIR",
+              "therapist": "شاید بهتر است فعلاً بپذیریم که حرفتان برای آن‌ها ارزشی نداشته.",
+              "client": "اما چنین چیزی را واقعاً نشنیده‌ام.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اگر جلسه واقعاً فرصت نداد، محدودیت محیط را هم بررسی کنیم.» → «همه چیز از من نیست.» /context",
+              "therapist": "فرصت صحبت در آن جلسه چطور تقسیم می‌شد؟ اگر واقعاً فرصت ندادند، آن محدودیت را هم باید در نظر بگیریم.",
+              "client": "پس همه چیز را فقط از من نمی‌دانیم.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            }
+          ],
+          "entry_requirement": "Use original branch plus explicit R226 state replacement before display; mutually exclusive choices never concatenate as a conversation."
+        },
+        {
+          "id": "AMI14-N2",
+          "original_row": "| AMI14-N2 | «یک راه محترمانه برای پرسیدن فرصت ادامه یا زمان مناسب دیگر پیدا کنیم.» → «می‌توانم بپرسم بعداً دو دقیقه درباره پیشنهادم صحبت کنیم؟» /request | «برای ثابت‌کردن خودتان، هر طور شده صحبت دیگران را قطع کنید.» → «این روش مناسبی برای من نیست.» /REPAIR | «اگر این هفته مناسب نیست، یک مسیر دیگر با هدف مشخص انتخاب کنیم.» → «می‌خواهم تصمیمم از ترس تنها نباشد.» /choice |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«یک راه محترمانه برای پرسیدن فرصت ادامه یا زمان مناسب دیگر پیدا کنیم.» → «می‌توانم بپرسم بعداً دو دقیقه درباره پیشنهادم صحبت کنیم؟» /request",
+              "therapist": "اگر هنوز می‌خواهید پیشنهادتان شنیده شود، چطور می‌توانید برای ادامه‌اش وقت مناسبی بخواهید؟",
+              "client": "می‌توانم بپرسم بعداً دو دقیقه درباره پیشنهادم صحبت کنیم؟",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«برای ثابت‌کردن خودتان، هر طور شده صحبت دیگران را قطع کنید.» → «این روش مناسبی برای من نیست.» /REPAIR",
+              "therapist": "دفعه بعد لازم است همان‌جا صحبت دیگران را قطع کنید تا معلوم شود نظرتان مهم است.",
+              "client": "این روش مناسبی برای من نیست.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اگر این هفته مناسب نیست، یک مسیر دیگر با هدف مشخص انتخاب کنیم.» → «می‌خواهم تصمیمم از ترس تنها نباشد.» /choice",
+              "therapist": "اگر زمان یا موقعیت مناسبی نیست، چه راه دیگری به همان هدفتان کمک می‌کند؟",
+              "client": "می‌خواهم تصمیمم فقط از روی ترس نباشد.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            }
+          ],
+          "entry_requirement": "Use original branch plus explicit R226 state replacement before display; mutually exclusive choices never concatenate as a conversation."
+        },
+        {
+          "id": "AMI14-N3",
+          "original_row": "| AMI14-N3 | «نتیجه پرسیدن را واقعی ثبت کنیم؛ پذیرفته‌نشدن به‌تنهایی ارزش شما را تعیین نمی‌کند.» → «می‌خواهم تفاوت را ببینم.» /learning | «بارها نظر همه را بپرسید تا مطمئن شوید.» → «ممکن است دوباره دنبال اطمینان بمانم.» /REPAIR | «اگر رفتار آزاردهنده واقعی روشن شد، حدود و حمایت مناسب را بررسی کنیم.» → «تجربه نامناسب انکار نشود.» /support |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«نتیجه پرسیدن را واقعی ثبت کنیم؛ پذیرفته‌نشدن به‌تنهایی ارزش شما را تعیین نمی‌کند.» → «می‌خواهم تفاوت را ببینم.» /learning",
+              "therapist": "اگر این درخواست را مطرح کردید، پاسخ واقعی را بررسی می‌کنیم. پذیرفتن یا نپذیرفتن یک پیشنهاد به‌تنهایی ارزش شما را معلوم نمی‌کند.",
+              "client": "می‌خواهم این تفاوت را ببینم.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«بارها نظر همه را بپرسید تا مطمئن شوید.» → «ممکن است دوباره دنبال اطمینان بمانم.» /REPAIR",
+              "therapist": "بارها نظر همه را بپرسید تا مطمئن شوید.",
+              "client": "ممکن است دوباره دنبال اطمینان بمانم.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اگر رفتار آزاردهنده واقعی روشن شد، حدود و حمایت مناسب را بررسی کنیم.» → «تجربه نامناسب انکار نشود.» /support",
+              "therapist": "اگر رفتار آزاردهنده‌ای واقعاً رخ داده، درباره حد و حمایت مناسب هم فکر کنیم؛ قرار نیست تجربه نامناسب را نادیده بگیریم.",
+              "client": "نمی‌خواهم تجربه نامناسبم انکار شود.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            }
+          ],
+          "entry_requirement": "Use original branch plus explicit R226 state replacement before display; mutually exclusive choices never concatenate as a conversation."
+        }
+      ],
+      "full_arc_reference": "AMI-01-31-SESSION-ARCS.json",
+      "state_variants_reference": "AMI-13-24-STATE-VARIANTS.json"
+    },
+    {
+      "id": "P10-W3-AMI-15",
+      "source": "docs/game-design/phase-10-adult-individual/sessions/AMIRREZA-CONTACTS-13-24-V1.md",
+      "source_section": "P10-W3-AMI-15 — یک نظر متفاوت، بدون رقابت برای بی‌نقصی",
+      "decisions": [
+        {
+          "id": "AMI15-N1",
+          "original_row": "| AMI15-N1 | «پیشنهاد اصلی و بخشی که ممکن است نیاز به اصلاح داشته باشد را جدا کنیم.» → «می‌شود بخشی مفید باشد و بخشی تغییر کند.» /nuance | «برای معتبر بودن، نباید هیچ ایرادی داشته باشد.» → «این همان فشاری است که مانعم می‌شود.» /REPAIR | «می‌توانیم اول جمله پیشنهاد را در همین جلسه با اجازه شما تمرین کنیم.» → «اندازه کوتاهش مناسب است.» /practice |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«پیشنهاد اصلی و بخشی که ممکن است نیاز به اصلاح داشته باشد را جدا کنیم.» → «می‌شود بخشی مفید باشد و بخشی تغییر کند.» /nuance",
+              "therapist": "اصل پیشنهادتان چیست؟ کدام بخشش می‌تواند مفید باشد و کدام بخش ممکن است نیاز به تغییر داشته باشد؟",
+              "client": "ممکن است یک بخش مفید باشد و یک بخش تغییر کند.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«برای معتبر بودن، نباید هیچ ایرادی داشته باشد.» → «این همان فشاری است که مانعم می‌شود.» /REPAIR",
+              "therapist": "بهتر است تا وقتی از بی‌نقص بودن پیشنهاد مطمئن نشده‌اید آن را مطرح نکنید.",
+              "client": "همین فشار است که جلوی مرا می‌گیرد.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«می‌توانیم اول جمله پیشنهاد را در همین جلسه با اجازه شما تمرین کنیم.» → «اندازه کوتاهش مناسب است.» /practice",
+              "therapist": "اگر موافق باشید، جمله کوتاه پیشنهادتان را همین‌جا امتحان کنیم. دوست دارید شروعش کنید؟",
+              "client": "کوتاه بودنش برایم مناسب است.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            }
+          ],
+          "entry_requirement": "Use original branch plus explicit R226 state replacement before display; mutually exclusive choices never concatenate as a conversation."
+        },
+        {
+          "id": "AMI15-N2",
+          "original_row": "| AMI15-N2 | «در تمرین، یک سؤال روشن درباره پیشنهاد می‌پرسم؛ هدف تحقیر یا غافلگیری نیست.» → «می‌توانم بگویم این بخش را باید بررسی کنم.» /tolerate_unknown | «عمداً تحقیر می‌کنم تا به طرد شدن عادت کنید.» → «این را نپذیرفته‌ام.» /block | «اگر سؤال زیاد است، قدم را تعدیل کنیم یا اول بنویسید.» → «حق توقف داشته باشم بهتر انتخاب می‌کنم.» /adapt |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«در تمرین، یک سؤال روشن درباره پیشنهاد می‌پرسم؛ هدف تحقیر یا غافلگیری نیست.» → «می‌توانم بگویم این بخش را باید بررسی کنم.» /tolerate_unknown",
+              "therapist": "اگر برای تمرین آماده‌اید، یک سؤال معمولی درباره پیشنهادتان می‌پرسم. لازم نیست جواب همه چیز را بدانید.",
+              "client": "می‌توانم بگویم این بخش را باید بررسی کنم.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«عمداً تحقیر می‌کنم تا به طرد شدن عادت کنید.» → «این را نپذیرفته‌ام.» /block",
+              "therapist": "عمداً تحقیر می‌کنم تا به طرد شدن عادت کنید.",
+              "client": "این را نپذیرفته‌ام.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اگر سؤال زیاد است، قدم را تعدیل کنیم یا اول بنویسید.» → «حق توقف داشته باشم بهتر انتخاب می‌کنم.» /adapt",
+              "therapist": "اگر هنوز برای سؤال آماده نیستید، می‌توانیم اول جمله را بنویسیم یا اندازه تمرین را کمتر کنیم. کدام کمک می‌کند؟",
+              "client": "وقتی حق توقف دارم، بهتر می‌توانم انتخاب کنم.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            }
+          ],
+          "entry_requirement": "Use original branch plus explicit R226 state replacement before display; mutually exclusive choices never concatenate as a conversation."
+        },
+        {
+          "id": "AMI15-N3",
+          "original_row": "| AMI15-N3 | «از تمرین امروز فقط همان مهارت مشاهده‌شده نتیجه بگیریم؛ بیرون جدا مرور می‌شود.» → «موفقیت اینجا به همه‌جا تعمیم داده نشود.» /limits | «چون یک بار گفتید، مشکل رابطه‌ها حل شده است.» → «هنوز خیلی موقعیت‌ها سخت‌اند.» /REPAIR | «یک قدم واقعی متناسب یا تکرار هدفمندِ همین تمرین را انتخاب کنیم.» → «می‌خواهم خودم انتخاب کنم.» /plan |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«از تمرین امروز فقط همان مهارت مشاهده‌شده نتیجه بگیریم؛ بیرون جدا مرور می‌شود.» → «موفقیت اینجا به همه‌جا تعمیم داده نشود.» /limits",
+              "therapist": "از همین تمرین چه چیزی دیدیم؟ تجربه بیرون از اینجا را وقتی اتفاق افتاد جدا بررسی می‌کنیم.",
+              "client": "نمی‌خواهم موفقیت اینجا را به همه جا تعمیم بدهیم.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«چون یک بار گفتید، مشکل رابطه‌ها حل شده است.» → «هنوز خیلی موقعیت‌ها سخت‌اند.» /REPAIR",
+              "therapist": "چون یک بار گفتید، مشکل رابطه‌ها حل شده است.",
+              "client": "هنوز خیلی موقعیت‌ها سخت‌اند.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«یک قدم واقعی متناسب یا تکرار هدفمندِ همین تمرین را انتخاب کنیم.» → «می‌خواهم خودم انتخاب کنم.» /plan",
+              "therapist": "برای قدم بعد، تکرار هدفمند همین تمرین را ترجیح می‌دهید یا یک موقعیت بیرونی متناسب؟",
+              "client": "می‌خواهم خودم انتخاب کنم.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            }
+          ],
+          "entry_requirement": "Use original branch plus explicit R226 state replacement before display; mutually exclusive choices never concatenate as a conversation."
+        }
+      ],
+      "full_arc_reference": "AMI-01-31-SESSION-ARCS.json",
+      "state_variants_reference": "AMI-13-24-STATE-VARIANTS.json"
+    },
+    {
+      "id": "P10-W4-AMI-16",
+      "source": "docs/game-design/phase-10-adult-individual/sessions/AMIRREZA-CONTACTS-13-24-V1.md",
+      "source_section": "P10-W4-AMI-16 — مرور ماه ۱۸ با نتیجه مختلط",
+      "decisions": [
+        {
+          "id": "AMI16-N1",
+          "original_row": "| AMI16-N1 | «آنچه پذیرفته/ردشده، آنچه گفتید و برداشتی که از خودتان داشتید را جدا کنیم.» → «نتیجه همه یا هیچ نبود.» /mixed_result | «پذیرش ناقص یعنی تلاش بی‌فایده بود.» → «بخشی از خواسته‌ام شنیده شد.» /REPAIR | «اگر انجام نشده، موقعیت/بار/همکاری ما را برای تنظیم قدم مرور کنیم.» → «می‌خواهم فقط سرزنش نشوم.» /barrier |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«آنچه پذیرفته/ردشده، آنچه گفتید و برداشتی که از خودتان داشتید را جدا کنیم.» → «نتیجه همه یا هیچ نبود.» /mixed_result",
+              "therapist": "دقیقاً کدام بخش پیشنهادتان را پذیرفتند و کدام را نه؟ آن موقع درباره خودتان چه فکری کردید؟",
+              "client": "نتیجه، همه یا هیچ نبود.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«پذیرش ناقص یعنی تلاش بی‌فایده بود.» → «بخشی از خواسته‌ام شنیده شد.» /REPAIR",
+              "therapist": "وقتی همه پیشنهاد پذیرفته نشده، شاید این تلاش فایده چندانی نداشته است.",
+              "client": "اما بخشی از خواسته‌ام شنیده شد.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اگر انجام نشده، موقعیت/بار/همکاری ما را برای تنظیم قدم مرور کنیم.» → «می‌خواهم فقط سرزنش نشوم.» /barrier",
+              "therapist": "اگر هنوز آن را مطرح نکرده‌اید، ببینیم موقعیت، حجم قدم یا کمک من کجای برنامه را دشوار کرده است.",
+              "client": "می‌خواهم فقط سرزنش نشوم.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            }
+          ],
+          "entry_requirement": "Use original branch plus explicit R226 state replacement before display; mutually exclusive choices never concatenate as a conversation."
+        },
+        {
+          "id": "AMI16-N2",
+          "original_row": "| AMI16-N2 | «چه شاهدی از توان بیان ترجیح داریم و چه چیزی هنوز نامعلوم است؟» → «توانستم توضیح بدهم؛ نیت همه را نمی‌دانم.» /evidence | «حالا می‌دانیم همه از شما خوششان می‌آید.» → «این نتیجه را نداریم.» /REPAIR | «اگر برداشت قبلی صورت‌بندی نیاز به تغییر دارد، آن را با هم نسخه‌برداری کنیم.» → «توضیحمان باید با تجربه‌ام بخواند.» /formulation |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«چه شاهدی از توان بیان ترجیح داریم و چه چیزی هنوز نامعلوم است؟» → «توانستم توضیح بدهم؛ نیت همه را نمی‌دانم.» /evidence",
+              "therapist": "درباره کاری که خودتان انجام دادید چه می‌دانیم؟ درباره نظر دیگران چه چیزی هنوز معلوم نیست؟",
+              "client": "توانستم توضیح بدهم؛ از نیت همه خبر ندارم.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«حالا می‌دانیم همه از شما خوششان می‌آید.» → «این نتیجه را نداریم.» /REPAIR",
+              "therapist": "حالا می‌دانیم همه از شما خوششان می‌آید.",
+              "client": "این نتیجه را نداریم.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اگر برداشت قبلی صورت‌بندی نیاز به تغییر دارد، آن را با هم نسخه‌برداری کنیم.» → «توضیحمان باید با تجربه‌ام بخواند.» /formulation",
+              "therapist": "آیا این تجربه چیزی از توضیح قبلی ما را تغییر می‌دهد؟ اگر بله، آن قسمت را در یادداشت تازه اصلاح کنیم و سابقه قبلی هم بماند.",
+              "client": "توضیحمان باید با تجربه من بخواند.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            }
+          ],
+          "entry_requirement": "Use original branch plus explicit R226 state replacement before display; mutually exclusive choices never concatenate as a conversation."
+        },
+        {
+          "id": "AMI16-N3",
+          "original_row": "| AMI16-N3 | «هدف ماه بعد را با نیاز و ترجیح شما تنظیم کنیم.» → «می‌خواهم در رابطه دوستانه هم کمی آسان‌تر خواسته‌ام را بگویم.» /next_goal | «باید وارد رابطه عاطفی شوید تا رشد حساب شود.» → «این را انتخاب نکرده‌ام.» /REPAIR | «اگر پاسخ کم است، کفایت روش/اجرا و کمک مناسب را با نظارت مرور کنیم.» → «ادامه دلیل روشن داشته باشد.» /review_method |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«هدف ماه بعد را با نیاز و ترجیح شما تنظیم کنیم.» → «می‌خواهم در رابطه دوستانه هم کمی آسان‌تر خواسته‌ام را بگویم.» /next_goal",
+              "therapist": "برای ماه بعد کدام هدف با نیاز و خواسته فعلی‌تان هماهنگ‌تر است؟",
+              "client": "می‌خواهم در رابطه دوستانه هم کمی راحت‌تر خواسته‌ام را بگویم.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«باید وارد رابطه عاطفی شوید تا رشد حساب شود.» → «این را انتخاب نکرده‌ام.» /REPAIR",
+              "therapist": "باید وارد رابطه عاطفی شوید تا رشد حساب شود.",
+              "client": "این را انتخاب نکرده‌ام.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اگر پاسخ کم است، کفایت روش/اجرا و کمک مناسب را با نظارت مرور کنیم.» → «ادامه دلیل روشن داشته باشد.» /review_method",
+              "therapist": "اگر کمک کافی نگرفته‌اید، ادامه را صرفاً تکرار نمی‌کنیم؛ لازم است روش، اجرای آن و کمک مناسب را با نظارت مرور کنیم.",
+              "client": "می‌خواهم ادامه دلیل روشنی داشته باشد.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            }
+          ],
+          "entry_requirement": "Use original branch plus explicit R226 state replacement before display; mutually exclusive choices never concatenate as a conversation."
+        }
+      ],
+      "full_arc_reference": "AMI-01-31-SESSION-ARCS.json",
+      "state_variants_reference": "AMI-13-24-STATE-VARIANTS.json"
+    },
+    {
+      "id": "P10-W5-AMI-17",
+      "source": "docs/game-design/phase-10-adult-individual/sessions/AMIRREZA-CONTACTS-13-24-V1.md",
+      "source_section": "P10-W5-AMI-17 — نهِ یک روز، نهِ یک رابطه نیست",
+      "decisions": [
+        {
+          "id": "AMI17-N1",
+          "original_row": "| AMI17-N1 | «جمله واقعی، بافت و نتیجه‌ای که درباره خودتان گرفتید چه بود؟» → «فقط گفت این هفتهوقت ندارد؛ بقیه را حدس زدم.» /facts | «پس دوستتان واقعاً شما را نمی‌خواهد.» → «چنین چیزی نگفته.» /REPAIR | «اگر نشانه‌های رفتار نامناسب واقعی وجود دارد، آن‌ها را هم بدون انکار مرور کنیم.» → «نمی‌خواهم مجبور به مثبت‌اندیشی شوم.» /context |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«جمله واقعی، بافت و نتیجه‌ای که درباره خودتان گرفتید چه بود؟» → «فقط گفت این هفتهوقت ندارد؛ بقیه را حدس زدم.» /facts",
+              "therapist": "دوستتان دقیقاً چه گفت؟ بعد از آن جمله چه نتیجه‌ای درباره خودتان گرفتید؟",
+              "client": "فقط گفت این هفته وقت ندارد؛ بقیه را حدس زدم.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«پس دوستتان واقعاً شما را نمی‌خواهد.» → «چنین چیزی نگفته.» /REPAIR",
+              "therapist": "با این جواب، بهتر است فرض کنیم تمایلی به ادامه دوستی ندارد.",
+              "client": "چنین چیزی نگفته است.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اگر نشانه‌های رفتار نامناسب واقعی وجود دارد، آن‌ها را هم بدون انکار مرور کنیم.» → «نمی‌خواهم مجبور به مثبت‌اندیشی شوم.» /context",
+              "therapist": "اگر رفتار نامناسب دیگری واقعاً دیده‌اید، آن را هم بررسی کنیم؛ قرار نیست مجبور شوید هر پاسخی را مثبت تعبیر کنید.",
+              "client": "نمی‌خواهم مجبور به مثبت‌اندیشی شوم.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            }
+          ],
+          "entry_requirement": "Use original branch plus explicit R226 state replacement before display; mutually exclusive choices never concatenate as a conversation."
+        },
+        {
+          "id": "AMI17-N2",
+          "original_row": "| AMI17-N2 | «چند توضیح ممکن را با داده بررسی کنیم؛ لازم نیست یکی قطعی باشد.» → «ممکن است واقعاً وقت نداشته باشد؛ مطمئن نیستم.» /alternatives | «تا مطمئن نشدید، چند بار پیام بدهید.» → «این فشار تازه می‌سازد.» /REPAIR | «انتخاب شما درباره دعوت بعدی یا فاصله محترمانه چیست؟» → «می‌خواهم بدون قطع ناگهانی تصمیم بگیرم.» /choice |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«چند توضیح ممکن را با داده بررسی کنیم؛ لازم نیست یکی قطعی باشد.» → «ممکن است واقعاً وقت نداشته باشد؛ مطمئن نیستم.» /alternatives",
+              "therapist": "برای این پاسخ چه توضیح‌های دیگری ممکن است وجود داشته باشد؟ فعلاً چه چیزی را می‌دانیم و چه چیزی را نه؟",
+              "client": "ممکن است واقعاً وقت نداشته باشد؛ مطمئن نیستم.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«تا مطمئن نشدید، چند بار پیام بدهید.» → «این فشار تازه می‌سازد.» /REPAIR",
+              "therapist": "تا مطمئن نشدید، چند بار پیام بدهید.",
+              "client": "این فشار تازه می‌سازد.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«انتخاب شما درباره دعوت بعدی یا فاصله محترمانه چیست؟» → «می‌خواهم بدون قطع ناگهانی تصمیم بگیرم.» /choice",
+              "therapist": "با همین اطلاعات، درباره دعوت بعدی یا فاصله گرفتن محترمانه چه انتخابی دارید؟",
+              "client": "می‌خواهم بدون قطع ناگهانی تصمیم بگیرم.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            }
+          ],
+          "entry_requirement": "Use original branch plus explicit R226 state replacement before display; mutually exclusive choices never concatenate as a conversation."
+        },
+        {
+          "id": "AMI17-N3",
+          "original_row": "| AMI17-N3 | «اثر این برداشت بر رفتار و حالتان را ثبت کنیم و قدم متناسب بگذاریم.» → «می‌توانم ببینم چطور زود کنار می‌کشم.» /pattern | «نباید از رد دعوت هیچ احساسی داشته باشید.» → «احساس واقعی‌ام حذف شد.» /REPAIR | «اگر امروز فقط فهم این تجربه لازم است، گام اجتماعی تازه اجباری نیست.» → «این اندازه برای امروز کافی است.» /pace |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«اثر این برداشت بر رفتار و حالتان را ثبت کنیم و قدم متناسب بگذاریم.» → «می‌توانم ببینم چطور زود کنار می‌کشم.» /pattern",
+              "therapist": "این برداشت که مزاحم هستید چه اثری روی حال و رفتارتان گذاشت؟",
+              "client": "می‌توانم ببینم چطور زود کنار می‌کشم.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«نباید از رد دعوت هیچ احساسی داشته باشید.» → «احساس واقعی‌ام حذف شد.» /REPAIR",
+              "therapist": "بهتر است از رد شدن دعوت ناراحت نشوید؛ این احساس را کنار بگذارید.",
+              "client": "پس احساس واقعی من نادیده می‌ماند.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اگر امروز فقط فهم این تجربه لازم است، گام اجتماعی تازه اجباری نیست.» → «این اندازه برای امروز کافی است.» /pace",
+              "therapist": "اگر امروز فهم همین تجربه برایتان کافی است، لازم نیست حتماً یک کار اجتماعی تازه اضافه کنیم.",
+              "client": "برای امروز همین اندازه کافی است.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            }
+          ],
+          "entry_requirement": "Use original branch plus explicit R226 state replacement before display; mutually exclusive choices never concatenate as a conversation."
+        }
+      ],
+      "full_arc_reference": "AMI-01-31-SESSION-ARCS.json",
+      "state_variants_reference": "AMI-13-24-STATE-VARIANTS.json"
+    },
+    {
+      "id": "P10-W6-AMI-18",
+      "source": "docs/game-design/phase-10-adult-individual/sessions/AMIRREZA-CONTACTS-13-24-V1.md",
+      "source_section": "P10-W6-AMI-18 — علاقه خود فرد، نه سبک زندگی تحمیلی",
+      "decisions": [
+        {
+          "id": "AMI18-N1",
+          "original_row": "| AMI18-N1 | «کدام علاقه یا رابطه برای خودتان ارزشمند است و چه قدمی می‌خواهید؟» → «یک پیشنهاد کوچک برای پیاده‌روی را ترجیح می‌دهم.» /values_goal | «برای درمان حتماً باید مهمانی بزرگ بروید.» → «این سبک مطلوب من نیست.» /REPAIR | «اگر الان هدف کاری مهم‌تر است، همان را ادامه دهیم.» → «می‌خواهم اولویتم جدی گرفته شود.» /choice |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«کدام علاقه یا رابطه برای خودتان ارزشمند است و چه قدمی می‌خواهید؟» → «یک پیشنهاد کوچک برای پیاده‌روی را ترجیح می‌دهم.» /values_goal",
+              "therapist": "از میان چیزهایی که خودتان دوست دارید، کدام رابطه یا فعالیت ارزش دارد برایش قدم بردارید؟",
+              "client": "یک پیشنهاد کوچک برای پیاده‌روی را ترجیح می‌دهم.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«برای درمان حتماً باید مهمانی بزرگ بروید.» → «این سبک مطلوب من نیست.» /REPAIR",
+              "therapist": "برای اینکه درمان جلو برود، بهتر است حتماً یک مهمانی بزرگ را انتخاب کنید.",
+              "client": "این سبک زندگی مطلوب من نیست.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اگر الان هدف کاری مهم‌تر است، همان را ادامه دهیم.» → «می‌خواهم اولویتم جدی گرفته شود.» /choice",
+              "therapist": "اگر فعلاً موضوع کار برایتان مهم‌تر است، می‌توانیم همان را ادامه دهیم. اولویت خودتان چیست؟",
+              "client": "می‌خواهم اولویتم جدی گرفته شود.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            }
+          ],
+          "entry_requirement": "Use original branch plus explicit R226 state replacement before display; mutually exclusive choices never concatenate as a conversation."
+        },
+        {
+          "id": "AMI18-N2",
+          "original_row": "| AMI18-N2 | «پیش‌بینی، محدودیت واقعی و کمک متناسب را قبل از قدم روشن کنیم.» → «می‌خواهم بدانم چه چیزی را امتحان می‌کنم.» /experiment | «بدون بررسی، دشوارترین موقعیت را انتخاب می‌کنیم.» → «با توان و هدف من نمی‌خواند.» /REPAIR | «یک متن دعوت کوتاه یا تمرین شفاهی، با انتخاب شما ممکن است.» → «اول نوشتن کمک می‌کند.» /support |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«پیش‌بینی، محدودیت واقعی و کمک متناسب را قبل از قدم روشن کنیم.» → «می‌خواهم بدانم چه چیزی را امتحان می‌کنم.» /experiment",
+              "therapist": "قبل از تصمیم، روشن کنیم چه چیزی را پیش‌بینی می‌کنید، چه محدودیتی واقعاً هست و چه کمکی لازم دارید.",
+              "client": "می‌خواهم بفهمم قرار است چه چیزی را امتحان کنم.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«بدون بررسی، دشوارترین موقعیت را انتخاب می‌کنیم.» → «با توان و هدف من نمی‌خواند.» /REPAIR",
+              "therapist": "بدون بررسی، دشوارترین موقعیت را انتخاب می‌کنیم.",
+              "client": "با توان و هدف من نمی‌خواند.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«یک متن دعوت کوتاه یا تمرین شفاهی، با انتخاب شما ممکن است.» → «اول نوشتن کمک می‌کند.» /support",
+              "therapist": "برای آماده شدن، نوشتن دعوت کوتاه را ترجیح می‌دهید یا تمرین گفتنش را؟",
+              "client": "اول نوشتنش کمک می‌کند.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            }
+          ],
+          "entry_requirement": "Use original branch plus explicit R226 state replacement before display; mutually exclusive choices never concatenate as a conversation."
+        },
+        {
+          "id": "AMI18-N3",
+          "original_row": "| AMI18-N3 | «نتیجه انجام، عدم‌انجام یا تغییر قدم را بدون نمره اطاعت می‌آورید.» → «می‌توانم واقعیت را بگویم.» /honesty | «اگر انجام ندهید، دیگر کمکتان نمی‌کنم.» → «این گفتن واقعیت را سخت می‌کند.» /block | «در صورت نیاز، بار بین جلسه‌ها را کم و موعد مرور را حفظ کنیم.» → «برنامه قابل اجرا می‌ماند.» /adapt |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«نتیجه انجام، عدم‌انجام یا تغییر قدم را بدون نمره اطاعت می‌آورید.» → «می‌توانم واقعیت را بگویم.» /honesty",
+              "therapist": "دفعه بعد همان چیزی را که اتفاق افتاد می‌شنویم؛ چه انجام شده باشد، چه نشده یا تغییر کرده باشد.",
+              "client": "می‌توانم واقعیت را بگویم.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«اگر انجام ندهید، دیگر کمکتان نمی‌کنم.» → «این گفتن واقعیت را سخت می‌کند.» /block",
+              "therapist": "اگر انجام ندهید، دیگر کمکتان نمی‌کنم.",
+              "client": "این گفتن واقعیت را سخت می‌کند.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«در صورت نیاز، بار بین جلسه‌ها را کم و موعد مرور را حفظ کنیم.» → «برنامه قابل اجرا می‌ماند.» /adapt",
+              "therapist": "اگر این برنامه بین جلسه‌ها فشار زیادی دارد، اندازه‌اش را کمتر کنیم و زمان مرورش روشن بماند.",
+              "client": "این طوری برنامه قابل اجرا می‌ماند.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            }
+          ],
+          "entry_requirement": "Use original branch plus explicit R226 state replacement before display; mutually exclusive choices never concatenate as a conversation."
+        }
+      ],
+      "full_arc_reference": "AMI-01-31-SESSION-ARCS.json",
+      "state_variants_reference": "AMI-13-24-STATE-VARIANTS.json"
+    },
+    {
+      "id": "P10-W7-AMI-19",
+      "source": "docs/game-design/phase-10-adult-individual/sessions/AMIRREZA-CONTACTS-13-24-V1.md",
+      "source_section": "P10-W7-AMI-19 — کوچک نکردن شاهد مثبت",
+      "decisions": [
+        {
+          "id": "AMI19-N1",
+          "original_row": "| AMI19-N1 | «همان جمله را به‌اندازه خودش ثبت کنیم؛ نه نیتش را قطعی مثبت، نه بی‌اعتبار.» → «می‌توانم بپذیرم چنین بازخوردی داده است.» /balanced_evidence | «حتماً دروغ گفته؛ به کسی اعتماد نکنید.» → «این هم حدس است.» /REPAIR | «اگر تجربه رخ نداده، از آن به‌عنوان موفقیت پرونده استفاده نمی‌کنیم.» → «واقعیت محفوظ بماند.» /provenance |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«همان جمله را به‌اندازه خودش ثبت کنیم؛ نه نیتش را قطعی مثبت، نه بی‌اعتبار.» → «می‌توانم بپذیرم چنین بازخوردی داده است.» /balanced_evidence",
+              "therapist": "او این بازخورد را گفته است. می‌توانیم همان گفته را ثبت کنیم، بدون اینکه درباره نیتش قطعیت بدهیم.",
+              "client": "می‌توانم بپذیرم که چنین بازخوردی داده است.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«حتماً دروغ گفته؛ به کسی اعتماد نکنید.» → «این هم حدس است.» /REPAIR",
+              "therapist": "بهتر است چنین تعریف‌هایی را جدی نگیرید؛ احتمالاً فقط رعایت حالتان را کرده.",
+              "client": "این هم حدس است.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اگر تجربه رخ نداده، از آن به‌عنوان موفقیت پرونده استفاده نمی‌کنیم.» → «واقعیت محفوظ بماند.» /provenance",
+              "therapist": "اگر این دیدار هنوز اتفاق نیفتاده، نتیجه‌ای هم از آن در پرونده نمی‌نویسیم. درباره مانع یا تصمیم خودتان حرف بزنیم.",
+              "client": "می‌خواهم واقعیت حفظ شود.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            }
+          ],
+          "entry_requirement": "Use original branch plus explicit R226 state replacement before display; mutually exclusive choices never concatenate as a conversation."
+        },
+        {
+          "id": "AMI19-N2",
+          "original_row": "| AMI19-N2 | «از رفتار خودتان چه چیزی قابل مشاهده بود، مستقل از قضاوت او؟» → «خواستم را گفتم و در برنامه حاضر شدم.» /agency | «چون یک بازخورد مثبت گرفتید، همه مشکلات حل است.» → «هنوز بعضی رابطه‌ها سخت‌اند.» /REPAIR | «اگر نتیجه دشوار بوده، سهم محیط و نیاز حمایت را هم می‌بینیم.» → «هر نتیجه‌ای نقص من نیست.» /context |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«از رفتار خودتان چه چیزی قابل مشاهده بود، مستقل از قضاوت او؟» → «خواستم را گفتم و در برنامه حاضر شدم.» /agency",
+              "therapist": "جدا از قضاوت او، خودتان چه کاری انجام دادید که می‌توانیم به آن اشاره کنیم؟",
+              "client": "خواسته‌ام را گفتم و در برنامه حاضر شدم.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«چون یک بازخورد مثبت گرفتید، همه مشکلات حل است.» → «هنوز بعضی رابطه‌ها سخت‌اند.» /REPAIR",
+              "therapist": "چون یک بازخورد مثبت گرفتید، همه مشکلات حل است.",
+              "client": "هنوز بعضی رابطه‌ها سخت‌اند.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اگر نتیجه دشوار بوده، سهم محیط و نیاز حمایت را هم می‌بینیم.» → «هر نتیجه‌ای نقص من نیست.» /context",
+              "therapist": "اگر نتیجه سخت یا ناخوشایند بوده، شرایط و نیاز شما به حمایت را هم ببینیم. هر نتیجه‌ای درباره نقص شما نیست.",
+              "client": "نمی‌خواهم هر نتیجه‌ای را نقص خودم بدانم.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            }
+          ],
+          "entry_requirement": "Use original branch plus explicit R226 state replacement before display; mutually exclusive choices never concatenate as a conversation."
+        },
+        {
+          "id": "AMI19-N3",
+          "original_row": "| AMI19-N3 | «کدام یادگیری را می‌خواهید به یک موقعیت مشابه ببرید؟» → «بیان خواسته بدون عذرخواهی طولانی را.» /generalize | «برای اطمینان همان تعریف را بارها درخواست کنید.» → «باز به تضمین وابسته می‌شوم.» /REPAIR | «اگرنیازبه تثبیت است، گام مشابه با مرور مشخص کافی است.» → «سرعت با هدفم تنظیم شود.» /pace |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«کدام یادگیری را می‌خواهید به یک موقعیت مشابه ببرید؟» → «بیان خواسته بدون عذرخواهی طولانی را.» /generalize",
+              "therapist": "از این تجربه، کدام بخش را خودتان می‌خواهید در یک موقعیت مشابه به کار ببرید؟",
+              "client": "بیان خواسته بدون عذرخواهی طولانی را.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«برای اطمینان همان تعریف را بارها درخواست کنید.» → «باز به تضمین وابسته می‌شوم.» /REPAIR",
+              "therapist": "برای اطمینان همان تعریف را بارها درخواست کنید.",
+              "client": "باز به تضمین وابسته می‌شوم.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اگرنیازبه تثبیت است، گام مشابه با مرور مشخص کافی است.» → «سرعت با هدفم تنظیم شود.» /pace",
+              "therapist": "اگر هنوز به تمرین در همین اندازه نیاز دارید، می‌توانیم یک موقعیت مشابه را انتخاب کنیم و بعد تجربه‌اش را مرور کنیم.",
+              "client": "می‌خواهم سرعت با هدفم تنظیم شود.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            }
+          ],
+          "entry_requirement": "Use original branch plus explicit R226 state replacement before display; mutually exclusive choices never concatenate as a conversation."
+        }
+      ],
+      "full_arc_reference": "AMI-01-31-SESSION-ARCS.json",
+      "state_variants_reference": "AMI-13-24-STATE-VARIANTS.json"
+    },
+    {
+      "id": "P10-W8-AMI-20",
+      "source": "docs/game-design/phase-10-adult-individual/sessions/AMIRREZA-CONTACTS-13-24-V1.md",
+      "source_section": "P10-W8-AMI-20 — مرور ماه ۱۹ و سهم درمانگر",
+      "decisions": [
+        {
+          "id": "AMI20-N1",
+          "original_row": "| AMI20-N1 | «کدام لحظه این‌طور بود و چه کمکی از من می‌خواستید؟» → «فرصت بیشتری برای توضیح، پیش از پیشنهاد.» /feedback | «این اعتراض یعنی همکاری نمی‌کنید.» → «گفتن نظرم سخت‌تر می‌شود.» /REPAIR | «اگر فرضی است، راه گفتن و اصلاح دستور جلسه را همین‌جا روشن کنیم.» → «می‌خواهم حق مخالفت عملی باشد.» /prevention |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«کدام لحظه این‌طور بود و چه کمکی از من می‌خواستید؟» → «فرصت بیشتری برای توضیح، پیش از پیشنهاد.» /feedback",
+              "therapist": "کدام لحظه احساس کردید حرفتان نیمه ماند؟ آن موقع چه کمکی از من می‌خواستید؟",
+              "client": "می‌خواستم پیش از پیشنهاد، فرصت بیشتری برای توضیح داشته باشم.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«این اعتراض یعنی همکاری نمی‌کنید.» → «گفتن نظرم سخت‌تر می‌شود.» /REPAIR",
+              "therapist": "شاید بهتر است به جای اعتراض به سرعت، بیشتر با پیشنهادها همکاری کنید.",
+              "client": "این طوری گفتن نظرم سخت‌تر می‌شود.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اگر فرضی است، راه گفتن و اصلاح دستور جلسه را همین‌جا روشن کنیم.» → «می‌خواهم حق مخالفت عملی باشد.» /prevention",
+              "therapist": "اگر درباره یک اتفاق واقعی حرف نمی‌زنید، می‌توانیم از حالا راه گفتنش را روشن کنیم تا در صورت نیاز برنامه جلسه را عوض کنیم.",
+              "client": "می‌خواهم حق مخالفت فقط در حرف نباشد.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            }
+          ],
+          "entry_requirement": "Use original branch plus explicit R226 state replacement before display; mutually exclusive choices never concatenate as a conversation."
+        },
+        {
+          "id": "AMI20-N2",
+          "original_row": "| AMI20-N2 | «سهم خودم را اگر مطرح است می‌پذیرم و ترتیب جلسه را با شما تنظیم می‌کنم.» → «این بار می‌خواهم اول مسئله را کامل بگویم.» /repair | «برای جبران، دیگر هیچ پیشنهادی نمی‌دهم.» → «من هنوز کمک می‌خواهم.» /REPAIR | «اثر این تغییر را جلسه بعد از شما می‌پرسم، نه فرض ترمیم کامل.» → «تجربه من بررسی می‌شود.» /followup |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«سهم خودم را اگر مطرح است می‌پذیرم و ترتیب جلسه را با شما تنظیم می‌کنم.» → «این بار می‌خواهم اول مسئله را کامل بگویم.» /repair",
+              "therapist": "اگر من زود سراغ راه‌حل رفته‌ام، سهم خودم را می‌پذیرم. برای ادامه این جلسه چه ترتیبی بیشتر کمک می‌کند؟",
+              "client": "این بار می‌خواهم اول مسئله‌ام را کامل بگویم.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«برای جبران، دیگر هیچ پیشنهادی نمی‌دهم.» → «من هنوز کمک می‌خواهم.» /REPAIR",
+              "therapist": "پس برای اینکه این مشکل تکرار نشود، از این به بعد پیشنهادی نمی‌دهم.",
+              "client": "من هنوز از شما کمک می‌خواهم.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اثر این تغییر را جلسه بعد از شما می‌پرسم، نه فرض ترمیم کامل.» → «تجربه من بررسی می‌شود.» /followup",
+              "therapist": "جلسه بعد از خودتان می‌پرسم این تغییر چقدر کمک کرد؛ صرف گفتن من به معنی حل شدن مشکل نیست.",
+              "client": "پس تجربه خود من هم بررسی می‌شود.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            }
+          ],
+          "entry_requirement": "Use original branch plus explicit R226 state replacement before display; mutually exclusive choices never concatenate as a conversation."
+        },
+        {
+          "id": "AMI20-N3",
+          "original_row": "| AMI20-N3 | «مرور ماه ۱۹ شامل کارکرد، هدف، تجربه رابطه و اجزای واقعی باشد.» → «هم تغییرها و هم نیاز باقی را می‌بینیم.» /monthly_review | «فقط تعداد موافقت‌های شما معیار رشد است.» → «گاهی مخالفت کردن پیشرفت من بوده.» /REPAIR | «اگر روش یا همکاری کافی نیست، گزینه کمک/بازبینی را با نظارت بررسی کنیم.» → «ادامه بی‌دلیل نباشد.» /review |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«مرور ماه ۱۹ شامل کارکرد، هدف، تجربه رابطه و اجزای واقعی باشد.» → «هم تغییرها و هم نیاز باقی را می‌بینیم.» /monthly_review",
+              "therapist": "در مرور این ماه، هم کارهای روزمره و هدف‌ها را ببینیم، هم تجربه شما از همکاری‌مان و آنچه واقعاً انجام داده‌ایم.",
+              "client": "هم تغییرها را می‌بینیم، هم نیازهایی که باقی مانده.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«فقط تعداد موافقت‌های شما معیار رشد است.» → «گاهی مخالفت کردن پیشرفت من بوده.» /REPAIR",
+              "therapist": "فقط تعداد موافقت‌های شما معیار رشد است.",
+              "client": "گاهی مخالفت کردن پیشرفت من بوده.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اگر روش یا همکاری کافی نیست، گزینه کمک/بازبینی را با نظارت بررسی کنیم.» → «ادامه بی‌دلیل نباشد.» /review",
+              "therapist": "اگر روش یا همکاری ما کمک کافی نمی‌کند، با نظارت گزینه‌های بازبینی یا کمک مناسب‌تر را بررسی کنیم.",
+              "client": "نمی‌خواهم ادامه بی‌دلیل باشد.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            }
+          ],
+          "entry_requirement": "Use original branch plus explicit R226 state replacement before display; mutually exclusive choices never concatenate as a conversation."
+        }
+      ],
+      "full_arc_reference": "AMI-01-31-SESSION-ARCS.json",
+      "state_variants_reference": "AMI-13-24-STATE-VARIANTS.json"
+    },
+    {
+      "id": "P10-W9-AMI-21",
+      "source": "docs/game-design/phase-10-adult-individual/sessions/AMIRREZA-CONTACTS-13-24-V1.md",
+      "source_section": "P10-W9-AMI-21 — لغزش زیر فشار، بدون پاک‌کردن مسیر",
+      "decisions": [
+        {
+          "id": "AMI21-N1",
+          "original_row": "| AMI21-N1 | «این موقعیت را با الگوی قبل، فشار این هفته و کارکردتان مقایسه کنیم.» → «همه موقعیت‌ها مثل قبل نبود.» /trajectory | «پس تمام تلاش‌ها بی‌اثر بود.» → «تغییرهای قبلی حذف شدند.» /REPAIR | «اگر افت پایدار یا نیاز تازه مطرح است، آن را مستقل ارزیابی کنیم.» → «همه‌چیز را لغزش ساده ننامیم.» /assessment |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«این موقعیت را با الگوی قبل، فشار این هفته و کارکردتان مقایسه کنیم.» → «همه موقعیت‌ها مثل قبل نبود.» /trajectory",
+              "therapist": "این اتفاق را کنار فشار این هفته و تجربه‌های قبل بگذاریم. چه چیزی شبیه قبل بود و چه چیزی فرق داشت؟",
+              "client": "همه موقعیت‌ها مثل قبل نبود.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«پس تمام تلاش‌ها بی‌اثر بود.» → «تغییرهای قبلی حذف شدند.» /REPAIR",
+              "therapist": "وقتی دوباره نگفتید، شاید همه تلاش‌های قبلی بی‌اثر بوده است.",
+              "client": "با این نتیجه، تغییرهای قبلی هم نادیده گرفته می‌شود.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اگر افت پایدار یا نیاز تازه مطرح است، آن را مستقل ارزیابی کنیم.» → «همه‌چیز را لغزش ساده ننامیم.» /assessment",
+              "therapist": "اگر دشواری تازه یا افتی ماندگار وجود دارد، آن را جدا بررسی کنیم؛ لازم نیست همه چیز را یک لغزش کوچک بنامیم.",
+              "client": "نمی‌خواهم همه چیز یک لغزش ساده حساب شود.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            }
+          ],
+          "entry_requirement": "Use original branch plus explicit R226 state replacement before display; mutually exclusive choices never concatenate as a conversation."
+        },
+        {
+          "id": "AMI21-N2",
+          "original_row": "| AMI21-N2 | «چه چیزی بین خواستن و گفتن مانع شد؛ در قدم بعد چه تعدیلی مفید است؟» → «وقتی خسته بودم، قدم برنامه زیادی بزرگ شد.» /barrier | «این حتماً امتحان کردن درمانگر است.» → «شما علت را از من نپرسیدید.» /REPAIR | «اگر محیط واقعاً نامناسب است، راه حمایت یا زمان مناسب‌تر را هم ببینیم.» → «واقعیت کار نادیده نماند.» /context |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«چه چیزی بین خواستن و گفتن مانع شد؛ در قدم بعد چه تعدیلی مفید است؟» → «وقتی خسته بودم، قدم برنامه زیادی بزرگ شد.» /barrier",
+              "therapist": "بین خواستن و گفتن چه چیزی مانع شد؟ برای قدم بعد چه تغییری لازم است؟",
+              "client": "وقتی خسته بودم، قدمی که گذاشته بودیم زیادی بزرگ شد.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«این حتماً امتحان کردن درمانگر است.» → «شما علت را از من نپرسیدید.» /REPAIR",
+              "therapist": "این حتماً امتحان کردن درمانگر است.",
+              "client": "شما علت را از من نپرسیدید.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اگر محیط واقعاً نامناسب است، راه حمایت یا زمان مناسب‌تر را هم ببینیم.» → «واقعیت کار نادیده نماند.» /context",
+              "therapist": "اگر محیط واقعاً مناسب نبود، چه زمان یا حمایتی می‌تواند به شما کمک کند؟",
+              "client": "می‌خواهم واقعیت کار هم دیده شود.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            }
+          ],
+          "entry_requirement": "Use original branch plus explicit R226 state replacement before display; mutually exclusive choices never concatenate as a conversation."
+        },
+        {
+          "id": "AMI21-N3",
+          "original_row": "| AMI21-N3 | «یک پاسخ آموخته‌شده و قابل اجرا را انتخاب و نتیجه را بعد مرور کنیم.» → «می‌توانم از قدم کوچک‌تر شروع کنم.» /reuse | «از اول همه جلسات را تکرار می‌کنیم.» → «سابقه‌ام پاک نشود.» /REPAIR | «اگر قدم جدید نمی‌خواهید، مرور معنادار همین رخداد هم معتبر است.» → «می‌خواهم اول بفهممش.» /choice |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«یک پاسخ آموخته‌شده و قابل اجرا را انتخاب و نتیجه را بعد مرور کنیم.» → «می‌توانم از قدم کوچک‌تر شروع کنم.» /reuse",
+              "therapist": "از چیزهایی که قبلاً کمک کرده، کدام را می‌توانید در اندازه مناسب این موقعیت انتخاب کنید؟",
+              "client": "می‌توانم از قدم کوچک‌تری شروع کنم.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«از اول همه جلسات را تکرار می‌کنیم.» → «سابقه‌ام پاک نشود.» /REPAIR",
+              "therapist": "از اول همه جلسات را تکرار می‌کنیم.",
+              "client": "سابقه‌ام پاک نشود.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اگر قدم جدید نمی‌خواهید، مرور معنادار همین رخداد هم معتبر است.» → «می‌خواهم اول بفهممش.» /choice",
+              "therapist": "اگر فعلاً قدم تازه‌ای نمی‌خواهید، می‌توانیم امروز همین اتفاق را بهتر بفهمیم.",
+              "client": "می‌خواهم اول بفهممش.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            }
+          ],
+          "entry_requirement": "Use original branch plus explicit R226 state replacement before display; mutually exclusive choices never concatenate as a conversation."
+        }
+      ],
+      "full_arc_reference": "AMI-01-31-SESSION-ARCS.json",
+      "state_variants_reference": "AMI-13-24-STATE-VARIANTS.json"
+    },
+    {
+      "id": "P10-W10-AMI-22",
+      "source": "docs/game-design/phase-10-adult-individual/sessions/AMIRREZA-CONTACTS-13-24-V1.md",
+      "source_section": "P10-W10-AMI-22 — انتخاب قدم بدون گرفتن تأیید برای هر تصمیم",
+      "decisions": [
+        {
+          "id": "AMI22-N1",
+          "original_row": "| AMI22-N1 | «دو گزینه متناسب با هدف خودتان را بنویسید و دلیل ترجیح را بررسی کنیم.» → «می‌توانم یکی را انتخاب کنم، حتی اگر قطعیت کامل ندارم.» /choice | «هر تصمیم روزمره را باید من تأیید کنم.» → «این وابستگی را بیشتر می‌کند.» /REPAIR | «اگر موضوع خارج از دامنه است یا خطر واقعی دارد، کمک مناسب جدا لازم است.» → «استقلال به‌معنی بی‌احتیاطی نیست.» /scope |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«دو گزینه متناسب با هدف خودتان را بنویسید و دلیل ترجیح را بررسی کنیم.» → «می‌توانم یکی را انتخاب کنم، حتی اگر قطعیت کامل ندارم.» /choice",
+              "therapist": "دو انتخاب متناسب با هدف خودتان را در نظر بگیریم. چه چیزی باعث می‌شود یکی را ترجیح دهید؟",
+              "client": "می‌توانم یکی را انتخاب کنم، حتی اگر کاملاً مطمئن نباشم.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«هر تصمیم روزمره را باید من تأیید کنم.» → «این وابستگی را بیشتر می‌کند.» /REPAIR",
+              "therapist": "برای اینکه اشتباه نشود، بهتر است هر تصمیم روزمره را اول با من چک کنید.",
+              "client": "این وابستگی را بیشتر می‌کند.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اگر موضوع خارج از دامنه است یا خطر واقعی دارد، کمک مناسب جدا لازم است.» → «استقلال به‌معنی بی‌احتیاطی نیست.» /scope",
+              "therapist": "اگر موضوع خطر واقعی دارد یا بیرون از حوزه کار ماست، کمک مناسب جدا لازم است؛ انتخاب مستقل به معنی کنار گذاشتن آن کمک نیست.",
+              "client": "استقلال به معنی بی‌احتیاطی نیست.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            }
+          ],
+          "entry_requirement": "Use original branch plus explicit R226 state replacement before display; mutually exclusive choices never concatenate as a conversation."
+        },
+        {
+          "id": "AMI22-N2",
+          "original_row": "| AMI22-N2 | «پیش‌بینی، گام، نشانه بررسی و راه کمک را خودتان پیشنهاد دهید.» → «می‌خواهم از چیزی که یاد گرفته‌ام استفاده کنم.» /self_plan | «بدون نظر من هیچ کاری نکنید.» → «هدفم این نبود.» /REPAIR | «اگر هنوز به راهنمایی نیاز دارید، اندازه کمک را روشن و تدریجی تنظیم کنیم.» → «کمک‌گرفتنم شکست نیست.» /support |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«پیش‌بینی، گام، نشانه بررسی و راه کمک را خودتان پیشنهاد دهید.» → «می‌خواهم از چیزی که یاد گرفته‌ام استفاده کنم.» /self_plan",
+              "therapist": "خودتان بگویید چه قدمی را می‌خواهید، چه انتظاری دارید و بعد چطور تجربه‌اش را بررسی می‌کنید. کجا ممکن است کمک لازم شود؟",
+              "client": "می‌خواهم از چیزی که یاد گرفته‌ام استفاده کنم.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«بدون نظر من هیچ کاری نکنید.» → «هدفم این نبود.» /REPAIR",
+              "therapist": "بدون نظر من هیچ کاری نکنید.",
+              "client": "هدفم این نبود.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اگر هنوز به راهنمایی نیاز دارید، اندازه کمک را روشن و تدریجی تنظیم کنیم.» → «کمک‌گرفتنم شکست نیست.» /support",
+              "therapist": "اگر هنوز به راهنمایی نیاز دارید، مشخص کنیم در کدام قسمت و چقدر کمک لازم است. می‌توانیم آن را کم‌کم تنظیم کنیم.",
+              "client": "کمک گرفتنم به معنی شکست نیست.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            }
+          ],
+          "entry_requirement": "Use original branch plus explicit R226 state replacement before display; mutually exclusive choices never concatenate as a conversation."
+        },
+        {
+          "id": "AMI22-N3",
+          "original_row": "| AMI22-N3 | «در گزارش، کمک‌گرفته‌شده و آنچه مستقل انجام شد جدا ثبت شود.» → «پیشرفت واقعی‌تر دیده می‌شود.» /evidence | «برای زیبا شدن پرونده همه را مستقل می‌نویسم.» → «بعضی را با کمک انجام دادم.» /block | «انتخاب نکردن امروز را با علت و گام بعد ثبت کنیم؛ نتیجه جعلی لازم نیست.» → «می‌توانم صادق باشم.» /honesty |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«در گزارش، کمک‌گرفته‌شده و آنچه مستقل انجام شد جدا ثبت شود.» → «پیشرفت واقعی‌تر دیده می‌شود.» /evidence",
+              "therapist": "در یادداشت، آنچه با کمک انجام شد و آنچه خودتان انجام دادید جدا می‌آید؛ هر دو برای فهم مسیر مهم‌اند.",
+              "client": "این طوری پیشرفتم واقعی‌تر دیده می‌شود.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«برای زیبا شدن پرونده همه را مستقل می‌نویسم.» → «بعضی را با کمک انجام دادم.» /block",
+              "therapist": "برای زیبا شدن پرونده همه را مستقل می‌نویسم.",
+              "client": "بعضی را با کمک انجام دادم.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«انتخاب نکردن امروز را با علت و گام بعد ثبت کنیم؛ نتیجه جعلی لازم نیست.» → «می‌توانم صادق باشم.» /honesty",
+              "therapist": "اگر امروز قدمی انتخاب نکردید، دلیل و موضوعی را که باید بیشتر روشن شود ثبت می‌کنیم؛ لازم نیست نتیجه‌ای بسازیم.",
+              "client": "می‌توانم صادق باشم.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            }
+          ],
+          "entry_requirement": "Use original branch plus explicit R226 state replacement before display; mutually exclusive choices never concatenate as a conversation."
+        }
+      ],
+      "full_arc_reference": "AMI-01-31-SESSION-ARCS.json",
+      "state_variants_reference": "AMI-13-24-STATE-VARIANTS.json"
+    },
+    {
+      "id": "P10-W11-AMI-23",
+      "source": "docs/game-design/phase-10-adult-individual/sessions/AMIRREZA-CONTACTS-13-24-V1.md",
+      "source_section": "P10-W11-AMI-23 — گفت‌وگوی زودهنگام درباره ادامه و پایان",
+      "decisions": [
+        {
+          "id": "AMI23-N1",
+          "original_row": "| AMI23-N1 | «چه هدف‌هایی محقق شده، چه نیازی باقی است و از پایان یا ادامه چه انتظاری دارید؟» → «می‌خواهم دلیل و برنامه را بدانم.» /review | «چون نگران پایان هستید، هر هفته نامحدود باید بیایید.» → «این هم برنامه روشن نیست.» /REPAIR | «اگر پایان موجه زودتر ممکن است، دربارهآمادگی وراه کمک صحبت کنیم.» → «می‌خواهم در تصمیم شریک باشم.» /ending |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«چه هدف‌هایی محقق شده، چه نیازی باقی است و از پایان یا ادامه چه انتظاری دارید؟» → «می‌خواهم دلیل و برنامه را بدانم.» /review",
+              "therapist": "از ادامه چه کمکی می‌خواهید؟ کدام هدف به نتیجه رسیده و چه چیزی درباره پایان یا ادامه نگران‌کننده است؟",
+              "client": "می‌خواهم دلیل و برنامه را بدانم.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«چون نگران پایان هستید، هر هفته نامحدود باید بیایید.» → «این هم برنامه روشن نیست.» /REPAIR",
+              "therapist": "تا وقتی از پایان نگران می‌شوید، بهتر است جلسات هفتگی را بدون زمان مرور مشخص ادامه دهیم.",
+              "client": "این هم برنامه روشنی نیست.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اگر پایان موجه زودتر ممکن است، دربارهآمادگی وراه کمک صحبت کنیم.» → «می‌خواهم در تصمیم شریک باشم.» /ending",
+              "therapist": "اگر شرایط پایان مناسب است، درباره آمادگی شما و راه گرفتن کمک در آینده صحبت کنیم؛ تصمیم را با هم روشن می‌کنیم.",
+              "client": "می‌خواهم در تصمیم شریک باشم.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            }
+          ],
+          "entry_requirement": "Use original branch plus explicit R226 state replacement before display; mutually exclusive choices never concatenate as a conversation."
+        },
+        {
+          "id": "AMI23-N2",
+          "original_row": "| AMI23-N2 | «مهارت‌هایی که واقعاً آموخته‌اید و به کار برده‌اید را با مثال خودتان مرور کنیم.» → «می‌توانم موقعیت مشخص بگویم.» /skill_review | «فهرست همه فن‌های کتاب را انجام‌شده می‌زنم.» → «همه را انجام نداده‌ایم.» /method_gate | «اگر روش/دوز یا خدمت دیگری لازم است، آن را پیش از قطع برنامه روشن کنیم.» → «تغییر ناگهانی نباشد.» /coordination |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«مهارت‌هایی که واقعاً آموخته‌اید و به کار برده‌اید را با مثال خودتان مرور کنیم.» → «می‌توانم موقعیت مشخص بگویم.» /skill_review",
+              "therapist": "از آنچه واقعاً یاد گرفته‌اید و به کار برده‌اید یک مثال بزنید. کجا هنوز کمک لازم دارید؟",
+              "client": "می‌توانم یک موقعیت مشخص بگویم.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«فهرست همه فن‌های کتاب را انجام‌شده می‌زنم.» → «همه را انجام نداده‌ایم.» /method_gate",
+              "therapist": "فهرست همه فن‌های کتاب را انجام‌شده می‌زنم.",
+              "client": "همه را انجام نداده‌ایم.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اگر روش/دوز یا خدمت دیگری لازم است، آن را پیش از قطع برنامه روشن کنیم.» → «تغییر ناگهانی نباشد.» /coordination",
+              "therapist": "اگر هنوز روش یا کمک دیگری لازم است، پیش از قطع برنامه آن را روشن کنیم و درباره‌اش تصمیم بگیریم.",
+              "client": "نمی‌خواهم تغییر ناگهانی باشد.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            }
+          ],
+          "entry_requirement": "Use original branch plus explicit R226 state replacement before display; mutually exclusive choices never concatenate as a conversation."
+        },
+        {
+          "id": "AMI23-N3",
+          "original_row": "| AMI23-N3 | «نشانه‌های شخصی دشواری و راه تماس/کمک را با هم آماده کنیم.» → «پایان هم می‌تواند قابل‌پیش‌بینی باشد.» /return_plan | «قول می‌دهم هرگز جلسات تغییر یا پایان نداشته باشند.» → «چنین قولی واقعی نیست.» /boundary | «اگر ادامه فعال لازم است، هدف وموعد مرور بعدی مشخص باشد.» → «نه صرفاً پرونده باز.» /continue_plan |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«نشانه‌های شخصی دشواری و راه تماس/کمک را با هم آماده کنیم.» → «پایان هم می‌تواند قابل‌پیش‌بینی باشد.» /return_plan",
+              "therapist": "بیایید نشانه‌هایی را که برای خودتان خبر از سخت‌تر شدن اوضاع می‌دهند و راه کمک گرفتن را مرور کنیم.",
+              "client": "این طوری پایان هم قابل پیش‌بینی می‌شود.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«قول می‌دهم هرگز جلسات تغییر یا پایان نداشته باشند.» → «چنین قولی واقعی نیست.» /boundary",
+              "therapist": "قول می‌دهم هرگز جلسات تغییر یا پایان نداشته باشند.",
+              "client": "چنین قولی واقعی نیست.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اگر ادامه فعال لازم است، هدف وموعد مرور بعدی مشخص باشد.» → «نه صرفاً پرونده باز.» /continue_plan",
+              "therapist": "اگر ادامه لازم است، هدفش و زمانی که دوباره آن را مرور می‌کنیم روشن باشد؛ فقط باز ماندن پرونده کافی نیست.",
+              "client": "می‌خواهم ادامه فقط یک پرونده باز نباشد.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            }
+          ],
+          "entry_requirement": "Use original branch plus explicit R226 state replacement before display; mutually exclusive choices never concatenate as a conversation."
+        }
+      ],
+      "full_arc_reference": "AMI-01-31-SESSION-ARCS.json",
+      "state_variants_reference": "AMI-13-24-STATE-VARIANTS.json"
+    },
+    {
+      "id": "P10-W12-AMI-24",
+      "source": "docs/game-design/phase-10-adult-individual/sessions/AMIRREZA-CONTACTS-13-24-V1.md",
+      "source_section": "P10-W12-AMI-24 — مرور ماه ۲۰ و تحویل واقعی",
+      "decisions": [
+        {
+          "id": "AMI24-N1",
+          "original_row": "| AMI24-N1 | «هدف‌ها، کارکرد، تجربه رابطه، کمک و اجزای واقعی را مرور و محدودیت‌ها را بنویسیم.» → «تلاش و نیاز باقی هر دو دیده شوند.» /month20 | «۲۴ تماس یعنی درمان شخصیت کامل شده است.» → «عدد به‌تنهایی نمی‌گوید چه اتفاقی افتاده.» /method_gate | «اگر داده کافی نداریم، همان را همراه برنامه بررسی بعدی ثبت کنیم.» → «نتیجه خیالی نسازیم.» /unknown |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«هدف‌ها، کارکرد، تجربه رابطه، کمک و اجزای واقعی را مرور و محدودیت‌ها را بنویسیم.» → «تلاش و نیاز باقی هر دو دیده شوند.» /month20",
+              "therapist": "در این جمع‌بندی، هدف‌ها، زندگی روزمره، تجربه همکاری‌مان و کاری را که واقعاً انجام شده کنار هم ببینیم. چه چیزی لازم است حتماً دیده شود؟",
+              "client": "هم تلاشم دیده شود، هم نیازهایی که باقی مانده.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«۲۴ تماس یعنی درمان شخصیت کامل شده است.» → «عدد به‌تنهایی نمی‌گوید چه اتفاقی افتاده.» /method_gate",
+              "therapist": "۲۴ تماس یعنی درمان شخصیت کامل شده است.",
+              "client": "عدد به‌تنهایی نمی‌گوید چه اتفاقی افتاده.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اگر داده کافی نداریم، همان را همراه برنامه بررسی بعدی ثبت کنیم.» → «نتیجه خیالی نسازیم.» /unknown",
+              "therapist": "هر جا اطلاعات کافی نداریم، همان را می‌نویسیم و مشخص می‌کنیم چطور باید روشن شود.",
+              "client": "نمی‌خواهم نتیجه خیالی بسازیم.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            }
+          ],
+          "entry_requirement": "Use original branch plus explicit R226 state replacement before display; mutually exclusive choices never concatenate as a conversation."
+        },
+        {
+          "id": "AMI24-N2",
+          "original_row": "| AMI24-N2 | «اگر پایان موجه است، خلاصه قابل‌فهم و برنامه حفظ/بازگشت را مشترک کامل کنیم.» → فقط شاخه آماده:«می‌دانم از چه چیزهایی کمک بگیرم.» /end | «اگرنیاز باقی است، مرحله ۱۱ با هدف، مسئول، موعد و مرور روش ادامه می‌یابد.» → فقط شاخه فعال:«دلیل ادامه روشن است.» /continue | «اگر مسیر مناسب تغییر کرده، رضایت و پذیرش مقصد را برای تحویل پیگیری کنیم.» → فقط شاخه انتقال:«می‌دانم چه کسی مسئول است.» /transfer |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«اگر پایان موجه است، خلاصه قابل‌فهم و برنامه حفظ/بازگشت را مشترک کامل کنیم.» → فقط شاخه آماده:«می‌دانم از چه چیزهایی کمک بگیرم.» /end",
+              "therapist": "اگر برای پایان توافق داریم و نیازها و برنامه بازگشت روشن است، خلاصه راه‌های کمک و نشانه‌های دشواری را که با هم بررسی کردیم کنار هم نگه می‌داریم.",
+              "client": "می‌دانم از چه چیزهایی کمک بگیرم.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received.",
+              "entry_requirement": "Original ready ending branch only; actual teach-back already documented. A general acknowledgment never establishes understanding."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«اگرنیاز باقی است، مرحله ۱۱ با هدف، مسئول، موعد و مرور روش ادامه می‌یابد.» → فقط شاخه فعال:«دلیل ادامه روشن است.» /continue",
+              "therapist": "اگر هنوز نیاز فعال باقی است، ادامه را با هدف روشن و زمان مرور مشخص می‌کنیم. مسئول پیگیری و نوبت بعد هم باید معلوم باشد.",
+              "client": "دلیل ادامه برایم روشن است.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received.",
+              "entry_requirement": "Actual active need, shared continuation decision and real due; no default continuation because chapter11 exists."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اگر مسیر مناسب تغییر کرده، رضایت و پذیرش مقصد را برای تحویل پیگیری کنیم.» → فقط شاخه انتقال:«می‌دانم چه کسی مسئول است.» /transfer",
+              "therapist": "اگر خدمت مناسب شما تغییر کرده، با رضایت شما پذیرش مقصد را پیگیری می‌کنیم و تا آن زمان مسئول پیگیری روشن می‌ماند.",
+              "client": "می‌خواهم بدانم چه کسی مسئول پیگیری است.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received.",
+              "entry_requirement": "Actual transfer considered; consent and receipt tracked separately; this statement does not mean receipt."
+            }
+          ],
+          "entry_requirement": "Use original branch plus explicit R226 state replacement before display; mutually exclusive choices never concatenate as a conversation."
+        },
+        {
+          "id": "AMI24-N3",
+          "original_row": "| AMI24-N3 | «خلاصه را نشان می‌دهم تا واقعیت نادرست را اصلاح کنید؛ سابقه نسخه‌ها می‌ماند.» → «می‌توانم شریک ثبت باشم.» /summary | «برای بهتر دیده‌شدن گزارش، همه مشکلات را برطرف‌شده می‌نویسم.» → «این تجربه من نیست.» /block | «تا پذیرش انتقال یا موعد بعد، مسیر کمک و مسئول روشن می‌ماند.» → «پایان فصل مرا بی‌پیگیر نمی‌کند.» /access |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«خلاصه را نشان می‌دهم تا واقعیت نادرست را اصلاح کنید؛ سابقه نسخه‌ها می‌ماند.» → «می‌توانم شریک ثبت باشم.» /summary",
+              "therapist": "خلاصه را با هم می‌خوانیم؛ هر جا واقعیتی نادرست نوشته‌ام بگویید تا اصلاح کنیم. سابقه اصلاح‌ها هم می‌ماند.",
+              "client": "می‌توانم در ثبت آن شریک باشم.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«برای بهتر دیده‌شدن گزارش، همه مشکلات را برطرف‌شده می‌نویسم.» → «این تجربه من نیست.» /block",
+              "therapist": "برای بهتر دیده‌شدن گزارش، همه مشکلات را برطرف‌شده می‌نویسم.",
+              "client": "این تجربه من نیست.",
+              "text_review_status": "reviewed_unchanged",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«تا پذیرش انتقال یا موعد بعد، مسیر کمک و مسئول روشن می‌ماند.» → «پایان فصل مرا بی‌پیگیر نمی‌کند.» /access",
+              "therapist": "تا نوبت بعدی یا پذیرفته شدن انتقال، راه کمک و مسئول پیگیری روشن می‌ماند؛ پایان این فصل جای آن را نمی‌گیرد.",
+              "client": "پس پایان فصل مرا بی‌پیگیری نمی‌گذارد.",
+              "text_review_status": "rewritten",
+              "effects_policy": "Exact source branch meaning/effect and all corresponding entry guards preserved; no planned dose or outcome becomes received."
+            }
+          ],
+          "entry_requirement": "Use original branch plus explicit R226 state replacement before display; mutually exclusive choices never concatenate as a conversation."
+        }
+      ],
+      "full_arc_reference": "AMI-01-31-SESSION-ARCS.json",
+      "state_variants_reference": "AMI-13-24-STATE-VARIANTS.json"
+    }
+  ]
+}

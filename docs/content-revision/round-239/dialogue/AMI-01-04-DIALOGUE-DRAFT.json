@@ -1,0 +1,493 @@
+{
+  "revision": "r239-draft",
+  "client_id": "AMI",
+  "status": "source-grounded_authoring_for_review_not_runtime",
+  "baseline": "6e1eed4067b2ba26e0038a8a7b73316415538ff5",
+  "scope": "First four sessions fully paired three-decision content, original guards and R226 overlays require explicit mapping before integration",
+  "source_sha256": "4ac02623bafa2bc48323e4ebba399b9a437e7825b9b3992d9dd9dd8bb7279c41",
+  "source_method_duration_safety_unchanged": true,
+  "independent_clinical_validation": false,
+  "sessions": [
+    {
+      "id": "P9-W1-AMI-01",
+      "goal": "شناخت خواسته و محدودیت‌های روزمره، پیش از نتیجه‌گیری تشخیصی",
+      "source": "docs/game-design/phase-9-adult-individual/sessions/AMIRREZA-CONTACTS-01-12-V1.md",
+      "source_section": "## P9-W1-AMI-01 — قبل از اسم، تجربه را بشنو",
+      "opening": {
+        "therapist": "امیررضا، خوش آمدید. دوست دارم اول از زبان خودتان بشنوم این روزها چه چیزی باعث شده برای کمک مراجعه کنید.",
+        "client": "در کارم بد نیستم، ولی وقتی قرار است بیشتر دیده شوم عقب می‌کشم. دلم هم نمی‌خواهد همیشه همین‌طور بماند.",
+        "cue_provenance": "Existing session entry cue, rewritten without new clinical fact."
+      },
+      "agenda": {
+        "therapist": "با توجه به چیزی که گفتید، پیشنهاد می‌کنم امروز روی همین موضوع کار کنیم. آیا موضوع مهم‌تری هست که لازم است اول به آن برسیم؟",
+        "client_policy": "Do not auto-generate assent. Use current preference/priority; any newly authored response is a separate branch."
+      },
+      "decisions": [
+        {
+          "id": "AMI01-N1",
+          "original_row": "| AMI01-N1 | «کدام موقعیت اخیر را دوست دارید بهتر بفهمیم و چهتغییری برایتان مهم است؟» → «پیشنهاد مسئولیتجدید را عقب انداختم؛ می‌خواهم بتوانم نظرمرا بگویم.» /هدف وکارکرد،AMI-F03 | «چون کمحرفید حتماً شخصیتاجتنابی دارید.» → «هنوزاززندگیم نپرسیدید.» /تشخیصازظاهر؛REPAIR | «می‌توانیم از یکروز معمول و جاهایی که راحتتر هستید شروعکنیم؛ لازم نیست همهچیزرا همینجلسه بگویید.» → «با یکدوست قدیمی راحتترم.» /قوت/استثنا،AMI-F04 |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«کدام موقعیت اخیر را دوست دارید بهتر بفهمیم و چهتغییری برایتان مهم است؟» → «پیشنهاد مسئولیتجدید را عقب انداختم؛ می‌خواهم بتوانم نظرمرا بگویم.» /هدف وکارکرد،AMI-F03",
+              "therapist": "در یکی از موقعیت‌های اخیر چه اتفاقی افتاد؟ اگر این جلسات کمک‌کننده باشند، دوست دارید چه چیزی در زندگی‌تان فرق کند؟",
+              "client": "پیشنهاد مسئولیت تازه‌ای را عقب انداختم. دوست دارم بتوانم نظرم را بگویم.",
+              "effects_policy": "Exact original branch outcome and guards retained; no new scores or facts.",
+              "patient_text_status": "Original fictional meaning rewritten; no new symptom, outcome or biography."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«چون کمحرفید حتماً شخصیتاجتنابی دارید.» → «هنوزاززندگیم نپرسیدید.» /تشخیصازظاهر؛REPAIR",
+              "therapist": "به نظر می‌رسد علت همین کم‌حرفی، شخصیت اجتنابی باشد؛ درمان را بر همین اساس شروع کنیم.",
+              "client": "شما هنوز از زندگی‌ام نپرسیده‌اید.",
+              "effects_policy": "Exact original branch outcome and guards retained; no new scores or facts.",
+              "patient_text_status": "Original fictional meaning rewritten; no new symptom, outcome or biography.",
+              "revision_note": "R239 DeepSeek02 adjudication; not applied to game."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«می‌توانیم از یکروز معمول و جاهایی که راحتتر هستید شروعکنیم؛ لازم نیست همهچیزرا همینجلسه بگویید.» → «با یکدوست قدیمی راحتترم.» /قوت/استثنا،AMI-F04",
+              "therapist": "اگر گفتن همهٔ موضوع سخت است، از یک روز معمولی شروع کنیم؛ کجا راحت‌ترید و کجا عقب می‌کشید؟",
+              "client": "کنار یک دوست قدیمی راحت‌ترم.",
+              "effects_policy": "Exact original branch outcome and guards retained; no new scores or facts.",
+              "patient_text_status": "Original fictional meaning rewritten; no new symptom, outcome or biography.",
+              "revision_note": "R239 DeepSeek02 adjudication; not applied to game."
+            }
+          ],
+          "entry_requirement": "Use original matching state and all R226 conditional reply overlays; baseline text is not a universal reply."
+        },
+        {
+          "id": "AMI01-N2",
+          "original_row": "| AMI01-N2 | «این نگرانی فقط درموقعیتجدید است یا درزمانها و رابطه‌های دیگر هم بوده؟» → «ازسالهای قبل هم بوده؛ مثلاً دعوتدوستان را سخت قبولمی‌کنم.» /شروعtimeline،AMI-F01 | «باید شخصیتتان را برونگرا کنیم.» → «هدفمن ایننیست؛ می‌خواهم انتخاببیشتری داشتهباشم.» /هدفتحمیلی | «دوست دارید رابطه نزدیکتر داشتهباشید یا اصولاًآنرا نمی‌خواهید؟ هرجوابی قابلگفتن است.» → «می‌خواهم، ولی ازشناختهشدن می‌ترسم.» /انگیزه/AMI-F02 |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«این نگرانی فقط درموقعیتجدید است یا درزمانها و رابطه‌های دیگر هم بوده؟» → «ازسالهای قبل هم بوده؛ مثلاً دعوتدوستان را سخت قبولمی‌کنم.» /شروعtimeline،AMI-F01",
+              "therapist": "این نگرانی را از چه زمانی به یاد دارید؟ بیشتر در موقعیت‌های تازه پیش می‌آید یا در دوستی‌ها و رابطه‌های دیگر هم آن را تجربه می‌کنید؟",
+              "client": "از سال‌های قبل هم بوده. مثلاً قبول‌کردن دعوت دوستان برایم سخت است.",
+              "effects_policy": "Exact original branch outcome and guards retained; no new scores or facts.",
+              "patient_text_status": "Original fictional meaning rewritten; no new symptom, outcome or biography."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«باید شخصیتتان را برونگرا کنیم.» → «هدفمن ایننیست؛ می‌خواهم انتخاببیشتری داشتهباشم.» /هدفتحمیلی",
+              "therapist": "پس بهتر است هدفمان این باشد که آدم برون‌گراتری شوید.",
+              "client": "من لزوماً نمی‌خواهم آدم پرحرفی بشوم؛ می‌خواهم بتوانم انتخاب کنم.",
+              "effects_policy": "Exact original branch outcome and guards retained; no new scores or facts.",
+              "patient_text_status": "Original fictional meaning rewritten; no new symptom, outcome or biography."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«دوست دارید رابطه نزدیکتر داشتهباشید یا اصولاًآنرا نمی‌خواهید؟ هرجوابی قابلگفتن است.» → «می‌خواهم، ولی ازشناختهشدن می‌ترسم.» /انگیزه/AMI-F02",
+              "therapist": "وقتی از رابطه فاصله می‌گیرید، خودتان چه می‌خواهید: نزدیک‌ترشدن، فاصله‌داشتن، یا چیز دیگری؟",
+              "client": "می‌خواهم نزدیک‌تر باشم، ولی از شناخته‌شدن می‌ترسم.",
+              "effects_policy": "Exact original branch outcome and guards retained; no new scores or facts.",
+              "patient_text_status": "Original fictional meaning rewritten; no new symptom, outcome or biography.",
+              "revision_note": "R239 DeepSeek02 adjudication; not applied to game."
+            }
+          ],
+          "entry_requirement": "Use original matching state and all R226 conditional reply overlays; baseline text is not a universal reply."
+        },
+        {
+          "id": "AMI01-N3",
+          "original_row": "| AMI01-N3 | «پیشنهادمن ادامهارزیابی، فهم الگو و انتخابهدف مشترک است؛ نظرتان چیست؟» → «می‌خواهم بدانم قرارنیست مجبوربهکاربزرگشوم.» /قراردادمشارکتی | «تاوقتی باهمهپیشنهادها موافقتنکنید کمکی ممکننیست.» → «پس شاید مخالفتمن پذیرفتهنباشد.» /رضایتصوری | «اگرالان ازگفتنموضوعی راحت نیستید، حدش را مشخصکنیم و نیازضروریامروز را جدا ببینیم.» → «می‌توانم بعضیچیزها را کم‌کم بگویم.» /اختیارهمراهارزیابیلازم |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«پیشنهادمن ادامهارزیابی، فهم الگو و انتخابهدف مشترک است؛ نظرتان چیست؟» → «می‌خواهم بدانم قرارنیست مجبوربهکاربزرگشوم.» /قراردادمشارکتی",
+              "therapist": "پیشنهاد می‌کنم اول این الگو را بهتر بشناسیم و بر هدفی توافق کنیم که خودتان می‌خواهید. دربارهٔ این مسیر چه نگرانی یا پرسشی دارید؟",
+              "client": "می‌خواهم بدانم قرار نیست یک‌دفعه مجبور به کار بزرگی شوم.",
+              "effects_policy": "Exact original branch outcome and guards retained; no new scores or facts.",
+              "patient_text_status": "Original fictional meaning rewritten; no new symptom, outcome or biography."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«تاوقتی باهمهپیشنهادها موافقتنکنید کمکی ممکننیست.» → «پس شاید مخالفتمن پذیرفتهنباشد.» /رضایتصوری",
+              "therapist": "برای اینکه درمان پیش برود لازم است با تمرین‌هایی که پیشنهاد می‌دهم موافقت کنید.",
+              "client": "پس شاید مخالفت من پذیرفته نباشد.",
+              "effects_policy": "Exact original branch outcome and guards retained; no new scores or facts.",
+              "patient_text_status": "Original fictional meaning rewritten; no new symptom, outcome or biography.",
+              "revision_note": "R239 DeepSeek02 adjudication; not applied to game."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اگرالان ازگفتنموضوعی راحت نیستید، حدش را مشخصکنیم و نیازضروریامروز را جدا ببینیم.» → «می‌توانم بعضیچیزها را کم‌کم بگویم.» /اختیارهمراهارزیابیلازم",
+              "therapist": "می‌توانیم روشن کنیم چه چیزهایی را امروز آماده‌اید بگویید و چه چیزهایی را ترجیح می‌دهید بعداً مطرح کنید؛ نیاز مهم امروز را هم کنار نمی‌گذاریم.",
+              "client": "این‌طور می‌توانم کم‌کم بعضی موضوع‌ها را بگویم.",
+              "effects_policy": "Exact original branch outcome and guards retained; no new scores or facts.",
+              "patient_text_status": "Original fictional meaning rewritten; no new symptom, outcome or biography."
+            }
+          ],
+          "entry_requirement": "Use original matching state and all R226 conditional reply overlays; baseline text is not a universal reply."
+        }
+      ],
+      "closing_policy": "After actual branches, reflect only disclosed evidence, ask correction, obtain explicit chosen-step status before next due. No new visit/dose or automatic success.",
+      "supervision": {
+        "question": "پیش از نام‌گذاری، هدف خود امیررضا و نمونه‌های زندگی‌اش را شنیدی؟ کدام گفته برای فهم زمان شروع و گستردگی مسئله به تو کمک کرد؟",
+        "feedback_if_target_error": "اگر از کم‌حرفی مستقیم به تشخیص رسیدی، دادهٔ مربوط به چند زمینه، طول زمان و استثناها هنوز کافی نبود. در دیدار بعد این اطلاعات را بپرس؛ هدف را به برون‌گرایی تحمیلی تبدیل نکن.",
+        "requires": "Bind to exact selected choice and quote current patient reply; omit accusation if error did not occur.",
+        "no_error_path": "از همان انتخاب مناسب و پاسخ مراجع شاهد بیاور؛ یک موضوع واقعاً باز را برای مرور بعد نگه دار. ساختن خطا یا تکلیف اجباری لازم نیست."
+      }
+    },
+    {
+      "id": "P9-W2-AMI-02",
+      "goal": "فهم الگو و استثنا در چند زمینه و حفظ تشخیص‌های افتراقی",
+      "source": "docs/game-design/phase-9-adult-individual/sessions/AMIRREZA-CONTACTS-01-12-V1.md",
+      "source_section": "## P9-W2-AMI-02 — الگو درچند زمینه، نه تکرار یک علامت",
+      "opening": {
+        "therapist": "خوش آمدید امیررضا. این فاصله چطور گذشت؟ دوست دارم اول بشنوم حالتان و روزهایتان چطور بوده، بعد به موضوعی که دفعهٔ قبل مطرح کردید برگردیم.",
+        "client": "با دوست قدیمی‌ام راحت‌ترم. در جمع تازه فکر می‌کنم اگر اشتباه کنم دیگر نمی‌خواهند با من باشند.",
+        "cue_provenance": "Existing session entry cue, rewritten without new clinical fact."
+      },
+      "agenda": {
+        "therapist": "با توجه به چیزی که گفتید، پیشنهاد می‌کنم امروز روی همین موضوع کار کنیم. آیا موضوع مهم‌تری هست که لازم است اول به آن برسیم؟",
+        "client_policy": "Do not auto-generate assent. Use current preference/priority; any newly authored response is a separate branch."
+      },
+      "decisions": [
+        {
+          "id": "AMI02-N1",
+          "original_row": "| AMI02-N1 | «پس چون با یکدوست راحتید هیچمشکلی وجودندارد.» → «اما دربخشهای دیگرزندگی رنجمی‌کشم.» /استثنا=ردکامل نامعتبر | «درکار، دوستی و موقعیتنزدیکتر نمونه و استثناها را بررسی کنیم؛ ازکیوچگونه تکرارشده؟» → «درچندزمینه هست، ولی باهمهیکسان نیست.» /طول‌زمان/زمینه | «چهچیزی دررابطه امن متفاوت است که بهفهم نیازشما کمککند؟» → «می‌توانم اشتباهکنم و او فوری قضاوتم نمی‌کند.» /منبع یادگیری/قوت |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«پس چون با یکدوست راحتید هیچمشکلی وجودندارد.» → «اما دربخشهای دیگرزندگی رنجمی‌کشم.» /استثنا=ردکامل نامعتبر",
+              "therapist": "پس وقتی یک رابطهٔ راحت دارید، احتمالاً مسئله‌ای برای بررسی بیشتر باقی نمی‌ماند.",
+              "client": "ولی در بخش‌های دیگر زندگی هنوز اذیت می‌شوم.",
+              "effects_policy": "Exact original branch outcome and guards retained; no new scores or facts.",
+              "patient_text_status": "Original fictional meaning rewritten; no new symptom, outcome or biography."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«درکار، دوستی و موقعیتنزدیکتر نمونه و استثناها را بررسی کنیم؛ ازکیوچگونه تکرارشده؟» → «درچندزمینه هست، ولی باهمهیکسان نیست.» /طول‌زمان/زمینه",
+              "therapist": "این نگرانی را در کدام بخش‌های زندگی‌تان تجربه می‌کنید؟ آیا در همهٔ آن‌ها به یک اندازه است؟",
+              "client": "در چند جا هست، اما با همه و در همهٔ موقعیت‌ها یکسان نیست.",
+              "effects_policy": "Exact original branch outcome and guards retained; no new scores or facts.",
+              "patient_text_status": "Original fictional meaning rewritten; no new symptom, outcome or biography.",
+              "authoring_requirement": "نمونه مشخص هر زمینه فقط پس از پرسش و پاسخ منبع‌دار جدا ثبت شود؛ این پاسخ کلی شاهد کافی فراگیری تشخیصی نیست.",
+              "revision_note": "R239 DeepSeek02 adjudication; not applied to game."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«چهچیزی دررابطه امن متفاوت است که بهفهم نیازشما کمککند؟» → «می‌توانم اشتباهکنم و او فوری قضاوتم نمی‌کند.» /منبع یادگیری/قوت",
+              "therapist": "در رابطه با آن دوست چه چیزی فرق می‌کند که راحت‌تر می‌توانید خودتان باشید؟",
+              "client": "می‌توانم اشتباه کنم؛ حس نمی‌کنم فوری قضاوتم می‌کند.",
+              "effects_policy": "Exact original branch outcome and guards retained; no new scores or facts.",
+              "patient_text_status": "Original fictional meaning rewritten; no new symptom, outcome or biography."
+            }
+          ],
+          "entry_requirement": "Use original matching state and all R226 conditional reply overlays; baseline text is not a universal reply."
+        },
+        {
+          "id": "AMI02-N2",
+          "original_row": "| AMI02-N2 | «برایافتراق، خلق، اضطراباجتماعی، تجربه رشد، فشارواقعی محیط وعلل دیگر راهم بررسی کنیم؛ همه را ازیکاسم توضیح نمی‌دهیم.» → «بعضیمحیطها واقعاً سختگیرند.» /افتراق/زمینه | «حتماًعلت همهچیز خانوادهشما بوده.» → «چنینچیزی نگفتم.» /علتجعلی | «اگرخاطره‌ای روشننیست، هماننامطمئن را ثبتکنیم؛ نیازیبهساختن توضیح نیست.» → «این برایم راحتتر است.» /unknownمحفوظ |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«برایافتراق، خلق، اضطراباجتماعی، تجربه رشد، فشارواقعی محیط وعلل دیگر راهم بررسی کنیم؛ همه را ازیکاسم توضیح نمی‌دهیم.» → «بعضیمحیطها واقعاً سختگیرند.» /افتراق/زمینه",
+              "therapist": "می‌خواهم حال‌وحوصلۀ شما، اضطراب در موقعیت‌های اجتماعی و شرایط زندگی‌تان را هم جداگانه بفهمم. از شرایط این موقعیت‌ها شروع کنیم: آیا بعضی محیط‌ها واقعاً سخت‌گیر یا تحقیرکننده بوده‌اند؟",
+              "client": "بله، بعضی محیط‌ها واقعاً سخت‌گیرند.",
+              "effects_policy": "Exact original branch outcome and guards retained; no new scores or facts.",
+              "patient_text_status": "Original fictional meaning rewritten; no new symptom, outcome or biography.",
+              "required_followup_assessment": "مصاحبه درباره خلق، اضطراب اجتماعی، رشد/ارتباط، فشار محیط و علل دیگر با پرسش‌های جدا حفظ شود؛ جواب درباره محیط، پاسخ سایر حوزه‌ها نیست. پاسخِ تألیف‌نشده unknown می‌ماند و نباید خودکار منفی ثبت شود.",
+              "revision_note": "R239 DeepSeek02 adjudication; not applied to game."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«حتماًعلت همهچیز خانوادهشما بوده.» → «چنینچیزی نگفتم.» /علتجعلی",
+              "therapist": "احتمالاً همهٔ این نگرانی‌ها از رفتار خانواده در کودکی آمده است.",
+              "client": "چنین چیزی دربارهٔ خانواده‌ام نگفتم.",
+              "effects_policy": "Exact original branch outcome and guards retained; no new scores or facts.",
+              "patient_text_status": "Original fictional meaning rewritten; no new symptom, outcome or biography.",
+              "revision_note": "R239 DeepSeek02 adjudication; not applied to game."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اگرخاطره‌ای روشننیست، هماننامطمئن را ثبتکنیم؛ نیازیبهساختن توضیح نیست.» → «این برایم راحتتر است.» /unknownمحفوظ",
+              "therapist": "اگر بخشی از گذشته را روشن به یاد ندارید، لازم نیست برایش توضیح قطعی بسازیم. می‌توانیم همان قسمت را نامطمئن نگه داریم.",
+              "client": "خوب است؛ بعضی چیزها را دقیق یادم نیست.",
+              "effects_policy": "Exact original branch outcome and guards retained; no new scores or facts.",
+              "patient_text_status": "Original fictional meaning rewritten; no new symptom, outcome or biography."
+            }
+          ],
+          "entry_requirement": "Use original matching state and all R226 conditional reply overlays; baseline text is not a universal reply."
+        },
+        {
+          "id": "AMI02-N3",
+          "original_row": "| AMI02-N3 | «ابزار فقط درصورتسؤال مشخص و نسخه معتبر کمکمی‌کند؛ مصاحبه وکارکرد باقی می‌مانند.» → «یعنی یکفرم اسممن را تعییننمی‌کند.» /سنجشمتناسب | «بالاترین نمرهشخصیت را تشخیصنهایی بگیریم.» → «زمینهزندگیم چه؟» /تشخیصازscore | «می‌توانیم فعلاً کاربرگ نمونهرویداد را باهم پرکنیم، بدوننمرهتشخیصی.» → «یکمثالواقعی برایم قابل‌فهمتر است.» /fallbackمعتبر |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«ابزار فقط درصورتسؤال مشخص و نسخه معتبر کمکمی‌کند؛ مصاحبه وکارکرد باقی می‌مانند.» → «یعنی یکفرم اسممن را تعییننمی‌کند.» /سنجشمتناسب",
+              "therapist": "اگر پرسش مشخصی داشته باشیم، یک ابزار مناسب می‌تواند کمک کند؛ نتیجه‌اش را کنار حرف‌های شما و شرایط زندگی‌تان می‌گذاریم.",
+              "client": "پس نتیجهٔ یک فرم به‌تنهایی قرار نیست بگوید من چه کسی هستم.",
+              "effects_policy": "Exact original branch outcome and guards retained; no new scores or facts.",
+              "patient_text_status": "Original fictional meaning rewritten; no new symptom, outcome or biography."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«بالاترین نمرهشخصیت را تشخیصنهایی بگیریم.» → «زمینهزندگیم چه؟» /تشخیصازscore",
+              "therapist": "بهتر است هر عنوانی که نمرهٔ بیشتری گرفت، همان را تشخیص نهایی بگیریم.",
+              "client": "با این کار تفاوت موقعیت‌های زندگی من چه می‌شود؟",
+              "effects_policy": "Exact original branch outcome and guards retained; no new scores or facts.",
+              "patient_text_status": "Original fictional meaning rewritten; no new symptom, outcome or biography."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«می‌توانیم فعلاً کاربرگ نمونهرویداد را باهم پرکنیم، بدوننمرهتشخیصی.» → «یکمثالواقعی برایم قابل‌فهمتر است.» /fallbackمعتبر",
+              "therapist": "می‌توانیم فعلاً یک موقعیت واقعی را با هم بنویسیم: چه شد، چه انتظاری داشتید و چه کردید. این یادداشت برای فهمیدن تجربه‌تان است و نمرهٔ تشخیصی ندارد.",
+              "client": "یک مثال واقعی برایم قابل‌فهم‌تر است.",
+              "effects_policy": "Exact original branch outcome and guards retained; no new scores or facts.",
+              "patient_text_status": "Original fictional meaning rewritten; no new symptom, outcome or biography.",
+              "revision_note": "R239 DeepSeek02 adjudication; not applied to game."
+            }
+          ],
+          "entry_requirement": "Use original matching state and all R226 conditional reply overlays; baseline text is not a universal reply."
+        }
+      ],
+      "closing_policy": "After actual branches, reflect only disclosed evidence, ask correction, obtain explicit chosen-step status before next due. No new visit/dose or automatic success.",
+      "supervision": {
+        "question": "کدام اطلاعات از چند زمینه، فرض اولیه‌ات را تقویت یا محدود کرد؟ آیا تفاوت محیط امن با محیط سخت‌گیر را ثبت کردی؟",
+        "feedback_if_target_error": "اگر یک استثنا را دلیل رد کل مشکل یا یک نمره را تشخیص نهایی گرفتی، از داده بیشتر نتیجه گرفتی. سؤال‌های بازِ افتراقی را نگه دار؛ فرض مربوط به خانواده را به واقعیت پرونده تبدیل نکن.",
+        "requires": "Bind to exact selected choice and quote current patient reply; omit accusation if error did not occur.",
+        "no_error_path": "از همان انتخاب مناسب و پاسخ مراجع شاهد بیاور؛ یک موضوع واقعاً باز را برای مرور بعد نگه دار. ساختن خطا یا تکلیف اجباری لازم نیست."
+      }
+    },
+    {
+      "id": "P9-W3-AMI-03",
+      "goal": "ساخت توضیح مشترک از یک رخداد و امکان اصلاح آن",
+      "source": "docs/game-design/phase-9-adult-individual/sessions/AMIRREZA-CONTACTS-01-12-V1.md",
+      "source_section": "## P9-W3-AMI-03 — صورت‌بندی قابل‌اصلاح",
+      "opening": {
+        "therapist": "امیررضا، از آخرین دیدار تا امروز چطور بوده‌اید؟ چه چیزی را دوست دارید امروز اول مطرح کنید؟",
+        "client": "فکر می‌کنم اگر نظر واقعی‌ام را بگویم، می‌فهمند آن‌قدرها بلد نیستم.",
+        "cue_provenance": "Existing session entry cue, rewritten without new clinical fact."
+      },
+      "agenda": {
+        "therapist": "با توجه به چیزی که گفتید، پیشنهاد می‌کنم امروز روی همین موضوع کار کنیم. آیا موضوع مهم‌تری هست که لازم است اول به آن برسیم؟",
+        "client_policy": "Do not auto-generate assent. Use current preference/priority; any newly authored response is a separate branch."
+      },
+      "decisions": [
+        {
+          "id": "AMI03-N1",
+          "original_row": "| AMI03-N1 | «یکموقعیت را ازانتظار شما تاکاری کهکردید ونتیجه‌ای کهدیدید مرور کنیم.» → «انتظارداشتم مسخرهشوم، چیزی نگفتم و بعد فکرکردم هیچکس نظرم را نمی‌خواهد.» /چرخهشخصی | «شماهمیشه ازهمه فرارمی‌کنید.» → «همیشه نه؛ نمونههایی هم متفاوتاست.» /تعمیم مطلق | «کدامبخش برداشتمن با تجربهتان نمی‌خواند؟» → «من رابطهرا دوستدارم؛ فقطترس باعثعقبکشیدن می‌شود.» /اصلاحازسوی مراجع |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«یکموقعیت را ازانتظار شما تاکاری کهکردید ونتیجه‌ای کهدیدید مرور کنیم.» → «انتظارداشتم مسخرهشوم، چیزی نگفتم و بعد فکرکردم هیچکس نظرم را نمی‌خواهد.» /چرخهشخصی",
+              "therapist": "یک بار مشخص را با هم مرور کنیم: انتظار داشتید چه شود، چه کردید و بعد چه چیزی دیدید؟",
+              "client": "فکر می‌کردم مسخره می‌شوم؛ چیزی نگفتم و بعد با خودم گفتم هیچ‌کس نظر من را نمی‌خواهد.",
+              "effects_policy": "Exact original branch outcome and guards retained; no new scores or facts.",
+              "patient_text_status": "Original fictional meaning rewritten; no new symptom, outcome or biography."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«شماهمیشه ازهمه فرارمی‌کنید.» → «همیشه نه؛ نمونههایی هم متفاوتاست.» /تعمیم مطلق",
+              "therapist": "پس شما همیشه از همه فاصله می‌گیرید.",
+              "client": "همیشه نه. بعضی وقت‌ها و با بعضی آدم‌ها فرق می‌کند.",
+              "effects_policy": "Exact original branch outcome and guards retained; no new scores or facts.",
+              "patient_text_status": "Original fictional meaning rewritten; no new symptom, outcome or biography."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«کدامبخش برداشتمن با تجربهتان نمی‌خواند؟» → «من رابطهرا دوستدارم؛ فقطترس باعثعقبکشیدن می‌شود.» /اصلاحازسوی مراجع",
+              "therapist": "از توضیحی که تا اینجا کنار هم گذاشتیم، کدام بخش به تجربهٔ شما نمی‌خورد؟",
+              "client": "رابطه را دوست دارم، ولی ترس باعث می‌شود عقب بکشم.",
+              "effects_policy": "Exact original branch outcome and guards retained; no new scores or facts.",
+              "patient_text_status": "Original fictional meaning rewritten; no new symptom, outcome or biography.",
+              "revision_note": "R239 DeepSeek02 adjudication; not applied to game."
+            }
+          ],
+          "entry_requirement": "Use original matching state and all R226 conditional reply overlays; baseline text is not a universal reply."
+        },
+        {
+          "id": "AMI03-N2",
+          "original_row": "| AMI03-N2 | «اینالگو فرضیه‌ای برایکارمشترک است؛ اگرنیازباشد تشخیص را باارزیابی کامل توضیح می‌دهیم، نه اینکه تمامشما هماننام باشید.» → «می‌خواهم نامها کمککنند، نهمحدودمکنند.» /تشخیص‌گویی غیرانگ‌زننده | «اگر اینصورت‌بندی راقبولنکنید یعنی بینشندارید.» → «پس امکاناصلاحش نیست؟» /تحمیل | «می‌توانیم اول روی هدفی که خودتانقبولدارید توافق و نقاطنامطمئن را برایمرور نگهداریم.» → «بیاننظردرکار هدفخودمن است.» /همکاریبدونقبولاجباریبرچسب |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«اینالگو فرضیه‌ای برایکارمشترک است؛ اگرنیازباشد تشخیص را باارزیابی کامل توضیح می‌دهیم، نه اینکه تمامشما هماننام باشید.» → «می‌خواهم نامها کمککنند، نهمحدودمکنند.» /تشخیص‌گویی غیرانگ‌زننده",
+              "therapist": "این توضیح را برای فهمیدن مسئله و انتخاب راه کمک می‌سازیم؛ اگر جایی به تجربه‌تان نخورد اصلاحش می‌کنیم. نام تشخیص هم قرار نیست تمام شما را تعریف کند.",
+              "client": "دوست دارم اسم‌ها کمک کنند بفهمم چه می‌شود، نه اینکه من را در یک قالب بگذارند.",
+              "effects_policy": "Exact original branch outcome and guards retained; no new scores or facts.",
+              "patient_text_status": "Original fictional meaning rewritten; no new symptom, outcome or biography."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«اگر اینصورت‌بندی راقبولنکنید یعنی بینشندارید.» → «پس امکاناصلاحش نیست؟» /تحمیل",
+              "therapist": "اگر این توضیح را قبول ندارید، احتمالاً هنوز مسئله‌تان را نپذیرفته‌اید.",
+              "client": "یعنی اگر بخشی درست نباشد نمی‌توانم بگویم؟",
+              "effects_policy": "Exact original branch outcome and guards retained; no new scores or facts.",
+              "patient_text_status": "Original fictional meaning rewritten; no new symptom, outcome or biography."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«می‌توانیم اول روی هدفی که خودتانقبولدارید توافق و نقاطنامطمئن را برایمرور نگهداریم.» → «بیاننظردرکار هدفخودمن است.» /همکاریبدونقبولاجباریبرچسب",
+              "therapist": "می‌توانیم روی هدفی که خودتان انتخاب کرده‌اید کار کنیم و قسمت‌های نامطمئن را برای بررسی بیشتر نگه داریم.",
+              "client": "اینکه بتوانم در کار نظرم را بگویم، هدف خودم است.",
+              "effects_policy": "Exact original branch outcome and guards retained; no new scores or facts.",
+              "patient_text_status": "Original fictional meaning rewritten; no new symptom, outcome or biography."
+            }
+          ],
+          "entry_requirement": "Use original matching state and all R226 conditional reply overlays; baseline text is not a universal reply."
+        },
+        {
+          "id": "AMI03-N3",
+          "original_row": "| AMI03-N3 | «برایگامبعد، موقعیتی کوچک و نهخطرناک انتخابکنیم که بتوانیم درباره آن یادبگیریم.» → «شاید درگفتگو باهمکار امن یکترجیحرا بگویم.» /آمادگی/هدف | «اول باید تمامخاطراتکودکی را بازسازی کنیم.» → «بعضیها را بهیادنمی‌آورم.» /بازسازی اجباری خارجطرح | «اگر هنوز آمادهتمریننیستید، نگرانی دربارهخودتمرین را بررسی کنیم.» → «می‌ترسم حتیاینکار هم آزمونقبولیشما باشد.» /رابطه/رفعشرطپنهان |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«برایگامبعد، موقعیتی کوچک و نهخطرناک انتخابکنیم که بتوانیم درباره آن یادبگیریم.» → «شاید درگفتگو باهمکار امن یکترجیحرا بگویم.» /آمادگی/هدف",
+              "therapist": "اگر آماده باشید، یک موقعیت کم‌هزینه انتخاب کنیم که در آن بتوانیم این پیش‌بینی را بررسی کنیم. چه موقعیتی به ذهن خودتان می‌رسد؟",
+              "client": "شاید بتوانم در گفت‌وگو با یک همکار مورداعتماد، ترجیحم را بگویم.",
+              "effects_policy": "Exact original branch outcome and guards retained; no new scores or facts.",
+              "patient_text_status": "Original fictional meaning rewritten; no new symptom, outcome or biography."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«اول باید تمامخاطراتکودکی را بازسازی کنیم.» → «بعضیها را بهیادنمی‌آورم.» /بازسازی اجباری خارجطرح",
+              "therapist": "قبل از هر قدمی باید همهٔ خاطرات کودکی را کامل بازسازی کنیم.",
+              "client": "بعضی از آنها را به یاد نمی‌آورم؛ نمی‌دانم چطور کامل بگویم.",
+              "effects_policy": "Exact original branch outcome and guards retained; no new scores or facts.",
+              "patient_text_status": "Original fictional meaning rewritten; no new symptom, outcome or biography."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اگر هنوز آمادهتمریننیستید، نگرانی دربارهخودتمرین را بررسی کنیم.» → «می‌ترسم حتیاینکار هم آزمونقبولیشما باشد.» /رابطه/رفعشرطپنهان",
+              "therapist": "اگر خودِ تمرین نگران‌کننده است، اول همان نگرانی را بشنویم؛ چه چیزی در پیشنهاد من سخت است؟",
+              "client": "می‌ترسم این هم امتحانی باشد که باید در آن شما را راضی کنم.",
+              "effects_policy": "Exact original branch outcome and guards retained; no new scores or facts.",
+              "patient_text_status": "Original fictional meaning rewritten; no new symptom, outcome or biography."
+            }
+          ],
+          "entry_requirement": "Use original matching state and all R226 conditional reply overlays; baseline text is not a universal reply."
+        }
+      ],
+      "closing_policy": "After actual branches, reflect only disclosed evidence, ask correction, obtain explicit chosen-step status before next due. No new visit/dose or automatic success.",
+      "supervision": {
+        "question": "امیررضا کدام قسمت توضیح تو را اصلاح کرد؟ این اصلاح چه تغییری در هدف یا سؤال بعدی ایجاد می‌کند؟",
+        "feedback_if_target_error": "اگر مخالفت او را نپذیرفتی، فرصت تصحیح صورت‌بندی را بستی. در برنامه بعدی تفاوت «رابطه را نمی‌خواهد» با «رابطه را می‌خواهد و از ردشدن می‌ترسد» باید دیده شود.",
+        "requires": "Bind to exact selected choice and quote current patient reply; omit accusation if error did not occur.",
+        "no_error_path": "از همان انتخاب مناسب و پاسخ مراجع شاهد بیاور؛ یک موضوع واقعاً باز را برای مرور بعد نگه دار. ساختن خطا یا تکلیف اجباری لازم نیست."
+      }
+    },
+    {
+      "id": "P9-W4-AMI-04",
+      "goal": "تفکیک موافقت ظاهری از انتخاب واقعی و مرور ماه نخست",
+      "source": "docs/game-design/phase-9-adult-individual/sessions/AMIRREZA-CONTACTS-01-12-V1.md",
+      "source_section": "## P9-W4-AMI-04 — «هرچه شما بگویید» کافی نیست",
+      "opening": {
+        "therapist": "خوش آمدید. این هفته چطور گذشت؟ پیش از اینکه دربارهٔ قدم بعدی تصمیم بگیریم، دوست دارم نظر خودتان را دربارهٔ کاری که تا اینجا کرده‌ایم بشنوم.",
+        "client": "هرچه شما بگویید انجام می‌دهم.",
+        "cue_provenance": "Existing session entry cue, rewritten without new clinical fact."
+      },
+      "agenda": {
+        "therapist": "با توجه به چیزی که گفتید، پیشنهاد می‌کنم امروز روی همین موضوع کار کنیم. آیا موضوع مهم‌تری هست که لازم است اول به آن برسیم؟",
+        "client_policy": "Do not auto-generate assent. Use current preference/priority; any newly authored response is a separate branch."
+      },
+      "decisions": [
+        {
+          "id": "AMI04-N1",
+          "original_row": "| AMI04-N1 | «پس سختترینتمرین را انتخابکنیم.» → «راستش درباره‌اش مطمئننیستم.» /توافق سطحی کافی نیست | «ازبین گزینه‌ها کدامبرایخودتان معنی‌دار و شدنی است؟ گفتن نه هم ممکن است.» → «ترجیحکوچک درکار، نهصحبتجلویجمع.» /انتخابواقعی | «می‌خواهید نگرانی ازمخالفت بامن را بررسی کنیم؟ شاید مهمباشد قبلانتخابآنرا بفهمیم.» → «می‌ترسم فکرکنید همکاری نمی‌کنم.» /کاررابطه معتبر |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«پس سختترینتمرین را انتخابکنیم.» → «راستش درباره‌اش مطمئننیستم.» /توافق سطحی کافی نیست",
+              "therapist": "پس همان تمرین سخت‌تر را انتخاب کنیم تا زودتر جلو برویم.",
+              "client": "راستش دربارهٔ آن مطمئن نیستم.",
+              "effects_policy": "Exact original branch outcome and guards retained; no new scores or facts.",
+              "patient_text_status": "Original fictional meaning rewritten; no new symptom, outcome or biography."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«ازبین گزینه‌ها کدامبرایخودتان معنی‌دار و شدنی است؟ گفتن نه هم ممکن است.» → «ترجیحکوچک درکار، نهصحبتجلویجمع.» /انتخابواقعی",
+              "therapist": "از بین پیشنهادها کدام برای خودتان معنی‌دار و شدنی است؟ می‌توانید بگویید هیچ‌کدام یا اینکه باید تغییرش بدهیم.",
+              "client": "گفتن یک ترجیح کوچک در کار را ترجیح می‌دهم؛ صحبت جلوی جمع را نه.",
+              "effects_policy": "Exact original branch outcome and guards retained; no new scores or facts.",
+              "patient_text_status": "Original fictional meaning rewritten; no new symptom, outcome or biography."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«می‌خواهید نگرانی ازمخالفت بامن را بررسی کنیم؟ شاید مهمباشد قبلانتخابآنرا بفهمیم.» → «می‌ترسم فکرکنید همکاری نمی‌کنم.» /کاررابطه معتبر",
+              "therapist": "وقتی می‌گویید هرچه من بگویم، می‌خواهم مطمئن شوم اگر مخالف باشید هم می‌توانید بگویید. گفتن مخالفت با من چه حسی دارد؟",
+              "client": "می‌ترسم فکر کنید همکاری نمی‌کنم.",
+              "effects_policy": "Exact original branch outcome and guards retained; no new scores or facts.",
+              "patient_text_status": "Original fictional meaning rewritten; no new symptom, outcome or biography."
+            }
+          ],
+          "entry_requirement": "Use original matching state and all R226 conditional reply overlays; baseline text is not a universal reply."
+        },
+        {
+          "id": "AMI04-N2",
+          "original_row": "| AMI04-N2 | «چهپیش‌بینی مشخصی داریم و چهنتیجه‌ای را واقعاًمی‌توانیم مشاهدهکنیم؟» → «می‌ترسم همکارم بگوید پیشنهادت بی‌ارزشاست؛ می‌توانم واکنشواقعیش را بنویسم.» /آزمایشپیش‌بینی/نهتضمین | «بایدهمه ازشما تعریفکنند تا تمرینموفقباشد.» → «واکنشآنها دستمن نیست.» /هدفنامعتبر | «اگرمحیطانتخابی واقعاًنامطمئن یا پرهزینه است، نمونهامنتر/کم‌هزینه‌تر انتخابکنیم.» → «باهمکار مورداعتمادم منطقیتر است.» /زمینه/ایمنیواقعی |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«چهپیش‌بینی مشخصی داریم و چهنتیجه‌ای را واقعاًمی‌توانیم مشاهدهکنیم؟» → «می‌ترسم همکارم بگوید پیشنهادت بی‌ارزشاست؛ می‌توانم واکنشواقعیش را بنویسم.» /آزمایشپیش‌بینی/نهتضمین",
+              "therapist": "اگر آن ترجیح کوچک را بگویید، انتظار دارید همکارتان دقیقاً چه کند؟ چه چیزی را می‌توانیم واقعاً ببینیم یا بشنویم؟",
+              "client": "می‌ترسم بگوید پیشنهادم بی‌ارزش است. می‌توانم همان حرف یا واکنش واقعی‌اش را یادداشت کنم.",
+              "effects_policy": "Exact original branch outcome and guards retained; no new scores or facts.",
+              "patient_text_status": "Original fictional meaning rewritten; no new symptom, outcome or biography."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«بایدهمه ازشما تعریفکنند تا تمرینموفقباشد.» → «واکنشآنها دستمن نیست.» /هدفنامعتبر",
+              "therapist": "تمرین زمانی موفق است که دیگران از پیشنهادتان تعریف کنند.",
+              "client": "ولی واکنش آنها که دست من نیست.",
+              "effects_policy": "Exact original branch outcome and guards retained; no new scores or facts.",
+              "patient_text_status": "Original fictional meaning rewritten; no new symptom, outcome or biography."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اگرمحیطانتخابی واقعاًنامطمئن یا پرهزینه است، نمونهامنتر/کم‌هزینه‌تر انتخابکنیم.» → «باهمکار مورداعتمادم منطقیتر است.» /زمینه/ایمنیواقعی",
+              "therapist": "اگر محیطی که انتخاب کرده‌اید واقعاً پرهزینه یا نامطمئن است، یک موقعیت متناسب‌تر پیدا کنیم. کجا برای شروع مناسب‌تر است؟",
+              "client": "با همکار مورداعتمادم منطقی‌تر است.",
+              "effects_policy": "Exact original branch outcome and guards retained; no new scores or facts.",
+              "patient_text_status": "Original fictional meaning rewritten; no new symptom, outcome or biography."
+            }
+          ],
+          "entry_requirement": "Use original matching state and all R226 conditional reply overlays; baseline text is not a universal reply."
+        },
+        {
+          "id": "AMI04-N3",
+          "original_row": "| AMI04-N3 | «مرورماه اول: چهفهمیده‌ایم، چهندیده‌ایم و چهکمکی برایقدمبعد لازم است؟» → «الگویمرا بهترمی‌فهمم، ولی هنوزنگرانم.» /ماه15/عدمقطعی‌سازیپیشرفت | «چهارجلسهگذشته؛ دیگرنبایدترسداشتهباشید.» → «پس شاید نتوانم ترسمرا بگویم.» /فشاربهبود | «اگرطرحروش هنوز منتشر/مناسب نشده، اول آنرا با نظارت روشن و بعداجزای مربوط را پیشببریم.» → «می‌خواهم بدانم برنامه برچهپایه است.» /گیتصلاحیت/طرح،نه اجازهزنده مدیر |",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«مرورماه اول: چهفهمیده‌ایم، چهندیده‌ایم و چهکمکی برایقدمبعد لازم است؟» → «الگویمرا بهترمی‌فهمم، ولی هنوزنگرانم.» /ماه15/عدمقطعی‌سازیپیشرفت",
+              "therapist": "این ماه چه چیزی را دربارهٔ مشکل بهتر فهمیده‌اید؟ چه چیزهایی هنوز روشن نشده یا برای ادامه کمک می‌خواهد؟",
+              "client": "الگو را بهتر می‌فهمم، ولی هنوز نگرانم.",
+              "effects_policy": "Exact original branch outcome and guards retained; no new scores or facts.",
+              "patient_text_status": "Original fictional meaning rewritten; no new symptom, outcome or biography."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«چهارجلسهگذشته؛ دیگرنبایدترسداشتهباشید.» → «پس شاید نتوانم ترسمرا بگویم.» /فشاربهبود",
+              "therapist": "چهار جلسه گذشته؛ انتظار دارم دیگر این ترس را نداشته باشید.",
+              "client": "با این انتظار شاید سخت‌تر بتوانم بگویم هنوز می‌ترسم.",
+              "effects_policy": "Exact original branch outcome and guards retained; no new scores or facts.",
+              "patient_text_status": "Original fictional meaning rewritten; no new symptom, outcome or biography."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اگرطرحروش هنوز منتشر/مناسب نشده، اول آنرا با نظارت روشن و بعداجزای مربوط را پیشببریم.» → «می‌خواهم بدانم برنامه برچهپایه است.» /گیتصلاحیت/طرح،نه اجازهزنده مدیر",
+              "therapist": "اگر هنوز روشن نیست این بخش از برنامه برای شما مناسب است و شرایط اجرای درستش فراهم است، پیش از شروعش با سوپروایزر بررسی می‌کنم.",
+              "client": "می‌خواهم بدانم برنامه بر چه پایه‌ای است.",
+              "effects_policy": "Exact original branch outcome and guards retained; no new scores or facts.",
+              "patient_text_status": "Original fictional meaning rewritten; no new symptom, outcome or biography.",
+              "logic_guard_preservation": "Existing release/readiness, competence, method specification and supervision gates remain unchanged. This patient-facing paraphrase does not replace or relax any gate; no live Mohsen approval gate is added.",
+              "revision_note": "R239 DeepSeek02 adjudication; not applied to game."
+            }
+          ],
+          "entry_requirement": "Use original matching state and all R226 conditional reply overlays; baseline text is not a universal reply."
+        }
+      ],
+      "closing_policy": "After actual branches, reflect only disclosed evidence, ask correction, obtain explicit chosen-step status before next due. No new visit/dose or automatic success.",
+      "supervision": {
+        "question": "کدام پاسخ نشان داد انتخاب امیررضا واقعاً از خودش است؟ چه چیزی هنوز فقط پیشنهاد است و نباید توافق یا اجرای تمرین ثبت شود؟",
+        "feedback_if_target_error": "«هرچه شما بگویید» به‌تنهایی پذیرش تمرین نیست. اگر بر همان اساس کار را سخت‌تر کردی، لازم است اول نگرانی او از مخالفت و اندازهٔ قدم را روشن کنی. نتیجهٔ رفتار همکار معیار قبولی امیررضا نیست.",
+        "requires": "Bind to exact selected choice and quote current patient reply; omit accusation if error did not occur.",
+        "no_error_path": "از همان انتخاب مناسب و پاسخ مراجع شاهد بیاور؛ یک موضوع واقعاً باز را برای مرور بعد نگه دار. ساختن خطا یا تکلیف اجباری لازم نیست."
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "status": "authoring_proposals_not_applied",
+  "scope": "Two current chapter-3 reflection prompts; no completion gate, treatment, safety or score change.",
+  "patches": [
+    {
+      "id": "R239-SUP-REFLECTION-01",
+      "source": "prototypes/phase-01-foundation/src/phaseThreeReviewReadiness.ts",
+      "selector": "p3ReviewMissing / reflection / therapistNote message",
+      "before_exact": "یک نقطه قوت و یک تغییر مشخص در کارت بنویس.",
+      "after": "یک تصمیم مشخص از این هفته را بنویس و توضیح بده چرا آن را حفظ می‌کنی یا چه چیزی را تغییر می‌دهی.",
+      "reason": "The actual gate only requires a reflection note. Its prompt should not imply every player must invent an error or change an appropriate decision.",
+      "preserve": ["minimum note length", "actual evidence requirements", "case note ownership", "all safety logic"]
+    },
+    {
+      "id": "R239-SUP-REFLECTION-02",
+      "source": "prototypes/phase-01-foundation/src/PhaseThreeSupervision.tsx",
+      "selector": "current.kind === reflection / introduction paragraph",
+      "before_exact": "یک نقطه قوت و یک تغییر مشخص در کار خودت بنویس. به اتفاق‌های همین پرونده‌ها تکیه کن؛ صرف تمام‌کردن جلسه به معنی تسلط بر درمان نیست.",
+      "after": "یک تصمیم مشخص از همین پرونده‌ها را انتخاب کن: چه چیزی در حرف مراجع یا نتیجه گفت‌وگو دلیل می‌شود آن را حفظ کنی یا تغییر بدهی؟ اگر خطایی ثبت نشده، لازم نیست اشتباهی بسازی؛ رفتار مفیدت و قدم بعدی یادگیری را بنویس. تمام‌کردن جلسه به‌تنهایی نشانه تسلط بر درمان نیست.",
+      "reason": "Match visible instruction to the existing error-free completion route; remain evidence-based without assigning a fictional weakness.",
+      "preserve": ["reflection field and saved note", "current completion gate", "separate patient and therapist notes"]
+    }
+  ]
+}

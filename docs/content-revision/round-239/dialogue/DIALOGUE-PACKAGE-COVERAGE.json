@@ -1,0 +1,150 @@
+{
+  "status": "structural_and_source_anchor_check_only_not_gameplay_or_clinical_validation",
+  "runtime_applied": false,
+  "unique_encounter_templates": 131,
+  "unique_decision_nodes": 393,
+  "key_choice_reply_slots": 1179,
+  "case_count": 9,
+  "late_cases": [
+    {
+      "case_id": "P10-NEW-01",
+      "encounters": 19,
+      "nodes": 57,
+      "choice_slots": 171,
+      "explicit_paired_variants": 5,
+      "wording_changed_slots": 102,
+      "review": "P10-NEW-01-REVIEW.md",
+      "structured_draft": "P10-NEW-01-PAIRED-DRAFT.json"
+    },
+    {
+      "case_id": "P11-NEW-01",
+      "encounters": 4,
+      "nodes": 12,
+      "choice_slots": 36,
+      "explicit_paired_variants": 2,
+      "wording_changed_slots": 20,
+      "review": "P11-NEW-01-REVIEW.md",
+      "structured_draft": "P11-NEW-01-PAIRED-DRAFT.json"
+    },
+    {
+      "case_id": "P5-NEW-01",
+      "encounters": 14,
+      "nodes": 42,
+      "choice_slots": 126,
+      "explicit_paired_variants": 0,
+      "wording_changed_slots": 50,
+      "review": "P5-NEW-01-REVIEW.md",
+      "structured_draft": "P5-NEW-01-PAIRED-DRAFT.json"
+    },
+    {
+      "case_id": "P5-NEW-02",
+      "encounters": 14,
+      "nodes": 42,
+      "choice_slots": 126,
+      "explicit_paired_variants": 0,
+      "wording_changed_slots": 58,
+      "review": "P5-NEW-02-REVIEW.md",
+      "structured_draft": "P5-NEW-02-PAIRED-DRAFT.json"
+    },
+    {
+      "case_id": "P6-NEW-01",
+      "encounters": 18,
+      "nodes": 54,
+      "choice_slots": 162,
+      "explicit_paired_variants": 2,
+      "wording_changed_slots": 45,
+      "review": "P6-NEW-01-REVIEW.md",
+      "structured_draft": "P6-NEW-01-PAIRED-DRAFT.json"
+    },
+    {
+      "case_id": "P6-NEW-02",
+      "encounters": 10,
+      "nodes": 30,
+      "choice_slots": 90,
+      "explicit_paired_variants": 2,
+      "wording_changed_slots": 34,
+      "review": "P6-NEW-02-REVIEW.md",
+      "structured_draft": "P6-NEW-02-PAIRED-DRAFT.json"
+    },
+    {
+      "case_id": "P7-NEW-01",
+      "encounters": 12,
+      "nodes": 36,
+      "choice_slots": 108,
+      "explicit_paired_variants": 3,
+      "wording_changed_slots": 64,
+      "review": "P7-NEW-01-REVIEW.md",
+      "structured_draft": "P7-NEW-01-PAIRED-DRAFT.json"
+    },
+    {
+      "case_id": "P8-NEW-01",
+      "encounters": 9,
+      "nodes": 27,
+      "choice_slots": 81,
+      "explicit_paired_variants": 28,
+      "wording_changed_slots": 53,
+      "review": "P8-NEW-01-REVIEW.md",
+      "structured_draft": "P8-NEW-01-PAIRED-DRAFT.json"
+    }
+  ],
+  "amirreza": {
+    "encounters": 31,
+    "nodes": 93,
+    "choice_slots": 279,
+    "review": "AMI-01-31-REVIEW.md"
+  },
+  "additional_current_scene_pairs": 312,
+  "encounter_flow_contracts_with_additional_current_work": 131,
+  "additional_68_card_expansions": {
+    "status": "proposed_current_session_expansions_not_dose_or_clinical_validation",
+    "cases": [
+      {
+        "case_id": "P5-NEW-01",
+        "encounters": 14,
+        "new_paired_exchanges": 28,
+        "file": "P5-NEW-01-FOCUSED-SESSION-EXPANSIONS.json"
+      },
+      {
+        "case_id": "P5-NEW-02",
+        "encounters": 14,
+        "new_paired_exchanges": 28,
+        "file": "P5-NEW-02-FOCUSED-SESSION-EXPANSIONS.json"
+      },
+      {
+        "case_id": "P6-NEW-01",
+        "encounters": 18,
+        "new_paired_exchanges": 36,
+        "file": "P6-NEW-01-FOCUSED-SESSION-EXPANSIONS.json"
+      },
+      {
+        "case_id": "P6-NEW-02",
+        "encounters": 10,
+        "new_paired_exchanges": 20,
+        "file": "P6-NEW-02-FOCUSED-SESSION-EXPANSIONS.json"
+      },
+      {
+        "case_id": "P7-NEW-01",
+        "encounters": 12,
+        "new_paired_exchanges": 24,
+        "file": "P7-NEW-01-FOCUSED-SESSION-EXPANSIONS.json"
+      }
+    ],
+    "encounters": 68,
+    "paired_exchanges": 136,
+    "source_dialogue_or_runtime_changed": false
+  },
+  "explicit_paired_state_variants": 92,
+  "administrative_nonattendance_events": 3,
+  "administrative_choice_feedback_pairs": 27,
+  "separate_imported_patch_proposals": 78,
+  "overlap_note": "78 imported proposals overlap this and other cases; they are not added to unique session/choice coverage. Additional scenes are proposed current dialogue, not extra attended sessions.",
+  "errors": [],
+  "limits": [
+    "Every existing key-choice slot is paired or explicitly conditional; this is not a claim that three core nodes constitute a complete 45-minute clinical session.",
+    "All 131 templates now have supplemental current work and flow placement. The added 68 each have two case/session-specific pairs linked to exploration, core decisions and one shared closing. This does not exhaust every optional topic or guarantee 45 minutes of clinical work.",
+    "Some R226 state overrides are preserved as required source layers rather than exhaustively expanded into every possible dialogue path. Actual-ledger bindings and timing are not implemented or playtested.",
+    "Unasked diagnostic, medical and safety fields remain unknown; the limited core dialogue cannot replace the complete assessment panels or independently validate diagnosis.",
+    "New current-scene examples and all therapy/supervision draft content still need independent clinical review. Methods, doses, safety effects and original source durations are not re-approved or silently normalized by this writing pass.",
+    "No runtime, prior canonical document or read-only knowledge-base file was changed by this package. All twelve chapters and all 25 patients are coordinated by the parent package; these nine cases are not the whole game."
+  ]
+}

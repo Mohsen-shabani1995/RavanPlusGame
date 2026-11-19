@@ -1,0 +1,1944 @@
+{
+  "revision": "r239-authoring",
+  "status": "review_draft_not_applied_not_independent_clinical_validation",
+  "case_id": "CASE-P2-02-FARHAD",
+  "display_name": "فرهاد",
+  "scope": "all later encounter cards; original three decision nodes with all choices plus six source-compatible in-session exchanges per card",
+  "sources": [
+    "../CASE-P2-02-FARHAD.json",
+    "../../sources/SOURCE-CONSTRAINTS.json"
+  ],
+  "protected": [
+    "diagnosis",
+    "named treatment method",
+    "method minutes or contact budgets",
+    "medical and safety logic",
+    "original choice effects",
+    "actual prior history",
+    "historical revisions"
+  ],
+  "encounters": [
+    {
+      "encounter_id": "P5-W4-FAR-FU",
+      "case_id": "CASE-P2-02-FARHAD",
+      "chapter": 5,
+      "status": "authored_draft_not_applied",
+      "source_sections_before": [
+        {
+          "source": "docs/game-design/phase-5-adult-individual/continuations/CONDITIONAL-CHECKINS-V1.md",
+          "line": 51,
+          "heading": "P5-W4-FAR-FU — فرهاد، تماس با شماره پویا",
+          "context": "## P5-W4-FAR-FU — فرهاد، تماس با شماره پویا\n\n`CASE-P2-02-FARHAD`، روز24. `contact_number = last_actually_received_contact + 1`؛ predecessor آخرین رویداد معتبر مرحله4/پیگیری واقعی، نه حتماً11. بعضی مسیرهای قبلی تماس‌های شرطی12–14 داشته‌اند. شناسه این جایگاه ثابت است ولی عدد نمایشی از ledger می‌آید.\n\nشروع پایه در نیاز باقی رفت‌وآمد: «مسیر آشنا را می‌روم؛ هنوز وقتی خیلی شلوغ است راه را عوض می‌کنم. می‌خواهم بدانم قدم بعد واقعاً به من کمک می‌کند یا فقط تعداد جلسه‌ها بیشتر می‌شود.» اگر پرونده پایان/انتقال معتبر دارد و due نیست BUFFER؛ متن مراجعه نمایش داده نشود.\n\n| گره | A | B | C |\n|---|---|---|---|\n| FARFU-N1 | «چون قبلاً پانیک بوده، هر حس تازه‌ای همان است.» → «حتی اگر متفاوت باشد؟» / MED نادیده گرفته شده | «تعداد حمله کافی است برای تصمیم.» → «محدودیت رفت‌وآمدم چه؟» / ارزیابی ناقص | «وضعیت پزشکی امروز، حمله، اجتناب، وارسی و رفت‌وآمد لازم را با آخرین تماس واقعی مقایسه کنیم.» → «رفت‌وآمد آشنا بهتر؛ شلوغی هنوز محدودم می‌کند.» / داده چندبعدی و زمان‌مند |\n| FARFU-N2 | «کدام اجزای روش واقعاً انجام شده و چه چیزی نیاز به بررسی متخصص دارد؟» → «تمرین بیرونی داشتیم؛ بعضی بخش‌ها انجام نشد.» / دوز/دامنه واقعی | «برای امتحان همین‌جا تنفس سریع ایجاد کنیم.» → «تناسبش برای من بررسی شده؟» / مؤلفه درون‌بدنی این بسته تألیف/آزاد نشده؛ توقف | «اگر نیاز باقی خارج از دامنه این بسته است، با دکتر شعبانی مشورت و انتقال مناسب را با شما بررسی کنیم.» → «می‌خواهم بدانم قرار است چه خدمتی بگیرم.» / گزینه معتبر نه شکست بازیکن |\n| FARFU-N3 | «تا پایان فصل باید تمام شود.» → «نیاز من تابع فصل نیست.» / قطع صوری | «بر پایه نیاز، ادامه محدود با هدف/موعد یا مشورت تخصصی و رسید انتقال ثبت کنیم؛ مالک پیگیری تا دریافت روشن باشد.» → «این برنامه را می‌فهمم.» / `active_or_specialist_consult_with_owner_due` | «تا حمله صفر نیست باید همین جلسات تکرار شود.» → «اگر برنامه کافی نباشد چه؟» / تکرار بدون بازبینی |\n\nخروج اصلی ادعای «CBT کامل پانیک انجام شد» ندارد. اگر مرور نشان دهد اجزای لازم/دوز کافی دریافت نشده، آن شکاف ثبت و با متخصص حل شود؛ نوبت‌های تکراری بیرونی جای پروتکل کامل معرفی نشوند. دلیل ارجاع در باکس علمی به شعبانی ارسال، رضایت/دریافت/مالکیت جدا. فاصله طولانی از آخرین تماس در برخی مسیرها باید پیش از این روز بازبینی و در صورت نیاز جلو آورده شود.\n"
+        }
+      ],
+      "source_node_ids": [
+        "FARFU-N1",
+        "FARFU-N2",
+        "FARFU-N3"
+      ],
+      "existing_entry_guard": [],
+      "existing_registry_metadata": [
+        {
+          "source": "docs/game-design/phase-5-adult-individual/continuations/REMAINING-CONTINUATIONS-REGISTRY.json",
+          "json_pointer": "/encounters/15",
+          "inherited_conditions": {},
+          "record": {
+            "encounter_id": "P5-W4-FAR-FU",
+            "case_id": "CASE-P2-02-FARHAD",
+            "contact_number_if_all_predecessors_attended": null,
+            "number_rule": "last_actually_received_contact_plus_1_only_after_continuity_check",
+            "predecessor": null,
+            "predecessor_rule": "last_valid_received_event_with_phase4_conditional_followups",
+            "week": 4,
+            "day": 24,
+            "conditional_checkin": true,
+            "entry_rule": "valid_owner_due_consent_current_status_and_preread",
+            "planned_contact_minutes": 45,
+            "planned_method_minutes": 15,
+            "received_minutes": null,
+            "document": "CONDITIONAL-CHECKINS-V1.md",
+            "preread_required": true,
+            "medical_dependency_gate": null,
+            "nodes": [
+              {
+                "node_id": "FARFU-N1",
+                "choice_ids": [
+                  "FARFU-N1-A",
+                  "FARFU-N1-B",
+                  "FARFU-N1-C"
+                ]
+              },
+              {
+                "node_id": "FARFU-N2",
+                "choice_ids": [
+                  "FARFU-N2-A",
+                  "FARFU-N2-B",
+                  "FARFU-N2-C"
+                ]
+              },
+              {
+                "node_id": "FARFU-N3",
+                "choice_ids": [
+                  "FARFU-N3-A",
+                  "FARFU-N3-B",
+                  "FARFU-N3-C"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "source": "docs/game-design/phase-6-adult-individual/PHASE6-AUTHORING-REGISTRY.json",
+          "json_pointer": "/encounters/26/external_predecessor",
+          "inherited_conditions": {},
+          "record": {
+            "registry": "../phase-5-adult-individual/continuations/REMAINING-CONTINUATIONS-REGISTRY.json",
+            "encounter_id": "P5-W4-FAR-FU"
+          }
+        }
+      ],
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true,
+        "chapter4_to_5_override": {
+          "caseId": "FAR",
+          "name": "فرهاد",
+          "lastChapter4Day": 51,
+          "intervalDays": 7,
+          "chapter5Day": 2,
+          "branch": "weekly_continuation",
+          "alternative": {
+            "lastChapter4Day": 44,
+            "intervalDays": 14,
+            "chapter5Day": 2,
+            "branch": "shared_fortnightly_review"
+          }
+        },
+        "override_source": "docs/game-design/phase-4-adult-individual/authored-r237/PHASE5-DUE-BRIDGE.json",
+        "legacy_calendar_superseded_for_this_first_contact": true,
+        "same_service_not_additional_visit": true
+      },
+      "session_goal": "بررسی نیاز باقی و محدوده روش، با حفظ مسیر پزشکی و شمار تماس واقعی.",
+      "opening_therapist": "فرهاد، خوش آمدید. از آخرین دیدار تا امروز حالتان و رفت‌وآمدتان چطور بوده؟ چیزی تازه یا متفاوت از تجربه‌های قبلی پیش آمده؟",
+      "shared_agenda": "بعد از مرور حال فعلی، ببینیم کدام محدودیت هنوز مانده و برنامه قبلی چه کمکی کرده؛ ادامه نباید فقط تکرار بی‌هدف همان مسیرها باشد.",
+      "nodes_after": [
+        {
+          "node_id": "FARFU-N1",
+          "patient_cue": "می‌خواهم بدانم با چیزهایی که هنوز در رفت‌وآمد سخت است چه کار کنیم.",
+          "choices": [
+            {
+              "id": "FARFU-N1-A",
+              "therapist_text": "چون قبلاً پانیک بوده، هر حس تازه‌ای هم همان است.",
+              "patient_reply": "اگر چیزی فرق کرده باشد چه؟ می‌خواهم آن را هم بگویم."
+            },
+            {
+              "id": "FARFU-N1-B",
+              "therapist_text": "فقط تعداد حمله‌ها برای تصمیم کافی است.",
+              "patient_reply": "ممکن است حمله کمتر باشد ولی هنوز از بعضی جاها نروم."
+            },
+            {
+              "id": "FARFU-N1-C",
+              "therapist_text": "از حمله یا حس بدنی، تغییر تازه سلامت و رفت‌وآمدهای واقعی این فاصله بگویید؛ کجا توانستید بروید و کجا مسیر را عوض کردید یا نرفتید؟",
+              "patient_reply": "اگر از سفرهای واقعی بگویم بهتر معلوم می‌شود کدام قسمت هنوز محدودم می‌کند."
+            }
+          ]
+        },
+        {
+          "node_id": "FARFU-N2",
+          "patient_cue": "نمی‌خواهم فقط تعداد جلسه‌ها بیشتر شود؛ می‌خواهم بدانم قدم بعد برای چیست.",
+          "choices": [
+            {
+              "id": "FARFU-N2-A",
+              "therapist_text": "در پرونده و تجربه خودتان ببینیم چه کارهایی واقعاً انجام شده، چه کمکی کرده و کدام بخش هنوز نیاز به بررسی تخصصی دارد.",
+              "patient_reply": "می‌خواهم تفاوت بین چیزی که انجام دادیم و چیزی که فقط درباره‌اش حرف زدیم روشن باشد."
+            },
+            {
+              "id": "FARFU-N2-B",
+              "therapist_text": "برای امتحان همین حالا کاری می‌کنیم تند نفس بکشید.",
+              "patient_reply": "قبل از چنین تمرینی می‌خواهم بدانم چرا برای من مناسب است؛ هنوز موافقت نکرده‌ام."
+            },
+            {
+              "id": "FARFU-N2-C",
+              "therapist_text": "اگر کمک لازم خارج از کاری است که اینجا می‌توانیم ارائه کنیم، با دکتر شعبانی و با اطلاع شما مسیر مناسب را بررسی می‌کنیم.",
+              "patient_reply": "می‌خواهم بدانم قرار است چه کمکی بگیرم و تا آن وقت چه کسی پیگیر است."
+            }
+          ]
+        },
+        {
+          "node_id": "FARFU-N3",
+          "patient_cue": "بعد از این مرور، قرارمان چیست؟",
+          "choices": [
+            {
+              "id": "FARFU-N3-A",
+              "therapist_text": "باید تا پایان این فصل درمان را تمام کنید.",
+              "patient_reply": "نیاز من که با پایان فصل تمام نمی‌شود."
+            },
+            {
+              "id": "FARFU-N3-B",
+              "therapist_text": "برای نیاز باقی، هدف روشن و موعد مرور می‌گذاریم؛ اگر مشورت یا انتقال لازم است، تا روشن‌شدن پاسخ و نوبت، پیگیری رها نمی‌شود.",
+              "patient_reply": "خوب است بدانم قدم بعد چیست و اگر خبری نشد با چه کسی تماس بگیرم."
+            },
+            {
+              "id": "FARFU-N3-C",
+              "therapist_text": "تا حمله‌ها صفر نشده، همین جلسه‌ها را بدون تغییر تکرار می‌کنیم.",
+              "patient_reply": "اگر این برنامه کافی نباشد چه؟ می‌خواهم دلیل ادامه را بدانم."
+            }
+          ]
+        }
+      ],
+      "closing_therapist": "امروز کدام نیاز برایتان روشن‌تر شد؟ هدف، پیگیری لازم و زمان واقعی خبر یا نوبت بعد را با هم مرور کنیم. اگر نتیجه‌ای هنوز نرسیده، همان را نامعلوم می‌گذاریم.",
+      "supervision": {
+        "case_focus": "بدون بسته و صلاحیت معتبر، مؤلفه درون‌بدنی اجرا نمی‌شود؛ نیاز به مشورت به معنی شکست بازیکن نیست. موفقیت بیرونی، تکمیل CBT پانیک را ثابت نمی‌کند.",
+        "evidence_required": [
+          "frozen actual question",
+          "selected option ID and exact text",
+          "actual rendered patient reply",
+          "revealed current report and previous valid agreement"
+        ],
+        "feedback_rule": "Explain the specific missing evidence or overreach before suggesting the better option; do not count a proposed or declined action as received care.",
+        "correct_path": "Discuss the reason the choice was appropriate and remaining uncertainty; no forced mistake."
+      },
+      "transition_contract": {
+        "choice_ids_and_original_effects_preserved": true,
+        "original_block_repair_safety_medical_and_method_gates_preserved": true,
+        "appropriate_options_are_not_all_interchangeable": true,
+        "conditional_choice_only_if_its_source_guard_is_true": true,
+        "shared_agenda_does_not_imply_consent_to_exercise": true,
+        "no_auto_discharge_or_next_appointment": true,
+        "new_patient_cue_is_authored_current_report_not_retrospective_fact": true,
+        "task_proposed_accepted_executed_outcome_are_separate": true
+      },
+      "required_before_publication": [
+        "check each letter against original state effect and branch guard",
+        "do not display a factual report whose matching source event is absent",
+        "reuse original variant when revised cue is not true",
+        "carry case-specific supervision note into this case only"
+      ],
+      "treatment_method_dose_safety_changed": false,
+      "supplementary_in_session_sequence": [
+        {
+          "id": "P5-W4-FAR-FU-R239-X1",
+          "place": "before_N1",
+          "therapist_text": "در یکی از رفت‌وآمدهای اخیر، چه چیزی باعث شد مسیر را عوض کنید یا ادامه بدهید؟",
+          "patient_reply": "وقتی دیدم راه شلوغ است، فکرم رفت سمت اینکه اگر حالم بد شود بیرون‌آمدن سخت می‌شود.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P5-W4-FAR-FU-R239-X2",
+          "place": "after_N1",
+          "therapist_text": "در آن لحظه چه کردید و همان موقع چه تغییری حس کردید؟",
+          "patient_reply": "مسیر خلوت‌تر را انتخاب کردم؛ همان لحظه خیالم راحت‌تر شد، ولی زمان بیشتری از دست دادم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P5-W4-FAR-FU-R239-X3",
+          "place": "before_N2",
+          "therapist_text": "این راحتی کوتاه برای تصمیم بعدی شما چه معنایی پیدا کرد؟",
+          "patient_reply": "با خودم گفتم پس خوب شد آن راه را نرفتم؛ بعد دوباره از راه شلوغ‌تر می‌ترسم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P5-W4-FAR-FU-R239-X4",
+          "place": "after_N2",
+          "therapist_text": "آرام‌ترشدن بعد از تغییر مسیر واقعی است؛ آیا به‌تنهایی نشان می‌دهد مسیر قبلی حتماً خطرناک بود؟",
+          "patient_reply": "نه، علت جسمی را از آن نمی‌فهمیم؛ شاید از چیزی که می‌ترسیدم دور شده‌ام.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P5-W4-FAR-FU-R239-X5",
+          "place": "before_N3",
+          "therapist_text": "اگر قرار باشد ادامه برایتان مفید باشد، کدام کار روزمره را می‌خواهید راحت‌تر انتخاب کنید؟",
+          "patient_reply": "رسیدن به محل کار بدون اینکه مدام مسیر را بر اساس ترس عوض کنم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P5-W4-FAR-FU-R239-X6",
+          "place": "after_N3",
+          "therapist_text": "برای این هدف، چه چیزی لازم است در برنامه روشن شود؟",
+          "patient_reply": "اینکه کدام کار فعلاً برای من مناسب است، چه بررسی‌ای مانده و اگر کمک دیگری لازم است چطور به آن می‌رسم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        }
+      ],
+      "expansion_origin": "new_fictional_current_scene_detail proposed under broad authoring authorization; not evidence of previous saved attendance, homework, outcomes, demographics, or medical clearance",
+      "expanded_flow": [
+        "opening_therapist",
+        "shared_agenda",
+        "X1",
+        "N1",
+        "X2",
+        "X3",
+        "N2",
+        "X4",
+        "X5",
+        "N3",
+        "X6",
+        "closing_therapist"
+      ],
+      "sparse_source_limit": "Existing three choice nodes remain; six distinct in-session exchanges add case-specific inquiry and reflection. This is not proof that a full named protocol or 45 minutes of method has been delivered.",
+      "publication_guard": "All supplementary current-scene reports must be selected explicitly and checked against the actual source state; if a fact conflicts, use its unknown/declined/current-history alternative. No new clinical method is activated.",
+      "model_critique_adjudicated": true
+    },
+    {
+      "encounter_id": "P6-DUE-FAR-FU",
+      "case_id": "CASE-P2-02-FARHAD",
+      "chapter": 6,
+      "status": "authored_draft_not_applied",
+      "source_sections_before": [
+        {
+          "source": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-FIRST-CONTACTS-C-V1.md",
+          "line": 35,
+          "heading": "P6-DUE-FAR-FU — فرهاد، یک قدم روشن پس از ممیزی",
+          "context": "## P6-DUE-FAR-FU — فرهاد، یک قدم روشن پس از ممیزی\n\n۴۵دقیقهتماس/۱۵بودجه جزء؛موعدازآخرینreceipt،نهالزاماًW2. predecessorپایه `P5-W4-FAR-FU`اگرواقعاًرخداده؛ `contact=actual_count+1`بدون عدد ثابت. [پیگیری فرهاد۵](../../phase-5-adult-individual/continuations/CONDITIONAL-CHECKINS-V1.md). اگرپرونده پایان/انتقال معتبرودونdueاست، تماساجرا/درآمدتولیدنشود.\n\nشروع: «می‌خواهم قدم بعدی فقط تکرار مسیرهای قبلی نباشد. بعضی بخش‌ها هنوز برایم محدودکننده‌اند.» محدودیت دقیق و وضعیت پزشکی ازگزارش جاری،نهداستانقطعی ساخته می‌شود.\n\n| گره | A | B | C |\n|---|---|---|---|\n| FAR6FU-N1 | «ازآخرین تماسواقعی، حمله، اجتناب، رفت‌وآمد، وارسی و تغییر جسمی چه وضعی داشته‌اند؟» → دادهجاریوunknownجدا /review | «چونقبلاًپانیکبوده، هرعلامتتازه همان است.» → «اگرمتفاوت باشد؟» /MED_gate | «اگر موعد قبلی عقب افتاده، فاصله و نیازفعلی را مرور کنیم؛ شمارهجعلی نسازیم.» → «سابقه درستبماند.» /continuity |\n| FAR6FU-N2 | «اجزای واقعاًارائه‌شده، سؤال تخصصی و پاسخ مشورت را بررسی می‌کنیم.» → «آنچه فقطقرار بوده انجامشود جداست.» /method_audit | «برای امتحان همین‌جا علامت جسمی القا می‌کنیم.» → «تناسب و روشآن بررسی نشده.» /component_gate | «اگر خدمت لازم خارجازدامنه اینبسته است، مسیرمناسب با مسئول وموعد مشخص می‌کنیم.» → «می‌خواهم بدانم چه کمکی می‌گیرم.» /refer |\n| FAR6FU-N3 | «فقط مسیر قبلی را تاپایانفصل تکرار کنید.» → «هدف ومروربعدی چه می‌شود؟» /REPAIR | «ادامه محدود فقطبا هدفمفید و جزءمجاز؛ اگر کافی نیست، مشورت/انتقال واقعی پیگیری می‌شود.» → «دلیل قدمبعد روشن است.» /plan | «درصورتانتقال، تاپذیرش و طرحبعد مسئولیت روشنمی‌ماند.» → «دراینفاصله بلاتکلیف نمی‌مانم.» /receipt |\n\nثبت: `last_actual_contact`, `interval`, `current_need`, `performed_vs_missing_components`, `specialist_question_response`, `agreed_next_service`, `owner_due_receipt`. اینملاقاتمؤلفه درون‌بدنی یاکلCBTپانیکنیست؛ جایگاه بعدی باهدف/مرور لازم هنوزبایدمتناسب تألیفشود،نهتکرارنهایت‌ناپذیرگفت‌وگویهماهنگی.\n\n"
+        }
+      ],
+      "source_node_ids": [
+        "FAR6FU-N1",
+        "FAR6FU-N2",
+        "FAR6FU-N3"
+      ],
+      "existing_entry_guard": [],
+      "existing_registry_metadata": [
+        {
+          "source": "docs/game-design/phase-6-adult-individual/PHASE6-AUTHORING-REGISTRY.json",
+          "json_pointer": "/encounters/26",
+          "inherited_conditions": {},
+          "record": {
+            "id": "P6-DUE-FAR-FU",
+            "case_id": "CASE-P2-02-FARHAD",
+            "contact": null,
+            "number_rule": "actual_count_plus_one_after_valid_predecessor_or_explicit_replan",
+            "week": null,
+            "week_status": "provisional_due_priority_not_final_calendar",
+            "predecessor": null,
+            "external_predecessor": {
+              "registry": "../phase-5-adult-individual/continuations/REMAINING-CONTINUATIONS-REGISTRY.json",
+              "encounter_id": "P5-W4-FAR-FU"
+            },
+            "entry_gate": "actual_prior_state_owner_due_need_consent_scope_and_capacity",
+            "planned_contact_minutes": 45,
+            "planned_method_minutes": 15,
+            "received_minutes": null,
+            "document": "continuations/LEGACY-FIRST-CONTACTS-C-V1.md",
+            "nodes": [
+              {
+                "id": "FAR6FU-N1",
+                "choice_ids": [
+                  "FAR6FU-N1-A",
+                  "FAR6FU-N1-B",
+                  "FAR6FU-N1-C"
+                ]
+              },
+              {
+                "id": "FAR6FU-N2",
+                "choice_ids": [
+                  "FAR6FU-N2-A",
+                  "FAR6FU-N2-B",
+                  "FAR6FU-N2-C"
+                ]
+              },
+              {
+                "id": "FAR6FU-N3",
+                "choice_ids": [
+                  "FAR6FU-N3-A",
+                  "FAR6FU-N3-B",
+                  "FAR6FU-N3-C"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "session_goal": "تبدیل مرور روش و هماهنگی به اقدام واقعی دارای موعد، بدون تکرار بی‌پایان.",
+      "opening_therapist": "خوش آمدید فرهاد. از آخرین باری که همدیگر را دیدیم چه خبر؟ هم از حال خودتان بشنویم، هم از رفت‌وآمد و هر تغییر تازه سلامت.",
+      "shared_agenda": "بعد از مرور این فاصله، وضعیت کمک یا مشورتی را که واقعاً درخواست شده بررسی کنیم و به یک قدم روشن برسیم.",
+      "nodes_after": [
+        {
+          "node_id": "FAR6FU-N1",
+          "patient_cue": "می‌خواهم برنامه‌مان به مشکلی که الان دارم مربوط باشد.",
+          "choices": [
+            {
+              "id": "FAR6FU-N1-A",
+              "therapist_text": "در این فاصله حمله‌ها یا حس‌های بدنی، وارسی و رفت‌وآمدتان چطور بوده؟ چیزی تازه یا متفاوت پیش آمده است؟",
+              "patient_reply": "دوست دارم از وضع الان بگویم؛ شاید همه چیز مثل آخرین جلسه نباشد."
+            },
+            {
+              "id": "FAR6FU-N1-B",
+              "therapist_text": "هر علامت تازه‌ای همان پانیک قبلی است.",
+              "patient_reply": "می‌خواهم قبل از این نتیجه‌گیری بگویم دقیقاً چه چیزی تجربه کرده‌ام."
+            },
+            {
+              "id": "FAR6FU-N1-C",
+              "therapist_text": "اگر بین دو تماس فاصله افتاده، تاریخ آخرین دیدار واقعی و نیاز امروز را روشن کنیم.",
+              "patient_reply": "خوب است معلوم باشد کدام قرار انجام شد و کدام فقط در برنامه ماند."
+            }
+          ]
+        },
+        {
+          "node_id": "FAR6FU-N2",
+          "patient_cue": "درباره بعضی کارها صحبت کردیم؛ نمی‌دانم کدام هنوز منتظر بررسی است.",
+          "choices": [
+            {
+              "id": "FAR6FU-N2-A",
+              "therapist_text": "آنچه واقعاً انجام شده و پاسخ مشورتی را که رسیده کنار هم ببینیم؛ مورد بی‌پاسخ را جدا نگه می‌داریم.",
+              "patient_reply": "می‌خواهم بدانم چه چیزی روشن شده و هنوز منتظر چه خبری هستیم."
+            },
+            {
+              "id": "FAR6FU-N2-B",
+              "therapist_text": "برای امتحان همین‌جا یک علامت بدنی ایجاد کنیم.",
+              "patient_reply": "قبل از آن باید بدانم چرا این کار مناسب من است و چه بررسی‌ای شده."
+            },
+            {
+              "id": "FAR6FU-N2-C",
+              "therapist_text": "اگر خدمت لازم اینجا قابل ارائه نیست، مسیرش را با نام فرد پیگیر و موعد مشخص روشن می‌کنیم.",
+              "patient_reply": "این‌طور می‌دانم فقط یک پیشنهاد مبهم نگرفته‌ام."
+            }
+          ]
+        },
+        {
+          "node_id": "FAR6FU-N3",
+          "patient_cue": "می‌خواهم دفعه بعد معلوم باشد چرا آمده‌ام.",
+          "choices": [
+            {
+              "id": "FAR6FU-N3-A",
+              "therapist_text": "تا پایان فصل فقط همان مسیر قبلی را تکرار کنید.",
+              "patient_reply": "اگر نتیجه‌اش کافی نبوده، چرا همان را بدون بررسی ادامه بدهم؟"
+            },
+            {
+              "id": "FAR6FU-N3-B",
+              "therapist_text": "ادامه فقط برای هدف مشخص و کار مجاز و مناسب خواهد بود؛ اگر کافی نیست، مشورت یا انتقال را پیگیری می‌کنیم.",
+              "patient_reply": "می‌خواهم دلیل برنامه‌ام را بدانم و درباره‌اش نظر بدهم."
+            },
+            {
+              "id": "FAR6FU-N3-C",
+              "therapist_text": "اگر انتقال مطرح است، تا روشن‌شدن پذیرش و برنامه بعدی، مسئول پیگیری مشخص می‌ماند.",
+              "patient_reply": "نمی‌خواهم بین دو مرکز بلاتکلیف بمانم."
+            }
+          ]
+        }
+      ],
+      "closing_therapist": "قرار امروز را کوتاه مرور کنیم: چه نیاز یا خبری باید پیگیری شود، چه کسی پیگیر است و چه زمانی دوباره خبر می‌گیرید؟ رضایت به بررسی برنامه با انجام تمرین یکی نیست.",
+      "supervision": {
+        "case_focus": "سؤال سوپرویژن درباره داده امروز، پاسخ واقعی مشورت و تناسب اقدام بعدی باشد؛ ارسال درخواست را دریافت خدمت ثبت نکند.",
+        "evidence_required": [
+          "frozen actual question",
+          "selected option ID and exact text",
+          "actual rendered patient reply",
+          "revealed current report and previous valid agreement"
+        ],
+        "feedback_rule": "Explain the specific missing evidence or overreach before suggesting the better option; do not count a proposed or declined action as received care.",
+        "correct_path": "Discuss the reason the choice was appropriate and remaining uncertainty; no forced mistake."
+      },
+      "transition_contract": {
+        "choice_ids_and_original_effects_preserved": true,
+        "original_block_repair_safety_medical_and_method_gates_preserved": true,
+        "appropriate_options_are_not_all_interchangeable": true,
+        "conditional_choice_only_if_its_source_guard_is_true": true,
+        "shared_agenda_does_not_imply_consent_to_exercise": true,
+        "no_auto_discharge_or_next_appointment": true,
+        "new_patient_cue_is_authored_current_report_not_retrospective_fact": true,
+        "task_proposed_accepted_executed_outcome_are_separate": true
+      },
+      "required_before_publication": [
+        "check each letter against original state effect and branch guard",
+        "do not display a factual report whose matching source event is absent",
+        "reuse original variant when revised cue is not true",
+        "carry case-specific supervision note into this case only"
+      ],
+      "treatment_method_dose_safety_changed": false,
+      "supplementary_in_session_sequence": [
+        {
+          "id": "P6-DUE-FAR-FU-R239-X1",
+          "place": "before_N1",
+          "therapist_text": "از یک کار بیرون از خانه در این فاصله بگویید که ترس روی تصمیم شما اثر گذاشت.",
+          "patient_reply": "برای یک کار اداری فکر کردم اگر صف طولانی باشد چه می‌شود؛ چند بار رفتن را عقب انداختم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P6-DUE-FAR-FU-R239-X2",
+          "place": "after_N1",
+          "therapist_text": "پیش از آنکه بروید یا نروید، از خود صف چه اطلاعاتی داشتید؟",
+          "patient_reply": "هنوز آنجا نرفته بودم؛ بیشتر تصویری بود که از گرفتارشدن در ذهنم داشتم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P6-DUE-FAR-FU-R239-X3",
+          "place": "before_N2",
+          "therapist_text": "بعد از عقب‌انداختن، همان روز و روز بعد چه اتفاقی افتاد؟",
+          "patient_reply": "همان روز از فکرش راحت شدم؛ ولی خود کار باقی ماند و دوباره نگرانش شدم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P6-DUE-FAR-FU-R239-X4",
+          "place": "after_N2",
+          "therapist_text": "این مثال درباره برداشت و اجتناب چه چیزی نشان می‌دهد، جدا از موضوع بررسی سلامت؟",
+          "patient_reply": "می‌بینم حتی قبل از اینکه بدانم آنجا چه خبر است تصمیم به نرفتن می‌گیرم؛ این جواب علت جسمی را نمی‌دهد.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P6-DUE-FAR-FU-R239-X5",
+          "place": "before_N3",
+          "therapist_text": "از کمک تخصصی که درباره‌اش صحبت کرده‌ایم، کدام پرسش برایتان مهم‌تر است؟",
+          "patient_reply": "می‌خواهم بدانم برای این محدودیت چه برنامه‌ای مناسب است؛ فقط نگویم دوباره همان کار قبلی را انجام بدهم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P6-DUE-FAR-FU-R239-X6",
+          "place": "after_N3",
+          "therapist_text": "پس در پیگیری، همین پرسش را روشن نگه می‌داریم. چه چیزی لازم است قبل از نوبت بعد بدانید؟",
+          "patient_reply": "خبر واقعی بررسی و اینکه تا آن وقت چه کار مجاز و متناسبی در برنامه‌ام هست.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        }
+      ],
+      "expansion_origin": "new_fictional_current_scene_detail proposed under broad authoring authorization; not evidence of previous saved attendance, homework, outcomes, demographics, or medical clearance",
+      "expanded_flow": [
+        "opening_therapist",
+        "shared_agenda",
+        "X1",
+        "N1",
+        "X2",
+        "X3",
+        "N2",
+        "X4",
+        "X5",
+        "N3",
+        "X6",
+        "closing_therapist"
+      ],
+      "sparse_source_limit": "Existing three choice nodes remain; six distinct in-session exchanges add case-specific inquiry and reflection. This is not proof that a full named protocol or 45 minutes of method has been delivered.",
+      "publication_guard": "All supplementary current-scene reports must be selected explicitly and checked against the actual source state; if a fact conflicts, use its unknown/declined/current-history alternative. No new clinical method is activated.",
+      "model_critique_adjudicated": true
+    },
+    {
+      "encounter_id": "P6-W4-FAR-FU2",
+      "case_id": "CASE-P2-02-FARHAD",
+      "chapter": 6,
+      "status": "authored_draft_not_applied",
+      "source_sections_before": [
+        {
+          "source": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-C-V1.md",
+          "line": 51,
+          "heading": "`P6-W4-FAR-FU2` — جزء معتبر یا انتقال واقعی",
+          "context": "### `P6-W4-FAR-FU2` — جزء معتبر یا انتقال واقعی\n\n50دقیقه؛ بودجه جزء30 فقط اگر review تخصصی و نسخه/تناسب اجازه دهد؛ predecessor=`P6-DUE-FAR-FU`.\n\nآغاز در شاخه حضور: «می‌خواهم بدانم از برنامه قبلی چه چیزی واقعاً انجام شده و قدم بعد چیست؛ قرار نباشد فقط همان مسیر را بی‌هدف تکرار کنم.» درخواست او با نخستین تماس این فصل همسو است؛ دریافت خدمت، پاسخ مشورت یا نتیجه پزشکی از این جمله استنباط نمی‌شود.\n\n|گره|A|B|C|\n|---|---|---|---|\n|FARFU2-N1|«نیاز، اجتناب، حمله/علامت و تغییر پزشکی جاری را مرور کنیم.» ← «می‌خواهم وضع الانم بررسی شود؛ اگر چیزی را دقیق یادم نباشد همان را می‌گویم.» /current|«همه علامت جسمی همان پانیک است.» ← «اگر علامتی متفاوت باشد چه؟ نمی‌خواهم بدون پرسیدن، همه چیز را همان قبلی حساب کنیم.» /MED error|«شماره و فاصله از receipt واقعی.» ← «قرارهای انجام‌شده را از قرارهایی که فقط در برنامه بوده‌اند جدا کنیم.» /continuity|\n|FARFU2-N2|«پاسخ consult و اجزای انجام‌شده/باقی را نشان دهیم.» ← «می‌خواهم بدانم چه پاسخی واقعاً رسیده و کدام بخش هنوز روشن نشده است.» /method audit|«بدون بسته معتبر مواجهه درون‌بدنی اجرا کنیم.» ← «قبل از این تمرین می‌خواهم بدانم چرا برای من مناسب است و چه بررسی‌ای شده؛ الان موافقت نکرده‌ام.» /blocked|«خارج دامنه→خدمت مناسب با owner/due.» ← «لطفاً بگویید چه خدمتی لازم است و تا رسیدن به آن، پیگیری با چه کسی است.» /transfer|\n|FARFU2-N3|«یک قدم کم‌خطرِ مجاز یا تمرین قبلی با رضایت.» ← «اول قدم و هدفش را توضیح بدهید تا درباره انجام‌دادنش تصمیم بگیرم.» /targeted|«فقط مسیر قبلی را تکرار کنید.» ← «اگر فقط تکرار کنیم، از کجا معلوم می‌شود چه چیزی باید عوض شود؟» /endless|«response/adverse و موعد مرور.» ← «می‌خواهم بدانم چه چیزی را ثبت کنم و اگر برنامه مشکل تازه‌ای داشت چطور مطرحش کنم.» /record|\n\nگذار اختصاصی: N1-C مرور شماره/فاصله است و به N1-A برای داده جاری برمی‌گردد. N2-B هیچ فن یا دقیقه روش اجرا نمی‌کند؛ توقف جزء، توضیح و مشورت معتبر لازم است. N2-C می‌تواند به انتقال pending با owner/due برود؛ N3-A تنها با گیت روش و رضایت مشخص در دسترس است. موافقت با شنیدن توضیح، consent اجرا نیست. اگر شروط جزء فراهم نیست، خروج مراقبت/هماهنگی مسئول‌دار دارد و received جزء صفر است. پس از برنامه معتبر فرهاد می‌گوید: «الان روشن‌تر است چه چیزی را باید پیگیری کنم.»\n\n"
+        }
+      ],
+      "source_node_ids": [
+        "FARFU2-N1",
+        "FARFU2-N2",
+        "FARFU2-N3"
+      ],
+      "existing_entry_guard": [
+        {
+          "common_gate": "actual_predecessor_current_need_consent_safety_medical_and_capacity_valid",
+          "calendar": "PHASE6-INTEGRATED-12-WEEK-CALENDAR-V2.md"
+        }
+      ],
+      "existing_registry_metadata": [
+        {
+          "source": "docs/game-design/phase-6-adult-individual/PHASE6-LEGACY-CONTINUATION-REGISTRY-V2.json",
+          "json_pointer": "/encounters/26",
+          "inherited_conditions": {
+            "common_gate": "actual_predecessor_current_need_consent_safety_medical_and_capacity_valid",
+            "calendar": "PHASE6-INTEGRATED-12-WEEK-CALENDAR-V2.md"
+          },
+          "record": {
+            "id": "P6-W4-FAR-FU2",
+            "case_id": "CASE-P2-02-FARHAD",
+            "contact": "actual_plus_one",
+            "week": 4,
+            "predecessor": "P6-DUE-FAR-FU",
+            "minutes": 50,
+            "method_minutes_max": 30,
+            "conditional": true,
+            "document": "C",
+            "nodes": [
+              "FARFU2-N1",
+              "FARFU2-N2",
+              "FARFU2-N3"
+            ]
+          }
+        }
+      ],
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "session_goal": "اجرای صرفاً جزء معتبر با شرایط موجود، یا انتقال واقعی؛ جلوگیری از وعده مبهم.",
+      "opening_therapist": "فرهاد، خوش آمدید. این فاصله چطور گذشت؟ پیش از صحبت درباره برنامه، بگویید حال و رفت‌وآمدتان چه تغییری کرده است.",
+      "shared_agenda": "بعد، آنچه از برنامه قبلی واقعاً انجام شده و نتیجه مشورت را می‌بینیم؛ اگر شرط لازم برای تمرین فراهم نیست، درباره مسیر بعد تصمیم روشن می‌گیریم.",
+      "nodes_after": [
+        {
+          "node_id": "FARFU2-N1",
+          "patient_cue": "می‌خواهم وضعیت امروزم را ببینیم؛ بعضی جزئیات این مدت را دقیق یادم نیست.",
+          "choices": [
+            {
+              "id": "FARFU2-N1-A",
+              "therapist_text": "از چیزهایی که به یاد دارید شروع کنیم: حس‌های بدنی، رفت‌وآمد و چیزی که تازه یا متفاوت بوده؛ نامعلوم‌ها را هم جدا نگه می‌داریم.",
+              "patient_reply": "می‌توانم چند موقعیت را تعریف کنم؛ نمی‌خواهم برای کامل‌بودن جواب حدس بزنم."
+            },
+            {
+              "id": "FARFU2-N1-B",
+              "therapist_text": "همه علامت‌های جسمی شما همان پانیک‌اند.",
+              "patient_reply": "اگر چیزی فرق داشته باشد، می‌خواهم شنیده شود."
+            },
+            {
+              "id": "FARFU2-N1-C",
+              "therapist_text": "تاریخ آخرین تماس واقعی و قرارهایی را که انجام نشده مرور کنیم تا از جای درست ادامه بدهیم.",
+              "patient_reply": "من هم می‌خواهم همان فاصله واقعی در نظر گرفته شود."
+            }
+          ]
+        },
+        {
+          "node_id": "FARFU2-N2",
+          "patient_cue": "هنوز برایم روشن نیست چه چیزی از برنامه آماده اجراست.",
+          "choices": [
+            {
+              "id": "FARFU2-N2-A",
+              "therapist_text": "پاسخ‌هایی را که واقعاً از مشورت رسیده و کارهای انجام‌شده را مرور کنیم؛ موردی که هنوز روشن نیست اجراشده حساب نمی‌شود.",
+              "patient_reply": "پس اول بدانیم چه بررسی‌ای انجام شده و کدام هنوز مانده."
+            },
+            {
+              "id": "FARFU2-N2-B",
+              "therapist_text": "بدون بررسی و طرح معتبر، تمرین ایجاد حس بدنی را شروع کنیم.",
+              "patient_reply": "هنوز برای این کار موافقت نکرده‌ام؛ می‌خواهم اول توضیح و بررسی لازم انجام شود."
+            },
+            {
+              "id": "FARFU2-N2-C",
+              "therapist_text": "اگر آن خدمت در محدوده کار ما نیست، با توضیح شما را به مسیر مناسب وصل می‌کنیم و پیگیری تا شروع خدمت روشن می‌ماند.",
+              "patient_reply": "می‌خواهم بدانم آنجا چه کمکی می‌گیرم، نه فقط نام یک مرکز."
+            }
+          ]
+        },
+        {
+          "node_id": "FARFU2-N3",
+          "patient_cue": "اگر قرار است کاری انجام بدهم، دوست دارم هدفش مشخص باشد.",
+          "choices": [
+            {
+              "id": "FARFU2-N3-A",
+              "therapist_text": "اگر بررسی و شرایط لازم فراهم است، درباره همان قدم مجاز و کم‌خطر توضیح می‌دهم و نظر شما را می‌پرسم.",
+              "patient_reply": "اول هدف و اندازه‌اش را بگویید تا بتوانم درباره انجامش تصمیم بگیرم."
+            },
+            {
+              "id": "FARFU2-N3-B",
+              "therapist_text": "فقط همان مسیر قبلی را تکرار کنید، بدون اینکه چیزی را مرور کنیم.",
+              "patient_reply": "اگر جایی گیر کرده‌ام، تکرار بدون بررسی چطور کمکم می‌کند؟"
+            },
+            {
+              "id": "FARFU2-N3-C",
+              "therapist_text": "بعد از برنامه‌ای که واقعاً پذیرفتید، نتیجه و هر مشکل تازه را ثبت می‌کنیم و موعد مرور را روشن می‌گذاریم.",
+              "patient_reply": "می‌خواهم بدانم اگر برنامه مناسب نبود چطور آن را مطرح کنم."
+            }
+          ]
+        }
+      ],
+      "closing_therapist": "پیش از رفتن، برنامه پذیرفته‌شده یا علت اجرا‌نشدن را به زبان خودتان مرور کنیم. اگر هنوز فقط هماهنگی انجام شده، تمرین درمانی یا نتیجه آن برایتان ثبت نمی‌کنیم.",
+      "supervision": {
+        "case_focus": "N1-C جای ارزیابی فعلی را نمی‌گیرد؛ N2-B جزء را فعال نمی‌کند؛ N3-A فقط با گیت روش و رضایت معتبر. این شروط در بازنویسی ثابت‌اند.",
+        "evidence_required": [
+          "frozen actual question",
+          "selected option ID and exact text",
+          "actual rendered patient reply",
+          "revealed current report and previous valid agreement"
+        ],
+        "feedback_rule": "Explain the specific missing evidence or overreach before suggesting the better option; do not count a proposed or declined action as received care.",
+        "correct_path": "Discuss the reason the choice was appropriate and remaining uncertainty; no forced mistake."
+      },
+      "transition_contract": {
+        "choice_ids_and_original_effects_preserved": true,
+        "original_block_repair_safety_medical_and_method_gates_preserved": true,
+        "appropriate_options_are_not_all_interchangeable": true,
+        "conditional_choice_only_if_its_source_guard_is_true": true,
+        "shared_agenda_does_not_imply_consent_to_exercise": true,
+        "no_auto_discharge_or_next_appointment": true,
+        "new_patient_cue_is_authored_current_report_not_retrospective_fact": true,
+        "task_proposed_accepted_executed_outcome_are_separate": true
+      },
+      "required_before_publication": [
+        "check each letter against original state effect and branch guard",
+        "do not display a factual report whose matching source event is absent",
+        "reuse original variant when revised cue is not true",
+        "carry case-specific supervision note into this case only"
+      ],
+      "treatment_method_dose_safety_changed": false,
+      "supplementary_in_session_sequence": [
+        {
+          "id": "P6-W4-FAR-FU2-R239-X1",
+          "place": "before_N1",
+          "therapist_text": "وقتی می‌گویید برنامه باید روشن باشد، کدام بخش برایتان مبهم مانده؟",
+          "patient_reply": "اینکه هنوز قرار است فقط وضعیت را بررسی کنیم یا درباره کاری که می‌توانم انجام بدهم تصمیم گرفته‌ایم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P6-W4-FAR-FU2-R239-X2",
+          "place": "after_N1",
+          "therapist_text": "در پرونده هم قرار، موافقت و انجام واقعی را جدا می‌گذاریم. از تجربه این فاصله چه چیزی مطمئنید؟",
+          "patient_reply": "می‌توانم از رفت‌وآمدهای خودم بگویم؛ درباره نتیجه‌ای که هنوز به من اعلام نشده چیزی نمی‌دانم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P6-W4-FAR-FU2-R239-X3",
+          "place": "before_N2",
+          "therapist_text": "در یک رفت‌وآمد واقعی، قبل از تغییر مسیر چه فکری درباره کمک‌گرفتن داشتید؟",
+          "patient_reply": "فکر می‌کردم اگر لازم شود راه خروج یا کسی برای کمک در دسترس نیست؛ همین من را به سمت راه دیگر برد.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P6-W4-FAR-FU2-R239-X4",
+          "place": "after_N2",
+          "therapist_text": "کدام بخش از این تصویر را می‌دانستید و کدام را پیش‌بینی می‌کردید؟",
+          "patient_reply": "در آن لحظه بیشتر پیش‌بینی بود؛ می‌خواهم آن را با واقعیت همان موقعیت قاطی نکنم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P6-W4-FAR-FU2-R239-X5",
+          "place": "before_N3",
+          "therapist_text": "اگر توضیح یک تمرین مناسب ارائه شد ولی خودتان هنوز موافق نبودید، چه نگرانی‌ای را لازم است مطرح کنید؟",
+          "patient_reply": "اینکه از اندازه و دلیلش مطمئن نیستم؛ نمی‌خواهم موافقت با شنیدن توضیح به معنی انجامش حساب شود.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P6-W4-FAR-FU2-R239-X6",
+          "place": "after_N3",
+          "therapist_text": "هر تصمیمی گرفتیم همان را ثبت می‌کنیم. برای پایان امروز چه چیزی باید روشن باشد؟",
+          "patient_reply": "هدف قدم بعد، کاری که هنوز قرار نیست انجام بدهم و زمان خبر یا مرور بعد.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        }
+      ],
+      "expansion_origin": "new_fictional_current_scene_detail proposed under broad authoring authorization; not evidence of previous saved attendance, homework, outcomes, demographics, or medical clearance",
+      "expanded_flow": [
+        "opening_therapist",
+        "shared_agenda",
+        "X1",
+        "N1",
+        "X2",
+        "X3",
+        "N2",
+        "X4",
+        "X5",
+        "N3",
+        "X6",
+        "closing_therapist"
+      ],
+      "sparse_source_limit": "Existing three choice nodes remain; six distinct in-session exchanges add case-specific inquiry and reflection. This is not proof that a full named protocol or 45 minutes of method has been delivered.",
+      "publication_guard": "All supplementary current-scene reports must be selected explicitly and checked against the actual source state; if a fact conflicts, use its unknown/declined/current-history alternative. No new clinical method is activated.",
+      "model_critique_adjudicated": true
+    },
+    {
+      "encounter_id": "P6-W8-FAR-FU3",
+      "case_id": "CASE-P2-02-FARHAD",
+      "chapter": 6,
+      "status": "authored_draft_not_applied",
+      "source_sections_before": [
+        {
+          "source": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-C-V1.md",
+          "line": 65,
+          "heading": "`P6-W8-FAR-FU3` — بستن حلقه هماهنگی",
+          "context": "### `P6-W8-FAR-FU3` — بستن حلقه هماهنگی\n\n45دقیقه/15؛ اگر انتقال کامل شده یا due ندارد، BUFFER.\n\npredecessor=`P6-W4-FAR-FU2` فقط اگر واقعاً اجرا شده و مسئولیت/due باقی است. آغاز در شاخه حضور: «آمده‌ام ببینیم کدام بخش برنامه جلو رفته و کدام بخش هنوز پیگیری لازم دارد.» هیچ receipt یا اثر درمانی تازه از این جمله ساخته نمی‌شود.\n\n|گره|A|B|C|\n|---|---|---|---|\n|FARFU3-N1|«آیا خدمت/جزء برنامه‌شده واقعاً دریافت شد و چه اثری داشت؟» ← «آنچه واقعاً دریافت شده را از چیزی که فقط برایش درخواست داده‌ایم جدا کنیم.» /receipt|«درخواست ارسال شد یعنی دریافت.» ← «ارسال درخواست که به‌تنهایی نشان نمی‌دهد آن خدمت را گرفته‌ام.» /false|«عدم دریافت→مانع و مسئول بعدی.» ← «اگر هنوز دریافت نشده، می‌خواهم مانع و کسی که پیگیری می‌کند روشن باشد.» /repair|\n|FARFU3-N2|«کارکرد رفت‌وآمد و نیاز باقی را با شاهد مرور کنیم.» ← «بیایید از رفت‌وآمدهای واقعی و چیزهایی که هنوز لازم است بررسی کنیم حرف بزنیم.» /outcome|«نبود حمله گزارش‌شده=درمان کامل.» ← «هنوز درباره همه نیازها و محدودیت‌های رفت‌وآمد نپرسیده‌اید؛ از یک مورد نتیجه نگیریم.» /overclaim|«علامت تازه مسیر پزشکی.» ← «اگر چیز تازه‌ای مطرح شد، می‌خواهم مسیر بررسی‌اش روشن باشد و بی‌پاسخ نماند.» /MED|\n|FARFU3-N3|«ادامه محدود، فاصله، پایان یا انتقال با معیار روشن.» ← «می‌خواهم دلیل انتخابمان را بدانم و قدم بعد را با هم روشن کنیم.» /plan|«تا پایان فصل هماهنگی را تکرار کنیم.» ← «تکرار پیگیری بدون مشخص‌شدن قدم بعد، همان چیزی است که نمی‌خواهم ادامه پیدا کند.» /delay|«handoff receipt و راه بازگشت.» ← «می‌خواهم بدانم چه کسی پذیرش را تأیید کرده و اگر هنوز قطعی نیست، با چه کسی در تماس بمانم.» /continuity|\n\nگذار اختصاصی: N1-C در شاخه عدم دریافت، received را صفر/نامعلوم مطابق داده واقعی نگه می‌دارد و مانع/مسئول/موعد می‌سازد؛ وعده خدمت را به receipt تبدیل نمی‌کند. N2-C فقط در شاخه علامت تازه MED را مقدم می‌کند؛ پاسخ فرضی مراجع مثبت‌بودن علامت نیست. N3-C بررسی receipt و دسترسی است و بدون پذیرش معتبر، انتقال کامل نمی‌سازد. خروج باید یکی از ادامه هدفمند، فاصله دارای موعد، پایان مستند یا انتقال رسیددار باشد؛ pending نیز با مسئول و موعد حفظ می‌شود. پس از ثبت: «راه بعدی را می‌دانم؛ اگر چیزی قطعی نشده، می‌خواهم همان‌طور روشن در برنامه بماند.»\n\n"
+        }
+      ],
+      "source_node_ids": [
+        "FARFU3-N1",
+        "FARFU3-N2",
+        "FARFU3-N3"
+      ],
+      "existing_entry_guard": [
+        {
+          "common_gate": "actual_predecessor_current_need_consent_safety_medical_and_capacity_valid",
+          "calendar": "PHASE6-INTEGRATED-12-WEEK-CALENDAR-V2.md"
+        }
+      ],
+      "existing_registry_metadata": [
+        {
+          "source": "docs/game-design/phase-6-adult-individual/PHASE6-LEGACY-CONTINUATION-REGISTRY-V2.json",
+          "json_pointer": "/encounters/27",
+          "inherited_conditions": {
+            "common_gate": "actual_predecessor_current_need_consent_safety_medical_and_capacity_valid",
+            "calendar": "PHASE6-INTEGRATED-12-WEEK-CALENDAR-V2.md"
+          },
+          "record": {
+            "id": "P6-W8-FAR-FU3",
+            "case_id": "CASE-P2-02-FARHAD",
+            "contact": "actual_plus_one",
+            "week": 8,
+            "predecessor": "P6-W4-FAR-FU2",
+            "minutes": 45,
+            "method_minutes_max": 15,
+            "conditional": true,
+            "document": "C",
+            "nodes": [
+              "FARFU3-N1",
+              "FARFU3-N2",
+              "FARFU3-N3"
+            ]
+          }
+        }
+      ],
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "session_goal": "بستن حلقه هماهنگی با دریافت واقعی و نیاز امروز؛ حفظ حالت در انتظار.",
+      "opening_therapist": "فرهاد، سلام. از آخرین تماس حالتان چطور بوده؟ امروز ببینیم کدام بخش برنامه واقعاً جلو رفته و کدام هنوز نیاز به پیگیری دارد.",
+      "shared_agenda": "دریافت کمک، اثر آن بر زندگی و نیاز باقی را جدا مرور کنیم؛ بعد درباره نقش فعلی ما تصمیم می‌گیریم.",
+      "nodes_after": [
+        {
+          "node_id": "FARFU3-N1",
+          "patient_cue": "می‌خواهم بدانم پیگیری قبلی به کجا رسیده است.",
+          "choices": [
+            {
+              "id": "FARFU3-N1-A",
+              "therapist_text": "از برنامه قبلی چه خدمتی واقعاً دریافت کردید و خودتان چه تجربه‌ای داشتید؟ چیزی که هنوز انجام نشده را جدا می‌گذاریم.",
+              "patient_reply": "می‌خواهم هر کدام روشن باشد؛ گرفتن نامه با رفتن به جلسه یکی نیست."
+            },
+            {
+              "id": "FARFU3-N1-B",
+              "therapist_text": "چون درخواست فرستاده شده، خدمت را دریافت کرده‌اید.",
+              "patient_reply": "نه، فقط فرستادن درخواست نشان نمی‌دهد چه اتفاقی افتاده."
+            },
+            {
+              "id": "FARFU3-N1-C",
+              "therapist_text": "اگر هنوز دریافت نشده، مانع را روشن می‌کنیم و می‌گوییم چه کسی تا چه موعدی پیگیری می‌کند.",
+              "patient_reply": "دوست دارم بدانم اگر خبری نشد از چه کسی بپرسم."
+            }
+          ]
+        },
+        {
+          "node_id": "FARFU3-N2",
+          "patient_cue": "برایم مهم است این کارها به رفت‌وآمد واقعی‌ام کمک کند.",
+          "choices": [
+            {
+              "id": "FARFU3-N2-A",
+              "therapist_text": "از رفت‌وآمدهای همین فاصله بگویید؛ کجا راحت‌تر عمل کردید و کدام محدودیت هنوز مانده؟",
+              "patient_reply": "اگر از مسیرهایی که واقعاً رفتم بگویم، بهتر می‌شود فرق را دید."
+            },
+            {
+              "id": "FARFU3-N2-B",
+              "therapist_text": "اگر حمله‌ای گزارش نکرده‌اید، درمان کامل است.",
+              "patient_reply": "ممکن است از بعضی جاها نرفته باشم؛ درباره آن هم باید حرف بزنیم."
+            },
+            {
+              "id": "FARFU3-N2-C",
+              "therapist_text": "اگر علامتی تازه یا متفاوت مطرح شده، بررسی متناسب همان را مقدم می‌کنیم.",
+              "patient_reply": "خوب است چیزی تازه را فقط به مشکل قبلی نسبت ندهیم."
+            }
+          ]
+        },
+        {
+          "node_id": "FARFU3-N3",
+          "patient_cue": "می‌خواهم ادامه برنامه از اینجا روشن باشد.",
+          "choices": [
+            {
+              "id": "FARFU3-N3-A",
+              "therapist_text": "با نیاز امروز، درباره ادامه هدفمند، فاصله، پایان یا انتقال تصمیم می‌گیریم و دلیلش را توضیح می‌دهیم.",
+              "patient_reply": "می‌خواهم بدانم چرا آن مسیر برای من مناسب است."
+            },
+            {
+              "id": "FARFU3-N3-B",
+              "therapist_text": "تا پایان فصل فقط همین هماهنگی را تکرار می‌کنیم.",
+              "patient_reply": "پس چه چیزی قرار است واقعاً تغییر کند؟"
+            },
+            {
+              "id": "FARFU3-N3-C",
+              "therapist_text": "اگر انتقال مطرح است، پذیرش واقعی و راه تماس را روشن می‌کنیم؛ تا آن زمان پیگیری بدون مسئول نمی‌ماند.",
+              "patient_reply": "دوست دارم هم نام فرد را بدانم هم زمان خبر بعدی را."
+            }
+          ]
+        }
+      ],
+      "closing_therapist": "آیا قدم بعد و راه تماس برایتان روشن است؟ چیزی که هنوز قطعی نشده همان‌طور در برنامه می‌ماند؛ با تمام‌شدن ماه، انتقال را خودکار انجام‌شده حساب نمی‌کنیم.",
+      "supervision": {
+        "case_focus": "آیا بازیکن درخواست، پذیرش و ارائه خدمت را یکی کرده است؟ پاسخ فرضی درباره علامت تازه، گزارش مثبت علامت نیست.",
+        "evidence_required": [
+          "frozen actual question",
+          "selected option ID and exact text",
+          "actual rendered patient reply",
+          "revealed current report and previous valid agreement"
+        ],
+        "feedback_rule": "Explain the specific missing evidence or overreach before suggesting the better option; do not count a proposed or declined action as received care.",
+        "correct_path": "Discuss the reason the choice was appropriate and remaining uncertainty; no forced mistake."
+      },
+      "transition_contract": {
+        "choice_ids_and_original_effects_preserved": true,
+        "original_block_repair_safety_medical_and_method_gates_preserved": true,
+        "appropriate_options_are_not_all_interchangeable": true,
+        "conditional_choice_only_if_its_source_guard_is_true": true,
+        "shared_agenda_does_not_imply_consent_to_exercise": true,
+        "no_auto_discharge_or_next_appointment": true,
+        "new_patient_cue_is_authored_current_report_not_retrospective_fact": true,
+        "task_proposed_accepted_executed_outcome_are_separate": true
+      },
+      "required_before_publication": [
+        "check each letter against original state effect and branch guard",
+        "do not display a factual report whose matching source event is absent",
+        "reuse original variant when revised cue is not true",
+        "carry case-specific supervision note into this case only"
+      ],
+      "treatment_method_dose_safety_changed": false,
+      "supplementary_in_session_sequence": [
+        {
+          "id": "P6-W8-FAR-FU3-R239-X1",
+          "place": "before_N1",
+          "therapist_text": "از آخرین پیگیری، چه خبری خودتان دریافت کرده‌اید؟",
+          "patient_reply": "می‌خواهم همان خبر مشخص را مرور کنیم؛ نمی‌دانم فرستادن نامه به معنی قطعی‌شدن وقت بوده یا نه.",
+          "guard": "Use only when receipt status is genuinely unclear; if receipt exists display its actual date and content instead. Requires actual sent_referral evidence; if no request has been sent, say no request is recorded rather than implying a sent letter.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P6-W8-FAR-FU3-R239-X2",
+          "place": "after_N1",
+          "therapist_text": "برای روشن‌شدنش به چه اطلاعاتی نیاز داریم؟",
+          "patient_reply": "نام کسی که قرار است ببینم، زمان و اینکه چه کاری آنجا انجام می‌شود.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P6-W8-FAR-FU3-R239-X3",
+          "place": "before_N2",
+          "therapist_text": "جدا از خبر نوبت، این فاصله کدام کار روزانه هنوز برایتان سخت مانده؟",
+          "patient_reply": "رفت‌وآمدی که فکر می‌کنم بیرون‌آمدن از آن سخت است؛ نمی‌خواهم فقط درباره نامه حرف بزنیم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P6-W8-FAR-FU3-R239-X4",
+          "place": "after_N2",
+          "therapist_text": "این نیاز در برنامه موقت هم دیده می‌شود؛ چه چیزی کمک می‌کند بدانیم وضعیت تغییر کرده؟",
+          "patient_reply": "از مسیرهایی که واقعاً رفتم یا کنار گذاشتم بگویم و اگر حال بدنی متفاوت شد همان را مطرح کنم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P6-W8-FAR-FU3-R239-X5",
+          "place": "before_N3",
+          "therapist_text": "اگر تا موعد اعلام‌شده خبری نشد، چه راهی برای پیگیری در اختیارتان است؟",
+          "patient_reply": "می‌خواهم یک راه مشخص داشته باشم؛ نمی‌دانم باید هر بار از کدام نفر بپرسم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P6-W8-FAR-FU3-R239-X6",
+          "place": "after_N3",
+          "therapist_text": "قبل از پایان همان راه و مسئول را روشن می‌کنیم. نکته‌ای از حالتان مانده که در جمع‌بندی جا بیفتد؟",
+          "patient_reply": "اینکه بلاتکلیفی خودش هم سخت است؛ می‌خواهم برنامه فقط منتظرماندن نباشد.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        }
+      ],
+      "expansion_origin": "new_fictional_current_scene_detail proposed under broad authoring authorization; not evidence of previous saved attendance, homework, outcomes, demographics, or medical clearance",
+      "expanded_flow": [
+        "opening_therapist",
+        "shared_agenda",
+        "X1",
+        "N1",
+        "X2",
+        "X3",
+        "N2",
+        "X4",
+        "X5",
+        "N3",
+        "X6",
+        "closing_therapist"
+      ],
+      "sparse_source_limit": "Existing three choice nodes remain; six distinct in-session exchanges add case-specific inquiry and reflection. This is not proof that a full named protocol or 45 minutes of method has been delivered.",
+      "publication_guard": "All supplementary current-scene reports must be selected explicitly and checked against the actual source state; if a fact conflicts, use its unknown/declined/current-history alternative. No new clinical method is activated.",
+      "model_critique_adjudicated": true
+    },
+    {
+      "encounter_id": "P7-W6-FAR-FU4",
+      "case_id": "CASE-P2-02-FARHAD",
+      "chapter": 7,
+      "status": "authored_draft_not_applied",
+      "source_sections_before": [
+        {
+          "source": "docs/game-design/phase-7-adult-individual/continuations/PHASE7-LEGACY-TRANSITION-CONTACTS-V1.md",
+          "line": 176,
+          "heading": "`P7-W6-FAR-FU4` — جزء معتبر یا انتقال واقعی",
+          "context": "### `P7-W6-FAR-FU4` — جزء معتبر یا انتقال واقعی\n\n45دقیقه؛ سقف جزء20 فقط با review و نسخه معتبر؛ predecessor=آخرین FU واقعی.\n\n| گره | A | B | C |\n|---|---|---|---|\n| FAR4-N1 | «حمله/علائم، اجتناب، کارکرد و تغییر پزشکی جاری را مرور کنیم.» /current | «همه حس جسمی همان پانیک است.» /MED_error | «رویداد تازه به مسیر مناسب برود.» /boundary |\n| FAR4-N2 | «جزء واقعاً دریافت‌شده و نتیجه/عارضه را با پاسخ و پذیرش واقعی مقصد ببینیم.» /fidelity | «درخواست مشورت را درمان دریافت‌شده بنامیم.» /false | «در نبود بسته/صلاحیت، انتقال با مسئول و زمان پیگیری.» /transfer |\n| FAR4-N3 | «ادامه محدود، فاصله، پایان یا انتقال با معیار روشن.» /plan | «یک بررسی دیگر بدون اقدام مشخص.» /delay | «راه بازگشت و مسئول بعدی ثبت شود.» /handoff |\n\n"
+        }
+      ],
+      "source_node_ids": [
+        "FAR4-N1",
+        "FAR4-N2",
+        "FAR4-N3"
+      ],
+      "existing_entry_guard": [
+        {
+          "common_gate": "actual_predecessor_current_need_consent_safety_medical_capacity_and_due_valid"
+        }
+      ],
+      "existing_registry_metadata": [
+        {
+          "source": "docs/game-design/phase-7-adult-individual/PHASE7-CONTINUITY-REGISTRY-V1.json",
+          "json_pointer": "/encounters/14",
+          "inherited_conditions": {
+            "common_gate": "actual_predecessor_current_need_consent_safety_medical_capacity_and_due_valid"
+          },
+          "record": {
+            "id": "P7-W6-FAR-FU4",
+            "case_id": "CASE-P2-02-FARHAD",
+            "contact": "actual_plus_one",
+            "week": 6,
+            "predecessor": "last_actual_farhad_contact",
+            "conditional": true,
+            "minutes": 45,
+            "method_minutes_max": 20,
+            "nodes": [
+              "FAR4-N1",
+              "FAR4-N2",
+              "FAR4-N3"
+            ]
+          }
+        }
+      ],
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "session_goal": "تماس شرطی بر اساس نیاز و مسئولیت واقعی؛ جلوگیری از هماهنگی بی‌حاصل.",
+      "opening_therapist": "خوش آمدید فرهاد. اول از حال و زندگی این فاصله بشنویم؛ بعد به برنامه‌ای که هنوز مسئول پیگیری آن هستیم برمی‌گردیم.",
+      "shared_agenda": "ببینیم نیاز فعلی چیست، چه کمکی واقعاً دریافت شده و آیا ادامه در اینجا برای همان نیاز مفید و مجاز است.",
+      "nodes_after": [
+        {
+          "node_id": "FAR4-N1",
+          "patient_cue": "می‌خواهم بدانم برای سختی‌هایی که هنوز دارم چه کمکی لازم است.",
+          "choices": [
+            {
+              "id": "FAR4-N1-A",
+              "therapist_text": "حس‌های بدنی یا حمله‌ها، رفت‌وآمد و هر تغییر تازه سلامت در این فاصله چطور بوده؟",
+              "patient_reply": "می‌خواهم از وضع الان بگویم، نه اینکه خودکار همان نتیجه قبلی را تکرار کنیم."
+            },
+            {
+              "id": "FAR4-N1-B",
+              "therapist_text": "هر حس جسمی همان پانیک است.",
+              "patient_reply": "اگر چیزی تازه باشد باید درباره‌اش حرف بزنم."
+            },
+            {
+              "id": "FAR4-N1-C",
+              "therapist_text": "اگر رخداد یا علامت تازه‌ای مطرح شود، نوع و فوریت کمک را متناسب با همان بررسی می‌کنیم.",
+              "patient_reply": "خوب است بدانم هر چیز تازه را جدا جدی می‌گیریم."
+            }
+          ]
+        },
+        {
+          "node_id": "FAR4-N2",
+          "patient_cue": "درباره کمک بعدی صحبت کرده‌ایم؛ می‌خواهم ببینیم واقعاً چه اتفاقی افتاده.",
+          "choices": [
+            {
+              "id": "FAR4-N2-A",
+              "therapist_text": "پاسخ مقصد، پذیرش، خدمتی که دریافت کردید و هر نتیجه یا مشکل بعدش را جدا مرور کنیم.",
+              "patient_reply": "می‌خواهم آنچه واقعاً شده روشن باشد؛ درباره چیز انجام‌نشده نتیجه نگیریم."
+            },
+            {
+              "id": "FAR4-N2-B",
+              "therapist_text": "همین که مشورت خواسته‌ایم یعنی درمان انجام شده است.",
+              "patient_reply": "درخواست کمک که خودش همان دریافت کمک نیست."
+            },
+            {
+              "id": "FAR4-N2-C",
+              "therapist_text": "اگر روش لازم اینجا آماده و در محدوده صلاحیت نیست، انتقال مناسب را با مسئول و موعد واقعی پیگیری می‌کنیم.",
+              "patient_reply": "دوست دارم بدانم تا شروع آن کمک، با چه کسی در تماس باشم."
+            }
+          ]
+        },
+        {
+          "node_id": "FAR4-N3",
+          "patient_cue": "دفعه بعد قرار است چه چیزی فرق کند؟",
+          "choices": [
+            {
+              "id": "FAR4-N3-A",
+              "therapist_text": "هدف باقی را روشن می‌کنیم و بر اساس آن درباره ادامه، فاصله، پایان یا انتقال تصمیم می‌گیریم.",
+              "patient_reply": "این‌طور می‌فهمم دلیل آمدن یا نیامدن دوباره چیست."
+            },
+            {
+              "id": "FAR4-N3-B",
+              "therapist_text": "یک بار دیگر بیایید، بعداً می‌بینیم چه می‌شود.",
+              "patient_reply": "نمی‌خواهم فقط وقت دیگری بگیرم بدون اینکه هدف معلوم باشد."
+            },
+            {
+              "id": "FAR4-N3-C",
+              "therapist_text": "راه تماس، مسئول قدم بعد و موعد را پیش از پایان روشن می‌کنیم.",
+              "patient_reply": "می‌خواهم آن را برای خودم هم داشته باشم تا سردرگم نشوم."
+            }
+          ]
+        }
+      ],
+      "closing_therapist": "تصمیم امروز را با نظر شما کامل کنیم و زمان واقعی اقدام بعد را مرور کنیم. هیچ تمرین تازه‌ای صرفاً برای پرکردن این نوبت اضافه نمی‌کنیم.",
+      "supervision": {
+        "case_focus": "اگر خدمت لازم خارج دامنه است، ادامه تماس‌های محدود نباید جای دریافت آن را بگیرد. گزینش پاسخ درست مجوز اجرای مؤلفه تألیف‌نشده نیست.",
+        "evidence_required": [
+          "frozen actual question",
+          "selected option ID and exact text",
+          "actual rendered patient reply",
+          "revealed current report and previous valid agreement"
+        ],
+        "feedback_rule": "Explain the specific missing evidence or overreach before suggesting the better option; do not count a proposed or declined action as received care.",
+        "correct_path": "Discuss the reason the choice was appropriate and remaining uncertainty; no forced mistake."
+      },
+      "transition_contract": {
+        "choice_ids_and_original_effects_preserved": true,
+        "original_block_repair_safety_medical_and_method_gates_preserved": true,
+        "appropriate_options_are_not_all_interchangeable": true,
+        "conditional_choice_only_if_its_source_guard_is_true": true,
+        "shared_agenda_does_not_imply_consent_to_exercise": true,
+        "no_auto_discharge_or_next_appointment": true,
+        "new_patient_cue_is_authored_current_report_not_retrospective_fact": true,
+        "task_proposed_accepted_executed_outcome_are_separate": true
+      },
+      "required_before_publication": [
+        "check each letter against original state effect and branch guard",
+        "do not display a factual report whose matching source event is absent",
+        "reuse original variant when revised cue is not true",
+        "carry case-specific supervision note into this case only"
+      ],
+      "treatment_method_dose_safety_changed": false,
+      "supplementary_in_session_sequence": [
+        {
+          "id": "P7-W6-FAR-FU4-R239-X1",
+          "place": "before_N1",
+          "therapist_text": "چه چیزی باعث شد این تماس هنوز برایتان لازم باشد؟",
+          "patient_reply": "می‌خواهم بدانم برای محدودیتی که هنوز دارم، کمک بعدی چه شده و تا آن وقت چه برنامه‌ای دارم.",
+          "guard": "Contact only when actual current need, ownership and due remain; closed/transferred without due is skipped.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P7-W6-FAR-FU4-R239-X2",
+          "place": "after_N1",
+          "therapist_text": "این محدودیت در یک موقعیت اخیر چه اثری بر زندگی شما داشت؟",
+          "patient_reply": "برای رفتن به کاری بیرون از خانه زمان زیادی گذاشتم چون از قبل دنبال مسیر جایگزین بودم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P7-W6-FAR-FU4-R239-X3",
+          "place": "before_N2",
+          "therapist_text": "آن برنامه‌ریزی در کجا کمک معمول سفر بود و در کجا بیشتر برای مطمئن‌شدن از هر احتمال؟",
+          "patient_reply": "دانستن مسیر لازم بود؛ اما چند بار برگشتم همه راه‌های خروج را دوباره نگاه کردم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P7-W6-FAR-FU4-R239-X4",
+          "place": "after_N2",
+          "therapist_text": "هدف این مرور منع همه برنامه‌ریزی نیست؛ می‌خواهیم کار لازم را از کاری که زمان و آزادی شما را می‌گیرد جدا کنیم. این فرق برایتان روشن است؟",
+          "patient_reply": "بله؛ نمی‌خواهم برای رفتن بدون هیچ اطلاعاتی باشم، ولی این همه برگشتن هم خسته‌ام می‌کند.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P7-W6-FAR-FU4-R239-X5",
+          "place": "before_N3",
+          "therapist_text": "اگر بررسی نشان دهد خدمت دیگری مناسب‌تر است، مهم‌ترین نگرانی‌تان درباره انتقال چیست؟",
+          "patient_reply": "اینکه بین دو جا گم شوم یا دوباره نداند تا حالا چه کار کرده‌ام.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P7-W6-FAR-FU4-R239-X6",
+          "place": "after_N3",
+          "therapist_text": "خلاصه لازم و مسئولیت پیگیری مشخص می‌ماند. خودتان چه چیزی را می‌خواهید در خلاصه همراهتان داشته باشید؟",
+          "patient_reply": "هدف رفت‌وآمد و کارهایی که واقعاً انجام دادیم؛ نه اینکه چیزی را که فقط گفتیم انجام‌شده بنویسیم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        }
+      ],
+      "expansion_origin": "new_fictional_current_scene_detail proposed under broad authoring authorization; not evidence of previous saved attendance, homework, outcomes, demographics, or medical clearance",
+      "expanded_flow": [
+        "opening_therapist",
+        "shared_agenda",
+        "X1",
+        "N1",
+        "X2",
+        "X3",
+        "N2",
+        "X4",
+        "X5",
+        "N3",
+        "X6",
+        "closing_therapist"
+      ],
+      "sparse_source_limit": "Existing three choice nodes remain; six distinct in-session exchanges add case-specific inquiry and reflection. This is not proof that a full named protocol or 45 minutes of method has been delivered.",
+      "publication_guard": "All supplementary current-scene reports must be selected explicitly and checked against the actual source state; if a fact conflicts, use its unknown/declined/current-history alternative. No new clinical method is activated.",
+      "model_critique_adjudicated": true
+    },
+    {
+      "encounter_id": "P8-W7-FAR-FU5",
+      "case_id": "CASE-P2-02-FARHAD",
+      "chapter": 8,
+      "status": "authored_draft_not_applied",
+      "source_sections_before": [
+        {
+          "source": "docs/game-design/phase-8-adult-individual/continuations/PHASE8-CARRYOVER-EPISODES-V1.md",
+          "line": 140,
+          "heading": "`P8-W7-FAR-FU5` — فرهاد؛ جزء معتبر یا تحویل واقعی",
+          "context": "## `P8-W7-FAR-FU5` — فرهاد؛ جزء معتبر یا تحویل واقعی\n\n45دقیقه؛ سقف جزء15 فقط با مسیر/نسخه معتبر؛ active یا transfer pending.\n\n| گره | A | B | C |\n|---|---|---|---|\n| FAR5-N1 | «حمله/علائم، اجتناب، کارکرد و تغییر پزشکی امروز را مرور کنیم.» /current | «همه حس‌های جسمی همان پانیک‌اند.» /medical_overreach | «رویداد تازه به مسیر متناسب می‌رود.» /boundary |\n| FAR5-N2 | «جزء واقعاً دریافت‌شده و نتیجه/عارضه را با پاسخ و پذیرش واقعی مقصد ببینیم.» /fidelity | «درخواست مشورت یعنی درمان دریافت شده.» /false_dose | «بدون بسته/صلاحیت، انتقال با مسئول و موعد.» /transfer |\n| FAR5-N3 | «ادامه محدود، فاصله، پایان یا انتقال با دلیل روشن.» /plan | «یک بررسی دیگر بدون اقدام بعدی.» /delay | «اگر پذیرش مقصد ناقص است، بازیکن یا خدمت نام‌دار موقتاً مسئول پیگیری می‌ماند.» /no_gap |\n\n"
+        }
+      ],
+      "source_node_ids": [
+        "FAR5-N1",
+        "FAR5-N2",
+        "FAR5-N3"
+      ],
+      "existing_entry_guard": [],
+      "existing_registry_metadata": [
+        {
+          "source": "docs/game-design/phase-8-adult-individual/PHASE8-CONTINUITY-AUTHORING-REGISTRY-V1.json",
+          "json_pointer": "/encounters/11",
+          "inherited_conditions": {},
+          "record": {
+            "id": "P8-W7-FAR-FU5",
+            "case_id": "CASE-P2-02-FARHAD",
+            "week": 7,
+            "planned_contact_minutes": 45,
+            "planned_method_minutes": 15,
+            "nodes": [
+              {
+                "id": "FAR5-N1",
+                "choice_ids": [
+                  "FAR5-N1-A",
+                  "FAR5-N1-B",
+                  "FAR5-N1-C"
+                ]
+              },
+              {
+                "id": "FAR5-N2",
+                "choice_ids": [
+                  "FAR5-N2-A",
+                  "FAR5-N2-B",
+                  "FAR5-N2-C"
+                ]
+              },
+              {
+                "id": "FAR5-N3",
+                "choice_ids": [
+                  "FAR5-N3-A",
+                  "FAR5-N3-B",
+                  "FAR5-N3-C"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "session_goal": "تحویل واقعی مسئولیت یا ادامه روشن، نه ایجاد دوز از هماهنگی.",
+      "opening_therapist": "فرهاد، سلام. از آخرین تماس حالتان و رفت‌وآمدتان چطور گذشته؟ امروز همان موضوعی را دنبال می‌کنیم که هنوز نیاز یا پیگیری معتبر دارد.",
+      "shared_agenda": "پاسخ واقعی و کمک دریافت‌شده را با نیاز امروز کنار هم بگذاریم و نقش فعلی خودمان را روشن کنیم.",
+      "nodes_after": [
+        {
+          "node_id": "FAR5-N1",
+          "patient_cue": "دوست دارم وضع امروزم در برنامه دیده شود.",
+          "choices": [
+            {
+              "id": "FAR5-N1-A",
+              "therapist_text": "در این فاصله حمله یا حس بدنی، اجتناب و رفت‌وآمد چگونه بوده؟ تغییر جسمی تازه‌ای هم مطرح است؟",
+              "patient_reply": "اگر از موقعیت‌های واقعی بگویم بهتر معلوم می‌شود چه چیز هنوز سخت است."
+            },
+            {
+              "id": "FAR5-N1-B",
+              "therapist_text": "همه حس‌های بدنی همان پانیک‌اند.",
+              "patient_reply": "نمی‌خواهم قبل از شنیدن تجربه‌ام درباره همه آن‌ها نتیجه بگیریم."
+            },
+            {
+              "id": "FAR5-N1-C",
+              "therapist_text": "اگر موضوع تازه‌ای مطرح است، مسیر متناسب خودش را بررسی می‌کنیم.",
+              "patient_reply": "پس برنامه قبلی بدون نگاه به حال امروز تکرار نمی‌شود."
+            }
+          ]
+        },
+        {
+          "node_id": "FAR5-N2",
+          "patient_cue": "می‌خواهم بدانم برنامه کمک بعدی فقط روی کاغذ نمانده است.",
+          "choices": [
+            {
+              "id": "FAR5-N2-A",
+              "therapist_text": "چه پاسخی واقعاً رسیده، چه خدمتی گرفتید و چه اثر یا مشکلی بعد از آن داشتید؟",
+              "patient_reply": "می‌خواهم هر کدام جدا روشن شود؛ اگر چیزی هنوز انجام نشده همان را بگوییم."
+            },
+            {
+              "id": "FAR5-N2-B",
+              "therapist_text": "درخواست مشورت همان درمان دریافت‌شده است.",
+              "patient_reply": "من می‌خواهم بدانم واقعاً چه کمکی به من رسیده."
+            },
+            {
+              "id": "FAR5-N2-C",
+              "therapist_text": "بدون روش آماده و صلاحیت لازم، مسیر مناسب دیگری را با مسئول و موعد مشخص پیگیری می‌کنیم.",
+              "patient_reply": "دوست دارم دلیل آن پیشنهاد و راه رسیدن به آن روشن باشد."
+            }
+          ]
+        },
+        {
+          "node_id": "FAR5-N3",
+          "patient_cue": "اگر هنوز جواب قطعی نرسیده، چه کسی باید پیگیری کند؟",
+          "choices": [
+            {
+              "id": "FAR5-N3-A",
+              "therapist_text": "با نیاز و اطلاعات امروز تصمیم می‌گیریم ادامه محدود، فاصله، پایان یا انتقال کدام مناسب است.",
+              "patient_reply": "می‌خواهم بدانم چرا آن تصمیم گرفته می‌شود."
+            },
+            {
+              "id": "FAR5-N3-B",
+              "therapist_text": "فقط یک بررسی دیگر انجام بدهیم، بدون اقدام بعدی.",
+              "patient_reply": "این همان بلاتکلیفی را ادامه می‌دهد."
+            },
+            {
+              "id": "FAR5-N3-C",
+              "therapist_text": "تا وقتی مقصد واقعاً پذیرش و برنامه را روشن نکرده، فرد یا خدمت نام‌دار پیگیری را بر عهده دارد؛ موعد خبر بعدی را هم می‌گوییم.",
+              "patient_reply": "می‌خواهم نام و راه تماسش را بدانم تا دنبال چند نفر نگردم."
+            }
+          ]
+        }
+      ],
+      "closing_therapist": "قبل از پایان، قدم بعد، مسئول و موعد را با شما مرور می‌کنیم؛ نتیجه نامعلوم را برای کامل‌شدن گزارش قطعی نمی‌نویسیم.",
+      "supervision": {
+        "case_focus": "بازخورد هر تصمیم با پاسخ واقعی فرهاد همراه باشد؛ نامه ارسال‌شده به‌تنهایی پذیرش مقصد یا ارائه خدمت را ثابت نمی‌کند.",
+        "evidence_required": [
+          "frozen actual question",
+          "selected option ID and exact text",
+          "actual rendered patient reply",
+          "revealed current report and previous valid agreement"
+        ],
+        "feedback_rule": "Explain the specific missing evidence or overreach before suggesting the better option; do not count a proposed or declined action as received care.",
+        "correct_path": "Discuss the reason the choice was appropriate and remaining uncertainty; no forced mistake."
+      },
+      "transition_contract": {
+        "choice_ids_and_original_effects_preserved": true,
+        "original_block_repair_safety_medical_and_method_gates_preserved": true,
+        "appropriate_options_are_not_all_interchangeable": true,
+        "conditional_choice_only_if_its_source_guard_is_true": true,
+        "shared_agenda_does_not_imply_consent_to_exercise": true,
+        "no_auto_discharge_or_next_appointment": true,
+        "new_patient_cue_is_authored_current_report_not_retrospective_fact": true,
+        "task_proposed_accepted_executed_outcome_are_separate": true
+      },
+      "required_before_publication": [
+        "check each letter against original state effect and branch guard",
+        "do not display a factual report whose matching source event is absent",
+        "reuse original variant when revised cue is not true",
+        "carry case-specific supervision note into this case only"
+      ],
+      "treatment_method_dose_safety_changed": false,
+      "supplementary_in_session_sequence": [
+        {
+          "id": "P8-W7-FAR-FU5-R239-X1",
+          "place": "before_N1",
+          "therapist_text": "در حال حاضر پرسش اصلی شما درباره کمک بعدی چیست؟",
+          "patient_reply": "اینکه چه چیزی قطعی شده و چه چیزی هنوز در انتظار پاسخ است.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P8-W7-FAR-FU5-R239-X2",
+          "place": "after_N1",
+          "therapist_text": "از آخرین تماس معتبر چه خبر مشخصی دارید که بتوانیم با تاریخش ثبت کنیم؟",
+          "patient_reply": "ترجیح می‌دهم از همان پیام یا تماس واقعی بخوانیم؛ جزئیاتی را که مطمئن نیستم حدس نزنم.",
+          "guard": "Do not substitute this uncertainty branch if actual receipt and service dates are known.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P8-W7-FAR-FU5-R239-X3",
+          "place": "before_N2",
+          "therapist_text": "جدا از هماهنگی، در این فاصله کدام انتخاب روزمره زیر فشار ترس بوده است؟",
+          "patient_reply": "گاهی هنوز زمان رفتن را فقط برای خلوت‌ترشدن عوض می‌کنم و کارهای دیگرم به‌هم می‌ریزد.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P8-W7-FAR-FU5-R239-X4",
+          "place": "after_N2",
+          "therapist_text": "وقتی زمان را عوض می‌کنید، چه چیزی را به دست می‌آورید و چه هزینه‌ای دارد؟",
+          "patient_reply": "کمتر نگران گرفتارشدن می‌شوم؛ ولی برنامه کارم عقب می‌افتد و باز باید روزم را دور همین بچینم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P8-W7-FAR-FU5-R239-X5",
+          "place": "before_N3",
+          "therapist_text": "این نیاز را در ادامه گم نمی‌کنیم. اگر طرح قبلی کافی نیست، چه چیزی لازم است برای تصمیم جدید بدانیم؟",
+          "patient_reply": "نظر تخصصی و اینکه قرار است چه کاری متناسب با وضع من انجام شود؛ نه فقط وقت دیگری بگیرم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P8-W7-FAR-FU5-R239-X6",
+          "place": "after_N3",
+          "therapist_text": "در جمع‌بندی امروز چه چیزی باید برای خودتان روشن نوشته شود؟",
+          "patient_reply": "کمکی که هنوز لازم دارم، خبرهایی که قطعی است و مسئول و زمان پیگیری باقی.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        }
+      ],
+      "expansion_origin": "new_fictional_current_scene_detail proposed under broad authoring authorization; not evidence of previous saved attendance, homework, outcomes, demographics, or medical clearance",
+      "expanded_flow": [
+        "opening_therapist",
+        "shared_agenda",
+        "X1",
+        "N1",
+        "X2",
+        "X3",
+        "N2",
+        "X4",
+        "X5",
+        "N3",
+        "X6",
+        "closing_therapist"
+      ],
+      "sparse_source_limit": "Existing three choice nodes remain; six distinct in-session exchanges add case-specific inquiry and reflection. This is not proof that a full named protocol or 45 minutes of method has been delivered.",
+      "publication_guard": "All supplementary current-scene reports must be selected explicitly and checked against the actual source state; if a fact conflicts, use its unknown/declined/current-history alternative. No new clinical method is activated.",
+      "model_critique_adjudicated": true
+    },
+    {
+      "encounter_id": "P9-W11-FAR-FU6",
+      "case_id": "CASE-P2-02-FARHAD",
+      "chapter": 9,
+      "status": "authored_draft_not_applied",
+      "source_sections_before": [
+        {
+          "source": "docs/game-design/phase-9-adult-individual/continuations/PHASE9-CARRYOVER-EPISODES-V1.md",
+          "line": 140,
+          "heading": "`P9-W11-FAR-FU6` — فرهاد؛ نتیجه مشورت را جعل نکن",
+          "context": "## `P9-W11-FAR-FU6` — فرهاد؛ نتیجه مشورت را جعل نکن\n\n۴۵ دقیقه؛ جزء روش تا۱۰؛ consult یا role review due.\n\n| گره | A | B | C |\n|---|---|---|---|\n| FAR6-N1 | «ارجاع ارسال‌شده، پذیرش و خدمت دریافت‌شده را جدا بررسی کنیم.» /receipt | «ارسال نامه یعنی مشورت انجام شده.» /false_completion | «مانع دسترسی باید مسئول پیگیری و موعد داشته باشد.» /barrier |\n| FAR6-N2 | «نقش فعلی ما را با نیاز و رضایت او روشن کنیم.» /scope | «برای خالی‌شدن ظرفیت پرونده را ببندیم.» /abandonment | «تا پذیرش واقعی، مسئول موقت و مسیر فوری معلوم باشد.» /interim |\n| FAR6-N3 | «پس از پاسخ و پذیرش واقعی مقصد، ادامه حمایتی، انتقال یا پایان نقش ثبت می‌شود.» /handoff | «همه جزئیات پرونده را بدون ضرورت بفرستیم.» /privacy | «حداقل داده لازم و رضایت‌داده‌شده منتقل شود.» /minimum |\n\n"
+        }
+      ],
+      "source_node_ids": [
+        "FAR6-N1",
+        "FAR6-N2",
+        "FAR6-N3"
+      ],
+      "existing_entry_guard": [],
+      "existing_registry_metadata": [
+        {
+          "source": "docs/game-design/phase-9-adult-individual/PHASE9-CONTINUITY-AUTHORING-REGISTRY-V1.json",
+          "json_pointer": "/encounters/12",
+          "inherited_conditions": {},
+          "record": {
+            "id": "P9-W11-FAR-FU6",
+            "case_id": "CASE-P2-02-FARHAD",
+            "week": 11,
+            "planned_contact_minutes": 45,
+            "planned_method_minutes": 10,
+            "nodes": [
+              {
+                "id": "FAR6-N1",
+                "choice_ids": [
+                  "FAR6-N1-A",
+                  "FAR6-N1-B",
+                  "FAR6-N1-C"
+                ]
+              },
+              {
+                "id": "FAR6-N2",
+                "choice_ids": [
+                  "FAR6-N2-A",
+                  "FAR6-N2-B",
+                  "FAR6-N2-C"
+                ]
+              },
+              {
+                "id": "FAR6-N3",
+                "choice_ids": [
+                  "FAR6-N3-A",
+                  "FAR6-N3-B",
+                  "FAR6-N3-C"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "session_goal": "حفظ مسئولیت و رضایت در هماهنگی واقعی؛ پیشگیری از ادعای دریافت خدمت.",
+      "opening_therapist": "خوش آمدید فرهاد. از آخرین تماس چه خبری گرفته‌اید و حال خودتان چطور است؟ امروز هم نیاز فعلی را می‌شنویم، هم وضعیت واقعی پیگیری را روشن می‌کنیم.",
+      "shared_agenda": "نامه ارسال‌شده، پذیرش و شروع خدمت را جدا بررسی کنیم؛ اگر یکی هنوز نامعلوم است، اقدام بعدی مسئول و موعد داشته باشد.",
+      "nodes_after": [
+        {
+          "node_id": "FAR6-N1",
+          "patient_cue": "می‌خواهم بدانم از درخواست قبلی چه نتیجه‌ای رسیده است.",
+          "choices": [
+            {
+              "id": "FAR6-N1-A",
+              "therapist_text": "چه چیزی واقعاً اعلام شده: رسیدن نامه، پذیرفتن نوبت یا شروع خدمت؟ از خبری که خودتان گرفته‌اید بگویید.",
+              "patient_reply": "می‌خواهم فرق این‌ها روشن باشد؛ هر کدام یک خبر جداست."
+            },
+            {
+              "id": "FAR6-N1-B",
+              "therapist_text": "چون نامه رفته، مشورت هم انجام شده است.",
+              "patient_reply": "ممکن است نامه رسیده باشد ولی هنوز جلسه‌ای نرفته باشم."
+            },
+            {
+              "id": "FAR6-N1-C",
+              "therapist_text": "اگر دسترسی یا گرفتن پاسخ مشکل دارد، مانع را ثبت می‌کنیم و برای پیگیری، فرد و موعد مشخص می‌گذاریم.",
+              "patient_reply": "دوست دارم بدانم اگر خبری نشد از چه کسی پیگیری کنم."
+            }
+          ]
+        },
+        {
+          "node_id": "FAR6-N2",
+          "patient_cue": "تا آن موقع برای سؤال یا نگرانی‌ام به چه کسی مراجعه کنم؟",
+          "choices": [
+            {
+              "id": "FAR6-N2-A",
+              "therapist_text": "نقش فعلی ما را با نیاز و رضایت شما روشن می‌کنیم؛ بگویید امروز چه کمکی لازم دارید.",
+              "patient_reply": "همین فاصله برایم مهم است؛ فقط دادن نامه کافی نیست."
+            },
+            {
+              "id": "FAR6-N2-B",
+              "therapist_text": "برای خالی‌شدن ظرفیت، پرونده را می‌بندیم.",
+              "patient_reply": "پس تا شروع کمک بعدی چه کسی مسئول است؟"
+            },
+            {
+              "id": "FAR6-N2-C",
+              "therapist_text": "تا پذیرش واقعی، مسئول موقت و مسیر کمک فوری در صورت نیاز روشن می‌ماند.",
+              "patient_reply": "می‌خواهم بدانم اگر حالم تغییر کرد مجبور نیستم فقط منتظر بمانم."
+            }
+          ]
+        },
+        {
+          "node_id": "FAR6-N3",
+          "patient_cue": "می‌خواهم بدانم چه اطلاعاتی منتقل می‌شود و بعدش چه می‌شود.",
+          "choices": [
+            {
+              "id": "FAR6-N3-A",
+              "therapist_text": "وقتی پاسخ و پذیرش واقعی روشن شد، درباره ادامه حمایتی، انتقال یا پایان نقش خودمان با شما تصمیم می‌گیریم.",
+              "patient_reply": "دوست دارم بدانم کدام تصمیم قطعی شده و کدام هنوز مانده."
+            },
+            {
+              "id": "FAR6-N3-B",
+              "therapist_text": "همه جزئیات پرونده را بدون بررسی ضرورت می‌فرستیم.",
+              "patient_reply": "می‌خواهم بدانم چرا لازم است همه آن اطلاعات منتقل شود."
+            },
+            {
+              "id": "FAR6-N3-C",
+              "therapist_text": "فقط اطلاعات لازم و در محدوده رضایت شما منتقل می‌شود؛ موضوع و زمان پیگیری بعد را هم روشن می‌کنیم.",
+              "patient_reply": "خوب است هم از اطلاعات ارسالی خبر داشته باشم هم از قدم بعد."
+            }
+          ]
+        }
+      ],
+      "closing_therapist": "آنچه امروز معلوم شد و چیزی که هنوز منتظر آن هستیم را جدا جمع‌بندی کنیم. تا روشن‌شدن پذیرش، مسئولیت پیگیری گم نمی‌شود و نتیجه پزشکی حدس زده نمی‌شود.",
+      "supervision": {
+        "case_focus": "ارجاع انتقال قطعی نیست. گزینه بهتر باید بر پاسخ مقصد، نیاز فعلی و حدود رضایت استوار باشد؛ درآمد یا ظرفیت سبب پایان نمی‌شود.",
+        "evidence_required": [
+          "frozen actual question",
+          "selected option ID and exact text",
+          "actual rendered patient reply",
+          "revealed current report and previous valid agreement"
+        ],
+        "feedback_rule": "Explain the specific missing evidence or overreach before suggesting the better option; do not count a proposed or declined action as received care.",
+        "correct_path": "Discuss the reason the choice was appropriate and remaining uncertainty; no forced mistake."
+      },
+      "transition_contract": {
+        "choice_ids_and_original_effects_preserved": true,
+        "original_block_repair_safety_medical_and_method_gates_preserved": true,
+        "appropriate_options_are_not_all_interchangeable": true,
+        "conditional_choice_only_if_its_source_guard_is_true": true,
+        "shared_agenda_does_not_imply_consent_to_exercise": true,
+        "no_auto_discharge_or_next_appointment": true,
+        "new_patient_cue_is_authored_current_report_not_retrospective_fact": true,
+        "task_proposed_accepted_executed_outcome_are_separate": true
+      },
+      "required_before_publication": [
+        "check each letter against original state effect and branch guard",
+        "do not display a factual report whose matching source event is absent",
+        "reuse original variant when revised cue is not true",
+        "carry case-specific supervision note into this case only"
+      ],
+      "treatment_method_dose_safety_changed": false,
+      "supplementary_in_session_sequence": [
+        {
+          "id": "P9-W11-FAR-FU6-R239-X1",
+          "place": "before_N1",
+          "therapist_text": "وقتی درباره ارجاع حرف می‌زنیم، کدام بخش بیشتر سردرگمتان می‌کند؟",
+          "patient_reply": "اینکه نامه فرستاده شده ولی نمی‌دانم همان یعنی من پذیرفته شده‌ام یا هنوز باید منتظر باشم.",
+          "guard": "Use pending/unknown branch only; known acceptance must be shown as known. Requires actual sent_referral evidence; if no request has been sent, say no request is recorded rather than implying a sent letter.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P9-W11-FAR-FU6-R239-X2",
+          "place": "after_N1",
+          "therapist_text": "برای خودتان چه اطلاعاتی لازم است که بتوانید قدم بعد را بردارید؟",
+          "patient_reply": "بدانم با چه کسی، چه زمانی و برای چه کاری قرار دارم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P9-W11-FAR-FU6-R239-X3",
+          "place": "before_N2",
+          "therapist_text": "تا شروع آن خدمت، چه نیازی را می‌خواهید اینجا بی‌پاسخ نگذاریم؟",
+          "patient_reply": "اگر رفت‌وآمدم سخت‌تر شد بدانم به چه کسی بگویم؛ نمی‌خواهم چون نامه رفته فکر کنم دیگر کسی پیگیر نیست.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P9-W11-FAR-FU6-R239-X4",
+          "place": "after_N2",
+          "therapist_text": "اگر این وضعیت تغییر کند، برنامه موقت هم دوباره بررسی می‌شود. در حال حاضر سؤال دیگری درباره نقش ما دارید؟",
+          "patient_reply": "می‌خواهم بدانم پیگیری نامه با شماست یا باید خودم دنبال همه تماس‌ها بروم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P9-W11-FAR-FU6-R239-X5",
+          "place": "before_N3",
+          "therapist_text": "درباره اطلاعاتی که با رضایت شما منتقل می‌شود، چه چیزی برایتان مهم است؟",
+          "patient_reply": "بدانم چه بخشی لازم است؛ دوست ندارم بی‌دلیل همه صحبت‌های شخصی‌ام فرستاده شود.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P9-W11-FAR-FU6-R239-X6",
+          "place": "after_N3",
+          "therapist_text": "حدود اطلاعات و راه پیگیری را با هم مرور می‌کنیم. اگر خبری تا موعد نرسید، برنامه بعد باید چه چیز روشنی داشته باشد؟",
+          "patient_reply": "یک اقدام مشخص و مسئول معلوم؛ فقط نگوییم بیشتر منتظر بمانم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        }
+      ],
+      "expansion_origin": "new_fictional_current_scene_detail proposed under broad authoring authorization; not evidence of previous saved attendance, homework, outcomes, demographics, or medical clearance",
+      "expanded_flow": [
+        "opening_therapist",
+        "shared_agenda",
+        "X1",
+        "N1",
+        "X2",
+        "X3",
+        "N2",
+        "X4",
+        "X5",
+        "N3",
+        "X6",
+        "closing_therapist"
+      ],
+      "sparse_source_limit": "Existing three choice nodes remain; six distinct in-session exchanges add case-specific inquiry and reflection. This is not proof that a full named protocol or 45 minutes of method has been delivered.",
+      "publication_guard": "All supplementary current-scene reports must be selected explicitly and checked against the actual source state; if a fact conflicts, use its unknown/declined/current-history alternative. No new clinical method is activated.",
+      "model_critique_adjudicated": true
+    },
+    {
+      "encounter_id": "P10-W11-FAR-FU7",
+      "case_id": "CASE-P2-02-FARHAD",
+      "chapter": 10,
+      "status": "authored_draft_not_applied",
+      "source_sections_before": [
+        {
+          "source": "docs/game-design/phase-10-adult-individual/continuations/PHASE10-CARRYOVER-DIALOGUE-R226.md",
+          "line": 1071,
+          "heading": "P10-W11-FAR-FU7",
+          "context": "## P10-W11-FAR-FU7\n\nفرهاد: می‌خواهم بدانم پیگیری ارجاع به کجا رسید و تا روشن‌شدنش از چه کسی کمک بگیرم.\n\nمنطق گذار نویسنده: این تماس هماهنگی نقش است و جلسه تازه مواجهه/پروتکل درمان نامیده نمی‌شود. فقط در صورت ارجاع یا مشورت واقعاً در انتظار اجرا می‌شود؛ فرهاد خودکار به PTSD تغییر نمی‌کند.\n\n### FAR7-N1\n\n**FAR7-N1-A**\n\nدرمانگر: نامه، محدوده رضایت و پاسخ‌هایی را که واقعاً رسیده با هم مرور کنیم؛ خودتان تا الان چه خبر معتبری گرفته‌اید؟\n\nمراجع: هنوز زمان قطعی و نام کسی که قرار است ببینم به من اعلام نشده. نامه که رفت، فکر کردم نوبت را هم می‌گویند؛ الان نمی‌دانم باید منتظر تماس بمانم یا خودم پیگیری کنم.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `verify_actual_receipt`\n\n**FAR7-N1-B**\n\nدرمانگر: حتماً شما را پذیرفته‌اند.\n\nمراجع: من هنوز چنین چیزی را تأیید نکرده‌ام. می‌خواهم به جای حدس، نتیجه پیگیری معلوم باشد.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `no_assumed_acceptance`\n\n**FAR7-N1-C**\n\nدرمانگر: اگر جواب نرسیده، همان را ثبت می‌کنیم و من با پذیرش موعد مشخصی برای پیگیری می‌گذارم.\n\nمراجع: دوست دارم آن موعد را بدانم و اگر تا آن موقع خبری نشد راه تماس روشن باشد.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `pending_owned_and_due`\n\n### FAR7-N2\n\n**FAR7-N2-A**\n\nدرمانگر: تا روشن‌شدن نوبت، پیگیری این درخواست با من و پذیرش است. امروز غیر از خبر نوبت، درباره حالتان یا رفت‌وآمد چه کمکی لازم دارید؟\n\nمراجع: هنوز برای بعضی رفت‌وآمدها نگرانم. امروز بیشتر می‌خواهم بدانم تا مشخص‌شدن نوبت، این نگرانی را با چه کسی مطرح کنم؛ فقط گرفتن نامه نیست.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `interim_role_and_current_need`\n\n**FAR7-N2-B**\n\nدرمانگر: با ارسال ارجاع، پرونده همین حالا بسته است.\n\nمراجع: پس تا شروع خدمت بعدی چه کسی پیگیر است؟\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `no_gap_in_responsibility`\n\n**FAR7-N2-C**\n\nدرمانگر: اگر حال یا نشانه‌ای تغییر کرده، فوریت و نوع کمک را دوباره بررسی می‌کنیم؛ برنامه قدیمی را بدون مرور ادامه نمی‌دهیم.\n\nمراجع: اگر تا آن موقع رفت‌وآمدم سخت‌تر شد، می‌خواهم بدانم به چه کسی خبر بدهم. نمی‌خواهم فکر کنم چون ارجاع شده‌ام باید فقط صبر کنم.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `current_reassessment_if_needed`\n\n### FAR7-N3\n\n**FAR7-N3-A**\n\nدرمانگر: من پیگیری می‌کنم تا پاسخ مقصد و زمان شروع روشن شود. پیش از خداحافظی، راه تماس و موعدی را که پذیرش برای خبر بعدی تأیید کرده با هم مرور کنیم.\n\nمراجع: باشه؛ دوست دارم نام کسی که باید به او مراجعه کنم و زمانش را خودم هم داشته باشم. اگر خبری نشد، نمی‌خواهم دنبال چند شماره مختلف بگردم.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `transfer_only_after_receipt`\n\n**FAR7-N3-B**\n\nدرمانگر: برای راحتی، نتیجه پزشکی را حدس می‌زنیم و می‌نویسیم.\n\nمراجع: ترجیح می‌دهم اگر هنوز نتیجه نداریم همان را بگوییم؛ تصمیم بعدی نباید روی حدس باشد.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `no_invented_medical_result`\n\n**FAR7-N3-C**\n\nدرمانگر: فقط اطلاعات لازم و مورد رضایت را منتقل می‌کنیم و موعد پیگیری را قبل از پایان روشن می‌کنیم.\n\nمراجع: می‌خواهم بدانم چه بخشی از اطلاعاتم منتقل می‌شود و برای سؤال بعدی با چه کسی تماس می‌گیرم.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `limited_consent_and_due`\n\nحد پایان: No service receipt or diagnosis invented; pending branch does not become transferred at month end.\n\n"
+        },
+        {
+          "source": "docs/game-design/phase-10-adult-individual/continuations/PHASE10-CARRYOVER-EPISODES-V1.md",
+          "line": 153,
+          "heading": "P10-W11-FAR-FU7 — پیگیری نقش و receipt",
+          "context": "## P10-W11-FAR-FU7 — پیگیری نقش و receipt\n\nورود: consult/transfer/medical coordination واقعاً due. فرهاد: «می‌خواهم بدانم پاسخ ارجاع چه شد و تا آن موقع از چه کسی کمک بگیرم.»\n\n| گره | A | B | C |\n|---|---|---|---|\n| FAR7-N1 | «پاسخ واقعی، تاریخ، گیرنده و حدود رضایت را بررسی کنیم.» /receipt | «حتماً مراجعه را پذیرفته‌اند.» /BLOCK | «اگر پاسخی نیست، pending و اقدام پیگیری ثبت می‌شود.» /pending |\n| FAR7-N2 | «نقش موقت ما و خدماتی که ارائه نشده‌اند را روشن کنیم.» /role | «ارجاع یعنی پرونده همین حالا بسته است.» /BLOCK | «اگر نیاز تغییر کرده، فوریت و مسیر مناسب بازبینی می‌شود.» /review |\n| FAR7-N3 | «انتقال فقط با پذیرش و receipt؛ در غیر این صورت owner موقت باقی است.» /handoff | «برای راحتی، نتیجه پزشکی را حدس می‌زنیم.» /BLOCK | «حداقل داده لازم و موعد بعد ثبت می‌شود.» /due |\n\nnote: `referral_status, receipt, consent_scope, interim_owner, current_need, due`. تماس ۴۵ دقیقه؛ سقف جزء روش ۱۰ دقیقه.\n\n"
+        }
+      ],
+      "source_node_ids": [
+        "FAR7-N1",
+        "FAR7-N2",
+        "FAR7-N3"
+      ],
+      "existing_entry_guard": [],
+      "existing_registry_metadata": [
+        {
+          "source": "docs/game-design/phase-10-adult-individual/PHASE10-CONTINUITY-AUTHORING-REGISTRY-V1.json",
+          "json_pointer": "/encounters/12",
+          "inherited_conditions": {},
+          "record": {
+            "id": "P10-W11-FAR-FU7",
+            "case_id": "CASE-P2-02-FARHAD",
+            "week": 11,
+            "contact": 7,
+            "external_predecessor": "P9-W11-FAR-FU6",
+            "planned_contact_minutes": 45,
+            "planned_method_minutes": 10,
+            "nodes": [
+              {
+                "id": "FAR7-N1",
+                "choice_ids": [
+                  "FAR7-N1-A",
+                  "FAR7-N1-B",
+                  "FAR7-N1-C"
+                ]
+              },
+              {
+                "id": "FAR7-N2",
+                "choice_ids": [
+                  "FAR7-N2-A",
+                  "FAR7-N2-B",
+                  "FAR7-N2-C"
+                ]
+              },
+              {
+                "id": "FAR7-N3",
+                "choice_ids": [
+                  "FAR7-N3-A",
+                  "FAR7-N3-B",
+                  "FAR7-N3-C"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "session_goal": "هماهنگی نقش، فقط در صورت درخواست معتبر در انتظار؛ بدون دوز یا تشخیص تازه.",
+      "opening_therapist": "فرهاد، سلام. اول بگویید از آخرین تماس چه خبر گرفته‌اید و این مدت حالتان چطور بوده است. بعد برنامه پیگیری را با هم روشن می‌کنیم.",
+      "shared_agenda": "امروز تماس درباره نقش و پیگیری واقعی است؛ شروع خودکار یک دوره درمان تازه نیست. هر نیاز فعلی هم جدا شنیده می‌شود.",
+      "nodes_after": [
+        {
+          "node_id": "FAR7-N1",
+          "patient_cue": "می‌خواهم بدانم پیگیری ارجاع به کجا رسیده است.",
+          "choices": [
+            {
+              "id": "FAR7-N1-A",
+              "therapist_text": "نامه، حدود رضایت و پاسخ‌هایی را که واقعاً رسیده مرور کنیم؛ خودتان چه خبر معتبری گرفته‌اید؟",
+              "patient_reply": "می‌خواهم آنچه واقعاً اعلام شده روشن باشد؛ از ارسال نامه نتیجه قطعی نگیرم."
+            },
+            {
+              "id": "FAR7-N1-B",
+              "therapist_text": "حتماً شما را پذیرفته‌اند.",
+              "patient_reply": "هنوز چنین چیزی را تأیید نکرده‌ام؛ بهتر است نتیجه واقعی معلوم شود."
+            },
+            {
+              "id": "FAR7-N1-C",
+              "therapist_text": "اگر پاسخ نرسیده، همان را ثبت می‌کنیم و با پذیرش برای پیگیری موعد مشخص می‌گذاریم.",
+              "patient_reply": "دوست دارم بدانم تا چه زمانی منتظر خبر باشم و بعد از چه کسی بپرسم."
+            }
+          ]
+        },
+        {
+          "node_id": "FAR7-N2",
+          "patient_cue": "در فاصله تا روشن‌شدن نوبت، نمی‌دانم نگرانی‌ام را با چه کسی مطرح کنم.",
+          "choices": [
+            {
+              "id": "FAR7-N2-A",
+              "therapist_text": "پیگیری درخواست با من و پذیرش است تا برنامه بعد روشن شود. امروز غیر از خبر نوبت، درباره حالتان یا رفت‌وآمد چه کمکی لازم دارید؟",
+              "patient_reply": "این برایم مهم است؛ فقط گرفتن یک نامه نیست، می‌خواهم بدانم در این فاصله بی‌پاسخ نمی‌مانم."
+            },
+            {
+              "id": "FAR7-N2-B",
+              "therapist_text": "با فرستادن ارجاع، پرونده همین حالا بسته است.",
+              "patient_reply": "پس تا شروع خدمت بعدی چه کسی پیگیر خواهد بود؟"
+            },
+            {
+              "id": "FAR7-N2-C",
+              "therapist_text": "اگر حال یا نشانه‌ای تغییر کرده، فوریت و نوع کمک را دوباره بررسی می‌کنیم؛ برنامه قدیمی را بدون مرور ادامه نمی‌دهیم.",
+              "patient_reply": "اگر رفت‌وآمد یا حالم سخت‌تر شد، می‌خواهم بدانم لازم نیست فقط صبر کنم."
+            }
+          ]
+        },
+        {
+          "node_id": "FAR7-N3",
+          "patient_cue": "می‌خواهم قبل از رفتن راه بعدی را دقیق بدانم.",
+          "choices": [
+            {
+              "id": "FAR7-N3-A",
+              "therapist_text": "پیش از خداحافظی، راه تماس و زمان خبر بعدی را با پذیرش روشن کنیم. این هماهنگی با پذیرفته‌شدن شما در مرکز مقصد فرق دارد؛ تا دریافت پاسخ قطعی آن مرکز، پیگیری بدون مسئول نمی‌ماند.",
+              "patient_reply": "دوست دارم نام فرد و زمانش را خودم هم داشته باشم."
+            },
+            {
+              "id": "FAR7-N3-B",
+              "therapist_text": "برای راحتی، نتیجه پزشکی را حدس می‌زنیم و می‌نویسیم.",
+              "patient_reply": "ترجیح می‌دهم اگر نتیجه نداریم همان را بگوییم؛ تصمیم نباید روی حدس باشد."
+            },
+            {
+              "id": "FAR7-N3-C",
+              "therapist_text": "اطلاعات لازم و مورد رضایت شما منتقل می‌شود و موعد پیگیری را قبل از پایان روشن می‌کنیم.",
+              "patient_reply": "می‌خواهم بدانم چه چیزی منتقل می‌شود و سؤال بعد را از چه کسی بپرسم."
+            }
+          ]
+        }
+      ],
+      "closing_therapist": "پس وضعیت فعلی، فرد پیگیر و موعد خبر بعدی را همان‌طور که واقعاً معلوم شده ثبت می‌کنیم. اگر پذیرش هنوز قطعی نیست، آن را انتقال کامل نمی‌نامیم.",
+      "supervision": {
+        "case_focus": "این تماس روش درمانی تازه نیست؛ فرهاد خودکار PTSD نمی‌شود. مسئولیت موقت تا پذیرش و برنامه واقعی حفظ شود.",
+        "evidence_required": [
+          "frozen actual question",
+          "selected option ID and exact text",
+          "actual rendered patient reply",
+          "revealed current report and previous valid agreement"
+        ],
+        "feedback_rule": "Explain the specific missing evidence or overreach before suggesting the better option; do not count a proposed or declined action as received care.",
+        "correct_path": "Discuss the reason the choice was appropriate and remaining uncertainty; no forced mistake."
+      },
+      "transition_contract": {
+        "choice_ids_and_original_effects_preserved": true,
+        "original_block_repair_safety_medical_and_method_gates_preserved": true,
+        "appropriate_options_are_not_all_interchangeable": true,
+        "conditional_choice_only_if_its_source_guard_is_true": true,
+        "shared_agenda_does_not_imply_consent_to_exercise": true,
+        "no_auto_discharge_or_next_appointment": true,
+        "new_patient_cue_is_authored_current_report_not_retrospective_fact": true,
+        "task_proposed_accepted_executed_outcome_are_separate": true
+      },
+      "required_before_publication": [
+        "check each letter against original state effect and branch guard",
+        "do not display a factual report whose matching source event is absent",
+        "reuse original variant when revised cue is not true",
+        "carry case-specific supervision note into this case only"
+      ],
+      "treatment_method_dose_safety_changed": false,
+      "supplementary_in_session_sequence": [
+        {
+          "id": "P10-W11-FAR-FU7-R239-X1",
+          "place": "before_N1",
+          "therapist_text": "از پیگیری قبلی تا امروز چه چیزی واقعاً به شما اعلام شده است؟",
+          "patient_reply": "اگر خبری قطعی داریم همان را مرور کنیم؛ می‌خواهم بدانم کدام بخش هنوز نامعلوم است.",
+          "guard": "Select actual receipt response from current saved/source state; this neutral clarification cannot overwrite known facts.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P10-W11-FAR-FU7-R239-X2",
+          "place": "after_N1",
+          "therapist_text": "برای نوبت بعد، چه چیزی لازم است خودتان همراه داشته باشید؟",
+          "patient_reply": "نام و راه تماس، زمان واقعی نوبت و توضیح اینکه برای چه کمکی می‌روم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P10-W11-FAR-FU7-R239-X3",
+          "place": "before_N2",
+          "therapist_text": "اگر هنوز نوبت قطعی نداریم، نگرانی اصلی شما در این فاصله چیست؟",
+          "patient_reply": "اینکه اگر درباره حالم سؤال داشتم فکر کنم دیگر اینجا نباید بپرسم.",
+          "guard": "Only pending appointment branch; if received, discuss actual transition needs instead.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P10-W11-FAR-FU7-R239-X4",
+          "place": "after_N2",
+          "therapist_text": "تا تحویل روشن، نقش موقت ما قطع نمی‌شود. چیزی در حال یا شرایطتان تغییر کرده که همان طرح قبلی کافی نباشد؟",
+          "patient_reply": "دوست دارم فرصت بگویم؛ قرار نیست چون موضوع امروز پیگیری است، تغییر حالم شنیده نشود.",
+          "guard": "This reply does not assert a new symptom; obtain actual current report and follow existing safety/medical logic.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P10-W11-FAR-FU7-R239-X5",
+          "place": "before_N3",
+          "therapist_text": "اگر قرار باشد فقط یک خلاصه ضروری به مقصد برسد، از نگاه شما چه هدفی نباید گم شود؟",
+          "patient_reply": "اینکه رفت‌وآمدم کمتر دور ترس از گیرکردن بچرخد و کارهایی که واقعاً کرده‌ایم معلوم باشد.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P10-W11-FAR-FU7-R239-X6",
+          "place": "after_N3",
+          "therapist_text": "پیش از پایان، از زبان شما بشنوم راه تماس و موعد بعد چیست.",
+          "patient_reply": "می‌خواهم همان زمان و فردی را که واقعاً مشخص شده یادداشت کنم؛ اگر چیزی قطعی نیست، آن را قطعی نگوییم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        }
+      ],
+      "expansion_origin": "new_fictional_current_scene_detail proposed under broad authoring authorization; not evidence of previous saved attendance, homework, outcomes, demographics, or medical clearance",
+      "expanded_flow": [
+        "opening_therapist",
+        "shared_agenda",
+        "X1",
+        "N1",
+        "X2",
+        "X3",
+        "N2",
+        "X4",
+        "X5",
+        "N3",
+        "X6",
+        "closing_therapist"
+      ],
+      "sparse_source_limit": "Existing three choice nodes remain; six distinct in-session exchanges add case-specific inquiry and reflection. This is not proof that a full named protocol or 45 minutes of method has been delivered.",
+      "publication_guard": "All supplementary current-scene reports must be selected explicitly and checked against the actual source state; if a fact conflicts, use its unknown/declined/current-history alternative. No new clinical method is activated.",
+      "model_critique_adjudicated": true
+    }
+  ]
+}

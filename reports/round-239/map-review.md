@@ -1,0 +1,7 @@
+# R239 longitudinal mapping review
+
+Mapped 348 unique encounter/coordination cards to 25 canonical cases across all twelve chapters. Matched 58 early inventory records, 68 current R237 chapter-four records, and all 222 chapter-five-to-twelve registry records. Preserved source-heading text with verified line anchors for all 222 later cards. Verified 13 multi-registry references denote the same service, not duplicate appointments. No duplicate imported encounter IDs or R226 duplicate-budget conflicts.
+
+Recorded active selector/source roles separately from metadata and historical revisions. Saved-state clinical provenance remains unknown: no contact, treatment minutes, homework outcome or consent was inferred. All eleven chapter-four-to-five due bridges are explicit overrides of legacy calendar hints. The exact due for 198 templates without an exact registry day must be resolved from actual state; no next-week promise is generated. 45-minute story display is restricted to clinical templates, while coordination cards and historical method/contact budgets remain distinct.
+
+Deliverables: 25 case maps, INDEX.json, README.md; map-runtime export/metadata, map builder, source-anchor validator and two JSON verification reports. This is an authoring/reference package, not full branch review, gameplay validation or clinical approval. No runtime or canonical treatment source was changed. Full dialogue revision work is separate.

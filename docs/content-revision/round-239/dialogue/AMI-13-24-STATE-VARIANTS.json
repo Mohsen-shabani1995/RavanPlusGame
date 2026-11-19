@@ -1,0 +1,120 @@
+{
+  "revision": "r239-draft",
+  "source": "AMIRREZA-CONTACTS-13-24-V1.md / R226",
+  "status": "proposed_branch_variants_not_applied",
+  "variants": [
+    {
+      "node_id": "AMI14-N1",
+      "choice_id": "A",
+      "entry_guard": "work_proposal.actual_attempt != true",
+      "therapist": "آنچه درباره عوض شدن موضوع جلسه می‌گویید اتفاق افتاده یا چیزی است که می‌ترسید پیش بیاید؟",
+      "client": "هنوز درباره تقسیم کار حرف نزده‌ام؛ می‌ترسم موضوع جلسه عوض شود.",
+      "record_policy": "Prediction only; no actual interruption or colleague intent."
+    },
+    {
+      "node_id": "AMI15-N2",
+      "choice_id": "A",
+      "entry_guard": "roleplay.consent != agreed",
+      "therapist": "اگر برای تمرین آماده‌اید، یک سؤال معمولی درباره پیشنهادتان می‌پرسم. لازم نیست جواب همه چیز را بدانید.",
+      "client": "هنوز برای اجرا موافقت نکرده‌ام؛ اول می‌خواهم شکل تمرین را بدانم.",
+      "record_policy": "Clarify demonstration/stop conditions; no practice delivered until actual consent and execution."
+    },
+    {
+      "node_id": "AMI15-N3",
+      "choice_id": "A",
+      "entry_guard": "roleplay.actual_completed != true",
+      "therapist": "از همین تمرین چه چیزی دیدیم؟ تجربه بیرون را وقتی اتفاق افتاد جدا بررسی می‌کنیم.",
+      "client": "امروز فقط درباره‌اش حرف زدیم؛ هنوز جمله را تمرین نکردم.",
+      "record_policy": "Explanation is not roleplay; no observed skill."
+    },
+    {
+      "node_id": "AMI16-N1",
+      "choice_id": "A",
+      "entry_guard": "work_proposal.actual_attempt != true",
+      "therapist": "درباره پاسخ به پیشنهادتان چه چیزی می‌دانیم؟",
+      "client": "هنوز پیشنهادم را نگفته‌ام؛ پاسخی هم نگرفته‌ام.",
+      "record_policy": "No mixed result or acceptance invented; explore barrier/preference next."
+    },
+    {
+      "node_id": "AMI16-N1",
+      "choice_id": "B",
+      "entry_guard": "work_proposal.actual_attempt != true",
+      "therapist": "وقتی همه پیشنهاد پذیرفته نشده، شاید تلاش فایده چندانی نداشته است.",
+      "client": "هنوز پیشنهادم را نگفته‌ام؛ پاسخی هم نگرفته‌ام.",
+      "record_policy": "No mixed result or acceptance invented; explore barrier/preference next."
+    },
+    {
+      "node_id": "AMI16-N2",
+      "choice_id": "A",
+      "entry_guard": "work_proposal.actual_attempt != true",
+      "therapist": "درباره کاری که خودتان انجام دادید چه می‌دانیم؟ کدام بخش هنوز روشن نیست؟",
+      "client": "هنوز نمونه بیرونی ندارم. می‌توانیم ببینیم چه کمکی لازم دارم تا قدم را انتخاب کنم.",
+      "record_policy": "No completed expression of preference."
+    },
+    {
+      "node_id": "AMI17-N1",
+      "choice_id": "A",
+      "entry_guard": "friend_invitation.actual_attempt != true",
+      "therapist": "این پاسخ را واقعاً شنیدید، یا دارید پاسخی را که ممکن است بشنوید تصور می‌کنید؟",
+      "client": "هنوز دعوت نکرده‌ام؛ این جواب را تصور می‌کنم، نه اینکه شنیده باشم.",
+      "record_policy": "Hypothetical rejection, not actual friend reply."
+    },
+    {
+      "node_id": "AMI19-N2",
+      "choice_id": "A",
+      "entry_guard": "friend_invitation.actual_attempt != true or social_meeting.actual_attended != true",
+      "therapist": "جدا از قضاوت او، خودتان چه کاری انجام دادید که می‌توانیم به آن اشاره کنیم؟",
+      "client": "هنوز خواسته‌ام را نگفته‌ام و برنامه‌ای هم نرفته‌ام.",
+      "record_policy": "No attendance or positive feedback."
+    },
+    {
+      "node_id": "AMI19-N3",
+      "choice_id": "A",
+      "entry_guard": "learned_skill.actual_evidence != true",
+      "therapist": "از این تجربه، کدام بخش را می‌خواهید در یک موقعیت مشابه به کار ببرید؟",
+      "client": "اول می‌خواهم همان بیان خواسته را با قدم کوچک تمرین کنم؛ هنوز چیزی نیست که به موقعیت تازه ببرم.",
+      "record_policy": "No generalization from unexplored skill."
+    },
+    {
+      "node_id": "AMI20-N1",
+      "choice_id": "A",
+      "entry_guard": "alliance_rupture.actual_reported != true",
+      "therapist": "کدام لحظه احساس کردید حرفتان نیمه ماند؟ آن موقع چه کمکی می‌خواستید؟",
+      "client": "مثال مشخصی از جلسه ندارم؛ می‌خواهم اگر چنین حسی داشتم بتوانم بگویم.",
+      "record_policy": "Prospective permission discussion, no misconduct or repaired rupture."
+    },
+    {
+      "node_id": "AMI20-N2",
+      "choice_id": "A",
+      "entry_guard": "alliance_rupture.actual_reported != true",
+      "therapist": "اگر چنین احساسی پیش آمد، می‌توانید همان موقع بگویید تا ترتیب جلسه را با هم عوض کنیم. چه چیزی کمک می‌کند حرفتان کامل شنیده شود؟",
+      "client": "می‌خواهم اول مسئله‌ام را کامل بگویم.",
+      "record_policy": "No admission of unobserved event; present preference only."
+    },
+    {
+      "node_id": "AMI21-N1",
+      "choice_id": "A",
+      "entry_guard": "prior_progress.actual_evidence != true",
+      "therapist": "این موقعیت را کنار تجربه‌های قبل و فشار این هفته بگذاریم. چه چیزی روشن است و چه چیزی هنوز معلوم نیست؟",
+      "client": "هنوز فرق روشنی نمی‌بینم؛ نمی‌خواهم بهتر شدن یا از بین رفتن همه چیز را بدون مثال نتیجه بگیریم.",
+      "record_policy": "No relapse from assumed improvement, no total failure."
+    },
+    {
+      "node_id": "AMI23-N2",
+      "choice_id": "A",
+      "entry_guard": "skill.received == explanation_only",
+      "therapist": "از چیزی که یاد گرفته‌اید چه بخشی را در عمل امتحان کرده‌اید؟",
+      "client": "توضیح را شنیده‌ام، اما هنوز نمونه استفاده مستقل ندارم.",
+      "record_policy": "Continue suitable clarification/practice planning; no independent skill."
+    },
+    {
+      "node_id": "AMI24-N2",
+      "choice_id": "A",
+      "entry_guard": "ending_readiness != ready or return_plan.understood != true",
+      "therapist": "قبل از تصمیم پایان، راه کمک را با هم مرور کنیم. کدام قسمت هنوز برایتان روشن نیست؟",
+      "client": "هنوز نمی‌دانم چه وقت و از چه راهی باید کمک بگیرم.",
+      "record_policy": "No ended state. Explain specific authorized contact route and assess actual teach-back; no invented service contact."
+    }
+  ],
+  "global_guard": "All variants require same case, current campaign, source event and actual exit; ending/transfer only via original resolver."
+}

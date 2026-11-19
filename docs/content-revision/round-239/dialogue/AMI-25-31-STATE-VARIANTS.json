@@ -1,0 +1,113 @@
+{
+  "revision": "r239-draft",
+  "case_id": "P9-NEW-01",
+  "status": "conditional_authoring_not_applied",
+  "source": "PHASE11-CONTINUATION-REPLY-LAYER-V1.md / R226 + explicit current clarification branches",
+  "variants": [
+    {
+      "node_id": "AMI25-N2",
+      "choice_id": "A",
+      "entry_guard": "current_target == work_preference and actual_recent_example == unknown",
+      "therapist": "گفتن نظر یا خواسته در کار هنوز برایتان سخت است؟ از یک موقعیت همین روزها بگویید که لازم است بهتر بفهمیم.",
+      "client": "هنوز برای گفتن نظرم در کار عقب می‌کشم؛ دوست دارم ادامه برای همین باشد، نه فقط بیشتر جلسه آمدن.",
+      "provenance_status": "source_response_layer_rewrite",
+      "record_policy": "Only actual report/choice; no invented outcome, independent skill, agreement or completed referral."
+    },
+    {
+      "node_id": "AMI26-N2",
+      "choice_id": "A",
+      "entry_guard": "step.status == agreed_not_done",
+      "therapist": "اول روشن کنیم آن قدم انجام شد یا نه. اگر شد، انتظار و کاری که کردید را از نتیجه واقعی جدا مرور کنیم.",
+      "client": "گفتن آن نظر را عقب انداختم. هنوز می‌ترسم بد برداشت کنند.",
+      "provenance_status": "source_response_layer_rewrite",
+      "record_policy": "Only actual report/choice; no invented outcome, independent skill, agreement or completed referral."
+    },
+    {
+      "node_id": "AMI26-N2",
+      "choice_id": "A",
+      "entry_guard": "step.status == done_and_reported",
+      "therapist": "در همان موقعیتی که تجربه کردید، انتظار شما چه بود و در عمل چه شد؟",
+      "client": "{{actual_report_of_expectation_action_result}}",
+      "provenance_status": "requires_exact_record_binding_not_default_text",
+      "record_policy": "Only actual report/choice; no invented outcome, independent skill, agreement or completed referral."
+    },
+    {
+      "node_id": "AMI26-N2",
+      "choice_id": "A",
+      "entry_guard": "step.status in [not_agreed,considering,unknown]",
+      "therapist": "درباره قدمی که صحبت کردیم تصمیم خودتان چه بود؟ پیش از نتیجه‌گیری می‌خواهم همان را روشن کنیم.",
+      "client": "{{actual_current_preference_or_unknown_reply}}",
+      "provenance_status": "requires_authored_current_preference_branch",
+      "record_policy": "Only actual report/choice; no invented outcome, independent skill, agreement or completed referral."
+    },
+    {
+      "node_id": "AMI27-N1",
+      "choice_id": "A",
+      "entry_guard": "step.actual_completed != true",
+      "therapist": "قدم قبلی به کجا رسید؟ اگر تجربه‌ای از انجامش داریم، شباهت و تفاوتش با موقعیت تازه را بررسی کنیم.",
+      "client": "هنوز قدم قبلی را امتحان نکرده‌ام؛ بهتر است اول همان را قابل انجام کنیم.",
+      "provenance_status": "source_response_layer_rewrite",
+      "record_policy": "Only actual report/choice; no invented outcome, independent skill, agreement or completed referral."
+    },
+    {
+      "node_id": "AMI27-N1",
+      "choice_id": "A",
+      "entry_guard": "step.actual_completed == true",
+      "therapist": "از تجربه قبلی چه چیزی ممکن است در موقعیت تازه کمک کند و چه چیزی فرق دارد؟",
+      "client": "می‌خواهم ببینم موقعیت جدید چه شباهت و چه تفاوتی دارد.",
+      "provenance_status": "source_response_layer_rewrite",
+      "record_policy": "Only actual report/choice; no invented outcome, independent skill, agreement or completed referral."
+    },
+    {
+      "node_id": "AMI28-N1",
+      "choice_id": "A",
+      "entry_guard": "therapist_pace_pressure.actual_reported == true",
+      "therapist": "در کمک من چه چیزی مفید بوده و چه چیزی فشار آورده یا به دردتان نخورده؟ اگر نمونه‌ای به یاد دارید از همان بگویید.",
+      "client": "وقتی زود سراغ قدم بعد می‌رویم، گفتن اینکه هنوز آماده نیستم سخت می‌شود.",
+      "provenance_status": "source_response_layer_rewrite",
+      "record_policy": "Only actual report/choice; no invented outcome, independent skill, agreement or completed referral."
+    },
+    {
+      "node_id": "AMI28-N1",
+      "choice_id": "A",
+      "entry_guard": "therapist_pace_pressure.actual_reported != true",
+      "therapist": "درباره شیوه کمک من چه نظری دارید؟ اگر نمونه‌ای به یاد ندارید، لازم نیست به‌زور ایراد یا موفقیتی پیدا کنیم.",
+      "client": "مثال مشخصی به یادم نیست؛ می‌خواهم بتوانم درباره خودِ کمک هم نظر بدهم.",
+      "provenance_status": "new_current_reflection_no_past_rupture_asserted",
+      "record_policy": "Only actual report/choice; no invented outcome, independent skill, agreement or completed referral."
+    },
+    {
+      "node_id": "AMI29-N1",
+      "choice_id": "A",
+      "entry_guard": "actual_skill_use == true and return_plan.understanding == clear",
+      "therapist": "اگر دوباره گفتن خواسته‌تان سخت شد، با زبان خودتان بگویید چه چیزی را بررسی می‌کنید، از چه کاری کمک می‌گیرید و چه زمانی دوباره کمک می‌خواهید؟",
+      "client": "اگر دوباره از گفتن خواسته‌ام کنار کشیدم، موقعیت و انتظارم را نگاه می‌کنم و از یک قدم کوچک شروع می‌کنم. اگر ادامه داشت یا زندگی‌ام را محدود کرد، از راهی که مشخص کرده‌ایم کمک می‌گیرم.",
+      "provenance_status": "source_response_layer_rewrite",
+      "record_policy": "Only actual report/choice; no invented outcome, independent skill, agreement or completed referral."
+    },
+    {
+      "node_id": "AMI29-N1",
+      "choice_id": "A",
+      "entry_guard": "actual_skill_use != true or return_plan.understanding != clear",
+      "therapist": "اگر دوباره گفتن خواسته‌تان سخت شد، چه کاری از خودتان برمی‌آید و کجا کمک می‌خواهید؟",
+      "client": "می‌دانم می‌توانم کمک بخواهم؛ ولی هنوز قدمی را که خودم انجام بدهم یا راه تماس را دقیق نمی‌دانم.",
+      "provenance_status": "source_response_layer_rewrite",
+      "record_policy": "Only actual report/choice; no invented outcome, independent skill, agreement or completed referral."
+    },
+    {
+      "node_id": "AMI31-N2",
+      "choice_id": "C",
+      "entry_guard": "action.actual_completed != true",
+      "therapist": "برای نشان دادن پیشرفت، نتیجه مثبت را قطعی می‌نویسیم.",
+      "client": "هنوز نتیجه‌ای نداریم؛ خودِ قدم هم انجام نشده است.",
+      "provenance_status": "new_current_correction_for_state_mismatch",
+      "record_policy": "Only actual report/choice; no invented outcome, independent skill, agreement or completed referral."
+    }
+  ],
+  "unresolved_bindings": [
+    "AMI26-N2 actual done report must use current recorded event, not a newly invented positive outcome.",
+    "AMI26-N2 not_agreed/considering response needs explicit current preference authored at review; placeholder may never be displayed.",
+    "AMI29 teach-back general help phrase is not enough: the actual authorized contact route must be accurately stated by the client; exact service details remain external dependency."
+  ],
+  "ending_policy": "AMI24/29/30/31 asking for explanations or weighing alternatives is not an ending/transfer consent event. Original resolver remains authoritative."
+}

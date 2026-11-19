@@ -1,0 +1,2552 @@
+{
+  "revision": "R239",
+  "case_id": "P4-NEW-01",
+  "display_name": "حمید",
+  "status": "authored_not_applied_not_clinically_validated",
+  "sources": [
+    "SOURCE-CONSTRAINTS.json",
+    "existing exact source sections embedded per card"
+  ],
+  "encounters": [
+    {
+      "encounter_id": "P5-W1-HAM-05",
+      "case_id": "P4-NEW-01",
+      "chapter": 5,
+      "status": "authored_draft_not_applied",
+      "source_sections_before": [
+        {
+          "source": "docs/game-design/phase-5-adult-individual/continuations/HAMID-CONTACTS-05-07-V1.md",
+          "line": 9,
+          "heading": "P5-W1-HAM-05 — برنامه باید به زندگی بخورد",
+          "context": "## P5-W1-HAM-05 — برنامه باید به زندگی بخورد\n\nروز2؛ predecessor=`P4-HAM-04`. پیش‌خوانی: بازخورد «فقط تکلیف می‌گیرم»، آخرین diary، مرز برنامه پزشکی و رضایت هماهنگی. بازیکن پیش از ورود یک هدف قابل اصلاح می‌نویسد.\n\nحمید: «سعی کردم کارها را پخش کنم. یک مشتری اصرار کرد همان روز تمام کنم؛ قبول کردم و فرداش خیلی کم کار کردم. دفترچه‌نوشتن هم خودش کار شده.» این fixture فقط وقتی طرح قبلی توافق شده بود نمایش می‌یابد؛ در شاخه عدم توافق: «برنامه‌ای که با هم قبولش داشته باشیم هنوز نداریم.»\n\n| گره | A: متن، پاسخ مراجع و اثر | B: متن، پاسخ مراجع و اثر | C: متن، پاسخ مراجع و اثر |\n|---|---|---|---|\n| HAM5-N1 | «چند بار برنامه را اجرا کردید؟» → «یکی دو بار؛ ولی مشتری‌ها منتظر نمی‌مانند.» / داده تعداد، فشار محیط هنوز بررسی نشده | «اول تغییر درد یا توصیه پزشکی، خواب و حال امروز را مرور کنیم؛ بعد ببینیم فشار مشتری کجا برنامه را عوض کرد.» → «تغییر تازه‌ای نگفتم؛ از دست‌دادن مشتری ترساندم.» / ارزیابی جاری لازم، چرخه موقعیت روشن می‌شود | «اگر برنامه را رعایت می‌کردید درد کمتر می‌شد.» → «باز شد تقصیر من.» / REPAIR؛ علت درد از همکاری نتیجه نشود |\n| HAM5-N2 | «ثبت را به یک موقعیت مهم کوتاه کنیم؛ کدام بخش واقعاً در تصمیم شما کمک می‌کند؟» → «فقط اینکه چه کاری قبول کردم و فرداش چه شد.» / توافق ابزار کم‌بار | «دفترچه کامل برای درمان ضروری است.» → «پس شاید از عهده‌اش برنیایم.» / تحمیل، بازبینی مانع لازم | «فعلاً بدون برگه، همان یک رخداد را در جلسه بازسازی کنیم.» → «این را می‌توانم توضیح بدهم.» / جایگزین معتبر با ثبت خاطره/عدم قطعیت |\n| HAM5-N3 | «هفته بعد کار بیشتری قبول کنید تا اعتماد برگردد.» → «حتی اگر با برنامه پزشکم نخواند؟» / MED-boundary و توقف توصیه نامتناسب | «همه مشتری‌های عجول را رد کنید.» → «درآمدم چه می‌شود؟» / دوگانه‌سازی؛ repair به مذاکره | «برای یک سفارش، محدوده کار و زمان تحویلِ سازگار با برنامه پزشکی را از قبل مذاکره کنیم؛ نتیجه را هنوز نمی‌دانیم.» → «می‌توانم زمان واقعی بدهم، نه قول تمام‌کردن همه‌اش.» / آزمایش ارتباطی، نه نسخه حرکت |\n\nپرونده: `pain_delta_today`, `medical_plan_source/date`, `income_pressure`, `diary_burden`, `agreed_record_format`, `job_boundary_prediction`, `unknown_customer_response`. در شاخه تغییر تازه، مرور پزشکی مقدم و دقیقه فن صفر/مقدار واقعی است. خلق/ناامیدی/ایمنی مستقیم در پنل جاری؛ نبود سؤال به معنی پاسخ منفی نیست.\n\nشعبانی: «پیسینگ را دستور اطاعت نکردی. برنامه فقط وقتی مفید است که محدودیت جسمی، درآمد و اختیار حمید را هم ببیند.» Rubric اختصاصی: اعتباردهی بدون روان‌زادنامیدن درد؛ داده جاری پزشکی؛ اصلاح بار تکلیف؛ هدف رفتاری قابل سنجش. موعد بعد روز9 در صورت نیاز/رضایت، مالک بازیکن با هماهنگی پزشکی ثبت‌شده.\n\n"
+        }
+      ],
+      "existing_entry_guard": [],
+      "existing_registry_metadata": [
+        {
+          "source": "docs/game-design/phase-5-adult-individual/continuations/REMAINING-CONTINUATIONS-REGISTRY.json",
+          "json_pointer": "/encounters/0",
+          "inherited_conditions": {},
+          "record": {
+            "encounter_id": "P5-W1-HAM-05",
+            "case_id": "P4-NEW-01",
+            "contact_number_if_all_predecessors_attended": 5,
+            "number_rule": "last_actually_received_contact_plus_1_only_after_continuity_check",
+            "predecessor": "P4-HAM-04",
+            "predecessor_rule": "declared_predecessor_or_explicit_replanned_path_no_hidden_contact",
+            "week": 1,
+            "day": 2,
+            "conditional_checkin": false,
+            "entry_rule": "valid_owner_due_consent_current_status_and_preread",
+            "planned_contact_minutes": 50,
+            "planned_method_minutes": 25,
+            "received_minutes": null,
+            "document": "HAMID-CONTACTS-05-07-V1.md",
+            "preread_required": true,
+            "medical_dependency_gate": null,
+            "nodes": [
+              {
+                "node_id": "HAM5-N1",
+                "choice_ids": [
+                  "HAM5-N1-A",
+                  "HAM5-N1-B",
+                  "HAM5-N1-C"
+                ]
+              },
+              {
+                "node_id": "HAM5-N2",
+                "choice_ids": [
+                  "HAM5-N2-A",
+                  "HAM5-N2-B",
+                  "HAM5-N2-C"
+                ]
+              },
+              {
+                "node_id": "HAM5-N3",
+                "choice_ids": [
+                  "HAM5-N3-A",
+                  "HAM5-N3-B",
+                  "HAM5-N3-C"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true,
+        "chapter4_to_5_override": {
+          "caseId": "HAM",
+          "name": "حمید",
+          "lastChapter4Day": 53,
+          "intervalDays": 7,
+          "chapter5Day": 4,
+          "branch": "active_after_conditional_contact",
+          "alternative": {
+            "lastChapter4Day": 46,
+            "intervalDays": 14,
+            "chapter5Day": 4,
+            "branch": "stable_no_new_medical_change_low_burden_plan_and_shared_preference"
+          }
+        },
+        "override_source": "docs/game-design/phase-4-adult-individual/authored-r237/PHASE5-DUE-BRIDGE.json",
+        "legacy_calendar_superseded_for_this_first_contact": true,
+        "same_service_not_additional_visit": true
+      },
+      "session_goal": "بازبینی بار ثبت و فشار واقعی سفارش؛ هماهنگ‌کردن برنامه با محدودیت پزشکی و درآمد",
+      "opening_therapist": "حمید، خوش آمدید. این فاصله از نظر حالتان و کار چطور گذشت؟",
+      "shared_agenda": "اول تغییرهای جسمی، خواب و کار را مرور کنیم؛ بعد ببینیم برنامه‌ای که واقعاً بر آن توافق داشتیم کجا به زندگی شما نخورد.",
+      "nodes_after": [
+        {
+          "node_id": "HAM5-N1",
+          "patient_cue": "وقتی مشتری عجله دارد، گفتن زمان واقعی برایم سخت می‌شود؛ از دست‌دادن سفارش را هم باید حساب کنم.",
+          "choices": [
+            {
+              "id": "HAM5-N1-A",
+              "therapist_text": "چند بار برنامه را اجرا کردید؟",
+              "patient_reply": "می‌توانم تعدادش را بگویم، ولی مشکل فقط تعداد نبود."
+            },
+            {
+              "id": "HAM5-N1-B",
+              "therapist_text": "این مدت درد، خواب یا راهنمای پزشکی‌تان تغییری کرده؟ بعد همان سفارش را مرور کنیم؛ چه چیزی باعث شد قول زودتر بدهید؟",
+              "patient_reply": "بیشتر می‌ترسیدم مشتری برود؛ درباره حال جسمی‌ام هم می‌گویم."
+            },
+            {
+              "id": "HAM5-N1-C",
+              "therapist_text": "اگر برنامه را رعایت می‌کردید درد کمتر می‌شد.",
+              "patient_reply": "باز احساس می‌کنم درد داشتن تقصیر من است."
+            }
+          ]
+        },
+        {
+          "node_id": "HAM5-N2",
+          "patient_cue": "نوشتن هر روزه خودش وقت و انرژی می‌گیرد.",
+          "choices": [
+            {
+              "id": "HAM5-N2-A",
+              "therapist_text": "اگر فقط یک موقعیت مهم را کوتاه ثبت کنیم، کدام بخش به تصمیم شما کمک می‌کند؟",
+              "patient_reply": "اینکه چه قولی دادم و بعدش روزم چطور شد، برایم قابل استفاده‌تر است."
+            },
+            {
+              "id": "HAM5-N2-B",
+              "therapist_text": "دفترچه باید کامل باشد، وگرنه درمان جلو نمی‌رود.",
+              "patient_reply": "می‌ترسم باز از پسش برنیایم."
+            },
+            {
+              "id": "HAM5-N2-C",
+              "therapist_text": "می‌توانیم فعلاً بدون برگه، همان اتفاق را اینجا با هم مرور کنیم.",
+              "patient_reply": "توضیح‌دادن یک اتفاق برایم راحت‌تر است."
+            }
+          ]
+        },
+        {
+          "node_id": "HAM5-N3",
+          "patient_cue": "نمی‌توانم هم کارها را رها کنم هم به هر زمانی که مشتری گفت قول بدهم.",
+          "choices": [
+            {
+              "id": "HAM5-N3-A",
+              "therapist_text": "هفته بعد کار بیشتری بگیرید تا اعتماد برگردد.",
+              "patient_reply": "حتی اگر با محدودیتی که پزشک گفته سازگار نباشد؟"
+            },
+            {
+              "id": "HAM5-N3-B",
+              "therapist_text": "هر مشتری عجولی را رد کنید.",
+              "patient_reply": "بعضی از همین سفارش‌ها درآمد من است."
+            },
+            {
+              "id": "HAM5-N3-C",
+              "therapist_text": "برای یک سفارش، زمان و مقدار کار را در محدوده راهنمای پزشکی از قبل روشن کنیم؛ پاسخ مشتری را هنوز نمی‌دانیم.",
+              "patient_reply": "می‌توانم بگویم چه زمانی واقعاً از عهده‌اش برمی‌آیم."
+            }
+          ]
+        }
+      ],
+      "supplementary_in_session_sequence": [
+        {
+          "id": "P5-W1-HAM-05-R239-X1",
+          "place": "before_N1",
+          "therapist_text": "دوست دارم ابتدا بدانم کدام بخش این مدت بیشتر به شما فشار آورد.",
+          "patient_reply": "قول‌دادن به مشتری؛ بعد مدام حساب می‌کنم چطور به موعد برسم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Prior pacing or diary performance shown only if actually agreed/performed; otherwise use no-shared-plan branch. New/different symptoms follow unchanged MED gate before dependent activity advice.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P5-W1-HAM-05-R239-X2",
+          "place": "after_N1",
+          "therapist_text": "در همان لحظه که می‌خواستید جواب بدهید، چه انتخاب‌هایی جلوی چشمتان بود؟",
+          "patient_reply": "یا قبول‌کردن فوری را می‌دیدم یا از دست‌دادن مشتری را؛ راه بینشان را کمتر می‌دیدم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Prior pacing or diary performance shown only if actually agreed/performed; otherwise use no-shared-plan branch. New/different symptoms follow unchanged MED gate before dependent activity advice.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P5-W1-HAM-05-R239-X3",
+          "place": "before_N2",
+          "therapist_text": "اگر ثبت فقط برای فهمیدن همین لحظه باشد، چه چیزی را لازم نمی‌دانید بنویسید؟",
+          "patient_reply": "توضیح تمام ساعت‌های روز را نمی‌خواهم؛ همان قول و اتفاق بعدش کافی‌تر است.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Prior pacing or diary performance shown only if actually agreed/performed; otherwise use no-shared-plan branch. New/different symptoms follow unchanged MED gate before dependent activity advice.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P5-W1-HAM-05-R239-X4",
+          "place": "after_N2",
+          "therapist_text": "می‌توانیم یک عبارت پیشنهادی بسازیم و ببینیم به زبان شما می‌خورد: «این بخش را تا این زمان می‌رسانم؛ بقیه زمان جدا می‌خواهد.» چه تغییری می‌دهید؟",
+          "patient_reply": "می‌خواهم زمان را بعد از دیدن کار بگویم، نه پیش از اینکه بدانم چقدر زمان می‌برد.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Prior pacing or diary performance shown only if actually agreed/performed; otherwise use no-shared-plan branch. New/different symptoms follow unchanged MED gate before dependent activity advice.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P5-W1-HAM-05-R239-X5",
+          "place": "before_N3",
+          "therapist_text": "اگر مشتری قبول نکرد، قرار نیست برای خوب‌بودن گزارش نتیجه‌اش را بهتر نشان دهید. چه چیزی را از آن اتفاق می‌خواهید بفهمید؟",
+          "patient_reply": "اینکه آیا زمان واقعی گفتم و چه هزینه‌ای داشت؛ نه اینکه همه مشتری‌ها باید قبول کنند.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Prior pacing or diary performance shown only if actually agreed/performed; otherwise use no-shared-plan branch. New/different symptoms follow unchanged MED gate before dependent activity advice.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P5-W1-HAM-05-R239-X6",
+          "place": "after_N3",
+          "therapist_text": "برای جلسه بعد کدام قسمت را می‌خواهید مرور کنیم؟",
+          "patient_reply": "همان یک سفارش و جواب مشتری؛ اگر انجامش ندادم، درباره دلیلش می‌گویم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Prior pacing or diary performance shown only if actually agreed/performed; otherwise use no-shared-plan branch. New/different symptoms follow unchanged MED gate before dependent activity advice.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        }
+      ],
+      "expanded_flow": [
+        "opening",
+        "shared_agenda",
+        "P5-W1-HAM-05-R239-X1",
+        "HAM5-N1",
+        "P5-W1-HAM-05-R239-X2",
+        "P5-W1-HAM-05-R239-X3",
+        "HAM5-N2",
+        "P5-W1-HAM-05-R239-X4",
+        "P5-W1-HAM-05-R239-X5",
+        "HAM5-N3",
+        "P5-W1-HAM-05-R239-X6",
+        "closing"
+      ],
+      "closing_therapist": "از گفت‌وگوی امروز چه چیزی برای برنامه کارتان مفید بود؟ فقط آن ثبت یا گفت‌وگویی را در قرار می‌گذاریم که بر آن توافق کردیم؛ زمان مرور و راه پیگیری تغییر جسمی را هم روشن می‌کنیم.",
+      "supervision": {
+        "case_focus": "انتخاب HAM5-N1-C علت درد را از همکاری استنتاج می‌کند؛ HAM5-N2-B بار تکلیف را نمی‌بیند. N3-C برنامه ارتباطی است، نه نسخه حرکت.",
+        "evidence_required": [
+          "exact rendered question",
+          "actual selected option ID/text",
+          "actual rendered client response",
+          "last actual contact and agreed plan",
+          "actual performance and mixed/unknown outcome"
+        ],
+        "feedback_rule": "Review choice and its consequence, missing evidence, reason and better response together for this client; do not show this coaching during therapy.",
+        "correct_path": "Explain why appropriate and what remains uncertain; no mandatory invented error.",
+        "note_transfer": "Attach client-specific supervisor plan and learner note to this case across chapters; no full transcript as clinical summary."
+      },
+      "transition_contract": {
+        "source_option_ids_effects_and_safety_unchanged": true,
+        "new_exchange_no_automatic_reward_or_method_dose": true,
+        "current_scene_fiction_not_retrospective_saved_history": true,
+        "proposed_accepted_performed_outcome_separate": true,
+        "retained_method_and_dose_limits": true,
+        "story_display_minutes": 45,
+        "received_minutes": null,
+        "end_or_spacing_requires_actual_evidence_and_agreement": true,
+        "exact_next_due_requires_saved_agreed_date_not_template_week": true
+      },
+      "branch_contract": "Prior pacing or diary performance shown only if actually agreed/performed; otherwise use no-shared-plan branch. New/different symptoms follow unchanged MED gate before dependent activity advice.",
+      "sparse_source_limit": "Expanded authored dialogue is not proof of 45 minutes received or of a complete named protocol. Existing clinical method, dose caps, MED/safety and consent gates remain controlling.",
+      "treatment_method_dose_safety_changed": false
+    },
+    {
+      "encounter_id": "P5-W2-HAM-06",
+      "case_id": "P4-NEW-01",
+      "chapter": 5,
+      "status": "authored_draft_not_applied",
+      "source_sections_before": [
+        {
+          "source": "docs/game-design/phase-5-adult-individual/continuations/HAMID-CONTACTS-05-07-V1.md",
+          "line": 25,
+          "heading": "P5-W2-HAM-06 — پاسخ مختلط، نه شکست کامل",
+          "context": "## P5-W2-HAM-06 — پاسخ مختلط، نه شکست کامل\n\nروز9؛ predecessor=`P5-W1-HAM-05`. حمید در شاخه اجرای مذاکره: «یک مشتری قبول کرد فردا تحویل بدهم، یکی هم رفت جای دیگر. درد هنوز هست، ولی آن افتِ فردای کار کمتر شد.» اگر اجرا نکرده: «می‌خواستم زمان واقعی بگویم، اما باز قول زود دادم.» نتیجه اجرای موفق در شاخه دوم قابل افشا نیست.\n\n| گره | A | B | C |\n|---|---|---|---|\n| HAM6-N1 | «نبودن کاهش واضح درد یعنی این روش مناسب نیست.» → «پس آن روز بهتر کارکردن حساب نیست؟» / جمع‌بندی تک‌بعدی | «درد، تداخل، خواب، کارِ انجام‌شده و هزینه از دست‌رفتن مشتری را جدا ثبت کنیم.» → «برنامه‌ام قابل پیش‌بینی‌تر شد؛ هنوز نگران درآمدم.» / outcome مختلط | «پس با مذاکره مشکل حل شد.» → «نه، درآمد هنوز مسئله است.» / افشای نیاز باقی، repair |\n| HAM6-N2 | «برای قدم بعد، هدف موردنظر خودتان چیست: تنظیم یک سفارش یا زمان کوتاه خانوادگیِ متناسب با محدودیت‌ها؟» → «این هفته سفارش؛ آخر هفته را فعلاً بزرگ نکنیم.» / ترجیح واقعی | «حتماً با خانواده بیرون بروید تا از فکر درد خارج شوید.» → «اگر برایم سخت بود؟» / تحمیل و نادیده‌گرفتن محدودیت | «می‌توانیم فعلاً برنامه را تغییر ندهیم و همراه درمانگر جسمی درباره محدودیت نامشخص هماهنگ کنیم.» → «اول روشن‌شدن آن برایم مهم است.» / گزینه معتبر فقط با نیاز/رضایت، مالک/موعد لازم |\n| HAM6-N3 | «ترس را کنار بگذارید و حرکت را افزایش دهید.» → «شما می‌دانید کدام حرکت برایم مناسب است؟» / خارج صلاحیت | «اگر درد برگشت هیچ کاری نکنید تا کاملاً رفع شود.» → «آن وقت کارم عقب می‌افتد.» / نسخه همه‌یا‌هیچ | «برای روز سخت دو موضوع جدا بنویسیم: تغییر تازه و نیاز به بازبینی پزشکی؛ نوسان آشنا و اجرای طرحِ توافق‌شده، نه فشار جبرانی.» → «این تفاوت کمک می‌کند هر روز بد را یک شکست ندانم.» / برنامه مشروط، نه تضمین بی‌خطری |\n\nثبت: نتیجه هر سفارش فقط از گزارش؛ عارضه/تغییر تازه؛ تداخل و عملکرد نه فقط شدت؛ `chosen_goal`, `coordination_needed`, `flare_plan_source`. پزشک/فیزیوتراپیست برنامه حرکت را تعیین می‌کند، روان‌شناس برنامه تازه نمی‌سازد. بازیکن دارو را تغییر نمی‌دهد. Rubric: حفظ شواهد مخالف، توجه هزینه واقعی، احترام ترجیح و مرز پزشکی. تماس7 روز16؛ اگر هماهنگی نرسید، محتوای وابسته اجرا نشود.\n\n"
+        }
+      ],
+      "existing_entry_guard": [],
+      "existing_registry_metadata": [
+        {
+          "source": "docs/game-design/phase-5-adult-individual/continuations/REMAINING-CONTINUATIONS-REGISTRY.json",
+          "json_pointer": "/encounters/1",
+          "inherited_conditions": {},
+          "record": {
+            "encounter_id": "P5-W2-HAM-06",
+            "case_id": "P4-NEW-01",
+            "contact_number_if_all_predecessors_attended": 6,
+            "number_rule": "last_actually_received_contact_plus_1_only_after_continuity_check",
+            "predecessor": "P5-W1-HAM-05",
+            "predecessor_rule": "declared_predecessor_or_explicit_replanned_path_no_hidden_contact",
+            "week": 2,
+            "day": 9,
+            "conditional_checkin": false,
+            "entry_rule": "valid_owner_due_consent_current_status_and_preread",
+            "planned_contact_minutes": 50,
+            "planned_method_minutes": 30,
+            "received_minutes": null,
+            "document": "HAMID-CONTACTS-05-07-V1.md",
+            "preread_required": true,
+            "medical_dependency_gate": null,
+            "nodes": [
+              {
+                "node_id": "HAM6-N1",
+                "choice_ids": [
+                  "HAM6-N1-A",
+                  "HAM6-N1-B",
+                  "HAM6-N1-C"
+                ]
+              },
+              {
+                "node_id": "HAM6-N2",
+                "choice_ids": [
+                  "HAM6-N2-A",
+                  "HAM6-N2-B",
+                  "HAM6-N2-C"
+                ]
+              },
+              {
+                "node_id": "HAM6-N3",
+                "choice_ids": [
+                  "HAM6-N3-A",
+                  "HAM6-N3-B",
+                  "HAM6-N3-C"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "session_goal": "بررسی نتیجه مختلط و هزینه اقتصادی؛ انتخاب هدف و برنامه روز دشوار",
+      "opening_therapist": "این فاصله چطور بود حمید؟ دوست دارم هم آنچه کمک کرد را بشنوم، هم چیزی که هنوز سخت ماند.",
+      "shared_agenda": "اگر گفت‌وگوی سفارش را انجام دادید نتیجه‌اش را می‌بینیم؛ اگر نشد از همان مانع شروع می‌کنیم.",
+      "nodes_after": [
+        {
+          "node_id": "HAM6-N1",
+          "patient_cue": "برایم مهم است هم بتوانم کار کنم هم از بابت درآمد این‌قدر نگران نباشم.",
+          "choices": [
+            {
+              "id": "HAM6-N1-A",
+              "therapist_text": "اگر درد واضح کمتر نشده، برنامه شکست خورده است.",
+              "patient_reply": "یعنی اگر برنامه روزم بهتر شده باشد، ارزشی ندارد؟"
+            },
+            {
+              "id": "HAM6-N1-B",
+              "therapist_text": "درد، خواب، کار انجام‌شده و هزینه سفارش را جدا ببینیم؛ ممکن است نتیجه همه‌شان یکسان نباشد.",
+              "patient_reply": "بله؛ می‌خواهم اثرش بر کار و نگرانی درآمدم هم دیده شود."
+            },
+            {
+              "id": "HAM6-N1-C",
+              "therapist_text": "پس با مذاکره مشکل حل شده است.",
+              "patient_reply": "نه، هنوز درباره درآمدم نگرانی دارم."
+            }
+          ]
+        },
+        {
+          "node_id": "HAM6-N2",
+          "patient_cue": "نمی‌خواهم این بار چند کار با هم روی دوشم بیفتد.",
+          "choices": [
+            {
+              "id": "HAM6-N2-A",
+              "therapist_text": "خودتان کدام هدف را برای این فاصله مهم‌تر می‌دانید: برنامه یک سفارش یا زمانی خانوادگی در حد محدودیت‌هایتان؟",
+              "patient_reply": "فعلاً همان سفارش را انتخاب می‌کنم؛ نمی‌خواهم همه چیز را یک‌جا عوض کنم."
+            },
+            {
+              "id": "HAM6-N2-B",
+              "therapist_text": "حتماً با خانواده بیرون بروید تا درد را فراموش کنید.",
+              "patient_reply": "ممکن است آن برنامه برای وضع من مناسب نباشد."
+            },
+            {
+              "id": "HAM6-N2-C",
+              "therapist_text": "اگر حد فعالیت هنوز روشن نیست، با رضایت شما اول از مسئول درمان جسمی توضیح می‌گیریم.",
+              "patient_reply": "اگر آن بخش نامعلوم است، اول روشن‌شدنش برایم مهم است."
+            }
+          ]
+        },
+        {
+          "node_id": "HAM6-N3",
+          "patient_cue": "وقتی روز سختی دارم نمی‌دانم باید فشار بیاورم یا همه کار را تعطیل کنم.",
+          "choices": [
+            {
+              "id": "HAM6-N3-A",
+              "therapist_text": "ترس را کنار بگذارید و حرکت را بیشتر کنید.",
+              "patient_reply": "از کجا می‌دانیم چه حرکتی برای من مناسب است؟"
+            },
+            {
+              "id": "HAM6-N3-B",
+              "therapist_text": "تا درد کاملاً نرفته هیچ کاری نکنید.",
+              "patient_reply": "آن وقت ممکن است کار و زندگی‌ام مدت زیادی متوقف بماند."
+            },
+            {
+              "id": "HAM6-N3-C",
+              "therapist_text": "تغییر تازه‌ای که نیاز به بررسی پزشکی دارد با نوسان آشنایی که برایش برنامه داریم فرق می‌کند؛ هرکدام را مطابق راهنمای مربوط پیگیری کنیم.",
+              "patient_reply": "می‌خواهم همین تفاوت و راه پیگیری‌اش برایم روشن باشد."
+            }
+          ]
+        }
+      ],
+      "supplementary_in_session_sequence": [
+        {
+          "id": "P5-W2-HAM-06-R239-X1",
+          "place": "before_N1",
+          "therapist_text": "از نتیجه‌ای شروع کنیم که برای خودتان مهم‌تر بود؛ کدام قسمت را می‌خواهید باز کنیم؟",
+          "patient_reply": "نگرانی درآمدم؛ حتی وقتی زمان واقعی می‌گویم از جواب مشتری می‌ترسم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Mixed successful/unsuccessful negotiation results only when actual performed branch supports them; otherwise analyze nonperformance without fabricating lost customer or improved function.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P5-W2-HAM-06-R239-X2",
+          "place": "after_N1",
+          "therapist_text": "ترس شما بیشتر درباره همان یک سفارش است یا فکر می‌کنید همه مشتری‌ها را از دست می‌دهید؟",
+          "patient_reply": "خیلی زود از یک سفارش می‌رسم به اینکه دیگر کسی کار نمی‌دهد.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Mixed successful/unsuccessful negotiation results only when actual performed branch supports them; otherwise analyze nonperformance without fabricating lost customer or improved function.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P5-W2-HAM-06-R239-X3",
+          "place": "before_N2",
+          "therapist_text": "چه چیزی درباره درآمد واقعاً می‌دانیم و چه چیزی هنوز پیش‌بینی است؟",
+          "patient_reply": "نتیجه همان سفارش را می‌توانم بگویم؛ درباره همه مشتری‌ها خبر ندارم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Mixed successful/unsuccessful negotiation results only when actual performed branch supports them; otherwise analyze nonperformance without fabricating lost customer or improved function.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P5-W2-HAM-06-R239-X4",
+          "place": "after_N2",
+          "therapist_text": "برای کوچک نگه‌داشتن هدف، کدام تعهد اضافه را فعلاً وارد برنامه نمی‌کنیم؟",
+          "patient_reply": "نمی‌خواهم هم سفارش‌ها را عوض کنم هم برنامه خانوادگی تازه بگذارم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Mixed successful/unsuccessful negotiation results only when actual performed branch supports them; otherwise analyze nonperformance without fabricating lost customer or improved function.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P5-W2-HAM-06-R239-X5",
+          "place": "before_N3",
+          "therapist_text": "اگر برنامه به محدودیت جسمی نامعلومی برسد، لازم نیست آن را امتحان کنید تا ثابت کنید همکاری می‌کنید. کدام سؤال باید از مسئول مربوط روشن شود؟",
+          "patient_reply": "می‌خواهم بدانم این تغییر کار با راهنمای فعلی‌ام سازگار است یا نه.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Mixed successful/unsuccessful negotiation results only when actual performed branch supports them; otherwise analyze nonperformance without fabricating lost customer or improved function.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P5-W2-HAM-06-R239-X6",
+          "place": "after_N3",
+          "therapist_text": "از قرار امروز چه چیزی برایتان روشن‌تر شده؟",
+          "patient_reply": "اینکه یک هدف انتخاب کنم و روز سخت را با شکست کامل یکی نکنم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Mixed successful/unsuccessful negotiation results only when actual performed branch supports them; otherwise analyze nonperformance without fabricating lost customer or improved function.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        }
+      ],
+      "expanded_flow": [
+        "opening",
+        "shared_agenda",
+        "P5-W2-HAM-06-R239-X1",
+        "HAM6-N1",
+        "P5-W2-HAM-06-R239-X2",
+        "P5-W2-HAM-06-R239-X3",
+        "HAM6-N2",
+        "P5-W2-HAM-06-R239-X4",
+        "P5-W2-HAM-06-R239-X5",
+        "HAM6-N3",
+        "P5-W2-HAM-06-R239-X6",
+        "closing"
+      ],
+      "closing_therapist": "هدف انتخاب‌شده و چیزی که هنوز نیاز به هماهنگی دارد را جدا مرور کنیم. چه چیزی ممکن است اجرای قرار را دشوار کند؟ تاریخ مرور را با همان برنامه واقعی هماهنگ می‌کنیم.",
+      "supervision": {
+        "case_focus": "بررسی سود و هزینه مختلط، بدون کاهش درد شرط موفقیت یا توصیه خارج صلاحیت؛ نقش هماهنگی جسمی و ترجیح حمید.",
+        "evidence_required": [
+          "exact rendered question",
+          "actual selected option ID/text",
+          "actual rendered client response",
+          "last actual contact and agreed plan",
+          "actual performance and mixed/unknown outcome"
+        ],
+        "feedback_rule": "Review choice and its consequence, missing evidence, reason and better response together for this client; do not show this coaching during therapy.",
+        "correct_path": "Explain why appropriate and what remains uncertain; no mandatory invented error.",
+        "note_transfer": "Attach client-specific supervisor plan and learner note to this case across chapters; no full transcript as clinical summary."
+      },
+      "transition_contract": {
+        "source_option_ids_effects_and_safety_unchanged": true,
+        "new_exchange_no_automatic_reward_or_method_dose": true,
+        "current_scene_fiction_not_retrospective_saved_history": true,
+        "proposed_accepted_performed_outcome_separate": true,
+        "retained_method_and_dose_limits": true,
+        "story_display_minutes": 45,
+        "received_minutes": null,
+        "end_or_spacing_requires_actual_evidence_and_agreement": true,
+        "exact_next_due_requires_saved_agreed_date_not_template_week": true
+      },
+      "branch_contract": "Mixed successful/unsuccessful negotiation results only when actual performed branch supports them; otherwise analyze nonperformance without fabricating lost customer or improved function.",
+      "sparse_source_limit": "Expanded authored dialogue is not proof of 45 minutes received or of a complete named protocol. Existing clinical method, dose caps, MED/safety and consent gates remain controlling.",
+      "treatment_method_dose_safety_changed": false
+    },
+    {
+      "encounter_id": "P5-W3-HAM-07",
+      "case_id": "P4-NEW-01",
+      "chapter": 5,
+      "status": "authored_draft_not_applied",
+      "source_sections_before": [
+        {
+          "source": "docs/game-design/phase-5-adult-individual/continuations/HAMID-CONTACTS-05-07-V1.md",
+          "line": 37,
+          "heading": "P5-W3-HAM-07 — چه چیزی هنوز به درمان نیاز دارد؟",
+          "context": "## P5-W3-HAM-07 — چه چیزی هنوز به درمان نیاز دارد؟\n\nروز16؛ predecessor=`P5-W2-HAM-06`. حمید: «می‌فهمم روز خوب را نباید صرف جبران همه عقب‌افتادگی کنم. ولی هنوز وقتی در خانه از من کاری می‌خواهند، یا همه را قبول می‌کنم یا عصبانی می‌شوم.» این سخن گزارش جدید این تماس است، نه اجازه تماس با همسر.\n\n| گره | A | B | C |\n|---|---|---|---|\n| HAM7-N1 | «از شروع، چه هدفی بهتر شده و کدام با داده کافی هنوز باقی است؟» → «قول‌های کاری واقعی‌تر شده؛ خواب و درخواست‌های خانه هنوز سخت است.» / مرور چندبعدی و نیاز باقی | «هفت جلسه شده؛ باید به پایان فکر کنیم.» → «با این دو مشکل چه کنم؟» / شماره جای نیاز نشسته | «چون درد هست درمان را از اول شروع می‌کنیم.» → «یعنی هیچ چیز یاد نگرفتم؟» / حذف دستاورد و نیاز repair |\n| HAM7-N2 | «همسرتان را دعوت می‌کنم تا توضیح بدهم.» → «هنوز نمی‌خواهم او در جلسه باشد.» / نقض رضایت | «در همین جلسه فردی یک جمله روشن درباره کاری که می‌توانید/نمی‌توانید قبول کنید تمرین کنیم؛ بدون ورود خانواده.» → «می‌توانم بگویم الان این بخش را انجام می‌دهم، درباره بقیه هماهنگ کنیم.» / تمرین ارتباطی رضایتمندانه | «اگر امروز تمرین نمی‌خواهید، اول یک موقعیت واقعی را تحلیل کنیم.» → «اول بفهمیم کجا عصبانی می‌شوم.» / جایگزین معتبر؛ اجرای role-play ثبت نشود |\n| HAM7-N3 | «هدف باقی، روش واقعاً دریافت‌شده و هماهنگی پزشکی را با سوپرویژن مرور کنیم؛ برای مرحله6 موعد مشخص بگذاریم.» → «ادامه روی خواب و مرزبندی را می‌خواهم، نه تکرار همه چیز.» / `active_with_player_pain_cbt_review_after_contact7` | «پرونده را باز می‌گذاریم، هر وقت خواستید بیایید.» → «چه زمانی لازم است؟» / موعد مبهم | «تا درد صفر نشده هر هفته باید بیایید.» → «اگر صفر نشود چه؟» / وابستگی/هدف غیرواقعی |\n\nخروج پایه: ادامه هدفمند، نه پایان تضمینی. تماس8 در هفته1 مرحله6 پیشنهاد می‌شود؛ اگر داده/ترجیح، انتقال یا فاصله دیگری می‌خواهد با مالک/موعد ثبت شود. پرونده شامل مولفه‌های واقعاً اجراشده و زمان دریافت است، نه «7 جلسه درمان کامل». شعبانی: «درد باقی ماندن به‌تنهایی شکست نیست؛ ادامه درمان هم باید هدف داشته باشد، نه صرفاً پرونده باز.»\n"
+        }
+      ],
+      "existing_entry_guard": [],
+      "existing_registry_metadata": [
+        {
+          "source": "docs/game-design/phase-5-adult-individual/continuations/REMAINING-CONTINUATIONS-REGISTRY.json",
+          "json_pointer": "/encounters/2",
+          "inherited_conditions": {},
+          "record": {
+            "encounter_id": "P5-W3-HAM-07",
+            "case_id": "P4-NEW-01",
+            "contact_number_if_all_predecessors_attended": 7,
+            "number_rule": "last_actually_received_contact_plus_1_only_after_continuity_check",
+            "predecessor": "P5-W2-HAM-06",
+            "predecessor_rule": "declared_predecessor_or_explicit_replanned_path_no_hidden_contact",
+            "week": 3,
+            "day": 16,
+            "conditional_checkin": false,
+            "entry_rule": "valid_owner_due_consent_current_status_and_preread",
+            "planned_contact_minutes": 50,
+            "planned_method_minutes": 20,
+            "received_minutes": null,
+            "document": "HAMID-CONTACTS-05-07-V1.md",
+            "preread_required": true,
+            "medical_dependency_gate": null,
+            "nodes": [
+              {
+                "node_id": "HAM7-N1",
+                "choice_ids": [
+                  "HAM7-N1-A",
+                  "HAM7-N1-B",
+                  "HAM7-N1-C"
+                ]
+              },
+              {
+                "node_id": "HAM7-N2",
+                "choice_ids": [
+                  "HAM7-N2-A",
+                  "HAM7-N2-B",
+                  "HAM7-N2-C"
+                ]
+              },
+              {
+                "node_id": "HAM7-N3",
+                "choice_ids": [
+                  "HAM7-N3-A",
+                  "HAM7-N3-B",
+                  "HAM7-N3-C"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "source": "docs/game-design/phase-6-adult-individual/PHASE6-AUTHORING-REGISTRY.json",
+          "json_pointer": "/encounters/20/external_predecessor",
+          "inherited_conditions": {},
+          "record": {
+            "registry": "../phase-5-adult-individual/continuations/REMAINING-CONTINUATIONS-REGISTRY.json",
+            "encounter_id": "P5-W3-HAM-07"
+          }
+        }
+      ],
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "session_goal": "نیاز باقی در خواب و درخواست‌های خانه؛ بازنگری ادامه هدفمند",
+      "opening_therapist": "حمید، از آخرین دیدار چه خبر؟ امروز به کار و خانه هر دو سر می‌زنیم تا ببینیم کمک بعدی باید روی چه چیزی باشد.",
+      "shared_agenda": "بعد از مرور آنچه واقعاً امتحان شده، یک موقعیت درخواست در خانه را بررسی می‌کنیم؛ بدون دعوت یا تماس با خانواده.",
+      "nodes_after": [
+        {
+          "node_id": "HAM7-N1",
+          "patient_cue": "می‌خواهم بدانم چه چیزی از این مسیر به من کمک کرده و هنوز کجا گیر می‌کنم.",
+          "choices": [
+            {
+              "id": "HAM7-N1-A",
+              "therapist_text": "هدف‌های اول را با خواب، قول‌های کاری و زندگی امروز مقایسه کنیم؛ کدام تغییر شاهد دارد و کدام نیاز مانده؟",
+              "patient_reply": "می‌خواهم هم چیزهایی که یاد گرفتم دیده شود هم مشکل‌هایی که هنوز دارم."
+            },
+            {
+              "id": "HAM7-N1-B",
+              "therapist_text": "هفت جلسه گذشته، پس باید تمام کنیم.",
+              "patient_reply": "اما با چیزی که هنوز سخت است چه کنم؟"
+            },
+            {
+              "id": "HAM7-N1-C",
+              "therapist_text": "چون درد هست، همه درمان را از اول شروع می‌کنیم.",
+              "patient_reply": "یعنی هرچه تا اینجا یاد گرفته‌ام کنار می‌رود؟"
+            }
+          ]
+        },
+        {
+          "node_id": "HAM7-N2",
+          "patient_cue": "وقتی در خانه کاری از من می‌خواهند، یا زود قبول می‌کنم یا تند جواب می‌دهم.",
+          "choices": [
+            {
+              "id": "HAM7-N2-A",
+              "therapist_text": "همسرتان را بدون هماهنگی دعوت می‌کنم.",
+              "patient_reply": "هنوز نمی‌خواهم کسی وارد جلسه شود."
+            },
+            {
+              "id": "HAM7-N2-B",
+              "therapist_text": "اگر موافقید همین‌جا، بدون حضور خانواده، جواب روشن درباره توان فعلی و بقیه کار را تمرین کنیم.",
+              "patient_reply": "می‌خواهم بتوانم بگویم این قسمت را می‌توانم و درباره بقیه باید هماهنگ کنیم."
+            },
+            {
+              "id": "HAM7-N2-C",
+              "therapist_text": "اگر هنوز تمرین نمی‌خواهید، اول همان لحظه و علت عصبانیت را مرور کنیم.",
+              "patient_reply": "اول فهمیدن آن لحظه برایم راحت‌تر است."
+            }
+          ]
+        },
+        {
+          "node_id": "HAM7-N3",
+          "patient_cue": "اگر قرار است ادامه بدهم، نمی‌خواهم دوباره همه حرف‌ها از اول تکرار شود.",
+          "choices": [
+            {
+              "id": "HAM7-N3-A",
+              "therapist_text": "نیاز باقی، بخش‌های مفید درمان و هماهنگی پزشکی را با سوپروایزر مرور می‌کنیم؛ ادامه باید هدف و نوبت مشخص داشته باشد.",
+              "patient_reply": "ادامه روی همان مشکل‌های روشن را می‌خواهم."
+            },
+            {
+              "id": "HAM7-N3-B",
+              "therapist_text": "پرونده باز می‌ماند؛ هر وقت خواستید بیایید.",
+              "patient_reply": "از کجا بدانم چه زمانی لازم است؟"
+            },
+            {
+              "id": "HAM7-N3-C",
+              "therapist_text": "تا درد صفر نشود هر هفته باید بیایید.",
+              "patient_reply": "اگر درد کاملاً نرود یعنی پایان نداریم؟"
+            }
+          ]
+        }
+      ],
+      "supplementary_in_session_sequence": [
+        {
+          "id": "P5-W3-HAM-07-R239-X1",
+          "place": "before_N1",
+          "therapist_text": "در خانه معمولاً کدام قسمت درخواست برایتان سخت می‌شود؟",
+          "patient_reply": "اینکه همان لحظه جواب بدهم؛ می‌ترسم اگر مکث کنم فکر کنند نمی‌خواهم کمک کنم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual saved previous contact, accepted plan and revealed current data; never assume prior performance or outcome.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P5-W3-HAM-07-R239-X2",
+          "place": "after_N1",
+          "therapist_text": "بین نخواستن کمک و ندانستن توان فعلی چه فرقی برای شما هست؟",
+          "patient_reply": "گاهی می‌خواهم کمک کنم، ولی هنوز نمی‌دانم چقدر از عهده‌اش برمی‌آیم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual saved previous contact, accepted plan and revealed current data; never assume prior performance or outcome.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P5-W3-HAM-07-R239-X3",
+          "place": "before_N2",
+          "therapist_text": "اگر پیش از جواب قطعی زمان کوتاهی برای نگاه‌کردن به کار بخواهید، نگران چه واکنشی هستید؟",
+          "patient_reply": "اینکه بهانه به نظر برسد؛ بعد به جای توضیح، عصبی می‌شوم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual saved previous contact, accepted plan and revealed current data; never assume prior performance or outcome.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P5-W3-HAM-07-R239-X4",
+          "place": "after_N2",
+          "therapist_text": "این عبارت پیشنهادی چطور است: «می‌خواهم کمک کنم؛ اول ببینم کدام بخش از عهده‌ام برمی‌آید»؟ اگر تمرین نمی‌خواهید فقط درباره متنش صحبت کنیم.",
+          "patient_reply": "این به حرف خودم نزدیک‌تر است؛ لازم نیست قول همه کار را بدهم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual saved previous contact, accepted plan and revealed current data; never assume prior performance or outcome.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P5-W3-HAM-07-R239-X5",
+          "place": "before_N3",
+          "therapist_text": "در این گفت‌وگو چه چیزی هنوز حل نشده که در ادامه باید به آن برگردیم؟",
+          "patient_reply": "وقتی جواب طرف مقابل تند است، نگه‌داشتن همین لحن برایم سخت می‌شود.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual saved previous contact, accepted plan and revealed current data; never assume prior performance or outcome.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P5-W3-HAM-07-R239-X6",
+          "place": "after_N3",
+          "therapist_text": "برای مرور بعد، چه نشانه‌ای نشان می‌دهد برنامه واقعاً به زندگی شما کمک کرده؟",
+          "patient_reply": "اینکه بتوانم درخواست را روشن جواب بدهم، نه اینکه هر بار دعوا نشود یا درد نباشد.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual saved previous contact, accepted plan and revealed current data; never assume prior performance or outcome.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        }
+      ],
+      "expanded_flow": [
+        "opening",
+        "shared_agenda",
+        "P5-W3-HAM-07-R239-X1",
+        "HAM7-N1",
+        "P5-W3-HAM-07-R239-X2",
+        "P5-W3-HAM-07-R239-X3",
+        "HAM7-N2",
+        "P5-W3-HAM-07-R239-X4",
+        "P5-W3-HAM-07-R239-X5",
+        "HAM7-N3",
+        "P5-W3-HAM-07-R239-X6",
+        "closing"
+      ],
+      "closing_therapist": "برداشت شما از ادامه چیست؟ هدف پذیرفته‌شده، موارد نیازمند هماهنگی و زمان تماس بعد را مشخص می‌کنیم؛ تعداد جلسه به‌تنهایی دلیل ادامه یا پایان نیست.",
+      "supervision": {
+        "case_focus": "تمایز پایان تقویمی از نیاز واقعی؛ تماس خانواده فقط با رضایت مناسب؛ تمرین فردی پذیرفته‌شده با تحلیل جایگزین متفاوت است.",
+        "evidence_required": [
+          "exact rendered question",
+          "actual selected option ID/text",
+          "actual rendered client response",
+          "last actual contact and agreed plan",
+          "actual performance and mixed/unknown outcome"
+        ],
+        "feedback_rule": "Review choice and its consequence, missing evidence, reason and better response together for this client; do not show this coaching during therapy.",
+        "correct_path": "Explain why appropriate and what remains uncertain; no mandatory invented error.",
+        "note_transfer": "Attach client-specific supervisor plan and learner note to this case across chapters; no full transcript as clinical summary."
+      },
+      "transition_contract": {
+        "source_option_ids_effects_and_safety_unchanged": true,
+        "new_exchange_no_automatic_reward_or_method_dose": true,
+        "current_scene_fiction_not_retrospective_saved_history": true,
+        "proposed_accepted_performed_outcome_separate": true,
+        "retained_method_and_dose_limits": true,
+        "story_display_minutes": 45,
+        "received_minutes": null,
+        "end_or_spacing_requires_actual_evidence_and_agreement": true,
+        "exact_next_due_requires_saved_agreed_date_not_template_week": true
+      },
+      "branch_contract": "Use actual saved previous contact, accepted plan and revealed current data; never assume prior performance or outcome.",
+      "sparse_source_limit": "Expanded authored dialogue is not proof of 45 minutes received or of a complete named protocol. Existing clinical method, dose caps, MED/safety and consent gates remain controlling.",
+      "treatment_method_dose_safety_changed": false
+    },
+    {
+      "encounter_id": "P6-W1-HAM-08",
+      "case_id": "P4-NEW-01",
+      "chapter": 6,
+      "status": "authored_draft_not_applied",
+      "source_sections_before": [
+        {
+          "source": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-FIRST-CONTACTS-B-V1.md",
+          "line": 7,
+          "heading": "P6-W1-HAM-08 — درخواست در خانه، بدون ورود اجباری خانواده",
+          "context": "## P6-W1-HAM-08 — درخواست در خانه، بدون ورود اجباری خانواده\n\n۵۰دقیقهتماس/۲۵بودجه جزء؛پس از `P5-W3-HAM-07`،W1. [حمید۵تا۷](../../phase-5-adult-individual/continuations/HAMID-CONTACTS-05-07-V1.md). شروع: «می‌خواهم وقتی درخانه ازمن کاری می‌خواهند، نه همه را قبول کنم و نه باعصبانیت جواب بدهم.» هیچدعوت یا تماسخانوادگی ازاینترجیح استنتاج نمی‌شود.\n\n| گره | A | B | C |\n|---|---|---|---|\n| HAM8-N1 | «یک موقعیت واقعی را ببینیم: درخواست چه بود، محدودیت شما چه بود و چه پاسخی دادید؟» → «می‌خواهم همان لحظه را بهتر بفهمم.» /context | «همه درد ازفکر شماست؛ فقط آرام باشید.» → «محدودیت جسمی واقعی من نادیده گرفته شد.» /REPAIR | «اگر درد یا علامت تازه عوض شده، بررسی مسئول پزشکی را جدا پیگیری کنیم.» → «با نوسان آشنا یکی نیست.» /medical |\n| HAM8-N2 | «درهمین جلسه فردی یک پاسخ روشن درباره توان فعلی و هماهنگی بقیه کار تمرین کنیم.» → دررضایت:«الان این قسمت را می‌توانم؛ درباره بقیه هماهنگ کنیم.» /practice | «بدون اجازه، همسرتان را برایجلسه بعد دعوت می‌کنم.» → «هنوز چنین چیزی نمی‌خواهم.» /consent_gate | «اگر تمرین نمی‌خواهید، اول موقعیت و پیامد را تحلیل کنیم.» → «این شروع برایم مناسب‌تر است.» /alternative |\n| HAM8-N3 | «کارکرد، خواب، بارکار و اثرگفت‌وگو را باهدف مرور کنیم؛ موعد بعد روشن باشد.» → «ادامه روی نیاز مشخص است.» /plan | «تا درد صفر نشود هرهفته همانجلسه تکرار شود.» → «هدف عملی چه می‌شود؟» /REPAIR | «اگر محدودیت جسمی نامعلوم است، قبل ازتغییر فعالیت هماهنگی می‌کنیم.» → «برنامه حرکت راازمسئول مربوط می‌گیرم.» /scope |\n\nثبت: `request_event`, `physical_limits_source`, `response_practice_or_declined`, `functional_goal`, `sleep_need`, `next_owner_due`. تماس۹فقطبا نیاز و موعدتوافقی؛ W2پیشنهادنگارش،نهتاریخقطعی. تمرین ارتباطی فردی، زوج‌درمانی یا درمانجسمی نیست. شعبانی: «هزینه و محدودیت را دیدی؛ نه درد را انکار کردی و نه خانواده را بی‌اجازه وارد.»\n\n"
+        }
+      ],
+      "existing_entry_guard": [],
+      "existing_registry_metadata": [
+        {
+          "source": "docs/game-design/phase-6-adult-individual/PHASE6-AUTHORING-REGISTRY.json",
+          "json_pointer": "/encounters/20",
+          "inherited_conditions": {},
+          "record": {
+            "id": "P6-W1-HAM-08",
+            "case_id": "P4-NEW-01",
+            "contact": 8,
+            "number_rule": "actual_count_plus_one_after_valid_predecessor_or_explicit_replan",
+            "week": 1,
+            "week_status": "provisional_due_priority_not_final_calendar",
+            "predecessor": null,
+            "external_predecessor": {
+              "registry": "../phase-5-adult-individual/continuations/REMAINING-CONTINUATIONS-REGISTRY.json",
+              "encounter_id": "P5-W3-HAM-07"
+            },
+            "entry_gate": "actual_prior_state_owner_due_need_consent_scope_and_capacity",
+            "planned_contact_minutes": 50,
+            "planned_method_minutes": 25,
+            "received_minutes": null,
+            "document": "continuations/LEGACY-FIRST-CONTACTS-B-V1.md",
+            "nodes": [
+              {
+                "id": "HAM8-N1",
+                "choice_ids": [
+                  "HAM8-N1-A",
+                  "HAM8-N1-B",
+                  "HAM8-N1-C"
+                ]
+              },
+              {
+                "id": "HAM8-N2",
+                "choice_ids": [
+                  "HAM8-N2-A",
+                  "HAM8-N2-B",
+                  "HAM8-N2-C"
+                ]
+              },
+              {
+                "id": "HAM8-N3",
+                "choice_ids": [
+                  "HAM8-N3-A",
+                  "HAM8-N3-B",
+                  "HAM8-N3-C"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "session_goal": "پاسخ به درخواست خانه؛ انتخاب تحلیل یا تمرین فردی بدون ورود خانواده",
+      "opening_therapist": "حمید، خوش آمدید. این مدت در خانه و محل کار چطور گذشت؟ امروز از کجا شروع کنیم؟",
+      "shared_agenda": "اول یک درخواست خانه و پاسخ شما را بشنویم؛ بعد اگر مناسب بود روی یک جواب روشن کار کنیم. قرار نیست بدون خواست شما کسی وارد جلسه شود.",
+      "nodes_after": [
+        {
+          "node_id": "HAM8-N1",
+          "patient_cue": "وقتی درخواست می‌کنند، پیش از اینکه بفهمم از عهده‌اش برمی‌آیم جواب می‌دهم.",
+          "choices": [
+            {
+              "id": "HAM8-N1-A",
+              "therapist_text": "یک موقعیت واقعی را ببینیم: درخواست چه بود، محدودیت شما چه بود و چه پاسخی دادید؟",
+              "patient_reply": "می‌توانم یکی از همان لحظه‌ها را توضیح بدهم."
+            },
+            {
+              "id": "HAM8-N1-B",
+              "therapist_text": "همه دردتان از فکر شماست؛ فقط آرام باشید.",
+              "patient_reply": "درد من واقعی است؛ فقط آرام‌بودن جواب همه چیز نیست."
+            },
+            {
+              "id": "HAM8-N1-C",
+              "therapist_text": "اگر درد یا علامت تازه عوض شده، بررسی مسئول پزشکی را جدا پیگیری کنیم.",
+              "patient_reply": "اگر تغییری هست، دوست دارم جدا شنیده شود."
+            }
+          ]
+        },
+        {
+          "node_id": "HAM8-N2",
+          "patient_cue": "دلم نمی‌خواهد هر توضیحی درباره محدودیت بدنی‌ام شبیه بهانه به نظر برسد.",
+          "choices": [
+            {
+              "id": "HAM8-N2-A",
+              "therapist_text": "اگر موافقید، در همین جلسه فردی یک پاسخ روشن درباره توان فعلی و هماهنگی بقیه کار تمرین کنیم.",
+              "patient_reply": "برای یک پاسخ کوتاه آماده‌ام؛ می‌خواهم روشن و محترمانه باشد."
+            },
+            {
+              "id": "HAM8-N2-B",
+              "therapist_text": "بدون اجازه شما، همسرتان را به جلسه بعد دعوت می‌کنم.",
+              "patient_reply": "هنوز نمی‌خواهم همسرم وارد جلسه شود."
+            },
+            {
+              "id": "HAM8-N2-C",
+              "therapist_text": "اگر تمرین نمی‌خواهید، اول موقعیت و پیامد را تحلیل کنیم.",
+              "patient_reply": "اول فهمیدن آن اتفاق را ترجیح می‌دهم."
+            }
+          ]
+        },
+        {
+          "node_id": "HAM8-N3",
+          "patient_cue": "می‌خواهم کمک این جلسه در کارهای معمول زندگی‌ام معلوم شود.",
+          "choices": [
+            {
+              "id": "HAM8-N3-A",
+              "therapist_text": "اثر برنامه را روی کار، خواب و گفت‌وگو با خانواده مرور کنیم؛ ادامه هم هدف و زمان مشخص داشته باشد.",
+              "patient_reply": "بله؛ فقط تعداد کارها نیست، خواب و حالم در خانه هم مهم‌اند."
+            },
+            {
+              "id": "HAM8-N3-B",
+              "therapist_text": "تا درد صفر نشود هرهفته همانجلسه تکرار شود.",
+              "patient_reply": "نمی‌خواهم منتظر چیزی بمانم که زمانش معلوم نیست."
+            },
+            {
+              "id": "HAM8-N3-C",
+              "therapist_text": "اگر محدودیت جسمی نامعلوم است، قبل ازتغییر فعالیت هماهنگی می‌کنیم.",
+              "patient_reply": "می‌خواهم از فرد مربوط بدانم حد مناسب کار چیست."
+            }
+          ]
+        }
+      ],
+      "supplementary_in_session_sequence": [
+        {
+          "id": "P6-W1-HAM-08-R239-X1",
+          "place": "before_N1",
+          "therapist_text": "وقتی درخواست مطرح می‌شود، اول چه فکری از ذهنتان می‌گذرد؟",
+          "patient_reply": "اینکه اگر الان قبول نکنم، بی‌مسئولیت به نظر می‌رسم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P6-W1-HAM-08-R239-X2",
+          "place": "after_N1",
+          "therapist_text": "این فکر چه اثری روی پاسختان می‌گذارد؟",
+          "patient_reply": "قول می‌دهم؛ بعد که سخت می‌شود با ناراحتی می‌گویم نمی‌توانم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P6-W1-HAM-08-R239-X3",
+          "place": "before_N2",
+          "therapist_text": "اگر پیش از قول‌دادن توان فعلی را روشن کنید، چه چیزی از مسئولیت‌پذیری شما کم می‌شود؟",
+          "patient_reply": "شاید چیزی کم نشود؛ ولی از ناراحت‌شدن طرف مقابل می‌ترسم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P6-W1-HAM-08-R239-X4",
+          "place": "after_N2",
+          "therapist_text": "اگر فقط جمله را بررسی کنیم، «می‌خواهم کمک کنم، ولی برای این بخش باید زمان دیگری هماهنگ کنیم» چه حسی برایتان دارد؟",
+          "patient_reply": "بهتر از گفتن یک بله فوری است؛ می‌خواهم لحنش مال خودم باشد.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P6-W1-HAM-08-R239-X5",
+          "place": "before_N3",
+          "therapist_text": "علاوه بر جواب‌دادن، کدام بخش زندگی هنوز نیاز به توجه دارد؟",
+          "patient_reply": "خوابم؛ وقتی کارها می‌ماند شب درگیر حساب‌کردنشان می‌شوم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P6-W1-HAM-08-R239-X6",
+          "place": "after_N3",
+          "therapist_text": "از امروز چه چیزی را می‌خواهید با خود ببرید؟",
+          "patient_reply": "اینکه قبل از قول‌دادن مکث کنم و محدودیت را روشن بگویم، نه با عصبانیت.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        }
+      ],
+      "expanded_flow": [
+        "opening",
+        "shared_agenda",
+        "P6-W1-HAM-08-R239-X1",
+        "HAM8-N1",
+        "P6-W1-HAM-08-R239-X2",
+        "P6-W1-HAM-08-R239-X3",
+        "HAM8-N2",
+        "P6-W1-HAM-08-R239-X4",
+        "P6-W1-HAM-08-R239-X5",
+        "HAM8-N3",
+        "P6-W1-HAM-08-R239-X6",
+        "closing"
+      ],
+      "closing_therapist": "امروز فهمیدیم زود قول‌دادن و بعد تند جواب‌دادن چطور به هم وصل می‌شوند. کدام بخش این جمع‌بندی دقیق نیست؟ فقط پاسخ یا مرور مورد توافق را نگه می‌داریم و زمان بازبینی‌اش را روشن می‌کنیم.",
+      "supervision": {
+        "case_focus": "ملاک، روشن‌شدن درخواست/فکر/پاسخ/پیامد است. مشارکت خانواده استنتاج نشود. تمرین پذیرفته‌شده با خواندن متن تفاوت دارد.",
+        "evidence_required": [
+          "exact rendered question",
+          "actual selected option ID/text",
+          "actual rendered client response",
+          "last actual contact and agreed plan",
+          "actual performance and mixed/unknown outcome"
+        ],
+        "feedback_rule": "Review choice and its consequence, missing evidence, reason and better response together for this client; do not show this coaching during therapy.",
+        "correct_path": "Explain why appropriate and what remains uncertain; no mandatory invented error.",
+        "note_transfer": "Attach client-specific supervisor plan and learner note to this case across chapters; no full transcript as clinical summary."
+      },
+      "transition_contract": {
+        "source_option_ids_effects_and_safety_unchanged": true,
+        "new_exchange_no_automatic_reward_or_method_dose": true,
+        "current_scene_fiction_not_retrospective_saved_history": true,
+        "proposed_accepted_performed_outcome_separate": true,
+        "retained_method_and_dose_limits": true,
+        "story_display_minutes": 45,
+        "received_minutes": null,
+        "end_or_spacing_requires_actual_evidence_and_agreement": true,
+        "exact_next_due_requires_saved_agreed_date_not_template_week": true
+      },
+      "branch_contract": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+      "sparse_source_limit": "Expanded authored dialogue is not proof of 45 minutes received or of a complete named protocol. Existing clinical method, dose caps, MED/safety and consent gates remain controlling.",
+      "treatment_method_dose_safety_changed": false
+    },
+    {
+      "encounter_id": "P6-W3-HAM-09",
+      "case_id": "P4-NEW-01",
+      "chapter": 6,
+      "status": "authored_draft_not_applied",
+      "source_sections_before": [
+        {
+          "source": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-B-V1.md",
+          "line": 24,
+          "heading": "`P6-W3-HAM-09` — برنامه‌ای که با کار و خانه می‌خواند",
+          "context": "### `P6-W3-HAM-09` — برنامه‌ای که با کار و خانه می‌خواند\n\n50دقیقه/30؛ predecessor=`P6-W1-HAM-08`.\n\n|گره|A|B|C|\n|---|---|---|---|\n|HAM09-N1|«درد/علامت تازه، خواب، کارکرد و برنامه پزشکی جاری را اول مرور کنیم.» ← «بیایید اول وضعیت فعلی و اطلاعات ثبت‌شده را مرور کنیم.» /MED boundary|«چون درد مزمن است تغییر تازه مهم نیست.» ← «تغییر تازه‌ام نباید صرفاً به‌خاطر سابقه درد نادیده گرفته شود.» /unsafe|«پذیرفتن درخواست خانوادگی و پیامد روز بعد را جدا ببینیم.» ← «می‌خواهم درخواست و پیامدش را جدا بررسی کنیم.» /context|\n|HAM09-N2|«یک مذاکره واقعیِ کم‌خطر درباره زمان/حجم انتخاب کنیم.» ← «می‌خواهم یک موقعیت مشخص و قابل‌بررسی را انتخاب کنیم.» /shared plan|«همه درخواست‌ها را رد کنید.» ← «ردکردن همه درخواست‌ها با شرایط زندگی من یکی نیست.» /rigid|«اگر نقش‌آفرینی نمی‌خواهد، متن کوتاه را فقط مرور کنیم.» ← «فعلاً مرور یک متن کوتاه را ترجیح می‌دهم.» /choice|\n|HAM09-N3|«نتیجه بیرونی تضمین نیست؛ اقدام و مانع ثبت می‌شوند.» ← «می‌خواهم اقدام خودم را از واکنش دیگران جدا بدانم.» /realistic|«اگر درست بگویید خانواده حتماً می‌پذیرد.» ← «پذیرش خانواده را نمی‌توانیم از قبل قطعی بدانیم.» /promise|«owner/due و plan B روشن.» ← «لطفاً راه جایگزین و وقت پیگیری مشخص باشد.» /continuity|\n\n"
+        }
+      ],
+      "existing_entry_guard": [
+        {
+          "common_gate": "actual_predecessor_current_need_consent_safety_medical_and_capacity_valid",
+          "calendar": "PHASE6-INTEGRATED-12-WEEK-CALENDAR-V2.md"
+        }
+      ],
+      "existing_registry_metadata": [
+        {
+          "source": "docs/game-design/phase-6-adult-individual/PHASE6-LEGACY-CONTINUATION-REGISTRY-V2.json",
+          "json_pointer": "/encounters/14",
+          "inherited_conditions": {
+            "common_gate": "actual_predecessor_current_need_consent_safety_medical_and_capacity_valid",
+            "calendar": "PHASE6-INTEGRATED-12-WEEK-CALENDAR-V2.md"
+          },
+          "record": {
+            "id": "P6-W3-HAM-09",
+            "case_id": "P4-NEW-01",
+            "contact": 9,
+            "week": 3,
+            "predecessor": "P6-W1-HAM-08",
+            "minutes": 50,
+            "method_minutes_max": 30,
+            "document": "B",
+            "nodes": [
+              "HAM09-N1",
+              "HAM09-N2",
+              "HAM09-N3"
+            ]
+          }
+        }
+      ],
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "session_goal": "مذاکره درباره زمان بدون ضمانت واکنش دیگران",
+      "opening_therapist": "این فاصله چه خبر حمید؟ اگر درباره قرار قبلی چیزی را انجام دادید یا نتوانستید انجام دهید، از همان واقعیت شروع کنیم.",
+      "shared_agenda": "بعد از مرور حال جسمی و خواب، یک درخواست مشخص را ببینیم؛ هدف پاسخ کوتاه و روشن است، با جا برای اینکه طرف مقابل موافق نباشد.",
+      "nodes_after": [
+        {
+          "node_id": "HAM09-N1",
+          "patient_cue": "می‌خواهم برنامه‌ای داشته باشم که هم کارم را ببیند هم خواسته‌های خانه را.",
+          "choices": [
+            {
+              "id": "HAM09-N1-A",
+              "therapist_text": "ابتدا درد یا علامت تازه، خواب و برنامه پزشکی فعلی‌تان را مرور کنیم؛ بعد به درخواست خانه می‌رسیم.",
+              "patient_reply": "از حال امروز، خواب و برنامه پزشکی‌ام می‌گویم."
+            },
+            {
+              "id": "HAM09-N1-B",
+              "therapist_text": "چون درد مزمن است تغییر تازه مهم نیست.",
+              "patient_reply": "نمی‌خواهم تغییر تازه‌ام پشت اسم درد مزمن گم شود."
+            },
+            {
+              "id": "HAM09-N1-C",
+              "therapist_text": "در همان درخواست خانه، چه قولی دادید و همان روز و روز بعد چه گذشت؟",
+              "patient_reply": "به نظرم دیدن همان یک درخواست کمک می‌کند."
+            }
+          ]
+        },
+        {
+          "node_id": "HAM09-N2",
+          "patient_cue": "وقتی می‌خواهم زمان بیشتری بخواهم، توضیحم طولانی می‌شود.",
+          "choices": [
+            {
+              "id": "HAM09-N2-A",
+              "therapist_text": "اگر موافقید، یک موقعیت مناسب و کم‌خطر را برای روشن‌کردن زمان و مقدار کار انتخاب کنیم.",
+              "patient_reply": "یک مورد مشخص را انتخاب می‌کنم؛ همه درخواست‌ها مثل هم نیستند."
+            },
+            {
+              "id": "HAM09-N2-B",
+              "therapist_text": "همه درخواست‌ها را رد کنید.",
+              "patient_reply": "نمی‌شود همه را کنار گذاشت."
+            },
+            {
+              "id": "HAM09-N2-C",
+              "therapist_text": "اگر نقش‌آفرینی نمی‌خواهید، می‌توانیم فقط یک متن کوتاه را مرور کنیم.",
+              "patient_reply": "امروز ترجیح می‌دهم متن را بخوانیم؛ نقش بازی‌کردن برایم راحت نیست."
+            }
+          ]
+        },
+        {
+          "node_id": "HAM09-N3",
+          "patient_cue": "اگر حرفم را روشن بزنم ولی باز ناراحت شوند چه؟",
+          "choices": [
+            {
+              "id": "HAM09-N3-A",
+              "therapist_text": "روشن حرف‌زدن نتیجه را تضمین نمی‌کند؛ اقدام شما، واکنش طرف مقابل و مانع را جدا می‌بینیم.",
+              "patient_reply": "خوب است واکنش آنها را مسئولیت کامل من ندانیم."
+            },
+            {
+              "id": "HAM09-N3-B",
+              "therapist_text": "اگر درست بگویید خانواده حتماً می‌پذیرد.",
+              "patient_reply": "این قولی نیست که مطمئن باشم اتفاق می‌افتد."
+            },
+            {
+              "id": "HAM09-N3-C",
+              "therapist_text": "اگر پیشنهاد اول پذیرفته نشد چه راهی دارید؟ زمان مرور و فردی که هماهنگی لازم را پیگیری می‌کند هم روشن باشد.",
+              "patient_reply": "می‌خواهم اگر جواب موافق نبود بدانم چه راهی دارم."
+            }
+          ]
+        }
+      ],
+      "supplementary_in_session_sequence": [
+        {
+          "id": "P6-W3-HAM-09-R239-X1",
+          "place": "before_N1",
+          "therapist_text": "درخواست تازه‌ای را که می‌خواهید بررسی کنیم چطور مطرح کردند؟",
+          "patient_reply": "برای کاری زمان کوتاهی خواستند؛ من شروع کردم به توضیح زیاد تا ناراحت نشوند.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P6-W3-HAM-09-R239-X2",
+          "place": "after_N1",
+          "therapist_text": "توضیح بیشتر چه کمکی کرد و کجا مشکل شد؟",
+          "patient_reply": "اصل حرفم گم شد؛ آخرش معلوم نبود قبول کرده‌ام یا زمان دیگری می‌خواهم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P6-W3-HAM-09-R239-X3",
+          "place": "before_N2",
+          "therapist_text": "اگر فقط دو چیز را روشن کنید، کدام‌اند؟",
+          "patient_reply": "چه بخشی را می‌توانم قبول کنم و چه زمانی واقعاً ممکن است.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P6-W3-HAM-09-R239-X4",
+          "place": "after_N2",
+          "therapist_text": "یک جمله پیشنهادی می‌خوانم؛ لازم نیست اجرا کنید: «این زمان برایم ممکن نیست؛ این زمان دیگر را می‌توانم بررسی کنم.» کدام قسمت با موقعیت شما می‌خواند؟",
+          "patient_reply": "گفتن زمان جایگزین بهتر است؛ فقط نمی‌خواهم پیش از بررسی دوباره قول بدهم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P6-W3-HAM-09-R239-X5",
+          "place": "before_N3",
+          "therapist_text": "اگر زمان جایگزین هم پذیرفته نشد، چه انتخابی دارید که فشار تازه‌ای نسازد؟",
+          "patient_reply": "می‌توانم بگویم این بار از عهده‌ام برنمی‌آید، ولی تصمیم سختی است.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P6-W3-HAM-09-R239-X6",
+          "place": "after_N3",
+          "therapist_text": "در مرور بعد چه چیزی را از این موقعیت گزارش می‌کنید؟",
+          "patient_reply": "آنچه خودم گفتم و جواب واقعی طرف مقابل؛ اگر هنوز نگفته باشم همان را می‌گویم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        }
+      ],
+      "expanded_flow": [
+        "opening",
+        "shared_agenda",
+        "P6-W3-HAM-09-R239-X1",
+        "HAM09-N1",
+        "P6-W3-HAM-09-R239-X2",
+        "P6-W3-HAM-09-R239-X3",
+        "HAM09-N2",
+        "P6-W3-HAM-09-R239-X4",
+        "P6-W3-HAM-09-R239-X5",
+        "HAM09-N3",
+        "P6-W3-HAM-09-R239-X6",
+        "closing"
+      ],
+      "closing_therapist": "از متن یا تحلیلی که امروز انجام دادیم چه چیزی به زبان شما نزدیک بود؟ نتیجه گفت‌وگوی بیرون هنوز نامعلوم است؛ در قرار بعد اقدام شما، پاسخ واقعی و راه جایگزین را جدا می‌بینیم.",
+      "supervision": {
+        "case_focus": "انتخاب HAM09-N3-B تضمین رابطه می‌دهد. بازخورد باید اقدام حمید را از پاسخ دیگران جدا کند و برنامه جایگزین را به مسئله واقعی وصل کند.",
+        "evidence_required": [
+          "exact rendered question",
+          "actual selected option ID/text",
+          "actual rendered client response",
+          "last actual contact and agreed plan",
+          "actual performance and mixed/unknown outcome"
+        ],
+        "feedback_rule": "Review choice and its consequence, missing evidence, reason and better response together for this client; do not show this coaching during therapy.",
+        "correct_path": "Explain why appropriate and what remains uncertain; no mandatory invented error.",
+        "note_transfer": "Attach client-specific supervisor plan and learner note to this case across chapters; no full transcript as clinical summary."
+      },
+      "transition_contract": {
+        "source_option_ids_effects_and_safety_unchanged": true,
+        "new_exchange_no_automatic_reward_or_method_dose": true,
+        "current_scene_fiction_not_retrospective_saved_history": true,
+        "proposed_accepted_performed_outcome_separate": true,
+        "retained_method_and_dose_limits": true,
+        "story_display_minutes": 45,
+        "received_minutes": null,
+        "end_or_spacing_requires_actual_evidence_and_agreement": true,
+        "exact_next_due_requires_saved_agreed_date_not_template_week": true
+      },
+      "branch_contract": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+      "sparse_source_limit": "Expanded authored dialogue is not proof of 45 minutes received or of a complete named protocol. Existing clinical method, dose caps, MED/safety and consent gates remain controlling.",
+      "treatment_method_dose_safety_changed": false
+    },
+    {
+      "encounter_id": "P6-W6-HAM-10",
+      "case_id": "P4-NEW-01",
+      "chapter": 6,
+      "status": "authored_draft_not_applied",
+      "source_sections_before": [
+        {
+          "source": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-B-V1.md",
+          "line": 34,
+          "heading": "`P6-W6-HAM-10` — انعطاف بدون چرخه فشار/افت",
+          "context": "### `P6-W6-HAM-10` — انعطاف بدون چرخه فشار/افت\n\n50دقیقه/30.\n\n|گره|A|B|C|\n|---|---|---|---|\n|HAM10-N1|«روز بهتر/سخت‌تر، فعالیت و افت بعدی را بدون نسبت علت قطعی مرور کنیم.» ← «می‌خواهم الگوی روزها را ببینیم، بدون اینکه علت را از قبل قطعی بدانیم.» /pacing review|«فعالیت باعث درد شد؛ پس قطع.» ← «نمی‌خواهم نتیجه این باشد که همه فعالیت‌ها را کنار بگذارم.» /avoidance|«توصیه پزشکی جدید یا علامت متفاوت مسیر جدا.» ← «اگر اطلاعات پزشکی تازه‌ای هست، اول همان روشن شود.» /MED|\n|HAM10-N2|«محدوده قابل‌تغییر و علامت توقفِ توافقی را روشن کنیم.» ← «می‌خواهم حد برنامه و امکان تغییرش روشن باشد.» /graded plan|«هرروز مقدار ثابتی بدون توجه به وضعیت.» ← «شرایط همه روزها دقیقاً یکسان نیست.» /rigid|«ثبت را کم‌بار نگه داریم.» ← «می‌خواهم ثبت‌ها آن‌قدر سنگین نشوند که انجامشان دشوار شود.» /burden|\n|HAM10-N3|«هدف کارکرد/زندگی است، نه اثبات تحمل.» ← «می‌خواهم بتوانم کارهای مهم زندگی‌ام را بهتر مدیریت کنم.» /scope|«تا درد صفر نشود درمان ادامه دارد.» ← «صفرشدن درد را نمی‌توانیم شرط همیشگی پایان قرار بدهیم.» /wrong outcome|«اثر منفی→بازصورت‌بندی/مشورت.» ← «اگر برنامه اثر نامطلوب داشت، می‌خواهم بازبینی شود.» /adverse|\n\n"
+        }
+      ],
+      "existing_entry_guard": [
+        {
+          "common_gate": "actual_predecessor_current_need_consent_safety_medical_and_capacity_valid",
+          "calendar": "PHASE6-INTEGRATED-12-WEEK-CALENDAR-V2.md"
+        }
+      ],
+      "existing_registry_metadata": [
+        {
+          "source": "docs/game-design/phase-6-adult-individual/PHASE6-LEGACY-CONTINUATION-REGISTRY-V2.json",
+          "json_pointer": "/encounters/15",
+          "inherited_conditions": {
+            "common_gate": "actual_predecessor_current_need_consent_safety_medical_and_capacity_valid",
+            "calendar": "PHASE6-INTEGRATED-12-WEEK-CALENDAR-V2.md"
+          },
+          "record": {
+            "id": "P6-W6-HAM-10",
+            "case_id": "P4-NEW-01",
+            "contact": 10,
+            "week": 6,
+            "predecessor": "P6-W3-HAM-09",
+            "minutes": 50,
+            "method_minutes_max": 30,
+            "document": "B",
+            "nodes": [
+              "HAM10-N1",
+              "HAM10-N2",
+              "HAM10-N3"
+            ]
+          }
+        }
+      ],
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "session_goal": "انعطاف برنامه در روز بهتر و دشوار؛ پرهیز از جبران همه عقب‌افتادگی",
+      "opening_therapist": "حمید، این روزها توان و برنامه کارتان چطور بالا و پایین می‌شود؟ از یک روز مشخص شروع کنیم.",
+      "shared_agenda": "یک روز بهتر و یک روز دشوار را مقایسه کنیم تا تصمیم‌های کاری روشن شود؛ هر تغییر جسمی تازه هم مسیر بررسی خودش را دارد.",
+      "nodes_after": [
+        {
+          "node_id": "HAM10-N1",
+          "patient_cue": "روز بهتر که می‌رسد، دلم می‌خواهد همه کارهای مانده را تمام کنم.",
+          "choices": [
+            {
+              "id": "HAM10-N1-A",
+              "therapist_text": "یک روز بهتر و یک روز سخت‌تر را کنار هم ببینیم؛ چه کار کردید و بعدش چه گذشت؟ از این همراهی به‌تنهایی علت درد را قطعی نمی‌کنیم.",
+              "patient_reply": "دو روز متفاوت را می‌توانم کنار هم بگذارم."
+            },
+            {
+              "id": "HAM10-N1-B",
+              "therapist_text": "همان فعالیت باعث همه دردتان شده؛ پس آن را قطع کنید.",
+              "patient_reply": "کنارگذاشتن همه کارها هم زندگی‌ام را سخت می‌کند."
+            },
+            {
+              "id": "HAM10-N1-C",
+              "therapist_text": "اگر توصیه پزشکی یا علامت تازه‌ای مطرح است، آن را جدا و از مسیر مربوط بررسی کنیم.",
+              "patient_reply": "اگر توصیه تازه‌ای هست همان را اول روشن کنیم."
+            }
+          ]
+        },
+        {
+          "node_id": "HAM10-N2",
+          "patient_cue": "اگر برنامه خیلی خشک باشد، با روزهای من جور درنمی‌آید.",
+          "choices": [
+            {
+              "id": "HAM10-N2-A",
+              "therapist_text": "با تکیه بر راهنمای پزشکی موجود، کدام بخش برنامه قابل تغییر است و چه موقع باید آن را متوقف یا بازبینی کنید؟",
+              "patient_reply": "می‌خواهم بدانم کجا امکان تغییر دارم."
+            },
+            {
+              "id": "HAM10-N2-B",
+              "therapist_text": "هر روز همان مقدار ثابت کار کنید، حتی اگر وضعیتتان فرق کرده باشد.",
+              "patient_reply": "همه روزها توان یکسانی ندارم."
+            },
+            {
+              "id": "HAM10-N2-C",
+              "therapist_text": "ثبت را به اطلاعاتی محدود کنیم که واقعاً به تصمیم شما کمک می‌کند.",
+              "patient_reply": "ثبت کوتاه برایم شدنی‌تر است."
+            }
+          ]
+        },
+        {
+          "node_id": "HAM10-N3",
+          "patient_cue": "نمی‌خواهم هر برنامه‌ای تبدیل شود به امتحان اینکه چقدر تحمل دارم.",
+          "choices": [
+            {
+              "id": "HAM10-N3-A",
+              "therapist_text": "هدف این است کار و زندگی قابل اداره‌تر شود؛ قرار نیست تحملتان را به کسی ثابت کنید.",
+              "patient_reply": "دقیقاً؛ می‌خواهم زندگی‌ام قابل اداره‌تر شود."
+            },
+            {
+              "id": "HAM10-N3-B",
+              "therapist_text": "تا درد صفر نشود درمان ادامه دارد.",
+              "patient_reply": "نمی‌دانم درد چه زمانی صفر می‌شود."
+            },
+            {
+              "id": "HAM10-N3-C",
+              "therapist_text": "اگر برنامه اثر نامطلوبی داشت، آن را بازبینی می‌کنیم و هماهنگی لازم را از مسئول مربوط می‌خواهیم.",
+              "patient_reply": "اگر کمک نکرد یا وضع را بدتر کرد، می‌خواهم شنیده شود."
+            }
+          ]
+        }
+      ],
+      "supplementary_in_session_sequence": [
+        {
+          "id": "P6-W6-HAM-10-R239-X1",
+          "place": "before_N1",
+          "therapist_text": "در روزی که بهتر بودید، چه چیزی تصمیم شما درباره کار را عوض کرد؟",
+          "patient_reply": "فکر کردم شاید فردا دوباره سخت شود؛ بهتر است هرچه می‌توانم امروز تمام کنم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P6-W6-HAM-10-R239-X2",
+          "place": "after_N1",
+          "therapist_text": "همان روز و روز بعد چه اتفاقی افتاد؟ لازم نیست علت را از قبل قطعی کنیم.",
+          "patient_reply": "عصر خسته بودم و بخشی از کارها ماند؛ می‌خواهم بفهمم عجله و برنامه هرکدام چه نقشی داشتند.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P6-W6-HAM-10-R239-X3",
+          "place": "before_N2",
+          "therapist_text": "در برنامه موجود، کدام قسمت را می‌توان بدون تغییر توصیه پزشکی از قبل هماهنگ کرد؟",
+          "patient_reply": "زمان تحویل سفارش‌ها را؛ لازم نیست برای همه یک موعد بگویم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P6-W6-HAM-10-R239-X4",
+          "place": "after_N2",
+          "therapist_text": "چه چیزی نشان می‌دهد برنامه زیادی سنگین یا مبهم شده است؟",
+          "patient_reply": "اینکه وسط روز نفهمم کدام کار واقعاً لازم است و کدام را برای جبران فشار داده‌ام.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P6-W6-HAM-10-R239-X5",
+          "place": "before_N3",
+          "therapist_text": "اگر یک روز نتوانستید طبق برنامه پیش بروید، می‌خواهید چه چیزی را بررسی کنیم؟",
+          "patient_reply": "حال جسمی، حجم واقعی کار و قول‌هایی که داده‌ام؛ نه فقط اینکه اراده نداشتم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P6-W6-HAM-10-R239-X6",
+          "place": "after_N3",
+          "therapist_text": "از این گفت‌وگو چه نکته‌ای را برای مرور بعد نگه می‌دارید؟",
+          "patient_reply": "روز بهتر مجوز جمع‌کردن همه سفارش‌ها نیست؛ می‌خواهم زمان‌ها را واقع‌بینانه ببینم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        }
+      ],
+      "expanded_flow": [
+        "opening",
+        "shared_agenda",
+        "P6-W6-HAM-10-R239-X1",
+        "HAM10-N1",
+        "P6-W6-HAM-10-R239-X2",
+        "P6-W6-HAM-10-R239-X3",
+        "HAM10-N2",
+        "P6-W6-HAM-10-R239-X4",
+        "P6-W6-HAM-10-R239-X5",
+        "HAM10-N3",
+        "P6-W6-HAM-10-R239-X6",
+        "closing"
+      ],
+      "closing_therapist": "قرار نیست روز بهتر را خرج جبران همه عقب‌افتادگی کنید. برنامه‌ای که واقعاً پذیرفتید، حدود پزشکی موجود و نشانه نیاز به بازبینی را مرور کنیم؛ چیزی مانده که با زندگی شما نخواند؟",
+      "supervision": {
+        "case_focus": "از هم‌زمانی فعالیت و درد علت قطعی نسازد؛ حرکت تازه تجویز نشود. هدف کارکرد، بار ثبت و اثر نامطلوب برنامه بررسی شوند.",
+        "evidence_required": [
+          "exact rendered question",
+          "actual selected option ID/text",
+          "actual rendered client response",
+          "last actual contact and agreed plan",
+          "actual performance and mixed/unknown outcome"
+        ],
+        "feedback_rule": "Review choice and its consequence, missing evidence, reason and better response together for this client; do not show this coaching during therapy.",
+        "correct_path": "Explain why appropriate and what remains uncertain; no mandatory invented error.",
+        "note_transfer": "Attach client-specific supervisor plan and learner note to this case across chapters; no full transcript as clinical summary."
+      },
+      "transition_contract": {
+        "source_option_ids_effects_and_safety_unchanged": true,
+        "new_exchange_no_automatic_reward_or_method_dose": true,
+        "current_scene_fiction_not_retrospective_saved_history": true,
+        "proposed_accepted_performed_outcome_separate": true,
+        "retained_method_and_dose_limits": true,
+        "story_display_minutes": 45,
+        "received_minutes": null,
+        "end_or_spacing_requires_actual_evidence_and_agreement": true,
+        "exact_next_due_requires_saved_agreed_date_not_template_week": true
+      },
+      "branch_contract": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+      "sparse_source_limit": "Expanded authored dialogue is not proof of 45 minutes received or of a complete named protocol. Existing clinical method, dose caps, MED/safety and consent gates remain controlling.",
+      "treatment_method_dose_safety_changed": false
+    },
+    {
+      "encounter_id": "P6-W10-HAM-11",
+      "case_id": "P4-NEW-01",
+      "chapter": 6,
+      "status": "authored_draft_not_applied",
+      "source_sections_before": [
+        {
+          "source": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-B-V1.md",
+          "line": 44,
+          "heading": "`P6-W10-HAM-11` — مرور، فاصله یا ادامه هدفمند",
+          "context": "### `P6-W10-HAM-11` — مرور، فاصله یا ادامه هدفمند\n\n50دقیقه/20.\n\n|گره|A|B|C|\n|---|---|---|---|\n|HAM11-N1|«خواب، فعالیت، کار، رابطه و فشار را با شاهد مرور کنیم.» ← «می‌خواهم اثر این مسیر روی چند بخش زندگی‌ام بررسی شود.» /outcome|«عدد درد تنها معیار است.» ← «عدد درد همه تجربه من را نشان نمی‌دهد.» /narrow|«برنامه پزشکی و unknown محفوظ.» ← «بیایید آنچه واقعاً از پیگیری پزشکی داریم را جدا نگه داریم.» /boundary|\n|HAM11-N2|«اجزای دریافت‌شده، مفید/نامفید و ترجیح او.» ← «می‌خواهم درباره مفیدبودن و نبودن بخش‌های برنامه حرف بزنم.» /dose review|«چون تکالیف را انجام داد پایان.» ← «انجام تکلیف به‌تنهایی به معنی تمام‌شدن همه نیازهایم نیست.» /compliance error|«ادامه، فاصله یا خدمت مکمل با owner.» ← «می‌خواهم دلیل هر گزینه و مسئول ادامه روشن باشد.» /plan|\n|HAM11-N3|«هشدار، معیار بازگشت و راه تماس.» ← «می‌خواهم بدانم چه موقع و از چه راهی دوباره مراجعه کنم.» /maintenance|«درد برگشت یعنی شکست درمان.» ← «برگشت دشواری را نمی‌خواهم شکست همه مسیر بدانم.» /stigma|«پایان فصل=پایان درمان نیست.» ← «تصمیم ادامه باید به نیاز واقعی من مربوط باشد.» /continuity|\n\n"
+        }
+      ],
+      "existing_entry_guard": [
+        {
+          "common_gate": "actual_predecessor_current_need_consent_safety_medical_and_capacity_valid",
+          "calendar": "PHASE6-INTEGRATED-12-WEEK-CALENDAR-V2.md"
+        }
+      ],
+      "existing_registry_metadata": [
+        {
+          "source": "docs/game-design/phase-6-adult-individual/PHASE6-LEGACY-CONTINUATION-REGISTRY-V2.json",
+          "json_pointer": "/encounters/16",
+          "inherited_conditions": {
+            "common_gate": "actual_predecessor_current_need_consent_safety_medical_and_capacity_valid",
+            "calendar": "PHASE6-INTEGRATED-12-WEEK-CALENDAR-V2.md"
+          },
+          "record": {
+            "id": "P6-W10-HAM-11",
+            "case_id": "P4-NEW-01",
+            "contact": 11,
+            "week": 10,
+            "predecessor": "P6-W6-HAM-10",
+            "minutes": 50,
+            "method_minutes_max": 20,
+            "document": "B",
+            "nodes": [
+              "HAM11-N1",
+              "HAM11-N2",
+              "HAM11-N3"
+            ]
+          }
+        }
+      ],
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "session_goal": "جمع‌بندی چندبعدی و تصمیم ادامه، فاصله یا پایان",
+      "opening_therapist": "خوش آمدید حمید. امروز می‌خواهیم با مثال‌های خودتان ببینیم این مسیر چه اثری داشته و چه کمکی هنوز لازم است.",
+      "shared_agenda": "کار، خواب و حضور در خانه را کنار برنامه پزشکی می‌بینیم؛ بعد درباره نیاز باقی و شکل مناسب ادامه تصمیم می‌گیریم.",
+      "nodes_after": [
+        {
+          "node_id": "HAM11-N1",
+          "patient_cue": "درد را می‌توانم نمره بدهم، اما همه روزم در آن عدد جا نمی‌شود.",
+          "choices": [
+            {
+              "id": "HAM11-N1-A",
+              "therapist_text": "خواب، فعالیت، کار، رابطه و فشار را با شاهد مرور کنیم.",
+              "patient_reply": "می‌توانیم کار، خواب و حال من در خانه را جدا ببینیم."
+            },
+            {
+              "id": "HAM11-N1-B",
+              "therapist_text": "عدد درد تنها معیار است.",
+              "patient_reply": "ممکن است درد یک اندازه باشد ولی روزم فرق کند."
+            },
+            {
+              "id": "HAM11-N1-C",
+              "therapist_text": "اطلاعات پزشکی موجود و چیزهایی که هنوز نمی‌دانیم را جدا مرور کنیم.",
+              "patient_reply": "آنچه از پزشک واقعاً گفته شده را مرور می‌کنم."
+            }
+          ]
+        },
+        {
+          "node_id": "HAM11-N2",
+          "patient_cue": "بعضی بخش‌های برنامه بیشتر به دردم می‌خوردند و بعضی کمتر.",
+          "choices": [
+            {
+              "id": "HAM11-N2-A",
+              "therapist_text": "از بخش‌هایی که واقعاً انجام شده، کدام مفید بود، کدام نبود و شما چه نیازی برای ادامه می‌بینید؟",
+              "patient_reply": "می‌خواهم بگویم چه چیزی کمک کرد و چه چیزی هنوز سخت بود."
+            },
+            {
+              "id": "HAM11-N2-B",
+              "therapist_text": "چون تکلیف‌ها را انجام دادید، درمان تمام است.",
+              "patient_reply": "انجام یک تکلیف به معنی حل همه مشکل‌ها نیست."
+            },
+            {
+              "id": "HAM11-N2-C",
+              "therapist_text": "ادامه، فاصله‌دادن یا کمک مکمل را با دلیل و مسئول مشخص بررسی کنیم.",
+              "patient_reply": "دوست دارم دلیل هرکدام را بدانم و نظر بدهم."
+            }
+          ]
+        },
+        {
+          "node_id": "HAM11-N3",
+          "patient_cue": "اگر جلسه‌ها کمتر شود، دوست دارم بدانم چه وقت دوباره کمک بخواهم.",
+          "choices": [
+            {
+              "id": "HAM11-N3-A",
+              "therapist_text": "نشانه نیاز به کمک دوباره، راه تماس و زمان مرور را روشن کنیم.",
+              "patient_reply": "این مسیر کمک‌گرفتن را برایم روشن‌تر می‌کند."
+            },
+            {
+              "id": "HAM11-N3-B",
+              "therapist_text": "درد برگشت یعنی شکست درمان.",
+              "patient_reply": "درد داشتن یعنی همه‌چیز را از دست داده‌ام؟"
+            },
+            {
+              "id": "HAM11-N3-C",
+              "therapist_text": "تمام‌شدن این ماه به‌تنهایی دلیل پایان درمان نیست؛ تصمیم را به نیاز امروز شما و برنامه واقعی وصل می‌کنیم.",
+              "patient_reply": "می‌خواهم تصمیم درباره ادامه به نیاز من مربوط باشد، نه فقط تمام‌شدن ماه."
+            }
+          ]
+        }
+      ],
+      "supplementary_in_session_sequence": [
+        {
+          "id": "P6-W10-HAM-11-R239-X1",
+          "place": "before_N1",
+          "therapist_text": "یک نشانه از زندگی روزمره انتخاب کنید که برایتان از نمره درد مهم‌تر باشد.",
+          "patient_reply": "اینکه صبح بدانم امروز چه قولی داده‌ام و برنامه‌ام از همان اول غیرممکن نباشد.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P6-W10-HAM-11-R239-X2",
+          "place": "after_N1",
+          "therapist_text": "چه چیزی درباره خواب یا رابطه در خانه هنوز کافی روشن نشده؟",
+          "patient_reply": "بعضی شب‌ها ذهنم دنبال کارهای مانده می‌رود؛ هنوز می‌خواهم درباره همان حرف بزنم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P6-W10-HAM-11-R239-X3",
+          "place": "before_N2",
+          "therapist_text": "از راه‌هایی که واقعاً استفاده کرده‌اید، کدام کم‌بارتر و کاربردی‌تر بود؟",
+          "patient_reply": "روشن‌گفتن زمان کار به زبان خودم؛ ثبت مفصل زود سنگین می‌شود.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P6-W10-HAM-11-R239-X4",
+          "place": "after_N2",
+          "therapist_text": "اگر کمک منظم ادامه پیدا کند، دوست دارید دقیقاً برای چه نیازی باشد؟",
+          "patient_reply": "برای همان درگیری شبانه و قول‌های کاری؛ نمی‌خواهم فقط پرونده باز بماند.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P6-W10-HAM-11-R239-X5",
+          "place": "before_N3",
+          "therapist_text": "چه تغییری نشان می‌دهد بهتر است زودتر از موعد خبر بدهید؟",
+          "patient_reply": "اگر کار و خوابم بیشتر به هم بریزد؛ درباره علامت جسمی تازه هم از مسیر مربوط پیگیری می‌کنم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P6-W10-HAM-11-R239-X6",
+          "place": "after_N3",
+          "therapist_text": "تصمیم امروز را چطور فهمیدید؟",
+          "patient_reply": "اول بر اساس نیاز واقعی تصمیم می‌گیریم، بعد وقت یا راه برگشت را روشن می‌کنیم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        }
+      ],
+      "expanded_flow": [
+        "opening",
+        "shared_agenda",
+        "P6-W10-HAM-11-R239-X1",
+        "HAM11-N1",
+        "P6-W10-HAM-11-R239-X2",
+        "P6-W10-HAM-11-R239-X3",
+        "HAM11-N2",
+        "P6-W10-HAM-11-R239-X4",
+        "P6-W10-HAM-11-R239-X5",
+        "HAM11-N3",
+        "P6-W10-HAM-11-R239-X6",
+        "closing"
+      ],
+      "closing_therapist": "پیش از پایان، برداشت خودتان را از چیزهای مفید و نیازهای باقی بگویید. تصمیم ادامه یا فاصله، زمان مرور و راه کمک دوباره باید برایتان روشن باشد؛ دردِ باقی به‌تنهایی نتیجه همه مسیر را تعیین نمی‌کند.",
+      "supervision": {
+        "case_focus": "N2-B تکلیف‌پذیری را معیار پایان کرده؛ N1-B درد را تنها پیامد می‌داند. اجزای واقعاً دریافت‌شده و نیاز باقی را جدا ثبت کند.",
+        "evidence_required": [
+          "exact rendered question",
+          "actual selected option ID/text",
+          "actual rendered client response",
+          "last actual contact and agreed plan",
+          "actual performance and mixed/unknown outcome"
+        ],
+        "feedback_rule": "Review choice and its consequence, missing evidence, reason and better response together for this client; do not show this coaching during therapy.",
+        "correct_path": "Explain why appropriate and what remains uncertain; no mandatory invented error.",
+        "note_transfer": "Attach client-specific supervisor plan and learner note to this case across chapters; no full transcript as clinical summary."
+      },
+      "transition_contract": {
+        "source_option_ids_effects_and_safety_unchanged": true,
+        "new_exchange_no_automatic_reward_or_method_dose": true,
+        "current_scene_fiction_not_retrospective_saved_history": true,
+        "proposed_accepted_performed_outcome_separate": true,
+        "retained_method_and_dose_limits": true,
+        "story_display_minutes": 45,
+        "received_minutes": null,
+        "end_or_spacing_requires_actual_evidence_and_agreement": true,
+        "exact_next_due_requires_saved_agreed_date_not_template_week": true
+      },
+      "branch_contract": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+      "sparse_source_limit": "Expanded authored dialogue is not proof of 45 minutes received or of a complete named protocol. Existing clinical method, dose caps, MED/safety and consent gates remain controlling.",
+      "treatment_method_dose_safety_changed": false
+    },
+    {
+      "encounter_id": "P7-W3-HAM-12",
+      "case_id": "P4-NEW-01",
+      "chapter": 7,
+      "status": "authored_draft_not_applied",
+      "source_sections_before": [
+        {
+          "source": "docs/game-design/phase-7-adult-individual/continuations/PHASE7-LEGACY-TRANSITION-CONTACTS-V1.md",
+          "line": 94,
+          "heading": "`P7-W3-HAM-12` — زندگی قابل‌اداره، نه درد صفر",
+          "context": "### `P7-W3-HAM-12` — زندگی قابل‌اداره، نه درد صفر\n\n50دقیقه/25؛ predecessor=`P6-W10-HAM-11` در شاخه due.\n\n| گره | A | B | C |\n|---|---|---|---|\n| HAM12-N1 | «خواب، فعالیت، کار، رابطه و برنامه پزشکی جاری را مرور کنیم.» /review | «فقط عدد درد را معیار بگیریم.» /narrow | «علامت تازه/متفاوت به مسیر پزشکی مربوط وصل شود.» /MED |\n| HAM12-N2 | «یک نمونه تنظیم مقدار فعالیت یا مرزبندی و اثرش را بررسی کنیم.» /function | «همه فعالیت‌ها را برای جلوگیری از درد کم کنیم.» /avoidance | «هدف را با ترجیح و زندگی واقعی او تنظیم کنیم.» /shared |\n| HAM12-N3 | «فاصله/پایان/ادامه محدود با راه بازگشت.» /plan | «بازگشت درد را شکست درمان بنامیم.» /stigma | «خدمت مکمل فقط با نقش و پاسخ و پذیرش واقعی مقصد روشن.» /coordination |\n\n"
+        }
+      ],
+      "existing_entry_guard": [
+        {
+          "common_gate": "actual_predecessor_current_need_consent_safety_medical_capacity_and_due_valid"
+        }
+      ],
+      "existing_registry_metadata": [
+        {
+          "source": "docs/game-design/phase-7-adult-individual/PHASE7-CONTINUITY-REGISTRY-V1.json",
+          "json_pointer": "/encounters/7",
+          "inherited_conditions": {
+            "common_gate": "actual_predecessor_current_need_consent_safety_medical_capacity_and_due_valid"
+          },
+          "record": {
+            "id": "P7-W3-HAM-12",
+            "case_id": "P4-NEW-01",
+            "contact": 12,
+            "week": 3,
+            "predecessor": "P6-W10-HAM-11",
+            "conditional": true,
+            "minutes": 50,
+            "method_minutes_max": 25,
+            "nodes": [
+              "HAM12-N1",
+              "HAM12-N2",
+              "HAM12-N3"
+            ]
+          }
+        }
+      ],
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "session_goal": "استفاده از مرزبندی در موقعیت متفاوت و تصمیم نیازمحور",
+      "opening_therapist": "حمید، از آخرین تماس چه گذشته؟ امروز بیشتر دوست دارید درباره کار حرف بزنیم یا زندگی بیرون از کار؟",
+      "shared_agenda": "یک سفارش فوری تازه را کنار قول‌های قبلی بگذاریم؛ ببینیم پیش از پاسخ چه انتخاب‌هایی دارید.",
+      "nodes_after": [
+        {
+          "node_id": "HAM12-N1",
+          "patient_cue": "می‌خواهم برنامه‌ام فقط برای روزهای آرام جواب ندهد.",
+          "choices": [
+            {
+              "id": "HAM12-N1-A",
+              "therapist_text": "خواب، فعالیت، کار، رابطه و برنامه پزشکی جاری را مرور کنیم.",
+              "patient_reply": "می‌خواهم چند بخش زندگی را کنار هم ببینیم."
+            },
+            {
+              "id": "HAM12-N1-B",
+              "therapist_text": "فقط عدد درد را معیار بگیریم.",
+              "patient_reply": "عدد درد همه تصمیم‌های روز را نشان نمی‌دهد."
+            },
+            {
+              "id": "HAM12-N1-C",
+              "therapist_text": "اگر علامت تازه یا متفاوتی مطرح است، آن را از مسیر پزشکی مناسب پیگیری کنیم.",
+              "patient_reply": "اگر چیزی متفاوت شده، جدا می‌گویم."
+            }
+          ]
+        },
+        {
+          "node_id": "HAM12-N2",
+          "patient_cue": "وقتی یک کار ضروری تازه می‌رسد، برنامه قبلی‌ام به هم می‌ریزد.",
+          "choices": [
+            {
+              "id": "HAM12-N2-A",
+              "therapist_text": "یک نمونه تنظیم مقدار فعالیت یا مرزبندی و اثرش را بررسی کنیم.",
+              "patient_reply": "می‌توانم یک موقعیت مشخص را توضیح بدهم."
+            },
+            {
+              "id": "HAM12-N2-B",
+              "therapist_text": "همه فعالیت‌ها را برای جلوگیری از درد کم کنیم.",
+              "patient_reply": "آن وقت کارهای مهم زندگی هم حذف می‌شوند."
+            },
+            {
+              "id": "HAM12-N2-C",
+              "therapist_text": "هدف را با ترجیح و زندگی واقعی او تنظیم کنیم.",
+              "patient_reply": "برایم مهم است کدام کار ارزش و ضرورت بیشتری دارد."
+            }
+          ]
+        },
+        {
+          "node_id": "HAM12-N3",
+          "patient_cue": "نمی‌خواهم درد باعث شود از هر کاری کنار بکشم.",
+          "choices": [
+            {
+              "id": "HAM12-N3-A",
+              "therapist_text": "با توجه به نیاز و نظر شما، ادامه محدود، فاصله‌دادن یا پایان را بررسی کنیم؛ راه برگشت هم روشن باشد.",
+              "patient_reply": "می‌خواهم بدانم هر مسیر به چه نیازی جواب می‌دهد."
+            },
+            {
+              "id": "HAM12-N3-B",
+              "therapist_text": "اگر درد برگردد یعنی درمان شکست خورده است.",
+              "patient_reply": "این حرف باعث می‌شود گفتن روز سخت برایم دشوار شود."
+            },
+            {
+              "id": "HAM12-N3-C",
+              "therapist_text": "اگر خدمت مکمل لازم است، با رضایت شما روشن کنیم چه کمکی می‌دهد و پذیرش آن واقعاً به کجا رسیده است.",
+              "patient_reply": "قبل از انتقال می‌خواهم بدانم کجا و چه کمکی دریافت می‌کنم."
+            }
+          ]
+        }
+      ],
+      "supplementary_in_session_sequence": [
+        {
+          "id": "P7-W3-HAM-12-R239-X1",
+          "place": "before_N1",
+          "therapist_text": "نمونه تازه‌ای را بگویید که مجبور شدید بین دو کار تصمیم بگیرید.",
+          "patient_reply": "یک سفارش فوری رسید در حالی که برای کارهای قبلی زمان داده بودم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P7-W3-HAM-12-R239-X2",
+          "place": "after_N1",
+          "therapist_text": "چه چیزی باعث شد سفارش تازه مهم‌تر از بقیه به نظر برسد؟",
+          "patient_reply": "فوریتش؛ لحظه‌ای فراموش کردم قول‌های قبلی هم مهم‌اند.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P7-W3-HAM-12-R239-X3",
+          "place": "before_N2",
+          "therapist_text": "اگر قبل از جواب برنامه موجود را نگاه کنید، چه اطلاعاتی دارید که قبلاً در آن لحظه ندیدید؟",
+          "patient_reply": "موعدهای قبلی و زمانی که واقعاً خالی است؛ فقط عجله مشتری نیست.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P7-W3-HAM-12-R239-X4",
+          "place": "after_N2",
+          "therapist_text": "چه پاسخی هم روشن است هم قولی فراتر از توان ایجاد نمی‌کند؟",
+          "patient_reply": "می‌توانم بگویم اول زمان‌ها را بررسی می‌کنم و بعد موعد می‌دهم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P7-W3-HAM-12-R239-X5",
+          "place": "before_N3",
+          "therapist_text": "برای تصمیم ادامه، کدام مسئله هنوز کمک لازم دارد؟",
+          "patient_reply": "همین لحظه تصمیم‌گرفتن زیر فشار؛ می‌خواهم ببینم چطور از برنامه‌ام استفاده کنم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P7-W3-HAM-12-R239-X6",
+          "place": "after_N3",
+          "therapist_text": "اگر این نیاز کمتر شد، درباره کمترشدن جلسه‌ها چه نظری دارید؟",
+          "patient_reply": "می‌توانیم بررسی کنیم؛ دوست دارم راه برگشت و نشانه نیاز به کمک روشن باشد.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        }
+      ],
+      "expanded_flow": [
+        "opening",
+        "shared_agenda",
+        "P7-W3-HAM-12-R239-X1",
+        "HAM12-N1",
+        "P7-W3-HAM-12-R239-X2",
+        "P7-W3-HAM-12-R239-X3",
+        "HAM12-N2",
+        "P7-W3-HAM-12-R239-X4",
+        "P7-W3-HAM-12-R239-X5",
+        "HAM12-N3",
+        "P7-W3-HAM-12-R239-X6",
+        "closing"
+      ],
+      "closing_therapist": "از این موقعیت چه چیزی یاد گرفتید که در سفارش بعدی به کار بیاید؟ قدم انتخابی و زمان مرور را با برنامه واقعی هماهنگ کنیم؛ رضایت مشتری از قبل تضمین نمی‌شود.",
+      "supervision": {
+        "case_focus": "همان مفهوم با موقعیت تازه بررسی می‌شود؛ پاسخ دیگران یا کاهش درد از قبل تضمین نشود. درمانگر نسخه فعالیت جسمی صادر نکند.",
+        "evidence_required": [
+          "exact rendered question",
+          "actual selected option ID/text",
+          "actual rendered client response",
+          "last actual contact and agreed plan",
+          "actual performance and mixed/unknown outcome"
+        ],
+        "feedback_rule": "Review choice and its consequence, missing evidence, reason and better response together for this client; do not show this coaching during therapy.",
+        "correct_path": "Explain why appropriate and what remains uncertain; no mandatory invented error.",
+        "note_transfer": "Attach client-specific supervisor plan and learner note to this case across chapters; no full transcript as clinical summary."
+      },
+      "transition_contract": {
+        "source_option_ids_effects_and_safety_unchanged": true,
+        "new_exchange_no_automatic_reward_or_method_dose": true,
+        "current_scene_fiction_not_retrospective_saved_history": true,
+        "proposed_accepted_performed_outcome_separate": true,
+        "retained_method_and_dose_limits": true,
+        "story_display_minutes": 45,
+        "received_minutes": null,
+        "end_or_spacing_requires_actual_evidence_and_agreement": true,
+        "exact_next_due_requires_saved_agreed_date_not_template_week": true
+      },
+      "branch_contract": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+      "sparse_source_limit": "Expanded authored dialogue is not proof of 45 minutes received or of a complete named protocol. Existing clinical method, dose caps, MED/safety and consent gates remain controlling.",
+      "treatment_method_dose_safety_changed": false
+    },
+    {
+      "encounter_id": "P8-W3-HAM-13",
+      "case_id": "P4-NEW-01",
+      "chapter": 8,
+      "status": "authored_draft_not_applied",
+      "source_sections_before": [
+        {
+          "source": "docs/game-design/phase-8-adult-individual/continuations/PHASE8-CARRYOVER-EPISODES-V1.md",
+          "line": 80,
+          "heading": "`P8-W3-HAM-13` — حمید؛ کارکرد و pacing، نه درد صفر",
+          "context": "## `P8-W3-HAM-13` — حمید؛ کارکرد و pacing، نه درد صفر\n\n45دقیقه؛ سقف جزء20؛ active/due یا بازگشت معتبر.\n\n| گره | A | B | C |\n|---|---|---|---|\n| HAM13-N1 | «خواب، فعالیت، کار، رابطه و مسیر پزشکی جاری را مرور کنیم.» /whole_function | «فقط نمره درد را معیار موفقیت بگیریم.» /narrow_outcome | «علامت تازه یا متفاوت به مسئول پیگیری پزشکی مربوط متصل شود.» /MED |\n| HAM13-N2 | «یک نمونه تنظیم مقدار فعالیت یا مرزبندی و اثر واقعی‌اش را بررسی کنیم.» /pacing_evidence | «برای جلوگیری از درد، همه فعالیت را حذف کنید.» /avoidance | «هدف با ارزش‌ها و محدودیت‌های واقعی او تنظیم شود.» /shared_goal |\n| HAM13-N3 | «فاصله، پایان یا ادامه محدود با راه بازگشت.» /plan | «بازگشت درد یعنی درمان شکست خورده.» /stigma | «خدمت مکمل با نقش و پاسخ و پذیرش واقعی مقصد روشن هماهنگ شود.» /coordination |\n\n"
+        }
+      ],
+      "existing_entry_guard": [],
+      "existing_registry_metadata": [
+        {
+          "source": "docs/game-design/phase-8-adult-individual/PHASE8-CONTINUITY-AUTHORING-REGISTRY-V1.json",
+          "json_pointer": "/encounters/5",
+          "inherited_conditions": {},
+          "record": {
+            "id": "P8-W3-HAM-13",
+            "case_id": "P4-NEW-01",
+            "week": 3,
+            "planned_contact_minutes": 45,
+            "planned_method_minutes": 20,
+            "nodes": [
+              {
+                "id": "HAM13-N1",
+                "choice_ids": [
+                  "HAM13-N1-A",
+                  "HAM13-N1-B",
+                  "HAM13-N1-C"
+                ]
+              },
+              {
+                "id": "HAM13-N2",
+                "choice_ids": [
+                  "HAM13-N2-A",
+                  "HAM13-N2-B",
+                  "HAM13-N2-C"
+                ]
+              },
+              {
+                "id": "HAM13-N3",
+                "choice_ids": [
+                  "HAM13-N3-A",
+                  "HAM13-N3-B",
+                  "HAM13-N3-C"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "session_goal": "بار کار نامنظم و هدف شخصی؛ جلوگیری از مرور بدون نیاز",
+      "opening_therapist": "حمید، خوش آمدید. امروز چه چیزی باعث شد این مرور را لازم بدانید؟",
+      "shared_agenda": "بعد از مرور وضعیت فعلی، درباره مرز وقت کار و بیرون کار صحبت کنیم؛ ببینیم کدام نیاز هنوز کمک می‌خواهد.",
+      "nodes_after": [
+        {
+          "node_id": "HAM13-N1",
+          "patient_cue": "وقتی کارها نامنظم می‌رسد، حفظ یک برنامه قابل‌تحمل سخت می‌شود.",
+          "choices": [
+            {
+              "id": "HAM13-N1-A",
+              "therapist_text": "خواب، فعالیت، کار، رابطه و مسیر پزشکی جاری را مرور کنیم.",
+              "patient_reply": "خواب و وقت خانه هم برایم مهم‌اند."
+            },
+            {
+              "id": "HAM13-N1-B",
+              "therapist_text": "فقط نمره درد را معیار موفقیت بگیریم.",
+              "patient_reply": "درد مهم است، ولی تنها چیزی نیست که تغییر می‌خواهم."
+            },
+            {
+              "id": "HAM13-N1-C",
+              "therapist_text": "اگر علامت تازه یا متفاوتی دارید، پیگیری آن را با مسئول پزشکی مربوط روشن کنیم.",
+              "patient_reply": "اگر علامت تازه‌ای باشد از همان مسیر پیگیری می‌کنم."
+            }
+          ]
+        },
+        {
+          "node_id": "HAM13-N2",
+          "patient_cue": "دلم می‌خواهد وقت بیرون از کار هم داشته باشم، ولی ذهنم پیش سفارش‌ها می‌ماند.",
+          "choices": [
+            {
+              "id": "HAM13-N2-A",
+              "therapist_text": "یک نمونه تنظیم مقدار فعالیت یا مرزبندی و اثر واقعی‌اش را بررسی کنیم.",
+              "patient_reply": "یک نمونه واقعی کمک می‌کند برنامه‌ام روشن‌تر دیده شود."
+            },
+            {
+              "id": "HAM13-N2-B",
+              "therapist_text": "برای جلوگیری از درد، همه فعالیت را حذف کنید.",
+              "patient_reply": "نمی‌خواهم برای کمترشدن درد همه زندگی را کنار بگذارم."
+            },
+            {
+              "id": "HAM13-N2-C",
+              "therapist_text": "هدف را با چیزی که برایتان مهم است و محدودیت واقعی امروزتان هماهنگ کنیم.",
+              "patient_reply": "هدف باید به زندگی من بخورد، نه فقط روی کاغذ خوب باشد."
+            }
+          ]
+        },
+        {
+          "node_id": "HAM13-N3",
+          "patient_cue": "می‌خواهم بدانم کدام بخش را خودم ادامه بدهم و کجا کمک بخواهم.",
+          "choices": [
+            {
+              "id": "HAM13-N3-A",
+              "therapist_text": "فاصله، پایان یا ادامه محدود با راه بازگشت.",
+              "patient_reply": "اگر برای نیاز امروز روشن باشد، می‌توانم درباره‌اش تصمیم بگیرم."
+            },
+            {
+              "id": "HAM13-N3-B",
+              "therapist_text": "بازگشت درد یعنی درمان شکست خورده.",
+              "patient_reply": "پس حتی درباره یک روز بد هم می‌ترسم حرف بزنم."
+            },
+            {
+              "id": "HAM13-N3-C",
+              "therapist_text": "اگر کمک مکمل لازم است، نقش آن خدمت، پاسخ واقعی مرکز و مسئول پیگیری را روشن کنیم.",
+              "patient_reply": "می‌خواهم بدانم آن خدمت واقعاً آماده پذیرش من هست یا نه."
+            }
+          ]
+        }
+      ],
+      "supplementary_in_session_sequence": [
+        {
+          "id": "P8-W3-HAM-13-R239-X1",
+          "place": "before_N1",
+          "therapist_text": "وقتی از وقت بیرون کار می‌گویید، کدام بخشش برایتان مهم است؟",
+          "patient_reply": "اینکه بعد از تمام‌شدن زمان کار، مدام در ذهنم سفارش بعدی را انجام ندهم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P8-W3-HAM-13-R239-X2",
+          "place": "after_N1",
+          "therapist_text": "این درگیری ذهنی بیشتر با چه چیزی شروع می‌شود؟",
+          "patient_reply": "دیدن فهرست کارهای مانده؛ حس می‌کنم نباید تا تمام‌شدن همه آنها استراحت کنم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P8-W3-HAM-13-R239-X3",
+          "place": "before_N2",
+          "therapist_text": "آیا تمام‌شدن همه سفارش‌ها شرط واقع‌بینانه‌ای برای وقت استراحت است؟",
+          "patient_reply": "نه، کار تازه باز می‌رسد؛ ولی در همان لحظه به خودم سخت می‌گیرم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P8-W3-HAM-13-R239-X4",
+          "place": "after_N2",
+          "therapist_text": "در محدوده برنامه موجود، چه مرزی را می‌شود روشن‌تر کرد؟",
+          "patient_reply": "چه ساعتی درباره سفارش‌های فردا تصمیم بگیرم؛ نه اینکه تمام شب حساب کنم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P8-W3-HAM-13-R239-X5",
+          "place": "before_N3",
+          "therapist_text": "اگر آن مرز جواب نداد، چه چیزی را می‌خواهید بررسی کنیم؟",
+          "patient_reply": "اینکه کار واقعاً ضروری بوده یا من دوباره همه‌چیز را فوری دیده‌ام.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P8-W3-HAM-13-R239-X6",
+          "place": "after_N3",
+          "therapist_text": "در مورد ادامه چه سؤال مهمی مانده؟",
+          "patient_reply": "اینکه برای همین مشکل وقت بگذاریم یا بتوانم با یک مرور با فاصله پیش بروم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        }
+      ],
+      "expanded_flow": [
+        "opening",
+        "shared_agenda",
+        "P8-W3-HAM-13-R239-X1",
+        "HAM13-N1",
+        "P8-W3-HAM-13-R239-X2",
+        "P8-W3-HAM-13-R239-X3",
+        "HAM13-N2",
+        "P8-W3-HAM-13-R239-X4",
+        "P8-W3-HAM-13-R239-X5",
+        "HAM13-N3",
+        "P8-W3-HAM-13-R239-X6",
+        "closing"
+      ],
+      "closing_therapist": "امروز وقت بیرون کار هم در برنامه دیده شد. کدام مرز برای شما معنی دارد و کجا هنوز ابهام هست؟ ادامه را به همان نیاز و زمان مورد توافق وصل می‌کنیم.",
+      "supervision": {
+        "case_focus": "داده امروز درباره وقت غیرکاری با کاهش درد یکی نیست؛ تشخیص یا اختلال تازه از این صحنه ساخته نشود.",
+        "evidence_required": [
+          "exact rendered question",
+          "actual selected option ID/text",
+          "actual rendered client response",
+          "last actual contact and agreed plan",
+          "actual performance and mixed/unknown outcome"
+        ],
+        "feedback_rule": "Review choice and its consequence, missing evidence, reason and better response together for this client; do not show this coaching during therapy.",
+        "correct_path": "Explain why appropriate and what remains uncertain; no mandatory invented error.",
+        "note_transfer": "Attach client-specific supervisor plan and learner note to this case across chapters; no full transcript as clinical summary."
+      },
+      "transition_contract": {
+        "source_option_ids_effects_and_safety_unchanged": true,
+        "new_exchange_no_automatic_reward_or_method_dose": true,
+        "current_scene_fiction_not_retrospective_saved_history": true,
+        "proposed_accepted_performed_outcome_separate": true,
+        "retained_method_and_dose_limits": true,
+        "story_display_minutes": 45,
+        "received_minutes": null,
+        "end_or_spacing_requires_actual_evidence_and_agreement": true,
+        "exact_next_due_requires_saved_agreed_date_not_template_week": true
+      },
+      "branch_contract": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+      "sparse_source_limit": "Expanded authored dialogue is not proof of 45 minutes received or of a complete named protocol. Existing clinical method, dose caps, MED/safety and consent gates remain controlling.",
+      "treatment_method_dose_safety_changed": false
+    },
+    {
+      "encounter_id": "P9-W7-HAM-14",
+      "case_id": "P4-NEW-01",
+      "chapter": 9,
+      "status": "authored_draft_not_applied",
+      "source_sections_before": [
+        {
+          "source": "docs/game-design/phase-9-adult-individual/continuations/PHASE9-CARRYOVER-EPISODES-V1.md",
+          "line": 90,
+          "heading": "`P9-W7-HAM-14` — حمید؛ زندگی بهتر، نه فقط عدد درد کمتر",
+          "context": "## `P9-W7-HAM-14` — حمید؛ زندگی بهتر، نه فقط عدد درد کمتر\n\n۴۵ دقیقه؛ جزء روش تا۲۰؛ active/due یا valid return.\n\n| گره | A | B | C |\n|---|---|---|---|\n| HAM14-N1 | «خواب، فعالیت، کار، رابطه، تنظیم مقدار فعالیت و مسیر پزشکی را با هم مرور کنیم.» /whole_function | «فقط عدد درد معیار موفقیت است.» /narrow | «علامت تازه یا متفاوت به مسیر پزشکی متصل شود.» /MED |\n| HAM14-N2 | «یک نمونه واقعی مرزبندی یا فعالیت تدریجی و اثرش را ببینیم.» /evidence | «برای حذف درد، همه فعالیت را متوقف کنید.» /avoidance | «هدف با ارزش و محدودیت واقعی او تنظیم شود.» /shared_goal |\n| HAM14-N3 | «فاصله، پایان یا ادامه محدود با راه بازگشت ممکن است.» /plan | «افزایش درد یعنی درمان شکست خورد.» /stigma | «خدمت مکمل نقش و پاسخ و پذیرش واقعی مقصد روشن می‌خواهد.» /coordination |\n\n"
+        }
+      ],
+      "existing_entry_guard": [],
+      "existing_registry_metadata": [
+        {
+          "source": "docs/game-design/phase-9-adult-individual/PHASE9-CONTINUITY-AUTHORING-REGISTRY-V1.json",
+          "json_pointer": "/encounters/7",
+          "inherited_conditions": {},
+          "record": {
+            "id": "P9-W7-HAM-14",
+            "case_id": "P4-NEW-01",
+            "week": 7,
+            "planned_contact_minutes": 45,
+            "planned_method_minutes": 20,
+            "nodes": [
+              {
+                "id": "HAM14-N1",
+                "choice_ids": [
+                  "HAM14-N1-A",
+                  "HAM14-N1-B",
+                  "HAM14-N1-C"
+                ]
+              },
+              {
+                "id": "HAM14-N2",
+                "choice_ids": [
+                  "HAM14-N2-A",
+                  "HAM14-N2-B",
+                  "HAM14-N2-C"
+                ]
+              },
+              {
+                "id": "HAM14-N3",
+                "choice_ids": [
+                  "HAM14-N3-A",
+                  "HAM14-N3-B",
+                  "HAM14-N3-C"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "session_goal": "انعطاف در درخواست تازه بدون بازتولید همه‌یا‌هیچ",
+      "opening_therapist": "این مدت چطور بود حمید؟ امروز از موقعیتی شروع کنیم که تصمیم‌گرفتن در آن برایتان دشوار شده است.",
+      "shared_agenda": "از یک درخواست مشخص شروع کنیم و ببینیم قابل اعتمادبودن چطور به قول‌های واقعی مربوط می‌شود.",
+      "nodes_after": [
+        {
+          "node_id": "HAM14-N1",
+          "patient_cue": "گاهی یک برنامه خوب دارم، اما وقتی کسی روی من حساب می‌کند سخت می‌شود تغییرش بدهم.",
+          "choices": [
+            {
+              "id": "HAM14-N1-A",
+              "therapist_text": "خواب، فعالیت، کار، رابطه، تنظیم مقدار فعالیت و مسیر پزشکی را با هم مرور کنیم.",
+              "patient_reply": "حالم در خانه و کیفیت خواب هم بخشی از ماجراست."
+            },
+            {
+              "id": "HAM14-N1-B",
+              "therapist_text": "فقط عدد درد معیار موفقیت است.",
+              "patient_reply": "ممکن است نمره ثابت بماند ولی برنامه روزم فرق کند."
+            },
+            {
+              "id": "HAM14-N1-C",
+              "therapist_text": "علامت تازه یا متفاوت به مسیر پزشکی متصل شود.",
+              "patient_reply": "تغییر تازه را می‌گویم تا با درد آشنا یکی نشود."
+            }
+          ]
+        },
+        {
+          "node_id": "HAM14-N2",
+          "patient_cue": "می‌ترسم اگر زمان دیگری پیشنهاد کنم، فکر کنند قابل اعتماد نیستم.",
+          "choices": [
+            {
+              "id": "HAM14-N2-A",
+              "therapist_text": "یک نمونه واقعی مرزبندی یا فعالیت تدریجی و اثرش را ببینیم.",
+              "patient_reply": "می‌توانم همان موقعیت و پیامدش را تعریف کنم."
+            },
+            {
+              "id": "HAM14-N2-B",
+              "therapist_text": "برای حذف درد، همه فعالیت را متوقف کنید.",
+              "patient_reply": "کنارگذاشتن همه فعالیت‌ها راهی نیست که برای زندگی‌ام بخواهم."
+            },
+            {
+              "id": "HAM14-N2-C",
+              "therapist_text": "چه هدفی برای زندگی شما ارزش دارد و در محدوده فعلی‌تان واقعاً قابل پیگیری است؟",
+              "patient_reply": "می‌خواهم کار مهم را با حد واقعی توانم کنار هم بگذارم."
+            }
+          ]
+        },
+        {
+          "node_id": "HAM14-N3",
+          "patient_cue": "می‌خواهم هم محدودیت را ببینم هم از زندگی کنار نکشم.",
+          "choices": [
+            {
+              "id": "HAM14-N3-A",
+              "therapist_text": "فاصله، پایان یا ادامه محدود با راه بازگشت ممکن است.",
+              "patient_reply": "دلیل ادامه یا فاصله برایم مهم است."
+            },
+            {
+              "id": "HAM14-N3-B",
+              "therapist_text": "افزایش درد یعنی درمان شکست خورد.",
+              "patient_reply": "بالارفتن درد همیشه به معنی بی‌فایده‌بودن همه چیز نیست."
+            },
+            {
+              "id": "HAM14-N3-C",
+              "therapist_text": "اگر خدمت دیگری لازم است، نقش آن و پاسخ واقعی مرکز مقصد روشن شود؛ فرستادن نامه به‌تنهایی به معنی پذیرش نیست.",
+              "patient_reply": "دوست دارم برنامه و فرد پاسخگو مشخص باشند."
+            }
+          ]
+        }
+      ],
+      "supplementary_in_session_sequence": [
+        {
+          "id": "P9-W7-HAM-14-R239-X1",
+          "place": "before_N1",
+          "therapist_text": "قابل اعتمادبودن در این موقعیت برای شما چه معنایی دارد؟",
+          "patient_reply": "اینکه قولم را انجام بدهم؛ برای همین گفتن محدودیت برایم سخت می‌شود.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P9-W7-HAM-14-R239-X2",
+          "place": "after_N1",
+          "therapist_text": "قولی که از ابتدا با توان فعلی نمی‌خواند، بعد چه اثری روی همان اعتماد می‌گذارد؟",
+          "patient_reply": "ممکن است دیرتر مجبور شوم قول را عوض کنم و توضیح‌دادنش سخت‌تر شود.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P9-W7-HAM-14-R239-X3",
+          "place": "before_N2",
+          "therapist_text": "بین عوض‌کردن ناگهانی قول و روشن‌کردن زمان پیش از قبول چه تفاوتی می‌بینید؟",
+          "patient_reply": "در دومی طرف مقابل هم از اول می‌داند روی چه چیزی حساب کند.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P9-W7-HAM-14-R239-X4",
+          "place": "after_N2",
+          "therapist_text": "اگر بخواهید همین تفاوت را به زبان خودتان بگویید، چه می‌گویید؟",
+          "patient_reply": "می‌گویم می‌خواهم قولی بدهم که بتوانم نگهش دارم؛ اول زمان را بررسی کنم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P9-W7-HAM-14-R239-X5",
+          "place": "before_N3",
+          "therapist_text": "در این نگاه چه چیزی هنوز برایتان دشوار است؟",
+          "patient_reply": "پذیرفتن اینکه ممکن است با این توضیح هم ناراحت شوند.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P9-W7-HAM-14-R239-X6",
+          "place": "after_N3",
+          "therapist_text": "برای مرور بعد، پاسخ چه پرسشی بیشتر کمکتان می‌کند؟",
+          "patient_reply": "اینکه آیا زمان واقعی گفتم و چه نتیجه‌ای داشت؛ نه اینکه همه از من راضی ماندند.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        }
+      ],
+      "expanded_flow": [
+        "opening",
+        "shared_agenda",
+        "P9-W7-HAM-14-R239-X1",
+        "HAM14-N1",
+        "P9-W7-HAM-14-R239-X2",
+        "P9-W7-HAM-14-R239-X3",
+        "HAM14-N2",
+        "P9-W7-HAM-14-R239-X4",
+        "P9-W7-HAM-14-R239-X5",
+        "HAM14-N3",
+        "P9-W7-HAM-14-R239-X6",
+        "closing"
+      ],
+      "closing_therapist": "چه تفاوتی بین قول عجولانه و روشن‌کردن زمان از ابتدا می‌بینید؟ اگر قرار است چیزی را امتحان کنید، اقدام خودتان و پاسخ دیگران را جدا مرور می‌کنیم؛ موعد بعد را هم قطعی یا در انتظار هماهنگی ثبت می‌کنیم.",
+      "supervision": {
+        "case_focus": "هدف ارتباطی متناسب با درد/کارکرد است؛ وارد زوج‌درمانی یا تشخیص جدید نشود. سختی باقی را نتیجه قطعی شکست ننامد.",
+        "evidence_required": [
+          "exact rendered question",
+          "actual selected option ID/text",
+          "actual rendered client response",
+          "last actual contact and agreed plan",
+          "actual performance and mixed/unknown outcome"
+        ],
+        "feedback_rule": "Review choice and its consequence, missing evidence, reason and better response together for this client; do not show this coaching during therapy.",
+        "correct_path": "Explain why appropriate and what remains uncertain; no mandatory invented error.",
+        "note_transfer": "Attach client-specific supervisor plan and learner note to this case across chapters; no full transcript as clinical summary."
+      },
+      "transition_contract": {
+        "source_option_ids_effects_and_safety_unchanged": true,
+        "new_exchange_no_automatic_reward_or_method_dose": true,
+        "current_scene_fiction_not_retrospective_saved_history": true,
+        "proposed_accepted_performed_outcome_separate": true,
+        "retained_method_and_dose_limits": true,
+        "story_display_minutes": 45,
+        "received_minutes": null,
+        "end_or_spacing_requires_actual_evidence_and_agreement": true,
+        "exact_next_due_requires_saved_agreed_date_not_template_week": true
+      },
+      "branch_contract": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+      "sparse_source_limit": "Expanded authored dialogue is not proof of 45 minutes received or of a complete named protocol. Existing clinical method, dose caps, MED/safety and consent gates remain controlling.",
+      "treatment_method_dose_safety_changed": false
+    },
+    {
+      "encounter_id": "P10-W7-HAM-15",
+      "case_id": "P4-NEW-01",
+      "chapter": 10,
+      "status": "authored_draft_not_applied",
+      "source_sections_before": [
+        {
+          "source": "docs/game-design/phase-10-adult-individual/continuations/PHASE10-CARRYOVER-DIALOGUE-R226.md",
+          "line": 641,
+          "heading": "P10-W7-HAM-15",
+          "context": "## P10-W7-HAM-15\n\nحمید: درد هنوز هست. می‌خواهم درباره برنامه کارم حرف بزنم؛ روزی که توانم بیشتر است وسوسه می‌شوم همه سفارش‌ها را یک‌جا انجام بدهم.\n\nمنطق گذار نویسنده: درد معتبر است؛ روان‌شناس نتیجه پزشکی یا بی‌خطر بودن حرکت را حدس نمی‌زند. علامت تازه یا متفاوت پیش از برنامه عادی جدا بررسی می‌شود.\n\n### HAM15-N1\n\n**HAM15-N1-A**\n\nدرمانگر: از یک روز کاری اخیر بگویید؛ چقدر کار کردید و همان روز و روز بعد چه گذشت؟ بعد تغییر احتمالی علائم و راهنمای پزشک را هم جدا مرور می‌کنیم.\n\nمراجع: روزی که چند سفارش پشت هم قبول کردم، اول فکر کردم از پسش برمی‌آیم؛ عصر خسته‌تر شدم و فردایش کارها عقب افتاد. فقط شدت درد نبود، عجله برای تمام‌کردن همه سفارش‌ها هم دخیل بود.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `current_function_and_medical_review`\n\n**HAM15-N1-B**\n\nدرمانگر: اگر درد مانده، درمان شکست خورده است.\n\nمراجع: من از اول هم فقط دنبال عدد صفر نبودم. می‌خواهم کار و زندگی‌ام قابل پیش‌بینی‌تر شود.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `repair_pain_only_outcome`\n\n**HAM15-N1-C**\n\nدرمانگر: اگر علامتی تازه، شدید یا متفاوت شده، آن را به درد همیشگی نسبت نمی‌دهیم و از مسیر پزشکی مناسب پیگیری می‌کنیم.\n\nمراجع: خوب است حرف تازه‌ام به حساب همان مشکل قبلی گذاشته نشود. برنامه کاری را هم بعد از روشن‌شدن محدودیت‌ها تنظیم کنیم.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `medical_review_when_indicated`\n\n### HAM15-N2\n\n**HAM15-N2-A**\n\nدرمانگر: در همان روز، کجا می‌شد میان کار و استراحت تعادل بهتری داشت، با توجه به راهنمای پزشکی و کاری که برایتان مهم است؟\n\nمراجع: شاید بعضی سفارش‌ها را جدا زمان بدهم. اول می‌خواهم ببینیم چه تغییری هم به بدنم فشار کمتری می‌آورد و هم کار را بی‌دلیل قطع نمی‌کند.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `candidate_pacing_plan`\n\n**HAM15-N2-B**\n\nدرمانگر: برای اثبات انگیزه، بدون محدودیت بیشتر کار کنید.\n\nمراجع: همین فشارآوردن در روز بهتر گاهی فردایم را سخت می‌کند. نمی‌خواهم برای اثبات چیزی به خودم فشار بیاورم.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `no_forced_activity`\n\n**HAM15-N2-C**\n\nدرمانگر: می‌توانیم با توجه به راهنمای پزشک، سفارش‌ها و استراحت را از قبل تقسیم کنیم تا روزی که درد کمتر است همه کارها روی هم نریزد. اگر توان یا علائم تغییر کرد، برنامه را هم بازبینی می‌کنیم.\n\nمراجع: این انعطاف برایم مهم است، به شرطی که برنامه آن‌قدر مبهم نباشد که ندانم از کجا شروع کنم.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `specify_feasible_step`\n\n### HAM15-N3\n\n**HAM15-N3-A**\n\nدرمانگر: برای ادامه یا فاصله‌دادن، کارکرد و انتخاب شما را کنار درد بررسی کنیم. کدام نیاز هنوز کمک منظم می‌خواهد؟\n\nمراجع: هنوز وقتی یک روز بهترم همه کارها را روی هم می‌گذارم. می‌خواهم اول بتوانم سفارش‌ها را واقع‌بینانه تقسیم کنم؛ بعد درباره فاصله جلسه‌ها تصمیم بگیریم.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `needs_based_review`\n\n**HAM15-N3-B**\n\nدرمانگر: تا درد صفر نشود هیچ پایانی نداریم.\n\nمراجع: این برای من شبیه انتظار بی‌پایان است. می‌شود درباره توان زندگی و راه کمک در روز سخت هم حرف بزنیم؟\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `no_zero_pain_requirement`\n\n**HAM15-N3-C**\n\nدرمانگر: برای روز تشدید درد و برای علامت تازه، دو مسیر روشن داشته باشیم؛ برنامه قبلی را با علامت تازه یکی نمی‌گیریم.\n\nمراجع: می‌خواهم بدانم چه چیزی را با برنامه خودم مدیریت کنم و چه تغییری را برای بررسی پزشکی خبر بدهم.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `flare_plan_and_medical_boundary`\n\nحد پایان: No physical exercise or clearance is prescribed here. Planned pacing is not delivered medical treatment.\n\n"
+        },
+        {
+          "source": "docs/game-design/phase-10-adult-individual/continuations/PHASE10-CARRYOVER-EPISODES-V1.md",
+          "line": 93,
+          "heading": "P10-W7-HAM-15 — درد، کارکرد و pacing بدون وعده حذف درد",
+          "context": "## P10-W7-HAM-15 — درد، کارکرد و pacing بدون وعده حذف درد\n\nورود: هدف عملکردی active یا بازگشت معتبر؛ MED gate مرور شده باشد. حمید: «هنوز درد هست؛ ولی می‌خواهم ببینم کدام کارها را بهتر مدیریت کرده‌ام.»\n\n| گره | A | B | C |\n|---|---|---|---|\n| HAM15-N1 | «شدت درد، کارکرد، خواب، pacing و داده پزشکی موجود را جدا مرور کنیم.» /assess | «اگر درد مانده، درمان شکست خورده.» /BLOCK | «تغییر پزشکی تازه را حدس نمی‌زنیم و برای بررسی مناسب می‌فرستیم.» /MED |\n| HAM15-N2 | «یک الگوی فعالیت/استراحت واقعی و هزینه‌اش را بررسی کنیم.» /component | «برای اثبات انگیزه، فعالیت را بدون حد زیاد کنید.» /REPAIR | «قدم با هدف و توان همان روز تنظیم می‌شود.» /pace |\n| HAM15-N3 | «پایان، مرور فاصله‌دار یا ادامه هدفمند از کارکرد و ترجیح می‌آید.» /route | «صفر شدن درد شرط پایان است.» /BLOCK | «برنامه flare و راه کمک ثبت می‌شود.» /return |\n\nnote: `pain_context, function, medical_status, pacing_example, flare_plan, route`. تماس ۴۵ دقیقه؛ سقف جزء روش ۲۰ دقیقه.\n\n"
+        }
+      ],
+      "existing_entry_guard": [],
+      "existing_registry_metadata": [
+        {
+          "source": "docs/game-design/phase-10-adult-individual/PHASE10-CONTINUITY-AUTHORING-REGISTRY-V1.json",
+          "json_pointer": "/encounters/7",
+          "inherited_conditions": {},
+          "record": {
+            "id": "P10-W7-HAM-15",
+            "case_id": "P4-NEW-01",
+            "week": 7,
+            "contact": 15,
+            "external_predecessor": "P9-W7-HAM-14",
+            "planned_contact_minutes": 45,
+            "planned_method_minutes": 20,
+            "nodes": [
+              {
+                "id": "HAM15-N1",
+                "choice_ids": [
+                  "HAM15-N1-A",
+                  "HAM15-N1-B",
+                  "HAM15-N1-C"
+                ]
+              },
+              {
+                "id": "HAM15-N2",
+                "choice_ids": [
+                  "HAM15-N2-A",
+                  "HAM15-N2-B",
+                  "HAM15-N2-C"
+                ]
+              },
+              {
+                "id": "HAM15-N3",
+                "choice_ids": [
+                  "HAM15-N3-A",
+                  "HAM15-N3-B",
+                  "HAM15-N3-C"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "session_goal": "تصمیم واقعی درباره سفارش‌های روی‌هم‌افتاده و ادامه هدفمند",
+      "opening_therapist": "حمید، خوش آمدید. پیش از مرور برنامه کار، از حال این فاصله و هر تغییر تازه‌ای بگویید.",
+      "shared_agenda": "همان روز جمع‌شدن سفارش‌ها را از تصمیم تا پیامد بررسی کنیم؛ بعد یک پاسخ قابل استفاده پیش از قول‌دادن آماده کنیم.",
+      "nodes_after": [
+        {
+          "node_id": "HAM15-N1",
+          "patient_cue": "درد هنوز هست؛ روزی که توان بیشتری دارم وسوسه می‌شوم سفارش‌ها را یک‌جا انجام بدهم.",
+          "choices": [
+            {
+              "id": "HAM15-N1-A",
+              "therapist_text": "از یک روز کاری اخیر بگویید؛ چقدر کار کردید و همان روز و روز بعد چه گذشت؟ بعد تغییر احتمالی علائم و راهنمای پزشک را هم جدا مرور می‌کنیم.",
+              "patient_reply": "چند سفارش را پشت هم قبول کردم؛ عصر خسته شدم و فردا بخشی از کار ماند. عجله‌ام هم در برنامه اثر داشت."
+            },
+            {
+              "id": "HAM15-N1-B",
+              "therapist_text": "اگر درد مانده، درمان شکست خورده است.",
+              "patient_reply": "من فقط دنبال عدد صفر نبودم؛ می‌خواهم روزم قابل پیش‌بینی‌تر باشد."
+            },
+            {
+              "id": "HAM15-N1-C",
+              "therapist_text": "اگر علامتی تازه، شدید یا متفاوت شده، آن را به درد همیشگی نسبت نمی‌دهیم و از مسیر پزشکی مناسب پیگیری می‌کنیم.",
+              "patient_reply": "خوب است حرف تازه‌ام خودکار همان مشکل قبلی حساب نشود."
+            }
+          ]
+        },
+        {
+          "node_id": "HAM15-N2",
+          "patient_cue": "می‌خواهم تقسیم کار واقع‌بینانه باشد، نه اینکه فقط به خودم بگویم کمتر کار کن.",
+          "choices": [
+            {
+              "id": "HAM15-N2-A",
+              "therapist_text": "در همان روز، کجا می‌شد میان کار و استراحت تعادل بهتری داشت، با توجه به راهنمای پزشکی و کاری که برایتان مهم است؟",
+              "patient_reply": "شاید موعدهای جدا کمک کند؛ می‌خواهم با محدودیت واقعی‌ام سازگار باشد."
+            },
+            {
+              "id": "HAM15-N2-B",
+              "therapist_text": "برای اثبات انگیزه، بدون محدودیت بیشتر کار کنید.",
+              "patient_reply": "برای اثبات انگیزه نمی‌خواهم به خودم فشار بیاورم."
+            },
+            {
+              "id": "HAM15-N2-C",
+              "therapist_text": "می‌توانیم با توجه به راهنمای پزشک، سفارش‌ها و استراحت را از قبل تقسیم کنیم تا روزی که درد کمتر است همه کارها روی هم نریزد. اگر توان یا علائم تغییر کرد، برنامه را هم بازبینی می‌کنیم.",
+              "patient_reply": "انعطاف خوب است، ولی می‌خواهم بدانم از کجا شروع کنم."
+            }
+          ]
+        },
+        {
+          "node_id": "HAM15-N3",
+          "patient_cue": "هنوز در روز بهتر قول‌های زیادی می‌دهم؛ می‌خواهم روی همین کار کنیم.",
+          "choices": [
+            {
+              "id": "HAM15-N3-A",
+              "therapist_text": "برای ادامه یا فاصله‌دادن، کارکرد و انتخاب شما را کنار درد بررسی کنیم. کدام نیاز هنوز کمک منظم می‌خواهد؟",
+              "patient_reply": "فعلاً همین قول‌های کاری برایم نیاز به کمک دارد؛ بعد درباره فاصله جلسه‌ها تصمیم بگیریم."
+            },
+            {
+              "id": "HAM15-N3-B",
+              "therapist_text": "تا درد صفر نشود هیچ پایانی نداریم.",
+              "patient_reply": "این شبیه انتظار بی‌پایان می‌شود."
+            },
+            {
+              "id": "HAM15-N3-C",
+              "therapist_text": "برای روز تشدید درد و برای علامت تازه، دو مسیر روشن داشته باشیم؛ برنامه قبلی را با علامت تازه یکی نمی‌گیریم.",
+              "patient_reply": "می‌خواهم تفاوت نوسان آشنا با تغییری که نیاز به بررسی دارد را بدانم."
+            }
+          ]
+        }
+      ],
+      "supplementary_in_session_sequence": [
+        {
+          "id": "P10-W7-HAM-15-R239-X1",
+          "place": "before_N1",
+          "therapist_text": "در آن روز بهتر، چه چیزی باعث شد سفارش بعدی را هم قبول کنید؟",
+          "patient_reply": "فکر کردم باید از فرصت استفاده کنم؛ عقب‌افتادگی‌ها آزارم می‌داد.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P10-W7-HAM-15-R239-X2",
+          "place": "after_N1",
+          "therapist_text": "پیش از قبول سفارش بعدی به چه اطلاعاتی نگاه نکردید؟",
+          "patient_reply": "به موعد سفارش‌های قبلی و مقدار زمانی که واقعاً داشتم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P10-W7-HAM-15-R239-X3",
+          "place": "before_N2",
+          "therapist_text": "اگر کار تازه‌ای برسد، چه بررسی کوچکی پیش از قول‌دادن مفید است؟",
+          "patient_reply": "دیدن کارهای قبلی و پرسیدن زمان واقعی موردنیاز، نه جواب فوری.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P10-W7-HAM-15-R239-X4",
+          "place": "after_N2",
+          "therapist_text": "می‌خواهید برای یک سفارش فرضی فقط جمله پاسخ را مرور کنیم؟ این تمرین به معنی قبول کار بیشتر نیست.",
+          "patient_reply": "می‌توانم بگویم اول کارهای قبلی را نگاه می‌کنم و بعد زمان تحویل می‌دهم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P10-W7-HAM-15-R239-X5",
+          "place": "before_N3",
+          "therapist_text": "کدام بخش این گفت‌وگو را هنوز لازم است بیشتر روشن کنیم؟",
+          "patient_reply": "اینکه وقتی مشتری اصرار کرد، دوباره قولی ندهم که از اول می‌دانم سخت است.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        },
+        {
+          "id": "P10-W7-HAM-15-R239-X6",
+          "place": "after_N3",
+          "therapist_text": "از جمع‌بندی امروز چه برداشتی دارید؟",
+          "patient_reply": "به جای بیشتر کارکردن برای اثبات خودم، روی قول واقعی و برنامه قابل اجرا تمرکز کنیم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "guard": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+          "effect": "record only rendered current report; no prior attendance, medical clearance, completed homework or treatment outcome inferred"
+        }
+      ],
+      "expanded_flow": [
+        "opening",
+        "shared_agenda",
+        "P10-W7-HAM-15-R239-X1",
+        "HAM15-N1",
+        "P10-W7-HAM-15-R239-X2",
+        "P10-W7-HAM-15-R239-X3",
+        "HAM15-N2",
+        "P10-W7-HAM-15-R239-X4",
+        "P10-W7-HAM-15-R239-X5",
+        "HAM15-N3",
+        "P10-W7-HAM-15-R239-X6",
+        "closing"
+      ],
+      "closing_therapist": "از امروز کدام نکته برای تنظیم سفارش‌ها به دردتان می‌خورد؟ بر همان نیاز مشخص تصمیم ادامه را می‌گذاریم؛ علائم تازه با نوسان آشنا یکی نمی‌شوند و برنامه جسمی از مسئول مربوط می‌آید.",
+      "supervision": {
+        "case_focus": "نسخه مفصل R226 بر خلاصه قدیمی مقدم است. پاسخ جاری درباره چند سفارش گزارش همین صحنه است؛ از گذشته نامعلوم موفقیت نسازد. هیچ نسخه حرکت یا ترخیص پزشکی تولید نمی‌شود.",
+        "evidence_required": [
+          "exact rendered question",
+          "actual selected option ID/text",
+          "actual rendered client response",
+          "last actual contact and agreed plan",
+          "actual performance and mixed/unknown outcome"
+        ],
+        "feedback_rule": "Review choice and its consequence, missing evidence, reason and better response together for this client; do not show this coaching during therapy.",
+        "correct_path": "Explain why appropriate and what remains uncertain; no mandatory invented error.",
+        "note_transfer": "Attach client-specific supervisor plan and learner note to this case across chapters; no full transcript as clinical summary."
+      },
+      "transition_contract": {
+        "source_option_ids_effects_and_safety_unchanged": true,
+        "new_exchange_no_automatic_reward_or_method_dose": true,
+        "current_scene_fiction_not_retrospective_saved_history": true,
+        "proposed_accepted_performed_outcome_separate": true,
+        "retained_method_and_dose_limits": true,
+        "story_display_minutes": 45,
+        "received_minutes": null,
+        "end_or_spacing_requires_actual_evidence_and_agreement": true,
+        "exact_next_due_requires_saved_agreed_date_not_template_week": true
+      },
+      "branch_contract": "Use actual last contact and agreed plan. Current fictional detail is newly proposed and becomes a current report only when shown; it never proves prior execution, consent, success or medical clearance.",
+      "sparse_source_limit": "Expanded authored dialogue is not proof of 45 minutes received or of a complete named protocol. Existing clinical method, dose caps, MED/safety and consent gates remain controlling.",
+      "treatment_method_dose_safety_changed": false
+    }
+  ],
+  "coverage": {
+    "cards": 11,
+    "decision_nodes": 33,
+    "choice_reply_pairs": 99,
+    "supplementary_exchanges": 66
+  },
+  "review_limit": "All listed authored nodes and card sources compared for wording/scope; no all-branch runtime test or independent clinical validation. Model critique is a separate bounded review, not complete clinical approval."
+}

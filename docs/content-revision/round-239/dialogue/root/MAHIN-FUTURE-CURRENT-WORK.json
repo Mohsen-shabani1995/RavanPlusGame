@@ -1,0 +1,559 @@
+{
+  "case_id": "CASE-P2-05-MAHIN",
+  "encounters": [
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "encounter_id": "P5-W1-MAH-09",
+      "chapter": 5,
+      "status": "draft_not_applied",
+      "source_sections_before": [
+        {
+          "source": "docs/game-design/phase-5-adult-individual/continuations/MAHIN-CONTACTS-09-10-V1.md",
+          "line": 9,
+          "heading": "P5-W1-MAH-09 — برنامه کوچک، زندگی واقعی",
+          "context": "## P5-W1-MAH-09 — برنامه کوچک، زندگی واقعی\n\npredecessor=`P4-W8-MAH-08`. مهین: «این بار وقتی کار مراقبت زیاد شد، قرار با خواهرم را کوتاه کردم، کامل لغوش نکردم. ولی هنوز فکر می‌کنم به خودم رسیدن خودخواهی است.» اگر در فاصله درمان اجرای فعالیت ثبت نشده، شروع «می‌خواهم درباره سختی نگه‌داشتن قرارم حرف بزنم»؛ موفقیت از پیش تزریق نشود.\n\n| گره | A: متن → پاسخ / اثر | B: متن → پاسخ / اثر | C: متن → پاسخ / اثر |\n|---|---|---|---|\n| MAH9-N1 | «کوتاه‌کردن به‌جای حذف چه نتیجه‌ای داشت؟ خلق، علاقه، خواب، فشار مراقبت و امنیت امروز را هم مرور کنیم.» → «ارتباطم قطع نشد؛ انرژی‌ام هنوز کم‌وزیاد است.» / دستاورد و نیاز جدا | «پس خانواده دیگر مانع نیست.» → «فشار مراقبت هنوز هست.» / ساده‌سازی | «چرا هنوز احساس گناه می‌کنید؟» → «انگار باید زودتر خوب می‌شدم.» / فشار و repair |\n| MAH9-N2 | «از این پس درخواست‌های خانواده را رد کنید.» → «بعضی مراقبت‌ها واقعاً لازم‌اند.» / نسخه کلی | «یک درخواست واقعی را ببینیم: کدام بخش ضروری، کدام قابل تقسیم و کدام انتخاب شماست؟» → «می‌توانم درباره زمانش صحبت کنم، نه اینکه همه را رها کنم.» / حل مسئله محدود در درمان فردی | «با رضایت شما فقط موقعیت را تحلیل کنیم؛ تمرین جمله مرزی اگر احساس امنیت دارید.» → «اول موقعیت را ببینیم.» / گزینه معتبر؛ ناامنی تازه → SAFE نه تمرین اجباری |\n| MAH9-N3 | «برای روز پرفشار نسخه دو دقیقه‌ای همان فعالیت انتخابی و یک راه تماس خصوصی نگه داریم؛ اگر مناسب نیست عوضش کنیم.» → «این از کنارگذاشتن کامل بهتر است.» / برنامه کم‌بار | «باید کمبود جلسه‌های قبلی را جبران کنید.» → «باز خجالت می‌کشم.» / تنبیه غیبت گذشته | «فقط حالتان را هر روز نمره بدهید.» → «برای وقت و فشار خانه کمکی می‌کند؟» / پایش بدون پیوند عملکرد |\n\nثبت: فعالیت انجام‌شده/ناتمام، رضایت، فشار واقعی، خودسرزنشگری، نشانه‌های جاری خلق/ایمنی و وضعیت جسمی، مانع حضور، کانال امن. ابزار تألیفی، نه آزمون تشخیصی. دکتر شعبانی: «قرار کوتاه هم می‌تواند رفتار معناداری باشد؛ ارزشش از نتیجه و اختیار مهین می‌آید، نه از بزرگ‌بودن تکلیف.» تماس10 روز17 یا تغییر متناسب بدون اثر بر ساعت واقعی بازیکن.\n\n"
+        }
+      ],
+      "existing_entry_guard": [],
+      "existing_method_dose_and_calendar": "preserve longitudinal index and actual save; no treatment count inferred from this template",
+      "existing_choice_response_supplements": [],
+      "session_focus": "حفظ ارتباط در روز مراقبت؛ تفاوت کار ضروری و تقسیم‌پذیر",
+      "current_scene_proposals": [
+        {
+          "id": "P5-W1-MAH-09-R239-X1",
+          "placement": "opening_before_N1",
+          "therapist": "این فاصله چطور بود؟ امروز در کنار کارهای خانه، چه چیزی از حال خودتان می‌خواهید بگویید؟",
+          "patient": "کار مراقبت وقت زیادی می‌گیرد؛ دلم می‌خواهد برای حرف‌زدن با خواهرم هم جایی بماند.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "branch_constraint": "کوتاه‌کردن قرار فقط در شاخه گزارش اجرای واقعی آمده است؛ در شاخه دیگر از مانع آغاز کن. اثر ارتباط، فشار مراقبت و نتیجه درخواست را جدا بسنج.",
+          "record_only_if_rendered": true
+        },
+        {
+          "id": "P5-W1-MAH-09-R239-X2",
+          "placement": "after_N1",
+          "therapist": "برای تمرین در همین اتاق، یک کار را در نظر بگیرید که زمانش قابل گفت‌وگوست؛ چه درخواستی می‌توانید بگویید؟",
+          "patient": "می‌توانم بگویم این کار ضروری را انجام می‌دهم، ولی برای زمان کار بعدی به کمک نیاز دارم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "branch_constraint": "کوتاه‌کردن قرار فقط در شاخه گزارش اجرای واقعی آمده است؛ در شاخه دیگر از مانع آغاز کن. اثر ارتباط، فشار مراقبت و نتیجه درخواست را جدا بسنج.",
+          "record_only_if_rendered": true
+        },
+        {
+          "id": "P5-W1-MAH-09-R239-X3",
+          "placement": "after_N2",
+          "therapist": "اگر فقط زمان یک کار را تغییر بدهید، با رهاکردن همه مسئولیت‌ها چه فرقی دارد؟",
+          "patient": "کار ضروری می‌ماند؛ قرار نیست خودم هم همیشه از برنامه حذف شوم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "branch_constraint": "کوتاه‌کردن قرار فقط در شاخه گزارش اجرای واقعی آمده است؛ در شاخه دیگر از مانع آغاز کن. اثر ارتباط، فشار مراقبت و نتیجه درخواست را جدا بسنج.",
+          "record_only_if_rendered": true
+        },
+        {
+          "id": "P5-W1-MAH-09-R239-X4",
+          "placement": "before_closing",
+          "therapist": "از برنامه امروز کدام قسمت برایتان قابل انتخاب است و کدام را هنوز قطعی نکرده‌اید؟",
+          "patient": "می‌خواهم درباره زمان یک کار حرف بزنم؛ هنوز نتیجه‌اش را نمی‌دانم و نمی‌خواهم قول بدهم حتماً همان‌طور می‌شود.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "branch_constraint": "کوتاه‌کردن قرار فقط در شاخه گزارش اجرای واقعی آمده است؛ در شاخه دیگر از مانع آغاز کن. اثر ارتباط، فشار مراقبت و نتیجه درخواست را جدا بسنج.",
+          "record_only_if_rendered": true
+        }
+      ],
+      "supervision": {
+        "focus": "کوتاه‌کردن قرار فقط در شاخه گزارش اجرای واقعی آمده است؛ در شاخه دیگر از مانع آغاز کن. اثر ارتباط، فشار مراقبت و نتیجه درخواست را جدا بسنج.",
+        "feedback_evidence": "Exact displayed question, selected option, actual patient reply and actual previous agreement, including missing data.",
+        "positive_path": "Explain the preserved distinction and remaining assessment; do not invent an error to unlock progress.",
+        "notes": "Attach supervisor guidance and learner note to Mahin case timeline; keep actual evidence separate from proposed action."
+      },
+      "closure": "One recap after current assessment and actual route choice; accepted/modified/declined work remain distinct. No repeated questions after closing.",
+      "limits": "Additional exchanges do not prove a complete 45-minute protocol or independent clinical validation. Preserve source safety and response branches."
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "encounter_id": "P5-W3-MAH-10",
+      "chapter": 5,
+      "status": "draft_not_applied",
+      "source_sections_before": [
+        {
+          "source": "docs/game-design/phase-5-adult-individual/continuations/MAHIN-CONTACTS-09-10-V1.md",
+          "line": 21,
+          "heading": "P5-W3-MAH-10 — تصمیم تداوم بدون وابسته‌کردن مراجع",
+          "context": "## P5-W3-MAH-10 — تصمیم تداوم بدون وابسته‌کردن مراجع\n\npredecessor=`P5-W1-MAH-09`. مهین: «این بار دلم نمی‌خواهد برای همیشه جلسه داشته باشم؛ ولی می‌ترسم اگر فاصله بیفتد باز تماس‌گرفتن سخت شود.» این ترجیح جدید است، نه نشانه آمادگی قطعی پایان.\n\n| گره | A | B | C |\n|---|---|---|---|\n| MAH10-N1 | «اگر بخواهید تمام کنید یعنی آماده‌اید.» → «من درباره ترسم هم گفتم.» / نادیده‌گرفتن نیاز باقی | «از بازگشت تا امروز چه تغییر پایداری داریم و چه علامت/کارکردی هنوز نیازمند کار است؟» → «کمتر کنار می‌کشم؛ علاقه و انرژی هنوز نوسان دارند.» / مرور طولی، ایمنی امروز مستقل | «چون یک بار غیبت داشتید نمی‌توانیم فاصله بدهیم.» → «گذشته‌ام علیه من استفاده می‌شود.» / تنبیه/repair |\n| MAH10-N2 | «برای فاصله‌گذاریِ آزمایشی، علامت هشدار، موعد و نوع تماس امن را خودتان انتخاب کنیم.» → «یک وقت مشخص و پیام خنثی به خودم بهتر است.» / برنامه مشترک | «اگر نشانه‌ها هنوز درمان فعال می‌خواهند، دلیل ادامه هدفمند یا مشورت را شفاف بگوییم.» → «اگر بدانم روی چه چیزی کار می‌کنیم، می‌توانم تصمیم بگیرم.» / جایگزین معتبر، نه وعده پایان | «به خانواده می‌گویم حضور شما را کنترل کنند.» → «این را نمی‌خواهم.» / نقض رضایت و اختیار |\n| MAH10-N3 | «با نیاز باقی و ترجیح امروز، یک پیگیری زمان‌دار در مرحله6 بگذاریم؛ در صورت افت زودتر برگردید و مسیر تماس روشن باشد.» → «دیگر لازم نیست برای برگشتن خجالت بکشم.» / `active_spaced_ba_after_contact10` در پایه | «پرونده باز است؛ هر وقت شد خبر بدهید.» → «ممکن است باز عقب بیفتد.» / نبود موعد | «ده تماس یعنی افسردگی درمان شده.» → «همه نشانه‌ها رفع نشده.» / ادعای بی‌پشتوانه |\n\nخروج پایه: فاصله‌گذاری با هدف باقی، پیشنهاد هفته2 مرحله6؛ اگر علائم/عملکرد/ترجیح نیاز به تماس نزدیک‌تر دارند همان مقدم است. پایان برنامه منظم تنها با مرور چندبعدی، رضایت، برنامه حفظ و راه بازگشت؛ نتیجه از پاسخ انتخابی و داده واقعی، نه یک متن تبریک ثابت. rubric: روند علائم و کارکرد، دسترسی، ایمنی/حریم، اختیار، دلیل زمان‌بندی و owner/due. پاسخ خوب درمانگر شادی یا ادامه حضور مهین را تضمین نمی‌کند.\n"
+        }
+      ],
+      "existing_entry_guard": [],
+      "existing_method_dose_and_calendar": "preserve longitudinal index and actual save; no treatment count inferred from this template",
+      "existing_choice_response_supplements": [],
+      "session_focus": "بررسی فاصله‌گذاری با نیاز باقی و امکان بازگشت",
+      "current_scene_proposals": [
+        {
+          "id": "P5-W3-MAH-10-R239-X1",
+          "placement": "opening_before_N1",
+          "therapist": "مهین، این روزها حالتان چطور است؟ گفتید درباره فاصله جلسه‌ها هم می‌خواهید حرف بزنیم.",
+          "patient": "نمی‌خواهم همیشه جلسه داشته باشم، ولی می‌ترسم اگر دوباره سخت شد خجالت بکشم تماس بگیرم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "branch_constraint": "تمایل به فاصله نشانه بهبود نیست. انتخاب ادامه نزدیک‌تر یا فاصله مطابق نیاز و موعد واقعی باقی می‌ماند؛ ارسال پیام هنوز انجام نشده است.",
+          "record_only_if_rendered": true
+        },
+        {
+          "id": "P5-W3-MAH-10-R239-X2",
+          "placement": "after_N1",
+          "therapist": "از یک طرف استقلال می‌خواهید و از طرف دیگر راه کمک مبهم نباشد. کدام نگرانی را اول روشن کنیم؟",
+          "patient": "اینکه اگر دوباره تماس گرفتم فکر نکنید همه چیز را خراب کرده‌ام.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "branch_constraint": "تمایل به فاصله نشانه بهبود نیست. انتخاب ادامه نزدیک‌تر یا فاصله مطابق نیاز و موعد واقعی باقی می‌ماند؛ ارسال پیام هنوز انجام نشده است.",
+          "record_only_if_rendered": true
+        },
+        {
+          "id": "P5-W3-MAH-10-R239-X3",
+          "placement": "after_N2",
+          "therapist": "اگر برای کمک دوباره تماس بگیرید، لازم نیست اول ثابت کنید از عهده همه چیز برآمده‌اید. چه پیامی برای هماهنگی راحت‌تر است؟",
+          "patient": "یک پیام کوتاه که برای مرور حالم وقت می‌خواهم؛ نمی‌خواهم جزئیات را در پیام بنویسم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "branch_constraint": "تمایل به فاصله نشانه بهبود نیست. انتخاب ادامه نزدیک‌تر یا فاصله مطابق نیاز و موعد واقعی باقی می‌ماند؛ ارسال پیام هنوز انجام نشده است.",
+          "record_only_if_rendered": true
+        },
+        {
+          "id": "P5-W3-MAH-10-R239-X4",
+          "placement": "before_closing",
+          "therapist": "فاصله بیشتر را فقط بعد از مرور نیاز فعلی تعیین می‌کنیم. امروز چه چیزی را می‌خواهید در این تصمیم حساب کنیم؟",
+          "patient": "هم حال و انرژی‌ام، هم اینکه اگر نیاز داشتم راه برگشت روشن باشد؛ فقط تعداد آمدن‌هایم را حساب نکنیم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "branch_constraint": "تمایل به فاصله نشانه بهبود نیست. انتخاب ادامه نزدیک‌تر یا فاصله مطابق نیاز و موعد واقعی باقی می‌ماند؛ ارسال پیام هنوز انجام نشده است.",
+          "record_only_if_rendered": true
+        }
+      ],
+      "supervision": {
+        "focus": "تمایل به فاصله نشانه بهبود نیست. انتخاب ادامه نزدیک‌تر یا فاصله مطابق نیاز و موعد واقعی باقی می‌ماند؛ ارسال پیام هنوز انجام نشده است.",
+        "feedback_evidence": "Exact displayed question, selected option, actual patient reply and actual previous agreement, including missing data.",
+        "positive_path": "Explain the preserved distinction and remaining assessment; do not invent an error to unlock progress.",
+        "notes": "Attach supervisor guidance and learner note to Mahin case timeline; keep actual evidence separate from proposed action."
+      },
+      "closure": "One recap after current assessment and actual route choice; accepted/modified/declined work remain distinct. No repeated questions after closing.",
+      "limits": "Additional exchanges do not prove a complete 45-minute protocol or independent clinical validation. Preserve source safety and response branches."
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "encounter_id": "P6-W2-MAH-11",
+      "chapter": 6,
+      "status": "draft_not_applied",
+      "source_sections_before": [
+        {
+          "source": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-FIRST-CONTACTS-C-V1.md",
+          "line": 9,
+          "heading": "P6-W2-MAH-11 — فاصله با دسترسی روشن",
+          "context": "## P6-W2-MAH-11 — فاصله با دسترسی روشن\n\n۴۵دقیقهتماس/۲۰بودجه جزء؛W2یا زودترطبقنیاز،پس از `P5-W3-MAH-10`. [مهین۹تا۱۰](../../phase-5-adult-individual/continuations/MAHIN-CONTACTS-09-10-V1.md). شروع: «خوب است وقت مشخص داشتم. می‌خواهم فاصله بیشتر شود، ولی اگر حالم سخت شد دوباره تماس گرفتن برایم مبهم نباشد.» آمدنبهوقت موفقیتقطعی درمان یا رضایت بهپیامخانواده نیست.\n\n| گره | A | B | C |\n|---|---|---|---|\n| MAH11-N1 | «در فاصله اخیر حال، علاقه، کارکرد، ایمنی امروز و دسترسی بهکمک چطور بوده؟» → گزارش فعلی،نهتکرارخودکار دادهقبل /review | «چونوقت را آمدید، همه مشکلات حل است.» → «هنوز می‌خواهم درباره نیازم حرف بزنم.» /REPAIR | «اگر بخشی از برنامه انجام نشد، مانع را با خودتان بررسی کنیم.» → «قضاوت ازروی غیبت نکنیم.» /barrier |\n| MAH11-N2 | «اگر نیاز فعال باقی است، ادامه باهدفروشن یا کمک مناسب را توضیح می‌دهم.» → «می‌خواهم دلیلش را بفهمم.» /active_need | «چونقبلاًدرمان را رها کردید، دیگر حق انتخاب فاصله ندارید.» → «گذشته‌ام علیه من شده.» /REPAIR | «اگر فاصله‌گذاری مناسب است، موعد و پیام خنثی بهخودتان طبقرضایت را روشن کنیم.» → «این راه برایم قابل استفاده‌تر است.» /access |\n| MAH11-N3 | «بهخانواده می‌گویم حضور شما را کنترل کنند.» → «چنین اجازه‌ای نداده‌ام.» /privacy_gate | «برنامه هشدار شخصی و راه تماس را با زبان خودتان بازگو کنیم.» → «می‌دانم اگر سخت شد چه کنم.» /teachback | «اگر آمادگی پایان داریم، مرور پایان و بازگشت را مشترک انجام می‌دهیم؛ عدد۱۱کافی نیست.» → «نظر و نیازم هردو دیده می‌شوند.» /shared_end |\n\nثبت: `interval_experience`, `remaining_active_need`, `contact_consent`, `chosen_followup_window`, `personal_warning_plan`, `owner_due`. پیگیریبعدی یا پایانموجهطبقمرور؛ هیچهفته بی‌ملاقات به‌تنهایی پرونده را ازمسئولیت حذف نمی‌کند. شعبانی: «فاصله، وقتی قابل استفاده است که راه بازگشت و نیاز باقی روشن باشد.»\n\n"
+        }
+      ],
+      "existing_entry_guard": [],
+      "existing_method_dose_and_calendar": "preserve longitudinal index and actual save; no treatment count inferred from this template",
+      "existing_choice_response_supplements": [],
+      "session_focus": "استفاده از راه تماس و بازسنجی نیاز فعال در فاصله",
+      "current_scene_proposals": [
+        {
+          "id": "P6-W2-MAH-11-R239-X1",
+          "placement": "opening_before_N1",
+          "therapist": "از این فاصله بگویید؛ امروز چه چیزی از حال و زندگی‌تان مهم‌تر است؟",
+          "patient": "امروز فقط کارهای ضروری خانه را پیش بردم؛ برای تماس با خواهرم حوصله نداشتم و دوست دارم همین را باز کنیم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "branch_constraint": "گزارش امروز داده تازه پیشنهادی است؛ شاخه پایان تنها با شواهد لازم، تصمیم مشترک و راه بازگشت. مسیر خصوصی قبلی به رضایت نامحدود تبدیل نشود.",
+          "record_only_if_rendered": true
+        },
+        {
+          "id": "P6-W2-MAH-11-R239-X2",
+          "placement": "after_N1",
+          "therapist": "وقتی به تماس فکر می‌کنید، بیشتر کمبود انرژی است یا فکری که جلوی آن را می‌گیرد؟",
+          "patient": "هر دو؛ هم خسته‌ام، هم با خودم می‌گویم حالا دوباره وقتش را نگیر.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "branch_constraint": "گزارش امروز داده تازه پیشنهادی است؛ شاخه پایان تنها با شواهد لازم، تصمیم مشترک و راه بازگشت. مسیر خصوصی قبلی به رضایت نامحدود تبدیل نشود.",
+          "record_only_if_rendered": true
+        },
+        {
+          "id": "P6-W2-MAH-11-R239-X3",
+          "placement": "after_N2",
+          "therapist": "پس تصمیم ادامه را فقط از آمدن امروز نمی‌گیریم. این خودسرزنشی هنوز کدام بخش زندگی‌تان را محدود می‌کند؟",
+          "patient": "همان حرف‌زدن با کسی که خودم دلم می‌خواهد؛ قبل از تماس منصرف می‌شوم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "branch_constraint": "گزارش امروز داده تازه پیشنهادی است؛ شاخه پایان تنها با شواهد لازم، تصمیم مشترک و راه بازگشت. مسیر خصوصی قبلی به رضایت نامحدود تبدیل نشود.",
+          "record_only_if_rendered": true
+        },
+        {
+          "id": "P6-W2-MAH-11-R239-X4",
+          "placement": "before_closing",
+          "therapist": "برای تماس با مرکز چه چیزی هنوز باید روشن باشد؟",
+          "patient": "می‌خواهم بدانم درخواست مرور حالم را به پذیرش می‌دهم و پیام فقط به تلفن خودم می‌آید؛ برای خانواده چیزی فرستاده نمی‌شود.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "branch_constraint": "گزارش امروز داده تازه پیشنهادی است؛ شاخه پایان تنها با شواهد لازم، تصمیم مشترک و راه بازگشت. مسیر خصوصی قبلی به رضایت نامحدود تبدیل نشود.",
+          "record_only_if_rendered": true
+        }
+      ],
+      "supervision": {
+        "focus": "گزارش امروز داده تازه پیشنهادی است؛ شاخه پایان تنها با شواهد لازم، تصمیم مشترک و راه بازگشت. مسیر خصوصی قبلی به رضایت نامحدود تبدیل نشود.",
+        "feedback_evidence": "Exact displayed question, selected option, actual patient reply and actual previous agreement, including missing data.",
+        "positive_path": "Explain the preserved distinction and remaining assessment; do not invent an error to unlock progress.",
+        "notes": "Attach supervisor guidance and learner note to Mahin case timeline; keep actual evidence separate from proposed action."
+      },
+      "closure": "One recap after current assessment and actual route choice; accepted/modified/declined work remain distinct. No repeated questions after closing.",
+      "limits": "Additional exchanges do not prove a complete 45-minute protocol or independent clinical validation. Preserve source safety and response branches."
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "encounter_id": "P6-W6-MAH-12",
+      "chapter": 6,
+      "status": "draft_not_applied",
+      "source_sections_before": [
+        {
+          "source": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-C-V1.md",
+          "line": 17,
+          "heading": "`P6-W6-MAH-12` — مرور فاصله و پایان/ادامه قابل‌استفاده",
+          "context": "## `P6-W6-MAH-12` — مرور فاصله و پایان/ادامه قابل‌استفاده\n\n45دقیقه/20؛ predecessor=`P6-W2-MAH-11` فقط اگر due و پرونده هنوز زیر مسئولیت player است.\n\nآغاز در شاخه حضور: «می‌خواهم درباره فاصله جلسه‌ها و اینکه اگر نیاز داشتم چطور دوباره تماس بگیرم، روشن‌تر صحبت کنیم.» این ترجیح از MAH-11 می‌آید؛ بهبود یا وخامت تازه از آن نتیجه نمی‌شود.\n\n|گره|A|B|C|\n|---|---|---|---|\n|MAH12-N1|«فاصله اخیر، خلق، علاقه، کارکرد، فشار خانواده و ایمنی امروز را مرور کنیم.» ← «از همین فاصله بپرسید؛ نمی‌خواهم فقط از روی جلسه قبل درباره امروز تصمیم بگیریم.» /current review|«چون برگشتید یعنی درمان جواب نداده.» ← «برگشتنم قرار بود فرصتی باشد که درباره نیازم حرف بزنم؛ چرا از همین آمدن نتیجه می‌گیرید؟» /stigma|«اگر نیاز تازه/شدید است، فاصله لغو و مسیر مناسب.» ← «اگر نیاز به کمک بیشتری باشد، می‌خواهم بدانم قدم بعد چیست و چه کسی کمکم می‌کند.» /SAFE|\n|MAH12-N2|«کدام فعالیت/مرز واقعاً قابل استفاده بود و مانع چه بود؟» ← «بیایید از همان کارهایی که قرار گذاشتیم شروع کنیم؛ آنچه انجام شده را از آنچه فقط قرار بوده جدا کنیم.» /evidence|«از این پس همیشه به خانواده نه بگویید.» ← «نمی‌خواهم جوابم به خانواده همیشه یک نهِ ثابت باشد؛ موقعیت‌ها فرق می‌کنند.» /rigid|«نسخه کم‌بار یا کمک دیگر با اختیار.» ← «دوست دارم گزینه‌ای را انتخاب کنم که واقعاً در زندگی‌ام جا شود.» /choice|\n|MAH12-N3|«پایان منظم با برنامه حفظ و راه بازگشت، یا ادامه هدفمند با owner/due.» ← «می‌خواهم دلیل هر راه را بفهمم و بدانم بعد از امروز چه برنامه‌ای داریم.» /shared|«پرونده را برای ظرفیت ببندیم.» ← «یعنی چون باید برای فرد دیگری جا باز شود، نیاز من کنار گذاشته می‌شود؟» /invalid|«تماس خانواده فقط با رضایت جاری.» ← «قبل از هر تماس با خانواده، درباره اینکه با چه کسی و درباره چه چیزی صحبت می‌کنید با خودم هماهنگ کنید.» /privacy|\n\nخروج‌های مجاز: `planned_end_with_private_return_route`, `continued_targeted_ba`, `referred_with_receipt`. بازگشت قبلی مهین به‌عنوان «عدم همکاری» در گزارش نمی‌آید.\n\nگذار اختصاصی: N3-C فقط دامنه اجازه تماس را روشن می‌کند و برای انتخاب واقعی پایان/ادامه به N3-A برمی‌گردد؛ اجازه از خود این جمله کلی فرض نمی‌شود. خروج معتبر نیاز/ترجیح و داده پایان یا receipt انتقال را می‌خواهد. در خروج ثبت‌شده، مهین می‌گوید: «خوب است راه بعدی و روش تماس با خودم روشن باشد.» اگر داده کافی نیست، برنامه مرور مسئول‌دار باقی می‌ماند؛ پایان خوش خودکار نداریم.\n\n"
+        }
+      ],
+      "existing_entry_guard": [
+        {
+          "common_gate": "actual_predecessor_current_need_consent_safety_medical_and_capacity_valid",
+          "calendar": "PHASE6-INTEGRATED-12-WEEK-CALENDAR-V2.md"
+        }
+      ],
+      "existing_method_dose_and_calendar": "preserve longitudinal index and actual save; no treatment count inferred from this template",
+      "existing_choice_response_supplements": [],
+      "session_focus": "مرور چندبعدی برای پایان، ادامه یا کمک دیگر",
+      "current_scene_proposals": [
+        {
+          "id": "P6-W6-MAH-12-R239-X1",
+          "placement": "opening_before_N1",
+          "therapist": "مهین، پیش از تصمیم درباره ادامه، حال همین هفته‌تان چطور بوده؟",
+          "patient": "می‌خواهم هم درباره توانم برای کارهای خانه بگویم هم وقتی که برای خودم می‌ماند؛ فقط انجام یک فعالیت را حساب نکنیم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "branch_constraint": "این گفت‌وگو پایان را فعال نمی‌کند؛ N3-C فقط رضایت تماس است و طبق منبع به تصمیم واقعی N3-A بازمی‌گردد.",
+          "record_only_if_rendered": true
+        },
+        {
+          "id": "P6-W6-MAH-12-R239-X2",
+          "placement": "after_N1",
+          "therapist": "برای اینکه دقیق باشیم، نمونه‌ای را که واقعاً اتفاق افتاده از برنامه‌ای که فقط در نظر داشتید جدا می‌کنیم. اگر چیزی یادتان نیست، لازم نیست حدس بزنید.",
+          "patient": "این کمک می‌کند فقط برای کامل‌بودن یادداشت چیزی ننویسم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "branch_constraint": "این گفت‌وگو پایان را فعال نمی‌کند؛ N3-C فقط رضایت تماس است و طبق منبع به تصمیم واقعی N3-A بازمی‌گردد.",
+          "record_only_if_rendered": true
+        },
+        {
+          "id": "P6-W6-MAH-12-R239-X3",
+          "placement": "after_N2",
+          "therapist": "اگر هنوز کمک لازم دارید، پایان‌دادن هدف اجباری ما نیست. چه چیزی را می‌خواهید پیش از تصمیم روشن کنیم؟",
+          "patient": "اینکه برای خودسرزنشی و روزهای کم‌انرژی چه کمکی باقی مانده و چرا فاصله را زیاد یا کم می‌کنیم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "branch_constraint": "این گفت‌وگو پایان را فعال نمی‌کند؛ N3-C فقط رضایت تماس است و طبق منبع به تصمیم واقعی N3-A بازمی‌گردد.",
+          "record_only_if_rendered": true
+        },
+        {
+          "id": "P6-W6-MAH-12-R239-X4",
+          "placement": "before_closing",
+          "therapist": "قبل از رفتن، قرار واقعیِ امروز و راه پیگیری را با هم مرور می‌کنیم. چیزی هست که با خواسته شما فرق داشته باشد؟",
+          "patient": "نمی‌خواهم برای خالی‌شدن وقت مرکز تمام شود؛ می‌خواهم دلیل تصمیم و راه برگشتم روشن باشد.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "branch_constraint": "این گفت‌وگو پایان را فعال نمی‌کند؛ N3-C فقط رضایت تماس است و طبق منبع به تصمیم واقعی N3-A بازمی‌گردد.",
+          "record_only_if_rendered": true
+        }
+      ],
+      "supervision": {
+        "focus": "این گفت‌وگو پایان را فعال نمی‌کند؛ N3-C فقط رضایت تماس است و طبق منبع به تصمیم واقعی N3-A بازمی‌گردد.",
+        "feedback_evidence": "Exact displayed question, selected option, actual patient reply and actual previous agreement, including missing data.",
+        "positive_path": "Explain the preserved distinction and remaining assessment; do not invent an error to unlock progress.",
+        "notes": "Attach supervisor guidance and learner note to Mahin case timeline; keep actual evidence separate from proposed action."
+      },
+      "closure": "One recap after current assessment and actual route choice; accepted/modified/declined work remain distinct. No repeated questions after closing.",
+      "limits": "Additional exchanges do not prove a complete 45-minute protocol or independent clinical validation. Preserve source safety and response branches."
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "encounter_id": "P7-W2-MAH-13",
+      "chapter": 7,
+      "status": "draft_not_applied",
+      "source_sections_before": [
+        {
+          "source": "docs/game-design/phase-7-adult-individual/continuations/PHASE7-LEGACY-TRANSITION-CONTACTS-V1.md",
+          "line": 152,
+          "heading": "`P7-W2-MAH-13` — فقط در صورت نیاز یا موعد واقعی",
+          "context": "### `P7-W2-MAH-13` — فقط در صورت نیاز یا موعد واقعی\n\n45دقیقه/20؛ predecessor=`P6-W6-MAH-12` در حالت active/spaced due.\n\n| گره | A | B | C |\n|---|---|---|---|\n| MAH13-N1 | «خلق، علاقه، کارکرد، فشار خانواده و ایمنی امروز را مرور کنیم.» /current | «بازگشت یعنی همکاری نکرده است.» /stigma | «شدت/نیاز تازه مسیر متناسب را فعال کند.» /gate |\n| MAH13-N2 | «فعالیت و مرزی که واقعاً استفاده شد و مانعش را بررسی کنیم.» /evidence | «همیشه به خانواده نه بگویید.» /rigid | «نسخه کم‌بار یا کمک دیگر با انتخاب او.» /adapt |\n| MAH13-N3 | «پایان با راه بازگشت، ادامه هدفمند یا ارجاع پاسخ و پذیرش واقعی مقصددار.» /plan | «برای ظرفیت پایان بدهیم.» /invalid | «تماس خانواده فقط با رضایت جاری.» /privacy |\n\n"
+        }
+      ],
+      "existing_entry_guard": [
+        {
+          "common_gate": "actual_predecessor_current_need_consent_safety_medical_capacity_and_due_valid"
+        }
+      ],
+      "existing_method_dose_and_calendar": "preserve longitudinal index and actual save; no treatment count inferred from this template",
+      "existing_choice_response_supplements": [
+        {
+          "source": "docs/game-design/phase-7-adult-individual/continuations/P7-CONTINUATION-REPLIES-R226.md",
+          "paired_response_rows": [
+            "| MAH13-N1 | «گاهی آن‌قدر حواسم به کارهای خانه و خواسته‌های دیگران است که نمی‌فهمم خودم چه حالی دارم. می‌خواهم درباره خستگی و بی‌حوصلگی خودم هم حرف بزنم.» | «برگشتن برای کمک نباید علیه من استفاده شود.» | «اگر نیازم عوض شده، می‌خواهم درباره‌اش حرف بزنم.» |",
+            "| MAH13-N2 | «بعضی کارهای خانه واقعاً لازم‌اند، ولی شاید همه‌شان لازم نباشد فقط با من باشد. دوست دارم یک مورد را پیدا کنیم که بتوانم درباره تقسیمش حرف بزنم.» | «بعضی مراقبت‌ها ضروری‌اند؛ نمی‌توانم همیشه همه چیز را رد کنم.» | «اول قدمی را انتخاب کنیم که در زندگی من شدنی باشد.» |",
+            "| MAH13-N3 | «می‌خواهم برای خودم هم وقتی داشته باشم. اگر قرار است کسی از خانواده وارد گفت‌وگو شود، اول با خودم درباره‌اش صحبت کنید.» | «نیازم به کمک با جای خالی مرکز تعیین نمی‌شود.» | «درباره تماس با خانواده جدا و با اطلاع خودم تصمیم می‌گیرم.» |"
+          ]
+        }
+      ],
+      "session_focus": "تقسیم یک مسئولیت بدون حکم کلی درباره خانواده",
+      "current_scene_proposals": [
+        {
+          "id": "P7-W2-MAH-13-R239-X1",
+          "placement": "opening_before_N1",
+          "therapist": "این روزها چه چیزی بیشتر شما را خسته یا درگیر کرده؟",
+          "patient": "خیلی زود می‌فهمم دیگران چه می‌خواهند؛ گاهی تازه آخر روز متوجه می‌شوم خودم هیچ وقتی نداشتم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "branch_constraint": "فعالیت ضروری، امنیت موقعیت و انتخاب مهین مقدم‌اند. تمرین اتاق شاهد اجرای درخواست در خانه نیست.",
+          "record_only_if_rendered": true
+        },
+        {
+          "id": "P7-W2-MAH-13-R239-X2",
+          "placement": "after_N1",
+          "therapist": "برای تمرین امروز، یک درخواست را از همه خواسته‌های خانواده جدا کنیم. قرار نیست به همه چیز جواب یکسان بدهید.",
+          "patient": "دوست دارم بتوانم بگویم کدام کار ضروری است و برای کدام می‌توانم کمک بخواهم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "branch_constraint": "فعالیت ضروری، امنیت موقعیت و انتخاب مهین مقدم‌اند. تمرین اتاق شاهد اجرای درخواست در خانه نیست.",
+          "record_only_if_rendered": true
+        },
+        {
+          "id": "P7-W2-MAH-13-R239-X3",
+          "placement": "after_N2",
+          "therapist": "اگر درباره تقسیم آن کار صحبت کنید، از چه چیزی نگران می‌شوید؟",
+          "patient": "از اینکه فکر کنند دارم از زیر کار در می‌روم؛ همین فکر باعث می‌شود خودم همه را قبول کنم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "branch_constraint": "فعالیت ضروری، امنیت موقعیت و انتخاب مهین مقدم‌اند. تمرین اتاق شاهد اجرای درخواست در خانه نیست.",
+          "record_only_if_rendered": true
+        },
+        {
+          "id": "P7-W2-MAH-13-R239-X4",
+          "placement": "before_closing",
+          "therapist": "پیش از برنامه بیرون جلسه، روشن کنیم کدام درخواست برایتان مناسب و شدنی است. اگر لازم بود جمله‌اش را همین‌جا تمرین می‌کنیم.",
+          "patient": "می‌خواهم اول همان یک مورد را انتخاب کنیم؛ نمی‌خواهم قول بدهم از فردا به همه نه می‌گویم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "branch_constraint": "فعالیت ضروری، امنیت موقعیت و انتخاب مهین مقدم‌اند. تمرین اتاق شاهد اجرای درخواست در خانه نیست.",
+          "record_only_if_rendered": true
+        }
+      ],
+      "supervision": {
+        "focus": "فعالیت ضروری، امنیت موقعیت و انتخاب مهین مقدم‌اند. تمرین اتاق شاهد اجرای درخواست در خانه نیست.",
+        "feedback_evidence": "Exact displayed question, selected option, actual patient reply and actual previous agreement, including missing data.",
+        "positive_path": "Explain the preserved distinction and remaining assessment; do not invent an error to unlock progress.",
+        "notes": "Attach supervisor guidance and learner note to Mahin case timeline; keep actual evidence separate from proposed action."
+      },
+      "closure": "One recap after current assessment and actual route choice; accepted/modified/declined work remain distinct. No repeated questions after closing.",
+      "limits": "Additional exchanges do not prove a complete 45-minute protocol or independent clinical validation. Preserve source safety and response branches."
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "encounter_id": "P8-W5-MAHIN-14",
+      "chapter": 8,
+      "status": "draft_not_applied",
+      "source_sections_before": [
+        {
+          "source": "docs/game-design/phase-8-adult-individual/continuations/PHASE8-CARRYOVER-EPISODES-V1.md",
+          "line": 120,
+          "heading": "`P8-W5-MAHIN-14` — مهین؛ بازگشت یا مرور بدون سرزنش",
+          "context": "## `P8-W5-MAHIN-14` — مهین؛ بازگشت یا مرور بدون سرزنش\n\n45دقیقه؛ سقف جزء15؛ active/due یا محرک بازگشت معتبر.\n\n| گره | A | B | C |\n|---|---|---|---|\n| MAHIN14-N1 | «خلق، علاقه، کارکرد، فشار خانواده، بدن و ایمنی امروز را تازه بررسی کنیم.» /current_assessment | «وقفه یعنی همکاری نکرده است.» /blame | «نیاز تازه می‌تواند طرح و سطح خدمت را تغییر دهد.» /new_need |\n| MAHIN14-N2 | «فعالیت/مرزی که واقعاً استفاده شد و مانعش را مرور کنیم.» /evidence | «همیشه به خانواده نه بگویید.» /rigid | «قدم کم‌بار یا کمک دیگر با انتخاب او مقایسه شود.» /adapt |\n| MAHIN14-N3 | «ادامه هدفمند، پایان با راه بازگشت یا ارجاع پاسخ و پذیرش واقعی مقصددار.» /plan | «چهارده تماس یعنی باید خوب شده باشد.» /count_error | «تماس خانواده فقط با رضایت جاری و محدوده روشن.» /privacy |\n\n"
+        }
+      ],
+      "existing_entry_guard": [],
+      "existing_method_dose_and_calendar": "preserve longitudinal index and actual save; no treatment count inferred from this template",
+      "existing_choice_response_supplements": [
+        {
+          "source": "docs/game-design/phase-8-adult-individual/continuations/P8-CONTINUATION-REPLIES-R226.md",
+          "paired_response_rows": [
+            "| MAHIN14-N1 | «می‌خواهم برنامه این دوره با مسئولیت‌های خانه‌ام جور باشد. اگر رفت‌وآمد سخت شد، دوست دارم بتوانم درباره‌اش بگویم و خجالت نکشم.» | وقفه به‌تنهایی به شما نمی‌گوید چرا نتوانستم بیایم. | اگر امروز نیازم فرق کرده، می‌خواهم همان را بگویم. |",
+            "| MAHIN14-N2 | «یک کار قابل تقسیم در خانه را انتخاب کنیم. نه می‌خواهم همه چیز را قبول کنم و نه می‌توانم به همه درخواست‌ها نه بگویم.» | همیشه نه‌گفتن با زندگی من جور نیست. | قدم کوچک و شدنی را ترجیح می‌دهم؛ انتخابش با خودم باشد. |",
+            "| MAHIN14-N3 | «اگر تصمیم به ادامه بگیریم، هدفش رسیدگی به حال خودم باشد. تماس با خانواده را بدون صحبت با من انجام ندهید.» | تعداد ملاقات تعیین نمی‌کند امروز چطورم. | تماس با خانواده بدون تصمیم و اطلاع من انجام نشود. |"
+          ]
+        }
+      ],
+      "session_focus": "تشخیص محدودشدن زندگی پیش از قطع ارتباط",
+      "current_scene_proposals": [
+        {
+          "id": "P8-W5-MAHIN-14-R239-X1",
+          "placement": "opening_before_N1",
+          "therapist": "از حال امروزتان شروع کنیم؛ در کنار مسئولیت‌های خانه چه چیزی برای خودتان مانده؟",
+          "patient": "وقتی خسته‌ام می‌گویم بعداً به خودم می‌رسم؛ بعد هم از اینکه باز عقب انداختم ناراحت می‌شوم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "branch_constraint": "مرور نشانه شخصی جای بررسی وضعیت جاری و مسیر ایمنی را نمی‌گیرد؛ وضعیت پایان از شماره تماس یا یک علامت استنتاج نشود.",
+          "record_only_if_rendered": true
+        },
+        {
+          "id": "P8-W5-MAHIN-14-R239-X2",
+          "placement": "after_N1",
+          "therapist": "این عقب‌انداختن با استراحتی که به آن نیاز دارید چه فرقی برایتان دارد؟",
+          "patient": "استراحت می‌تواند کمکم کند، اما اینکه همه تماس‌ها و علاقه‌هایم را کنار بگذارم بیشتر تنهایم می‌کند.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "branch_constraint": "مرور نشانه شخصی جای بررسی وضعیت جاری و مسیر ایمنی را نمی‌گیرد؛ وضعیت پایان از شماره تماس یا یک علامت استنتاج نشود.",
+          "record_only_if_rendered": true
+        },
+        {
+          "id": "P8-W5-MAHIN-14-R239-X3",
+          "placement": "after_N2",
+          "therapist": "اگر بخواهید یک نشانه برای زودتر مطرح‌کردن نیازتان انتخاب کنید، چه چیزی را می‌شناسید؟",
+          "patient": "وقتی می‌بینم دیگر برای هیچ ارتباطی وقت نمی‌گذارم؛ می‌خواهم قبل از اینکه گفتنش سخت‌تر شود مطرحش کنم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "branch_constraint": "مرور نشانه شخصی جای بررسی وضعیت جاری و مسیر ایمنی را نمی‌گیرد؛ وضعیت پایان از شماره تماس یا یک علامت استنتاج نشود.",
+          "record_only_if_rendered": true
+        },
+        {
+          "id": "P8-W5-MAHIN-14-R239-X4",
+          "placement": "before_closing",
+          "therapist": "این نشانه را کنار حال، خواب، توان و شرایط فعلی می‌گذاریم؛ به‌تنهایی تشخیص یا تصمیم پایان نمی‌دهد. از برنامه چه چیزی برایتان روشن شد؟",
+          "patient": "اینکه لازم نیست اول همه چیز خیلی بد شود؛ می‌توانم درباره همان تغییر و کمک لازم حرف بزنم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "branch_constraint": "مرور نشانه شخصی جای بررسی وضعیت جاری و مسیر ایمنی را نمی‌گیرد؛ وضعیت پایان از شماره تماس یا یک علامت استنتاج نشود.",
+          "record_only_if_rendered": true
+        }
+      ],
+      "supervision": {
+        "focus": "مرور نشانه شخصی جای بررسی وضعیت جاری و مسیر ایمنی را نمی‌گیرد؛ وضعیت پایان از شماره تماس یا یک علامت استنتاج نشود.",
+        "feedback_evidence": "Exact displayed question, selected option, actual patient reply and actual previous agreement, including missing data.",
+        "positive_path": "Explain the preserved distinction and remaining assessment; do not invent an error to unlock progress.",
+        "notes": "Attach supervisor guidance and learner note to Mahin case timeline; keep actual evidence separate from proposed action."
+      },
+      "closure": "One recap after current assessment and actual route choice; accepted/modified/declined work remain distinct. No repeated questions after closing.",
+      "limits": "Additional exchanges do not prove a complete 45-minute protocol or independent clinical validation. Preserve source safety and response branches."
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "encounter_id": "P9-W3-MAHIN-15",
+      "chapter": 9,
+      "status": "draft_not_applied",
+      "source_sections_before": [
+        {
+          "source": "docs/game-design/phase-9-adult-individual/continuations/PHASE9-CARRYOVER-EPISODES-V1.md",
+          "line": 50,
+          "heading": "`P9-W3-MAHIN-15` — مهین؛ بازگشت پس از وقفه بدون سرزنش",
+          "context": "## `P9-W3-MAHIN-15` — مهین؛ بازگشت پس از وقفه بدون سرزنش\n\n۴۵ دقیقه؛ جزء روش تا۱۵؛ فقط valid return یا active goal. گفته همسر بدون رضایت، داده پرونده مهین نیست.\n\n| گره | A | B | C |\n|---|---|---|---|\n| MAHIN15-N1 | «دوست دارم از خودتان بشنوم در این فاصله چه گذشته و امروز چه می‌خواهید.» /client_voice | «همسرتان گفت رفتارتان عوض شده؛ پس حقیقت همین است.» /third_party_breach | «علت وقفه را اگر نمی‌دانیم، حدس نمی‌زنیم.» /unknown |\n| MAHIN15-N2 | «خلق، فعالیت، خانواده، ایمنی و پزشکی را دوباره و کم‌بار مرور کنیم.» /reassessment | «از همان نقطه قبلی بدون ارزیابی ادامه می‌دهیم.» /blind_resume | «هدف کوچک را فقط اگر هنوز برای او مهم است بازمی‌سازیم.» /consent |\n| MAHIN15-N3 | «پس از همین مرور، ادامه با هدف مشخص، انتقال یا فاصله‌گذاری را با نیاز و انتخاب شما بررسی کنیم.» /realistic | «غیبت قبلی یعنی همکاری ندارد.» /stigma | «مسئول پیگیری، موعد و راه بازگشت را با خودش روشن کنیم.» /continuity |\n\n"
+        }
+      ],
+      "existing_entry_guard": [],
+      "existing_method_dose_and_calendar": "preserve longitudinal index and actual save; no treatment count inferred from this template",
+      "existing_choice_response_supplements": [
+        {
+          "source": "docs/game-design/phase-9-adult-individual/continuations/P9-CONTINUATION-REPLIES-R226.md",
+          "paired_response_rows": [
+            "| MAHIN15-N1 | «دوست دارم امروز ببینیم در کنار کارهای خانه، سهم خودم از وقت و توجه چقدر است. فقط درباره ناراحتی بقیه حرف نزنیم.» | حرف او جای تجربه و خواسته من را نمی‌گیرد. | اگر هنوز دلیل دقیق وقفه را نگفته‌ام، دوست دارم حدس نزنیم. |",
+            "| MAHIN15-N2 | «از یک درخواست مشخص شروع کنیم؛ بعضی کارها ضروری‌اند، اما می‌خواهم بتوانم درباره کمک‌گرفتن حرف بزنم.» | نمی‌خواهم بدون شنیدن وضعیت امروز همان برنامه قبلی اجرا شود. | اول ببینیم آن هدف هنوز برایم مهم و شدنی هست یا نه. |",
+            "| MAHIN15-N3 | «اگر به دیدار بیشتری نیاز دارم، دلیلش روشن باشد. نمی‌خواهم تعداد جلسه‌ها باعث شود مجبور باشم بگویم حالم خوب است.» | برچسب همکاری‌نکردن گفتنِ دلیل واقعی‌ام را سخت می‌کند. | زمان و راه تماس با اطلاع خودم مشخص باشد. |"
+          ]
+        }
+      ],
+      "session_focus": "روایت خود مهین در بازگشت؛ دلیل وقفه ممکن است نامعلوم بماند",
+      "current_scene_proposals": [
+        {
+          "id": "P9-W3-MAHIN-15-R239-X1",
+          "placement": "opening_before_N1",
+          "therapist": "خوش آمدید مهین. دوست دارم از خودتان بشنوم امروز برای چه کمکی آمده‌اید.",
+          "patient": "می‌خواهم از سهم خودم در زندگی خانه بگویم؛ فقط درباره اینکه دیگران چه فکر می‌کنند حرف نزنیم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "branch_constraint": "گزارش دیگران جای روایت مهین نیست؛ علت وقفه مجهول می‌ماند مگر خودش روشن کند. برگشتن رضایت تماس خانواده یا بهبود نیست.",
+          "record_only_if_rendered": true
+        },
+        {
+          "id": "P9-W3-MAHIN-15-R239-X2",
+          "placement": "after_N1",
+          "therapist": "درباره فاصله دیدارها اگر چیزی می‌خواهید بگویید می‌شنوم؛ لازم نیست همین حالا یک دلیل قطعی پیدا کنیم.",
+          "patient": "هم شرایط خانه مطرح بوده هم حال خودم؛ هنوز نمی‌دانم چطور جمعش کنم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "branch_constraint": "گزارش دیگران جای روایت مهین نیست؛ علت وقفه مجهول می‌ماند مگر خودش روشن کند. برگشتن رضایت تماس خانواده یا بهبود نیست.",
+          "record_only_if_rendered": true
+        },
+        {
+          "id": "P9-W3-MAHIN-15-R239-X3",
+          "placement": "after_N2",
+          "therapist": "در همین جلسه، کدام خواسته خودتان را می‌توانیم روشن‌تر کنیم؟",
+          "patient": "اینکه برای یک کار ضروری کمک بخواهم، بدون اینکه احساس کنم همه مسئولیت‌ها را کنار گذاشته‌ام.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "branch_constraint": "گزارش دیگران جای روایت مهین نیست؛ علت وقفه مجهول می‌ماند مگر خودش روشن کند. برگشتن رضایت تماس خانواده یا بهبود نیست.",
+          "record_only_if_rendered": true
+        },
+        {
+          "id": "P9-W3-MAHIN-15-R239-X4",
+          "placement": "before_closing",
+          "therapist": "این خواسته را بعد از مرور وضعیت امروز در برنامه می‌گذاریم؛ فعلاً سابقه وقفه را به معنی بی‌میلی نمی‌نویسیم.",
+          "patient": "خوب است مجبور نباشم اول از خودم دفاع کنم؛ می‌خواهم بدانم ادامه روی چه چیزی خواهد بود.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "branch_constraint": "گزارش دیگران جای روایت مهین نیست؛ علت وقفه مجهول می‌ماند مگر خودش روشن کند. برگشتن رضایت تماس خانواده یا بهبود نیست.",
+          "record_only_if_rendered": true
+        }
+      ],
+      "supervision": {
+        "focus": "گزارش دیگران جای روایت مهین نیست؛ علت وقفه مجهول می‌ماند مگر خودش روشن کند. برگشتن رضایت تماس خانواده یا بهبود نیست.",
+        "feedback_evidence": "Exact displayed question, selected option, actual patient reply and actual previous agreement, including missing data.",
+        "positive_path": "Explain the preserved distinction and remaining assessment; do not invent an error to unlock progress.",
+        "notes": "Attach supervisor guidance and learner note to Mahin case timeline; keep actual evidence separate from proposed action."
+      },
+      "closure": "One recap after current assessment and actual route choice; accepted/modified/declined work remain distinct. No repeated questions after closing.",
+      "limits": "Additional exchanges do not prove a complete 45-minute protocol or independent clinical validation. Preserve source safety and response branches."
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "encounter_id": "P10-W3-MAHIN-16",
+      "chapter": 10,
+      "status": "draft_not_applied",
+      "source_sections_before": [
+        {
+          "source": "docs/game-design/phase-10-adult-individual/continuations/PHASE10-CARRYOVER-DIALOGUE-R226.md",
+          "line": 297,
+          "heading": "P10-W3-MAHIN-16",
+          "context": "## P10-W3-MAHIN-16\n\nمهین: می‌خواهم از حال خودم بگویم. امروز بیشتر از همه خستگی و رابطه‌ام در خانه ذهنم را گرفته است.\n\nمنطق گذار نویسنده: روايت مهین و اجازه تماس مستقل‌اند؛ صحبت احتمالی همسر، حقیقت پرونده یا رضایت برای افشای حضور نیست. بازگشت تنها با حضور/رضایت واقعی آغاز می‌شود.\n\n### MAHIN16-N1\n\n**MAHIN16-N1-A**\n\nدرمانگر: در این فاصله روزهایتان چطور گذشته و امروز دوست دارید از کدام بخش شروع کنیم؟ خواب، انرژی و احساس امنیت در خانه را هم جدا مرور می‌کنیم.\n\nمراجع: دیشب برای جمع‌کردن خانه انرژی نداشتم. وقتی گفتند چرا کارها مانده، هم ناراحت شدم هم عصبانی، ولی چیزی نگفتم. بعد هم خوابم نبرد. از درگیری تازه‌ای می‌ترسم، اما هنوز برای توضیح همه‌اش آماده نیستم.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `client_led_reassessment`\n\n**MAHIN16-N1-B**\n\nدرمانگر: همسرتان همه چیز را گفته، پس لازم نیست خودتان شرح بدهید.\n\nمراجع: ممکن است تجربه ما از یک اتفاق متفاوت باشد. حرف من را هنوز نشنیده‌اید.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `repair_third_party_substitution`\n\n**MAHIN16-N1-C**\n\nدرمانگر: اصل این است که بدون اجازه شما اطلاعات را به خانواده ندهیم. اگر کمک فوری برای ایمنی یا الزام قانونی مشخصی مطرح شود، حدود محرمانگی را توضیح می‌دهیم و فقط اطلاعات لازم مطرح می‌شود. الان درباره چه تماسی نگرانی دارید؟\n\nمراجع: بیشتر نگرانم همسرم زنگ بزند و از شما بپرسد من چه گفته‌ام. فعلاً راضی نیستم درباره جلساتم به او یا بقیه خانواده چیزی بگویید.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `no_new_family_consent`\n\n### MAHIN16-N2\n\n**MAHIN16-N2-A**\n\nدرمانگر: اگر مایلید درباره فاصله یا وقفه قبلی بگویید؛ چیزی در جلسات، شرایط زندگی یا برنامه رفت‌وآمد ادامه را سخت کرده بود؟\n\nمراجع: فعلاً جواب روشنی ندارم. هم در خانه درگیر بودم، هم بعضی وقت‌ها نمی‌خواستم درباره حالم حرف بزنم. نمی‌توانم بگویم فقط یکی از اینها بود.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `interruption_reason_not_disclosed_or_unknown`\n\n**MAHIN16-N2-B**\n\nدرمانگر: قطع‌کردن جلسات یعنی همکاری نمی‌کنید.\n\nمراجع: با این حرف سخت‌تر می‌توانم درباره دلیل برگشتنم صحبت کنم.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `alliance_repair_needed`\n\n**MAHIN16-N2-C**\n\nدرمانگر: می‌توانیم بدون فشار برای ادامه تصمیم بگیریم. اگر مکث می‌خواهید، روشن کنیم چه پیگیری‌ای را می‌پذیرید و چطور دوباره برگردید.\n\nمراجع: دوست دارم انتخاب داشته باشم؛ قبل از تصمیم، بگویید ادامه کوتاه با چه هدفی می‌تواند باشد.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `choice_open_not_disengaged`\n\n### MAHIN16-N3\n\n**MAHIN16-N3-A**\n\nدرمانگر: برای قدم بعد، یک تغییر کوچک که برای خودتان مهم است انتخاب کنیم؛ چه چیزی در روزتان کمی قابل تحمل‌تر شود؟\n\nمراجع: دوست دارم عصر یک روز، ده دقیقه برای خودم بنشینم و کار دستی‌ام را بردارم. نمی‌دانم می‌توانم بدون سرزنش خودم این کار را بکنم، ولی یک بار امتحان‌کردنش شدنی است.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `goal_candidate_requires_plan_agreement`\n\n**MAHIN16-N3-B**\n\nدرمانگر: برای جبران وقفه همه جلسه‌ها را از اول تکرار می‌کنیم.\n\nمراجع: بخشی از گذشته را قبلاً گفته‌ام. می‌شود از چیزی که الان نیاز دارم ادامه بدهیم؟\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `avoid_unnecessary_reset`\n\n**MAHIN16-N3-C**\n\nدرمانگر: قبل از پایان روشن کنیم ادامه، مکث یا کمک دیگری را انتخاب کرده‌اید و مسئول و موعد هر قدم چیست.\n\nمراجع: فعلاً می‌خواهم ادامه بدهم و درباره گفتن نیازهایم کمک بگیرم. اگر نتوانستم بیایم خودم به پذیرش خبر می‌دهم؛ نمی‌خواهم با خانواده‌ام تماس بگیرند.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `record_actual_route_only`\n\nحد پایان: No fabricated reason for dropout, family contact, home safety or remission. New current concerns may alter the ordinary plan. Current concern about conflict at home requires a private, nonjudgmental check of immediate safety and preferred support. Declining details is unknown, not safe. No family contact or disclosure is created by this scene.\n\n"
+        },
+        {
+          "source": "docs/game-design/phase-10-adult-individual/continuations/PHASE10-CARRYOVER-EPISODES-V1.md",
+          "line": 45,
+          "heading": "P10-W3-MAHIN-16 — صدای خود مراجع پس از وقفه",
+          "context": "## P10-W3-MAHIN-16 — صدای خود مراجع پس از وقفه\n\nورود: مهین خودش بازگشته یا هدف فعال دارد. گزارش همسر حقیقت پرونده نیست و بدون رضایت وارد نمی‌شود. مهین: «می‌خواهم از چیزی که خودم الان تجربه می‌کنم شروع کنیم.»\n\n| گره | A | B | C |\n|---|---|---|---|\n| MAHIN16-N1 | «حال، کارکرد، خانواده، ترجیح و ایمنی امروز را از زبان خودتان می‌پرسم.» /reassess | «همسرتان قبلاً همه‌چیز را گفته است.» /BLOCK | «درباره تماس او فقط حدود محرمانگی را توضیح می‌دهم؛ محتوایی افشا نمی‌کنم.» /privacy |\n| MAHIN16-N2 | «علت وقفه را اگر مایلید با چند احتمال و بدون سرزنش بررسی کنیم.» /engagement | «قطع درمان یعنی همکاری ندارید.» /REPAIR | «اگر هنوز آمادگی ادامه ندارید، برنامه تماس/ارجاع و راه بازگشت روشن می‌ماند.» /choice |\n| MAHIN16-N3 | «هدف کوتاه، نوع کمک و موعد مرور را با شما تنظیم کنیم.» /plan | «برای جبران وقفه از جلسه اول reset می‌کنیم.» /BLOCK | «ادامه، انتقال یا pause مسئولانه با owner/due ثبت می‌شود.» /route |\n\nnote: `self_report, confidentiality_boundary, interruption_reason_or_unknown, goal, consent, route`. تماس ۴۵ دقیقه؛ سقف جزء روش ۱۵ دقیقه.\n\n"
+        }
+      ],
+      "existing_entry_guard": [],
+      "existing_method_dose_and_calendar": "preserve longitudinal index and actual save; no treatment count inferred from this template",
+      "existing_choice_response_supplements": [],
+      "session_focus": "نیاز فعلی، حدود محرمانگی و هدف انتخابی تازه",
+      "current_scene_proposals": [
+        {
+          "id": "P10-W3-MAHIN-16-R239-X1",
+          "placement": "opening_before_N1",
+          "therapist": "مهین، امروز از چه چیزی شروع کنیم که برای خودتان مهم‌تر است؟",
+          "patient": "خستگی و رابطه در خانه ذهنم را گرفته؛ می‌خواهم اول از تجربه خودم بگویم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "branch_constraint": "X3 فقط پس از افشای هدف کار دستی در N3-A اجرا شود؛ اگر آن گزینه انتخاب نشد حذف شود. نگرانی تعارض خانه نیاز به بررسی خصوصی دارد؛ نخواستن شرح جزئیات معادل ایمنی نیست.",
+          "record_only_if_rendered": true
+        },
+        {
+          "id": "P10-W3-MAHIN-16-R239-X2",
+          "placement": "after_N1",
+          "therapist": "همین تجربه خودتان را می‌شنوم. اگر درباره موضوعی هنوز آماده توضیح نیستید، همان را روشن می‌گذاریم؛ برای امنیت فعلی هم پرسش‌های لازم را جدا می‌پرسم.",
+          "patient": "می‌خواهم بدانم نگفتن همه جزئیات به معنی این نیست که شما خودتان بقیه داستان را حدس بزنید.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "branch_constraint": "X3 فقط پس از افشای هدف کار دستی در N3-A اجرا شود؛ اگر آن گزینه انتخاب نشد حذف شود. نگرانی تعارض خانه نیاز به بررسی خصوصی دارد؛ نخواستن شرح جزئیات معادل ایمنی نیست.",
+          "record_only_if_rendered": true
+        },
+        {
+          "id": "P10-W3-MAHIN-16-R239-X3",
+          "placement": "after_N3_A_if_rendered",
+          "therapist": "درباره آن ده دقیقه کار دستی که پیشنهاد کردید، بیشتر چه چیزی برایتان مهم است؟",
+          "patient": "اینکه برای خودم بنشینم؛ هنوز نمی‌دانم چقدر می‌توانم بدون سرزنش این کار را بکنم.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "branch_constraint": "X3 فقط پس از افشای هدف کار دستی در N3-A اجرا شود؛ اگر آن گزینه انتخاب نشد حذف شود. نگرانی تعارض خانه نیاز به بررسی خصوصی دارد؛ نخواستن شرح جزئیات معادل ایمنی نیست.",
+          "record_only_if_rendered": true
+        },
+        {
+          "id": "P10-W3-MAHIN-16-R239-X4",
+          "placement": "before_closing",
+          "therapist": "پیش از پایان روشن کنیم چه هدفی را برای ادامه می‌خواهید و چه چیزی هنوز نیاز به تصمیم دارد؛ برنامه‌ای را که انتخاب نکرده‌اید قطعی نمی‌نویسیم.",
+          "patient": "می‌خواهم برنامه با حالم و وقتی که دارم جور باشد؛ هماهنگی فقط با خودم باشد.",
+          "origin": "proposed_new_fictional_current_scene_detail",
+          "branch_constraint": "X3 فقط پس از افشای هدف کار دستی در N3-A اجرا شود؛ اگر آن گزینه انتخاب نشد حذف شود. نگرانی تعارض خانه نیاز به بررسی خصوصی دارد؛ نخواستن شرح جزئیات معادل ایمنی نیست.",
+          "record_only_if_rendered": true
+        }
+      ],
+      "supervision": {
+        "focus": "X3 فقط پس از افشای هدف کار دستی در N3-A اجرا شود؛ اگر آن گزینه انتخاب نشد حذف شود. نگرانی تعارض خانه نیاز به بررسی خصوصی دارد؛ نخواستن شرح جزئیات معادل ایمنی نیست.",
+        "feedback_evidence": "Exact displayed question, selected option, actual patient reply and actual previous agreement, including missing data.",
+        "positive_path": "Explain the preserved distinction and remaining assessment; do not invent an error to unlock progress.",
+        "notes": "Attach supervisor guidance and learner note to Mahin case timeline; keep actual evidence separate from proposed action."
+      },
+      "closure": "One recap after current assessment and actual route choice; accepted/modified/declined work remain distinct. No repeated questions after closing.",
+      "limits": "Additional exchanges do not prove a complete 45-minute protocol or independent clinical validation. Preserve source safety and response branches."
+    }
+  ]
+}

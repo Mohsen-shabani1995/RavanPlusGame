@@ -1,0 +1,32 @@
+{
+  "status": "pass",
+  "checks": {
+    "json_files": 288,
+    "cases": 25,
+    "unique_templates": 348,
+    "unchanged_source_hashes": 106,
+    "exact_pointer_anchors": 509,
+    "exact_text_anchors": 14
+  },
+  "templates_by_chapter": {
+    "1": 12,
+    "2": 20,
+    "3": 26,
+    "4": 68,
+    "5": 32,
+    "6": 55,
+    "7": 29,
+    "8": 20,
+    "9": 26,
+    "10": 38,
+    "12": 6,
+    "11": 16
+  },
+  "errors": [],
+  "clinical_validation": false,
+  "runtime_end_to_end_test": false,
+  "limits": [
+    "Checks exact anchors, inventory, JSON and preservation of mapped sources.",
+    "Does not prove all branches rendered correctly, treatment adequacy, legal approval or actual received care."
+  ]
+}

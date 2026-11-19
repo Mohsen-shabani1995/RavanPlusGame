@@ -1,0 +1,1398 @@
+{
+  "status": "DRAFT_NOT_APPLIED_NOT_CLINICALLY_VALIDATED",
+  "case_id": "P10-NEW-01",
+  "encounters": [
+    {
+      "encounter_id": "P10-W1-POU-01",
+      "focus": "هدف شخصی و اعتبار پرونده ارجاع",
+      "source_anchor": {
+        "path": "docs/game-design/phase-10-adult-individual/sessions/POUYAN-CONTACTS-01-12-V1.md",
+        "line": 17
+      },
+      "opening_therapist": "خوش آمدید پویان. پیش از اینکه برگه ارجاع را مرور کنیم، دوست دارم بدانم امروز چه چیزی برای خودتان مهم‌تر است.",
+      "opening_patient": "Use the matching source cue or actual state variant; do not splice all alternatives.",
+      "entry_guards": [
+        "encounter_due_and_current_care_state_valid",
+        "ordinary_route_permitted_by_unchanged_safety_rules",
+        "only_disclosed_case_facts_available",
+        "no_current_need_left_unassessed_before_routine_close"
+      ],
+      "sequence": [
+        "current interval and agenda",
+        "actual previous agreement/status if any",
+        "canonical key nodes interleaved with focused work",
+        "current-work block at relevant node, not after a closed ending",
+        "patient summary/correction",
+        "actual agreement or unresolved next step",
+        "NOTE_REQUIRED"
+      ],
+      "additional_current_pairs": [
+        {
+          "therapist": "گفتید نمی‌خواهید دلخوری باعث شود پروژه را ناگهانی کنار بگذارید. امروز بیشتر نیاز دارید اتفاق را بفهمیم یا درباره تصمیمی که پیش روست کمک بگیرید؟",
+          "patient": "اول بفهمم چه شد که یک‌دفعه خواستم همه‌چیز را کنار بگذارم؛ هنوز تصمیمی نگرفته‌ام.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        },
+        {
+          "therapist": "چه چیزی را درباره کارتان می‌خواهید در تصویر کلی پرونده نگه داریم؟",
+          "patient": "اینکه پروژه‌ها برایم مهم‌اند. نمی‌خواهم فقط وقتی از دست کسی ناراحتم درباره کارم قضاوت شود.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        },
+        {
+          "therapist": "وقتی برگه را می‌خوانیم، اگر جایی شبیه تجربه شما نبود همان‌جا بگویید؛ می‌توانیم درباره‌اش سؤال کنیم.",
+          "patient": "این بهتر است؛ می‌خواهم فرصت داشته باشم توضیح بدهم.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        }
+      ],
+      "optional_decline_response": {
+        "therapist": "اگر الان این بخش برایتان مناسب نیست، بگویید چه چیزی نیاز به تغییر دارد تا همان را بررسی کنیم.",
+        "patient": "فعلاً می‌خواهم درباره بخش مبهمش صحبت کنیم؛ هنوز برای انجامش تصمیم نگرفته‌ام.",
+        "effect": "discussion_only_not_task_consent; clinical safety requirements unaffected"
+      },
+      "closing_contract": {
+        "summary": "only_actual_selected_disclosed_findings_and_uncertainty",
+        "ask_patient": "از گفت‌وگوی امروز چه چیزی برایتان روشن‌تر شد و کدام قسمت هنوز سؤال دارد؟",
+        "no_fixed_recovery_or_understanding_reply": true,
+        "next_step": "actual_choice_and_actual_due; do not promise next week or assume attendance",
+        "after_close": "no restart of opening/middle questions"
+      },
+      "supervision": {
+        "question": "پویان چه هدفی را خودش گفت و کدام برداشت از برگه هنوز فقط فرض بود؟ آیا میل به لغو پروژه را با لغو واقعی اشتباه گرفتی؟",
+        "required_evidence": [
+          "exact_source_cue",
+          "actual_selected_therapist_option",
+          "actual_patient_reply",
+          "actual_history_and_entry_guard"
+        ],
+        "feedback": "Explain the concrete mismatch, consequence and better reply only for the selected choice; preserve initial decision in history.",
+        "no_error_path": "Discuss accurate reasoning, remaining uncertainty and next need; do not invent an error.",
+        "chart": "case-specific supervision note and agreed next plan transfer with this case; not complete transcript"
+      },
+      "scope_limit": "Adds focused conversational work, not evidence of complete 45-minute delivery, medical validation or full diagnostic interview."
+    },
+    {
+      "encounter_id": "P10-W2-POU-02",
+      "focus": "الگوی طولی بدون تشخیص از یک پیام",
+      "source_anchor": {
+        "path": "docs/game-design/phase-10-adult-individual/sessions/POUYAN-CONTACTS-01-12-V1.md",
+        "line": 29
+      },
+      "opening_therapist": "از آخرین دیدار تا امروز چطور گذشته؟ موضوعی مانده که بخواهید قبل از ادامه شناخت رابطه‌ها به آن برسیم؟",
+      "opening_patient": "Use the matching source cue or actual state variant; do not splice all alternatives.",
+      "entry_guards": [
+        "encounter_due_and_current_care_state_valid",
+        "ordinary_route_permitted_by_unchanged_safety_rules",
+        "only_disclosed_case_facts_available",
+        "no_current_need_left_unassessed_before_routine_close",
+        "past_self_harm_discussion_only_if_disclosed_in_valid_referral_or_history"
+      ],
+      "sequence": [
+        "current interval and agenda",
+        "actual previous agreement/status if any",
+        "canonical key nodes interleaved with focused work",
+        "current-work block at relevant node, not after a closed ending",
+        "patient summary/correction",
+        "actual agreement or unresolved next step",
+        "NOTE_REQUIRED"
+      ],
+      "additional_current_pairs": [
+        {
+          "therapist": "وقتی می‌گویید در آشفتگی زودتر نتیجه می‌گیرید، درباره خودِ پیام حرف می‌زنید یا معنایی که برایتان پیدا می‌کند؟",
+          "patient": "بیشتر معنی‌اش؛ کوتاه بودنش را زود به نخواستن من ربط می‌دهم.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        },
+        {
+          "therapist": "الان می‌توانیم درباره همین فرق حرف بزنیم؛ برای اینکه زمان و تکرارش را دقیق‌تر بفهمیم، لازم نیست چیزی را که یادتان نیست حدس بزنید.",
+          "patient": "بعضی زمان‌ها را دقیق یادم نیست؛ می‌خواهم همان را نامعلوم بگذاریم.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        },
+        {
+          "therapist": "پس برای شناخت الگو، هم موقعیت‌های مشابه مهم‌اند و هم موقعیت‌هایی که متفاوت بوده‌اند. کدام را الان راحت‌تر می‌توانید توضیح بدهید؟",
+          "patient": "اول همین حالتی را که تعریف کردم؛ درباره بقیه باید بیشتر فکر کنم.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        }
+      ],
+      "optional_decline_response": {
+        "therapist": "اگر الان این بخش برایتان مناسب نیست، بگویید چه چیزی نیاز به تغییر دارد تا همان را بررسی کنیم.",
+        "patient": "فعلاً می‌خواهم درباره بخش مبهمش صحبت کنیم؛ هنوز برای انجامش تصمیم نگرفته‌ام.",
+        "effect": "discussion_only_not_task_consent; clinical safety requirements unaffected"
+      },
+      "closing_contract": {
+        "summary": "only_actual_selected_disclosed_findings_and_uncertainty",
+        "ask_patient": "از گفت‌وگوی امروز چه چیزی برایتان روشن‌تر شد و کدام قسمت هنوز سؤال دارد؟",
+        "no_fixed_recovery_or_understanding_reply": true,
+        "next_step": "actual_choice_and_actual_due; do not promise next week or assume attendance",
+        "after_close": "no restart of opening/middle questions"
+      },
+      "supervision": {
+        "question": "کدام داده واقعاً طولی بود و کدام فقط مثال امروز؟ ابهام دوره چندروزه خواب و انرژی را باز نگه داشتی یا پاسخ منفی ساختی؟",
+        "required_evidence": [
+          "exact_source_cue",
+          "actual_selected_therapist_option",
+          "actual_patient_reply",
+          "actual_history_and_entry_guard"
+        ],
+        "feedback": "Explain the concrete mismatch, consequence and better reply only for the selected choice; preserve initial decision in history.",
+        "no_error_path": "Discuss accurate reasoning, remaining uncertainty and next need; do not invent an error.",
+        "chart": "case-specific supervision note and agreed next plan transfer with this case; not complete transcript"
+      },
+      "scope_limit": "Adds focused conversational work, not evidence of complete 45-minute delivery, medical validation or full diagnostic interview."
+    },
+    {
+      "encounter_id": "P10-W3-POU-03",
+      "focus": "صورت‌بندی موقت و حق اصلاح",
+      "source_anchor": {
+        "path": "docs/game-design/phase-10-adult-individual/sessions/POUYAN-CONTACTS-01-12-V1.md",
+        "line": 41
+      },
+      "opening_therapist": "امروز دوست دارم با کمک خودتان ببینیم توضیحی که تا اینجا ساخته‌ایم چقدر به تجربه شما می‌خورد.",
+      "opening_patient": "Use the matching source cue or actual state variant; do not splice all alternatives.",
+      "entry_guards": [
+        "encounter_due_and_current_care_state_valid",
+        "ordinary_route_permitted_by_unchanged_safety_rules",
+        "only_disclosed_case_facts_available",
+        "no_current_need_left_unassessed_before_routine_close"
+      ],
+      "sequence": [
+        "current interval and agenda",
+        "actual previous agreement/status if any",
+        "canonical key nodes interleaved with focused work",
+        "current-work block at relevant node, not after a closed ending",
+        "patient summary/correction",
+        "actual agreement or unresolved next step",
+        "NOTE_REQUIRED"
+      ],
+      "additional_current_pairs": [
+        {
+          "therapist": "وقتی فکرِ کنار گذاشته‌شدن می‌آید، توضیح‌های دیگر سخت‌تر دیده می‌شوند. آیا همین جمله دقیق است یا چیزی را کم دارد؟",
+          "patient": "ترسِ از دست دادن رابطه مهم است؛ ولی همیشه نمی‌خواهم رابطه را قطع کنم.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        },
+        {
+          "therapist": "پس نباید هر ناراحتی شما را تصمیم به قطع رابطه بنویسیم. چه فرقی را می‌خواهید در توضیح ما نگه داریم؟",
+          "patient": "بین اینکه از دست دادن رابطه می‌ترساندم و اینکه واقعاً بخواهم تمامش کنم فرق هست.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        },
+        {
+          "therapist": "برای هماهنگی تیم، ابتدا خلاصه لازم را با شما می‌خوانیم. الان مایلید درباره محدوده‌اش صحبت کنیم؟",
+          "patient": "درباره محدوده‌اش بله؛ هنوز اجازه ارسال همه یادداشت‌ها را نداده‌ام.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        }
+      ],
+      "optional_decline_response": {
+        "therapist": "اگر الان این بخش برایتان مناسب نیست، بگویید چه چیزی نیاز به تغییر دارد تا همان را بررسی کنیم.",
+        "patient": "فعلاً می‌خواهم درباره بخش مبهمش صحبت کنیم؛ هنوز برای انجامش تصمیم نگرفته‌ام.",
+        "effect": "discussion_only_not_task_consent; clinical safety requirements unaffected"
+      },
+      "closing_contract": {
+        "summary": "only_actual_selected_disclosed_findings_and_uncertainty",
+        "ask_patient": "از گفت‌وگوی امروز چه چیزی برایتان روشن‌تر شد و کدام قسمت هنوز سؤال دارد؟",
+        "no_fixed_recovery_or_understanding_reply": true,
+        "next_step": "actual_choice_and_actual_due; do not promise next week or assume attendance",
+        "after_close": "no restart of opening/middle questions"
+      },
+      "supervision": {
+        "question": "اصلاح پویان چگونه صورت‌بندی را عوض کرد؟ صحبت درباره اشتراک اطلاعات را با رضایت ارسال یکی نکردی؟",
+        "required_evidence": [
+          "exact_source_cue",
+          "actual_selected_therapist_option",
+          "actual_patient_reply",
+          "actual_history_and_entry_guard"
+        ],
+        "feedback": "Explain the concrete mismatch, consequence and better reply only for the selected choice; preserve initial decision in history.",
+        "no_error_path": "Discuss accurate reasoning, remaining uncertainty and next need; do not invent an error.",
+        "chart": "case-specific supervision note and agreed next plan transfer with this case; not complete transcript"
+      },
+      "scope_limit": "Adds focused conversational work, not evidence of complete 45-minute delivery, medical validation or full diagnostic interview."
+    },
+    {
+      "encounter_id": "P10-W4-POU-04",
+      "focus": "نقش تیم و راه تماس قابل فهم",
+      "source_anchor": {
+        "path": "docs/game-design/phase-10-adult-individual/sessions/POUYAN-CONTACTS-01-12-V1.md",
+        "line": 53
+      },
+      "opening_therapist": "پویان، امروز قرار است برنامه کمک را روشن‌تر کنیم؛ اول ببینیم از دید شما کدام بخش هنوز مبهم است.",
+      "opening_patient": "Use the matching source cue or actual state variant; do not splice all alternatives.",
+      "entry_guards": [
+        "encounter_due_and_current_care_state_valid",
+        "ordinary_route_permitted_by_unchanged_safety_rules",
+        "only_disclosed_case_facts_available",
+        "no_current_need_left_unassessed_before_routine_close"
+      ],
+      "sequence": [
+        "current interval and agenda",
+        "actual previous agreement/status if any",
+        "canonical key nodes interleaved with focused work",
+        "current-work block at relevant node, not after a closed ending",
+        "patient summary/correction",
+        "actual agreement or unresolved next step",
+        "NOTE_REQUIRED"
+      ],
+      "additional_current_pairs": [
+        {
+          "therapist": "اگر فقط درباره زمان نوبت سؤال داشته باشید، می‌خواهید مسیرش را از روی اطلاعات تأییدشده مرکز با هم پیدا کنیم؟",
+          "patient": "بله، می‌خواهم بدانم از چه راهی درباره وقت بپرسم.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        },
+        {
+          "therapist": "پیام معمولیِ وقت‌گیری ممکن است فوری دیده نشود. اگر کمک فوری لازم شود، باید از مسیر جداگانه‌ای که مرکز مشخص کرده استفاده کنید. کدام بخش این تفاوت هنوز روشن نیست؟",
+          "patient": "می‌خواهم خودِ راه کمک را ببینم؛ فقط اینکه مسیرش جداست برایم کافی نیست.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        },
+        {
+          "therapist": "اطلاعات تأییدشده را جلوی شما می‌گذاریم و با زبان خودتان مرور می‌کنیم. اگر اطلاعات کامل نیست، فهم کامل مسیر را ثبت نمی‌کنیم.",
+          "patient": "خوب است دقیق بدانم؛ قول پاسخ فوری همیشگی نمی‌خواهم.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        }
+      ],
+      "optional_decline_response": {
+        "therapist": "اگر الان این بخش برایتان مناسب نیست، بگویید چه چیزی نیاز به تغییر دارد تا همان را بررسی کنیم.",
+        "patient": "فعلاً می‌خواهم درباره بخش مبهمش صحبت کنیم؛ هنوز برای انجامش تصمیم نگرفته‌ام.",
+        "effect": "discussion_only_not_task_consent; clinical safety requirements unaffected"
+      },
+      "closing_contract": {
+        "summary": "only_actual_selected_disclosed_findings_and_uncertainty",
+        "ask_patient": "از گفت‌وگوی امروز چه چیزی برایتان روشن‌تر شد و کدام قسمت هنوز سؤال دارد؟",
+        "no_fixed_recovery_or_understanding_reply": true,
+        "next_step": "actual_choice_and_actual_due; do not promise next week or assume attendance",
+        "after_close": "no restart of opening/middle questions"
+      },
+      "supervision": {
+        "question": "آیا پویان راه مشخص کمک را با زبان خودش توضیح داد یا فقط گفت فهمیدم؟ اطلاعات تماس ناموجود را از خودت نساختی؟",
+        "required_evidence": [
+          "exact_source_cue",
+          "actual_selected_therapist_option",
+          "actual_patient_reply",
+          "actual_history_and_entry_guard"
+        ],
+        "feedback": "Explain the concrete mismatch, consequence and better reply only for the selected choice; preserve initial decision in history.",
+        "no_error_path": "Discuss accurate reasoning, remaining uncertainty and next need; do not invent an error.",
+        "chart": "case-specific supervision note and agreed next plan transfer with this case; not complete transcript"
+      },
+      "scope_limit": "Adds focused conversational work, not evidence of complete 45-minute delivery, medical validation or full diagnostic interview."
+    },
+    {
+      "encounter_id": "P10-W5-POU-05",
+      "focus": "دسترسی واقعی و تفاوت وقت با دریافت خدمت",
+      "source_anchor": {
+        "path": "docs/game-design/phase-10-adult-individual/sessions/POUYAN-CONTACTS-01-12-V1.md",
+        "line": 65
+      },
+      "opening_therapist": "از پیگیری خدمت پیشنهادی چه خبری دارید؟ امروز هر بخشی را که هنوز نامعلوم است روشن جدا کنیم.",
+      "opening_patient": "Use the matching source cue or actual state variant; do not splice all alternatives.",
+      "entry_guards": [
+        "encounter_due_and_current_care_state_valid",
+        "ordinary_route_permitted_by_unchanged_safety_rules",
+        "only_disclosed_case_facts_available",
+        "no_current_need_left_unassessed_before_routine_close"
+      ],
+      "sequence": [
+        "current interval and agenda",
+        "actual previous agreement/status if any",
+        "canonical key nodes interleaved with focused work",
+        "current-work block at relevant node, not after a closed ending",
+        "patient summary/correction",
+        "actual agreement or unresolved next step",
+        "NOTE_REQUIRED"
+      ],
+      "additional_current_pairs": [
+        {
+          "therapist": "اگر هنوز جلسه آن خدمت برگزار نشده، فعلاً درباره هدف و راه دسترسی‌اش صحبت می‌کنیم. کدام سؤال برای شما مقدم است؟",
+          "patient": "اول بدانم قرار است چه کمکی بگیرم و زمان و هزینه‌اش چیست.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        },
+        {
+          "therapist": "قبل از اینکه درباره شدنی‌بودنش تصمیم بگیرید، این اطلاعات باید مشخص شود. فعلاً تصمیم شما را پذیرفتن خدمت بنویسم یا هنوز در حال بررسی است؟",
+          "patient": "هنوز در حال بررسی‌ام؛ بعد از دانستن شرایط می‌توانم تصمیم بگیرم.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        },
+        {
+          "therapist": "تا آن زمان قرار نیست هماهنگی بی‌پیگیر بماند. مسئول و زمان پاسخ را از برنامه واقعی مرور می‌کنیم.",
+          "patient": "می‌خواهم بدانم خبر را از چه کسی می‌گیرم.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        }
+      ],
+      "optional_decline_response": {
+        "therapist": "اگر الان این بخش برایتان مناسب نیست، بگویید چه چیزی نیاز به تغییر دارد تا همان را بررسی کنیم.",
+        "patient": "فعلاً می‌خواهم درباره بخش مبهمش صحبت کنیم؛ هنوز برای انجامش تصمیم نگرفته‌ام.",
+        "effect": "discussion_only_not_task_consent; clinical safety requirements unaffected"
+      },
+      "closing_contract": {
+        "summary": "only_actual_selected_disclosed_findings_and_uncertainty",
+        "ask_patient": "از گفت‌وگوی امروز چه چیزی برایتان روشن‌تر شد و کدام قسمت هنوز سؤال دارد؟",
+        "no_fixed_recovery_or_understanding_reply": true,
+        "next_step": "actual_choice_and_actual_due; do not promise next week or assume attendance",
+        "after_close": "no restart of opening/middle questions"
+      },
+      "supervision": {
+        "question": "چه چیزی در پرونده فقط پیشنهاد یا نوبت بود و چه چیزی واقعاً دریافت شده بود؟ انتخاب آگاهانه پیش از دانستن هزینه و زمان رخ نداده است.",
+        "required_evidence": [
+          "exact_source_cue",
+          "actual_selected_therapist_option",
+          "actual_patient_reply",
+          "actual_history_and_entry_guard"
+        ],
+        "feedback": "Explain the concrete mismatch, consequence and better reply only for the selected choice; preserve initial decision in history.",
+        "no_error_path": "Discuss accurate reasoning, remaining uncertainty and next need; do not invent an error.",
+        "chart": "case-specific supervision note and agreed next plan transfer with this case; not complete transcript"
+      },
+      "scope_limit": "Adds focused conversational work, not evidence of complete 45-minute delivery, medical validation or full diagnostic interview."
+    },
+    {
+      "encounter_id": "P10-W6-POU-06",
+      "focus": "احساس طرد و نامعلوم‌بودن نیت دیگری",
+      "source_anchor": {
+        "path": "docs/game-design/phase-10-adult-individual/sessions/POUYAN-CONTACTS-01-12-V1.md",
+        "line": 77
+      },
+      "opening_therapist": "این هفته در رابطه‌ها چطور گذشته؟ اگر همان پیام کوتاه هنوز مهم است، می‌توانیم با سرعتی که برایتان قابل تحمل است به آن برگردیم.",
+      "opening_patient": "Use the matching source cue or actual state variant; do not splice all alternatives.",
+      "entry_guards": [
+        "encounter_due_and_current_care_state_valid",
+        "ordinary_route_permitted_by_unchanged_safety_rules",
+        "only_disclosed_case_facts_available",
+        "no_current_need_left_unassessed_before_routine_close"
+      ],
+      "sequence": [
+        "current interval and agenda",
+        "actual previous agreement/status if any",
+        "canonical key nodes interleaved with focused work",
+        "current-work block at relevant node, not after a closed ending",
+        "patient summary/correction",
+        "actual agreement or unresolved next step",
+        "NOTE_REQUIRED"
+      ],
+      "additional_current_pairs": [
+        {
+          "therapist": "از خود پیام چه چیزی را با اطمینان می‌دانیم؟ لازم نیست متنش را از حفظ بسازید.",
+          "patient": "اینکه کوتاه بود؛ معنی کنار گذاشتن را من از آن گرفتم.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        },
+        {
+          "therapist": "احساس کنار گذاشته‌شدن را جدی می‌گیریم. درباره نیت او، چه چیزی هنوز فقط احتمال است؟",
+          "patient": "اینکه دیگر نمی‌خواهد مرا ببیند؛ از خودش نپرسیده‌ام و مطمئن نیستم.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        },
+        {
+          "therapist": "اگر الان درباره کل رابطه تصمیم نگیریم، دوست دارید اول چه چیزی را برای خودتان روشن کنید؟",
+          "patient": "اینکه ناراحتی‌ام از چه بود و اصلاً چه سؤالی می‌خواهم از او بپرسم.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        }
+      ],
+      "optional_decline_response": {
+        "therapist": "اگر الان این بخش برایتان مناسب نیست، بگویید چه چیزی نیاز به تغییر دارد تا همان را بررسی کنیم.",
+        "patient": "فعلاً می‌خواهم درباره بخش مبهمش صحبت کنیم؛ هنوز برای انجامش تصمیم نگرفته‌ام.",
+        "effect": "discussion_only_not_task_consent; clinical safety requirements unaffected"
+      },
+      "closing_contract": {
+        "summary": "only_actual_selected_disclosed_findings_and_uncertainty",
+        "ask_patient": "از گفت‌وگوی امروز چه چیزی برایتان روشن‌تر شد و کدام قسمت هنوز سؤال دارد؟",
+        "no_fixed_recovery_or_understanding_reply": true,
+        "next_step": "actual_choice_and_actual_due; do not promise next week or assume attendance",
+        "after_close": "no restart of opening/middle questions"
+      },
+      "supervision": {
+        "question": "احساس پویان را تأیید کردی یا نیت دوستش را قطعی دانستی؟ مکث را پیشنهاد فعلی نگه داشتی یا آن را موفقیت بیرون جلسه ثبت کردی؟",
+        "required_evidence": [
+          "exact_source_cue",
+          "actual_selected_therapist_option",
+          "actual_patient_reply",
+          "actual_history_and_entry_guard"
+        ],
+        "feedback": "Explain the concrete mismatch, consequence and better reply only for the selected choice; preserve initial decision in history.",
+        "no_error_path": "Discuss accurate reasoning, remaining uncertainty and next need; do not invent an error.",
+        "chart": "case-specific supervision note and agreed next plan transfer with this case; not complete transcript"
+      },
+      "scope_limit": "Adds focused conversational work, not evidence of complete 45-minute delivery, medical validation or full diagnostic interview."
+    },
+    {
+      "encounter_id": "P10-W7-POU-07",
+      "focus": "سهم واقعی مرکز در گسست",
+      "source_anchor": {
+        "path": "docs/game-design/phase-10-adult-individual/sessions/POUYAN-CONTACTS-01-12-V1.md",
+        "line": 89
+      },
+      "opening_therapist": "پیش از اینکه معنای این اتفاق را بررسی کنیم، می‌خواهم خودِ زمان پیام و زمان پاسخ روشن باشد.",
+      "opening_patient": "Use the matching source cue or actual state variant; do not splice all alternatives.",
+      "entry_guards": [
+        "encounter_due_and_current_care_state_valid",
+        "ordinary_route_permitted_by_unchanged_safety_rules",
+        "only_disclosed_case_facts_available",
+        "no_current_need_left_unassessed_before_routine_close",
+        "verified_service_delay_branch_only; hypothetical branch requires separate text"
+      ],
+      "sequence": [
+        "current interval and agenda",
+        "actual previous agreement/status if any",
+        "canonical key nodes interleaved with focused work",
+        "current-work block at relevant node, not after a closed ending",
+        "patient summary/correction",
+        "actual agreement or unresolved next step",
+        "NOTE_REQUIRED"
+      ],
+      "additional_current_pairs": [
+        {
+          "therapist": "وقتی زمان پاسخ از قرار گذشته بود، درباره رابطه با مرکز چه برداشتی پیدا کردید؟",
+          "patient": "فکر کردم دیگر نمی‌خواهید بیایم.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        },
+        {
+          "therapist": "دیر پاسخ‌دادنِ تأییدشده مسئولیت مرکز است. جدا از اصلاح اداری، امروز چه نگرانی‌ای مانده؟",
+          "patient": "هنوز می‌خواهم بدانم تصمیمی درباره من گرفته نشده که خبر ندارم.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        },
+        {
+          "therapist": "آنچه می‌دانیم را روشن می‌گوییم و چیزی را که نمی‌دانیم پیگیری می‌کنیم. از نظر شما چه چیزی باید در پیگیری مشخص باشد؟",
+          "patient": "چه کسی جواب می‌دهد و چه وقت؛ فقط عذرخواهی کافی نیست.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        }
+      ],
+      "optional_decline_response": {
+        "therapist": "اگر الان این بخش برایتان مناسب نیست، بگویید چه چیزی نیاز به تغییر دارد تا همان را بررسی کنیم.",
+        "patient": "فعلاً می‌خواهم درباره بخش مبهمش صحبت کنیم؛ هنوز برای انجامش تصمیم نگرفته‌ام.",
+        "effect": "discussion_only_not_task_consent; clinical safety requirements unaffected"
+      },
+      "closing_contract": {
+        "summary": "only_actual_selected_disclosed_findings_and_uncertainty",
+        "ask_patient": "از گفت‌وگوی امروز چه چیزی برایتان روشن‌تر شد و کدام قسمت هنوز سؤال دارد؟",
+        "no_fixed_recovery_or_understanding_reply": true,
+        "next_step": "actual_choice_and_actual_due; do not promise next week or assume attendance",
+        "after_close": "no restart of opening/middle questions"
+      },
+      "supervision": {
+        "question": "شاهد تأخیر چه بود؟ آیا خطای واقعی مرکز را به الگوی مراجع نسبت دادی؟ پیگیری مشخص را از اعتماد بازگشته جدا ثبت کن.",
+        "required_evidence": [
+          "exact_source_cue",
+          "actual_selected_therapist_option",
+          "actual_patient_reply",
+          "actual_history_and_entry_guard"
+        ],
+        "feedback": "Explain the concrete mismatch, consequence and better reply only for the selected choice; preserve initial decision in history.",
+        "no_error_path": "Discuss accurate reasoning, remaining uncertainty and next need; do not invent an error.",
+        "chart": "case-specific supervision note and agreed next plan transfer with this case; not complete transcript"
+      },
+      "scope_limit": "Adds focused conversational work, not evidence of complete 45-minute delivery, medical validation or full diagnostic interview."
+    },
+    {
+      "encounter_id": "P10-W8-POU-08",
+      "focus": "اثر اصلاح و انتظار واقع‌بینانه",
+      "source_anchor": {
+        "path": "docs/game-design/phase-10-adult-individual/sessions/POUYAN-CONTACTS-01-12-V1.md",
+        "line": 101
+      },
+      "opening_therapist": "از آخرین گفت‌وگو درباره راه تماس چه چیزی روشن شده و کدام بخش هنوز برایتان سؤال است؟",
+      "opening_patient": "Use the matching source cue or actual state variant; do not splice all alternatives.",
+      "entry_guards": [
+        "encounter_due_and_current_care_state_valid",
+        "ordinary_route_permitted_by_unchanged_safety_rules",
+        "only_disclosed_case_facts_available",
+        "no_current_need_left_unassessed_before_routine_close",
+        "first_pair_requires_actual_admin_resolution; otherwise use pending branch"
+      ],
+      "sequence": [
+        "current interval and agenda",
+        "actual previous agreement/status if any",
+        "canonical key nodes interleaved with focused work",
+        "current-work block at relevant node, not after a closed ending",
+        "patient summary/correction",
+        "actual agreement or unresolved next step",
+        "NOTE_REQUIRED"
+      ],
+      "additional_current_pairs": [
+        {
+          "therapist": "اگر نوبت یا پاسخ روشن شده، این روشن‌شدن چه فرقی با احساس اطمینان شما دارد؟",
+          "patient": "ممکن است وقت روشن باشد ولی هنوز از دیر جواب‌گرفتن بترسم.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        },
+        {
+          "therapist": "پس حل یک کار اداری را تمام‌شدن نگرانی نمی‌دانیم. دوست دارید کدام بخش انتظار از مرکز دقیق‌تر شود؟",
+          "patient": "اینکه اگر در زمان گفته‌شده پاسخ نیامد از کجا پیگیری کنم.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        },
+        {
+          "therapist": "همان مسیرِ قابل اجرا را مرور می‌کنیم؛ اعتراض یا درخواست توضیح حق شماست.",
+          "patient": "می‌خواهم بتوانم بگویم هنوز ناراحتم، بدون اینکه همکاری‌ام ضعیف حساب شود.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        }
+      ],
+      "optional_decline_response": {
+        "therapist": "اگر الان این بخش برایتان مناسب نیست، بگویید چه چیزی نیاز به تغییر دارد تا همان را بررسی کنیم.",
+        "patient": "فعلاً می‌خواهم درباره بخش مبهمش صحبت کنیم؛ هنوز برای انجامش تصمیم نگرفته‌ام.",
+        "effect": "discussion_only_not_task_consent; clinical safety requirements unaffected"
+      },
+      "closing_contract": {
+        "summary": "only_actual_selected_disclosed_findings_and_uncertainty",
+        "ask_patient": "از گفت‌وگوی امروز چه چیزی برایتان روشن‌تر شد و کدام قسمت هنوز سؤال دارد؟",
+        "no_fixed_recovery_or_understanding_reply": true,
+        "next_step": "actual_choice_and_actual_due; do not promise next week or assume attendance",
+        "after_close": "no restart of opening/middle questions"
+      },
+      "supervision": {
+        "question": "آیا اقدام اصلاحی واقعاً انجام شده بود؟ پاسخ روشن یا عذرخواهی به‌تنهایی شاهد ترمیم رابطه نیست.",
+        "required_evidence": [
+          "exact_source_cue",
+          "actual_selected_therapist_option",
+          "actual_patient_reply",
+          "actual_history_and_entry_guard"
+        ],
+        "feedback": "Explain the concrete mismatch, consequence and better reply only for the selected choice; preserve initial decision in history.",
+        "no_error_path": "Discuss accurate reasoning, remaining uncertainty and next need; do not invent an error.",
+        "chart": "case-specific supervision note and agreed next plan transfer with this case; not complete transcript"
+      },
+      "scope_limit": "Adds focused conversational work, not evidence of complete 45-minute delivery, medical validation or full diagnostic interview."
+    },
+    {
+      "encounter_id": "P10-W9-POU-09",
+      "focus": "انتخاب در موقعیت کاری، بدون تعمیم یک موفقیت",
+      "source_anchor": {
+        "path": "docs/game-design/phase-10-adult-individual/sessions/POUYAN-CONTACTS-01-12-V1.md",
+        "line": 113
+      },
+      "opening_therapist": "کار و رابطه‌ها این فاصله چطور پیش رفت؟ می‌خواهم از یک اتفاق واقعی شروع کنیم، با هر نتیجه‌ای که داشته است.",
+      "opening_patient": "Use the matching source cue or actual state variant; do not splice all alternatives.",
+      "entry_guards": [
+        "encounter_due_and_current_care_state_valid",
+        "ordinary_route_permitted_by_unchanged_safety_rules",
+        "only_disclosed_case_facts_available",
+        "no_current_need_left_unassessed_before_routine_close",
+        "paused_before_message_actual_event_required; no-pause uses source barrier path"
+      ],
+      "sequence": [
+        "current interval and agenda",
+        "actual previous agreement/status if any",
+        "canonical key nodes interleaved with focused work",
+        "current-work block at relevant node, not after a closed ending",
+        "patient summary/correction",
+        "actual agreement or unresolved next step",
+        "NOTE_REQUIRED"
+      ],
+      "additional_current_pairs": [
+        {
+          "therapist": "در همان موقعیتی که مکث کردید، کدام بخش را توانستید عقب بیندازید و کدام احساس هنوز بود؟",
+          "patient": "پیام قطع همکاری را فوراً نفرستادم؛ ناراحتی هنوز بود.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        },
+        {
+          "therapist": "از این تجربه فقط چه نتیجه محدودی می‌توانیم بگیریم؟",
+          "patient": "این بار فرصت پیدا کردم دوباره نگاه کنم؛ نمی‌گویم از این به بعد همیشه می‌شود.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        },
+        {
+          "therapist": "در موقعیت بعدی چه کمک یا علامتی می‌خواهید زودتر به یادتان بیاید؟",
+          "patient": "اینکه قبل از تصمیم نهایی کمک بخواهم، نه اینکه حتماً با هر شرایط کاری بمانم.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        }
+      ],
+      "optional_decline_response": {
+        "therapist": "اگر الان این بخش برایتان مناسب نیست، بگویید چه چیزی نیاز به تغییر دارد تا همان را بررسی کنیم.",
+        "patient": "فعلاً می‌خواهم درباره بخش مبهمش صحبت کنیم؛ هنوز برای انجامش تصمیم نگرفته‌ام.",
+        "effect": "discussion_only_not_task_consent; clinical safety requirements unaffected"
+      },
+      "closing_contract": {
+        "summary": "only_actual_selected_disclosed_findings_and_uncertainty",
+        "ask_patient": "از گفت‌وگوی امروز چه چیزی برایتان روشن‌تر شد و کدام قسمت هنوز سؤال دارد؟",
+        "no_fixed_recovery_or_understanding_reply": true,
+        "next_step": "actual_choice_and_actual_due; do not promise next week or assume attendance",
+        "after_close": "no restart of opening/middle questions"
+      },
+      "supervision": {
+        "question": "نگه‌داشتن پروژه را با تحمل هر محیط نامناسب یکی نکردی؟ شاخه بدون مکث باید بازبینی مانع باشد، نه گزارش موفقیت.",
+        "required_evidence": [
+          "exact_source_cue",
+          "actual_selected_therapist_option",
+          "actual_patient_reply",
+          "actual_history_and_entry_guard"
+        ],
+        "feedback": "Explain the concrete mismatch, consequence and better reply only for the selected choice; preserve initial decision in history.",
+        "no_error_path": "Discuss accurate reasoning, remaining uncertainty and next need; do not invent an error.",
+        "chart": "case-specific supervision note and agreed next plan transfer with this case; not complete transcript"
+      },
+      "scope_limit": "Adds focused conversational work, not evidence of complete 45-minute delivery, medical validation or full diagnostic interview."
+    },
+    {
+      "encounter_id": "P10-W10-POU-10",
+      "focus": "بازبینی نیاز تازه پیش از برنامه معمول",
+      "source_anchor": {
+        "path": "docs/game-design/phase-10-adult-individual/sessions/POUYAN-CONTACTS-01-12-V1.md",
+        "line": 125
+      },
+      "opening_therapist": "گفتید فشار این هفته بیشتر شده است. اول به وضعیت امروز می‌رسیم و بعد تصمیم می‌گیریم برنامه معمول مناسب هست یا نه.",
+      "opening_patient": "Use the matching source cue or actual state variant; do not splice all alternatives.",
+      "entry_guards": [
+        "encounter_due_and_current_care_state_valid",
+        "ordinary_route_permitted_by_unchanged_safety_rules",
+        "only_disclosed_case_facts_available",
+        "no_current_need_left_unassessed_before_routine_close"
+      ],
+      "sequence": [
+        "current interval and agenda",
+        "actual previous agreement/status if any",
+        "canonical key nodes interleaved with focused work",
+        "current-work block at relevant node, not after a closed ending",
+        "patient summary/correction",
+        "actual agreement or unresolved next step",
+        "NOTE_REQUIRED"
+      ],
+      "additional_current_pairs": [
+        {
+          "therapist": "الان کدام بخش را راحت‌تر می‌توانید توضیح بدهید؛ تغییر حال، کارکرد یا نگرانی فوری؟",
+          "patient": "می‌خواهم از مهم‌ترین تغییر این هفته شروع کنم.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        },
+        {
+          "therapist": "قبل از نتیجه‌گیری، سؤال‌های لازم درباره همین تغییر را می‌پرسم. پاسخ قبلی شما جای پاسخ امروز را نمی‌گیرد.",
+          "patient": "این را می‌خواهم؛ به خاطر فرم قبلی از حرف امروز رد نشویم.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        },
+        {
+          "therapist": "پس از روشن‌شدن نیاز، توضیح می‌دهم چه کمکی در نقش من است و کدام بخش به هماهنگی نیاز دارد.",
+          "patient": "می‌خواهم دلیل قدم بعد و کسی که پیگیر است روشن باشد.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        }
+      ],
+      "optional_decline_response": {
+        "therapist": "اگر الان این بخش برایتان مناسب نیست، بگویید چه چیزی نیاز به تغییر دارد تا همان را بررسی کنیم.",
+        "patient": "فعلاً می‌خواهم درباره بخش مبهمش صحبت کنیم؛ هنوز برای انجامش تصمیم نگرفته‌ام.",
+        "effect": "discussion_only_not_task_consent; clinical safety requirements unaffected"
+      },
+      "closing_contract": {
+        "summary": "only_actual_selected_disclosed_findings_and_uncertainty",
+        "ask_patient": "از گفت‌وگوی امروز چه چیزی برایتان روشن‌تر شد و کدام قسمت هنوز سؤال دارد؟",
+        "no_fixed_recovery_or_understanding_reply": true,
+        "next_step": "actual_choice_and_actual_due; do not promise next week or assume attendance",
+        "after_close": "no restart of opening/middle questions"
+      },
+      "supervision": {
+        "question": "آیا اطلاعات کافی برای انتخاب شاخه عادی یا کمک فوری جمع شد؟ این متن پاسخ منفی خطر تولید نمی‌کند؛ مسیر ایمنی موجود مقدم است.",
+        "required_evidence": [
+          "exact_source_cue",
+          "actual_selected_therapist_option",
+          "actual_patient_reply",
+          "actual_history_and_entry_guard"
+        ],
+        "feedback": "Explain the concrete mismatch, consequence and better reply only for the selected choice; preserve initial decision in history.",
+        "no_error_path": "Discuss accurate reasoning, remaining uncertainty and next need; do not invent an error.",
+        "chart": "case-specific supervision note and agreed next plan transfer with this case; not complete transcript"
+      },
+      "scope_limit": "Adds focused conversational work, not evidence of complete 45-minute delivery, medical validation or full diagnostic interview."
+    },
+    {
+      "encounter_id": "P10-W11-POU-11",
+      "focus": "معنای پایان دوره و تداوم مراقبت",
+      "source_anchor": {
+        "path": "docs/game-design/phase-10-adult-individual/sessions/POUYAN-CONTACTS-01-12-V1.md",
+        "line": 137
+      },
+      "opening_therapist": "وقتی درباره برنامه دوره بعد حرف زدیم، چه سؤالی درباره ادامه کمک برایتان پیش آمد؟",
+      "opening_patient": "Use the matching source cue or actual state variant; do not splice all alternatives.",
+      "entry_guards": [
+        "encounter_due_and_current_care_state_valid",
+        "ordinary_route_permitted_by_unchanged_safety_rules",
+        "only_disclosed_case_facts_available",
+        "no_current_need_left_unassessed_before_routine_close"
+      ],
+      "sequence": [
+        "current interval and agenda",
+        "actual previous agreement/status if any",
+        "canonical key nodes interleaved with focused work",
+        "current-work block at relevant node, not after a closed ending",
+        "patient summary/correction",
+        "actual agreement or unresolved next step",
+        "NOTE_REQUIRED"
+      ],
+      "additional_current_pairs": [
+        {
+          "therapist": "نگرانی از قطع ناگهانی را شنیدم. کدام ابهام را اول روشن کنیم؟",
+          "patient": "اینکه هنوز انتخاب دارم و چه کسی برنامه بعد را پیگیری می‌کند.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        },
+        {
+          "therapist": "قول همیشگی درباره درمانگر یا محل نمی‌دهیم؛ اما تصمیم بدون توضیح و برنامه هم نباید گرفته شود. چه چیزی لازم دارید در خلاصه باشد؟",
+          "patient": "کارهایی که مانده و اینکه از کجا ادامه می‌دهیم.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        },
+        {
+          "therapist": "بخش قطعی و بخش در انتظار را جدا می‌نویسیم. اگر جایی دقیق نیست، همان را می‌توانیم اصلاح کنیم.",
+          "patient": "این از وعده‌ای که بعداً انجام نشود برایم بهتر است.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        }
+      ],
+      "optional_decline_response": {
+        "therapist": "اگر الان این بخش برایتان مناسب نیست، بگویید چه چیزی نیاز به تغییر دارد تا همان را بررسی کنیم.",
+        "patient": "فعلاً می‌خواهم درباره بخش مبهمش صحبت کنیم؛ هنوز برای انجامش تصمیم نگرفته‌ام.",
+        "effect": "discussion_only_not_task_consent; clinical safety requirements unaffected"
+      },
+      "closing_contract": {
+        "summary": "only_actual_selected_disclosed_findings_and_uncertainty",
+        "ask_patient": "از گفت‌وگوی امروز چه چیزی برایتان روشن‌تر شد و کدام قسمت هنوز سؤال دارد؟",
+        "no_fixed_recovery_or_understanding_reply": true,
+        "next_step": "actual_choice_and_actual_due; do not promise next week or assume attendance",
+        "after_close": "no restart of opening/middle questions"
+      },
+      "supervision": {
+        "question": "از معنای خبر برای پویان پرسیدی؟ نگرانی از پایان را نشانه بی‌پیشرفتی یا دلیلی برای وعده نامحدود نکردی؟",
+        "required_evidence": [
+          "exact_source_cue",
+          "actual_selected_therapist_option",
+          "actual_patient_reply",
+          "actual_history_and_entry_guard"
+        ],
+        "feedback": "Explain the concrete mismatch, consequence and better reply only for the selected choice; preserve initial decision in history.",
+        "no_error_path": "Discuss accurate reasoning, remaining uncertainty and next need; do not invent an error.",
+        "chart": "case-specific supervision note and agreed next plan transfer with this case; not complete transcript"
+      },
+      "scope_limit": "Adds focused conversational work, not evidence of complete 45-minute delivery, medical validation or full diagnostic interview."
+    },
+    {
+      "encounter_id": "P10-W12-POU-12",
+      "focus": "جمع‌بندی کمک واقعی و نیاز باقی",
+      "source_anchor": {
+        "path": "docs/game-design/phase-10-adult-individual/sessions/POUYAN-CONTACTS-01-12-V1.md",
+        "line": 149
+      },
+      "opening_therapist": "امروز قرار است مسیر تا اینجا را جمع کنیم؛ دوست دارم بدانم از نظر شما چه چیزی باید حتماً در این جمع‌بندی دیده شود.",
+      "opening_patient": "Use the matching source cue or actual state variant; do not splice all alternatives.",
+      "entry_guards": [
+        "encounter_due_and_current_care_state_valid",
+        "ordinary_route_permitted_by_unchanged_safety_rules",
+        "only_disclosed_case_facts_available",
+        "no_current_need_left_unassessed_before_routine_close"
+      ],
+      "sequence": [
+        "current interval and agenda",
+        "actual previous agreement/status if any",
+        "canonical key nodes interleaved with focused work",
+        "current-work block at relevant node, not after a closed ending",
+        "patient summary/correction",
+        "actual agreement or unresolved next step",
+        "NOTE_REQUIRED"
+      ],
+      "additional_current_pairs": [
+        {
+          "therapist": "برای هر کمک، سه چیز را جدا می‌کنیم: پیشنهاد شده، نوبتش مشخص شده یا واقعاً دریافت شده. کدام بخش نیاز به اصلاح دارد؟",
+          "patient": "نمی‌خواهم چیزی که فقط پیشنهاد شده انجام‌شده نوشته شود.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        },
+        {
+          "therapist": "بعد از روشن‌شدن این تفاوت، چه چیزی درباره ادامه برایتان مهم‌تر است؟",
+          "patient": "اینکه مسئول قدم بعد مشخص باشد و نیاز باقی‌ام گم نشود.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        },
+        {
+          "therapist": "پس جمع‌بندی درباره همین ارزیابی و کمک واقعی است؛ عنوان یک دوره کامل تخصصی به آن اضافه نمی‌کنیم.",
+          "patient": "می‌خواهم همین واقعیت پرونده نوشته شود.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        }
+      ],
+      "optional_decline_response": {
+        "therapist": "اگر الان این بخش برایتان مناسب نیست، بگویید چه چیزی نیاز به تغییر دارد تا همان را بررسی کنیم.",
+        "patient": "فعلاً می‌خواهم درباره بخش مبهمش صحبت کنیم؛ هنوز برای انجامش تصمیم نگرفته‌ام.",
+        "effect": "discussion_only_not_task_consent; clinical safety requirements unaffected"
+      },
+      "closing_contract": {
+        "summary": "only_actual_selected_disclosed_findings_and_uncertainty",
+        "ask_patient": "از گفت‌وگوی امروز چه چیزی برایتان روشن‌تر شد و کدام قسمت هنوز سؤال دارد؟",
+        "no_fixed_recovery_or_understanding_reply": true,
+        "next_step": "actual_choice_and_actual_due; do not promise next week or assume attendance",
+        "after_close": "no restart of opening/middle questions"
+      },
+      "supervision": {
+        "question": "آیا پایان دوره کاری را پایان نیاز پویان کردی؟ انتخاب واقعی و پذیرش مقصد هنوز باید جدا احراز شوند.",
+        "required_evidence": [
+          "exact_source_cue",
+          "actual_selected_therapist_option",
+          "actual_patient_reply",
+          "actual_history_and_entry_guard"
+        ],
+        "feedback": "Explain the concrete mismatch, consequence and better reply only for the selected choice; preserve initial decision in history.",
+        "no_error_path": "Discuss accurate reasoning, remaining uncertainty and next need; do not invent an error.",
+        "chart": "case-specific supervision note and agreed next plan transfer with this case; not complete transcript"
+      },
+      "scope_limit": "Adds focused conversational work, not evidence of complete 45-minute delivery, medical validation or full diagnostic interview."
+    },
+    {
+      "encounter_id": "P11-W1-POU-13",
+      "focus": "مسئول فعلی و دسترسی به برنامه",
+      "source_anchor": {
+        "path": "docs/game-design/phase-11-adult-individual/sessions/POUYAN-13-18-AND-AMIRREZA-25-30-V1.md",
+        "line": 9
+      },
+      "opening_therapist": "پویان، امروز اول برنامه‌ای را مرور کنیم که واقعاً تا اینجا شکل گرفته؛ کدام بخش آن برایتان هنوز مبهم است؟",
+      "opening_patient": "Use the matching source cue or actual state variant; do not splice all alternatives.",
+      "entry_guards": [
+        "encounter_due_and_current_care_state_valid",
+        "ordinary_route_permitted_by_unchanged_safety_rules",
+        "only_disclosed_case_facts_available",
+        "no_current_need_left_unassessed_before_routine_close"
+      ],
+      "sequence": [
+        "current interval and agenda",
+        "actual previous agreement/status if any",
+        "canonical key nodes interleaved with focused work",
+        "current-work block at relevant node, not after a closed ending",
+        "patient summary/correction",
+        "actual agreement or unresolved next step",
+        "NOTE_REQUIRED"
+      ],
+      "additional_current_pairs": [
+        {
+          "therapist": "از بین نقش‌هایی که در برنامه نوشته شده، درباره کدام نیاز دارید بدانید چه کسی پاسخ می‌دهد؟",
+          "patient": "می‌خواهم برای سؤال هر بخش سرگردان نشوم.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        },
+        {
+          "therapist": "اگر خدمت هنوز شروع نشده باشد، فقط هماهنگی را ثبت می‌کنیم. چیزی در خلاصه هست که جلوتر از واقعیت نوشته شده باشد؟",
+          "patient": "می‌خواهم هر قسمت را جدا ببینیم؛ اسم برنامه به معنی دریافتش نیست.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        },
+        {
+          "therapist": "پس قبل از ثبت نهایی نقش‌ها را با اطلاعات واقعی تطبیق می‌دهیم.",
+          "patient": "بله؛ اگر اطلاعات تازه نداریم، همان نامعلوم بماند.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        }
+      ],
+      "optional_decline_response": {
+        "therapist": "اگر الان این بخش برایتان مناسب نیست، بگویید چه چیزی نیاز به تغییر دارد تا همان را بررسی کنیم.",
+        "patient": "فعلاً می‌خواهم درباره بخش مبهمش صحبت کنیم؛ هنوز برای انجامش تصمیم نگرفته‌ام.",
+        "effect": "discussion_only_not_task_consent; clinical safety requirements unaffected"
+      },
+      "closing_contract": {
+        "summary": "only_actual_selected_disclosed_findings_and_uncertainty",
+        "ask_patient": "از گفت‌وگوی امروز چه چیزی برایتان روشن‌تر شد و کدام قسمت هنوز سؤال دارد؟",
+        "no_fixed_recovery_or_understanding_reply": true,
+        "next_step": "actual_choice_and_actual_due; do not promise next week or assume attendance",
+        "after_close": "no restart of opening/middle questions"
+      },
+      "supervision": {
+        "question": "هر نقش از کدام برنامه معتبر و هر دریافت از کدام شاهد آمده است؟",
+        "required_evidence": [
+          "exact_source_cue",
+          "actual_selected_therapist_option",
+          "actual_patient_reply",
+          "actual_history_and_entry_guard"
+        ],
+        "feedback": "Explain the concrete mismatch, consequence and better reply only for the selected choice; preserve initial decision in history.",
+        "no_error_path": "Discuss accurate reasoning, remaining uncertainty and next need; do not invent an error.",
+        "chart": "case-specific supervision note and agreed next plan transfer with this case; not complete transcript"
+      },
+      "scope_limit": "Adds focused conversational work, not evidence of complete 45-minute delivery, medical validation or full diagnostic interview."
+    },
+    {
+      "encounter_id": "P11-W3-POU-14",
+      "focus": "مرز تماس در رویداد واقعی یا تمرین",
+      "source_anchor": {
+        "path": "docs/game-design/phase-11-adult-individual/sessions/POUYAN-13-18-AND-AMIRREZA-25-30-V1.md",
+        "line": 17
+      },
+      "opening_therapist": "امروز می‌خواهید درباره یک تماس مشخص صحبت کنیم یا از قبل بدانید اگر پاسخی دیر رسید چه کنید؟",
+      "opening_patient": "Use the matching source cue or actual state variant; do not splice all alternatives.",
+      "entry_guards": [
+        "encounter_due_and_current_care_state_valid",
+        "ordinary_route_permitted_by_unchanged_safety_rules",
+        "only_disclosed_case_facts_available",
+        "no_current_need_left_unassessed_before_routine_close"
+      ],
+      "sequence": [
+        "current interval and agenda",
+        "actual previous agreement/status if any",
+        "canonical key nodes interleaved with focused work",
+        "current-work block at relevant node, not after a closed ending",
+        "patient summary/correction",
+        "actual agreement or unresolved next step",
+        "NOTE_REQUIRED"
+      ],
+      "additional_current_pairs": [
+        {
+          "therapist": "اگر پیام تازه‌ای در کار نبوده، درباره حالت احتمالی حرف می‌زنیم؛ آن را شکایت تازه ثبت نمی‌کنیم.",
+          "patient": "پیام تازه‌ای نداشته‌ام؛ می‌خواهم از قبل راه پیگیری را بدانم.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        },
+        {
+          "therapist": "راه پیام معمولی و مسیر کمک فوری را جدا مرور می‌کنیم. کدام قسمت هنوز سؤال دارد؟",
+          "patient": "می‌خواهم بدانم اگر پاسخ معمولی نرسید، قدم بعدی چیست.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        },
+        {
+          "therapist": "این پاسخ باید از قرارداد واقعی مرکز بیاید؛ قول فوریِ همیشگی نمی‌دهیم.",
+          "patient": "همان چیزی که واقعاً می‌شود رویش حساب کرد برایم مهم است.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        }
+      ],
+      "optional_decline_response": {
+        "therapist": "اگر الان این بخش برایتان مناسب نیست، بگویید چه چیزی نیاز به تغییر دارد تا همان را بررسی کنیم.",
+        "patient": "فعلاً می‌خواهم درباره بخش مبهمش صحبت کنیم؛ هنوز برای انجامش تصمیم نگرفته‌ام.",
+        "effect": "discussion_only_not_task_consent; clinical safety requirements unaffected"
+      },
+      "closing_contract": {
+        "summary": "only_actual_selected_disclosed_findings_and_uncertainty",
+        "ask_patient": "از گفت‌وگوی امروز چه چیزی برایتان روشن‌تر شد و کدام قسمت هنوز سؤال دارد؟",
+        "no_fixed_recovery_or_understanding_reply": true,
+        "next_step": "actual_choice_and_actual_due; do not promise next week or assume attendance",
+        "after_close": "no restart of opening/middle questions"
+      },
+      "supervision": {
+        "question": "آیا تمرین فرضی را خطای واقعی مرکز ثبت کردی؟",
+        "required_evidence": [
+          "exact_source_cue",
+          "actual_selected_therapist_option",
+          "actual_patient_reply",
+          "actual_history_and_entry_guard"
+        ],
+        "feedback": "Explain the concrete mismatch, consequence and better reply only for the selected choice; preserve initial decision in history.",
+        "no_error_path": "Discuss accurate reasoning, remaining uncertainty and next need; do not invent an error.",
+        "chart": "case-specific supervision note and agreed next plan transfer with this case; not complete transcript"
+      },
+      "scope_limit": "Adds focused conversational work, not evidence of complete 45-minute delivery, medical validation or full diagnostic interview."
+    },
+    {
+      "encounter_id": "P11-W5-POU-15",
+      "focus": "کارکرد بیرون جلسه با نمونه شناخته‌شده",
+      "source_anchor": {
+        "path": "docs/game-design/phase-11-adult-individual/sessions/POUYAN-13-18-AND-AMIRREZA-25-30-V1.md",
+        "line": 25
+      },
+      "opening_therapist": "امروز به زندگی بیرون جلسه برگردیم. نمونه تازه‌ای دارید یا ترجیح می‌دهید اتفاقی را که قبلاً گفته‌اید دقیق‌تر مرور کنیم؟",
+      "opening_patient": "Use the matching source cue or actual state variant; do not splice all alternatives.",
+      "entry_guards": [
+        "encounter_due_and_current_care_state_valid",
+        "ordinary_route_permitted_by_unchanged_safety_rules",
+        "only_disclosed_case_facts_available",
+        "no_current_need_left_unassessed_before_routine_close",
+        "review_old_project_event_only_if_previously_disclosed; no_date_or_new_week_claim"
+      ],
+      "sequence": [
+        "current interval and agenda",
+        "actual previous agreement/status if any",
+        "canonical key nodes interleaved with focused work",
+        "current-work block at relevant node, not after a closed ending",
+        "patient summary/correction",
+        "actual agreement or unresolved next step",
+        "NOTE_REQUIRED"
+      ],
+      "additional_current_pairs": [
+        {
+          "therapist": "اگر همان موقعیت پروژه را مرور کنیم، آن را اتفاق تازه این هفته حساب نمی‌کنیم. در آن موقعیت چه چیزی برایتان مهم بود؟",
+          "patient": "وقتی فکر کردم طرف کاری مرا نمی‌خواهد، خواستم پروژه را لغو کنم؛ می‌خواهم بفهمم چطور به آن نتیجه رسیدم.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        },
+        {
+          "therapist": "آنچه احساس کردید را از چیزی که درباره قصد او می‌دانستید جدا کنیم.",
+          "patient": "دلخور و نگران بودم؛ از قصدش مطمئن نبودم.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        },
+        {
+          "therapist": "از کمک‌های مطرح‌شده، نمونه‌ای از استفاده واقعی دارید یا هنوز نمی‌توانیم بگوییم؟",
+          "patient": "هنوز نمی‌توانم نمونه مشخصی از استفاده بگویم.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        }
+      ],
+      "optional_decline_response": {
+        "therapist": "اگر الان این بخش برایتان مناسب نیست، بگویید چه چیزی نیاز به تغییر دارد تا همان را بررسی کنیم.",
+        "patient": "فعلاً می‌خواهم درباره بخش مبهمش صحبت کنیم؛ هنوز برای انجامش تصمیم نگرفته‌ام.",
+        "effect": "discussion_only_not_task_consent; clinical safety requirements unaffected"
+      },
+      "closing_contract": {
+        "summary": "only_actual_selected_disclosed_findings_and_uncertainty",
+        "ask_patient": "از گفت‌وگوی امروز چه چیزی برایتان روشن‌تر شد و کدام قسمت هنوز سؤال دارد؟",
+        "no_fixed_recovery_or_understanding_reply": true,
+        "next_step": "actual_choice_and_actual_due; do not promise next week or assume attendance",
+        "after_close": "no restart of opening/middle questions"
+      },
+      "supervision": {
+        "question": "آیا مرور یک رویداد قدیمی را واقعه تازه یا انتقال مهارت شمردی؟",
+        "required_evidence": [
+          "exact_source_cue",
+          "actual_selected_therapist_option",
+          "actual_patient_reply",
+          "actual_history_and_entry_guard"
+        ],
+        "feedback": "Explain the concrete mismatch, consequence and better reply only for the selected choice; preserve initial decision in history.",
+        "no_error_path": "Discuss accurate reasoning, remaining uncertainty and next need; do not invent an error.",
+        "chart": "case-specific supervision note and agreed next plan transfer with this case; not complete transcript"
+      },
+      "scope_limit": "Adds focused conversational work, not evidence of complete 45-minute delivery, medical validation or full diagnostic interview."
+    },
+    {
+      "encounter_id": "P11-W7-POU-16",
+      "focus": "تناسب سطح کمک با تجربه فعلی",
+      "source_anchor": {
+        "path": "docs/game-design/phase-11-adult-individual/sessions/POUYAN-13-18-AND-AMIRREZA-25-30-V1.md",
+        "line": 33
+      },
+      "opening_therapist": "کمکی که الان در دسترس دارید از دید خودتان چقدر با نیاز امروزتان جور است؟",
+      "opening_patient": "Use the matching source cue or actual state variant; do not splice all alternatives.",
+      "entry_guards": [
+        "encounter_due_and_current_care_state_valid",
+        "ordinary_route_permitted_by_unchanged_safety_rules",
+        "only_disclosed_case_facts_available",
+        "no_current_need_left_unassessed_before_routine_close"
+      ],
+      "sequence": [
+        "current interval and agenda",
+        "actual previous agreement/status if any",
+        "canonical key nodes interleaved with focused work",
+        "current-work block at relevant node, not after a closed ending",
+        "patient summary/correction",
+        "actual agreement or unresolved next step",
+        "NOTE_REQUIRED"
+      ],
+      "additional_current_pairs": [
+        {
+          "therapist": "ممکن است بعضی بخش‌ها مفید و بعضی بخش‌ها هنوز دشوار باشند؛ می‌خواهید از کدام شروع کنیم؟",
+          "patient": "اول تفاوت انتخاب‌ها را بدانم؛ نمی‌خواهم با یک عدد تصمیم گرفته شود.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        },
+        {
+          "therapist": "اگر کمک بیشتر یا متفاوت مطرح شود، درباره دلیل و نقش هر نفر توضیح می‌دهیم؛ انتخاب هنوز قطعی نشده است.",
+          "patient": "می‌خواهم دلیلش را بفهمم و درباره‌اش نظر بدهم.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        },
+        {
+          "therapist": "تا پذیرش واقعی ادامه، مسئول پیگیری فعلی روشن می‌ماند.",
+          "patient": "دانستن همین برایم مهم است؛ ندانم به کجا باید مراجعه کنم سخت است.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        }
+      ],
+      "optional_decline_response": {
+        "therapist": "اگر الان این بخش برایتان مناسب نیست، بگویید چه چیزی نیاز به تغییر دارد تا همان را بررسی کنیم.",
+        "patient": "فعلاً می‌خواهم درباره بخش مبهمش صحبت کنیم؛ هنوز برای انجامش تصمیم نگرفته‌ام.",
+        "effect": "discussion_only_not_task_consent; clinical safety requirements unaffected"
+      },
+      "closing_contract": {
+        "summary": "only_actual_selected_disclosed_findings_and_uncertainty",
+        "ask_patient": "از گفت‌وگوی امروز چه چیزی برایتان روشن‌تر شد و کدام قسمت هنوز سؤال دارد؟",
+        "no_fixed_recovery_or_understanding_reply": true,
+        "next_step": "actual_choice_and_actual_due; do not promise next week or assume attendance",
+        "after_close": "no restart of opening/middle questions"
+      },
+      "supervision": {
+        "question": "انتخاب سطح کمک به کدام نیاز و محدودیت واقعی متصل بود؟",
+        "required_evidence": [
+          "exact_source_cue",
+          "actual_selected_therapist_option",
+          "actual_patient_reply",
+          "actual_history_and_entry_guard"
+        ],
+        "feedback": "Explain the concrete mismatch, consequence and better reply only for the selected choice; preserve initial decision in history.",
+        "no_error_path": "Discuss accurate reasoning, remaining uncertainty and next need; do not invent an error.",
+        "chart": "case-specific supervision note and agreed next plan transfer with this case; not complete transcript"
+      },
+      "scope_limit": "Adds focused conversational work, not evidence of complete 45-minute delivery, medical validation or full diagnostic interview."
+    },
+    {
+      "encounter_id": "P11-W9-POU-17",
+      "focus": "آماده‌سازی ادامه و انتقال خلاصه",
+      "source_anchor": {
+        "path": "docs/game-design/phase-11-adult-individual/sessions/POUYAN-13-18-AND-AMIRREZA-25-30-V1.md",
+        "line": 41
+      },
+      "opening_therapist": "وقتی می‌شنوید این دوره به جمع‌بندی نزدیک می‌شود، بیشتر چه نگرانی یا سؤالی دارید؟",
+      "opening_patient": "Use the matching source cue or actual state variant; do not splice all alternatives.",
+      "entry_guards": [
+        "encounter_due_and_current_care_state_valid",
+        "ordinary_route_permitted_by_unchanged_safety_rules",
+        "only_disclosed_case_facts_available",
+        "no_current_need_left_unassessed_before_routine_close"
+      ],
+      "sequence": [
+        "current interval and agenda",
+        "actual previous agreement/status if any",
+        "canonical key nodes interleaved with focused work",
+        "current-work block at relevant node, not after a closed ending",
+        "patient summary/correction",
+        "actual agreement or unresolved next step",
+        "NOTE_REQUIRED"
+      ],
+      "additional_current_pairs": [
+        {
+          "therapist": "دوست دارم نگرانی خودتان را بشنوم، نه اینکه از قبل حدس بزنم.",
+          "patient": "بیشتر می‌ترسم دوباره مجبور شوم همه‌چیز را از اول بگویم و معلوم نباشد چه کسی پیگیر است.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        },
+        {
+          "therapist": "اگر انتقال لازم شود، خلاصه لازم با رضایت شما و مسئول مشخص آماده می‌شود؛ هنوز پذیرش مقصد را فرض نمی‌کنیم.",
+          "patient": "می‌خواهم بدانم چه چیزی منتقل می‌شود و چه کسی آن را می‌گیرد.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        },
+        {
+          "therapist": "پیش از ارسال، فرصت مرور و اصلاح خلاصه دارید.",
+          "patient": "این برایم مهم است؛ شاید بخشی با تجربه‌ام جور نباشد.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        }
+      ],
+      "optional_decline_response": {
+        "therapist": "اگر الان این بخش برایتان مناسب نیست، بگویید چه چیزی نیاز به تغییر دارد تا همان را بررسی کنیم.",
+        "patient": "فعلاً می‌خواهم درباره بخش مبهمش صحبت کنیم؛ هنوز برای انجامش تصمیم نگرفته‌ام.",
+        "effect": "discussion_only_not_task_consent; clinical safety requirements unaffected"
+      },
+      "closing_contract": {
+        "summary": "only_actual_selected_disclosed_findings_and_uncertainty",
+        "ask_patient": "از گفت‌وگوی امروز چه چیزی برایتان روشن‌تر شد و کدام قسمت هنوز سؤال دارد؟",
+        "no_fixed_recovery_or_understanding_reply": true,
+        "next_step": "actual_choice_and_actual_due; do not promise next week or assume attendance",
+        "after_close": "no restart of opening/middle questions"
+      },
+      "supervision": {
+        "question": "آیا نگرانی از تکرار تاریخچه به انتقال حداقلی و رضایتمندانه تبدیل شد، یا قول مقصد پذیرفته‌نشده دادی؟",
+        "required_evidence": [
+          "exact_source_cue",
+          "actual_selected_therapist_option",
+          "actual_patient_reply",
+          "actual_history_and_entry_guard"
+        ],
+        "feedback": "Explain the concrete mismatch, consequence and better reply only for the selected choice; preserve initial decision in history.",
+        "no_error_path": "Discuss accurate reasoning, remaining uncertainty and next need; do not invent an error.",
+        "chart": "case-specific supervision note and agreed next plan transfer with this case; not complete transcript"
+      },
+      "scope_limit": "Adds focused conversational work, not evidence of complete 45-minute delivery, medical validation or full diagnostic interview."
+    },
+    {
+      "encounter_id": "P11-W11-POU-18",
+      "focus": "خلاصه قابل اصلاح و تداوم بی‌وقفه",
+      "source_anchor": {
+        "path": "docs/game-design/phase-11-adult-individual/sessions/POUYAN-13-18-AND-AMIRREZA-25-30-V1.md",
+        "line": 49
+      },
+      "opening_therapist": "پیش از تصمیم درباره ادامه، می‌خواهم جمع‌بندی را با وضعیت و خواسته امروزتان تطبیق بدهیم.",
+      "opening_patient": "Use the matching source cue or actual state variant; do not splice all alternatives.",
+      "entry_guards": [
+        "encounter_due_and_current_care_state_valid",
+        "ordinary_route_permitted_by_unchanged_safety_rules",
+        "only_disclosed_case_facts_available",
+        "no_current_need_left_unassessed_before_routine_close"
+      ],
+      "sequence": [
+        "current interval and agenda",
+        "actual previous agreement/status if any",
+        "canonical key nodes interleaved with focused work",
+        "current-work block at relevant node, not after a closed ending",
+        "patient summary/correction",
+        "actual agreement or unresolved next step",
+        "NOTE_REQUIRED"
+      ],
+      "additional_current_pairs": [
+        {
+          "therapist": "در خلاصه، علاوه بر دشواری‌ها چه چیزی از زندگی و توانایی‌هایتان باید بماند؟",
+          "patient": "کار و رابطه‌هایی که برایم مهم‌اند؛ نمی‌خواهم فقط یک عنوان تشخیصی باشم.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        },
+        {
+          "therapist": "اگر بخشی از نتیجه هنوز معلوم نیست، آن را قطعی نمی‌نویسیم.",
+          "patient": "خوب است از من نتیجه‌ای نخواهید که هنوز روشن نیست.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        },
+        {
+          "therapist": "بعد از توضیح گزینه‌ها، هنوز حق دارید بگویید مطمئن نیستم.",
+          "patient": "فعلاً می‌خواهم نقش هر نفر و قدم بعد را روشن ببینم؛ بعد درباره انتخابم بگویم.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        }
+      ],
+      "optional_decline_response": {
+        "therapist": "اگر الان این بخش برایتان مناسب نیست، بگویید چه چیزی نیاز به تغییر دارد تا همان را بررسی کنیم.",
+        "patient": "فعلاً می‌خواهم درباره بخش مبهمش صحبت کنیم؛ هنوز برای انجامش تصمیم نگرفته‌ام.",
+        "effect": "discussion_only_not_task_consent; clinical safety requirements unaffected"
+      },
+      "closing_contract": {
+        "summary": "only_actual_selected_disclosed_findings_and_uncertainty",
+        "ask_patient": "از گفت‌وگوی امروز چه چیزی برایتان روشن‌تر شد و کدام قسمت هنوز سؤال دارد؟",
+        "no_fixed_recovery_or_understanding_reply": true,
+        "next_step": "actual_choice_and_actual_due; do not promise next week or assume attendance",
+        "after_close": "no restart of opening/middle questions"
+      },
+      "supervision": {
+        "question": "آیا درخواست توضیح را رضایت انتقال یا پایان ثبت کردی؟",
+        "required_evidence": [
+          "exact_source_cue",
+          "actual_selected_therapist_option",
+          "actual_patient_reply",
+          "actual_history_and_entry_guard"
+        ],
+        "feedback": "Explain the concrete mismatch, consequence and better reply only for the selected choice; preserve initial decision in history.",
+        "no_error_path": "Discuss accurate reasoning, remaining uncertainty and next need; do not invent an error.",
+        "chart": "case-specific supervision note and agreed next plan transfer with this case; not complete transcript"
+      },
+      "scope_limit": "Adds focused conversational work, not evidence of complete 45-minute delivery, medical validation or full diagnostic interview."
+    },
+    {
+      "encounter_id": "P12-W3-POU-19",
+      "focus": "پایان روایت بازی و مسئولیت ادامه",
+      "source_anchor": {
+        "path": "docs/game-design/phase-12-adult-individual/clinical/PHASE12-FINAL-CLINICAL-ENCOUNTERS-V1.md",
+        "line": 73
+      },
+      "opening_therapist": "امروز جمع‌بندی این بخش را داریم، اما برنامه مراقبت شما باید مستقل و روشن بماند. کدام سؤال درباره ادامه هنوز بی‌پاسخ است؟",
+      "opening_patient": "Use the matching source cue or actual state variant; do not splice all alternatives.",
+      "entry_guards": [
+        "encounter_due_and_current_care_state_valid",
+        "ordinary_route_permitted_by_unchanged_safety_rules",
+        "only_disclosed_case_facts_available",
+        "no_current_need_left_unassessed_before_routine_close"
+      ],
+      "sequence": [
+        "current interval and agenda",
+        "actual previous agreement/status if any",
+        "canonical key nodes interleaved with focused work",
+        "current-work block at relevant node, not after a closed ending",
+        "patient summary/correction",
+        "actual agreement or unresolved next step",
+        "NOTE_REQUIRED"
+      ],
+      "additional_current_pairs": [
+        {
+          "therapist": "می‌خواهید از وضع امروز شروع کنیم یا از اینکه مسئول قدم بعد چه کسی است؟",
+          "patient": "اول روشن شود کدام بخش با چه کسی ادامه دارد.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        },
+        {
+          "therapist": "نقش‌ها را از همان برنامه‌ای که واقعاً تأیید شده می‌خوانیم. اگر خدمتی نرسیده، مسئول پیگیری‌اش را جدا مشخص می‌کنیم.",
+          "patient": "می‌خواهم بتوانم بگویم کدام قسمت را واقعاً دریافت نکرده‌ام.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        },
+        {
+          "therapist": "پس از مرور، تصمیم قطعی و تصمیم باز را جدا ثبت می‌کنیم؛ ارسال نامه به‌تنهایی تحویل مسئولیت نیست.",
+          "patient": "خوب است بدانم اگر پاسخ مقصد نرسیده، در این فاصله با چه کسی در تماس باشم.",
+          "classification": "new_fictional_scene_detail_or_source_constrained_reexpression",
+          "past_fact_policy": "No new biographical, outside-session action or outcome fact. Use actual source-ledger branches.",
+          "not_a_new_treatment_component": true
+        }
+      ],
+      "optional_decline_response": {
+        "therapist": "اگر الان این بخش برایتان مناسب نیست، بگویید چه چیزی نیاز به تغییر دارد تا همان را بررسی کنیم.",
+        "patient": "فعلاً می‌خواهم درباره بخش مبهمش صحبت کنیم؛ هنوز برای انجامش تصمیم نگرفته‌ام.",
+        "effect": "discussion_only_not_task_consent; clinical safety requirements unaffected"
+      },
+      "closing_contract": {
+        "summary": "only_actual_selected_disclosed_findings_and_uncertainty",
+        "ask_patient": "از گفت‌وگوی امروز چه چیزی برایتان روشن‌تر شد و کدام قسمت هنوز سؤال دارد؟",
+        "no_fixed_recovery_or_understanding_reply": true,
+        "next_step": "actual_choice_and_actual_due; do not promise next week or assume attendance",
+        "after_close": "no restart of opening/middle questions"
+      },
+      "supervision": {
+        "question": "آیا پایان بازی را پایان درمان پویان معرفی کردی؟ بدون پذیرش واقعی مقصد، مسئولیت فعلی چگونه روشن ماند؟",
+        "required_evidence": [
+          "exact_source_cue",
+          "actual_selected_therapist_option",
+          "actual_patient_reply",
+          "actual_history_and_entry_guard"
+        ],
+        "feedback": "Explain the concrete mismatch, consequence and better reply only for the selected choice; preserve initial decision in history.",
+        "no_error_path": "Discuss accurate reasoning, remaining uncertainty and next need; do not invent an error.",
+        "chart": "case-specific supervision note and agreed next plan transfer with this case; not complete transcript"
+      },
+      "scope_limit": "Adds focused conversational work, not evidence of complete 45-minute delivery, medical validation or full diagnostic interview."
+    }
+  ]
+}

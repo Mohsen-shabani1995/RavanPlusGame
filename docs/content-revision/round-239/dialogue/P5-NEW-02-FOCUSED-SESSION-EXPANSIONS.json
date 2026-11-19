@@ -1,0 +1,1267 @@
+{
+  "case_id": "P5-NEW-02",
+  "status": "authoring_draft_only",
+  "note": "Two specific adjunct exchanges deepen each existing three-node card; they do not establish a completed 45-minute session or full protocol. All existing decisions remain available.",
+  "sessions": [
+    {
+      "encounter_id": "P5-W3-LAL-01",
+      "focus": "انتظار از کمک پس از تجربه‌های قبلی",
+      "source": {
+        "path": "docs/game-design/phase-5-adult-individual/sessions/LALEH-CONTACTS-01-04-V1.md",
+        "line": 7,
+        "heading": "P5-W3-LAL-01 — شنیدن تجربه، نه پذیرفتن برچسب؛60دقیقه،12–15دقیقه بازی",
+        "node_ids": [
+          "LAL01-N1",
+          "LAL01-N2",
+          "LAL01-N3"
+        ]
+      },
+      "status": "proposed_current_scene_expansion_not_implemented_or_clinically_validated",
+      "fact_status": "new_fictional_current_scene_detail_or_present_reflection; never a prior-session factual record",
+      "entry_condition": "بعد از بیان تجربه درمان قبلی؛ هیچ روش قبلی شکست‌خورده یا ناکافی اعلام نشود مگر داده واقعی آن وجود داشته باشد.",
+      "flow": [
+        {
+          "stage": "opening_and_interval",
+          "rule": "Keep the current source opening and read the actual previous note first. Ask about the actual interval only if there was an earlier attended meeting; do not invent homework or outcome. A first encounter keeps introduction and reason-for-attendance."
+        },
+        {
+          "stage": "core_assessment",
+          "nodes": [
+            "LAL01-N1"
+          ],
+          "rule": "Use the existing chosen branch, with its patient reply and unchanged safety/medical dependencies. Unasked facts remain hidden."
+        },
+        {
+          "stage": "focused_exploration",
+          "pair_id": "LAL01-CW1",
+          "rule": "Only after the stated topic is elicited and the player chooses to explore it. Not an automatic correction of a poor choice."
+        },
+        {
+          "stage": "core_work",
+          "nodes": [
+            "LAL01-N2"
+          ],
+          "rule": "Keep existing alternatives and effects; do not award a skill solely because the adjunct was viewed."
+        },
+        {
+          "stage": "in_room_reflection_or_rehearsal",
+          "pair_id": "LAL01-CW2",
+          "rule": "A proposed rehearsal or hypothetical situation stays in this meeting; no external action, future consent, symptom improvement or received treatment dose is inferred."
+        },
+        {
+          "stage": "shared_summary_and_next_step",
+          "nodes": [
+            "LAL01-N3"
+          ],
+          "reflection": "اطلاعات پرونده با اجازه و محدودیت دسترسی مرور شود؛ سابقه درمان دریافت‌شده از تعداد نوبت‌ها استنباط نشود.",
+          "rule": "One closing only; continue the existing accepted/declined/not-decided and follow-up branches. Do not replay earlier questions after closure."
+        }
+      ],
+      "pairs": [
+        {
+          "pair_id": "LAL01-CW1",
+          "therapist": "وقتی می‌گویید قدم‌ها روشن باشد، در پایان این دیدار دوست دارید چه چیزی را بدانید؟",
+          "patient": "اینکه شما چه چیزی را می‌خواهید بیشتر بفهمید و من تا دیدار بعد چه انتخابی دارم؛ وعده خوب‌شدن سریع نمی‌خواهم.",
+          "placement": "after first core topic is disclosed; before further core work"
+        },
+        {
+          "pair_id": "LAL01-CW2",
+          "therapist": "اگر در پرونده قبلی عبارتی باشد که تجربه شما را درست نگوید، چطور می‌خواهید آن را با هم مرور کنیم؟",
+          "patient": "می‌خواهم آن جمله را بخوانیم و فرصت داشته باشم بگویم کجایش با تجربه من فرق دارد؛ نه اینکه همه چیز قبلی را درست یا غلط بدانیم.",
+          "placement": "after relevant core exploration; before shared closing"
+        }
+      ],
+      "not_selected_or_declined": "Do not emit either new patient reply or create a task/result. Keep the source route, explore the expressed objection if chosen, and use the actual no-agreement/unknown state at closure.",
+      "continuity": "Only the actually played response is chart evidence. Use the previous actual note for old tasks and received care; these new current replies do not overwrite the longitudinal source or fabricate old attendance.",
+      "supervision_binding": {
+        "subject": "انتظار از کمک پس از تجربه‌های قبلی",
+        "requires": [
+          "actual_question",
+          "actual_selected_answer",
+          "actual_patient_reply",
+          "actual_entry_state"
+        ],
+        "review": "Explain the specific mismatch, if any, with this topic and the disclosed evidence; offer a better response that fits that same point in the conversation. If no error, review the reasoning and next need without manufacturing a mistake.",
+        "chart": "Case-specific supervision note transfers to this case; learner emotion and growth notes retain their distinct label. Full transcript is not the clinical summary."
+      },
+      "clinical_summary_fields": [
+        "current reported concern and functional effect",
+        "actually examined maintaining mechanism or support need",
+        "actual work done here, not merely offered",
+        "patient response/objection and unresolved information",
+        "agreed or not-agreed next step plus real follow-up route"
+      ],
+      "protected": "Original method, received-dose logic, duration metadata, diagnostic uncertainty, medical/safety gates and choice effects unchanged."
+    },
+    {
+      "encounter_id": "P5-W3-LAL-02",
+      "focus": "جای واقعی جلسات در مراقبت از مادر",
+      "source": {
+        "path": "docs/game-design/phase-5-adult-individual/sessions/LALEH-CONTACTS-01-04-V1.md",
+        "line": 43,
+        "heading": "P5-W3-LAL-02 — مقدار درمانی که واقعاً دریافت شده؛50دقیقه،8–10دقیقه بازی",
+        "node_ids": [
+          "LAL02-N1",
+          "LAL02-N2",
+          "LAL02-N3"
+        ]
+      },
+      "status": "proposed_current_scene_expansion_not_implemented_or_clinically_validated",
+      "fact_status": "new_fictional_current_scene_detail_or_present_reflection; never a prior-session factual record",
+      "entry_condition": "پس از انتخاب زمان واقع‌بینانه؛ تغییر برنامه همراه صرفاً مثال احتمالی امروز است نه واقعه گذشته.",
+      "flow": [
+        {
+          "stage": "opening_and_interval",
+          "rule": "Keep the current source opening and read the actual previous note first. Ask about the actual interval only if there was an earlier attended meeting; do not invent homework or outcome. A first encounter keeps introduction and reason-for-attendance."
+        },
+        {
+          "stage": "core_assessment",
+          "nodes": [
+            "LAL02-N1"
+          ],
+          "rule": "Use the existing chosen branch, with its patient reply and unchanged safety/medical dependencies. Unasked facts remain hidden."
+        },
+        {
+          "stage": "focused_exploration",
+          "pair_id": "LAL02-CW1",
+          "rule": "Only after the stated topic is elicited and the player chooses to explore it. Not an automatic correction of a poor choice."
+        },
+        {
+          "stage": "core_work",
+          "nodes": [
+            "LAL02-N2"
+          ],
+          "rule": "Keep existing alternatives and effects; do not award a skill solely because the adjunct was viewed."
+        },
+        {
+          "stage": "in_room_reflection_or_rehearsal",
+          "pair_id": "LAL02-CW2",
+          "rule": "A proposed rehearsal or hypothetical situation stays in this meeting; no external action, future consent, symptom improvement or received treatment dose is inferred."
+        },
+        {
+          "stage": "shared_summary_and_next_step",
+          "nodes": [
+            "LAL02-N3"
+          ],
+          "reflection": "تمرین هماهنگی، تماس واقعی نیست؛ تهوع و دارو از مسیر پزشک پیگیری شود نه با تغییر خودسرانه.",
+          "rule": "One closing only; continue the existing accepted/declined/not-decided and follow-up branches. Do not replay earlier questions after closure."
+        }
+      ],
+      "pairs": [
+        {
+          "pair_id": "LAL02-CW1",
+          "therapist": "در آن صبحی که مادرتان همراه دارد، چه چیزی هنوز ممکن است رسیدن به نوبت را سخت کند؟",
+          "patient": "اگر برنامه همراه عوض شود، من هم باید برنامه‌ام را عوض کنم؛ می‌خواهم از قبل بدانم به پذیرش چه بگویم.",
+          "placement": "after first core topic is disclosed; before further core work"
+        },
+        {
+          "pair_id": "LAL02-CW2",
+          "therapist": "می‌خواهید جمله هماهنگی را همین‌جا امتحان کنیم، بدون اینکه الان نوبتی را لغو کنیم؟",
+          "patient": "می‌توانم بگویم: برنامه مراقبت از مادرم تغییر کرده؛ برای تغییر وقت چه گزینه‌ای دارم؟ این با رهاکردن درمان فرق دارد.",
+          "placement": "after relevant core exploration; before shared closing"
+        }
+      ],
+      "not_selected_or_declined": "Do not emit either new patient reply or create a task/result. Keep the source route, explore the expressed objection if chosen, and use the actual no-agreement/unknown state at closure.",
+      "continuity": "Only the actually played response is chart evidence. Use the previous actual note for old tasks and received care; these new current replies do not overwrite the longitudinal source or fabricate old attendance.",
+      "supervision_binding": {
+        "subject": "جای واقعی جلسات در مراقبت از مادر",
+        "requires": [
+          "actual_question",
+          "actual_selected_answer",
+          "actual_patient_reply",
+          "actual_entry_state"
+        ],
+        "review": "Explain the specific mismatch, if any, with this topic and the disclosed evidence; offer a better response that fits that same point in the conversation. If no error, review the reasoning and next need without manufacturing a mistake.",
+        "chart": "Case-specific supervision note transfers to this case; learner emotion and growth notes retain their distinct label. Full transcript is not the clinical summary."
+      },
+      "clinical_summary_fields": [
+        "current reported concern and functional effect",
+        "actually examined maintaining mechanism or support need",
+        "actual work done here, not merely offered",
+        "patient response/objection and unresolved information",
+        "agreed or not-agreed next step plus real follow-up route"
+      ],
+      "protected": "Original method, received-dose logic, duration metadata, diagnostic uncertainty, medical/safety gates and choice effects unchanged."
+    },
+    {
+      "encounter_id": "P5-W4-LAL-03",
+      "focus": "ارزش ارتباط به‌جای اجبار شادشدن",
+      "source": {
+        "path": "docs/game-design/phase-5-adult-individual/sessions/LALEH-CONTACTS-01-04-V1.md",
+        "line": 79,
+        "heading": "P5-W4-LAL-03 — صورت‌بندی و آغاز BA؛45دقیقه،7–10دقیقه بازی",
+        "node_ids": [
+          "LAL03-N1",
+          "LAL03-N2",
+          "LAL03-N3"
+        ]
+      },
+      "status": "proposed_current_scene_expansion_not_implemented_or_clinically_validated",
+      "fact_status": "new_fictional_current_scene_detail_or_present_reflection; never a prior-session factual record",
+      "entry_condition": "پس از پیشنهاد خود لاله برای وقت با دختر؛ اینجا تمرین برنامه‌ریزی است نه ادعای اجرای دو روز.",
+      "flow": [
+        {
+          "stage": "opening_and_interval",
+          "rule": "Keep the current source opening and read the actual previous note first. Ask about the actual interval only if there was an earlier attended meeting; do not invent homework or outcome. A first encounter keeps introduction and reason-for-attendance."
+        },
+        {
+          "stage": "core_assessment",
+          "nodes": [
+            "LAL03-N1"
+          ],
+          "rule": "Use the existing chosen branch, with its patient reply and unchanged safety/medical dependencies. Unasked facts remain hidden."
+        },
+        {
+          "stage": "focused_exploration",
+          "pair_id": "LAL03-CW1",
+          "rule": "Only after the stated topic is elicited and the player chooses to explore it. Not an automatic correction of a poor choice."
+        },
+        {
+          "stage": "core_work",
+          "nodes": [
+            "LAL03-N2"
+          ],
+          "rule": "Keep existing alternatives and effects; do not award a skill solely because the adjunct was viewed."
+        },
+        {
+          "stage": "in_room_reflection_or_rehearsal",
+          "pair_id": "LAL03-CW2",
+          "rule": "A proposed rehearsal or hypothetical situation stays in this meeting; no external action, future consent, symptom improvement or received treatment dose is inferred."
+        },
+        {
+          "stage": "shared_summary_and_next_step",
+          "nodes": [
+            "LAL03-N3"
+          ],
+          "reflection": "عمل، معنای شخصی و تجربه خلق جدا ثبت شود؛ نداشتن حال خوب فوری مساوی شکست برنامه نیست.",
+          "rule": "One closing only; continue the existing accepted/declined/not-decided and follow-up branches. Do not replay earlier questions after closure."
+        }
+      ],
+      "pairs": [
+        {
+          "pair_id": "LAL03-CW1",
+          "therapist": "در وقت کوتاهی که می‌خواهید کنار دخترتان باشید، چه چیزی برایتان مهم است؛ شادشدن فوری یا فرصت ارتباط؟",
+          "patient": "دلم می‌خواهد کمی کنار هم باشیم، حتی اگر همان لحظه شاد نشوم؛ نمی‌خواهم این هم امتحانی باشد که باید در آن حال خوب نشان بدهم.",
+          "placement": "after first core topic is disclosed; before further core work"
+        },
+        {
+          "pair_id": "LAL03-CW2",
+          "therapist": "اگر برنامه مراقبت اجازه همان وقت را نداد، کدام نسخه از پیشنهاد خودتان هنوز معنای ارتباط دارد؟",
+          "patient": "همان چند دقیقه حرف‌زدن کنار هم؛ اما باید ببینم آن روز شدنی هست یا نه، نه اینکه فقط برای پرشدن برگه انجامش بدهم.",
+          "placement": "after relevant core exploration; before shared closing"
+        }
+      ],
+      "not_selected_or_declined": "Do not emit either new patient reply or create a task/result. Keep the source route, explore the expressed objection if chosen, and use the actual no-agreement/unknown state at closure.",
+      "continuity": "Only the actually played response is chart evidence. Use the previous actual note for old tasks and received care; these new current replies do not overwrite the longitudinal source or fabricate old attendance.",
+      "supervision_binding": {
+        "subject": "ارزش ارتباط به‌جای اجبار شادشدن",
+        "requires": [
+          "actual_question",
+          "actual_selected_answer",
+          "actual_patient_reply",
+          "actual_entry_state"
+        ],
+        "review": "Explain the specific mismatch, if any, with this topic and the disclosed evidence; offer a better response that fits that same point in the conversation. If no error, review the reasoning and next need without manufacturing a mistake.",
+        "chart": "Case-specific supervision note transfers to this case; learner emotion and growth notes retain their distinct label. Full transcript is not the clinical summary."
+      },
+      "clinical_summary_fields": [
+        "current reported concern and functional effect",
+        "actually examined maintaining mechanism or support need",
+        "actual work done here, not merely offered",
+        "patient response/objection and unresolved information",
+        "agreed or not-agreed next step plus real follow-up route"
+      ],
+      "protected": "Original method, received-dose logic, duration metadata, diagnostic uncertainty, medical/safety gates and choice effects unchanged."
+    },
+    {
+      "encounter_id": "P5-W4-LAL-04",
+      "focus": "مرور اثر و مانع بدون حکم زودرس",
+      "source": {
+        "path": "docs/game-design/phase-5-adult-individual/sessions/LALEH-CONTACTS-01-04-V1.md",
+        "line": 115,
+        "heading": "P5-W4-LAL-04 — مرور زودهنگام، نه حکم شکست؛50دقیقه،8–10دقیقه بازی",
+        "node_ids": [
+          "LAL04-N1",
+          "LAL04-N2",
+          "LAL04-N3"
+        ]
+      },
+      "status": "proposed_current_scene_expansion_not_implemented_or_clinically_validated",
+      "fact_status": "new_fictional_current_scene_detail_or_present_reflection; never a prior-session factual record",
+      "entry_condition": "اگر کار بیرون جلسه انجام نشده، پرسش نخست فرض مقایسه است؛ پاسخ مثبت از شاخه انجام‌شده قرض گرفته نشود.",
+      "flow": [
+        {
+          "stage": "opening_and_interval",
+          "rule": "Keep the current source opening and read the actual previous note first. Ask about the actual interval only if there was an earlier attended meeting; do not invent homework or outcome. A first encounter keeps introduction and reason-for-attendance."
+        },
+        {
+          "stage": "core_assessment",
+          "nodes": [
+            "LAL04-N1"
+          ],
+          "rule": "Use the existing chosen branch, with its patient reply and unchanged safety/medical dependencies. Unasked facts remain hidden."
+        },
+        {
+          "stage": "focused_exploration",
+          "pair_id": "LAL04-CW1",
+          "rule": "Only after the stated topic is elicited and the player chooses to explore it. Not an automatic correction of a poor choice."
+        },
+        {
+          "stage": "core_work",
+          "nodes": [
+            "LAL04-N2"
+          ],
+          "rule": "Keep existing alternatives and effects; do not award a skill solely because the adjunct was viewed."
+        },
+        {
+          "stage": "in_room_reflection_or_rehearsal",
+          "pair_id": "LAL04-CW2",
+          "rule": "A proposed rehearsal or hypothetical situation stays in this meeting; no external action, future consent, symptom improvement or received treatment dose is inferred."
+        },
+        {
+          "stage": "shared_summary_and_next_step",
+          "nodes": [
+            "LAL04-N3"
+          ],
+          "reflection": "اثربخشی به تجربه واقعی و مقدار کمک دریافت‌شده محدود بماند؛ نتیجه پزشکی نامعلوم تکمیل نشود.",
+          "rule": "One closing only; continue the existing accepted/declined/not-decided and follow-up branches. Do not replay earlier questions after closure."
+        }
+      ],
+      "pairs": [
+        {
+          "pair_id": "LAL04-CW1",
+          "therapist": "اگر یک بار برنامه کمک کرد و بار دیگر نشد، چه چیزهایی را باید جدا ببینیم تا عجولانه درباره کل روش حکم ندهیم؟",
+          "patient": "اینکه آن روز چه باری داشتم، چه کاری واقعاً انجام شد و بعدش چطور بودم؛ یک روز همه مسیر را توضیح نمی‌دهد.",
+          "placement": "after first core topic is disclosed; before further core work"
+        },
+        {
+          "pair_id": "LAL04-CW2",
+          "therapist": "تا جواب پیگیری پزشکی روشن شود، چه چیزی در برنامه برای شما مبهم مانده؟",
+          "patient": "می‌خواهم بدانم چه کسی پیگیری می‌کند و ما در دیدار بعد چه چیزی را مرور می‌کنیم؛ فرستادن درخواست را جواب پزشک حساب نکنیم.",
+          "placement": "after relevant core exploration; before shared closing"
+        }
+      ],
+      "not_selected_or_declined": "Do not emit either new patient reply or create a task/result. Keep the source route, explore the expressed objection if chosen, and use the actual no-agreement/unknown state at closure.",
+      "continuity": "Only the actually played response is chart evidence. Use the previous actual note for old tasks and received care; these new current replies do not overwrite the longitudinal source or fabricate old attendance.",
+      "supervision_binding": {
+        "subject": "مرور اثر و مانع بدون حکم زودرس",
+        "requires": [
+          "actual_question",
+          "actual_selected_answer",
+          "actual_patient_reply",
+          "actual_entry_state"
+        ],
+        "review": "Explain the specific mismatch, if any, with this topic and the disclosed evidence; offer a better response that fits that same point in the conversation. If no error, review the reasoning and next need without manufacturing a mistake.",
+        "chart": "Case-specific supervision note transfers to this case; learner emotion and growth notes retain their distinct label. Full transcript is not the clinical summary."
+      },
+      "clinical_summary_fields": [
+        "current reported concern and functional effect",
+        "actually examined maintaining mechanism or support need",
+        "actual work done here, not merely offered",
+        "patient response/objection and unresolved information",
+        "agreed or not-agreed next step plus real follow-up route"
+      ],
+      "protected": "Original method, received-dose logic, duration metadata, diagnostic uncertainty, medical/safety gates and choice effects unchanged."
+    },
+    {
+      "encounter_id": "P6-W1-LAL-05",
+      "focus": "نسخه کوتاه، متناسب با مانع واقعی",
+      "source": {
+        "path": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-FIRST-CONTACTS-A-V1.md",
+        "line": 21,
+        "heading": "P6-W1-LAL-05 — برنامه‌ای که در زندگی واقعی جا شود",
+        "node_ids": [
+          "LAL05-N1",
+          "LAL05-N2",
+          "LAL05-N3"
+        ]
+      },
+      "status": "proposed_current_scene_expansion_not_implemented_or_clinically_validated",
+      "fact_status": "new_fictional_current_scene_detail_or_present_reflection; never a prior-session factual record",
+      "entry_condition": "در مسیر مرور برنامه قبلی؛ هیچ فعالیت مشخصی که قبلاً انتخاب نشده به گذشته نسبت داده نشود.",
+      "flow": [
+        {
+          "stage": "opening_and_interval",
+          "rule": "Keep the current source opening and read the actual previous note first. Ask about the actual interval only if there was an earlier attended meeting; do not invent homework or outcome. A first encounter keeps introduction and reason-for-attendance."
+        },
+        {
+          "stage": "core_assessment",
+          "nodes": [
+            "LAL05-N1"
+          ],
+          "rule": "Use the existing chosen branch, with its patient reply and unchanged safety/medical dependencies. Unasked facts remain hidden."
+        },
+        {
+          "stage": "focused_exploration",
+          "pair_id": "LAL05-CW1",
+          "rule": "Only after the stated topic is elicited and the player chooses to explore it. Not an automatic correction of a poor choice."
+        },
+        {
+          "stage": "core_work",
+          "nodes": [
+            "LAL05-N2"
+          ],
+          "rule": "Keep existing alternatives and effects; do not award a skill solely because the adjunct was viewed."
+        },
+        {
+          "stage": "in_room_reflection_or_rehearsal",
+          "pair_id": "LAL05-CW2",
+          "rule": "A proposed rehearsal or hypothetical situation stays in this meeting; no external action, future consent, symptom improvement or received treatment dose is inferred."
+        },
+        {
+          "stage": "shared_summary_and_next_step",
+          "nodes": [
+            "LAL05-N3"
+          ],
+          "reflection": "مانع، انجام واقعی و اثر جدا ثبت شود؛ برنامه کوتاه‌تر فقط پس از انتخاب مراجع تکلیف می‌شود.",
+          "rule": "One closing only; continue the existing accepted/declined/not-decided and follow-up branches. Do not replay earlier questions after closure."
+        }
+      ],
+      "pairs": [
+        {
+          "pair_id": "LAL05-CW1",
+          "therapist": "وقتی از نسخه کوتاه‌تر می‌گویید، کدام بخشِ همان فعالیت برایتان ارزش دارد که حذف نشود؟",
+          "patient": "اینکه برای خودم یا رابطه‌ام هم جایی در روز باشد؛ فقط کوتاه‌کردن زمان اگر معنایش را بگیرد کمکی نمی‌کند.",
+          "placement": "after first core topic is disclosed; before further core work"
+        },
+        {
+          "pair_id": "LAL05-CW2",
+          "therapist": "اگر مراقبت از مادرتان برنامه را عوض کرد، چه چیزی را می‌خواهید در یادداشت بیاورید؟",
+          "patient": "چه اتفاقی افتاد و کدام قسمت شدنی نماند؛ نه اینکه بنویسم باز هم نتوانستم و بقیه شرایط را حذف کنم.",
+          "placement": "after relevant core exploration; before shared closing"
+        }
+      ],
+      "not_selected_or_declined": "Do not emit either new patient reply or create a task/result. Keep the source route, explore the expressed objection if chosen, and use the actual no-agreement/unknown state at closure.",
+      "continuity": "Only the actually played response is chart evidence. Use the previous actual note for old tasks and received care; these new current replies do not overwrite the longitudinal source or fabricate old attendance.",
+      "supervision_binding": {
+        "subject": "نسخه کوتاه، متناسب با مانع واقعی",
+        "requires": [
+          "actual_question",
+          "actual_selected_answer",
+          "actual_patient_reply",
+          "actual_entry_state"
+        ],
+        "review": "Explain the specific mismatch, if any, with this topic and the disclosed evidence; offer a better response that fits that same point in the conversation. If no error, review the reasoning and next need without manufacturing a mistake.",
+        "chart": "Case-specific supervision note transfers to this case; learner emotion and growth notes retain their distinct label. Full transcript is not the clinical summary."
+      },
+      "clinical_summary_fields": [
+        "current reported concern and functional effect",
+        "actually examined maintaining mechanism or support need",
+        "actual work done here, not merely offered",
+        "patient response/objection and unresolved information",
+        "agreed or not-agreed next step plus real follow-up route"
+      ],
+      "protected": "Original method, received-dose logic, duration metadata, diagnostic uncertainty, medical/safety gates and choice effects unchanged."
+    },
+    {
+      "encounter_id": "P6-W3-LAL-06",
+      "focus": "فرق انجام کار و احساس توانستن",
+      "source": {
+        "path": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-A-V1.md",
+        "line": 76,
+        "heading": "`P6-W3-LAL-06` — فعالیت، پیامد و مانع",
+        "node_ids": [
+          "LAL06-N1",
+          "LAL06-N2",
+          "LAL06-N3"
+        ]
+      },
+      "status": "proposed_current_scene_expansion_not_implemented_or_clinically_validated",
+      "fact_status": "new_fictional_current_scene_detail_or_present_reflection; never a prior-session factual record",
+      "entry_condition": "شیفت و مراقبت از مادر داده زمینه‌ای منبعند؛ زمان دقیق یا انجام فعالیت تازه فقط با پاسخ واقعی ثبت شود.",
+      "flow": [
+        {
+          "stage": "opening_and_interval",
+          "rule": "Keep the current source opening and read the actual previous note first. Ask about the actual interval only if there was an earlier attended meeting; do not invent homework or outcome. A first encounter keeps introduction and reason-for-attendance."
+        },
+        {
+          "stage": "core_assessment",
+          "nodes": [
+            "LAL06-N1"
+          ],
+          "rule": "Use the existing chosen branch, with its patient reply and unchanged safety/medical dependencies. Unasked facts remain hidden."
+        },
+        {
+          "stage": "focused_exploration",
+          "pair_id": "LAL06-CW1",
+          "rule": "Only after the stated topic is elicited and the player chooses to explore it. Not an automatic correction of a poor choice."
+        },
+        {
+          "stage": "core_work",
+          "nodes": [
+            "LAL06-N2"
+          ],
+          "rule": "Keep existing alternatives and effects; do not award a skill solely because the adjunct was viewed."
+        },
+        {
+          "stage": "in_room_reflection_or_rehearsal",
+          "pair_id": "LAL06-CW2",
+          "rule": "A proposed rehearsal or hypothetical situation stays in this meeting; no external action, future consent, symptom improvement or received treatment dose is inferred."
+        },
+        {
+          "stage": "shared_summary_and_next_step",
+          "nodes": [
+            "LAL06-N3"
+          ],
+          "reflection": "از تجربه فرضی بهبود ساخته نشود؛ زمان‌های آزاد باید از شرح واقعی همان روز بیاید.",
+          "rule": "One closing only; continue the existing accepted/declined/not-decided and follow-up branches. Do not replay earlier questions after closure."
+        }
+      ],
+      "pairs": [
+        {
+          "pair_id": "LAL06-CW1",
+          "therapist": "ممکن است کاری را انجام بدهید ولی هنوز خسته یا کم‌حوصله باشید. در مرور آن روز، این دو را چطور جدا می‌کنید؟",
+          "patient": "می‌توانم بگویم کار انجام شد و هنوز حالم سنگین بود؛ لازم نیست برای معتبرشدن کار، بگویم حالم عالی شد.",
+          "placement": "after first core topic is disclosed; before further core work"
+        },
+        {
+          "pair_id": "LAL06-CW2",
+          "therapist": "برای برنامه بعد، از تقسیم وقت میان شیفت و مراقبت چه چیزی را باید روی کاغذ ببینیم؟",
+          "patient": "وقت‌هایی که واقعاً در اختیار من است؛ برنامه‌ای که به نبودن مسئولیت‌ها وابسته باشد، در روز من جا نمی‌شود.",
+          "placement": "after relevant core exploration; before shared closing"
+        }
+      ],
+      "not_selected_or_declined": "Do not emit either new patient reply or create a task/result. Keep the source route, explore the expressed objection if chosen, and use the actual no-agreement/unknown state at closure.",
+      "continuity": "Only the actually played response is chart evidence. Use the previous actual note for old tasks and received care; these new current replies do not overwrite the longitudinal source or fabricate old attendance.",
+      "supervision_binding": {
+        "subject": "فرق انجام کار و احساس توانستن",
+        "requires": [
+          "actual_question",
+          "actual_selected_answer",
+          "actual_patient_reply",
+          "actual_entry_state"
+        ],
+        "review": "Explain the specific mismatch, if any, with this topic and the disclosed evidence; offer a better response that fits that same point in the conversation. If no error, review the reasoning and next need without manufacturing a mistake.",
+        "chart": "Case-specific supervision note transfers to this case; learner emotion and growth notes retain their distinct label. Full transcript is not the clinical summary."
+      },
+      "clinical_summary_fields": [
+        "current reported concern and functional effect",
+        "actually examined maintaining mechanism or support need",
+        "actual work done here, not merely offered",
+        "patient response/objection and unresolved information",
+        "agreed or not-agreed next step plus real follow-up route"
+      ],
+      "protected": "Original method, received-dose logic, duration metadata, diagnostic uncertainty, medical/safety gates and choice effects unchanged."
+    },
+    {
+      "encounter_id": "P6-W6-LAL-07",
+      "focus": "پیداکردن نقطه شروع به‌جای بزرگ‌کردن فهرست",
+      "source": {
+        "path": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-A-V1.md",
+        "line": 86,
+        "heading": "`P6-W6-LAL-07` — حل مانع، نه افزودن تکلیف",
+        "node_ids": [
+          "LAL07-N1",
+          "LAL07-N2",
+          "LAL07-N3"
+        ]
+      },
+      "status": "proposed_current_scene_expansion_not_implemented_or_clinically_validated",
+      "fact_status": "new_fictional_current_scene_detail_or_present_reflection; never a prior-session factual record",
+      "entry_condition": "پس از انتخاب یک مانع و یک کار واقعی؛ تمرین تقسیم کار در اتاق، انجام بیرونی آن محسوب نشود.",
+      "flow": [
+        {
+          "stage": "opening_and_interval",
+          "rule": "Keep the current source opening and read the actual previous note first. Ask about the actual interval only if there was an earlier attended meeting; do not invent homework or outcome. A first encounter keeps introduction and reason-for-attendance."
+        },
+        {
+          "stage": "core_assessment",
+          "nodes": [
+            "LAL07-N1"
+          ],
+          "rule": "Use the existing chosen branch, with its patient reply and unchanged safety/medical dependencies. Unasked facts remain hidden."
+        },
+        {
+          "stage": "focused_exploration",
+          "pair_id": "LAL07-CW1",
+          "rule": "Only after the stated topic is elicited and the player chooses to explore it. Not an automatic correction of a poor choice."
+        },
+        {
+          "stage": "core_work",
+          "nodes": [
+            "LAL07-N2"
+          ],
+          "rule": "Keep existing alternatives and effects; do not award a skill solely because the adjunct was viewed."
+        },
+        {
+          "stage": "in_room_reflection_or_rehearsal",
+          "pair_id": "LAL07-CW2",
+          "rule": "A proposed rehearsal or hypothetical situation stays in this meeting; no external action, future consent, symptom improvement or received treatment dose is inferred."
+        },
+        {
+          "stage": "shared_summary_and_next_step",
+          "nodes": [
+            "LAL07-N3"
+          ],
+          "reflection": "کار مشخص را از انتخاب مراجع بگیر؛ این پاسخ پیشنهادی مجوز نسبت‌دادن مشکل کمال‌گرایی یا تشخیص تازه نیست.",
+          "rule": "One closing only; continue the existing accepted/declined/not-decided and follow-up branches. Do not replay earlier questions after closure."
+        }
+      ],
+      "pairs": [
+        {
+          "pair_id": "LAL07-CW1",
+          "therapist": "همین‌جا یک کار را به قسمت‌هایش نگاه کنیم؛ دشوارترین بخش شروع آن است، ادامه‌دادن یا رسیدن به نتیجه‌ای که از خودتان می‌خواهید؟",
+          "patient": "وقتی از اول به همه قسمت‌ها فکر می‌کنم، شروعش سنگین می‌شود. دوست دارم اول فقط نقطه شروع را روشن کنیم.",
+          "placement": "after first core topic is disclosed; before further core work"
+        },
+        {
+          "pair_id": "LAL07-CW2",
+          "therapist": "اگر قدم اول را انتخاب کنیم و بقیه امروز انجام نشود، چه جمله‌ای تجربه را دقیق‌تر توضیح می‌دهد؟",
+          "patient": "اینکه کدام قسمت انجام شد و بعد چه مانعی بود؛ نه اینکه چون همه کار تمام نشد، هیچ کاری نکرده‌ام.",
+          "placement": "after relevant core exploration; before shared closing"
+        }
+      ],
+      "not_selected_or_declined": "Do not emit either new patient reply or create a task/result. Keep the source route, explore the expressed objection if chosen, and use the actual no-agreement/unknown state at closure.",
+      "continuity": "Only the actually played response is chart evidence. Use the previous actual note for old tasks and received care; these new current replies do not overwrite the longitudinal source or fabricate old attendance.",
+      "supervision_binding": {
+        "subject": "پیداکردن نقطه شروع به‌جای بزرگ‌کردن فهرست",
+        "requires": [
+          "actual_question",
+          "actual_selected_answer",
+          "actual_patient_reply",
+          "actual_entry_state"
+        ],
+        "review": "Explain the specific mismatch, if any, with this topic and the disclosed evidence; offer a better response that fits that same point in the conversation. If no error, review the reasoning and next need without manufacturing a mistake.",
+        "chart": "Case-specific supervision note transfers to this case; learner emotion and growth notes retain their distinct label. Full transcript is not the clinical summary."
+      },
+      "clinical_summary_fields": [
+        "current reported concern and functional effect",
+        "actually examined maintaining mechanism or support need",
+        "actual work done here, not merely offered",
+        "patient response/objection and unresolved information",
+        "agreed or not-agreed next step plus real follow-up route"
+      ],
+      "protected": "Original method, received-dose logic, duration metadata, diagnostic uncertainty, medical/safety gates and choice effects unchanged."
+    },
+    {
+      "encounter_id": "P6-W9-LAL-08",
+      "focus": "تصمیم مرور با داده چند حوزه",
+      "source": {
+        "path": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-A-V1.md",
+        "line": 96,
+        "heading": "`P6-W9-LAL-08` — پاسخ ناکافی یا دوز/بافت ناکافی؟",
+        "node_ids": [
+          "LAL08-N1",
+          "LAL08-N2",
+          "LAL08-N3"
+        ]
+      },
+      "status": "proposed_current_scene_expansion_not_implemented_or_clinically_validated",
+      "fact_status": "new_fictional_current_scene_detail_or_present_reflection; never a prior-session factual record",
+      "entry_condition": "این گفتگو جای ارزیابی تغییر مهم حال یا ایمنی را نمی‌گیرد؛ آن مسیرها همچنان مقدم‌اند.",
+      "flow": [
+        {
+          "stage": "opening_and_interval",
+          "rule": "Keep the current source opening and read the actual previous note first. Ask about the actual interval only if there was an earlier attended meeting; do not invent homework or outcome. A first encounter keeps introduction and reason-for-attendance."
+        },
+        {
+          "stage": "core_assessment",
+          "nodes": [
+            "LAL08-N1"
+          ],
+          "rule": "Use the existing chosen branch, with its patient reply and unchanged safety/medical dependencies. Unasked facts remain hidden."
+        },
+        {
+          "stage": "focused_exploration",
+          "pair_id": "LAL08-CW1",
+          "rule": "Only after the stated topic is elicited and the player chooses to explore it. Not an automatic correction of a poor choice."
+        },
+        {
+          "stage": "core_work",
+          "nodes": [
+            "LAL08-N2"
+          ],
+          "rule": "Keep existing alternatives and effects; do not award a skill solely because the adjunct was viewed."
+        },
+        {
+          "stage": "in_room_reflection_or_rehearsal",
+          "pair_id": "LAL08-CW2",
+          "rule": "A proposed rehearsal or hypothetical situation stays in this meeting; no external action, future consent, symptom improvement or received treatment dose is inferred."
+        },
+        {
+          "stage": "shared_summary_and_next_step",
+          "nodes": [
+            "LAL08-N3"
+          ],
+          "reflection": "پرسش مرور را به هدف و شواهد واقعی وصل کن؛ زمان مرور از برنامه معتبر گرفته شود.",
+          "rule": "One closing only; continue the existing accepted/declined/not-decided and follow-up branches. Do not replay earlier questions after closure."
+        }
+      ],
+      "pairs": [
+        {
+          "pair_id": "LAL08-CW1",
+          "therapist": "اگر فقط بگوییم «بهتر» یا «بدتر»، از فشار زندگی و کارکردتان چه چیزی جا می‌ماند؟",
+          "patient": "ممکن است یک کار را بهتر انجام بدهم اما مسئولیت‌ها هنوز زیاد باشد؛ می‌خواهم هر دو در تصمیم دیده شوند.",
+          "placement": "after first core topic is disclosed; before further core work"
+        },
+        {
+          "pair_id": "LAL08-CW2",
+          "therapist": "در مرور بعدی، چه پرسشی برای شما ارزش دارد که جوابش را دنبال کنیم؟",
+          "patient": "آیا برنامه در زندگی من جا می‌شود و به چیزی که برایم مهم است کمک می‌کند؛ اگر نه، چرا همان را ادامه می‌دهیم؟",
+          "placement": "after relevant core exploration; before shared closing"
+        }
+      ],
+      "not_selected_or_declined": "Do not emit either new patient reply or create a task/result. Keep the source route, explore the expressed objection if chosen, and use the actual no-agreement/unknown state at closure.",
+      "continuity": "Only the actually played response is chart evidence. Use the previous actual note for old tasks and received care; these new current replies do not overwrite the longitudinal source or fabricate old attendance.",
+      "supervision_binding": {
+        "subject": "تصمیم مرور با داده چند حوزه",
+        "requires": [
+          "actual_question",
+          "actual_selected_answer",
+          "actual_patient_reply",
+          "actual_entry_state"
+        ],
+        "review": "Explain the specific mismatch, if any, with this topic and the disclosed evidence; offer a better response that fits that same point in the conversation. If no error, review the reasoning and next need without manufacturing a mistake.",
+        "chart": "Case-specific supervision note transfers to this case; learner emotion and growth notes retain their distinct label. Full transcript is not the clinical summary."
+      },
+      "clinical_summary_fields": [
+        "current reported concern and functional effect",
+        "actually examined maintaining mechanism or support need",
+        "actual work done here, not merely offered",
+        "patient response/objection and unresolved information",
+        "agreed or not-agreed next step plus real follow-up route"
+      ],
+      "protected": "Original method, received-dose logic, duration metadata, diagnostic uncertainty, medical/safety gates and choice effects unchanged."
+    },
+    {
+      "encounter_id": "P6-W12-LAL-09",
+      "focus": "معنای گزینه ادامه یا کمک دیگر",
+      "source": {
+        "path": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-A-V1.md",
+        "line": 106,
+        "heading": "`P6-W12-LAL-09` — جمع‌بندی فصل بدون پایان ساختگی",
+        "node_ids": [
+          "LAL09-N1",
+          "LAL09-N2",
+          "LAL09-N3"
+        ]
+      },
+      "status": "proposed_current_scene_expansion_not_implemented_or_clinically_validated",
+      "fact_status": "new_fictional_current_scene_detail_or_present_reflection; never a prior-session factual record",
+      "entry_condition": "فقط مقایسه گزینه‌های مجاز همان منبع؛ روش تازه یا مقدار جلسات از این متن تعیین نمی‌شود.",
+      "flow": [
+        {
+          "stage": "opening_and_interval",
+          "rule": "Keep the current source opening and read the actual previous note first. Ask about the actual interval only if there was an earlier attended meeting; do not invent homework or outcome. A first encounter keeps introduction and reason-for-attendance."
+        },
+        {
+          "stage": "core_assessment",
+          "nodes": [
+            "LAL09-N1"
+          ],
+          "rule": "Use the existing chosen branch, with its patient reply and unchanged safety/medical dependencies. Unasked facts remain hidden."
+        },
+        {
+          "stage": "focused_exploration",
+          "pair_id": "LAL09-CW1",
+          "rule": "Only after the stated topic is elicited and the player chooses to explore it. Not an automatic correction of a poor choice."
+        },
+        {
+          "stage": "core_work",
+          "nodes": [
+            "LAL09-N2"
+          ],
+          "rule": "Keep existing alternatives and effects; do not award a skill solely because the adjunct was viewed."
+        },
+        {
+          "stage": "in_room_reflection_or_rehearsal",
+          "pair_id": "LAL09-CW2",
+          "rule": "A proposed rehearsal or hypothetical situation stays in this meeting; no external action, future consent, symptom improvement or received treatment dose is inferred."
+        },
+        {
+          "stage": "shared_summary_and_next_step",
+          "nodes": [
+            "LAL09-N3"
+          ],
+          "reflection": "درخواست توضیح، رضایت به ارسال یا پذیرش مقصد نیست؛ قدم شخصی و گزینه انتقال جدا بمانند.",
+          "rule": "One closing only; continue the existing accepted/declined/not-decided and follow-up branches. Do not replay earlier questions after closure."
+        }
+      ],
+      "pairs": [
+        {
+          "pair_id": "LAL09-CW1",
+          "therapist": "وقتی می‌گوییم ادامه برای یک هدف مشخص، دوست دارید چه تفاوتی با تکرار بی‌پایان همان برنامه داشته باشد؟",
+          "patient": "باید معلوم باشد روی چه مانعی کار می‌کنیم و چه وقت می‌فهمیم کمک کرده یا نه؛ فقط وقت بعد گرفتن کافی نیست.",
+          "placement": "after first core topic is disclosed; before further core work"
+        },
+        {
+          "pair_id": "LAL09-CW2",
+          "therapist": "اگر درباره کمک دیگری صحبت کنیم، پیش از فرستادن خلاصه چه چیزی می‌خواهید بدانید؟",
+          "patient": "چرا آن کمک پیشنهاد شده، چه اطلاعاتی می‌رود و تا آن موقع برای پیگیری با چه کسی تماس بگیرم.",
+          "placement": "after relevant core exploration; before shared closing"
+        }
+      ],
+      "not_selected_or_declined": "Do not emit either new patient reply or create a task/result. Keep the source route, explore the expressed objection if chosen, and use the actual no-agreement/unknown state at closure.",
+      "continuity": "Only the actually played response is chart evidence. Use the previous actual note for old tasks and received care; these new current replies do not overwrite the longitudinal source or fabricate old attendance.",
+      "supervision_binding": {
+        "subject": "معنای گزینه ادامه یا کمک دیگر",
+        "requires": [
+          "actual_question",
+          "actual_selected_answer",
+          "actual_patient_reply",
+          "actual_entry_state"
+        ],
+        "review": "Explain the specific mismatch, if any, with this topic and the disclosed evidence; offer a better response that fits that same point in the conversation. If no error, review the reasoning and next need without manufacturing a mistake.",
+        "chart": "Case-specific supervision note transfers to this case; learner emotion and growth notes retain their distinct label. Full transcript is not the clinical summary."
+      },
+      "clinical_summary_fields": [
+        "current reported concern and functional effect",
+        "actually examined maintaining mechanism or support need",
+        "actual work done here, not merely offered",
+        "patient response/objection and unresolved information",
+        "agreed or not-agreed next step plus real follow-up route"
+      ],
+      "protected": "Original method, received-dose logic, duration metadata, diagnostic uncertainty, medical/safety gates and choice effects unchanged."
+    },
+    {
+      "encounter_id": "P7-W1-LAL-10",
+      "focus": "شروع دشوار بدون سرزنش تلاش",
+      "source": {
+        "path": "docs/game-design/phase-7-adult-individual/continuations/PHASE7-LEGACY-TRANSITION-CONTACTS-V1.md",
+        "line": 38,
+        "heading": "`P7-W1-LAL-10` — پاسخ محدود را درست توضیح بده",
+        "node_ids": [
+          "LAL10-N1",
+          "LAL10-N2",
+          "LAL10-N3"
+        ]
+      },
+      "status": "proposed_current_scene_expansion_not_implemented_or_clinically_validated",
+      "fact_status": "new_fictional_current_scene_detail_or_present_reflection; never a prior-session factual record",
+      "entry_condition": "سرزنش در اینجا جزئیات پیشنهادی تجربه اکنون است، نه علامت ثبت‌شده از همه جلسات پیشین.",
+      "flow": [
+        {
+          "stage": "opening_and_interval",
+          "rule": "Keep the current source opening and read the actual previous note first. Ask about the actual interval only if there was an earlier attended meeting; do not invent homework or outcome. A first encounter keeps introduction and reason-for-attendance."
+        },
+        {
+          "stage": "core_assessment",
+          "nodes": [
+            "LAL10-N1"
+          ],
+          "rule": "Use the existing chosen branch, with its patient reply and unchanged safety/medical dependencies. Unasked facts remain hidden."
+        },
+        {
+          "stage": "focused_exploration",
+          "pair_id": "LAL10-CW1",
+          "rule": "Only after the stated topic is elicited and the player chooses to explore it. Not an automatic correction of a poor choice."
+        },
+        {
+          "stage": "core_work",
+          "nodes": [
+            "LAL10-N2"
+          ],
+          "rule": "Keep existing alternatives and effects; do not award a skill solely because the adjunct was viewed."
+        },
+        {
+          "stage": "in_room_reflection_or_rehearsal",
+          "pair_id": "LAL10-CW2",
+          "rule": "A proposed rehearsal or hypothetical situation stays in this meeting; no external action, future consent, symptom improvement or received treatment dose is inferred."
+        },
+        {
+          "stage": "shared_summary_and_next_step",
+          "nodes": [
+            "LAL10-N3"
+          ],
+          "reflection": "فکرکردن درباره انتخاب با قبول تکلیف فرق دارد؛ گزینه‌های کمک دیگر در جمع‌بندی حفظ شوند.",
+          "rule": "One closing only; continue the existing accepted/declined/not-decided and follow-up branches. Do not replay earlier questions after closure."
+        }
+      ],
+      "pairs": [
+        {
+          "pair_id": "LAL10-CW1",
+          "therapist": "وقتی می‌شنوید «بیشتر تلاش کن»، کدام قسمت تجربه شما نادیده می‌ماند؟",
+          "patient": "اینکه دانستنِ لازم‌بودن کار با توان شروعش یکی نیست؛ من از قبل هم بابت عقب‌افتادن خودم را سرزنش می‌کنم.",
+          "placement": "after first core topic is disclosed; before further core work"
+        },
+        {
+          "pair_id": "LAL10-CW2",
+          "therapist": "اگر بخواهیم همین‌جا کار کوتاهی را برای بررسی انتخاب کنیم، چه ویژگی‌ای باعث می‌شود بار اضافه نباشد؟",
+          "patient": "برای خودم معنی داشته باشد و به همه کارهای عقب‌افتاده وصلش نکنیم؛ هنوز می‌خواهم درباره انتخابش فکر کنم.",
+          "placement": "after relevant core exploration; before shared closing"
+        }
+      ],
+      "not_selected_or_declined": "Do not emit either new patient reply or create a task/result. Keep the source route, explore the expressed objection if chosen, and use the actual no-agreement/unknown state at closure.",
+      "continuity": "Only the actually played response is chart evidence. Use the previous actual note for old tasks and received care; these new current replies do not overwrite the longitudinal source or fabricate old attendance.",
+      "supervision_binding": {
+        "subject": "شروع دشوار بدون سرزنش تلاش",
+        "requires": [
+          "actual_question",
+          "actual_selected_answer",
+          "actual_patient_reply",
+          "actual_entry_state"
+        ],
+        "review": "Explain the specific mismatch, if any, with this topic and the disclosed evidence; offer a better response that fits that same point in the conversation. If no error, review the reasoning and next need without manufacturing a mistake.",
+        "chart": "Case-specific supervision note transfers to this case; learner emotion and growth notes retain their distinct label. Full transcript is not the clinical summary."
+      },
+      "clinical_summary_fields": [
+        "current reported concern and functional effect",
+        "actually examined maintaining mechanism or support need",
+        "actual work done here, not merely offered",
+        "patient response/objection and unresolved information",
+        "agreed or not-agreed next step plus real follow-up route"
+      ],
+      "protected": "Original method, received-dose logic, duration metadata, diagnostic uncertainty, medical/safety gates and choice effects unchanged."
+    },
+    {
+      "encounter_id": "P7-W7-LAL-11",
+      "focus": "مرور قرار واقعی، نه تکلیف خیالی",
+      "source": {
+        "path": "docs/game-design/phase-7-adult-individual/continuations/PHASE7-LEGACY-TRANSITION-CONTACTS-V1.md",
+        "line": 48,
+        "heading": "`P7-W7-LAL-11` — نتیجه طرح اصلاح‌شده",
+        "node_ids": [
+          "LAL11-N1",
+          "LAL11-N2",
+          "LAL11-N3"
+        ]
+      },
+      "status": "proposed_current_scene_expansion_not_implemented_or_clinically_validated",
+      "fact_status": "new_fictional_current_scene_detail_or_present_reflection; never a prior-session factual record",
+      "entry_condition": "تعامل مقایسه‌ای داخل جلسه؛ پاسخ نخست عدم توافق گذشته و پاسخ دوم عدم انجام گذشته را اثبات نمی‌کند.",
+      "flow": [
+        {
+          "stage": "opening_and_interval",
+          "rule": "Keep the current source opening and read the actual previous note first. Ask about the actual interval only if there was an earlier attended meeting; do not invent homework or outcome. A first encounter keeps introduction and reason-for-attendance."
+        },
+        {
+          "stage": "core_assessment",
+          "nodes": [
+            "LAL11-N1"
+          ],
+          "rule": "Use the existing chosen branch, with its patient reply and unchanged safety/medical dependencies. Unasked facts remain hidden."
+        },
+        {
+          "stage": "focused_exploration",
+          "pair_id": "LAL11-CW1",
+          "rule": "Only after the stated topic is elicited and the player chooses to explore it. Not an automatic correction of a poor choice."
+        },
+        {
+          "stage": "core_work",
+          "nodes": [
+            "LAL11-N2"
+          ],
+          "rule": "Keep existing alternatives and effects; do not award a skill solely because the adjunct was viewed."
+        },
+        {
+          "stage": "in_room_reflection_or_rehearsal",
+          "pair_id": "LAL11-CW2",
+          "rule": "A proposed rehearsal or hypothetical situation stays in this meeting; no external action, future consent, symptom improvement or received treatment dose is inferred."
+        },
+        {
+          "stage": "shared_summary_and_next_step",
+          "nodes": [
+            "LAL11-N3"
+          ],
+          "reflection": "دو پرسش برای روشن‌کردن تفاوت دو حالت‌اند؛ فقط حالت واقعی در یادداشت جلسه مراجع ثبت شود.",
+          "rule": "One closing only; continue the existing accepted/declined/not-decided and follow-up branches. Do not replay earlier questions after closure."
+        }
+      ],
+      "pairs": [
+        {
+          "pair_id": "LAL11-CW1",
+          "therapist": "اگر قرار قبلی را نپذیرفته بودید، چه چیزی لازم است امروز متفاوت بپرسیم؟",
+          "patient": "اول بپرسید چرا مناسبم نبود؛ نمی‌خواهم درباره انجام‌نشدن کاری جواب بدهم که اصلاً قبول نکرده بودم.",
+          "placement": "after first core topic is disclosed; before further core work"
+        },
+        {
+          "pair_id": "LAL11-CW2",
+          "therapist": "اگر قرار را پذیرفته بودید ولی انجام نشد، چطور می‌توانیم از همان اطلاعات برای قدم بعد استفاده کنیم؟",
+          "patient": "شرایط آن روز و سختی شروع را ببینیم؛ شاید لازم باشد اندازه یا زمانش تغییر کند، نه اینکه فقط دوباره همان را بنویسیم.",
+          "placement": "after relevant core exploration; before shared closing"
+        }
+      ],
+      "not_selected_or_declined": "Do not emit either new patient reply or create a task/result. Keep the source route, explore the expressed objection if chosen, and use the actual no-agreement/unknown state at closure.",
+      "continuity": "Only the actually played response is chart evidence. Use the previous actual note for old tasks and received care; these new current replies do not overwrite the longitudinal source or fabricate old attendance.",
+      "supervision_binding": {
+        "subject": "مرور قرار واقعی، نه تکلیف خیالی",
+        "requires": [
+          "actual_question",
+          "actual_selected_answer",
+          "actual_patient_reply",
+          "actual_entry_state"
+        ],
+        "review": "Explain the specific mismatch, if any, with this topic and the disclosed evidence; offer a better response that fits that same point in the conversation. If no error, review the reasoning and next need without manufacturing a mistake.",
+        "chart": "Case-specific supervision note transfers to this case; learner emotion and growth notes retain their distinct label. Full transcript is not the clinical summary."
+      },
+      "clinical_summary_fields": [
+        "current reported concern and functional effect",
+        "actually examined maintaining mechanism or support need",
+        "actual work done here, not merely offered",
+        "patient response/objection and unresolved information",
+        "agreed or not-agreed next step plus real follow-up route"
+      ],
+      "protected": "Original method, received-dose logic, duration metadata, diagnostic uncertainty, medical/safety gates and choice effects unchanged."
+    },
+    {
+      "encounter_id": "P8-W2-LAL-12",
+      "focus": "پیوستگی کمک در تغییر احتمالی محل",
+      "source": {
+        "path": "docs/game-design/phase-8-adult-individual/continuations/PHASE8-CARRYOVER-EPISODES-V1.md",
+        "line": 50,
+        "heading": "`P8-W2-LAL-12` — لاله؛ پاسخ محدود بدون برچسب مقاومت",
+        "node_ids": [
+          "LAL12-N1",
+          "LAL12-N2",
+          "LAL12-N3"
+        ]
+      },
+      "status": "proposed_current_scene_expansion_not_implemented_or_clinically_validated",
+      "fact_status": "new_fictional_current_scene_detail_or_present_reflection; never a prior-session factual record",
+      "entry_condition": "اگر جابه‌جایی مطرح نشده، متن مربوط به محل نمایش داده نشود؛ همان مرور سابقه و دسترسی جاری کافی است.",
+      "flow": [
+        {
+          "stage": "opening_and_interval",
+          "rule": "Keep the current source opening and read the actual previous note first. Ask about the actual interval only if there was an earlier attended meeting; do not invent homework or outcome. A first encounter keeps introduction and reason-for-attendance."
+        },
+        {
+          "stage": "core_assessment",
+          "nodes": [
+            "LAL12-N1"
+          ],
+          "rule": "Use the existing chosen branch, with its patient reply and unchanged safety/medical dependencies. Unasked facts remain hidden."
+        },
+        {
+          "stage": "focused_exploration",
+          "pair_id": "LAL12-CW1",
+          "rule": "Only after the stated topic is elicited and the player chooses to explore it. Not an automatic correction of a poor choice."
+        },
+        {
+          "stage": "core_work",
+          "nodes": [
+            "LAL12-N2"
+          ],
+          "rule": "Keep existing alternatives and effects; do not award a skill solely because the adjunct was viewed."
+        },
+        {
+          "stage": "in_room_reflection_or_rehearsal",
+          "pair_id": "LAL12-CW2",
+          "rule": "A proposed rehearsal or hypothetical situation stays in this meeting; no external action, future consent, symptom improvement or received treatment dose is inferred."
+        },
+        {
+          "stage": "shared_summary_and_next_step",
+          "nodes": [
+            "LAL12-N3"
+          ],
+          "reflection": "محل جدید و انتقال پرونده فقط با انتخاب و پذیرش واقعی؛ سابقه لازم با حداقل اطلاعات مجاز حفظ شود.",
+          "rule": "One closing only; continue the existing accepted/declined/not-decided and follow-up branches. Do not replay earlier questions after closure."
+        }
+      ],
+      "pairs": [
+        {
+          "pair_id": "LAL12-CW1",
+          "therapist": "از تجربه‌تان چه چیزی باید همراه پرونده بماند تا در محل احتمالی تازه دوباره فشارِ شروع همه کارها پیش نیاید؟",
+          "patient": "هدف‌هایی که برایم معنی داشت، مانع مراقبت از مادرم و چیزهایی که فقط پیشنهاد بود؛ نمی‌خواهم همه را انجام‌شده فرض کنند.",
+          "placement": "after first core topic is disclosed; before further core work"
+        },
+        {
+          "pair_id": "LAL12-CW2",
+          "therapist": "تا زمانی که درباره محل تصمیم نگرفته‌اید، برای پیگیری چه چیزی باید ثابت و روشن بماند؟",
+          "patient": "اینکه برای سؤال یا تغییر وقت با چه کسی تماس بگیرم؛ صحبت درباره جابه‌جایی نباید پیگیری فعلی را نامعلوم کند.",
+          "placement": "after relevant core exploration; before shared closing"
+        }
+      ],
+      "not_selected_or_declined": "Do not emit either new patient reply or create a task/result. Keep the source route, explore the expressed objection if chosen, and use the actual no-agreement/unknown state at closure.",
+      "continuity": "Only the actually played response is chart evidence. Use the previous actual note for old tasks and received care; these new current replies do not overwrite the longitudinal source or fabricate old attendance.",
+      "supervision_binding": {
+        "subject": "پیوستگی کمک در تغییر احتمالی محل",
+        "requires": [
+          "actual_question",
+          "actual_selected_answer",
+          "actual_patient_reply",
+          "actual_entry_state"
+        ],
+        "review": "Explain the specific mismatch, if any, with this topic and the disclosed evidence; offer a better response that fits that same point in the conversation. If no error, review the reasoning and next need without manufacturing a mistake.",
+        "chart": "Case-specific supervision note transfers to this case; learner emotion and growth notes retain their distinct label. Full transcript is not the clinical summary."
+      },
+      "clinical_summary_fields": [
+        "current reported concern and functional effect",
+        "actually examined maintaining mechanism or support need",
+        "actual work done here, not merely offered",
+        "patient response/objection and unresolved information",
+        "agreed or not-agreed next step plus real follow-up route"
+      ],
+      "protected": "Original method, received-dose logic, duration metadata, diagnostic uncertainty, medical/safety gates and choice effects unchanged."
+    },
+    {
+      "encounter_id": "P9-W4-LAL-13",
+      "focus": "مرور پاسخ ناکافی بدون تعویض شتابزده روش",
+      "source": {
+        "path": "docs/game-design/phase-9-adult-individual/continuations/PHASE9-CARRYOVER-EPISODES-V1.md",
+        "line": 60,
+        "heading": "`P9-W4-LAL-13` — لاله؛ پاسخ محدود را به برچسب تبدیل نکن",
+        "node_ids": [
+          "LAL13-N1",
+          "LAL13-N2",
+          "LAL13-N3"
+        ]
+      },
+      "status": "proposed_current_scene_expansion_not_implemented_or_clinically_validated",
+      "fact_status": "new_fictional_current_scene_detail_or_present_reflection; never a prior-session factual record",
+      "entry_condition": "فقط داده واقعی کمک دریافت‌شده استفاده شود؛ پاسخ ناکافی یا بهبود از فقدان داده نتیجه نشود.",
+      "flow": [
+        {
+          "stage": "opening_and_interval",
+          "rule": "Keep the current source opening and read the actual previous note first. Ask about the actual interval only if there was an earlier attended meeting; do not invent homework or outcome. A first encounter keeps introduction and reason-for-attendance."
+        },
+        {
+          "stage": "core_assessment",
+          "nodes": [
+            "LAL13-N1"
+          ],
+          "rule": "Use the existing chosen branch, with its patient reply and unchanged safety/medical dependencies. Unasked facts remain hidden."
+        },
+        {
+          "stage": "focused_exploration",
+          "pair_id": "LAL13-CW1",
+          "rule": "Only after the stated topic is elicited and the player chooses to explore it. Not an automatic correction of a poor choice."
+        },
+        {
+          "stage": "core_work",
+          "nodes": [
+            "LAL13-N2"
+          ],
+          "rule": "Keep existing alternatives and effects; do not award a skill solely because the adjunct was viewed."
+        },
+        {
+          "stage": "in_room_reflection_or_rehearsal",
+          "pair_id": "LAL13-CW2",
+          "rule": "A proposed rehearsal or hypothetical situation stays in this meeting; no external action, future consent, symptom improvement or received treatment dose is inferred."
+        },
+        {
+          "stage": "shared_summary_and_next_step",
+          "nodes": [
+            "LAL13-N3"
+          ],
+          "reflection": "مرور روش و دوز از منابع و سوپرویژن معتبر جدا انجام شود؛ این گفتگو خود تصمیم تغییر روش نیست.",
+          "rule": "One closing only; continue the existing accepted/declined/not-decided and follow-up branches. Do not replay earlier questions after closure."
+        }
+      ],
+      "pairs": [
+        {
+          "pair_id": "LAL13-CW1",
+          "therapist": "پیش از اینکه بگوییم برنامه کمک نکرده، چه چیزهایی باید معلوم باشد؟",
+          "patient": "اینکه چه کمکی واقعاً گرفته‌ام، کدام کار را امتحان کرده‌ام و چه مانعی باقی مانده؛ نمی‌خواهم از روی اسم برنامه نتیجه بگیریم.",
+          "placement": "after first core topic is disclosed; before further core work"
+        },
+        {
+          "pair_id": "LAL13-CW2",
+          "therapist": "اگر با وجود این مرور نیاز بیشتری باقی باشد، در تصمیم بعد چه نقشی می‌خواهید داشته باشید؟",
+          "patient": "دلیل گزینه‌ها را بفهمم و بگویم کدام با زندگی من جور است؛ نه اینکه فقط یک برگه دیگر بگیرم.",
+          "placement": "after relevant core exploration; before shared closing"
+        }
+      ],
+      "not_selected_or_declined": "Do not emit either new patient reply or create a task/result. Keep the source route, explore the expressed objection if chosen, and use the actual no-agreement/unknown state at closure.",
+      "continuity": "Only the actually played response is chart evidence. Use the previous actual note for old tasks and received care; these new current replies do not overwrite the longitudinal source or fabricate old attendance.",
+      "supervision_binding": {
+        "subject": "مرور پاسخ ناکافی بدون تعویض شتابزده روش",
+        "requires": [
+          "actual_question",
+          "actual_selected_answer",
+          "actual_patient_reply",
+          "actual_entry_state"
+        ],
+        "review": "Explain the specific mismatch, if any, with this topic and the disclosed evidence; offer a better response that fits that same point in the conversation. If no error, review the reasoning and next need without manufacturing a mistake.",
+        "chart": "Case-specific supervision note transfers to this case; learner emotion and growth notes retain their distinct label. Full transcript is not the clinical summary."
+      },
+      "clinical_summary_fields": [
+        "current reported concern and functional effect",
+        "actually examined maintaining mechanism or support need",
+        "actual work done here, not merely offered",
+        "patient response/objection and unresolved information",
+        "agreed or not-agreed next step plus real follow-up route"
+      ],
+      "protected": "Original method, received-dose logic, duration metadata, diagnostic uncertainty, medical/safety gates and choice effects unchanged."
+    },
+    {
+      "encounter_id": "P10-W4-LAL-14",
+      "focus": "دو روز متفاوت و برنامه قابل جابه‌جایی",
+      "source": {
+        "path": "docs/game-design/phase-10-adult-individual/continuations/PHASE10-CARRYOVER-DIALOGUE-R226.md",
+        "line": 383,
+        "heading": "P10-W4-LAL-14",
+        "node_ids": [
+          "LAL14-N1",
+          "LAL14-N2",
+          "LAL14-N3"
+        ]
+      },
+      "status": "proposed_current_scene_expansion_not_implemented_or_clinically_validated",
+      "fact_status": "new_fictional_current_scene_detail_or_present_reflection; never a prior-session factual record",
+      "entry_condition": "بعد از گزارش دو روز و پیشنهاد ده دقیقه در LAL14؛ این متن نتیجه اجرای پیشنهاد در آینده را نمی‌سازد.",
+      "flow": [
+        {
+          "stage": "opening_and_interval",
+          "rule": "Keep the current source opening and read the actual previous note first. Ask about the actual interval only if there was an earlier attended meeting; do not invent homework or outcome. A first encounter keeps introduction and reason-for-attendance."
+        },
+        {
+          "stage": "core_assessment",
+          "nodes": [
+            "LAL14-N1"
+          ],
+          "rule": "Use the existing chosen branch, with its patient reply and unchanged safety/medical dependencies. Unasked facts remain hidden."
+        },
+        {
+          "stage": "focused_exploration",
+          "pair_id": "LAL14-CW1",
+          "rule": "Only after the stated topic is elicited and the player chooses to explore it. Not an automatic correction of a poor choice."
+        },
+        {
+          "stage": "core_work",
+          "nodes": [
+            "LAL14-N2"
+          ],
+          "rule": "Keep existing alternatives and effects; do not award a skill solely because the adjunct was viewed."
+        },
+        {
+          "stage": "in_room_reflection_or_rehearsal",
+          "pair_id": "LAL14-CW2",
+          "rule": "A proposed rehearsal or hypothetical situation stays in this meeting; no external action, future consent, symptom improvement or received treatment dose is inferred."
+        },
+        {
+          "stage": "shared_summary_and_next_step",
+          "nodes": [
+            "LAL14-N3"
+          ],
+          "reflection": "هدف ارتباط، امکان جابه‌جایی و مانع واقعی جمع‌بندی شود؛ اثر خلق هنوز باید از تجربه بعدی معلوم شود.",
+          "rule": "One closing only; continue the existing accepted/declined/not-decided and follow-up branches. Do not replay earlier questions after closure."
+        }
+      ],
+      "pairs": [
+        {
+          "pair_id": "LAL14-CW1",
+          "therapist": "در آن دو روزی که گفتید، کدام تفاوت بیشتر روی فرصت وقت‌گذراندن با دخترتان اثر داشت؟",
+          "patient": "زمانی که مراقبت از مادرم گرفت؛ روز دوم زودتر تمام شد. نمی‌خواهم تفاوت را فقط به تلاش بیشتر خودم ربط بدهم.",
+          "placement": "after first core topic is disclosed; before further core work"
+        },
+        {
+          "pair_id": "LAL14-CW2",
+          "therapist": "برای ده دقیقه‌ای که پیشنهاد کردید، اگر ساعت ثابت نگذاریم از چه چیزی می‌فهمیم فرصتش فراهم شده؟",
+          "patient": "وقتی کار ضروری مراقبت تمام شد و هر دو فرصت داشتیم؛ اگر فراهم نشد، درباره دلیلش حرف می‌زنیم. نمی‌خواهم فقط برای انجام‌دادن تکلیف کنار او بنشینم.",
+          "placement": "after relevant core exploration; before shared closing"
+        }
+      ],
+      "not_selected_or_declined": "Do not emit either new patient reply or create a task/result. Keep the source route, explore the expressed objection if chosen, and use the actual no-agreement/unknown state at closure.",
+      "continuity": "Only the actually played response is chart evidence. Use the previous actual note for old tasks and received care; these new current replies do not overwrite the longitudinal source or fabricate old attendance.",
+      "supervision_binding": {
+        "subject": "دو روز متفاوت و برنامه قابل جابه‌جایی",
+        "requires": [
+          "actual_question",
+          "actual_selected_answer",
+          "actual_patient_reply",
+          "actual_entry_state"
+        ],
+        "review": "Explain the specific mismatch, if any, with this topic and the disclosed evidence; offer a better response that fits that same point in the conversation. If no error, review the reasoning and next need without manufacturing a mistake.",
+        "chart": "Case-specific supervision note transfers to this case; learner emotion and growth notes retain their distinct label. Full transcript is not the clinical summary."
+      },
+      "clinical_summary_fields": [
+        "current reported concern and functional effect",
+        "actually examined maintaining mechanism or support need",
+        "actual work done here, not merely offered",
+        "patient response/objection and unresolved information",
+        "agreed or not-agreed next step plus real follow-up route"
+      ],
+      "protected": "Original method, received-dose logic, duration metadata, diagnostic uncertainty, medical/safety gates and choice effects unchanged."
+    }
+  ]
+}

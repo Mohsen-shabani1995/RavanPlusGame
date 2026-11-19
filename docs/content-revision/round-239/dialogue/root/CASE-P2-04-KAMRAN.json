@@ -1,0 +1,111 @@
+{
+  "revision": "r239",
+  "case_id": "CASE-P2-04-KAMRAN",
+  "status": "author_review_complete_for_listed_edits_not_independent_clinical_validation",
+  "sources": "../../sources/SOURCE-CONSTRAINTS.json",
+  "model_evidence_note": "07-case-p2-04-kamran-01 and -02 consulted; proposed wording checked against both sessions, limited consent and actual handover state.",
+  "reviewed_encounter_ids": [
+    "P2-W3-KAM-01",
+    "P2-W4-KAM-02"
+  ],
+  "patches": [
+    {
+      "case_id": "CASE-P2-04-KAMRAN",
+      "encounter_id": "P2-W3-KAM-01",
+      "node_id": "R233-KAM1-MEASURE",
+      "choice_index": 0,
+      "field": "text",
+      "json_pointer": "/current_early_dialogue/0/base/nodes/8/choices/0/text",
+      "before": "موقعیت، تعبیر، علامت بدنی، رفتار و پیامد را ثبت کنیم؛ هدف را کاهش آسیب در رفتار بگذاریم، نه حق‌دادن به توهین.",
+      "after": "برای فهمیدن لحظه قبل از پیام، همان اتفاق را ثبت کنیم: چه شد، چه برداشتی کردید، بدنتان چه علامتی داد و بعد چه کردید. می‌خواهیم جلوی رفتار آسیب‌زننده را بگیریم؛ ناراحتی شما مجوز توهین نیست.",
+      "reason": "Translate the existing event chain and accountability into plain spoken language; no new intervention or safety gate.",
+      "application_rule": "Only this exact field value in this case/node/choice; divergent branch values require separate review.",
+      "preserve": [
+        "id",
+        "choice_effect",
+        "preferred",
+        "gate",
+        "eligibility",
+        "method",
+        "dose",
+        "safety",
+        "calendar"
+      ],
+      "status": "authored_review_proposal_not_runtime_or_clinical_validation"
+    },
+    {
+      "case_id": "CASE-P2-04-KAMRAN",
+      "encounter_id": "P2-W3-KAM-01",
+      "node_id": "R233-KAM1-CONSENT",
+      "choice_index": 0,
+      "field": "text",
+      "json_pointer": "/current_early_dialogue/0/base/nodes/10/choices/0/text",
+      "before": "یک دیدار برای تشخیص شخصیت کافی نیست. فعلاً رفتار مشخص، پیامد و نیاز به کمک را روشن کرده‌ایم؛ ارزیابی و مسیر مناسب را با شما و دکتر شعبانی ادامه می‌دهیم.",
+      "after": "از یک دیدار نمی‌توانم اسم قطعی روی مشکل بگذارم. فعلاً الگویی را که در بحث و پیام‌دادن توصیف کردید بررسی می‌کنیم؛ برای شناخت بیشتر هم به اطلاعات بیشتری نیاز داریم.",
+      "reason": "Avoid prematurely introducing a personality-disorder label while retaining diagnostic uncertainty.",
+      "application_rule": "Only this exact field value in this case/node/choice; divergent branch values require separate review.",
+      "preserve": [
+        "id",
+        "choice_effect",
+        "preferred",
+        "gate",
+        "eligibility",
+        "method",
+        "dose",
+        "safety",
+        "calendar"
+      ],
+      "status": "authored_review_proposal_not_runtime_or_clinical_validation"
+    },
+    {
+      "case_id": "CASE-P2-04-KAMRAN",
+      "encounter_id": "P2-W4-KAM-02",
+      "node_id": "R233-KAM2-CONTEXT",
+      "choice_index": 0,
+      "field": "text",
+      "json_pointer": "/current_early_dialogue/1/base/nodes/4/choices/0/text",
+      "before": "انتقال برای تناسب بیشتر کمک است؛ تا تأیید دریافت و وقت بعد مسئولیت پیگیری رها نمی‌شود. نگرانی اصلی شما چیست؟",
+      "after": "می‌خواهیم کمک متناسب‌تری برای ادامه پیدا کنیم؛ قرار نیست بی‌خبر یا بدون هماهنگی تنها بمانید. تا دریافت پرونده و وقت بعد روشن نشود، پیگیری ادامه دارد. درباره رفتن پیش دکتر شعبانی چه چیزی بیشتر نگرانتان می‌کند؟",
+      "reason": "Clarify the proposed handover without claiming acceptance or a booked appointment.",
+      "application_rule": "Only this exact field value in this case/node/choice; divergent branch values require separate review.",
+      "preserve": [
+        "id",
+        "choice_effect",
+        "preferred",
+        "gate",
+        "eligibility",
+        "method",
+        "dose",
+        "safety",
+        "calendar"
+      ],
+      "status": "authored_review_proposal_not_runtime_or_clinical_validation"
+    },
+    {
+      "case_id": "CASE-P2-04-KAMRAN",
+      "encounter_id": "P2-W4-KAM-02",
+      "node_id": "R233-KAM2-K3",
+      "choice_index": 0,
+      "field": "text",
+      "json_pointer": "/current_early_dialogue/1/base/nodes/7/choices/0/text",
+      "before": "با رضایت شما، درخواست ادامه کار و خلاصه محدود را برای دکتر شعبانی می‌فرستیم؛ پذیرش و وقت بعد باید جدا تأیید شود. برای این مرور موافقید؟",
+      "after": "اگر با ادامه کار پیش دکتر شعبانی موافق باشید، خلاصه‌ای از همین جلسات برای ایشان آماده می‌کنیم و پیش از ارسال با خودتان مرور می‌کنیم. چه اطلاعاتی را می‌توانیم بفرستیم و درباره تماس با شریک‌تان چه ترجیحی دارید؟",
+      "reason": "Make recipient and proposed limited summary understandable; preserve the existing patient consent response, recipient controls and actual receipt gate.",
+      "application_rule": "Only this exact field value in this case/node/choice; divergent branch values require separate review.",
+      "preserve": [
+        "id",
+        "choice_effect",
+        "preferred",
+        "gate",
+        "eligibility",
+        "method",
+        "dose",
+        "safety",
+        "calendar"
+      ],
+      "status": "authored_review_proposal_not_runtime_or_clinical_validation"
+    }
+  ],
+  "retained_fields_rule": "All other source fields remain unchanged; unchanged is not an independent clinical-validation claim.",
+  "branch_limit": "Exact-value patches must be checked against each expanded current branch before integration; generic unknown/nonagreement routes are not replaced."
+}

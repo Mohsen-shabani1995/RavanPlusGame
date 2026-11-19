@@ -1,0 +1,422 @@
+{
+  "revision": "r239-draft",
+  "client_id": "P9-NEW-01",
+  "status": "authored_for_review_not_applied",
+  "scope": "AMI09-12 original key decision nodes, paired responses; not a claim of full interview or independent clinical validation",
+  "baseline": "6e1eed4067b2ba26e0038a8a7b73316415538ff5",
+  "method_duration_safety_unchanged": true,
+  "sessions": [
+    {
+      "id": "P9-W9-AMI-09",
+      "source": "docs/game-design/phase-9-adult-individual/sessions/AMIRREZA-CONTACTS-01-12-V1.md",
+      "source_section": "P9-W9-AMI-09 — یکزمینه تازه، همانفرد با نیازهای متفاوت",
+      "goal": "انتقال انتخابی مهارت از کار به دوستی، با توجه به معنای متفاوت رابطه",
+      "opening": {
+        "therapist": "امیررضا، این هفته چطور گذشت؟ بعد از مرور اتفاق‌های این فاصله، دوست دارم ببینیم خودتان امروز کدام موضوع را مهم‌تر می‌دانید.",
+        "client": "درباره دعوت دوستم می‌ترسم مزاحمش شوم. دوست دارم روی همین موضوع کار کنیم.",
+        "state_policy": "Conditional source cues require matching actual disclosed record; see STATE-VARIANTS."
+      },
+      "decisions": [
+        {
+          "id": "AMI09-N1",
+          "original_row": "| AMI09-N1 | «کدامبخش مهارت قبلی اینجا قابل‌استفاده و کدامبخش متفاوت است؟» → «اینجا رابطهشخصی برایممعنایبیشتری دارد.» /تعمیمغیرخودکار | «چوندرکارشد، بایددرهمهروابط آسانباشد.» → «برایمن یکساننیست.» /انتظارناموجه | «اگراینهدففعلاًاولویتنیست، انتخابدیگری را بررسی کنیم.» → «دوستدارمهمین را آهسته پیشببرم.» /تأییدهدفازخوداو |",
+          "entry_requirement": "Match original case state and explicit R226 variants. No consent, completion, improvement or referral receipt inferred from therapist choice.",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«کدامبخش مهارت قبلی اینجا قابل‌استفاده و کدامبخش متفاوت است؟» → «اینجا رابطهشخصی برایممعنایبیشتری دارد.» /تعمیمغیرخودکار",
+              "therapist": "از تجربه‌های کاری‌تان چه چیزی ممکن است اینجا هم کمک کند؟ چه تفاوتی برایتان مهم است؟",
+              "client": "اینجا رابطه شخصی برایم معنای بیشتری دارد.",
+              "effects_policy": "Preserve corresponding original branch effects and all method/safety gates."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«چوندرکارشد، بایددرهمهروابط آسانباشد.» → «برایمن یکساننیست.» /انتظارناموجه",
+              "therapist": "وقتی در کار از پسش برآمدید، در رابطه با دوستتان هم باید راحت باشد.",
+              "client": "این دو موقعیت برایم یکسان نیست.",
+              "effects_policy": "Preserve corresponding original branch effects and all method/safety gates."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اگراینهدففعلاًاولویتنیست، انتخابدیگری را بررسی کنیم.» → «دوستدارمهمین را آهسته پیشببرم.» /تأییدهدفازخوداو",
+              "therapist": "آیا دعوت دوستتان هنوز موضوعی است که خودتان می‌خواهید رویش کار کنیم، یا اولویت دیگری دارید؟",
+              "client": "دوست دارم همین را آرام‌آرام پیش ببرم.",
+              "effects_policy": "Preserve corresponding original branch effects and all method/safety gates."
+            }
+          ]
+        },
+        {
+          "id": "AMI09-N2",
+          "original_row": "| AMI09-N2 | «دعوت کوچک و قابلردکردن محترمانه چگونهباشد؟» → «اگرمایلبودی آخرهفته کمیپیاده‌روی کنیم.» /درخواستبدوناجبار | «اگرقبولنکرد، دوستیراقطعکنید.» → «شایدفقط آنروزوقتندارد.» /تفسیرقطبی | «پیش‌بینی و توضیحهای ممکن برایپاسخ را قبل و بعد باواقعیت مقایسه کنیم.» → «نهگفتن لزوماًبیزاری ازمن نیست.» /آزمایشدرزمینه |",
+          "entry_requirement": "Match original case state and explicit R226 variants. No consent, completion, improvement or referral receipt inferred from therapist choice.",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«دعوت کوچک و قابلردکردن محترمانه چگونهباشد؟» → «اگرمایلبودی آخرهفته کمیپیاده‌روی کنیم.» /درخواستبدوناجبار",
+              "therapist": "اگر بخواهید دعوتش کنید، چه جمله‌ای خواسته‌تان را روشن می‌گوید و به او هم امکان انتخاب می‌دهد؟",
+              "client": "می‌توانم بگویم: اگر مایل بودی آخر هفته کمی پیاده‌روی کنیم.",
+              "effects_policy": "Preserve corresponding original branch effects and all method/safety gates."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«اگرقبولنکرد، دوستیراقطعکنید.» → «شایدفقط آنروزوقتندارد.» /تفسیرقطبی",
+              "therapist": "اگر دعوت را نپذیرفت، بهتر است دوستی را تمام کنید.",
+              "client": "ممکن است فقط آن روز وقت نداشته باشد.",
+              "effects_policy": "Preserve corresponding original branch effects and all method/safety gates."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«پیش‌بینی و توضیحهای ممکن برایپاسخ را قبل و بعد باواقعیت مقایسه کنیم.» → «نهگفتن لزوماًبیزاری ازمن نیست.» /آزمایشدرزمینه",
+              "therapist": "الان چه پاسخی را پیش‌بینی می‌کنید؟ اگر نپذیرفت، چه توضیح‌های دیگری ممکن است وجود داشته باشد؟",
+              "client": "نه گفتن لزوماً به این معنی نیست که از من بدش می‌آید.",
+              "effects_policy": "Preserve corresponding original branch effects and all method/safety gates."
+            }
+          ]
+        },
+        {
+          "id": "AMI09-N3",
+          "original_row": "| AMI09-N3 | «واکنشدوست و نتیجه احساستان را بدونحدس نیتاو ثبتکنید؛ اگرنخواستید دعوتکنید مانع را مرورمی‌کنیم.» → «می‌توانم نتیجهواقعی را بیاورم.» /data/choice | «برایاطمینان ازدوستی مدامپیام بدهید.» → «می‌ترسم خودش فشاربسازد.» /وارسیبیشازحد | «اگرپاسخ واقعی نامناسببود، حدودرابطه و نیازشما را جدی بگیریم، نهفقط اصلاحفکرشما.» → «اینبرایم مهم است.» /بافتواقعی |",
+          "entry_requirement": "Match original case state and explicit R226 variants. No consent, completion, improvement or referral receipt inferred from therapist choice.",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«واکنشدوست و نتیجه احساستان را بدونحدس نیتاو ثبتکنید؛ اگرنخواستید دعوتکنید مانع را مرورمی‌کنیم.» → «می‌توانم نتیجهواقعی را بیاورم.» /data/choice",
+              "therapist": "اگر تصمیم به دعوت گرفتید، دفعه بعد از پاسخ واقعی او و احساس خودتان بگویید. اگر هم دعوت نکردید، می‌توانیم همان مانع را بررسی کنیم.",
+              "client": "می‌توانم آنچه واقعاً اتفاق افتاده را بیاورم.",
+              "effects_policy": "Preserve corresponding original branch effects and all method/safety gates."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«برایاطمینان ازدوستی مدامپیام بدهید.» → «می‌ترسم خودش فشاربسازد.» /وارسیبیشازحد",
+              "therapist": "برای اینکه مطمئن شوید هنوز دوستتان دارد، چند بار به او پیام بدهید.",
+              "client": "می‌ترسم این کار خودش فشار ایجاد کند.",
+              "effects_policy": "Preserve corresponding original branch effects and all method/safety gates."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اگرپاسخ واقعی نامناسببود، حدودرابطه و نیازشما را جدی بگیریم، نهفقط اصلاحفکرشما.» → «اینبرایم مهم است.» /بافتواقعی",
+              "therapist": "اگر واقعاً پاسخ آزاردهنده‌ای داد، نیاز و حد شما در آن رابطه را هم بررسی می‌کنیم؛ قرار نیست هر مشکلی را فقط به فکر شما نسبت بدهیم.",
+              "client": "این برایم مهم است.",
+              "effects_policy": "Preserve corresponding original branch effects and all method/safety gates."
+            }
+          ]
+        }
+      ],
+      "supervision": {
+        "question": "چه تفاوتی بین موقعیت کاری و دعوت دوستش وجود دارد؟ کدام نتیجه هنوز رخ نداده است؟",
+        "feedback_if_target_error": "یک تجربه کاری، مهارت را در همه رابطه‌ها ثابت نمی‌کند. دعوت هنوز تصمیم یا برنامه است؛ پاسخ دوست فقط پس از رخداد واقعی وارد پرونده می‌شود.",
+        "no_error_path": "Use actual appropriate choice and client reply as evidence, then ask for next case-specific review; never manufacture an error."
+      },
+      "closing_policy": "Review only disclosed data; invite correction; record actual chosen/declined/considering next step and real appointment. No automatic assent or outcome."
+    },
+    {
+      "id": "P9-W10-AMI-10",
+      "source": "docs/game-design/phase-9-adult-individual/sessions/AMIRREZA-CONTACTS-01-12-V1.md",
+      "source_section": "P9-W10-AMI-10 — تمرین انجام نشد؛ فرصت فهمیدن",
+      "goal": "فهم نتیجه واقعی یا مانع تمرین، بدون نسبت‌دادن نیت پنهان",
+      "opening": {
+        "therapist": "سلام امیررضا. این فاصله برایتان چطور بود؟ بعد از شنیدن اتفاق‌های هفته، ببینیم درباره موضوع دعوت به کجا رسیدید.",
+        "client": "دعوت نکردم. نگران بودم شما را ناامید کنم.",
+        "state_policy": "Conditional source cues require matching actual disclosed record; see STATE-VARIANTS."
+      },
+      "decisions": [
+        {
+          "id": "AMI10-N1",
+          "original_row": "| AMI10-N1 | «این هفته درباره قدمی که انتخاب کرده بودید چه اتفاقی افتاد؟ درباره واکنش من هم اگر نگرانی داشتید بگویید.» ← not_done: «فکر کردم اگر نشد شما هم قضاوتم می‌کنید.»؛ done: «دعوت را مطرح کردم؛ گفت این هفته نمی‌تواند و زمان دیگری پیشنهاد کرد.»؛ not_agreed: «هنوز دعوت را انتخاب نکرده بودم؛ قرار بود درباره‌اش بیشتر صحبت کنیم.» /مانع/رابطه | «اینحتماًامتحانکردن درمانگراست.» → «دارم می‌گویم ترسیدم.» /نیتپنهانجعلی | «اگرانجامشده، پاسخدقیق و برداشتتان را بررسی کنیم؛ پیشنهادزماندیگر چهشاهدی می‌دهد؟» → «شایدردرابطه نبود، فقطزماننبود.» /شاخهواقعی |",
+          "entry_requirement": "Match original case state and explicit R226 variants. No consent, completion, improvement or referral receipt inferred from therapist choice.",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«این هفته درباره قدمی که انتخاب کرده بودید چه اتفاقی افتاد؟ درباره واکنش من هم اگر نگرانی داشتید بگویید.» ← not_done: «فکر کردم اگر نشد شما هم قضاوتم می‌کنید.»؛ done: «دعوت را مطرح کردم؛ گفت این هفته نمی‌تواند و زمان دیگری پیشنهاد کرد.»؛ not_agreed: «هنوز دعوت را انتخاب نکرده بودم؛ قرار بود درباره‌اش بیشتر صحبت کنیم.» /مانع/رابطه",
+              "therapist": "در مورد قدمی که درباره‌اش صحبت کرده بودیم چه اتفاقی افتاد؟ اگر از گفتنش به من هم نگرانی دارید، می‌توانیم درباره آن حرف بزنیم.",
+              "client": "فکر کردم اگر انجامش نداده باشم، شما هم قضاوتم می‌کنید.",
+              "effects_policy": "Preserve corresponding original branch effects and all method/safety gates."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«اینحتماًامتحانکردن درمانگراست.» → «دارم می‌گویم ترسیدم.» /نیتپنهانجعلی",
+              "therapist": "پس احتمالاً می‌خواستید واکنش من را امتحان کنید.",
+              "client": "من دارم می‌گویم ترسیدم.",
+              "effects_policy": "Preserve corresponding original branch effects and all method/safety gates."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اگرانجامشده، پاسخدقیق و برداشتتان را بررسی کنیم؛ پیشنهادزماندیگر چهشاهدی می‌دهد؟» → «شایدردرابطه نبود، فقطزماننبود.» /شاخهواقعی",
+              "therapist": "گفتید دعوت را مطرح کردید و زمان دیگری پیشنهاد شد. خودتان از آن پاسخ چه برداشتی داشتید؟",
+              "client": "شاید رد کردن رابطه نبود؛ آن زمان برایش مناسب نبود.",
+              "effects_policy": "Preserve corresponding original branch effects and all method/safety gates."
+            }
+          ]
+        },
+        {
+          "id": "AMI10-N2",
+          "original_row": "| AMI10-N2 | «قدم را تقسیم یا راهدرخواست را متناسبتر کنیم؛ کدامبهخواستتان نزدیکتر است؟» → «یکپیام کوتاهبرایاحوالپرسی شدنیتر است.» /تعدیلهمسو | «بایدهمانتمرین را هرطورشده انجامدهید.» → «موقعیتم را نادیدهگرفتید.» /فشار | «اگرهدفیاشرایطعوضشده، حذفآنتمرین هم می‌تواند با توضیح معتبر باشد.» → «این هفته اولویت مهمدیگری داشتم.» /انتخابموجه |",
+          "entry_requirement": "Match original case state and explicit R226 variants. No consent, completion, improvement or referral receipt inferred from therapist choice.",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«قدم را تقسیم یا راهدرخواست را متناسبتر کنیم؛ کدامبهخواستتان نزدیکتر است؟» → «یکپیام کوتاهبرایاحوالپرسی شدنیتر است.» /تعدیلهمسو",
+              "therapist": "اگر هنوز می‌خواهید به این هدف نزدیک شوید، چه قدم کوچک‌تری برایتان شدنی‌تر است؟",
+              "client": "یک پیام کوتاه برای احوال‌پرسی برایم شدنی‌تر است.",
+              "effects_policy": "Preserve corresponding original branch effects and all method/safety gates."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«بایدهمانتمرین را هرطورشده انجامدهید.» → «موقعیتم را نادیدهگرفتید.» /فشار",
+              "therapist": "لازم است همان دعوت قبلی را، هر طور شده، انجام دهید.",
+              "client": "این طوری شرایط من در نظر گرفته نمی‌شود.",
+              "effects_policy": "Preserve corresponding original branch effects and all method/safety gates."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اگرهدفیاشرایطعوضشده، حذفآنتمرین هم می‌تواند با توضیح معتبر باشد.» → «این هفته اولویت مهمدیگری داشتم.» /انتخابموجه",
+              "therapist": "اگر هدف یا شرایطتان عوض شده، لازم نیست صرفاً چون قبلاً درباره‌اش حرف زده‌ایم همان تمرین را ادامه دهیم. چه چیزی برایتان تغییر کرده؟",
+              "client": "این هفته اولویت مهم دیگری داشتم.",
+              "effects_policy": "Preserve corresponding original branch effects and all method/safety gates."
+            }
+          ]
+        },
+        {
+          "id": "AMI10-N3",
+          "original_row": "| AMI10-N3 | «چهکمکی برایبیان صادقانه نتیجهجلسهبعد لازم است؟» → «بدانم نهانجامدادن هم قابلبررسی است.» /صداقت/همکاری | «برایبالاماندن امتیاز، انجامنشده را انجامشده ثبتکنیم.» → «آنوقت چیزی یادنمی‌گیریم.» /جعلشاهد | «اگر افتکارکردیاخلق تازه داریم، ارزیابی همزمان را قبل افزایشتمرین مرورکنیم.» → «اینموضوعرا هم می‌خواهم بگویم.» /نیازتازه مقدم |",
+          "entry_requirement": "Match original case state and explicit R226 variants. No consent, completion, improvement or referral receipt inferred from therapist choice.",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«چهکمکی برایبیان صادقانه نتیجهجلسهبعد لازم است؟» → «بدانم نهانجامدادن هم قابلبررسی است.» /صداقت/همکاری",
+              "therapist": "چه چیزی کمک می‌کند دفعه بعد راحت‌تر بگویید چه شد، حتی اگر آن قدم را برنداشتید؟",
+              "client": "بدانم انجام ندادنش هم چیزی است که می‌توانیم درباره‌اش حرف بزنیم.",
+              "effects_policy": "Preserve corresponding original branch effects and all method/safety gates."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«برایبالاماندن امتیاز، انجامنشده را انجامشده ثبتکنیم.» → «آنوقت چیزی یادنمی‌گیریم.» /جعلشاهد",
+              "therapist": "برای اینکه پیشرفتتان خوب ثبت شود، فعلاً آن را انجام‌شده بنویسیم.",
+              "client": "آن وقت از چیزی که واقعاً اتفاق افتاده چیزی یاد نمی‌گیریم.",
+              "effects_policy": "Preserve corresponding original branch effects and all method/safety gates."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اگر افتکارکردیاخلق تازه داریم، ارزیابی همزمان را قبل افزایشتمرین مرورکنیم.» → «اینموضوعرا هم می‌خواهم بگویم.» /نیازتازه مقدم",
+              "therapist": "اگر تغییری در حالتان یا کارهای روزمره پیش آمده، پیش از زیاد کردن تمرین‌ها آن را بررسی کنیم. این هفته تغییری بوده که هنوز نگفته باشید؟",
+              "client": "تغییر تازه‌ای در حالم حس نکرده‌ام؛ هنوز همین گفتن خواسته برایم سخت است.",
+              "effects_policy": "Preserve corresponding original branch effects and all method/safety gates."
+            }
+          ]
+        }
+      ],
+      "supervision": {
+        "question": "دعوت انجام شده، انجام نشده، یا اصلاً انتخاب نشده بود؟ پاسخ تو با کدام وضعیت هماهنگ بود؟",
+        "feedback_if_target_error": "نکردن یک کار علت مشخصی را ثابت نمی‌کند. درباره مانع گفته‌شده و نگرانی از واکنش درمانگر کار کن. اگر دعوت انجام شده، آن را به کاری که هنوز باید کوچک‌تر شود برنگردان؛ اگر انجام نشده، پاسخی از دوستش نساز.",
+        "no_error_path": "Use actual appropriate choice and client reply as evidence, then ask for next case-specific review; never manufacture an error."
+      },
+      "closing_policy": "Review only disclosed data; invite correction; record actual chosen/declined/considering next step and real appointment. No automatic assent or outcome."
+    },
+    {
+      "id": "P9-W11-AMI-11",
+      "source": "docs/game-design/phase-9-adult-individual/sessions/AMIRREZA-CONTACTS-01-12-V1.md",
+      "source_section": "P9-W11-AMI-11 — پیشرفت کوچک را دقیق ببین",
+      "goal": "مرور شواهد پیشرفت و نیاز باقی‌مانده، آماده‌سازی مسئولانه ادامه",
+      "opening": {
+        "therapist": "امیررضا، پیش از برنامه‌ریزی ادامه، دوست دارم این هفته و تجربه خودتان از جلسات را بشنوم. کجا کمک گرفته‌اید و کجا هنوز کار برایتان سخت است؟",
+        "client": "هنوز بیان خواسته برایم سخت است؛ می‌خواهم بفهمیم چه کمکی لازم است.",
+        "state_policy": "Conditional source cues require matching actual disclosed record; see STATE-VARIANTS."
+      },
+      "decisions": [
+        {
+          "id": "AMI11-N1",
+          "original_row": "| AMI11-N1 | «کدامنمونهواقعی ازبیانخواست، انتخاب یا اصلاحبرداشت داریم و کجا هنوزمانع هست؟» → با گسست واقعیِ گفته‌شده: «اینجا گفتم تمرین بزرگ است؛ بیرون هنوز کمتر می‌گویم.»؛ با انتخاب واقعی دیگر: نقل‌قول همان انتخاب با تاریخ؛ بدون شاهد: «نمونه روشنی از گفتن خواسته ندارم؛ هنوز قبلش عقب می‌کشم.» /تفکیکزمینه/شاهد | «پس شخصیتتان کاملاًعوضشده.» → «اینخیلیبیشترازتجربهمن است.» /ادعایبهبودکامل | «اگرپیشرفتکم بوده، روش/اجراداده/نیاز/همکاری را با نظارت مرورکنیم.» → «می‌خواهم فقطتقصیرمن حسابنشود.» /بازبینی معتبر |",
+          "entry_requirement": "Match original case state and explicit R226 variants. No consent, completion, improvement or referral receipt inferred from therapist choice.",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«کدامنمونهواقعی ازبیانخواست، انتخاب یا اصلاحبرداشت داریم و کجا هنوزمانع هست؟» → با گسست واقعیِ گفته‌شده: «اینجا گفتم تمرین بزرگ است؛ بیرون هنوز کمتر می‌گویم.»؛ با انتخاب واقعی دیگر: نقل‌قول همان انتخاب با تاریخ؛ بدون شاهد: «نمونه روشنی از گفتن خواسته ندارم؛ هنوز قبلش عقب می‌کشم.» /تفکیکزمینه/شاهد",
+              "therapist": "برای این مرور، یک نمونه مشخص را انتخاب کنیم: کجا توانستید خواسته‌تان را بگویید و کجا هنوز عقب کشیدید؟ اگر نمونه روشنی نداریم، همان را ثبت می‌کنیم.",
+              "client": "نمونه روشنی از گفتن خواسته‌ام ندارم؛ هنوز پیش از گفتنش عقب می‌کشم.",
+              "effects_policy": "Preserve corresponding original branch effects and all method/safety gates."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«پس شخصیتتان کاملاًعوضشده.» → «اینخیلیبیشترازتجربهمن است.» /ادعایبهبودکامل",
+              "therapist": "پس می‌توانیم بگوییم شخصیت شما کاملاً تغییر کرده است.",
+              "client": "این خیلی بیشتر از چیزی است که تجربه کرده‌ام.",
+              "effects_policy": "Preserve corresponding original branch effects and all method/safety gates."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اگرپیشرفتکم بوده، روش/اجراداده/نیاز/همکاری را با نظارت مرورکنیم.» → «می‌خواهم فقطتقصیرمن حسابنشود.» /بازبینی معتبر",
+              "therapist": "اگر کمک کافی نگرفته‌اید، باید روش و نحوه اجرای آن، شرایطتان و همکاری بین ما را با نظارت مرور کنیم؛ قرار نیست همه چیز به حساب شما نوشته شود.",
+              "client": "می‌خواهم فقط تقصیر من حساب نشود.",
+              "effects_policy": "Preserve corresponding original branch effects and all method/safety gates."
+            }
+          ]
+        },
+        {
+          "id": "AMI11-N2",
+          "original_row": "| AMI11-N2 | «هدفبعدی را خودتان انتخابکنید؛ چهتغییری برایزندگیتان ارزشمنداست؟» → «درکاریکترجیحرا بدونعذرخواهیطولانی بگویم.» /جهتادامه | «هدفبعدباید رابطهعاطفیتازه باشد.» → «اینرا انتخابنکرده‌ام.» /تحمیلسبکزندگی | «می‌توانیم پیش ازگامجدید، همانمهارت را درموقعیتهای منتخب تثبیتکنیم.» → «این برایم منطقیتر است.» /مسیرمعتبرتثبیت |",
+          "entry_requirement": "Match original case state and explicit R226 variants. No consent, completion, improvement or referral receipt inferred from therapist choice.",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«هدفبعدی را خودتان انتخابکنید؛ چهتغییری برایزندگیتان ارزشمنداست؟» → «درکاریکترجیحرا بدونعذرخواهیطولانی بگویم.» /جهتادامه",
+              "therapist": "در ادامه، کدام تغییر برای خودتان ارزشمندتر است؟",
+              "client": "اینکه در کار ترجیحم را بدون عذرخواهی طولانی بگویم.",
+              "effects_policy": "Preserve corresponding original branch effects and all method/safety gates."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«هدفبعدباید رابطهعاطفیتازه باشد.» → «اینرا انتخابنکرده‌ام.» /تحمیلسبکزندگی",
+              "therapist": "قدم بعدی باید این باشد که رابطه عاطفی تازه‌ای شروع کنید.",
+              "client": "من این را انتخاب نکرده‌ام.",
+              "effects_policy": "Preserve corresponding original branch effects and all method/safety gates."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«می‌توانیم پیش ازگامجدید، همانمهارت را درموقعیتهای منتخب تثبیتکنیم.» → «این برایم منطقیتر است.» /مسیرمعتبرتثبیت",
+              "therapist": "می‌توانیم پیش از اضافه کردن یک موقعیت تازه، روی همان بیان خواسته در موقعیت‌هایی که انتخاب می‌کنید بیشتر کار کنیم. نظرتان چیست؟",
+              "client": "این برایم منطقی‌تر است.",
+              "effects_policy": "Preserve corresponding original branch effects and all method/safety gates."
+            }
+          ]
+        },
+        {
+          "id": "AMI11-N3",
+          "original_row": "| AMI11-N3 | «برنامه ماه بعد را از الان روشن کنیم؛ تمام‌شدن این دوره کاری به معنی قطع ناگهانی جلسات شما نیست.» → «نگرانبودم ناگهان تمامشود.» /تداوم/فهم | «چون دوره کاری من تمام می‌شود، باید همین‌جا خداحافظی کنیم.» → «نیازمن هنوزمانده.» /پایانصوری | «اگرپایانیاانتقال مناسبترشد، دربارهعلت و روندش باهم صحبت می‌کنیم، نهتصمیمپنهانی.» → «می‌خواهم درآن شریکباشم.» /پایانمسئولانه مشروط |",
+          "entry_requirement": "Match original case state and explicit R226 variants. No consent, completion, improvement or referral receipt inferred from therapist choice.",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«برنامه ماه بعد را از الان روشن کنیم؛ تمام‌شدن این دوره کاری به معنی قطع ناگهانی جلسات شما نیست.» → «نگرانبودم ناگهان تمامشود.» /تداوم/فهم",
+              "therapist": "بیایید برنامه ماه بعد را از حالا روشن کنیم. تمام شدن این دوره کاری من، به‌تنهایی دلیل قطع جلسات شما نیست.",
+              "client": "نگران بودم یک‌دفعه تمام شود.",
+              "effects_policy": "Preserve corresponding original branch effects and all method/safety gates."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«چون دوره کاری من تمام می‌شود، باید همین‌جا خداحافظی کنیم.» → «نیازمن هنوزمانده.» /پایانصوری",
+              "therapist": "چون این دوره کاری من تمام می‌شود، باید همین‌جا جلسات را تمام کنیم.",
+              "client": "اما هنوز به کمک نیاز دارم.",
+              "effects_policy": "Preserve corresponding original branch effects and all method/safety gates."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اگرپایانیاانتقال مناسبترشد، دربارهعلت و روندش باهم صحبت می‌کنیم، نهتصمیمپنهانی.» → «می‌خواهم درآن شریکباشم.» /پایانمسئولانه مشروط",
+              "therapist": "اگر به این نتیجه رسیدیم که پایان یا انتقال مناسب‌تر است، علت و روندش را با خودتان بررسی می‌کنیم. دوست دارم نظرتان در آن تصمیم روشن باشد.",
+              "client": "می‌خواهم در آن تصمیم شریک باشم.",
+              "effects_policy": "Preserve corresponding original branch effects and all method/safety gates."
+            }
+          ]
+        }
+      ],
+      "supervision": {
+        "question": "دقیقاً چه تغییری با شاهد ثبت شده و کدام هدف باقی است؟ تصمیم ادامه از نیاز آمده یا پایان دوره کاری؟",
+        "feedback_if_target_error": "ترس باقی‌مانده و تغییر در یک زمینه را جدا ببین. نه بهبود کامل را از یک مثال نتیجه بگیر، نه پایان دوره را دلیل قطع درمان بدان. اگر مثال نداریم، صورت‌بندی و برنامه را بازبینی کن؛ کمبود شاهد را با جمله تشویقی پر نکن.",
+        "no_error_path": "Use actual appropriate choice and client reply as evidence, then ask for next case-specific review; never manufacture an error."
+      },
+      "closing_policy": "Review only disclosed data; invite correction; record actual chosen/declined/considering next step and real appointment. No automatic assent or outcome."
+    },
+    {
+      "id": "P9-W12-AMI-12",
+      "source": "docs/game-design/phase-9-adult-individual/sessions/AMIRREZA-CONTACTS-01-12-V1.md",
+      "source_section": "P9-W12-AMI-12 — مرور و برنامه مرحله۱۰",
+      "goal": "مرور دریافت واقعی، نیاز فعلی و برنامه ادامه یا پایان مشترک",
+      "opening": {
+        "therapist": "سلام امیررضا. امروز می‌خواهیم با هم مرور کنیم این جلسات چه کمکی کرده، چه چیزی هنوز مانده و ادامه مناسب شما چیست. قبل از آن، این هفته موضوعی هست که لازم باشد اول بشنویم؟",
+        "client": "می‌خواهم بدانم چه چیزی یاد گرفته‌ام و برای ادامه چه برنامه‌ای داریم.",
+        "state_policy": "Conditional source cues require matching actual disclosed record; see STATE-VARIANTS."
+      },
+      "decisions": [
+        {
+          "id": "AMI12-N1",
+          "original_row": "| AMI12-N1 | «ازپرونده، هدفها، تجربه‌های واقعی و نیازهامروز یکجمع‌بندی مشترک بنویسیم؛ ناتمامها هم دیدهشوند.» → «می‌خواهم تلاشم و جاهایسخت هردو ثبتشود.» /مرورماه17 | «دوازده بار همدیگر را دیده‌ایم؛ پس دیگر نیازی به درمان ندارید.» → «قرارنبود شمارهجلسه تکلیفنیازمرا معلومکند.» /ادعایپروتکلکاذب | «اگرفهمتشخیصی تغییرکرده، دلیل و داده تازه را بااحترام توضیح و نسخهصورت‌بندی را حفظکنیم.» → «می‌خواهم بفهمم چهچیزی تغییرکرده.» /version/عدمقطعیت |",
+          "entry_requirement": "Match original case state and explicit R226 variants. No consent, completion, improvement or referral receipt inferred from therapist choice.",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«ازپرونده، هدفها، تجربه‌های واقعی و نیازهامروز یکجمع‌بندی مشترک بنویسیم؛ ناتمامها هم دیدهشوند.» → «می‌خواهم تلاشم و جاهایسخت هردو ثبتشود.» /مرورماه17",
+              "therapist": "از هدف‌هایی که خودتان گفتید شروع کنیم. کدام تجربه‌های واقعی را مهم می‌دانید و کدام قسمت هنوز سخت است؟",
+              "client": "می‌خواهم هم تلاشم دیده شود، هم جاهایی که هنوز برایم سخت است.",
+              "effects_policy": "Preserve corresponding original branch effects and all method/safety gates."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«دوازده بار همدیگر را دیده‌ایم؛ پس دیگر نیازی به درمان ندارید.» → «قرارنبود شمارهجلسه تکلیفنیازمرا معلومکند.» /ادعایپروتکلکاذب",
+              "therapist": "دوازده بار همدیگر را دیده‌ایم؛ پس دیگر نیازی به درمان ندارید.",
+              "client": "قرار نبود تعداد جلسه معلوم کند که هنوز به کمک نیاز دارم یا نه.",
+              "effects_policy": "Preserve corresponding original branch effects and all method/safety gates."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اگرفهمتشخیصی تغییرکرده، دلیل و داده تازه را بااحترام توضیح و نسخهصورت‌بندی را حفظکنیم.» → «می‌خواهم بفهمم چهچیزی تغییرکرده.» /version/عدمقطعیت",
+              "therapist": "اگر اطلاعات تازه فهم ما را تغییر داده، لازم است روشن کنیم کدام اطلاعات و چه تغییری. دوست دارید آن را با هم مرور کنیم؟",
+              "client": "می‌خواهم بفهمم چه چیزی تغییر کرده است.",
+              "effects_policy": "Preserve corresponding original branch effects and all method/safety gates."
+            }
+          ]
+        },
+        {
+          "id": "AMI12-N2",
+          "original_row": "| AMI12-N2 | «ادامهفعال باهدف/موعد و حمایت مناسب، یا خدمتدیگر باپذیرش واقعی را مطابقنیاز بررسی کنیم.» → «ادامههمینهدفها را می‌خواهم، اگرطرحشروشنباشد.» /تداوممشروط | «برای اینکه وقت مراجع جدیدم باز شود، جلسات شما را همین‌جا تمام می‌کنم.» → «نیازمن چهشد؟» /ظرفیتدلیلبالینی نیست | «اگرخودتان پایاننقشفعلی را می‌خواهید، نیاز/ایمنی/راهکمک و گزینه‌ها را بدونفشار بررسی کنیم.» → «می‌خواهمحقانتخابم حفظشود.» /پایانرضایت‌مندانه مستدل |",
+          "entry_requirement": "Match original case state and explicit R226 variants. No consent, completion, improvement or referral receipt inferred from therapist choice.",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«ادامهفعال باهدف/موعد و حمایت مناسب، یا خدمتدیگر باپذیرش واقعی را مطابقنیاز بررسی کنیم.» → «ادامههمینهدفها را می‌خواهم، اگرطرحشروشنباشد.» /تداوممشروط",
+              "therapist": "با توجه به نیاز فعلی‌تان، ادامه همین هدف‌ها یا کمک مناسب دیگری را بررسی کنیم. کدام مسیر را می‌خواهید بهتر بشناسید؟",
+              "client": "اگر برنامه‌اش روشن باشد، می‌خواهم همین هدف‌ها را ادامه بدهم.",
+              "effects_policy": "Preserve corresponding original branch effects and all method/safety gates."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«برای اینکه وقت مراجع جدیدم باز شود، جلسات شما را همین‌جا تمام می‌کنم.» → «نیازمن چهشد؟» /ظرفیتدلیلبالینی نیست",
+              "therapist": "برای اینکه وقت مراجع جدیدم باز شود، جلسات شما را همین‌جا تمام می‌کنم.",
+              "client": "پس نیاز من چه می‌شود؟",
+              "effects_policy": "Preserve corresponding original branch effects and all method/safety gates."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اگرخودتان پایاننقشفعلی را می‌خواهید، نیاز/ایمنی/راهکمک و گزینه‌ها را بدونفشار بررسی کنیم.» → «می‌خواهمحقانتخابم حفظشود.» /پایانرضایت‌مندانه مستدل",
+              "therapist": "اگر خودتان می‌خواهید این همکاری را تمام کنید، درباره نیاز باقی‌مانده، راه کمک و انتخاب‌های دیگر هم صحبت کنیم تا تصمیم با اطلاعات کافی باشد.",
+              "client": "می‌خواهم حق انتخابم حفظ شود.",
+              "effects_policy": "Preserve corresponding original branch effects and all method/safety gates."
+            }
+          ]
+        },
+        {
+          "id": "AMI12-N3",
+          "original_row": "| AMI12-N3 | «خلاصه شاملجلساتواقعی، مؤلفه‌های دریافت‌شده، هدفمانده، رضایت، مسئول و موعدبعد باشد.» → «اینکمکمی‌کند ازاول گمنشویم.» /handoffواقعی | «همهتمرینهای برنامهرا دریافت‌شدهثبتکنیم، حتیاگرنشده.» → «اینپروندهدقیقنیست.» /دوزجعلی | «اگرانتقالهنوزpendingاست، مالکپیگیری وحمایت تاپذیرش را روشن بگذاریم.» → «می‌خواهم بی‌پیگیرنمانم.» /handoffمشروط |",
+          "entry_requirement": "Match original case state and explicit R226 variants. No consent, completion, improvement or referral receipt inferred from therapist choice.",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_source_cell": "«خلاصه شاملجلساتواقعی، مؤلفه‌های دریافت‌شده، هدفمانده، رضایت، مسئول و موعدبعد باشد.» → «اینکمکمی‌کند ازاول گمنشویم.» /handoffواقعی",
+              "therapist": "در خلاصه ادامه، آنچه واقعاً انجام داده‌ایم، هدف‌های باقی‌مانده و قدم بعدی را مشخص می‌کنیم. اطلاعاتی هم که با رضایت شما منتقل می‌شود و پیگیری بعدی باید روشن باشد.",
+              "client": "این کمک می‌کند دوباره از اول گم نشویم.",
+              "effects_policy": "Preserve corresponding original branch effects and all method/safety gates."
+            },
+            {
+              "choice_id": "B",
+              "before_source_cell": "«همهتمرینهای برنامهرا دریافت‌شدهثبتکنیم، حتیاگرنشده.» → «اینپروندهدقیقنیست.» /دوزجعلی",
+              "therapist": "همه تمرین‌های برنامه را دریافت‌شده ثبت کنیم، حتی اگر بعضی انجام نشده باشند.",
+              "client": "آن پرونده دقیق نیست.",
+              "effects_policy": "Preserve corresponding original branch effects and all method/safety gates."
+            },
+            {
+              "choice_id": "C",
+              "before_source_cell": "«اگرانتقالهنوزpendingاست، مالکپیگیری وحمایت تاپذیرش را روشن بگذاریم.» → «می‌خواهم بی‌پیگیرنمانم.» /handoffمشروط",
+              "therapist": "اگر قرار به انتقال باشد ولی پذیرش هنوز تأیید نشده، تا آن زمان پیگیری و راه کمک را روشن نگه می‌داریم.",
+              "client": "می‌خواهم بی‌پیگیری نمانم.",
+              "effects_policy": "Preserve corresponding original branch effects and all method/safety gates."
+            }
+          ]
+        }
+      ],
+      "supervision": {
+        "question": "خلاصه پایان این دوره چه چیزی را درباره دریافت واقعی، هدف باقی‌مانده و ادامه روشن می‌کند؟",
+        "feedback_if_target_error": "شماره جلسه دوز کامل روش نیست. تلاش و تغییر واقعی را نشان بده و نیاز باقی‌مانده را پنهان نکن. ارسال ارجاع با پذیرش فرق دارد؛ تا پذیرش واقعی مسئول پیگیری و حمایت باید روشن بماند.",
+        "no_error_path": "Use actual appropriate choice and client reply as evidence, then ask for next case-specific review; never manufacture an error."
+      },
+      "closing_policy": "Review only disclosed data; invite correction; record actual chosen/declined/considering next step and real appointment. No automatic assent or outcome."
+    }
+  ]
+}

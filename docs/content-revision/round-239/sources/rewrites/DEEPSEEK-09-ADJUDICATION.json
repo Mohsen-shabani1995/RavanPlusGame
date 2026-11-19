@@ -1,0 +1,634 @@
+{
+  "status": "adjudicated advisory outputs, not clinical validation",
+  "scope": "Six indexed model shards only; independent37-card main-dialogue read documented separately.",
+  "reports": [
+    {
+      "file": "reports/round-239/deepseek/09-p3-new-02-01.json",
+      "sha256": "0e82e8bfb793bccef8cfc638805157702c43a5a4550aeeb5f5ad1dd76fbb57d1",
+      "model_reviewed_ids": [
+        "NEG1",
+        "NEG2",
+        "P4-W3-NEG-03"
+      ],
+      "issues": [
+        {
+          "issue_index": 0,
+          "node_id": "NEG1-R230-01",
+          "decision": "rejected_false_positive",
+          "reason": "دکتر شعبانی سوپروایزر ثابت پروژه و همین منبع جاری است؛ نبود نام در یک بخش case bible دلیل حذف نیست.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 1,
+          "node_id": "NEG1-R230-01",
+          "decision": "rejected_false_positive",
+          "reason": "فرم اولیه در ورودی جاری ذکر شده؛ case bible فهرست انحصاری همه اسناد پروژه نیست.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 2,
+          "node_id": "NEG1-R230-12",
+          "decision": "retained",
+          "reason": "همراه‌نداشتن اطلاعات دقیق ادعای نتیجه دارویی یا فهرست موجود نیست؛ جزئیات نامعلوم حفظ شود.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 3,
+          "node_id": "NEG2-02",
+          "decision": "retained_guard_reminder",
+          "reason": "روایت موقعیت کلاس با ثبت پس از کلاس تناقض ندارد؛ شفاهی هم مجاز است.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 4,
+          "node_id": "NEG2-06",
+          "decision": "retained_guard_reminder",
+          "reason": "توافق و اجرای واقعی جدا؛ قاعده موجود باید در ادغام آزموده شود.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 5,
+          "node_id": "P4-W3-NEG-03-E02",
+          "decision": "retained_guard_reminder",
+          "reason": "unknown فقط سابقه ناقص؛ با توافق معتبر و گزارش انجام جایگزین نشود.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 6,
+          "node_id": "P4-W3-NEG-03-D06",
+          "decision": "runtime_test_required",
+          "reason": "فقط یک پاسخ قبل/بعد اجرای رضایتمندانه نمایش داده شود؛ از متن به‌تنهایی باگ قطعی نتیجه نمی‌شود.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 7,
+          "node_id": "P4-W3-NEG-03-D06",
+          "decision": "rejected_as_general_fix",
+          "reason": "گزینه نامناسبی که اجرای تمرین ندارد نیاز به ساخت جریان رضایت کپی‌شده ندارد؛ only appropriate practiceFlow حفظ شود.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 8,
+          "node_id": "P4-W3-NEG-03-D07",
+          "decision": "accepted_issue_own_fix",
+          "reason": "سؤال پایانی با پاسخ بازگویی نگار هم‌راستا شد؛ همسان‌سازی SUP در ادغام لازم است.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 9,
+          "node_id": "P4-W3-NEG-03-E04",
+          "decision": "retained",
+          "reason": "گفتن تصمیم‌گیری بعدی توافق فعلی نیست؛ اثر declined موجود اجرا را false نگه می‌دارد.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 10,
+          "node_id": "P4-W3-NEG-03-E04",
+          "decision": "rejected_false_positive",
+          "reason": "پذیرش نقش ثابت کلینیک در پروژه است؛ غیبت در کارت انسانی دلیل حذف نیست.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 11,
+          "node_id": "P4-W3-NEG-03-D01",
+          "decision": "retained_quality_unchanged",
+          "reason": "برچسب کیفیت مصوب را در ویرایش زبانی تغییر نمی‌دهیم؛ دلیل مشخص خطا معتبر است.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 12,
+          "node_id": "P4-W3-NEG-03-D02",
+          "decision": "retained_current_scene_fact",
+          "reason": "احساس گرما در همین گفت‌وگوی جاری افشا می‌شود؛ به گذشته backfill نشود و نتیجه پزشکی نیست.",
+          "model_pointer_applied_blindly": false
+        }
+      ],
+      "continuity_conflicts_reviewed": 3,
+      "conflict_decisions": [
+        "Describing an event during class is compatible with making the note after class. No contradiction.",
+        "No proof all choices need practiceFlow; an intentionally incorrect choice must not silently execute appropriate practice."
+      ],
+      "parse_tail_present": false
+    },
+    {
+      "file": "reports/round-239/deepseek/09-p3-new-02-03.json",
+      "sha256": "55ad70f950b97a4b93f7f1c5eb66867ebf4719d0771556659f0414148d7449a7",
+      "model_reviewed_ids": [
+        "P4-W6-NEG-05"
+      ],
+      "issues": [
+        {
+          "issue_index": 0,
+          "node_id": "P4-W6-NEG-05-E02",
+          "decision": "no_change",
+          "reason": "متن fallback و variant طبق قرارداد فقط یک بار نمایش داده می‌شود؛ تکرار داده با تکرار اجرا یکسان نیست.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 1,
+          "node_id": "P4-W6-NEG-05-D01-B",
+          "decision": "deferred_to_supervision_assembly",
+          "reason": "ارجاع مکانی «زیر» در UI نامعلوم است؛ پیشنهاد بازخورد مستقل از جای گزینه معتبر است اما در این بسته روی تمامSUPاعمال نشده. root بسته مشترک SUP را می‌بندد.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 2,
+          "node_id": "P4-W6-NEG-05-D01-C",
+          "decision": "deferred_to_supervision_assembly",
+          "reason": "ارجاع مکانی «زیر» در UI نامعلوم است؛ پیشنهاد بازخورد مستقل از جای گزینه معتبر است اما در این بسته روی تمامSUPاعمال نشده. root بسته مشترک SUP را می‌بندد.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 3,
+          "node_id": "P4-W6-NEG-05-D02-C",
+          "decision": "deferred_to_supervision_assembly",
+          "reason": "ارجاع مکانی «زیر» در UI نامعلوم است؛ پیشنهاد بازخورد مستقل از جای گزینه معتبر است اما در این بسته روی تمامSUPاعمال نشده. root بسته مشترک SUP را می‌بندد.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 4,
+          "node_id": "P4-W6-NEG-05-D02-B",
+          "decision": "deferred_to_supervision_assembly",
+          "reason": "ارجاع مکانی «زیر» در UI نامعلوم است؛ پیشنهاد بازخورد مستقل از جای گزینه معتبر است اما در این بسته روی تمامSUPاعمال نشده. root بسته مشترک SUP را می‌بندد.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 5,
+          "node_id": "P4-W6-NEG-05-D03-B",
+          "decision": "deferred_to_supervision_assembly",
+          "reason": "ارجاع مکانی «زیر» در UI نامعلوم است؛ پیشنهاد بازخورد مستقل از جای گزینه معتبر است اما در این بسته روی تمامSUPاعمال نشده. root بسته مشترک SUP را می‌بندد.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 6,
+          "node_id": "P4-W6-NEG-05-D03-C",
+          "decision": "deferred_to_supervision_assembly",
+          "reason": "ارجاع مکانی «زیر» در UI نامعلوم است؛ پیشنهاد بازخورد مستقل از جای گزینه معتبر است اما در این بسته روی تمامSUPاعمال نشده. root بسته مشترک SUP را می‌بندد.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 7,
+          "node_id": "P4-W6-NEG-05-D04-B",
+          "decision": "deferred_to_supervision_assembly",
+          "reason": "ارجاع مکانی «زیر» در UI نامعلوم است؛ پیشنهاد بازخورد مستقل از جای گزینه معتبر است اما در این بسته روی تمامSUPاعمال نشده. root بسته مشترک SUP را می‌بندد.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 8,
+          "node_id": "P4-W6-NEG-05-D04-C",
+          "decision": "deferred_to_supervision_assembly",
+          "reason": "ارجاع مکانی «زیر» در UI نامعلوم است؛ پیشنهاد بازخورد مستقل از جای گزینه معتبر است اما در این بسته روی تمامSUPاعمال نشده. root بسته مشترک SUP را می‌بندد.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 9,
+          "node_id": "P4-W6-NEG-05-D05-C",
+          "decision": "deferred_to_supervision_assembly",
+          "reason": "ارجاع مکانی «زیر» در UI نامعلوم است؛ پیشنهاد بازخورد مستقل از جای گزینه معتبر است اما در این بسته روی تمامSUPاعمال نشده. root بسته مشترک SUP را می‌بندد.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 10,
+          "node_id": "P4-W6-NEG-05-D05-B",
+          "decision": "deferred_to_supervision_assembly",
+          "reason": "ارجاع مکانی «زیر» در UI نامعلوم است؛ پیشنهاد بازخورد مستقل از جای گزینه معتبر است اما در این بسته روی تمامSUPاعمال نشده. root بسته مشترک SUP را می‌بندد.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 11,
+          "node_id": "P4-W6-NEG-05-D06-B",
+          "decision": "deferred_to_supervision_assembly",
+          "reason": "ارجاع مکانی «زیر» در UI نامعلوم است؛ پیشنهاد بازخورد مستقل از جای گزینه معتبر است اما در این بسته روی تمامSUPاعمال نشده. root بسته مشترک SUP را می‌بندد.",
+          "model_pointer_applied_blindly": false
+        }
+      ],
+      "continuity_conflicts_reviewed": 0,
+      "conflict_decisions": [
+        "Keep mutually exclusive actual-history/consent branches. Wrong educational choices remain wrong; no new quality or clinical-rule changes."
+      ],
+      "parse_tail_present": false
+    },
+    {
+      "file": "reports/round-239/deepseek/09-p3-new-02-04.json",
+      "sha256": "b323c13308042eea854a9abb830ea0b394a833d6f9adecbd55a012656115a100",
+      "model_reviewed_ids": [
+        "P4-W8-NEG-06",
+        "P5-W1-NEG-07",
+        "P5-W3-NEG-08",
+        "P6-W1-NEG-09",
+        "P6-W3-NEG-10",
+        "P6-W7-NEG-11",
+        "P7-W4-NEG-12",
+        "P8-W4-NEG-13",
+        "P9-W9-NEG-14",
+        "P10-W9-NEG-15"
+      ],
+      "issues": [
+        {
+          "issue_index": 0,
+          "node_id": "P4-W8-NEG-06-E02",
+          "decision": "accepted_modified",
+          "reason": "نامعلوم با یادداشت و گزارش همین تماس روشن شود؛ فراموشی تکراری تحمیل نشده است.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 1,
+          "node_id": "P4-W8-NEG-06-D01",
+          "decision": "retained",
+          "reason": "پاسخ موجود به تضمین آینده واکنش متناسب دارد؛ پیشنهاد مدل مبهم‌تر است.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 2,
+          "node_id": "P4-W8-NEG-06-D03",
+          "decision": "retained",
+          "reason": "همان ترس بیماری پدر در هر دو شاخه می‌تواند واقعی باشد؛ لازم نیست تفاوت مصنوعی بسازیم.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 3,
+          "node_id": "P4-W8-NEG-06-D06",
+          "decision": "accepted",
+          "reason": "درخواست مرور همان داده بدون تغییر واقعیت روشن‌تر شد.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 4,
+          "node_id": "P5-W1-NEG-07-N2",
+          "decision": "retained",
+          "reason": "نبود رضایت در پاسخ فعلی روشن است؛ افزوده تکراری لازم نیست.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 5,
+          "node_id": "P5-W3-NEG-08-N2",
+          "decision": "accepted",
+          "reason": "موضوع تصمیم و رضایت مشخص شد.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 6,
+          "node_id": "P6-W1-NEG-09-N2",
+          "decision": "accepted",
+          "reason": "مفعول تماس، خواهر است؛ رضایت خانواده با پزشکی یکی نشود.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 7,
+          "node_id": "P6-W3-NEG-10-N3",
+          "decision": "accepted_issue_own_fix",
+          "reason": "سلول جدول به گفتار طبیعی و نگرانی همین تماس تبدیل شد.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 8,
+          "node_id": "P6-W7-NEG-11-N1",
+          "decision": "accepted_issue_own_fix",
+          "reason": "پاسخ معلم‌وار با درخواست شنیدن تغییرها و نیاز باقی جایگزین شد.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 9,
+          "node_id": "P7-W4-NEG-12-N1",
+          "decision": "no_change",
+          "reason": "گزینه نادرست عمدی حفظ است؛ پاسخ غایب جدا تألیف شد.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 10,
+          "node_id": "P8-W4-NEG-13-N3",
+          "decision": "accepted_modified",
+          "reason": "متن انتقال در جدول جدید روشن و با پذیرش واقعی مشروط است.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 11,
+          "node_id": "P10-W9-NEG-15-N1",
+          "decision": "no_change",
+          "reason": "گزارش جدید همین تماس؛ منفی‌بودن پزشکی از نداشتن برگه نتیجه نشود.",
+          "model_pointer_applied_blindly": false
+        }
+      ],
+      "continuity_conflicts_reviewed": 5,
+      "conflict_decisions": [
+        "Patient-reported medical advice remains patient-reported, never automatically verified clearance; R/U gate follows existing source policy.",
+        "Nullable metadata does not prove runtime entry bypass; root longitudinal mapping must reconcile last actual contact and canonical active/due conditions."
+      ],
+      "parse_tail_present": false
+    },
+    {
+      "file": "reports/round-239/deepseek/09-p3-ref-02-01.json",
+      "sha256": "14ca31b05910f91363cd72ecd576a2fd33f8fe09eaa8c36d18032486346332ee",
+      "model_reviewed_ids": [
+        "PAR1",
+        "PAR2",
+        "PAR3"
+      ],
+      "issues": [
+        {
+          "issue_index": 0,
+          "node_id": "PAR1-01",
+          "decision": "rejected_false_positive",
+          "reason": "پرسش درباره مشکل فعلی با تجربه کنونی یادآورها و محدودیت رفت‌وآمد پاسخ داده شده؛ داده تازه لازم نیست.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 1,
+          "node_id": "PAR1-05",
+          "decision": "retained_unknown",
+          "reason": "فهرست دارو هنوز دقیق نیست؛ نبود پاسخ کامل را نبود تغییر دارو ننامید. منطق فعلی محفوظ است.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 2,
+          "node_id": "PAR1-10",
+          "decision": "no_change",
+          "reason": "متن سازگار موجود حفظ شد؛ پیشنهاد بالینی جدید پذیرفته نشده است.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 3,
+          "node_id": "PAR2-02",
+          "decision": "no_change",
+          "reason": "متن سازگار موجود حفظ شد؛ پیشنهاد بالینی جدید پذیرفته نشده است.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 4,
+          "node_id": "PAR2-06",
+          "decision": "rejected_false_positive",
+          "reason": "داشتن حق مکث الزام به مکث ندارد؛ گزارش تمرین محدود به معنی کل پروتکل نیست.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 5,
+          "node_id": "PAR2-07",
+          "decision": "no_change",
+          "reason": "متن سازگار موجود حفظ شد؛ پیشنهاد بالینی جدید پذیرفته نشده است.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 6,
+          "node_id": "PAR2-10",
+          "decision": "no_change",
+          "reason": "متن سازگار موجود حفظ شد؛ پیشنهاد بالینی جدید پذیرفته نشده است.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 7,
+          "node_id": "PAR3-R230-01",
+          "decision": "accepted_issue_own_fix",
+          "reason": "پاسخ شاخه نامناسب با زبانی بازنویسی شد که انجام تکلیف قبلی را تأیید نکند.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 8,
+          "node_id": "PAR3-R230-02",
+          "decision": "no_change",
+          "reason": "متن سازگار موجود حفظ شد؛ پیشنهاد بالینی جدید پذیرفته نشده است.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 9,
+          "node_id": "PAR3-R230-06",
+          "decision": "rejected_false_positive",
+          "reason": "اختیار توقف الزام به توقف نیست؛ تغییر فهم محدودِ همان جزء با کل درمان اشتباه نشود.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 10,
+          "node_id": "PAR3-R230-06",
+          "decision": "no_change",
+          "reason": "متن سازگار موجود حفظ شد؛ پیشنهاد بالینی جدید پذیرفته نشده است.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 11,
+          "node_id": "PAR3-R230-13",
+          "decision": "no_change",
+          "reason": "متن سازگار موجود حفظ شد؛ پیشنهاد بالینی جدید پذیرفته نشده است.",
+          "model_pointer_applied_blindly": false
+        }
+      ],
+      "continuity_conflicts_reviewed": 3,
+      "conflict_decisions": [
+        "Keep mutually exclusive actual-history/consent branches. Wrong educational choices remain wrong; no new quality or clinical-rule changes."
+      ],
+      "parse_tail_present": false
+    },
+    {
+      "file": "reports/round-239/deepseek/09-p3-ref-02-04.json",
+      "sha256": "7a0b0a9c7c92c5069e6ca9fb10e72c75186fbbaf4aa23361d87520f9abc02640",
+      "model_reviewed_ids": [
+        "P4-W4-PAR-08",
+        "P4-W4-PAR-08-E01",
+        "P4-W4-PAR-08-E02",
+        "P4-W4-PAR-08-D01",
+        "P4-W4-PAR-08-D02",
+        "P4-W4-PAR-08-D03",
+        "P4-W4-PAR-08-D04",
+        "P4-W4-PAR-08-E03",
+        "P4-W4-PAR-08-D05",
+        "P4-W4-PAR-08-D05-NOTPERFORMED",
+        "P4-W4-PAR-08-D06",
+        "P4-W4-PAR-08-D07",
+        "P4-W4-PAR-08-D08",
+        "P4-W4-PAR-08-E04",
+        "P4-W4-PAR-08-AGREEMENT"
+      ],
+      "issues": [
+        {
+          "issue_index": 0,
+          "node_id": "P4-W4-PAR-08-E02",
+          "decision": "accepted_modified",
+          "reason": "unknown نباید مسیر انتخاب‌شده را پیش‌فرض بگیرد؛ اصلاح مستقل کوتاه‌تر.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 1,
+          "node_id": "P4-W4-PAR-08-D01-B",
+          "decision": "rejected_model_after",
+          "reason": "دو بخش جمله پیشنهادی مدل از نظر نفی/معنا مبهم‌اند؛ پاسخ کوتاه فعلی معتبر است.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 2,
+          "node_id": "P4-W4-PAR-08-D02-A",
+          "decision": "retained",
+          "reason": "تفکیک دانسته بعدی در پاسخ موجود روشن است؛ افزوده لازم نیست.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 3,
+          "node_id": "P4-W4-PAR-08-D03-B",
+          "decision": "retained",
+          "reason": "واکنش فعلی به حذف رابطه متناسب است؛ سؤال اضافه لازم نیست.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 4,
+          "node_id": "P4-W4-PAR-08-D04-B",
+          "decision": "accepted_modified",
+          "reason": "اثر برچسب مقاومت با واکنش انسانی و بدون اضافه‌کردن سابقه روشن شد.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 5,
+          "node_id": "P4-W4-PAR-08-D04-A",
+          "decision": "retained",
+          "reason": "حق مکث موجود است؛ تکرار آن در هر پاسخ شرط صحت گفتار نیست.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 6,
+          "node_id": "P4-W4-PAR-08-D05-B",
+          "decision": "accepted_modified",
+          "reason": "غم درباره آسیب دوست به زبان مراجع بیان شد، نه توضیح نظری.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 7,
+          "node_id": "P4-W4-PAR-08-D05-NOTPERFORMED-B",
+          "decision": "retained",
+          "reason": "در شاخه نپذیرفتن، نبود اجرا و حق توقف از متن موجود روشن است.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 8,
+          "node_id": "P4-W4-PAR-08-D06-B",
+          "decision": "retained",
+          "reason": "پاسخ کوتاه متناسب است؛ بازگویی دوباره cue ضروری نیست.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 9,
+          "node_id": "P4-W4-PAR-08-D07-B",
+          "decision": "accepted_modified",
+          "reason": "مانع حضور با مناسب‌بودن فاصله یکی نیست؛ واکنش روشن‌تر شد.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 10,
+          "node_id": "P4-W4-PAR-08-D08-B",
+          "decision": "retained",
+          "reason": "پاسخ موجود نیاز باقی را روشن می‌کند.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 11,
+          "node_id": "P4-W4-PAR-08-AGREEMENT",
+          "decision": "rejected_false_positive",
+          "reason": "وقتی می‌خواهم بنویسم الزاماً وقوع نوشتن نیست؛ declined نیاز به جعل اجرا ندارد.",
+          "model_pointer_applied_blindly": false
+        }
+      ],
+      "continuity_conflicts_reviewed": 2,
+      "conflict_decisions": [
+        "Keep mutually exclusive actual-history/consent branches. Wrong educational choices remain wrong; no new quality or clinical-rule changes."
+      ],
+      "parse_tail_present": false
+    },
+    {
+      "file": "reports/round-239/deepseek/09-p3-ref-02-07.json",
+      "sha256": "7657fb145f5f709ddee479387974ea1516fd664f6ad9648ebcfa81b46b033312",
+      "model_reviewed_ids": [
+        "P5-W2-PAR-12",
+        "P5-W3-PAR-13",
+        "P5-W4-PAR-14",
+        "P6-W1-PAR-15",
+        "P6-W2-PAR-16",
+        "P6-W4-PAR-17",
+        "P6-W6-PAR-18",
+        "P7-W1-PAR-TR1",
+        "P7-W7-PAR-TR2",
+        "P8-W2-PAR-TR3"
+      ],
+      "issues": [
+        {
+          "issue_index": 0,
+          "node_id": "PAR12-N2",
+          "decision": "accepted_modified",
+          "reason": "زبان طبیعی‌تر با گیت و دامنه موجود؛ نه اجرای خودکار خاطره.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 1,
+          "node_id": "PAR13-N1",
+          "decision": "accepted_modified",
+          "reason": "سؤال مشخص درباره خواب و اثر روز بعد جای فهرست اداری را گرفت.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 2,
+          "node_id": "PAR14-N2",
+          "decision": "accepted_modified",
+          "reason": "تفاوت کمک‌ها و کار انجام‌شده با زبان روشن گفته شد.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 3,
+          "node_id": "PAR15-N2",
+          "decision": "accepted_modified",
+          "reason": "کل سلول جدول با حفظ نقش تأخیر بی‌دلیل بازنویسی شد.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 4,
+          "node_id": "PAR15-N3",
+          "decision": "accepted_modified",
+          "reason": "نقش/موعد و پاسخ اختصاصی در بسته جدول.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 5,
+          "node_id": "PAR16-N1",
+          "decision": "accepted_modified",
+          "reason": "پرسش درباره نگرانی انتقال و پاسخ انسانی مستقل.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 6,
+          "node_id": "PAR17-N2",
+          "decision": "accepted_modified",
+          "reason": "unknown از گفتار حذف و موارد نامعلوم واضح شد.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 7,
+          "node_id": "PAR18-N1",
+          "decision": "accepted_modified",
+          "reason": "وضعیت واقعی شروع و تجربه مراجع؛ رسید فرض نشده است.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 8,
+          "node_id": "PARTR1-N1",
+          "decision": "accepted_modified",
+          "reason": "درخواست، پذیرش و شروع جدا؛ پاسخ جدید همین صحنه.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 9,
+          "node_id": "PARTR2-N1",
+          "decision": "accepted_modified",
+          "reason": "مانع بدون سرزنش؛ پاسخ جدید همین تماس.",
+          "model_pointer_applied_blindly": false
+        },
+        {
+          "issue_index": 10,
+          "node_id": "PARTR3-N1",
+          "decision": "accepted_modified",
+          "reason": "عبارت تکراری به سؤال روشن و پاسخ جدید تبدیل شد.",
+          "model_pointer_applied_blindly": false
+        }
+      ],
+      "continuity_conflicts_reviewed": 4,
+      "conflict_decisions": [
+        "Nullable exported predecessors require reconciliation with explicit canonical chain and actual-history policy, not automatic replacement from nominal order.",
+        "TR1/TR2/TR3 are conditional coordination; no treatment/revenue. Planned budget is not delivered dose."
+      ],
+      "parse_tail_present": false
+    }
+  ],
+  "clinical_method_dose_safety_changed": false
+}

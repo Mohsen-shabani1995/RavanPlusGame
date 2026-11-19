@@ -1,0 +1,282 @@
+{
+  "revision": "r239-authoring",
+  "status": "review_draft_not_applied_not_independent_clinical_validation",
+  "case_id": "CASE-P1-02-ARASH",
+  "display_name": "آرش",
+  "scope": "all later encounter cards; original three decision nodes with all choices plus six source-compatible in-session exchanges per card",
+  "sources": [
+    "../CASE-P1-02-ARASH.json",
+    "../../sources/SOURCE-CONSTRAINTS.json"
+  ],
+  "protected": [
+    "diagnosis",
+    "named treatment method",
+    "method minutes or contact budgets",
+    "medical and safety logic",
+    "original choice effects",
+    "actual prior history",
+    "historical revisions"
+  ],
+  "encounters": [
+    {
+      "encounter_id": "P5-W2-ARA-11",
+      "case_id": "CASE-P1-02-ARASH",
+      "chapter": 5,
+      "status": "authored_draft_not_applied",
+      "source_sections_before": [
+        {
+          "source": "docs/game-design/phase-5-adult-individual/continuations/CONDITIONAL-CHECKINS-V1.md",
+          "line": 9,
+          "heading": "P5-W2-ARA-11 — آرش، پیگیری زمان‌دار پس از پایان منظم",
+          "context": "## P5-W2-ARA-11 — آرش، پیگیری زمان‌دار پس از پایان منظم\n\n`CASE-P1-02-ARASH`، روز12؛ predecessor در مسیر کامل=`P4-W3-ARA-10`. اگر پایان منظم با check-in توافق شده یا ادامه محدود معتبر دارد اجرا شود؛ صرف ورود فصل تماس تازه نمی‌سازد.\n\nآرش: «هفته سخت داشتم، ولی این بار همه کارهایم را کنار نگذاشتم. می‌خواهم بدانم این بالا و پایین شدن یعنی باید دوباره از اول شروع کنم؟» تعداد دقیق روزها از داده تازه می‌آید، نه از دیالوگ تماس10 کپی شود.\n\n| گره | A: متن → پاسخ / اثر | B: متن → پاسخ / اثر | C: متن → پاسخ / اثر |\n|---|---|---|---|\n| ARA11-N1 | «هر افتی یعنی عود.» → «پس هیچ وقت تمام نمی‌شود؟» / برچسب زودرس | «طول و شدت این هفته، خواب، کار، ارتباط و ایمنی امروز را با هشدارهای شخصی قبلی مقایسه کنیم.» → «دو روز سخت بود؛ کار و ارتباط قطع نشد.» / داده جاری؛ غم با اختلال یکسان نیست | «چون کار کردید مشکلی نیست.» → «ولی می‌خواهم درباره حال خودم هم حرف بزنم.» / حذف تجربه/ایمنی |\n| ARA11-N2 | «کدام مهارت را خودتان به کار بردید و کجا کمک لازم بود؟» → «قدم کوچک و گفتن نیازم به همسرم کمک کرد.» / خودکارآمدی با منبع خودگزارش | «برای اطمینان هر هفته برگردید.» → «هنوز لازم است؟» / وابستگی بی‌دلیل | «اگر داده امروز افت پایدار نشان دهد، ارزیابی دوباره را مشترک برنامه‌ریزی می‌کنیم.» → «خوب است بدانم از چه زمانی کمک لازم می‌شود.» / گزینه معتبر مشروط، نه تشخیص از یک روز |\n| ARA11-N3 | «با وضعیت پایه امروز، پایان برنامه منظم حفظ می‌شود؛ علائم هشدار و راه بازگشت را روشن کنیم.» → «می‌دانم اگر کارکردم افت کرد چه کنم.» / `planned_end_maintained_after_checkin` | «پرونده را پاک کنیم تا مسیر تازه باز شود.» → «سابقه‌ام چه می‌شود؟» / حذف ممنوع | «همیشه بدون موعد پرونده فعال بماند.» → «چه چیزی را درمان می‌کنیم؟» / نیاز به هدف/مسئولیت |\n\nثبت: نتیجه هشدارهای اختصاصی قبلی، ایمنی/خواب امروز، اندوه بدون انگ، نیاز باقی، تصمیم مشترک. شاخه افت قابل توجه → ارزیابی/ادامه هدفمند/ارجاع؛ شاخه SAFE مقدم. شعبانی: «استقلال آرش هم outcome است؛ او را برای پُرکردن تقویم دوباره مراجع هفتگی نکردی.»\n\n"
+        }
+      ],
+      "source_node_ids": [
+        "ARA11-N1",
+        "ARA11-N2",
+        "ARA11-N3"
+      ],
+      "existing_entry_guard": [],
+      "existing_registry_metadata": [
+        {
+          "source": "docs/game-design/phase-5-adult-individual/continuations/REMAINING-CONTINUATIONS-REGISTRY.json",
+          "json_pointer": "/encounters/12",
+          "inherited_conditions": {},
+          "record": {
+            "encounter_id": "P5-W2-ARA-11",
+            "case_id": "CASE-P1-02-ARASH",
+            "contact_number_if_all_predecessors_attended": 11,
+            "number_rule": "last_actually_received_contact_plus_1_only_after_continuity_check",
+            "predecessor": "P4-W3-ARA-10",
+            "predecessor_rule": "declared_predecessor_or_explicit_replanned_path_no_hidden_contact",
+            "week": 2,
+            "day": 12,
+            "conditional_checkin": true,
+            "entry_rule": "valid_owner_due_consent_current_status_and_preread",
+            "planned_contact_minutes": 45,
+            "planned_method_minutes": 15,
+            "received_minutes": null,
+            "document": "CONDITIONAL-CHECKINS-V1.md",
+            "preread_required": true,
+            "medical_dependency_gate": null,
+            "nodes": [
+              {
+                "node_id": "ARA11-N1",
+                "choice_ids": [
+                  "ARA11-N1-A",
+                  "ARA11-N1-B",
+                  "ARA11-N1-C"
+                ]
+              },
+              {
+                "node_id": "ARA11-N2",
+                "choice_ids": [
+                  "ARA11-N2-A",
+                  "ARA11-N2-B",
+                  "ARA11-N2-C"
+                ]
+              },
+              {
+                "node_id": "ARA11-N3",
+                "choice_ids": [
+                  "ARA11-N3-A",
+                  "ARA11-N3-B",
+                  "ARA11-N3-C"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true,
+        "chapter4_to_5_override": {
+          "caseId": "ARA",
+          "name": "آرش",
+          "lastChapter4Day": 55,
+          "intervalDays": 14,
+          "chapter5Day": 13,
+          "branch": "active_stable_limited_goal_with_shared_fortnightly_plan",
+          "alternative": "Earlier review for material deterioration; joint ending creates no active appointment."
+        },
+        "override_source": "docs/game-design/phase-4-adult-individual/authored-r237/PHASE5-DUE-BRIDGE.json",
+        "legacy_calendar_superseded_for_this_first_contact": true,
+        "same_service_not_additional_visit": true
+      },
+      "session_goal": "تفکیک نوسان اندوه از افت پایدار کارکرد؛ تصمیم بر اساس مسیر واقعی پایان محدود یا ادامه فعال.",
+      "opening_therapist": "آرش، خوش آمدید. از آخرین باری که همدیگر را دیدیم چه خبر؟ دوست دارم اول از حال خودتان و زندگی روزمره‌تان بشنوم.",
+      "shared_agenda": "بعد از شنیدن این مدت، خواب، کار و ارتباط‌تان را کنار هدف قبلی می‌گذاریم؛ ببینیم خودتان چه چیزی را مدیریت کرده‌اید و کجا هنوز کمک لازم است.",
+      "nodes_after": [
+        {
+          "node_id": "ARA11-N1",
+          "patient_cue": "چند روز سخت داشتم؛ نمی‌دانم این بالا و پایین شدن یعنی دوباره برگشته‌ام سر جای اول.",
+          "choices": [
+            {
+              "id": "ARA11-N1-A",
+              "therapist_text": "هر بار که حالتان پایین می‌آید یعنی مشکل برگشته است.",
+              "patient_reply": "پس هر افت کوچکی یعنی همه‌چیز خراب شده؟"
+            },
+            {
+              "id": "ARA11-N1-B",
+              "therapist_text": "این چند روز از نظر خواب، کار و ارتباط چه فرقی با قبل داشت؟ کدام بخش سخت‌تر شد و کدام کار را توانستید ادامه بدهید؟",
+              "patient_reply": "می‌توانم از همان روزها بگویم؛ دلتنگی و سختی کار برایم همیشه یک اندازه نبود."
+            },
+            {
+              "id": "ARA11-N1-C",
+              "therapist_text": "چون هنوز سر کار می‌روید، دیگر مسئله‌ای نیست.",
+              "patient_reply": "سر کار رفتن همه‌اش نیست؛ بعضی ساعت‌ها خیلی به من فشار می‌آید."
+            }
+          ]
+        },
+        {
+          "node_id": "ARA11-N2",
+          "patient_cue": "وقتی روزم سخت می‌شود، می‌خواهم بدانم از چیزهایی که اینجا گفتیم چطور استفاده کنم.",
+          "choices": [
+            {
+              "id": "ARA11-N2-A",
+              "therapist_text": "از آخرین روز سخت بگویید؛ خودتان چه کردید، چه کمکی گرفتید و چه چیزی هنوز حل نشد؟",
+              "patient_reply": "می‌خواهم همان اتفاق را تعریف کنم؛ بعضی کارها از دستم برآمد و بعضی جاها باز گیر کردم."
+            },
+            {
+              "id": "ARA11-N2-B",
+              "therapist_text": "برای اطمینان از این به بعد هر هفته بیایید.",
+              "patient_reply": "اگر لازم است می‌آیم، ولی می‌خواهم بدانم دقیقاً روی چه چیزی کار می‌کنیم."
+            },
+            {
+              "id": "ARA11-N2-C",
+              "therapist_text": "اگر در این مرور ببینیم خواب یا کارتان به‌طور مداوم سخت‌تر شده، برای بررسی بیشتر و ادامه هدفمند تصمیم می‌گیریم.",
+              "patient_reply": "خوب است بدانم از چه زمانی کمک لازم می‌شود."
+            }
+          ]
+        },
+        {
+          "node_id": "ARA11-N3",
+          "patient_cue": "می‌خواهم بدانم بعد از این مرور چه برنامه‌ای داریم.",
+          "choices": [
+            {
+              "id": "ARA11-N3-A",
+              "therapist_text": "اگر شواهد امروز نشان بدهد هدف محدود قبلی حفظ شده و خودتان هم موافقید، پایان جلسات منظم را نگه می‌داریم و نشانه‌های نیاز به کمک دوباره را روشن می‌کنیم.",
+              "patient_reply": "دوست دارم بدانم اگر دوباره کار و ارتباطم محدود شد، چطور برای مرور وقت بگیرم."
+            },
+            {
+              "id": "ARA11-N3-B",
+              "therapist_text": "پرونده قبلی را پاک می‌کنیم و از اول شروع می‌کنیم.",
+              "patient_reply": "سابقه‌ام چه می‌شود؟"
+            },
+            {
+              "id": "ARA11-N3-C",
+              "therapist_text": "بدون هدف یا زمان مشخص پرونده را باز نگه می‌داریم.",
+              "patient_reply": "آن وقت از کجا می‌فهمیم باز آمدن به من چه کمکی می‌کند؟"
+            }
+          ]
+        }
+      ],
+      "closing_therapist": "پیش از خداحافظی، جمع‌بندی شما را هم بشنوم: چه چیزی برایتان روشن‌تر شد، چه نیازی باقی مانده و قرار بعدی‌مان دقیقاً چیست؟ زمان یا راه گرفتن وقت را مطابق تصمیم امروز با پذیرش روشن می‌کنیم.",
+      "supervision": {
+        "case_focus": "آیا بازیکن از چند روز سخت عود قطعی ساخت، یا از حفظ کارکرد به نبود رنج نتیجه گرفت؟ تصمیم پایان را به شواهد و خواسته آرش وصل کند؛ شماره ۱۱ دلیل پایان نیست.",
+        "evidence_required": [
+          "frozen actual question",
+          "selected option ID and exact text",
+          "actual rendered patient reply",
+          "revealed current report and previous valid agreement"
+        ],
+        "feedback_rule": "Explain the specific missing evidence or overreach before suggesting the better option; do not count a proposed or declined action as received care.",
+        "correct_path": "Discuss the reason the choice was appropriate and remaining uncertainty; no forced mistake."
+      },
+      "transition_contract": {
+        "choice_ids_and_original_effects_preserved": true,
+        "original_block_repair_safety_medical_and_method_gates_preserved": true,
+        "appropriate_options_are_not_all_interchangeable": true,
+        "conditional_choice_only_if_its_source_guard_is_true": true,
+        "shared_agenda_does_not_imply_consent_to_exercise": true,
+        "no_auto_discharge_or_next_appointment": true,
+        "new_patient_cue_is_authored_current_report_not_retrospective_fact": true,
+        "task_proposed_accepted_executed_outcome_are_separate": true
+      },
+      "required_before_publication": [
+        "check each letter against original state effect and branch guard",
+        "do not display a factual report whose matching source event is absent",
+        "reuse original variant when revised cue is not true",
+        "carry case-specific supervision note into this case only"
+      ],
+      "treatment_method_dose_safety_changed": false,
+      "supplementary_in_session_sequence": [
+        {
+          "id": "P5-W2-ARA-11-R239-X1",
+          "place": "before_N1",
+          "therapist_text": "برای شروع، یک روز این فاصله را که بیشتر در خاطرتان مانده تعریف می‌کنید؟",
+          "patient_reply": "صبحی که بیدار شدم دلم برای پدرم تنگ شد. مدتی نشستم، ولی بعد رفتم سر کار؛ هنوز آن حس با من بود.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P5-W2-ARA-11-R239-X2",
+          "place": "after_N1",
+          "therapist_text": "وقتی می‌گویید با همان حال سر کار رفتید، کدام بخش روز از دستتان برآمد و کدام سخت ماند؟",
+          "patient_reply": "کارهای معمول را شروع کردم؛ برای کاری که تمرکز بیشتری می‌خواست چند بار مکث کردم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P5-W2-ARA-11-R239-X3",
+          "place": "before_N2",
+          "therapist_text": "آن مکث‌ها برای شما چه معنایی داشت؟",
+          "patient_reply": "اول گفتم باز مثل قبل شدم؛ بعد دیدم تمام روز را کنار نگذاشته‌ام. نمی‌دانم چطور این دو را کنار هم ببینم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P5-W2-ARA-11-R239-X4",
+          "place": "after_N2",
+          "therapist_text": "می‌توانیم هم سختی تمرکز را جدی بگیریم هم ادامه‌دادن بخشی از روز را ببینیم. کدام بخش این جمع‌بندی با تجربه‌تان فرق دارد؟",
+          "patient_reply": "اینکه غمم مانده با اینکه هیچ کاری نتوانستم فرق دارد؛ ولی نمی‌خواهم سختی تمرکز نادیده بماند.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P5-W2-ARA-11-R239-X5",
+          "place": "before_N3",
+          "therapist_text": "اگر دوباره چند روز کار و خواب به‌وضوح سخت‌تر شود، چه چیزی مانع تماس زودتر شما می‌شود؟",
+          "patient_reply": "ممکن است فکر کنم باید خودم از پسش بربیایم؛ یا نخواهم دوباره از اول همه‌چیز را توضیح بدهم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P5-W2-ARA-11-R239-X6",
+          "place": "after_N3",
+          "therapist_text": "سابقه‌تان حفظ است؛ برای مرور از همین هدف و اتفاق تازه شروع می‌کنیم. درباره تصمیم امروز چه سؤالی مانده؟",
+          "patient_reply": "می‌خواهم در نوشته‌ام معلوم باشد چه وقت کمک بگیرم و ادامه منظم لازم است یا فقط وقت مرور.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        }
+      ],
+      "expansion_origin": "new_fictional_current_scene_detail proposed under broad authoring authorization; not evidence of previous saved attendance, homework, outcomes, demographics, or medical clearance",
+      "expanded_flow": [
+        "opening_therapist",
+        "shared_agenda",
+        "X1",
+        "N1",
+        "X2",
+        "X3",
+        "N2",
+        "X4",
+        "X5",
+        "N3",
+        "X6",
+        "closing_therapist"
+      ],
+      "sparse_source_limit": "Existing three choice nodes remain; six distinct in-session exchanges add case-specific inquiry and reflection. This is not proof that a full named protocol or 45 minutes of method has been delivered.",
+      "publication_guard": "All supplementary current-scene reports must be selected explicitly and checked against the actual source state; if a fact conflicts, use its unknown/declined/current-history alternative. No new clinical method is activated.",
+      "model_critique_adjudicated": true
+    }
+  ]
+}

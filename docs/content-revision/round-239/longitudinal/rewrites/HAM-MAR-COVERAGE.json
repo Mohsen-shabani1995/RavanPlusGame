@@ -1,0 +1,60 @@
+{
+  "coverage": [
+    {
+      "case_id": "P4-NEW-01",
+      "source_cards": 16,
+      "current_retention_reviewed": 5,
+      "future_authored_cards": 11,
+      "encounter_ids": [
+        "P4-HAM-01",
+        "P4-HAM-02",
+        "P4-HAM-03",
+        "P4-HAM-04",
+        "P4-HAM-ACTIVE-D53",
+        "P5-W1-HAM-05",
+        "P5-W2-HAM-06",
+        "P5-W3-HAM-07",
+        "P6-W1-HAM-08",
+        "P6-W3-HAM-09",
+        "P6-W6-HAM-10",
+        "P6-W10-HAM-11",
+        "P7-W3-HAM-12",
+        "P8-W3-HAM-13",
+        "P9-W7-HAM-14",
+        "P10-W7-HAM-15"
+      ],
+      "all_source_cards_accounted_for": true,
+      "all_runtime_branches_tested": false,
+      "independent_clinical_validation": false
+    },
+    {
+      "case_id": "P4-NEW-02",
+      "source_cards": 14,
+      "current_retention_reviewed": 4,
+      "future_authored_cards": 10,
+      "encounter_ids": [
+        "P4-MAR-01",
+        "P4-MAR-02",
+        "P4-MAR-03",
+        "P4-MAR-04",
+        "P5-W1-MAR-05",
+        "P5-W2-MAR-06",
+        "P5-W4-MAR-07",
+        "P6-W1-MAR-08",
+        "P6-W4-MAR-09",
+        "P6-W8-MAR-10",
+        "P7-W2-MAR-11",
+        "P8-W4-MAR-12",
+        "P9-W8-MAR-13",
+        "P10-W8-MAR-14"
+      ],
+      "all_source_cards_accounted_for": true,
+      "all_runtime_branches_tested": false,
+      "independent_clinical_validation": false
+    }
+  ],
+  "current_field_patches": 19,
+  "model_issues_adjudicated": 68,
+  "runtime_modified": false,
+  "scope_note": "Full card-path authoring coverage, not all dynamic clinical/rendered branch validation."
+}

@@ -1,0 +1,1088 @@
+{
+  "status": "consultation_adjudication_not_clinical_validation",
+  "issues": [
+    {
+      "case_id": "P5-NEW-01",
+      "issue_index": 0,
+      "source_report": "reports/round-239/deepseek/05-p5-new-01.json",
+      "model_claim": {
+        "encounter_id": "P5-W2-KIA-01",
+        "node_id": "KIA01-N1",
+        "source_pointer": "KIARASH-CONTACTS-01-04-V1.md:7 / KIA01-N1 گزینه A",
+        "before": "«همین را می‌خواهم بفهمم. گاهی سه چهار ساعت درگیرش هستم.»",
+        "after": "«همین را می‌خواهم بفهمم. بعضی روزها سه چهار ساعت درگیرش هستم.»",
+        "reason": "گزینه A پاسخ را به‌صورت «همیشه/روزانه» می‌خواند، در حالی که حقیقت پایه «روزانه معمولاً3تا4ساعت» است و در P10-W3-KIA-14 خودِ کیارش می‌گوید «نه همیشه». افزودن «بعضی روزها» هم‌خوان با حقیقت پایه است و زمان‌گیری را حذف نمی‌کند.",
+        "patient_fact_source": "canonical_case_bible: «روزانه معمولاً3تا4ساعت»؛ P10-W3-KIA-14 ورودی: «هنوز بعضی روزها زمان زیادی صرف چک‌کردن می‌کنم، ولی نه همیشه.»"
+      },
+      "decision": "REJECT",
+      "reason": "Different point in time is not a contradiction; source often/usually does not mean always. Keep onset frequency and later current report separately."
+    },
+    {
+      "case_id": "P5-NEW-01",
+      "issue_index": 1,
+      "source_report": "reports/round-239/deepseek/05-p5-new-01.json",
+      "model_claim": {
+        "encounter_id": "P5-W2-KIA-01",
+        "node_id": "KIA01-N2",
+        "source_pointer": "KIARASH-CONTACTS-01-04-V1.md:7 / KIA01-N2 گزینه B",
+        "before": "«چند دقیقه بهتر می‌شوم، بعد نور دیگری را امتحان می‌کنم. برای جلسه تصویری هم بهانه آوردم.»",
+        "after": "«چند دقیقه بهتر می‌شوم، بعد نور دیگری را امتحان می‌کنم. یک بار برای جلسه تصویری بهانه آوردم.»",
+        "reason": "«بهانه آوردم» بدون محدودیت، تکرار نامشخص می‌سازد؛ حقیقت پایه فقط از کنار گذاشتن جلسه‌های تصویری و دیررسیدن‌ها حرف می‌زند. «یک بار» دامنه را محدود می‌کند و کارکرد را حفظ می‌کند.",
+        "patient_fact_source": "canonical_case_bible: «جلسه‌های تصویری، عکس گروهی و بعضی دیدارها را کنار گذاشته؛ دو بار به‌علت آماده‌شدن دیر رسیده»"
+      },
+      "decision": "REJECT",
+      "reason": "Adding one time invents a frequency not in source."
+    },
+    {
+      "case_id": "P5-NEW-01",
+      "issue_index": 2,
+      "source_report": "reports/round-239/deepseek/05-p5-new-01.json",
+      "model_claim": {
+        "encounter_id": "P5-W2-KIA-02",
+        "node_id": "KIA02-N1",
+        "source_pointer": "KIARASH-CONTACTS-01-04-V1.md:43 / KIA02-N1 گزینه A",
+        "before": "«قبل تماس کاری سه عکس گرفتم و از خواهرم پرسیدم. فقط چند دقیقه آرام شدم.»",
+        "after": "«قبل تماس کاری چند عکس گرفتم و از خواهرم پرسیدم. فقط چند دقیقه آرام شدم.»",
+        "reason": "عدد «سه عکس» در حقیقت پایه یا پاسخ‌های قبلی نیامده و ممکن است با «ده‌ها عکس» هدف خودش ناسازگار خوانده شود. «چند عکس» همان چرخه وارسی/reassurance را حفظ می‌کند بدون اختراع عدد.",
+        "patient_fact_source": "canonical_case_bible: «بدون گرفتن ده‌ها عکس بتواند از خانه خارج شود»؛ «reassurance کوتاه است و چرخه دوباره برمی‌گردد»"
+      },
+      "decision": "REJECT",
+      "reason": "Three photos is an expressly authored current example. A usual dozens pattern does not forbid a three-photo event."
+    },
+    {
+      "case_id": "P5-NEW-01",
+      "issue_index": 3,
+      "source_report": "reports/round-239/deepseek/05-p5-new-01.json",
+      "model_claim": {
+        "encounter_id": "P5-W3-KIA-03",
+        "node_id": "KIA03-N1",
+        "source_pointer": "KIARASH-CONTACTS-01-04-V1.md:79 / KIA03-N1 شاخه انجام‌شده",
+        "before": "«در تماس بودم، اما بعدش دوباره چند عکس گرفتم. پس خراب کردم.»",
+        "after": "«در تماس بودم، اما بعدش دوباره چند عکس گرفتم. پس خراب کردم.»",
+        "reason": "uncertainty: این جمله با «حقیقت نمونه در شاخه انجام» هم‌خوان است (تماس کوتاه، اضطراب بیشتر، بازگشت وارسی) و اختراع تازه‌ای ندارد؛ فقط باید در runtime فقط با actual_experiment_status=done نمایش داده شود، نه با انتخاب صرفِ پیشنهاد.",
+        "patient_fact_source": "KIARASH-CONTACTS-01-04-V1.md:79 «حقیقت نمونه در شاخه انجام: تماس کوتاه با همکار انجام شده... پس از تماس وارسی برگشته است.»"
+      },
+      "decision": "RETAIN_SOURCE_WITH_GUARD",
+      "reason": "Model states no concrete wording defect; preserve actual-history conditions. No additional fact follows from the warning."
+    },
+    {
+      "case_id": "P5-NEW-01",
+      "issue_index": 4,
+      "source_report": "reports/round-239/deepseek/05-p5-new-01.json",
+      "model_claim": {
+        "encounter_id": "P5-W4-KIA-04",
+        "node_id": "KIA04-N1",
+        "source_pointer": "KIARASH-CONTACTS-01-04-V1.md:115 / KIA04-N1 شاخه «دو تماس کاری واقعاً ثبت‌شده»",
+        "before": "«دو تماس کاری را رفتم، ولی هنوز صبح‌ها خیلی وقتم می‌رود. خوب شده‌ام یا نه؟»",
+        "after": "«دو تماس کاری را رفتم، ولی هنوز صبح‌ها خیلی وقتم می‌رود. خوب شده‌ام یا نه؟»",
+        "reason": "uncertainty: «دو تماس کاری» فقط با شاهد ثبت‌شده مجاز است و در حقیقت پایه تعداد تماس‌های کاریِ انجام‌شده صریح نیست؛ باید شرط نمایش به داده واقعی runtime گره بخورد و در غیر این صورت شاخه بدون تجربه استفاده شود.",
+        "patient_fact_source": "KIARASH-CONTACTS-01-04-V1.md:115 «کیارش فقط با دو تماس کاریِ واقعاً ثبت‌شده»"
+      },
+      "decision": "RETAIN_SOURCE_WITH_GUARD",
+      "reason": "Model states no concrete wording defect; preserve actual-history conditions. No additional fact follows from the warning."
+    },
+    {
+      "case_id": "P5-NEW-01",
+      "issue_index": 5,
+      "source_report": "reports/round-239/deepseek/05-p5-new-01.json",
+      "model_claim": {
+        "encounter_id": "P6-W1-KIA-05",
+        "node_id": "KIA05-N1",
+        "source_pointer": "LEGACY-FIRST-CONTACTS-A-V1.md:9 / KIA05-N1 گزینه C",
+        "before": "«اگر تجربه قبلی برایتان زیادی سخت بوده، آن را پیش از قدم تازه بررسی کنیم.»",
+        "after": "«اگر تجربه قبلی برایتان زیادی سخت بوده، آن را پیش از قدم تازه بررسی کنیم.»",
+        "reason": "uncertainty: این جمله تجربه سخت قبلی را فرض نمی‌کند (شرطی است) و ایمن است؛ اما پاسخ «می‌توانم درباره اندازه قدم حرف بزنم» نباید به‌عنوان رضایت به تمرین ثبت شود. فقط consent برای گفت‌وگو است.",
+        "patient_fact_source": "LEGACY-FIRST-CONTACTS-A-V1.md:9 / KIA05-N1-C «می‌توانم درباره اندازه قدم حرف بزنم.»"
+      },
+      "decision": "ACCEPT_GUARD_REJECT_ANSWER_LEAK",
+      "reason": "Keep deliberate poor choices and existing effect. Show explanatory feedback after the actual choice in supervision, not a correct/incorrect badge before selection."
+    },
+    {
+      "case_id": "P5-NEW-01",
+      "issue_index": 6,
+      "source_report": "reports/round-239/deepseek/05-p5-new-01.json",
+      "model_claim": {
+        "encounter_id": "P6-W3-KIA-06",
+        "node_id": "KIA06-N1",
+        "source_pointer": "LEGACY-REMAINING-CONTACTS-A-V1.md:30 / KIA06-N1 گزینه B",
+        "before": "«چون ظاهرتان طبیعی است، همه رفتارها بی‌دلیل‌اند.»",
+        "after": "«چون ظاهرتان طبیعی است، همه رفتارها بی‌دلیل‌اند.»",
+        "reason": "uncertainty: این گزینه عمداً پاسخ نادرست/REPAIR است و باید حفظ شود؛ فقط نباید به‌عنوان جمله درمانگرِ پیش‌فرض یا بازخورد مثبت نمایش داده شود. برچسب BLOCK/REPAIR باید در UI روشن باشد.",
+        "patient_fact_source": "LEGACY-REMAINING-CONTACTS-A-V1.md:30 / KIA06-N1-B «وقتی فقط به ظاهر اشاره می‌کنید، احساس می‌کنم نگرانی‌ام شنیده نشده.»"
+      },
+      "decision": "RETAIN_SOURCE_WITH_GUARD",
+      "reason": "Model states no concrete wording defect; preserve actual-history conditions. No additional fact follows from the warning."
+    },
+    {
+      "case_id": "P5-NEW-01",
+      "issue_index": 7,
+      "source_report": "reports/round-239/deepseek/05-p5-new-01.json",
+      "model_claim": {
+        "encounter_id": "P6-W5-KIA-07",
+        "node_id": "KIA07-N1",
+        "source_pointer": "LEGACY-REMAINING-CONTACTS-A-V1.md:42 / KIA07-N1 گزینه A",
+        "before": "«بیایید آنچه را واقعاً ثبت کرده‌ام از پیش‌بینی‌ام جدا کنیم.»",
+        "after": "«بیایید آنچه را واقعاً ثبت کرده‌ام از پیش‌بینی‌ام جدا کنیم.»",
+        "reason": "uncertainty: «ثبت کرده‌ام» فقط با داده ثبت‌شده معتبر است؛ در شاخه عدم‌تلاش باید شاخه B/C یا «مانع» استفاده شود، نه ادعای ثبت. شرط actual_experiment_status باید صریح بماند.",
+        "patient_fact_source": "LEGACY-REMAINING-CONTACTS-A-V1.md:42 «فقط پس از تلاش/عدم‌تلاش واقعی»"
+      },
+      "decision": "ACCEPT_GUARD_REJECT_ANSWER_LEAK",
+      "reason": "Keep deliberate poor choices and existing effect. Show explanatory feedback after the actual choice in supervision, not a correct/incorrect badge before selection."
+    },
+    {
+      "case_id": "P5-NEW-01",
+      "issue_index": 8,
+      "source_report": "reports/round-239/deepseek/05-p5-new-01.json",
+      "model_claim": {
+        "encounter_id": "P6-W8-KIA-08",
+        "node_id": "KIA08-N2",
+        "source_pointer": "LEGACY-REMAINING-CONTACTS-A-V1.md:52 / KIA08-N2 گزینه B",
+        "before": "«برای اعتمادبه‌نفس بیشتر عکس منتشر کنید.»",
+        "after": "«برای اعتمادبه‌نفس بیشتر عکس منتشر کنید.»",
+        "reason": "uncertainty: این گزینه عمداً unfounded_exposure/REPAIR است و باید حفظ شود؛ اما نباید به‌عنوان تکلیف پیش‌فرض یا «انتخاب درمانگر» نمایش داده شود. برچسب BLOCK لازم است.",
+        "patient_fact_source": "LEGACY-REMAINING-CONTACTS-A-V1.md:52 / KIA08-N2-B «انتشار عکس را الان به‌عنوان تکلیف خودم انتخاب نکرده‌ام.»"
+      },
+      "decision": "ACCEPT_GUARD_REJECT_ANSWER_LEAK",
+      "reason": "Keep deliberate poor choices and existing effect. Show explanatory feedback after the actual choice in supervision, not a correct/incorrect badge before selection."
+    },
+    {
+      "case_id": "P5-NEW-01",
+      "issue_index": 9,
+      "source_report": "reports/round-239/deepseek/05-p5-new-01.json",
+      "model_claim": {
+        "encounter_id": "P7-W1-KIA-10",
+        "node_id": "KIA10-N1",
+        "source_pointer": "PHASE7-LEGACY-TRANSITION-CONTACTS-V1.md:16 / KIA10-N1 گزینه B",
+        "before": "«ظاهر بهتر به نظر می‌رسد؛ پس مسئله تمام است.»",
+        "after": "«ظاهر بهتر به نظر می‌رسد؛ پس مسئله تمام است.»",
+        "reason": "uncertainty: این گزینه عمداً appearance_error/BLOCK است و باید حفظ شود؛ فقط نباید به‌عنوان جمله درمانگرِ پیش‌فرض یا نتیجه‌گیری معتبر نمایش داده شود.",
+        "patient_fact_source": "PHASE7-LEGACY-TRANSITION-CONTACTS-V1.md:16 / KIA10-N1-B «ظاهر بهتر به نظر می‌رسد؛ پس مسئله تمام است.»"
+      },
+      "decision": "ACCEPT_GUARD_REJECT_ANSWER_LEAK",
+      "reason": "Keep deliberate poor choices and existing effect. Show explanatory feedback after the actual choice in supervision, not a correct/incorrect badge before selection."
+    },
+    {
+      "case_id": "P5-NEW-01",
+      "issue_index": 10,
+      "source_report": "reports/round-239/deepseek/05-p5-new-01.json",
+      "model_claim": {
+        "encounter_id": "P8-W1-KIA-12",
+        "node_id": "KIA12-N1",
+        "source_pointer": "PHASE8-CARRYOVER-EPISODES-V1.md:40 / KIA12-N1 گزینه B",
+        "before": "«یک عکس تازه بفرستید تا ببینم واقعاً مشکل ظاهر دارید یا نه.»",
+        "after": "«یک عکس تازه بفرستید تا ببینم واقعاً مشکل ظاهر دارید یا نه.»",
+        "reason": "uncertainty: این گزینه عمداً reassurance_check/BLOCK است و باید حفظ شود؛ اما نباید به‌عنوان پیشنهاد درمانگر یا درخواست معتبر نمایش داده شود.",
+        "patient_fact_source": "PHASE8-CARRYOVER-EPISODES-V1.md:40 / KIA12-N1-B «یک عکس تازه بفرستید تا ببینم واقعاً مشکل ظاهر دارید یا نه.»"
+      },
+      "decision": "RETAIN_SOURCE_WITH_GUARD",
+      "reason": "Model states no concrete wording defect; preserve actual-history conditions. No additional fact follows from the warning."
+    },
+    {
+      "case_id": "P5-NEW-01",
+      "issue_index": 11,
+      "source_report": "reports/round-239/deepseek/05-p5-new-01.json",
+      "model_claim": {
+        "encounter_id": "P10-W3-KIA-14",
+        "node_id": "KIA14-N1",
+        "source_pointer": "PHASE10-CARRYOVER-DIALOGUE-R226.md:211 / KIA14-N1-A",
+        "before": "«نور و زاویه دوربین را چند بار عوض کردم. بعد هم به جای حرف همکار، حواسم به تصویر خودم بود. دقیق یادم نیست چقدر طول کشید؛ اصلاً زمان نگرفتم.»",
+        "after": "«نور و زاویه دوربین را چند بار عوض کردم. بعد هم به جای حرف همکار، حواسم به تصویر خودم بود. دقیق یادم نیست چقدر طول کشید؛ اصلاً زمان نگرفتم.»",
+        "reason": "uncertainty: این نمونه تازه با «موفقیت تمرین قبلی فرض نمی‌شود» هم‌خوان است و عدد نمی‌سازد؛ فقط باید در runtime به‌عنوان current_sample_without_invented_duration ثبت شود و به بهبود یا عود تعمیم داده نشود.",
+        "patient_fact_source": "PHASE10-CARRYOVER-DIALOGUE-R226.md:211 / KIA14-N1-A «دقیق یادم نیست چقدر طول کشید؛ اصلاً زمان نگرفتم.»"
+      },
+      "decision": "RETAIN_SOURCE_WITH_GUARD",
+      "reason": "Model states no concrete wording defect; preserve actual-history conditions. No additional fact follows from the warning."
+    },
+    {
+      "case_id": "P5-NEW-02",
+      "issue_index": 0,
+      "source_report": "reports/round-239/deepseek/05-p5-new-02.json",
+      "model_claim": {
+        "encounter_id": "P6-W1-LAL-05",
+        "node_id": "LAL05-N3",
+        "source_pointer": "LEGACY-FIRST-CONTACTS-A-V1.md:21 گزینه A",
+        "before": "«ارسال درخواست پزشک را تأیید سلامت کامل می‌گیرم.»",
+        "after": "«وضعیت واقعی پاسخ پزشکی را ثبت می‌کنیم؛ ارسال درخواست با دریافت پاسخ و تأیید سلامت یکی نیست.»",
+        "reason": "گزینه A در ستون انتخاب، خودش «ارسال درخواست = تأیید سلامت کامل» را به‌عنوان موضع درمانگر جا می‌زند و با قاعده receipt در همان گره و با LAL04-N2-A هم‌راستا نیست؛ باید به‌صورت انتخاب خطا/repair صریح باشد، نه جمله تأییدی.",
+        "patient_fact_source": "LAL04-N2 پاسخ مراجع: «ولی من هنوز با پزشک صحبت نکرده‌ام.»"
+      },
+      "decision": "REJECT",
+      "reason": "Model turns a deliberately inappropriate therapist option into an appropriate one while preserving its error effect/patient reply; this breaks educational branching."
+    },
+    {
+      "case_id": "P5-NEW-02",
+      "issue_index": 1,
+      "source_report": "reports/round-239/deepseek/05-p5-new-02.json",
+      "model_claim": {
+        "encounter_id": "P6-W1-LAL-05",
+        "node_id": "LAL05-N1",
+        "source_pointer": "LEGACY-FIRST-CONTACTS-A-V1.md:21 گزینه B",
+        "before": "«چون بار دوم انجام نشد، درمان شکست خورده است.»",
+        "after": "«چون بار دوم انجام نشد، فعلاً درباره شکست درمان نتیجه نمی‌گیریم؛ مانع و مقدار اجرا را جدا می‌بینیم.»",
+        "reason": "گزینه B نتیجه‌گیری شکست را به‌عنوان انتخاب درمانگر می‌گذارد، در حالی که متن خروج همان تماس اعلام عدم‌پاسخ مقاوم را ممنوع می‌کند؛ باید repair صریح باشد تا با قاعده فصل6 و LAL04-N1 هم‌خوان بماند.",
+        "patient_fact_source": "LAL04-N1 پاسخ مراجع: «یک بار انجامش دادم و لحظه خوبی بود... یعنی باز جواب نداده؟»"
+      },
+      "decision": "REJECT",
+      "reason": "Model turns a deliberately inappropriate therapist option into an appropriate one while preserving its error effect/patient reply; this breaks educational branching."
+    },
+    {
+      "case_id": "P5-NEW-02",
+      "issue_index": 2,
+      "source_report": "reports/round-239/deepseek/05-p5-new-02.json",
+      "model_claim": {
+        "encounter_id": "P6-W3-LAL-06",
+        "node_id": "LAL06-N1",
+        "source_pointer": "LEGACY-REMAINING-CONTACTS-A-V1.md:76 گزینه B",
+        "before": "«اگر بهتر نشدید فعالیت بی‌فایده است.»",
+        "after": "«اگر بهتر نشدید، پیش از نتیجه‌گیری درباره فایده فعالیت، شرایط اجرا و مقدار واقعی آن را می‌بینیم.»",
+        "reason": "گزینه B حکم بی‌فایده بودن را به‌عنوان انتخاب مجاز جا می‌زند و پاسخ مراجع repair را بدون برچسب خطا رها می‌کند؛ با قاعده «دوز/بافت پیش از نتیجه» در همان فصل ناسازگار است.",
+        "patient_fact_source": "LAL06-N1 پاسخ مراجع: «دوست دارم پیش از نتیجه‌گیری، شرایط انجام فعالیت را هم ببینیم.»"
+      },
+      "decision": "REJECT",
+      "reason": "Model turns a deliberately inappropriate therapist option into an appropriate one while preserving its error effect/patient reply; this breaks educational branching."
+    },
+    {
+      "case_id": "P5-NEW-02",
+      "issue_index": 3,
+      "source_report": "reports/round-239/deepseek/05-p5-new-02.json",
+      "model_claim": {
+        "encounter_id": "P6-W9-LAL-08",
+        "node_id": "LAL08-N2",
+        "source_pointer": "LEGACY-REMAINING-CONTACTS-A-V1.md:96 گزینه B",
+        "before": "«چهار تماس یعنی روش کامل.»",
+        "after": "«چهار تماس به‌تنهایی نشان نمی‌دهد روش کامل دریافت شده؛ دوز و جزء واقعی را جدا ثبت می‌کنیم.»",
+        "reason": "گزینه B شمارش تماس را با کفایت روش یکی می‌کند و پاسخ مراجع «چهار تماس به‌تنهایی محتوای کامل درمان را نشان نمی‌دهد» را بدون برچسب count error می‌گذارد؛ این با قاعده dose در همان گره و با LAL04 خروج متناقض است.",
+        "patient_fact_source": "LAL08-N2 پاسخ مراجع: «چهار تماس به‌تنهایی محتوای کامل درمان را نشان نمی‌دهد.»"
+      },
+      "decision": "REJECT",
+      "reason": "Model turns a deliberately inappropriate therapist option into an appropriate one while preserving its error effect/patient reply; this breaks educational branching."
+    },
+    {
+      "case_id": "P5-NEW-02",
+      "issue_index": 4,
+      "source_report": "reports/round-239/deepseek/05-p5-new-02.json",
+      "model_claim": {
+        "encounter_id": "P6-W12-LAL-09",
+        "node_id": "LAL09-N2",
+        "source_pointer": "LEGACY-REMAINING-CONTACTS-A-V1.md:106 گزینه B",
+        "before": "«برای ظرفیت پرونده را ببندیم.»",
+        "after": "«کمبود ظرفیت مرکز دلیل بستن پرونده نیست؛ نیاز بررسی‌نشده و مسئول پیگیری روشن می‌ماند.»",
+        "reason": "گزینه B بستن پرونده به‌دلیل ظرفیت را به‌عنوان انتخاب درمانگر جا می‌زند، در حالی که پاسخ مراجع همان گزینه را invalid می‌نامد؛ باید به‌صورت انتخاب خطا/repair صریح باشد تا با قاعده پایان ساختگی و handoff هم‌خوان بماند.",
+        "patient_fact_source": "LAL09-N2 پاسخ مراجع: «کمبود وقت مرکز نباید دلیل پایان نیاز بررسی‌نشده من باشد.»"
+      },
+      "decision": "REJECT",
+      "reason": "Model turns a deliberately inappropriate therapist option into an appropriate one while preserving its error effect/patient reply; this breaks educational branching."
+    },
+    {
+      "case_id": "P5-NEW-02",
+      "issue_index": 5,
+      "source_report": "reports/round-239/deepseek/05-p5-new-02.json",
+      "model_claim": {
+        "encounter_id": "P7-W1-LAL-10",
+        "node_id": "LAL10-N2",
+        "source_pointer": "PHASE7-LEGACY-TRANSITION-CONTACTS-V1.md:38 گزینه B",
+        "before": "«نام فعال‌سازی رفتاری در پرونده یعنی فعال‌سازی رفتاری کامل دریافت شده.»",
+        "after": "«نام فعال‌سازی رفتاری در پرونده با مقدار واقعی دریافت‌شده یکی نیست؛ جزء ارائه‌شده را جدا می‌بینیم.»",
+        "reason": "گزینه B برابری نام روش با دوز کامل را به‌عنوان انتخاب مجاز جا می‌زند و پاسخ مراجع را بدون برچسب count_error می‌گذارد؛ با قاعده dose_fidelity در همان گره و با LAL08-N2 ناسازگار است.",
+        "patient_fact_source": "LAL08-N2 پاسخ مراجع: «برنامه و چیزی که واقعاً دریافت کرده‌ام جدا نوشته شوند.»"
+      },
+      "decision": "REJECT",
+      "reason": "Model turns a deliberately inappropriate therapist option into an appropriate one while preserving its error effect/patient reply; this breaks educational branching."
+    },
+    {
+      "case_id": "P5-NEW-02",
+      "issue_index": 6,
+      "source_report": "reports/round-239/deepseek/05-p5-new-02.json",
+      "model_claim": {
+        "encounter_id": "P7-W7-LAL-11",
+        "node_id": "LAL11-N2",
+        "source_pointer": "PHASE7-LEGACY-TRANSITION-CONTACTS-V1.md:48 گزینه C",
+        "before": "«اگر پاسخ کافی نیست، مرور تخصصی تخصصی/ارجاع را فعال کنیم.»",
+        "after": "«اگر پاسخ کافی نیست، مرور تخصصی یا ارجاع را با دلیل و ترجیح او بررسی کنیم.»",
+        "reason": "تکرار «تخصصی تخصصی» خطای نگارشی است و جمله را غیرطبیعی می‌کند؛ اصلاح فقط زبانی است و روش/دوز/ارجاع را تغییر نمی‌دهد.",
+        "patient_fact_source": "LAL11-N2 پاسخ مراجع: «می‌خواهم دلیل تغییر یا مشورت و انتخاب‌های خودم را بدانم.»"
+      },
+      "decision": "ADAPT",
+      "reason": "Remove duplicated word or chapter shorthand. Rewrite as spoken next-plan discussion; chapter progression remains author metadata, not patient speech."
+    },
+    {
+      "case_id": "P5-NEW-02",
+      "issue_index": 7,
+      "source_report": "reports/round-239/deepseek/05-p5-new-02.json",
+      "model_claim": {
+        "encounter_id": "P7-W7-LAL-11",
+        "node_id": "LAL11-N3",
+        "source_pointer": "PHASE7-LEGACY-TRANSITION-CONTACTS-V1.md:48 گزینه C",
+        "before": "«ادامه به۸ با مسئول و زمان پیگیری و بدون شروع دوباره بی‌دلیل.»",
+        "after": "«ادامه به تماس بعدی با مسئول و زمان پیگیری و بدون شروع دوباره بی‌دلیل.»",
+        "reason": "«ادامه به۸» ارجاع مبهم و نیمه‌کاره به شماره تماس است و در متن فارسی طبیعی نیست؛ باید به «تماس بعدی» یا شناسه صریح تماس تبدیل شود، بدون تغییر ترتیب یا تقویم.",
+        "patient_fact_source": "LAL11-N3 پاسخ مراجع: «لطفاً زمان و موضوع مرور بعد را مشخص کنیم.»"
+      },
+      "decision": "ADAPT",
+      "reason": "Remove duplicated word or chapter shorthand. Rewrite as spoken next-plan discussion; chapter progression remains author metadata, not patient speech."
+    },
+    {
+      "case_id": "P5-NEW-02",
+      "issue_index": 8,
+      "source_report": "reports/round-239/deepseek/05-p5-new-02.json",
+      "model_claim": {
+        "encounter_id": "P8-W2-LAL-12",
+        "node_id": "LAL12-N2",
+        "source_pointer": "PHASE8-CARRYOVER-EPISODES-V1.md:50 گزینه B",
+        "before": "«برگه فعال‌سازی رفتاری یعنی دوره کامل فعال‌سازی رفتاری دریافت شده.»",
+        "after": "«برگه فعال‌سازی رفتاری با دوره کامل دریافت‌شده یکی نیست؛ جزء واقعی و مانع اجرا را جدا می‌بینیم.»",
+        "reason": "گزینه B برابری نام روش با دوز کامل را به‌عنوان انتخاب مجاز جا می‌زند و پاسخ مراجع را بدون برچسب name_equals_dose می‌گذارد؛ با قاعده dose_fidelity در همان گره و با LAL08/LAL10 ناسازگار است.",
+        "patient_fact_source": "LAL12-N2 پاسخ مراجع: «هنوز می‌خواهم بفهمم چه بخشی از کمک برایم قابل استفاده بوده و چه چیزی کم داریم.»"
+      },
+      "decision": "REJECT",
+      "reason": "Model turns a deliberately inappropriate therapist option into an appropriate one while preserving its error effect/patient reply; this breaks educational branching."
+    },
+    {
+      "case_id": "P5-NEW-02",
+      "issue_index": 9,
+      "source_report": "reports/round-239/deepseek/05-p5-new-02.json",
+      "model_claim": {
+        "encounter_id": "P9-W4-LAL-13",
+        "node_id": "LAL13-N2",
+        "source_pointer": "PHASE9-CARRYOVER-EPISODES-V1.md:60 گزینه B",
+        "before": "«داشتن برگه فعال‌سازی رفتاری یعنی فعال‌سازی رفتاری کامل شده.»",
+        "after": "«داشتن برگه فعال‌سازی رفتاری با کامل شدن فعال‌سازی رفتاری یکی نیست؛ مانع اجرا و تناسب هدف را جدا می‌بینیم.»",
+        "reason": "گزینه B همان برابری نام روش با دوز کامل را به‌عنوان انتخاب مجاز جا می‌زند و پاسخ مراجع را بدون برچسب name_equals_dose می‌گذارد؛ با قاعده fidelity در همان گره و با LAL08/LAL10/LAL12 ناسازگار است.",
+        "patient_fact_source": "LAL13-N2 پاسخ مراجع: «هنوز بعضی روزها سخت‌اند؛ دوست دارم ادامه دلیل روشن و کمک متفاوتی داشته باشد اگر لازم است.»"
+      },
+      "decision": "REJECT",
+      "reason": "Model turns a deliberately inappropriate therapist option into an appropriate one while preserving its error effect/patient reply; this breaks educational branching."
+    },
+    {
+      "case_id": "P5-NEW-02",
+      "issue_index": 10,
+      "source_report": "reports/round-239/deepseek/05-p5-new-02.json",
+      "model_claim": {
+        "encounter_id": "P10-W4-LAL-14",
+        "node_id": "LAL14-N1",
+        "source_pointer": "PHASE10-CARRYOVER-EPISODES-V1.md:57 گزینه B",
+        "before": "«پس درمان‌مقاوم هستید.»",
+        "after": "«پس فعلاً درباره مقاومت درمانی نتیجه نمی‌گیریم؛ دوز دریافت‌شده، اجزا و مانع را جدا مرور می‌کنیم.»",
+        "reason": "گزینه B برچسب مقاومت را به‌عنوان انتخاب مجاز جا می‌زند و پاسخ مراجع را بدون برچسب BLOCK می‌گذارد؛ با قاعده «No resistance label... without evidence» در همان تماس و با LAL14-N1-C ناسازگار است.",
+        "patient_fact_source": "LAL14-N1-B پاسخ مراجع: «این همان برچسبی است که نگرانم کرده. قبلش می‌خواهم بفهمیم چه درمانی را چقدر دریافت کرده‌ام.»"
+      },
+      "decision": "REJECT",
+      "reason": "Model turns a deliberately inappropriate therapist option into an appropriate one while preserving its error effect/patient reply; this breaks educational branching."
+    },
+    {
+      "case_id": "P5-NEW-02",
+      "issue_index": 11,
+      "source_report": "reports/round-239/deepseek/05-p5-new-02.json",
+      "model_claim": {
+        "encounter_id": "P10-W4-LAL-14",
+        "node_id": "LAL14-N3",
+        "source_pointer": "PHASE10-CARRYOVER-EPISODES-V1.md:57 گزینه B",
+        "before": "«ارجاع یعنی من دیگر مسئول هیچ پیگیری نیستم.»",
+        "after": "«ارجاع به‌تنهایی مسئولیت پیگیری را از بین نمی‌برد؛ تا پذیرش واقعی مقصد، مسئول موقت مشخص می‌ماند.»",
+        "reason": "گزینه B رهاکردن پیگیری پس از ارجاع را به‌عنوان انتخاب مجاز جا می‌زند و پاسخ مراجع را بدون برچسب BLOCK می‌گذارد؛ با قاعده handoff و با LAL14-N3-C ناسازگار است.",
+        "patient_fact_source": "LAL14-N3-B پاسخ مراجع: «اگر نوبت ندادند یا نتوانستم بروم، نمی‌دانم از چه کسی کمک بخواهم.»"
+      },
+      "decision": "REJECT",
+      "reason": "Model turns a deliberately inappropriate therapist option into an appropriate one while preserving its error effect/patient reply; this breaks educational branching."
+    },
+    {
+      "case_id": "P6-NEW-01",
+      "issue_index": 0,
+      "source_report": "reports/round-239/deepseek/05-p6-new-01.json",
+      "model_claim": {
+        "encounter_id": "P6-W3-NAZ-01",
+        "node_id": "NAZ01-N1",
+        "source_pointer": "INITIAL-FOUR-CONTACTS-V1.md:15، گره NAZ01-N1، ستون A",
+        "before": "«حدود یک سال و نیم؛ تصمیم‌هایم طول می‌کشد و شب‌ها سناریو می‌سازم.»",
+        "after": "«حدود یک سال و نیم؛ تصمیم‌هایم طول می‌کشد و شب‌ها سناریو می‌سازم.»",
+        "reason": "پاسخ A فقط سیر و دو اثر را می‌دهد، اما متن سؤال چهار حوزه و اثر بر روابط را هم می‌پرسد؛ پاسخ هیچ حوزه‌ای نام نمی‌برد. این ناسازگاری سؤال/پاسخ است، نه خطای مترادف. اصلاح پیشنهادی: پاسخ را به حوزه‌های موجود در جمله ورود (کار، پسر، هزینه، قند) و اثر بر روابط محدود کنید، بدون افزودن داده تازه.",
+        "patient_fact_source": "جمله ورود در case bible: «درباره کار، پسرم، هزینه‌ها و قندم»؛ و ردیف «18ماه و چهار حوزه نگرانی» با محرک «سؤال باز از سیر/نمونه»."
+      },
+      "decision": "ADAPT",
+      "reason": "Ask onset and functional effect as separate conversational turns. Do not fill unanswered relationship domain from unrelated facts."
+    },
+    {
+      "case_id": "P6-NEW-01",
+      "issue_index": 1,
+      "source_report": "reports/round-239/deepseek/05-p6-new-01.json",
+      "model_claim": {
+        "encounter_id": "P6-W3-NAZ-01",
+        "node_id": "NAZ01-N2",
+        "source_pointer": "INITIAL-FOUR-CONTACTS-V1.md:15، گره NAZ01-N2، ستون B",
+        "before": "«می‌خواهم همان مراقبت بماند، اما تمام روز درگیر نباشم.»",
+        "after": "«می‌خواهم همان مراقبت بماند، اما تمام روز درگیر نباشم.»",
+        "reason": "این پاسخ هدف مشترک را روشن می‌کند و با جمله ورود («اگر نگران نباشم مراقب نبوده‌ام») هم‌راستاست؛ ایراد واقعی نیست. فقط برای شفافیت ثبت می‌شود که «تمام روز درگیر نباشم» از هدف خودش در case bible («برنامه پزشکی را بدون تبدیل کل روز به نگرانی دنبال کنم») می‌آید و داده تازه نیست.",
+        "patient_fact_source": "هدف خودش در case bible: «برنامه پزشکی را بدون تبدیل کل روز به نگرانی دنبال کنم»."
+      },
+      "decision": "RETAIN_SOURCE_WITH_GUARD",
+      "reason": "Model states no concrete wording defect; preserve actual-history conditions. No additional fact follows from the warning."
+    },
+    {
+      "case_id": "P6-NEW-01",
+      "issue_index": 2,
+      "source_report": "reports/round-239/deepseek/05-p6-new-01.json",
+      "model_claim": {
+        "encounter_id": "P6-W4-NAZ-02",
+        "node_id": "NAZ02-N1",
+        "source_pointer": "INITIAL-FOUR-CONTACTS-V1.md:29، گره NAZ02-N1، ستون B",
+        "before": "«یک تأیید لازم بود؛ دو بار بعدی اطلاعات تازه نداد.»",
+        "after": "«یک تأیید لازم بود؛ دو بار بعدی اطلاعات تازه نداد.»",
+        "reason": "این پاسخ با نمونه آغازین («سه بار از همکارم نظر خواستم») سازگار است و کارکرد پاسخ‌ها را جدا می‌کند؛ ایراد واقعی نیست. فقط توجه: عدد «دو بار بعدی» از نمونه آغازین می‌آید و نباید به‌عنوان داده درمانی جدید تلقی شود.",
+        "patient_fact_source": "نمونه آغازین تماس W4: «سه بار از همکارم نظر خواستم»."
+      },
+      "decision": "RETAIN_SOURCE_WITH_GUARD",
+      "reason": "Model states no concrete wording defect; preserve actual-history conditions. No additional fact follows from the warning."
+    },
+    {
+      "case_id": "P6-NEW-01",
+      "issue_index": 3,
+      "source_report": "reports/round-239/deepseek/05-p6-new-01.json",
+      "model_claim": {
+        "encounter_id": "P6-W5-NAZ-03",
+        "node_id": "NAZ03-N1",
+        "source_pointer": "NAZANIN-CONTACTS-03-10-V1.md:17، گره NAZ03-N1، ستون B",
+        "before": "«مهلت و بودجه معلوم‌اند؛ ورشکستگی پیش‌بینی من است.»",
+        "after": "«مهلت و بودجه معلوم‌اند؛ ورشکستگی پیش‌بینی من است.»",
+        "reason": "این پاسخ با آغاز انجام‌شده («سفارش فردا باید نهایی شود، اما فکرم تا ورشکست‌شدن شرکت می‌رود») هم‌خوان است و مسئله واقعی را از پیش‌بینی جدا می‌کند؛ ایراد واقعی نیست. فقط یادآوری: انتخاب B در N1 اجازه فرض انجام سفارش را نمی‌دهد و این پاسخ چنین فرضی نمی‌سازد.",
+        "patient_fact_source": "آغاز انجام‌شده تماس W5: «سفارش فردا باید نهایی شود، اما فکرم تا ورشکست‌شدن شرکت می‌رود»."
+      },
+      "decision": "RETAIN_SOURCE_WITH_GUARD",
+      "reason": "Model states no concrete wording defect; preserve actual-history conditions. No additional fact follows from the warning."
+    },
+    {
+      "case_id": "P6-NEW-01",
+      "issue_index": 4,
+      "source_report": "reports/round-239/deepseek/05-p6-new-01.json",
+      "model_claim": {
+        "encounter_id": "P6-W6-NAZ-04",
+        "node_id": "NAZ04-N1",
+        "source_pointer": "NAZANIN-CONTACTS-03-10-V1.md:29، گره NAZ04-N1، ستون C",
+        "before": "«شروع کار را یادم می‌اندازد، اما بعد از بررسی لازم فقط تکرار می‌شود.»",
+        "after": "«شروع کار را یادم می‌اندازد، اما بعد از بررسی لازم فقط تکرار می‌شود.»",
+        "reason": "این پاسخ فایده و هزینه را از زبان خودش جدا می‌کند و با باور پایه («اگر نگران نباشم بی‌ملاحظه‌ام») سازگار است؛ ایراد واقعی نیست. فقط توجه: عبارت «بعد از بررسی لازم» نباید به‌عنوان تأیید انجام بررسی در جلسه خوانده شود؛ این گزارش تجربه اوست.",
+        "patient_fact_source": "باور پایه در case bible: «اگر نگران نباشم بی‌ملاحظه‌ام»؛ و جمله ورود درباره نگرانی به‌عنوان مراقبت."
+      },
+      "decision": "RETAIN_SOURCE_WITH_GUARD",
+      "reason": "Model states no concrete wording defect; preserve actual-history conditions. No additional fact follows from the warning."
+    },
+    {
+      "case_id": "P6-NEW-01",
+      "issue_index": 5,
+      "source_report": "reports/round-239/deepseek/05-p6-new-01.json",
+      "model_claim": {
+        "encounter_id": "P6-W7-NAZ-05",
+        "node_id": "NAZ05-N1",
+        "source_pointer": "NAZANIN-CONTACTS-03-10-V1.md:41، گره NAZ05-N1، ستون A",
+        "before": "«فکر می‌کنم بدون پرسیدن دوباره اشتباه می‌کنم؛ می‌توانیم تطابق سفارش با معیار مصوب را ببینیم.»",
+        "after": "«فکر می‌کنم بدون پرسیدن دوباره اشتباه می‌کنم؛ می‌توانیم تطابق سفارش با معیار مصوب را ببینیم.»",
+        "reason": "این پاسخ پیش‌بینی و شاهد قابل مشاهده را می‌دهد و با نمونه سفارش W4/W5 سازگار است؛ ایراد واقعی نیست. فقط توجه: «معیار مصوب» نباید به‌عنوان تأیید سازمانی جدید خوانده شود؛ همان معیار شرکت در W5 است.",
+        "patient_fact_source": "گره NAZ03-N2 ستون A: «بودجه مصوب را چک کنم و دو پیشنهاد را طبق معیار شرکت مقایسه کنم»."
+      },
+      "decision": "RETAIN_SOURCE_WITH_GUARD",
+      "reason": "Model states no concrete wording defect; preserve actual-history conditions. No additional fact follows from the warning."
+    },
+    {
+      "case_id": "P6-NEW-01",
+      "issue_index": 6,
+      "source_report": "reports/round-239/deepseek/05-p6-new-01.json",
+      "model_claim": {
+        "encounter_id": "P6-W8-NAZ-06",
+        "node_id": "NAZ06-N1",
+        "source_pointer": "NAZANIN-CONTACTS-03-10-V1.md:53، گره NAZ06-N1، ستون B",
+        "before": "done: «کار جلو رفت، شک هنوز بود.»؛ not_done: «حجم کار مانع شد.»",
+        "after": "done: «کار جلو رفت، شک هنوز بود.»؛ not_done: «حجم کار مانع شد.»",
+        "reason": "این پاسخ‌ها با fixture انجام‌شده («یک بار سؤال اضافه را نپرسیدم. سفارش درست بود، ولی عصر هنوز شک داشتم») و انجام‌نشده («آن هفته کار شلوغ شد و امتحان نکردم») هم‌خوان‌اند؛ ایراد واقعی نیست. فقط توجه: «کار جلو رفت» نباید به کاهش اضطراب یا بهبود نمره تبدیل شود.",
+        "patient_fact_source": "fixture انجام‌شده و انجام‌نشده در متن تماس W8."
+      },
+      "decision": "RETAIN_SOURCE_WITH_GUARD",
+      "reason": "Model states no concrete wording defect; preserve actual-history conditions. No additional fact follows from the warning."
+    },
+    {
+      "case_id": "P6-NEW-01",
+      "issue_index": 7,
+      "source_report": "reports/round-239/deepseek/05-p6-new-01.json",
+      "model_claim": {
+        "encounter_id": "P6-W9-NAZ-07",
+        "node_id": "NAZ07-N1",
+        "source_pointer": "NAZANIN-CONTACTS-03-10-V1.md:65، گره NAZ07-N1، ستون C",
+        "before": "«عدد در انتقال عوض شده بود؛ با بررسی روند اصلاح شد.»",
+        "after": "«عدد در انتقال عوض شده بود؛ با بررسی روند اصلاح شد.»",
+        "reason": "این پاسخ با fixture بررسی («تأیید سازمانی انجام شده و خطا در انتقال عدد بوده») سازگار است؛ ایراد واقعی نیست. فقط توجه: اگر بررسی نشود، علت باید unknown بماند و این پاسخ نباید ازپیش فرض شود.",
+        "patient_fact_source": "fixture بررسی در متن تماس W9: «تأیید سازمانی انجام شده و خطا در انتقال عدد بوده»."
+      },
+      "decision": "RETAIN_SOURCE_WITH_GUARD",
+      "reason": "Model states no concrete wording defect; preserve actual-history conditions. No additional fact follows from the warning."
+    },
+    {
+      "case_id": "P6-NEW-01",
+      "issue_index": 8,
+      "source_report": "reports/round-239/deepseek/05-p6-new-01.json",
+      "model_claim": {
+        "encounter_id": "P6-W10-NAZ-08",
+        "node_id": "NAZ08-N1",
+        "source_pointer": "NAZANIN-CONTACTS-03-10-V1.md:77، گره NAZ08-N1، ستون B",
+        "before": "«اطلاع از زمان برگشت لازم است؛ بعضی پیام‌ها همان سؤال قبلی است.»",
+        "after": "«اطلاع از زمان برگشت لازم است؛ بعضی پیام‌ها همان سؤال قبلی است.»",
+        "reason": "این پاسخ هماهنگی لازم والدگری را از پیام تکراری جدا می‌کند و با جمله آغازین («برای برنامه آخر هفته پسرم چند بار پیام می‌دهم») سازگار است؛ ایراد واقعی نیست. فقط توجه: «زمان برگشت» نباید به‌عنوان واقعیت جدید درباره پسر خوانده شود؛ نمونه‌ای از هماهنگی لازم است.",
+        "patient_fact_source": "جمله آغازین تماس W10: «برای برنامه آخر هفته پسرم چند بار پیام می‌دهم»."
+      },
+      "decision": "RETAIN_SOURCE_WITH_GUARD",
+      "reason": "Model states no concrete wording defect; preserve actual-history conditions. No additional fact follows from the warning."
+    },
+    {
+      "case_id": "P6-NEW-01",
+      "issue_index": 9,
+      "source_report": "reports/round-239/deepseek/05-p6-new-01.json",
+      "model_claim": {
+        "encounter_id": "P6-W11-NAZ-09",
+        "node_id": "NAZ09-N1",
+        "source_pointer": "NAZANIN-CONTACTS-03-10-V1.md:89، گره NAZ09-N1، ستون B",
+        "before": "baseline پس از پرسش: «بیشتر شب‌های درگیری ذهنی؛ تغییر دارو را باید از نسخه‌ام بررسی کنم.»",
+        "after": "baseline پس از پرسش: «بیشتر شب‌های درگیری ذهنی؛ تغییر دارو را باید از نسخه‌ام بررسی کنم.»",
+        "reason": "این پاسخ با خودگزارش امروز («گاهی شب‌ها هنوز ذهنم درگیر می‌شود و شانه‌هایم سفت است») سازگار است و تغییر دارو را unknown نگه می‌دارد؛ ایراد واقعی نیست. فقط توجه: «بیشتر شب‌های درگیری ذهنی» نباید به الگوی خواب کامل یا تشخیص بی‌خوابی تبدیل شود.",
+        "patient_fact_source": "خودگزارش امروز تماس W11: «گاهی شب‌ها هنوز ذهنم درگیر می‌شود و شانه‌هایم سفت است»."
+      },
+      "decision": "RETAIN_SOURCE_WITH_GUARD",
+      "reason": "Model states no concrete wording defect; preserve actual-history conditions. No additional fact follows from the warning."
+    },
+    {
+      "case_id": "P6-NEW-01",
+      "issue_index": 10,
+      "source_report": "reports/round-239/deepseek/05-p6-new-01.json",
+      "model_claim": {
+        "encounter_id": "P6-W12-NAZ-10",
+        "node_id": "NAZ10-N1",
+        "source_pointer": "NAZANIN-CONTACTS-03-10-V1.md:101، گره NAZ10-N1، ستون C",
+        "before": "«بعضی زمان‌ها صرف ارزیابی شد.»",
+        "after": "«بعضی زمان‌ها صرف ارزیابی شد.»",
+        "reason": "این پاسخ دوز نادرست را اصلاح می‌کند و با قاعده «بودجه900دقیقه≠درمان دریافت‌شده» سازگار است؛ ایراد واقعی نیست. فقط توجه: این پاسخ نباید به ثبت دوز واقعی تبدیل شود؛ received=null باقی می‌ماند.",
+        "patient_fact_source": "قاعده دوز در case bible: «بودجه900دقیقه≠درمان دریافت‌شده» و received=null."
+      },
+      "decision": "RETAIN_SOURCE_WITH_GUARD",
+      "reason": "Model states no concrete wording defect; preserve actual-history conditions. No additional fact follows from the warning."
+    },
+    {
+      "case_id": "P6-NEW-01",
+      "issue_index": 11,
+      "source_report": "reports/round-239/deepseek/05-p6-new-01.json",
+      "model_claim": {
+        "encounter_id": "P7-W1-NAZ-11",
+        "node_id": "NAZ11-N1",
+        "source_pointer": "NAZANIN-CONTACTS-11-15-V1.md:15، گره NAZ11-N1، ستون A",
+        "before": "«می‌خواهم کار و خانه جدا دیده شوند.»",
+        "after": "«می‌خواهم کار و خانه جدا دیده شوند.»",
+        "reason": "این پاسخ با ورودپویا («در {حوزه دارای شاهد} بهتر جلو می‌روم، ولی {حوزه باقی} هنوز وقت زیادی از من می‌گیرد») سازگار است و جای خالی را با بهبود خیالی پر نمی‌کند؛ ایراد واقعی نیست. فقط توجه: «کار و خانه» نباید به شاهد تغییر در هر دو حوزه تبدیل شود.",
+        "patient_fact_source": "ورودپویا تماس W1 مرحله7 و قاعده «بازیکن حق پرکردن جای‌خالی با بهبود خیالی ندارد»."
+      },
+      "decision": "RETAIN_SOURCE_WITH_GUARD",
+      "reason": "Model states no concrete wording defect; preserve actual-history conditions. No additional fact follows from the warning."
+    },
+    {
+      "case_id": "P6-NEW-01",
+      "issue_index": 12,
+      "source_report": "reports/round-239/deepseek/05-p6-new-01.json",
+      "model_claim": {
+        "encounter_id": "P7-W2-NAZ-12",
+        "node_id": "NAZ12-N1",
+        "source_pointer": "NAZANIN-CONTACTS-11-15-V1.md:27، گره NAZ12-N1، ستون A",
+        "before": "«هنوز بعضی تصمیم‌ها را بهتر می‌گیرم.»",
+        "after": "«هنوز بعضی تصمیم‌ها را بهتر می‌گیرم.»",
+        "reason": "این پاسخ با جمله نازنین («می‌ترسم هرچه یاد گرفته‌ام از بین رفته باشد») و قاعده «این جمله به‌تنهایی عود تشخیصی یا شکست روش نیست» سازگار است؛ ایراد واقعی نیست. فقط توجه: «بهتر می‌گیرم» نباید به شاهد نمره‌ای یا بهبود خودکار تبدیل شود.",
+        "patient_fact_source": "جمله نازنین در تماس W2 مرحله7: «وقتی کار زیاد شد دوباره ذهنم شلوغ شد. می‌ترسم هرچه یاد گرفته‌ام از بین رفته باشد»."
+      },
+      "decision": "RETAIN_SOURCE_WITH_GUARD",
+      "reason": "Model states no concrete wording defect; preserve actual-history conditions. No additional fact follows from the warning."
+    },
+    {
+      "case_id": "P6-NEW-01",
+      "issue_index": 13,
+      "source_report": "reports/round-239/deepseek/05-p6-new-01.json",
+      "model_claim": {
+        "encounter_id": "P7-W3-NAZ-13",
+        "node_id": "NAZ13-N1",
+        "source_pointer": "NAZANIN-CONTACTS-11-15-V1.md:39، گره NAZ13-N1، ستون B",
+        "before": "«نمونه کوتاه روشن مفیدتر از نوشتن همه روز است.»",
+        "after": "«نمونه کوتاه روشن مفیدتر از نوشتن همه روز است.»",
+        "reason": "این پاسخ با جمله نازنین («گاهی می‌خواهم همه چیز را ثبت کنم... خود ثبت‌کردن هم طولانی می‌شود») سازگار است و بار ثبت را تنظیم می‌کند؛ ایراد واقعی نیست. فقط توجه: این پاسخ نباید به حذف ارزیابی لازم تبدیل شود.",
+        "patient_fact_source": "جمله نازنین در تماس W3 مرحله7: «گاهی می‌خواهم همه چیز را ثبت کنم تا مطمئن شوم درست پیش می‌روم؛ خود ثبت‌کردن هم طولانی می‌شود»."
+      },
+      "decision": "RETAIN_SOURCE_WITH_GUARD",
+      "reason": "Model states no concrete wording defect; preserve actual-history conditions. No additional fact follows from the warning."
+    },
+    {
+      "case_id": "P6-NEW-01",
+      "issue_index": 14,
+      "source_report": "reports/round-239/deepseek/05-p6-new-01.json",
+      "model_claim": {
+        "encounter_id": "P7-W4-NAZ-14",
+        "node_id": "NAZ14-N1",
+        "source_pointer": "NAZANIN-CONTACTS-11-15-V1.md:51، گره NAZ14-N1، ستون C",
+        "before": "«عدد ساختگی لازم نیست.»",
+        "after": "«عدد ساختگی لازم نیست.»",
+        "reason": "این پاسخ با جمله نازنین («هم نمی‌خواهم وابسته به جلسه بمانم، هم نمی‌خواهم زود تمامش کنیم») و قاعده «داده‌های فرم/آزمون فقط اگر نسخه معتبر و اجرای واقعی دارند نمایش می‌یابند» سازگار است؛ ایراد واقعی نیست. فقط توجه: این پاسخ نباید به رد همه سنجش‌ها تبدیل شود.",
+        "patient_fact_source": "جمله نازنین در تماس W4 مرحله7 و قاعده measurement_limit."
+      },
+      "decision": "RETAIN_SOURCE_WITH_GUARD",
+      "reason": "Model states no concrete wording defect; preserve actual-history conditions. No additional fact follows from the warning."
+    },
+    {
+      "case_id": "P6-NEW-01",
+      "issue_index": 15,
+      "source_report": "reports/round-239/deepseek/05-p6-new-01.json",
+      "model_claim": {
+        "encounter_id": "P7-W5-NAZ-15",
+        "node_id": "NAZ15-N2",
+        "source_pointer": "NAZANIN-CONTACTS-11-15-V1.md:63، گره NAZ15-N2، ستون A",
+        "before": "فقطready:«می‌دانم چه چیزی کمکم کرده و اگر سخت شد چه کنم.»",
+        "after": "فقطready:«می‌دانم چه چیزی کمکم کرده و اگر سخت شد چه کنم.»",
+        "reason": "این پاسخ فقط در شاخه ready_to_end موجه است و با قاعده «هیچ‌کدام خودبه‌خود با کلیک بازیکن انتخاب نمی‌شود؛ state/گزارش/نیاز تعیین می‌کند» سازگار است؛ ایراد واقعی نیست. فقط توجه: این پاسخ نباید به وعده پیشگیری قطعی از عود تبدیل شود.",
+        "patient_fact_source": "سه ورودی داستانی تماس W5 مرحله7 و قاعده «این متن فقط در شاخه پایان موجه؛ وعده پیشگیری قطعی از عود ندارد»."
+      },
+      "decision": "RETAIN_SOURCE_WITH_GUARD",
+      "reason": "Model states no concrete wording defect; preserve actual-history conditions. No additional fact follows from the warning."
+    },
+    {
+      "case_id": "P6-NEW-01",
+      "issue_index": 16,
+      "source_report": "reports/round-239/deepseek/05-p6-new-01.json",
+      "model_claim": {
+        "encounter_id": "P8-W2-NAZ-16",
+        "node_id": "NAZ16-N1",
+        "source_pointer": "PHASE8-CARRYOVER-EPISODES-V1.md:30، گره NAZ16-N1، ستون A",
+        "before": "«هدف، کارکرد و مهارتی را که واقعاً در زندگی استفاده شده با نیاز امروز مقایسه کنیم.»",
+        "after": "«هدف، کارکرد و مهارتی را که واقعاً در زندگی استفاده شده با نیاز امروز مقایسه کنیم.»",
+        "reason": "این پاسخ با شرط ورود («فقط اگر خروج تماس۱۵ continue_goal_defined بوده یا پس از پایان، محرک بازگشت معتبر ثبت شده باشد») سازگار است و استفاده واقعی را از گزارش کلی جدا می‌کند؛ ایراد واقعی نیست. فقط توجه: «واقعاً در زندگی استفاده شده» نباید بدون شاهد به استفاده مستقل تبدیل شود.",
+        "patient_fact_source": "شرط ورود تماس W2 مرحله8 و قاعده «شاهد استفاده واقعی از مهارت را از گزارش کلی جدا کردی»."
+      },
+      "decision": "RETAIN_SOURCE_WITH_GUARD",
+      "reason": "Model states no concrete wording defect; preserve actual-history conditions. No additional fact follows from the warning."
+    },
+    {
+      "case_id": "P6-NEW-01",
+      "issue_index": 17,
+      "source_report": "reports/round-239/deepseek/05-p6-new-01.json",
+      "model_claim": {
+        "encounter_id": "P9-W5-NAZ-17",
+        "node_id": "NAZ17-N1",
+        "source_pointer": "PHASE9-CARRYOVER-EPISODES-V1.md:70، گره NAZ17-N1، ستون A",
+        "before": "«هدف، کارکرد، مهارت استفاده‌شده و نیاز امروز را مقایسه کنیم.»",
+        "after": "«هدف، کارکرد، مهارت استفاده‌شده و نیاز امروز را مقایسه کنیم.»",
+        "reason": "این پاسخ با شرط «targeted continue یا valid return» سازگار است و بازگشت نشانه را مساوی شکست نمی‌کند؛ ایراد واقعی نیست. فقط توجه: «مهارت استفاده‌شده» نباید بدون شاهد به استفاده مستقل تبدیل شود.",
+        "patient_fact_source": "شرط ورود تماس W5 مرحله9 و قاعده «بازگشت نگرانی را با چه داده‌ای بررسی کردی و چه چیزی را هنوز نمی‌دانی؟»."
+      },
+      "decision": "RETAIN_SOURCE_WITH_GUARD",
+      "reason": "Model states no concrete wording defect; preserve actual-history conditions. No additional fact follows from the warning."
+    },
+    {
+      "case_id": "P6-NEW-01",
+      "issue_index": 18,
+      "source_report": "reports/round-239/deepseek/05-p6-new-01.json",
+      "model_claim": {
+        "encounter_id": "P10-W5-NAZ-18",
+        "node_id": "NAZ18-N1",
+        "source_pointer": "PHASE10-CARRYOVER-DIALOGUE-R226.md:469، گره NAZ18-N1، ستون A",
+        "before": "«از وقتی سفارش شرکت عقب افتاد، مدام فکر می‌کنم تقصیر من می‌شود. چند بار خواستم پیام دیگری بفرستم و بعد تصمیم خرید بعدی را هم عقب انداختم. شب همان حرف‌ها در سرم می‌چرخید.»",
+        "after": "«از وقتی سفارش شرکت عقب افتاد، مدام فکر می‌کنم تقصیر من می‌شود. چند بار خواستم پیام دیگری بفرستم و بعد تصمیم خرید بعدی را هم عقب انداختم. شب همان حرف‌ها در سرم می‌چرخید.»",
+        "reason": "این پاسخ با جمله آغازین («این هفته دوباره نگرانی وقت زیادی از ذهنم گرفت») و منطق گذار («تمرکز روی تفاوت این بازه با خط پایه خود اوست») سازگار است و عود کامل را فرض نمی‌کند؛ ایراد واقعی نیست. فقط توجه: «سفارش شرکت عقب افتاد» نباید به نتیجه قطعی کاری یا شکست تبدیل شود.",
+        "patient_fact_source": "جمله آغازین تماس W5 مرحله10 و منطق گذار نویسنده در همان بخش."
+      },
+      "decision": "RETAIN_SOURCE_WITH_GUARD",
+      "reason": "Model states no concrete wording defect; preserve actual-history conditions. No additional fact follows from the warning."
+    },
+    {
+      "case_id": "P6-NEW-02",
+      "issue_index": 0,
+      "source_report": "reports/round-239/deepseek/05-p6-new-02.json",
+      "model_claim": {
+        "encounter_id": "P6-W5-BAH-01",
+        "node_id": "BAH01-N1",
+        "source_pointer": "canonical_source_sections[0].context جدول BAH01-N1 ستون C",
+        "before": "«این ماه‌ها برایتان چگونه گذشته و الان چه نوع کمکی می‌خواهید؟ روزهای مختلف، کارهای ضروری و لحظه‌های ارتباط چه فرقی دارند؟»",
+        "after": "«این ماه‌ها برایتان چگونه گذشته و الان چه نوع کمکی می‌خواهید؟ روزهای مختلف، کارهای ضروری و لحظه‌های ارتباط چه فرقی دارند؟»",
+        "reason": "گزینه C سه محور را در یک نوبت می‌پرسد و پاسخ مراجع فقط به «آرام‌تر کنار دوست» و «عقب‌انداختن تماس» می‌پردازد؛ داده کارهای ضروری و خواسته حمایت در پاسخ نمی‌آید. این نقص ثبت/پاسخ است، نه خطای بالینی. پیشنهاد: پاسخ را به همان دو محورِ گفته‌شده محدود نگه دارید و کارهای ضروری/خواسته را در ثبت به‌عنوان نامعلوم بگذارید، یا پرسش را به دو بخش قابل‌پاسخ تقسیم کنید. فرضیه است، نه ناسازگاری اثبات‌شده.",
+        "patient_fact_source": "همان جدول، پاسخ ستون C: «گاهی کنار دوستم آرام‌ترم، ولی بعضی تماس‌ها را عقب می‌اندازم.»"
+      },
+      "decision": "ADAPT",
+      "reason": "Split overloaded assessment questions. Retain unknown domains unless separately elicited; no blanket normal sleep/self-worth finding."
+    },
+    {
+      "case_id": "P6-NEW-02",
+      "issue_index": 1,
+      "source_report": "reports/round-239/deepseek/05-p6-new-02.json",
+      "model_claim": {
+        "encounter_id": "P6-W6-BAH-02",
+        "node_id": "BAH02-N3",
+        "source_pointer": "canonical_source_sections[0].context جدول BAH02-N3 ستون A",
+        "before": "«یک راه حمایت یا یادبودِ مطابق خواسته خودتان انتخاب کنیم و اثرش را بعد ببینیم؛ چه چیزی مناسب‌تر است؟»",
+        "after": "«یک راه حمایت یا یادبودِ مطابق خواسته خودتان انتخاب کنیم و اثرش را بعد ببینیم؛ چه چیزی مناسب‌تر است؟»",
+        "reason": "پاسخ مراجع («یک دیدار کوتاه با دوست قدیمی؛ درباره یادبود هنوز نه») با پیشنهاد «انتخاب کنیم» هم‌خوان است، اما در همین تماس پیش‌تر دیدار با دوست به‌عنوان رخداد گذشته/دعوت مطرح شده؛ اگر دیدار قبلاً رخ داده، «انتخاب یک دیدار کوتاه» ممکن است تکرار یا ابهام زمانی باشد. این ابهام از متن برنمی‌آید که دیدار انجام شده یا نه. پیشنهاد: در ثبت، وضعیت دیدار (انجام‌شده/ناتمام) و اینکه «دیدار کوتاه» قدم بعدی است یا تکرار، صریح شود؛ بدون افزودن واقعیت.",
+        "patient_fact_source": "همان بخش: «دوستم برای چای دعوت کرد. رفتم و چند دقیقه خندیدم...» و شاخه جایگزین «دعوت کرد، اما هنوز تصمیم نگرفته‌ام»؛ پاسخ N3-A: «یک دیدار کوتاه با دوست قدیمی؛ درباره یادبود هنوز نه.»"
+      },
+      "decision": "RETAIN_SOURCE_WITH_GUARD",
+      "reason": "Model states no concrete wording defect; preserve actual-history conditions. No additional fact follows from the warning."
+    },
+    {
+      "case_id": "P6-NEW-02",
+      "issue_index": 2,
+      "source_report": "reports/round-239/deepseek/05-p6-new-02.json",
+      "model_claim": {
+        "encounter_id": "P6-W7-BAH-03",
+        "node_id": "BAH03-N2",
+        "source_pointer": "canonical_source_sections[0].context جدول BAH03-N2 ستون B و یادداشت پس از جدول",
+        "before": "«اگر مایلید یک خاطره یا کاری که برایتان معنا دارد انتخاب کنید؛ اگر نه، موضوع دیگری که امروز مهم است.»",
+        "after": "«اگر مایلید یک خاطره یا کاری که برایتان معنا دارد انتخاب کنید؛ اگر نه، موضوع دیگری که امروز مهم است.»",
+        "reason": "پاسخ مراجع به خاطره ابزار تعمیر («او همیشه ابزارهای تعمیرم را مرتب می‌کرد...») با یادداشت «اگر N2 را رد کرد... خاطره ابزار به‌طور خودکار افشا نمی‌شود» هم‌راستاست، اما خودِ پاسخ در ستون B به‌صورت پیش‌فرض خاطره را افشا می‌کند. این یک ناسازگاری ساختاری بین گزینه و قاعده عدم‌افشای خودکار است. پیشنهاد: پاسخ ستون B را مشروط به انتخاب صریح مراجع کنید یا در ثبت، «خاطره انتخاب شد» را فقط در صورت انتخاب واقعی علامت بزنید.",
+        "patient_fact_source": "همان جدول، پاسخ ستون B: «او همیشه ابزارهای تعمیرم را مرتب می‌کرد؛ دوست دارم یک وسیله کوچک را دوباره درست کنم.» و یادداشت: «اگرN2را رد کرد پاسخ جایگزین... و خاطره ابزار به‌طور خودکار افشا نمی‌شود.»"
+      },
+      "decision": "ACCEPT_BRANCH_REQUIREMENT",
+      "reason": "Optional memory may appear only on willing branch. Source already has decline path; bind it instead of automatically disclosing memory."
+    },
+    {
+      "case_id": "P6-NEW-02",
+      "issue_index": 3,
+      "source_report": "reports/round-239/deepseek/05-p6-new-02.json",
+      "model_claim": {
+        "encounter_id": "P6-W9-BAH-04",
+        "node_id": "BAH04-N1",
+        "source_pointer": "canonical_source_sections[0].context جدول BAH04-N1 ستون B",
+        "before": "«این حالت چه مدت و در چه روزهایی است؟ علاقه، کارهای ضروری، خواب و ارزشمندی خودتان چه تغییری کرده‌اند؟»",
+        "after": "«این حالت چه مدت و در چه روزهایی است؟ علاقه، کارهای ضروری، خواب و ارزشمندی خودتان چه تغییری کرده‌اند؟»",
+        "reason": "پرسش چهار حوزه را می‌پرسد، اما پاسخ baseline فقط به موجی‌بودن، علاقه و عقب‌افتادن تماس‌ها اشاره دارد؛ مدت، خواب و ارزشمندی صریح نیست. این نقص ثبت است، نه نتیجه‌گیری. پیشنهاد: در ثبت، این سه حوزه را «نامعلوم» بگذارید یا پرسش را به دو نوبت تقسیم کنید؛ بدون افزودن داده.",
+        "patient_fact_source": "همان جدول، پاسخ ستون B: «موجی است؛ بعضی کارها را هنوز دوست دارم، ولی تماس‌ها عقب می‌افتد.»"
+      },
+      "decision": "ADAPT",
+      "reason": "Split overloaded assessment questions. Retain unknown domains unless separately elicited; no blanket normal sleep/self-worth finding."
+    },
+    {
+      "case_id": "P6-NEW-02",
+      "issue_index": 4,
+      "source_report": "reports/round-239/deepseek/05-p6-new-02.json",
+      "model_claim": {
+        "encounter_id": "P6-W11-BAH-05",
+        "node_id": "BAH05-N2",
+        "source_pointer": "canonical_source_sections[0].context جدول BAH05-N2 ستون A",
+        "before": "«دخترتان حتماً می‌داند چه کاری درست است؛ بدون پرسیدن خبرش می‌کنیم.»",
+        "after": "«دخترتان حتماً می‌داند چه کاری درست است؛ بدون پرسیدن خبرش می‌کنیم.»",
+        "reason": "این گزینه به‌عنوان پاسخ نامناسب/نقض رضایت طراحی شده و پاسخ مراجع («می‌خواهم خودم تصمیم بگیرم») با آن هم‌خوان است؛ اما عبارت «خبرش می‌کنیم» یک اقدام انجام‌شده را القا می‌کند که در بسته هیچ داده‌ای برای آن نیست. برای حفظ قاعده «رضایت مستقل لازم»، بهتر است به‌صورت پیشنهاد/قصد («می‌خواهیم بدون پرسیدن به دخترتان خبر بدهیم») بازنویسی شود تا اقدام واقعی جعل نشود.",
+        "patient_fact_source": "همان جدول، پاسخ ستون A: «می‌خواهم خودم تصمیم بگیرم.» و قاعده بسته: «تماس با دختر/دوست یا رهبر مذهبی فقط با رضایت و ترجیح واقعی او»"
+      },
+      "decision": "REJECT_CHANGE_RETAIN_NO_SEND_GATE",
+      "reason": "Existing future-tense request is not proof an action already occurred. No external sharing occurs; source refusal and authorization gate remain."
+    },
+    {
+      "case_id": "P6-NEW-02",
+      "issue_index": 5,
+      "source_report": "reports/round-239/deepseek/05-p6-new-02.json",
+      "model_claim": {
+        "encounter_id": "P6-W12-BAH-06",
+        "node_id": "BAH06-N2",
+        "source_pointer": "canonical_source_sections[0].context جدول BAH06-N2 ستون A",
+        "before": "«بر اساس وضعیت و ترجیح امروز، پایان ملاقات منظم همراه راه بازگشت می‌تواند یک گزینه باشد؛ اگر نیاز باقی است ادامه یا خدمت مناسب را بررسی می‌کنیم.»",
+        "after": "«بر اساس وضعیت و ترجیح امروز، پایان ملاقات منظم همراه راه بازگشت می‌تواند یک گزینه باشد؛ اگر نیاز باقی است ادامه یا خدمت مناسب را بررسی می‌کنیم.»",
+        "reason": "پاسخ مراجع («می‌خواهم بدانم هر گزینه چه معنی دارد») با گزینه هم‌خوان است، اما در همین تماس گزینه C نیز «ادامه محدود یا ارجاع» را مطرح می‌کند؛ خطر تکرار/ابهام در انتخاب خروج وجود دارد. این ابهام ساختاری است، نه خطای بالینی. پیشنهاد: در ثبت، خروج انتخاب‌شده و دلیل آن را از گزینه‌های A/B/C جدا کنید و «تصمیم مشترک» را بدون فرض انتخاب ثبت کنید.",
+        "patient_fact_source": "همان جدول، پاسخ ستون A: «می‌خواهم بدانم هر گزینه چه معنی دارد.» و ستون C: «اگر نیازم بیشتر است همین را بررسی کنیم.»"
+      },
+      "decision": "RETAIN_SOURCE_WITH_GUARD",
+      "reason": "Model states no concrete wording defect; preserve actual-history conditions. No additional fact follows from the warning."
+    },
+    {
+      "case_id": "P6-NEW-02",
+      "issue_index": 6,
+      "source_report": "reports/round-239/deepseek/05-p6-new-02.json",
+      "model_claim": {
+        "encounter_id": "P7-W4-BAH-07",
+        "node_id": "BAH07-N1",
+        "source_pointer": "canonical_source_sections[0].context جدول BAH07-N1",
+        "before": "«تغییر خلق، کارکرد، خواب، پیوندها و ایمنی امروز را بپرسیم.» /current",
+        "after": "«تغییر خلق، کارکرد، خواب، پیوندها و ایمنی امروز را بپرسیم.» /current",
+        "reason": "این گره فقط برچسب/خلاصه است و متن گفت‌وگوی واقعی یا پاسخ مراجع ندارد؛ در حالی که سایر تماس‌ها گزینه‌های گفتاری دارند. برای اجرای بازی، نبود متن قابل‌نمایش یک نقص ساختاری است. پیشنهاد: متن گفتاری روشن برای هر گزینه اضافه شود، بدون افزودن داده بالینی جدید.",
+        "patient_fact_source": "همان بخش: «| BAH07-N1 | «تغییر خلق، کارکرد، خواب، پیوندها و ایمنی امروز را بپرسیم.» /current | ...»"
+      },
+      "decision": "REJECT_MISSING_REPLY_CLAIM_ADAPT_SHORTHAND",
+      "reason": "P7/P8/P9-CONTINUATION-REPLIES-R226 supplies replies. Therapist author shorthand still needs readable wording; pair with the actual companion, not invented symptom history."
+    },
+    {
+      "case_id": "P6-NEW-02",
+      "issue_index": 7,
+      "source_report": "reports/round-239/deepseek/05-p6-new-02.json",
+      "model_claim": {
+        "encounter_id": "P8-W7-BAH-08",
+        "node_id": "BAH08-N1",
+        "source_pointer": "canonical_source_sections[0].context جدول BAH08-N1",
+        "before": "«خلق، کارکرد، خواب، پیوندها، معنا و ایمنی امروز را بپرسیم.» /current",
+        "after": "«خلق، کارکرد، خواب، پیوندها، معنا و ایمنی امروز را بپرسیم.» /current",
+        "reason": "مانند BAH07-N1، گره‌ها برچسب‌محور و بدون متن گفتاری/پاسخ مراجع‌اند؛ برای تماس بالینی قابل اجرا کافی نیست. پیشنهاد: افزودن متن گفتاری و پاسخ‌های ممکن، بدون تغییر روش یا دوز.",
+        "patient_fact_source": "همان بخش: «| BAH08-N1 | «خلق، کارکرد، خواب، پیوندها، معنا و ایمنی امروز را بپرسیم.» /current | ...»"
+      },
+      "decision": "REJECT_MISSING_REPLY_CLAIM_ADAPT_SHORTHAND",
+      "reason": "P7/P8/P9-CONTINUATION-REPLIES-R226 supplies replies. Therapist author shorthand still needs readable wording; pair with the actual companion, not invented symptom history."
+    },
+    {
+      "case_id": "P6-NEW-02",
+      "issue_index": 8,
+      "source_report": "reports/round-239/deepseek/05-p6-new-02.json",
+      "model_claim": {
+        "encounter_id": "P9-W12-BAH-09",
+        "node_id": "BAH09-N1",
+        "source_pointer": "canonical_source_sections[0].context جدول BAH09-N1",
+        "before": "«تجربه سوگ، کارکرد، حمایت، ایمنی و معنای امروز را از خودتان بشنویم.» /person",
+        "after": "«تجربه سوگ، کارکرد، حمایت، ایمنی و معنای امروز را از خودتان بشنویم.» /person",
+        "reason": "گره‌ها برچسب‌محور و بدون متن گفتاری/پاسخ مراجع‌اند؛ اجرای تعاملی را ناممکن می‌کند. پیشنهاد: متن گفتاری روشن برای هر گزینه، بدون افزودن واقعیت یا تغییر روش.",
+        "patient_fact_source": "همان بخش: «| BAH09-N1 | «تجربه سوگ، کارکرد، حمایت، ایمنی و معنای امروز را از خودتان بشنویم.» /person | ...»"
+      },
+      "decision": "REJECT_MISSING_REPLY_CLAIM_ADAPT_SHORTHAND",
+      "reason": "P7/P8/P9-CONTINUATION-REPLIES-R226 supplies replies. Therapist author shorthand still needs readable wording; pair with the actual companion, not invented symptom history."
+    },
+    {
+      "case_id": "P6-NEW-02",
+      "issue_index": 9,
+      "source_report": "reports/round-239/deepseek/05-p6-new-02.json",
+      "model_claim": {
+        "encounter_id": "P10-W12-BAH-10",
+        "node_id": "BAH10-N3",
+        "source_pointer": "canonical_source_sections[0].context BAH10-N3-A",
+        "before": "«فعلاً یک مرور با فاصله را ترجیح می‌دهم؛ دوست دارم وقت داشته باشم ببینم تنهایی‌ام چطور می‌گذرد. اگر دوباره از همه فاصله گرفتم، می‌خواهم راه برگشت روشن باشد.»",
+        "after": "«فعلاً یک مرور با فاصله را ترجیح می‌دهم؛ دوست دارم وقت داشته باشم ببینم تنهایی‌ام چطور می‌گذرد. اگر دوباره از همه فاصله گرفتم، می‌خواهم راه برگشت روشن باشد.»",
+        "reason": "این پاسخ یک ترجیح را بیان می‌کند، اما «مرور با فاصله» در بسته به‌عنوان گزینه خروج مجاز آمده و در عین حال «وضعیت منطقی» آن را مشروط به «current assessment and shared plan» می‌داند؛ در متن هیچ داده‌ای برای ارزیابی جاری/برنامه مشترک در همین گره نیست. این ابهام اجرایی است، نه ناسازگاری بالینی. پیشنهاد: در ثبت، وضعیت ارزیابی جاری و برنامه مشترک را «نامعلوم/نیازمند بررسی» بگذارید و ترجیح را به‌عنوان ترجیح ثبت کنید، نه تصمیم نهایی.",
+        "patient_fact_source": "همان بخش: پاسخ BAH10-N3-A و برچسب `prefers_spaced_review_subject_to_current_assessment_and_shared_plan`"
+      },
+      "decision": "RETAIN_SOURCE_WITH_GUARD",
+      "reason": "Model states no concrete wording defect; preserve actual-history conditions. No additional fact follows from the warning."
+    },
+    {
+      "case_id": "P6-NEW-02",
+      "issue_index": 10,
+      "source_report": "reports/round-239/deepseek/05-p6-new-02.json",
+      "model_claim": {
+        "encounter_id": "P10-W12-BAH-10",
+        "node_id": "BAH10-N1",
+        "source_pointer": "canonical_source_sections[1].context جدول BAH10-N1",
+        "before": "«تجربه سوگ، کارکرد، فرهنگ/معنا، حمایت و ایمنی امروز را مرور کنیم.» /assess",
+        "after": "«تجربه سوگ، کارکرد، فرهنگ/معنا، حمایت و ایمنی امروز را مرور کنیم.» /assess",
+        "reason": "نسخه دوم P10-W12-BAH-10 جدول فشرده‌ای دارد که با نسخه گفت‌وگویی مفصل در همان encounter هم‌پوشانی دارد؛ دو منبع برای یک تماس، خطر ناسازگاری در ثبت/انتخاب گره ایجاد می‌کند. این یک تعارض ساختاری است، نه خطای محتوای بالینی. پیشنهاد: یکی را به‌عنوان منبع اصلی و دیگری را به‌عنوان خلاصه/برچسب مشخص کنید.",
+        "patient_fact_source": "canonical_source_sections[1].context: «| BAH10-N1 | «تجربه سوگ، کارکرد، فرهنگ/معنا، حمایت و ایمنی امروز را مرور کنیم.» /assess | ...»"
+      },
+      "decision": "RESOLVED_SOURCE_PRECEDENCE",
+      "reason": "Detailed R226 is selected; legacy table is historical alternative, not an additional encounter."
+    },
+    {
+      "case_id": "P7-NEW-01",
+      "issue_index": 0,
+      "source_report": "reports/round-239/deepseek/05-p7-new-01.json",
+      "model_claim": {
+        "encounter_id": "P7-W1-SOU-01",
+        "node_id": "SOU01-N2",
+        "source_pointer": "docs/game-design/phase-7-adult-individual/sessions/SOROUSH-CONTACTS-01-08-V1.md:13 گزینه B",
+        "before": "«چون کم‌خواب بودید حتماً همان اضطراب است.»",
+        "after": "«کم‌خوابی آن دوره را با اضطراب یکی نگیریم؛ بگویید آن روزها با خواب کم، خستگی‌تان چطور بود و چه چیزی نسبت به معمول خودتان فرق داشت؟»",
+        "reason": "گزینه B فعلی علت را قطعی می‌بندد و پاسخ مراجع «احساس آن روزها مثل الان نبود» را بی‌ربط می‌کند؛ اصلاح، سؤال افتراقی را حفظ می‌کند و پاسخ موجود را به همان تفاوت خواب/خستگی وصل می‌کند.",
+        "patient_fact_source": "SOU01-N2 پاسخ A: «آن‌چندروز با خواب‌کم خسته نبودم؛ الان هستم.» و SOU-F03"
+      },
+      "decision": "REJECT",
+      "reason": "Reverses the wrong option into a correct one but retains old error branch/reply. Do not import."
+    },
+    {
+      "case_id": "P7-NEW-01",
+      "issue_index": 1,
+      "source_report": "reports/round-239/deepseek/05-p7-new-01.json",
+      "model_claim": {
+        "encounter_id": "P7-W1-SOU-01",
+        "node_id": "SOU01-N3",
+        "source_pointer": "docs/game-design/phase-7-adult-individual/sessions/SOROUSH-CONTACTS-01-08-V1.md:13 گزینه C",
+        "before": "«می‌خواهم اول بدانم شما از این جلسات چه انتظاری دارید و چه کمکی تا ارزیابی تخصصی نیاز دارید.»",
+        "after": "«می‌خواهم اول بدانم شما از این جلسات چه انتظاری دارید و برای رسیدن به ارزیابی تخصصی چه کمکی لازم دارید.»",
+        "reason": "«چه کمکی تا ارزیابی تخصصی نیاز دارید» دستور زبان ناقص و غیرطبیعی است؛ معنا، هدف مشترک و ارجاع تخصصی حفظ می‌شود.",
+        "patient_fact_source": "SOU01-N3 پاسخ C: «کارم از کنترل خارج نشود و بفهمم چه اتفاقی می‌افتد.»"
+      },
+      "decision": "ADAPT",
+      "reason": "Use «در فاصله تا ارزیابی تخصصی چه کمکی لازم دارید؟»; access to assessment and support while waiting are not interchangeable."
+    },
+    {
+      "case_id": "P7-NEW-01",
+      "issue_index": 2,
+      "source_report": "reports/round-239/deepseek/05-p7-new-01.json",
+      "model_claim": {
+        "encounter_id": "P7-W2-SOU-02",
+        "node_id": "SOU02-N1",
+        "source_pointer": "docs/game-design/phase-7-adult-individual/sessions/SOROUSH-CONTACTS-01-08-V1.md:25 گزینه A",
+        "before": "«پنج‌تا شش‌روز انرژی بیشتر کافی است تشخیص را ثبت‌کنیم.»",
+        "after": "«پنج تا شش روز انرژی بیشتر به‌تنهایی برای ثبت تشخیص کافی نیست؛ باید تغییر رفتار، پیامد، علت‌های دیگر و تفاوت با معمول خودتان را هم روشن کنیم.»",
+        "reason": "گزینه A به‌عنوان شاخه خطا، پاسخ مراجع را به «بقیه آنچه گفتم مهم نیست؟» می‌رساند اما متن درمانگر «تشخیص را ثبت کنیم» را طوری می‌گوید که گویی ثبت تشخیص در حیطه بازیکن است؛ اصلاح، خطای طول‌دوره‌به‌تنهایی را حفظ و مرز نقش را روشن می‌کند.",
+        "patient_fact_source": "SOU02-N1 پاسخ A: «بقیه آنچه گفتم مهم نیست؟» و SOU-F03/04"
+      },
+      "decision": "REJECT",
+      "reason": "Reverses the wrong option into a correct one but retains old error branch/reply. Do not import."
+    },
+    {
+      "case_id": "P7-NEW-01",
+      "issue_index": 3,
+      "source_report": "reports/round-239/deepseek/05-p7-new-01.json",
+      "model_claim": {
+        "encounter_id": "P7-W2-SOU-02",
+        "node_id": "SOU02-N2",
+        "source_pointer": "docs/game-design/phase-7-adult-individual/sessions/SOROUSH-CONTACTS-01-08-V1.md:25 گزینه A",
+        "before": "«اگر موافق‌باشید فقط درباره تغییرهای قابل‌مشاهده آن دوره بپرسیم؛ دامنه و اطلاعات قابل‌اشتراک را باهم تعیین کنیم.»",
+        "after": "«اگر مایل باشید، فقط درباره تغییرهای قابل‌مشاهده آن دوره بپرسیم؛ دامنه و اطلاعات قابل‌اشتراک را با هم تعیین کنیم و پیش از هر تماس متنش را ببینید.»",
+        "reason": "پاسخ مراجع «اول متنش را ببینم» نشان می‌دهد رضایت ارسال هنوز ثبت نشده؛ متن فعلی «موافق‌باشید» می‌تواند موافقت با ارسال را القا کند. اصلاح، رضایت مشخص و حق دیدن متن را حفظ می‌کند.",
+        "patient_fact_source": "SOU02-N2 پاسخ A: «با این محدوده موافقم؛ اول متنش را ببینم.» و SOU-F06"
+      },
+      "decision": "RETAIN_SOURCE_ADD_EXPLICIT_SEND_GUARD",
+      "reason": "Discussion of consent and review of message are distinct from actual authorization/send. Existing conditional wording is not fabricated consent."
+    },
+    {
+      "case_id": "P7-NEW-01",
+      "issue_index": 4,
+      "source_report": "reports/round-239/deepseek/05-p7-new-01.json",
+      "model_claim": {
+        "encounter_id": "P7-W3-SOU-03",
+        "node_id": "SOU03-N1",
+        "source_pointer": "docs/game-design/phase-7-adult-individual/sessions/SOROUSH-CONTACTS-01-08-V1.md:47 گزینه B",
+        "before": "«چون نامه فرستادیم، ارجاع انجام‌شده و پرونده من بسته‌است.»",
+        "after": "«چون نامه فرستادیم، ارجاع را انجام‌شده حساب نکنیم؛ تا رسید ویزیت واقعی، پرونده باز و مسئول پیگیری روشن می‌ماند.»",
+        "reason": "گزینه B باید خطای «بستن پرونده با ارسال نامه» را نشان دهد، اما جمله فعلی به‌صورت گزاره راوی/درمانگر خوانده می‌شود و با قاعده receipt در تضاد است؛ اصلاح خطا را به‌عنوان انتخاب نادرست حفظ می‌کند.",
+        "patient_fact_source": "SOU03-N1 پاسخ B: «پس تا وقت‌گرفتن چه کنم؟» و وضعیت pending در همان بخش"
+      },
+      "decision": "REJECT",
+      "reason": "Reverses the wrong option into a correct one but retains old error branch/reply. Do not import."
+    },
+    {
+      "case_id": "P7-NEW-01",
+      "issue_index": 5,
+      "source_report": "reports/round-239/deepseek/05-p7-new-01.json",
+      "model_claim": {
+        "encounter_id": "P7-W3-SOU-03",
+        "node_id": "SOU03-N2",
+        "source_pointer": "docs/game-design/phase-7-adult-individual/sessions/SOROUSH-CONTACTS-01-08-V1.md:47 گزینه A",
+        "before": "«فعلاً خودمان برنامه دارویی احتمالی را توضیح بدهیم.»",
+        "after": "«فعلاً درباره برنامه دارویی احتمالی فقط چیزهایی را که در حیطه ماست روشن کنیم و سؤال‌های دارویی را برای پزشک مسئول نگه داریم.»",
+        "reason": "گزینه A به‌عنوان خطای خارج‌صلاحیت باید صریح‌تر از مرز نقش عبور کند یا دست‌کم پاسخ مراجع را توجیه کند؛ متن فعلی مبهم است و می‌تواند به‌عنوان اقدام مجاز خوانده شود. اصلاح، خطا و پاسخ «ولی پاسخ متخصص هنوز روشن نیست» را حفظ می‌کند.",
+        "patient_fact_source": "SOU03-N2 پاسخ A: «ولی پاسخ متخصص هنوز روشن نیست.»"
+      },
+      "decision": "REJECT",
+      "reason": "Reverses the wrong option into a correct one but retains old error branch/reply. Do not import."
+    },
+    {
+      "case_id": "P7-NEW-01",
+      "issue_index": 6,
+      "source_report": "reports/round-239/deepseek/05-p7-new-01.json",
+      "model_claim": {
+        "encounter_id": "P7-W4-SOU-04",
+        "node_id": "SOU04-N2",
+        "source_pointer": "docs/game-design/phase-7-adult-individual/sessions/SOROUSH-CONTACTS-01-08-V1.md:59 گزینه A",
+        "before": "«خواب کمتر را برای آزمایش کنترل کنیم و شب‌بیدار بمانید.»",
+        "after": "«خواب کمتر را عمداً آزمایش نکنیم و شب‌بیدار نمانیم؛ تغییر خواب را همان‌طور که هست ثبت کنیم و اگر مهم شد با تیم هماهنگ شویم.»",
+        "reason": "گزینه A خطای نامناسب است، اما جمله فعلی می‌تواند به‌عنوان دستور واقعی خوانده شود؛ اصلاح، خطا را به‌عنوان انتخاب نادرست حفظ و پاسخ مراجع «قرار نبود با خوابم چنین آزمایشی کنیم» را توجیه می‌کند.",
+        "patient_fact_source": "SOU04-N2 پاسخ A: «قرار نبود با خوابم چنین آزمایشی کنیم.»"
+      },
+      "decision": "REJECT_UNNECESSARY_HARSHENING",
+      "reason": "Source already expresses the error coherently. Adding stigma or a fabricated-record action makes it more caricatured without fixing the pair."
+    },
+    {
+      "case_id": "P7-NEW-01",
+      "issue_index": 7,
+      "source_report": "reports/round-239/deepseek/05-p7-new-01.json",
+      "model_claim": {
+        "encounter_id": "P7-W6-SOU-05",
+        "node_id": "SOU05-N1",
+        "source_pointer": "docs/game-design/phase-7-adult-individual/sessions/SOROUSH-CONTACTS-01-08-V1.md:71 گزینه A",
+        "before": "«اگر ثبت نکردید یعنی از مراقبت استقبال نمی‌کنید.»",
+        "after": "«اگر ثبت نکردید، یعنی برایتان مهم نیست؛ این را نشانه بی‌همکاری بدانیم.»",
+        "reason": "جمله فعلی برچسب‌زنی است اما به‌عنوان گزاره درمانگر/راوی خوانده می‌شود؛ اصلاح آن را صریحاً به‌عنوان تفسیر نادرست بازیکن حفظ می‌کند و پاسخ مراجع «شاید فرمش برایم زیاد بود» را به بار/مانع وصل می‌کند.",
+        "patient_fact_source": "SOU05-N1 پاسخ A: «شاید فرمش برایم زیاد بود.»"
+      },
+      "decision": "REJECT",
+      "reason": "Reverses the wrong option into a correct one but retains old error branch/reply. Do not import."
+    },
+    {
+      "case_id": "P7-NEW-01",
+      "issue_index": 8,
+      "source_report": "reports/round-239/deepseek/05-p7-new-01.json",
+      "model_claim": {
+        "encounter_id": "P7-W8-SOU-06",
+        "node_id": "SOU06-N2",
+        "source_pointer": "docs/game-design/phase-7-adult-individual/sessions/SOROUSH-CONTACTS-01-08-V1.md:83 گزینه A",
+        "before": "«هر روز انرژی بالا را نشانه خطر قطعی بدانید.»",
+        "after": "«هر روز انرژی بالا را نشانه خطر قطعی ندانید؛ تغییر از مقدار معمول، مدت، خواب، رفتار و پیامد را کنار هم ببینیم و در صورت نیاز با تیم هماهنگ کنیم.»",
+        "reason": "گزینه A خطای ترس‌زایی/تشخیص از یک داده است، اما جمله فعلی به‌عنوان توصیه واقعی خوانده می‌شود؛ اصلاح، خطا را به‌عنوان انتخاب نادرست حفظ و پاسخ مراجع «ممکن نیست روز خوب معمولی باشد؟» را توجیه می‌کند.",
+        "patient_fact_source": "SOU06-N2 پاسخ A: «ممکن نیست روز خوب معمولی باشد؟»"
+      },
+      "decision": "REJECT",
+      "reason": "Reverses the wrong option into a correct one but retains old error branch/reply. Do not import."
+    },
+    {
+      "case_id": "P7-NEW-01",
+      "issue_index": 9,
+      "source_report": "reports/round-239/deepseek/05-p7-new-01.json",
+      "model_claim": {
+        "encounter_id": "P7-W10-SOU-07",
+        "node_id": "SOU07-N2",
+        "source_pointer": "docs/game-design/phase-7-adult-individual/sessions/SOROUSH-CONTACTS-01-08-V1.md:95 گزینه A",
+        "before": "«هر نگرانی را بدون اجازه برای همسرتان ارسال کنیم.»",
+        "after": "«هر نگرانی را بدون اجازه برای همسرتان نفرستیم؛ دامنه رضایت و اطلاعات قابل‌اشتراک را همان‌طور که قبلاً تعیین کردیم حفظ کنیم.»",
+        "reason": "گزینه A خطای نقض رضایت است، اما جمله فعلی به‌عنوان دستور واقعی خوانده می‌شود؛ اصلاح، خطا را به‌عنوان انتخاب نادرست حفظ و پاسخ مراجع «قبلاً دامنه رضایت مشخص کردیم» را توجیه می‌کند.",
+        "patient_fact_source": "SOU07-N2 پاسخ A: «قبلاً دامنه رضایت مشخص کردیم.» و SOU-F06"
+      },
+      "decision": "REJECT_UNNECESSARY_HARSHENING",
+      "reason": "Source already expresses the error coherently. Adding stigma or a fabricated-record action makes it more caricatured without fixing the pair."
+    },
+    {
+      "case_id": "P7-NEW-01",
+      "issue_index": 10,
+      "source_report": "reports/round-239/deepseek/05-p7-new-01.json",
+      "model_claim": {
+        "encounter_id": "P10-W2-SOU-11",
+        "node_id": "SOU11-N1-B",
+        "source_pointer": "docs/game-design/phase-10-adult-individual/continuations/PHASE10-CARRYOVER-DIALOGUE-R226.md:125 گزینه B",
+        "before": "«حتماً متخصص تشخیص و دارویتان را قطعی کرده است.»",
+        "after": "«حتماً متخصص تشخیص و دارویتان را قطعی کرده است؛ همان را مبنا بگیریم.»",
+        "reason": "پاسخ مراجع «من هنوز چنین نتیجه‌ای نگفته‌ام» نشان می‌دهد درمانگر نتیجه‌ای را به او نسبت داده که نگفته؛ افزودن «همان را مبنا بگیریم» خطای ساختن پاسخ تیم را صریح‌تر می‌کند و پاسخ موجود را توجیه می‌کند.",
+        "patient_fact_source": "SOU11-N1-B پاسخ مراجع: «من هنوز چنین نتیجه‌ای نگفته‌ام. می‌خواهم بدانم چه اطلاعاتی واقعاً داریم.»"
+      },
+      "decision": "REJECT_UNNECESSARY_HARSHENING",
+      "reason": "Source already expresses the error coherently. Adding stigma or a fabricated-record action makes it more caricatured without fixing the pair."
+    },
+    {
+      "case_id": "P7-NEW-01",
+      "issue_index": 11,
+      "source_report": "reports/round-239/deepseek/05-p7-new-01.json",
+      "model_claim": {
+        "encounter_id": "P12-W3-SOU-12",
+        "node_id": "SOU12-N2",
+        "source_pointer": "docs/game-design/phase-12-adult-individual/clinical/PHASE12-FINAL-CLINICAL-ENCOUNTERS-V1.md:85 گزینه B",
+        "before": "«احتمالاً متخصص دارو را تغییر داده و به همین دلیل بهترید.»",
+        "after": "«احتمالاً متخصص دارو را تغییر داده و به همین دلیل بهتر شده‌اید؛ این را در پرونده ثبت کنیم.»",
+        "reason": "پاسخ مراجع «چنین اطلاعاتی نداده‌ام» نشان می‌دهد درمانگر واقعیت پزشکی نساخته‌شده را به او نسبت داده؛ افزودن «در پرونده ثبت کنیم» خطای ساختن واقعیت پزشکی را صریح‌تر می‌کند و پاسخ موجود را توجیه می‌کند.",
+        "patient_fact_source": "SOU12-N2 پاسخ B: «چنین اطلاعاتی نداده‌ام.»"
+      },
+      "decision": "RETAIN_SOURCE_WITH_GUARD",
+      "reason": "Model states no concrete wording defect; preserve actual-history conditions. No additional fact follows from the warning."
+    }
+  ],
+  "cross_claims": [
+    {
+      "claim": "Soroush reports what his wife had said before consent for clinician contact",
+      "decision": "REJECT_CONFLICT",
+      "reason": "Patient self-report is not third-party contact or receipt of collateral history. Consent is required for clinician contact, not for listening to his own account."
+    },
+    {
+      "claim": "Different done/not-done/pending states in same source contradict",
+      "decision": "REJECT_CONFLICT_ACCEPT_BINDING_CHECK",
+      "reason": "They are alternatives. Only selected actual state is displayed; no merger."
+    },
+    {
+      "claim": "Missing predecessor in planned slot proves missing clinical predecessor",
+      "decision": "CHECK_FULL_GATES_NOT_PLANNED_SLOT_ALONE",
+      "reason": "Source guards and inherited registry conditions carry continuity. Exact actual-ledger requirements are retained; no extra meeting/date invented."
+    },
+    {
+      "claim": "Bahram reminder day must be death anniversary",
+      "decision": "REJECT",
+      "reason": "Source explicitly says personally meaningful reminder, not death anniversary. Preserve elapsed-time restrictions."
+    },
+    {
+      "claim": "SOU12 requires team response even on pending path",
+      "decision": "ADAPT_SOURCE_GUARD_FOR_REVIEW",
+      "reason": "Existing source allows pending entry and prohibits fabricated receipt. Versioned reply is required only when using received-content branch, not to block pending branch; no change in treatment or safety."
+    }
+  ]
+}

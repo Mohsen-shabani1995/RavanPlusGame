@@ -1,0 +1,59 @@
+{
+  "cases": [
+    {
+      "case_id": "P3-REF-02",
+      "input_sha256": "bfe49fe8ab0b06ecfd5fac23f2df91d94b611af32fc14b4c6c7280084d99c86b",
+      "ids": [
+        "PAR1",
+        "PAR2",
+        "PAR3",
+        "P4-W2-PAR-06",
+        "P4-W3-PAR-07",
+        "P4-W4-PAR-08",
+        "P4-PAR-ACTIVE-D30",
+        "P4-W6-PAR-09",
+        "P4-W7-PAR-10",
+        "P4-PAR-ACTIVE-D52",
+        "P5-W1-PAR-11",
+        "P5-W2-PAR-12",
+        "P5-W3-PAR-13",
+        "P5-W4-PAR-14",
+        "P6-W1-PAR-15",
+        "P6-W2-PAR-16",
+        "P6-W4-PAR-17",
+        "P6-W6-PAR-18",
+        "P7-W1-PAR-TR1",
+        "P7-W7-PAR-TR2",
+        "P8-W2-PAR-TR3"
+      ]
+    },
+    {
+      "case_id": "P3-NEW-02",
+      "input_sha256": "28e1da5addbf336734548f52f7f64ceec6b9c2cc17b0cf11c4d8642e69ce739f",
+      "ids": [
+        "NEG1",
+        "NEG2",
+        "P4-W3-NEG-03",
+        "P4-W4-NEG-04",
+        "P4-NEG-ACTIVE-D31",
+        "P4-W6-NEG-05",
+        "P4-W8-NEG-06",
+        "P5-W1-NEG-07",
+        "P5-W3-NEG-08",
+        "P6-W1-NEG-09",
+        "P6-W3-NEG-10",
+        "P6-W7-NEG-11",
+        "P7-W4-NEG-12",
+        "P8-W4-NEG-13",
+        "P9-W9-NEG-14",
+        "P10-W9-NEG-15"
+      ]
+    }
+  ],
+  "main_spoken_cards_read": 37,
+  "deduplicated_variant_strings_read": 301,
+  "additional_read": "All supplied P4 practiceFlow objects plus PAR08/D30 NOTPERFORMED cue/choices/replies; early main spoken variants only where printed/model-shard provided, not exhaustive dynamic combinations.",
+  "supervision_source_read": "Selected reasons; source method and case bible read. Not all source SUP reasons independently clinically validated.",
+  "clinical_validation": false,
+  "dynamic_execution_proof": false
+}

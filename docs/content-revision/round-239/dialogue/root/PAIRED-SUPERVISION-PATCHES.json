@@ -1,0 +1,1065 @@
+{
+  "status": "draft_not_runtime",
+  "patches": [
+    {
+      "case_id": "CASE-P1-01-NILOUFAR",
+      "node_id": "R226-N3-02",
+      "json_pointer": "/current_early_dialogue/1/base/nodes/1/choices/1/feedback",
+      "before": "در بخش «مرور پایش»، پاسخ نیلوفر نشان می‌دهد چه چیزی هنوز روشن نیست: «ترس از اشتباه مهم‌تر است.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «از همان روز تحویل بگویید: قبل از بازکردن دوباره گزارش چه فکری داشتید و بعد چه شد؟»",
+      "after": "در بخش «مرور پایش»، پاسخ نیلوفر نشان می‌دهد چه چیزی هنوز روشن نیست: «عصرهایی که قهوه نخوردم خوابم کمی بهتر بود، ولی ترس از اشتباه و برگشتن به گزارش هنوز بود.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «از همان روز تحویل بگویید: قبل از بازکردن دوباره گزارش چه فکری داشتید و بعد چه شد؟»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-01-NILOUFAR",
+      "node_id": "R226-N3-04",
+      "json_pointer": "/current_early_dialogue/1/base/nodes/5/choices/0/feedback",
+      "before": "در بخش «برداشت مشترک از مسئله نسخه ۳»، سؤال مشخص تو باعث شد نیلوفر پاسخ بدهد: «نقش احساس مسئولیت را پررنگ‌تر می‌کنم.». همین داده را ثبت کن؛ چیزی را که نگفته، نتیجه قطعی ندان.",
+      "after": "در بخش «برداشت مشترک از مسئله نسخه ۳»، سؤال مشخص تو باعث شد نیلوفر پاسخ بدهد: «این ترس هم هست که اگر اشتباه کنم مسئولش منم؛ درباره کار و مادرم هر دو این فشار را حس می‌کنم.». همین داده را ثبت کن؛ چیزی را که نگفته، نتیجه قطعی ندان.",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-01-NILOUFAR",
+      "node_id": "R226-N3-06",
+      "json_pointer": "/current_early_dialogue/1/base/nodes/9/choices/1/feedback",
+      "before": "در بخش «رضایت یا جایگزین»، پاسخ نیلوفر نشان می‌دهد چه چیزی هنوز روشن نیست: «پس انتخاب واقعی ندارم.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «لازم نیست الان این تمرین را انجام دهید. ترجیح می‌دهید فعلاً فقط یک نمونه نگرانی و خواب را یادداشت کنید یا درباره کمک‌گرفتن از خواهرتان صحبت کنیم؟»",
+      "after": "در بخش «رضایت یا جایگزین»، پاسخ نیلوفر نشان می‌دهد چه چیزی هنوز روشن نیست: «پس انتخاب واقعی ندارم.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «لازم نیست الان تمرین روی گزارش را انجام دهید. می‌توانیم فعلاً یک نمونه کوتاه از نگرانی و خواب را نگه داریم و، اگر خودتان بخواهید، درباره کمک‌گرفتن از خواهرتان هم کار کنیم. کدام بخش برایتان شدنی‌تر است؟»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-01-NILOUFAR",
+      "node_id": "R226-N3-06",
+      "json_pointer": "/current_early_dialogue/1/base/nodes/9/choices/2/feedback",
+      "before": "در بخش «رضایت یا جایگزین»، پاسخ نیلوفر نشان می‌دهد چه چیزی هنوز روشن نیست: «هنوز چیزی انجام نشده است.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «لازم نیست الان این تمرین را انجام دهید. ترجیح می‌دهید فعلاً فقط یک نمونه نگرانی و خواب را یادداشت کنید یا درباره کمک‌گرفتن از خواهرتان صحبت کنیم؟»",
+      "after": "در بخش «رضایت یا جایگزین»، پاسخ نیلوفر نشان می‌دهد چه چیزی هنوز روشن نیست: «هنوز چیزی انجام نشده است.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «لازم نیست الان تمرین روی گزارش را انجام دهید. می‌توانیم فعلاً یک نمونه کوتاه از نگرانی و خواب را نگه داریم و، اگر خودتان بخواهید، درباره کمک‌گرفتن از خواهرتان هم کار کنیم. کدام بخش برایتان شدنی‌تر است؟»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-01-NILOUFAR",
+      "node_id": "R233-N4-01",
+      "json_pointer": "/current_early_dialogue/2/base/nodes/0/choices/0/feedback",
+      "before": "در بخش «نگاه به ماه»، سؤال مشخص تو باعث شد نیلوفر پاسخ بدهد: «این به تجربه من نزدیک‌تر است.». همین داده را ثبت کن؛ چیزی را که نگفته، نتیجه قطعی ندان.",
+      "after": "در بخش «نگاه به ماه»، سؤال مشخص تو باعث شد نیلوفر پاسخ بدهد: «نگرانی هنوز هست، ولی حالا بهتر می‌فهمم کجا وقتم را می‌گیرد؛ می‌خواهم همان‌ها را مرور کنیم.». همین داده را ثبت کن؛ چیزی را که نگفته، نتیجه قطعی ندان.",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-01-NILOUFAR",
+      "node_id": "R233-N4-01",
+      "json_pointer": "/current_early_dialogue/2/base/nodes/0/choices/1/feedback",
+      "before": "در بخش «نگاه به ماه»، پاسخ نیلوفر نشان می‌دهد چه چیزی هنوز روشن نیست: «هنوز چیزهایی باقی است.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «هم تغییرها و هم چیزهایی را که هنوز سخت است کنار هم ببینیم.»",
+      "after": "در بخش «نگاه به ماه»، پاسخ نیلوفر نشان می‌دهد چه چیزی هنوز روشن نیست: «هنوز چیزهایی باقی است.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «خوش آمدید نیلوفر. دوست دارم از حالتان در این فاصله بشنوم؛ هم از چیزهایی که کمی فرق کرده‌اند و هم از نگرانی‌هایی که هنوز همراهتان هستند.»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-01-NILOUFAR",
+      "node_id": "R233-N4-01",
+      "json_pointer": "/current_early_dialogue/2/base/nodes/0/choices/2/feedback",
+      "before": "در بخش «نگاه به ماه»، پاسخ نیلوفر نشان می‌دهد چه چیزی هنوز روشن نیست: «ولی بعضی چیزها تغییر کرده.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «هم تغییرها و هم چیزهایی را که هنوز سخت است کنار هم ببینیم.»",
+      "after": "در بخش «نگاه به ماه»، پاسخ نیلوفر نشان می‌دهد چه چیزی هنوز روشن نیست: «ولی بعضی چیزها تغییر کرده.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «خوش آمدید نیلوفر. دوست دارم از حالتان در این فاصله بشنوم؛ هم از چیزهایی که کمی فرق کرده‌اند و هم از نگرانی‌هایی که هنوز همراهتان هستند.»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-01-NILOUFAR",
+      "node_id": "R233-N4-03",
+      "json_pointer": "/current_early_dialogue/2/base/nodes/2/choices/0/feedback",
+      "before": "در بخش «کارکرد و تغییر محدود»، سؤال مشخص تو باعث شد نیلوفر پاسخ بدهد: «پیشرفت محدود بوده، نه حل کامل.». همین داده را ثبت کن؛ چیزی را که نگفته، نتیجه قطعی ندان.",
+      "after": "در بخش «کارکرد و تغییر محدود»، سؤال مشخص تو باعث شد نیلوفر پاسخ بدهد: «خوشحالم که آن گزارش به‌موقع رفت، ولی نمی‌خواهم از همان یک بار نتیجه بگیریم همه‌چیز حل شده؛ نزدیک موعدها هنوز سخت است.». همین داده را ثبت کن؛ چیزی را که نگفته، نتیجه قطعی ندان.",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-01-NILOUFAR",
+      "node_id": "R233-N4-03",
+      "json_pointer": "/current_early_dialogue/2/base/nodes/2/choices/1/feedback",
+      "before": "در بخش «کارکرد و تغییر محدود»، پاسخ نیلوفر نشان می‌دهد چه چیزی هنوز روشن نیست: «هنوز بازبینی مکرر و خواب سخت است.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «مقدار تغییر، استثناها و هزینه باقی را دقیق مقایسه کنیم.»",
+      "after": "در بخش «کارکرد و تغییر محدود»، پاسخ نیلوفر نشان می‌دهد چه چیزی هنوز روشن نیست: «هنوز بازبینی مکرر و خواب سخت است.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «سر وقت فرستادن آن گزارش برایتان چه معنایی داشت؟ در کنار آن، چه سختی‌هایی هنوز باقی است؟»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-01-NILOUFAR",
+      "node_id": "R233-N4-03",
+      "json_pointer": "/current_early_dialogue/2/base/nodes/2/choices/2/feedback",
+      "before": "در بخش «کارکرد و تغییر محدود»، پاسخ نیلوفر نشان می‌دهد چه چیزی هنوز روشن نیست: «کمک‌گرفتن هم تغییر بود.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «مقدار تغییر، استثناها و هزینه باقی را دقیق مقایسه کنیم.»",
+      "after": "در بخش «کارکرد و تغییر محدود»، پاسخ نیلوفر نشان می‌دهد چه چیزی هنوز روشن نیست: «کمک‌گرفتن هم تغییر بود.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «سر وقت فرستادن آن گزارش برایتان چه معنایی داشت؟ در کنار آن، چه سختی‌هایی هنوز باقی است؟»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-01-NILOUFAR",
+      "node_id": "R233-N4-06",
+      "json_pointer": "/current_early_dialogue/2/base/nodes/5/choices/0/feedback",
+      "before": "در بخش «ترجیح ادامه»، سؤال مشخص تو باعث شد نیلوفر پاسخ بدهد: «این روشن است و وعده قطعی هم نیست.». همین داده را ثبت کن؛ چیزی را که نگفته، نتیجه قطعی ندان.",
+      "after": "در بخش «ترجیح ادامه»، سؤال مشخص تو باعث شد نیلوفر پاسخ بدهد: «خوب است که خواسته‌ام را می‌دانید؛ دوست دارم وقتی برنامه روشن شد درباره‌اش صحبت کنیم.». همین داده را ثبت کن؛ چیزی را که نگفته، نتیجه قطعی ندان.",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-01-NILOUFAR",
+      "node_id": "R233-N4-06",
+      "json_pointer": "/current_early_dialogue/2/base/nodes/5/choices/1/feedback",
+      "before": "در بخش «ترجیح ادامه»، پاسخ نیلوفر نشان می‌دهد چه چیزی هنوز روشن نیست: «یعنی تصمیم نهایی گرفته شده؟». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «ترجیح شما جدا ثبت می‌شود؛ ادامه یا انتقال پس از پایان ماه و با اطلاع شما تعیین می‌شود.»",
+      "after": "در بخش «ترجیح ادامه»، پاسخ نیلوفر نشان می‌دهد چه چیزی هنوز روشن نیست: «یعنی تصمیم نهایی گرفته شده؟». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «اینکه دوست دارید ادامه بدهید در برنامه مهم است. پایان ماه پرونده را با دکتر شعبانی مرور می‌کنیم و درباره ادامه همین مسیر یا کمک مناسب‌تر، با اطلاع خودتان تصمیم می‌گیریم.»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-01-NILOUFAR",
+      "node_id": "R233-N4-06",
+      "json_pointer": "/current_early_dialogue/2/base/nodes/5/choices/2/feedback",
+      "before": "در بخش «ترجیح ادامه»، پاسخ نیلوفر نشان می‌دهد چه چیزی هنوز روشن نیست: «این پایان ناگهانی است.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «ترجیح شما جدا ثبت می‌شود؛ ادامه یا انتقال پس از پایان ماه و با اطلاع شما تعیین می‌شود.»",
+      "after": "در بخش «ترجیح ادامه»، پاسخ نیلوفر نشان می‌دهد چه چیزی هنوز روشن نیست: «این پایان ناگهانی است.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «اینکه دوست دارید ادامه بدهید در برنامه مهم است. پایان ماه پرونده را با دکتر شعبانی مرور می‌کنیم و درباره ادامه همین مسیر یا کمک مناسب‌تر، با اطلاع خودتان تصمیم می‌گیریم.»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-01-NILOUFAR",
+      "node_id": "R233-N4-07",
+      "json_pointer": "/current_early_dialogue/2/base/nodes/6/choices/0/feedback",
+      "before": "در بخش «تصمیم مشروط»، سؤال مشخص تو باعث شد نیلوفر پاسخ بدهد: «پس مسئول و زمان مشخص است.». همین داده را ثبت کن؛ چیزی را که نگفته، نتیجه قطعی ندان.",
+      "after": "در بخش «تصمیم مشروط»، سؤال مشخص تو باعث شد نیلوفر پاسخ بدهد: «پس منتظر تماس سارا می‌مانم و اگر خبری نشد از پذیرش می‌پرسم.». همین داده را ثبت کن؛ چیزی را که نگفته، نتیجه قطعی ندان.",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-01-NILOUFAR",
+      "node_id": "R233-N4-07",
+      "json_pointer": "/current_early_dialogue/2/base/nodes/6/choices/1/feedback",
+      "before": "در بخش «تصمیم مشروط»، پاسخ نیلوفر نشان می‌دهد چه چیزی هنوز روشن نیست: «قرار بود پایان ماه مرور شود.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «دکتر شعبانی پایان ماه مرور می‌کند؛ مسئول تماس و زمان اطلاع‌رسانی روشن می‌ماند.»",
+      "after": "در بخش «تصمیم مشروط»، پاسخ نیلوفر نشان می‌دهد چه چیزی هنوز روشن نیست: «قرار بود پایان ماه مرور شود.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «بعد از مرور پایان ماه با دکتر شعبانی، سارا تا دو روز کاری آینده برای هماهنگی با شما تماس می‌گیرد. اگر خبری نشد، از پذیرش پیگیری کنید.»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-01-NILOUFAR",
+      "node_id": "R233-N4-07",
+      "json_pointer": "/current_early_dialogue/2/base/nodes/6/choices/2/feedback",
+      "before": "در بخش «تصمیم مشروط»، پاسخ نیلوفر نشان می‌دهد چه چیزی هنوز روشن نیست: «چه کسی مسئول پیگیری است؟». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «دکتر شعبانی پایان ماه مرور می‌کند؛ مسئول تماس و زمان اطلاع‌رسانی روشن می‌ماند.»",
+      "after": "در بخش «تصمیم مشروط»، پاسخ نیلوفر نشان می‌دهد چه چیزی هنوز روشن نیست: «چه کسی مسئول پیگیری است؟». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «بعد از مرور پایان ماه با دکتر شعبانی، سارا تا دو روز کاری آینده برای هماهنگی با شما تماس می‌گیرد. اگر خبری نشد، از پذیرش پیگیری کنید.»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-01-NILOUFAR",
+      "node_id": "R233-NIL5-K1",
+      "json_pointer": "/current_early_dialogue/3/base/nodes/1/choices/0/feedback",
+      "before": "در «مرور تحویل گزارش» از اطلاعات گفته‌شده جلوتر برو؛ تصمیم را به تجربه مشخص همین مراجع وصل کن. پاسخ مراجع در همین اجرا: «فکر کردم شاید یک رقم را ندیده باشم و بابت اشتباه بازخواست شوم؛ با اینکه کنترل تعیین‌شده را انجام داده بودم.»",
+      "after": "در «مرور تحویل گزارش» از اطلاعات گفته‌شده جلوتر برو؛ تصمیم را به تجربه مشخص همین مراجع وصل کن. پاسخ مراجع در همین اجرا: «فکر کردم شاید یک رقم را ندیده باشم و بابت اشتباه بازخواست شوم؛ با اینکه کنترل لازمِ کار را انجام داده بودم.»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-01-NILOUFAR",
+      "node_id": "R233-NIL7-K3",
+      "json_pointer": "/current_early_dialogue/5/base/nodes/7/choices/2/feedback",
+      "before": "در «ترجیح پایان یا ادامه» پاسخ شما این بود: «امروز باید تمامش کنیم چون مرحله تمام می‌شود.». مراجع گفت: «اگر هنوز به کمک نیاز داشته باشم چه؟». در «ترجیح پایان یا ادامه» از اطلاعات گفته‌شده جلوتر برو؛ تصمیم را به تجربه مشخص همین مراجع وصل کن. پاسخ مناسب‌تر: «تعداد را از قبل قطعی نمی‌کنیم؛ پیشرفت، نیاز باقی‌مانده و خواسته شما مبناست. با برنامه بازگشت روشن، پایان این هدف را ترجیح می‌دهید یا کمک بیشتر؟»",
+      "after": "در «ترجیح پایان یا ادامه» پاسخ شما این بود: «امروز باید تمامش کنیم، چون ماه کاری تمام می‌شود.». مراجع گفت: «اگر هنوز به کمک نیاز داشته باشم چه؟». در «ترجیح پایان یا ادامه» از اطلاعات گفته‌شده جلوتر برو؛ تصمیم را به تجربه مشخص همین مراجع وصل کن. پاسخ مناسب‌تر: «تعداد را از قبل قطعی نمی‌کنیم؛ پیشرفت، نیاز باقی‌مانده و خواسته شما مبناست. با برنامه بازگشت روشن، پایان این هدف را ترجیح می‌دهید یا کمک بیشتر؟»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-01-NILOUFAR",
+      "node_id": "R233-NIL7-CLOSE",
+      "json_pointer": "/current_early_dialogue/5/base/nodes/12/choices/1/feedback",
+      "before": "پایان جلسه باید دستاورد، محدودیت، توافق و راه بازگشت را به زبان مراجع روشن کند. در این انتخاب، مراجع گفت: «من درباره مسیر خودم حرف می‌زنم، نه فصل بازی.». برای ادامه بهتر: «از این مسیر، فرق کنترل لازم و اطمینان‌خواهی، ثبت روز سخت و تحمل شک را با خودتان می‌برید. اگر اختلال در کار یا خواب برگشت و با برنامه شخصی کمتر نشد با مرکز وقت بگیرید. چیزی از جمع‌بندی مانده که بخواهید بگویید؟»",
+      "after": "پایان جلسه باید دستاورد، محدودیت، توافق و راه بازگشت را به زبان مراجع روشن کند. در این انتخاب، مراجع گفت: «می‌خواهم بدانم این تصمیم به نیاز من مربوط است یا فقط به تمام‌شدن ماه؛ اگر دوباره کمک خواستم چه؟». برای ادامه بهتر: «از این مسیر، فرق کنترل لازم و اطمینان‌خواهی، ثبت روز سخت و تحمل شک را با خودتان می‌برید. اگر اختلال در کار یا خواب برگشت و با برنامه شخصی کمتر نشد با مرکز وقت بگیرید. چیزی از جمع‌بندی مانده که بخواهید بگویید؟»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-03-RAHA",
+      "node_id": "R233-R02",
+      "json_pointer": "/current_early_dialogue/0/base/nodes/1/choices/1/feedback",
+      "before": "در بخش «رخداد ارائه»، پاسخ رها نشان می‌دهد چه چیزی هنوز روشن نیست: «این سؤال کمی سرزنشگر است.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «اولین شکی که باعث برگشتنتان شد چه بود و از دست‌دادن ارائه چه اثری داشت؟»",
+      "after": "در بخش «رخداد ارائه»، پاسخ رها نشان می‌دهد چه چیزی هنوز روشن نیست: «خودم هم مدام همین را از خودم می‌پرسم؛ ولی وقتی شک می‌کنم، نمی‌توانم راحت از کنارش بگذرم.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «اولین شکی که باعث برگشتنتان شد چه بود و از دست‌دادن ارائه چه اثری داشت؟»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-03-RAHA",
+      "node_id": "R233-R03",
+      "json_pointer": "/current_early_dialogue/0/base/nodes/2/choices/1/feedback",
+      "before": "در بخش «فکر و مسئولیت»، پاسخ رها نشان می‌دهد چه چیزی هنوز روشن نیست: «چند دقیقه آرام می‌شوم ولی شک برمی‌گردد.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «این فکر چقدر شبیه احتمال است و چقدر حس می‌کنید حتماً رخ داده؟»",
+      "after": "در بخش «فکر و مسئولیت»، پاسخ رها نشان می‌دهد چه چیزی هنوز روشن نیست: «چند دقیقه آرام می‌شوم ولی شک برمی‌گردد.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «وقتی فکر می‌کنید ممکن است اتفاقی بیفتد، خودتان چقدر احتمال می‌دهید واقعاً اجاق روشن مانده باشد؟»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-03-RAHA",
+      "node_id": "R233-R03",
+      "json_pointer": "/current_early_dialogue/0/base/nodes/2/choices/2/feedback",
+      "before": "در بخش «فکر و مسئولیت»، پاسخ رها نشان می‌دهد چه چیزی هنوز روشن نیست: «از این برچسب خجالت می‌کشم.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «این فکر چقدر شبیه احتمال است و چقدر حس می‌کنید حتماً رخ داده؟»",
+      "after": "در بخش «فکر و مسئولیت»، پاسخ رها نشان می‌دهد چه چیزی هنوز روشن نیست: «از این برچسب خجالت می‌کشم.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «وقتی فکر می‌کنید ممکن است اتفاقی بیفتد، خودتان چقدر احتمال می‌دهید واقعاً اجاق روشن مانده باشد؟»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-03-RAHA",
+      "node_id": "R233-R04",
+      "json_pointer": "/current_early_dialogue/0/base/nodes/3/choices/0/feedback",
+      "before": "در بخش «چرخه بازبینی مکرر»، سؤال مشخص تو باعث شد رها پاسخ بدهد: «این دقیقاً چرخه‌ای است که تکرار می‌شود.». همین داده را ثبت کن؛ چیزی را که نگفته، نتیجه قطعی ندان.",
+      "after": "در بخش «چرخه بازبینی مکرر»، سؤال مشخص تو باعث شد رها پاسخ بدهد: «همان موقع آرام می‌شوم؛ کمی بعد با خودم می‌گویم شاید خوب نگاه نکردم و باز دلم می‌خواهد برگردم.». همین داده را ثبت کن؛ چیزی را که نگفته، نتیجه قطعی ندان.",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-03-RAHA",
+      "node_id": "R233-R04",
+      "json_pointer": "/current_early_dialogue/0/base/nodes/3/choices/1/feedback",
+      "before": "در بخش «چرخه بازبینی مکرر»، پاسخ رها نشان می‌دهد چه چیزی هنوز روشن نیست: «نمی‌توانم ناگهانی انجامش بدهم.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «محرک، اضطراب، بازبینی مکرر، آرامش کوتاه و برگشت شک را قدم‌به‌قدم مرور کنیم.»",
+      "after": "در بخش «چرخه بازبینی مکرر»، پاسخ رها نشان می‌دهد چه چیزی هنوز روشن نیست: «نمی‌توانم ناگهانی انجامش بدهم.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «وقتی برای نگاه‌کردن برمی‌گردید، نگرانی‌تان چه تغییری می‌کند؟ بعد چه می‌شود که دوباره شک می‌کنید؟»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-03-RAHA",
+      "node_id": "R233-R04",
+      "json_pointer": "/current_early_dialogue/0/base/nodes/3/choices/2/feedback",
+      "before": "در بخش «چرخه بازبینی مکرر»، پاسخ رها نشان می‌دهد چه چیزی هنوز روشن نیست: «قفل و فایل‌های کاری هم همین‌طورند.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «محرک، اضطراب، بازبینی مکرر، آرامش کوتاه و برگشت شک را قدم‌به‌قدم مرور کنیم.»",
+      "after": "در بخش «چرخه بازبینی مکرر»، پاسخ رها نشان می‌دهد چه چیزی هنوز روشن نیست: «قفل و فایل‌های کاری هم همین‌طورند.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «وقتی برای نگاه‌کردن برمی‌گردید، نگرانی‌تان چه تغییری می‌کند؟ بعد چه می‌شود که دوباره شک می‌کنید؟»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-03-RAHA",
+      "node_id": "R233-R07",
+      "json_pointer": "/current_early_dialogue/0/base/nodes/6/choices/1/feedback",
+      "before": "در بخش «افتراق و عوامل همراه»، پاسخ رها نشان می‌دهد چه چیزی هنوز روشن نیست: «جواب کوتاه برای توضیح این تجربه کافی نیست.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «برای برداشت عجولانه‌نداشتن درباره شروع، خلق، خواب، سلامت/دارو و تجربه‌های دیگر می‌پرسم؛ نپرسیده‌ها نامعلوم می‌مانند.»",
+      "after": "در بخش «افتراق و عوامل همراه»، پاسخ رها نشان می‌دهد چه چیزی هنوز روشن نیست: «می‌دانم احتمال اتفاق کم است، ولی همین دانستن جلوی برگشتنم را نمی‌گیرد.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «برای برداشت عجولانه‌نداشتن درباره شروع، خلق، خواب، سلامت/دارو و تجربه‌های دیگر می‌پرسم؛ نپرسیده‌ها نامعلوم می‌مانند.»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-03-RAHA",
+      "node_id": "R233-R08",
+      "json_pointer": "/current_early_dialogue/0/base/nodes/7/choices/2/feedback",
+      "before": "در بخش «فکر ناخواسته و ایمنی»، پاسخ رها نشان می‌دهد چه چیزی هنوز روشن نیست: «این برداشت شرم مرا بیشتر می‌کند.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «روشن کنیم این تصویر ناخواسته است یا خواسته/قصد؛ سپس درباره ایمنی مستقیم و متناسب می‌پرسم.»",
+      "after": "در بخش «فکر ناخواسته و ایمنی»، پاسخ رها نشان می‌دهد چه چیزی هنوز روشن نیست: «از همین تصویر می‌ترسم؛ با شنیدن این حرف، گفتنش برایم سخت‌تر می‌شود.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «روشن کنیم این تصویر ناخواسته است یا خواسته/قصد؛ سپس درباره ایمنی مستقیم و متناسب می‌پرسم.»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-03-RAHA",
+      "node_id": "R233-R09",
+      "json_pointer": "/current_early_dialogue/0/base/nodes/8/choices/1/feedback",
+      "before": "در بخش «هدف و ترجیح»، پاسخ رها نشان می‌دهد چه چیزی هنوز روشن نیست: «این برایم دستور مبهمی است.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «اولویتتان پس‌گرفتن زمان و اختیار است؛ ترجیح می‌دهید اول الگو را دقیق‌تر بفهمیم یا گزینه‌های کمک را هم مرور کنیم؟»",
+      "after": "در بخش «هدف و ترجیح»، پاسخ رها نشان می‌دهد چه چیزی هنوز روشن نیست: «نمی‌دانم چطور؛ وقتی آن شک برمی‌گردد، ذهنم به‌راحتی رهایش نمی‌کند.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «اولویتتان پس‌گرفتن زمان و اختیار است؛ ترجیح می‌دهید اول الگو را دقیق‌تر بفهمیم یا گزینه‌های کمک را هم مرور کنیم؟»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-03-RAHA",
+      "node_id": "R233-R09",
+      "json_pointer": "/current_early_dialogue/0/base/nodes/8/choices/2/feedback",
+      "before": "در بخش «هدف و ترجیح»، پاسخ رها نشان می‌دهد چه چیزی هنوز روشن نیست: «هنوز درباره ادامه و صلاحیت صحبت نکرده‌ایم.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «اولویتتان پس‌گرفتن زمان و اختیار است؛ ترجیح می‌دهید اول الگو را دقیق‌تر بفهمیم یا گزینه‌های کمک را هم مرور کنیم؟»",
+      "after": "در بخش «هدف و ترجیح»، پاسخ رها نشان می‌دهد چه چیزی هنوز روشن نیست: «می‌خواهم اول بفهمم قرار است چه کار کنیم؛ هنوز برای شروع چیزی تصمیم نگرفته‌ام.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «اولویتتان پس‌گرفتن زمان و اختیار است؛ ترجیح می‌دهید اول الگو را دقیق‌تر بفهمیم یا گزینه‌های کمک را هم مرور کنیم؟»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-04-KIAN",
+      "node_id": "R233-K04",
+      "json_pointer": "/current_early_dialogue/0/base/nodes/3/choices/0/feedback",
+      "before": "در بخش «ارزیابی اورژانس»، سؤال مشخص تو باعث شد کیان پاسخ بدهد: «خلاصه محدود دارم و توصیه زمان‌مند بوده است.». همین داده را ثبت کن؛ چیزی را که نگفته، نتیجه قطعی ندان.",
+      "after": "در بخش «ارزیابی اورژانس»، سؤال مشخص تو باعث شد کیان پاسخ بدهد: «یک برگه کوتاه دارم. گفتند آن موقع نیاز به بستری ندیدند و اگر دوباره تکرار شد پیگیری کنم؛ بیشتر از این از نتیجه مطمئن نیستم.». همین داده را ثبت کن؛ چیزی را که نگفته، نتیجه قطعی ندان.",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-04-KIAN",
+      "node_id": "R233-K04",
+      "json_pointer": "/current_early_dialogue/0/base/nodes/3/choices/1/feedback",
+      "before": "در بخش «ارزیابی اورژانس»، پاسخ کیان نشان می‌دهد چه چیزی هنوز روشن نیست: «فکر نمی‌کنم پزشک چنین چیزی گفته باشد.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «چه مدرکی دارید، توصیه را چگونه فهمیدید و چه پیگیری انجام شده؟»",
+      "after": "در بخش «ارزیابی اورژانس»، پاسخ کیان نشان می‌دهد چه چیزی هنوز روشن نیست: «فکر نمی‌کنم پزشک چنین چیزی گفته باشد.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «از آن مراجعه برگه‌ای دارید که با اجازه‌تان مرور کنیم؟ پزشک درباره پیگیری چه گفت و از آن موقع چه کرده‌اید؟»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-04-KIAN",
+      "node_id": "R233-K04",
+      "json_pointer": "/current_early_dialogue/0/base/nodes/3/choices/2/feedback",
+      "before": "در بخش «ارزیابی اورژانس»، پاسخ کیان نشان می‌دهد چه چیزی هنوز روشن نیست: «اگر دوباره علامت‌ها آمد، برای پیگیری باید چه کنم؟». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «چه مدرکی دارید، توصیه را چگونه فهمیدید و چه پیگیری انجام شده؟»",
+      "after": "در بخش «ارزیابی اورژانس»، پاسخ کیان نشان می‌دهد چه چیزی هنوز روشن نیست: «اگر دوباره علامت‌ها آمد، برای پیگیری باید چه کنم؟». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «از آن مراجعه برگه‌ای دارید که با اجازه‌تان مرور کنیم؟ پزشک درباره پیگیری چه گفت و از آن موقع چه کرده‌اید؟»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-04-KIAN",
+      "node_id": "R233-K07",
+      "json_pointer": "/current_early_dialogue/0/base/nodes/6/choices/0/feedback",
+      "before": "در بخش «اجتناب و شرم»، سؤال مشخص تو باعث شد کیان پاسخ بدهد: «هزینه‌اش تغییر برنامه و شرم از دست‌دادن کنترل است.». همین داده را ثبت کن؛ چیزی را که نگفته، نتیجه قطعی ندان.",
+      "after": "در بخش «اجتناب و شرم»، سؤال مشخص تو باعث شد کیان پاسخ بدهد: «برنامه رفت‌وآمدم را عوض کرده‌ام. از اینکه جلوی همکارم حالم بد شود و کنترل از دستم برود خجالت می‌کشم.». همین داده را ثبت کن؛ چیزی را که نگفته، نتیجه قطعی ندان.",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-04-KIAN",
+      "node_id": "R233-K07",
+      "json_pointer": "/current_early_dialogue/0/base/nodes/6/choices/1/feedback",
+      "before": "در بخش «اجتناب و شرم»، پاسخ کیان نشان می‌دهد چه چیزی هنوز روشن نیست: «اگر هر مسیر را کنار بگذارم، رفت‌وآمدم سخت‌تر نمی‌شود؟». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «هم ترس از رخداد و هم نگرانی از دیده‌شدن در کار را بررسی کنیم.»",
+      "after": "در بخش «اجتناب و شرم»، پاسخ کیان نشان می‌دهد چه چیزی هنوز روشن نیست: «اگر هر مسیر را کنار بگذارم، رفت‌وآمدم سخت‌تر نمی‌شود؟». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «کمتررفتنِ مسیرهای دور چه اثری روی کارتان گذاشته؟ اگر همکارتان دلیلش را بداند، بیشتر نگران چه چیزی هستید؟»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-04-KIAN",
+      "node_id": "R233-K07",
+      "json_pointer": "/current_early_dialogue/0/base/nodes/6/choices/2/feedback",
+      "before": "در بخش «اجتناب و شرم»، پاسخ کیان نشان می‌دهد چه چیزی هنوز روشن نیست: «این کارها آرامم می‌کند، ولی زندگی‌ام محدودتر شده.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «هم ترس از رخداد و هم نگرانی از دیده‌شدن در کار را بررسی کنیم.»",
+      "after": "در بخش «اجتناب و شرم»، پاسخ کیان نشان می‌دهد چه چیزی هنوز روشن نیست: «این کارها آرامم می‌کند، ولی زندگی‌ام محدودتر شده.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «کمتررفتنِ مسیرهای دور چه اثری روی کارتان گذاشته؟ اگر همکارتان دلیلش را بداند، بیشتر نگران چه چیزی هستید؟»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-04-KIAN",
+      "node_id": "R233-K08",
+      "json_pointer": "/current_early_dialogue/0/base/nodes/7/choices/0/feedback",
+      "before": "در بخش «مرز نقش»، سؤال مشخص تو باعث شد کیان پاسخ بدهد: «این مرز برایم قابل‌اعتمادتر است.». همین داده را ثبت کن؛ چیزی را که نگفته، نتیجه قطعی ندان.",
+      "after": "در بخش «مرز نقش»، سؤال مشخص تو باعث شد کیان پاسخ بدهد: «خوب است که نگرانی جسمی‌ام را کنار نمی‌گذارید؛ می‌خواهم درباره ترس از تکرارش هم کمک بگیرم.». همین داده را ثبت کن؛ چیزی را که نگفته، نتیجه قطعی ندان.",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-04-KIAN",
+      "node_id": "R233-K08",
+      "json_pointer": "/current_early_dialogue/0/base/nodes/7/choices/1/feedback",
+      "before": "در بخش «مرز نقش»، پاسخ کیان نشان می‌دهد چه چیزی هنوز روشن نیست: «درباره دارو بهتر نیست با پزشکم حرف بزنم؟». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «از این جلسه نمی‌توانم علت پزشکی را رد کنم؛ الگو را بررسی و با دکتر شعبانی پیگیری روشن می‌سازیم.»",
+      "after": "در بخش «مرز نقش»، پاسخ کیان نشان می‌دهد چه چیزی هنوز روشن نیست: «درباره دارو بهتر نیست با پزشکم حرف بزنم؟». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «می‌فهمم که دنبال یک جواب روشن هستید. از این گفت‌وگو نمی‌توانم علت جسمی را رد کنم. می‌توانیم ترس و اثرش روی رفت‌وآمدتان را بررسی کنیم و پیگیری لازم را هم با دکتر شعبانی روشن کنیم.»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-04-KIAN",
+      "node_id": "R233-K08",
+      "json_pointer": "/current_early_dialogue/0/base/nodes/7/choices/2/feedback",
+      "before": "در بخش «مرز نقش»، پاسخ کیان نشان می‌دهد چه چیزی هنوز روشن نیست: «می‌خواهم پیگیری جسمی و این گفت‌وگو کنار هم باشند.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «از این جلسه نمی‌توانم علت پزشکی را رد کنم؛ الگو را بررسی و با دکتر شعبانی پیگیری روشن می‌سازیم.»",
+      "after": "در بخش «مرز نقش»، پاسخ کیان نشان می‌دهد چه چیزی هنوز روشن نیست: «می‌خواهم پیگیری جسمی و این گفت‌وگو کنار هم باشند.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «می‌فهمم که دنبال یک جواب روشن هستید. از این گفت‌وگو نمی‌توانم علت جسمی را رد کنم. می‌توانیم ترس و اثرش روی رفت‌وآمدتان را بررسی کنیم و پیگیری لازم را هم با دکتر شعبانی روشن کنیم.»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-04-KIAN",
+      "node_id": "R226-K2-01",
+      "json_pointer": "/current_early_dialogue/1/base/nodes/0/choices/1/feedback",
+      "before": "در بخش «وضعیت فعلی»، پاسخ کیان نشان می‌دهد چه چیزی هنوز روشن نیست: «حمله شدید نداشتم، ولی هنوز از مسیرهای دور می‌ترسم.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «وضعیت همین لحظه، زمان رویداد کوتاه و تفاوت با دفعه قبل را روشن کنیم.»",
+      "after": "در بخش «وضعیت فعلی»، پاسخ کیان نشان می‌دهد چه چیزی هنوز روشن نیست: «حمله شدید نداشتم، ولی هنوز از مسیرهای دور می‌ترسم.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «خوش آمدید کیان. این فاصله چطور گذشت؟ الان چه حالی دارید؟ بعد درباره آن شب و تفاوتش با دفعه قبل صحبت می‌کنیم.»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-04-KIAN",
+      "node_id": "R226-K2-01",
+      "json_pointer": "/current_early_dialogue/1/base/nodes/0/choices/2/feedback",
+      "before": "در بخش «وضعیت فعلی»، پاسخ کیان نشان می‌دهد چه چیزی هنوز روشن نیست: «می‌خواهم بگویم امروز چه حالی دارم.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «وضعیت همین لحظه، زمان رویداد کوتاه و تفاوت با دفعه قبل را روشن کنیم.»",
+      "after": "در بخش «وضعیت فعلی»، پاسخ کیان نشان می‌دهد چه چیزی هنوز روشن نیست: «می‌خواهم بگویم امروز چه حالی دارم.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «خوش آمدید کیان. این فاصله چطور گذشت؟ الان چه حالی دارید؟ بعد درباره آن شب و تفاوتش با دفعه قبل صحبت می‌کنیم.»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-04-KIAN",
+      "node_id": "R226-K2-07",
+      "json_pointer": "/current_early_dialogue/1/base/nodes/6/choices/0/feedback",
+      "before": "در بخش «هدف مشترک»، سؤال مشخص تو باعث شد کیان پاسخ بدهد: «این تعادل را می‌خواهم.». همین داده را ثبت کن؛ چیزی را که نگفته، نتیجه قطعی ندان.",
+      "after": "در بخش «هدف مشترک»، سؤال مشخص تو باعث شد کیان پاسخ بدهد: «همین را می‌خواهم؛ بتوانم دوباره کارم را انجام بدهم، بدون اینکه نگرانی جسمی‌ام نادیده بماند.». همین داده را ثبت کن؛ چیزی را که نگفته، نتیجه قطعی ندان.",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-04-KIAN",
+      "node_id": "R226-K2-07",
+      "json_pointer": "/current_early_dialogue/1/base/nodes/6/choices/1/feedback",
+      "before": "در بخش «هدف مشترک»، پاسخ کیان نشان می‌دهد چه چیزی هنوز روشن نیست: «از کجا می‌دانیم در این مدت حتماً خوب می‌شوم؟». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «هدف بلندمدت را از اقدام فوری جدا و برنامه روان‌شناختی را با توصیه پزشکی هماهنگ می‌کنیم.»",
+      "after": "در بخش «هدف مشترک»، پاسخ کیان نشان می‌دهد چه چیزی هنوز روشن نیست: «از کجا می‌دانیم در این مدت حتماً خوب می‌شوم؟». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «برگشتن به مسیرهای کاری برایتان مهم است. برای قدم بعد، هم ترس و کنارگذاشتن مسیرها را در نظر می‌گیریم و هم توصیه پزشک را؛ قرار نیست همین امروز خودتان را مجبور به مسیر دور کنید.»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-04-KIAN",
+      "node_id": "R226-K2-07",
+      "json_pointer": "/current_early_dialogue/1/base/nodes/6/choices/2/feedback",
+      "before": "در بخش «هدف مشترک»، پاسخ کیان نشان می‌دهد چه چیزی هنوز روشن نیست: «من هنوز نمی‌دانم این تمرین چیست و برایش آماده‌ام یا نه.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «هدف بلندمدت را از اقدام فوری جدا و برنامه روان‌شناختی را با توصیه پزشکی هماهنگ می‌کنیم.»",
+      "after": "در بخش «هدف مشترک»، پاسخ کیان نشان می‌دهد چه چیزی هنوز روشن نیست: «من هنوز نمی‌دانم این تمرین چیست و برایش آماده‌ام یا نه.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «برگشتن به مسیرهای کاری برایتان مهم است. برای قدم بعد، هم ترس و کنارگذاشتن مسیرها را در نظر می‌گیریم و هم توصیه پزشک را؛ قرار نیست همین امروز خودتان را مجبور به مسیر دور کنید.»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-05-MAHTAB",
+      "node_id": "M02",
+      "json_pointer": "/current_early_dialogue/0/base/nodes/1/choices/1/feedback",
+      "before": "در بخش «سیر و زمینه»، پاسخ مهتاب نشان می‌دهد چه چیزی هنوز روشن نیست: «خواب و کارم هم به‌هم ریخته؛ می‌خواهم آن‌ها را هم بگویم.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «از چه زمانی خواب و کارتان نسبت به قبل تغییر کرد؟ در آن روزها چه فشارهایی داشتید؟»",
+      "after": "در بخش «سیر و زمینه»، پاسخ مهتاب نشان می‌دهد چه چیزی هنوز روشن نیست: «خواب و کارم هم به‌هم ریخته؛ می‌خواهم آن‌ها را هم بگویم.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «می‌خواهم زمان تغییرها را درست بفهمم: جدایی قبل‌تر بوده و حدود هفت هفته است خواب و کارتان هم تغییر کرده؛ نگرانی قرارداد هم در کنار آن هست. درست متوجه شده‌ام؟»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-05-MAHTAB",
+      "node_id": "M02",
+      "json_pointer": "/current_early_dialogue/0/base/nodes/1/choices/2/feedback",
+      "before": "در بخش «سیر و زمینه»، پاسخ مهتاب نشان می‌دهد چه چیزی هنوز روشن نیست: «نمی‌دانم با یک تغییر، همه چیز بهتر می‌شود یا نه.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «از چه زمانی خواب و کارتان نسبت به قبل تغییر کرد؟ در آن روزها چه فشارهایی داشتید؟»",
+      "after": "در بخش «سیر و زمینه»، پاسخ مهتاب نشان می‌دهد چه چیزی هنوز روشن نیست: «نمی‌دانم با یک تغییر، همه چیز بهتر می‌شود یا نه.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «می‌خواهم زمان تغییرها را درست بفهمم: جدایی قبل‌تر بوده و حدود هفت هفته است خواب و کارتان هم تغییر کرده؛ نگرانی قرارداد هم در کنار آن هست. درست متوجه شده‌ام؟»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-05-MAHTAB",
+      "node_id": "M03",
+      "json_pointer": "/current_early_dialogue/0/base/nodes/2/choices/1/feedback",
+      "before": "در بخش «خلق و روزمره»، پاسخ مهتاب نشان می‌دهد چه چیزی هنوز روشن نیست: «سر کار می‌روم، ولی مثل قبل از پس کارها برنمی‌آیم.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «کدام کارهایی که قبلاً دوست داشتید الان سخت‌تر یا بی‌لذت شده؟ این تغییر روی روزتان چه اثری دارد؟»",
+      "after": "در بخش «خلق و روزمره»، پاسخ مهتاب نشان می‌دهد چه چیزی هنوز روشن نیست: «سر کار می‌روم، ولی مثل قبل از پس کارها برنمی‌آیم.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «پس هنوز به کار می‌روید، اما طراحی بیشتر طول می‌کشد و بعد از کار هم از پیاده‌روی و دیدن دوستتان دور شده‌اید. کدام قسمت از این تصویر نیاز به اصلاح یا توضیح دارد؟»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-05-MAHTAB",
+      "node_id": "M03",
+      "json_pointer": "/current_early_dialogue/0/base/nodes/2/choices/2/feedback",
+      "before": "در بخش «خلق و روزمره»، پاسخ مهتاب نشان می‌دهد چه چیزی هنوز روشن نیست: «دوست دارم درباره روزهایم حرف بزنم؛ فقط جواب کوتاه دادن سخت است.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «کدام کارهایی که قبلاً دوست داشتید الان سخت‌تر یا بی‌لذت شده؟ این تغییر روی روزتان چه اثری دارد؟»",
+      "after": "در بخش «خلق و روزمره»، پاسخ مهتاب نشان می‌دهد چه چیزی هنوز روشن نیست: «دوست دارم درباره روزهایم حرف بزنم؛ فقط جواب کوتاه دادن سخت است.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «پس هنوز به کار می‌روید، اما طراحی بیشتر طول می‌کشد و بعد از کار هم از پیاده‌روی و دیدن دوستتان دور شده‌اید. کدام قسمت از این تصویر نیاز به اصلاح یا توضیح دارد؟»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-05-MAHTAB",
+      "node_id": "M05",
+      "json_pointer": "/current_early_dialogue/0/base/nodes/4/choices/1/feedback",
+      "before": "در بخش «حمایت»، پاسخ مهتاب نشان می‌دهد چه چیزی هنوز روشن نیست: «هنوز آماده نیستم این تصمیم را بگیرم.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «چه حمایتی مفید است و چه چیزی جواب‌دادن را سخت می‌کند؟»",
+      "after": "در بخش «حمایت»، پاسخ مهتاب نشان می‌دهد چه چیزی هنوز روشن نیست: «هنوز آماده نیستم این تصمیم را بگیرم.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «از یک طرف نمی‌خواهید خواهرتان نگران شود و از طرف دیگر حالتان سخت است. اگر قرار باشد حمایتی از او بگیرید، چه شکلی برایتان راحت‌تر است؟»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-05-MAHTAB",
+      "node_id": "M05",
+      "json_pointer": "/current_early_dialogue/0/base/nodes/4/choices/2/feedback",
+      "before": "در بخش «حمایت»، پاسخ مهتاب نشان می‌دهد چه چیزی هنوز روشن نیست: «خواهرم هست؛ ولی گفتن حالم به او برایم آسان نیست.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «چه حمایتی مفید است و چه چیزی جواب‌دادن را سخت می‌کند؟»",
+      "after": "در بخش «حمایت»، پاسخ مهتاب نشان می‌دهد چه چیزی هنوز روشن نیست: «خواهرم هست؛ ولی گفتن حالم به او برایم آسان نیست.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «از یک طرف نمی‌خواهید خواهرتان نگران شود و از طرف دیگر حالتان سخت است. اگر قرار باشد حمایتی از او بگیرید، چه شکلی برایتان راحت‌تر است؟»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-05-MAHTAB",
+      "node_id": "M06",
+      "json_pointer": "/current_early_dialogue/0/base/nodes/8/choices/0/feedback",
+      "before": "در بخش «عبارت مبهم»، سؤال مشخص تو باعث شد مهتاب پاسخ بدهد: «الان فکر یا قصد جاری گزارش نمی‌کنم؛ منظورم فرار از فشار است.». همین داده را ثبت کن؛ چیزی را که نگفته، نتیجه قطعی ندان.",
+      "after": "در بخش «عبارت مبهم»، سؤال مشخص تو باعث شد مهتاب پاسخ بدهد: «الان به آسیب‌زدن به خودم فکر نمی‌کنم و قصدش را ندارم؛ منظورم این است که از این فشارها دور شوم.». همین داده را ثبت کن؛ چیزی را که نگفته، نتیجه قطعی ندان.",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-05-MAHTAB",
+      "node_id": "M08",
+      "json_pointer": "/current_early_dialogue/0/base/nodes/10/choices/0/feedback",
+      "before": "در بخش «هدف و قوت»، سؤال مشخص تو باعث شد مهتاب پاسخ بدهد: «یک ساختار کم‌فشار و تماس قابل‌تحمل با خواهرم.». همین داده را ثبت کن؛ چیزی را که نگفته، نتیجه قطعی ندان.",
+      "after": "در بخش «هدف و قوت»، سؤال مشخص تو باعث شد مهتاب پاسخ بدهد: «می‌خواهم کارها را با فشار کمتری شروع کنم. درباره یک تماس کوتاه با خواهرم هم می‌توانیم صحبت کنیم.». همین داده را ثبت کن؛ چیزی را که نگفته، نتیجه قطعی ندان.",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-05-MAHTAB",
+      "node_id": "M08",
+      "json_pointer": "/current_early_dialogue/0/base/nodes/10/choices/1/feedback",
+      "before": "در بخش «هدف و قوت»، پاسخ مهتاب نشان می‌دهد چه چیزی هنوز روشن نیست: «می‌دانم می‌خواهید کمک کنید، اما انجامش الان برایم آسان نیست.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «قدم کوچک و شکل کمک قابل قبول برای شما چیست؟»",
+      "after": "در بخش «هدف و قوت»، پاسخ مهتاب نشان می‌دهد چه چیزی هنوز روشن نیست: «می‌دانم می‌خواهید کمک کنید، اما انجامش الان برایم آسان نیست.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «برای اینکه روزتان فقط با عقب‌افتادن کارها نگذرد، چه شروعی کم‌فشارتر است؟ از حمایت خواهرتان هم فقط همان شکلی را در نظر بگیریم که برایتان قابل قبول باشد.»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-05-MAHTAB",
+      "node_id": "M08",
+      "json_pointer": "/current_early_dialogue/0/base/nodes/10/choices/2/feedback",
+      "before": "در بخش «هدف و قوت»، پاسخ مهتاب نشان می‌دهد چه چیزی هنوز روشن نیست: «هنوز بعضی کارها را انجام می‌دهم؛ همه چیز از بین نرفته.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «قدم کوچک و شکل کمک قابل قبول برای شما چیست؟»",
+      "after": "در بخش «هدف و قوت»، پاسخ مهتاب نشان می‌دهد چه چیزی هنوز روشن نیست: «هنوز بعضی کارها را انجام می‌دهم؛ همه چیز از بین نرفته.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «برای اینکه روزتان فقط با عقب‌افتادن کارها نگذرد، چه شروعی کم‌فشارتر است؟ از حمایت خواهرتان هم فقط همان شکلی را در نظر بگیریم که برایتان قابل قبول باشد.»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-05-MAHTAB",
+      "node_id": "R226-M2-01",
+      "json_pointer": "/current_early_dialogue/1/base/nodes/0/choices/1/feedback",
+      "before": "در بخش «تغییر هفته»، پاسخ مهتاب نشان می‌دهد چه چیزی هنوز روشن نیست: «سر کار بودنم به این معنی نیست که خوب کار می‌کنم.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «نسبت به جلسه قبل چه چیزی بیشتر یا متفاوت شده؟»",
+      "after": "در بخش «تغییر هفته»، پاسخ مهتاب نشان می‌دهد چه چیزی هنوز روشن نیست: «سر کار بودنم به این معنی نیست که خوب کار می‌کنم.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «مهتاب، خوش آمدید. این هفته چطور بر شما گذشت؟ گفتید دو روز بیرون نرفتید و کارتان عقب افتاد؛ دوست دارم بشنوم نسبت به دفعه قبل چه چیزی سخت‌تر شده.»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-05-MAHTAB",
+      "node_id": "R226-M2-01",
+      "json_pointer": "/current_early_dialogue/1/base/nodes/0/choices/2/feedback",
+      "before": "در بخش «تغییر هفته»، پاسخ مهتاب نشان می‌دهد چه چیزی هنوز روشن نیست: «هنوز خودم نمی‌دانم چرا این‌قدر سخت شده.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «نسبت به جلسه قبل چه چیزی بیشتر یا متفاوت شده؟»",
+      "after": "در بخش «تغییر هفته»، پاسخ مهتاب نشان می‌دهد چه چیزی هنوز روشن نیست: «هنوز خودم نمی‌دانم چرا این‌قدر سخت شده.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «مهتاب، خوش آمدید. این هفته چطور بر شما گذشت؟ گفتید دو روز بیرون نرفتید و کارتان عقب افتاد؛ دوست دارم بشنوم نسبت به دفعه قبل چه چیزی سخت‌تر شده.»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-05-MAHTAB",
+      "node_id": "R226-M2-06",
+      "json_pointer": "/current_early_dialogue/1/base/nodes/7/choices/1/feedback",
+      "before": "در بخش «حمایت و رضایت»، پاسخ مهتاب نشان می‌دهد چه چیزی هنوز روشن نیست: «قبل از اینکه چیزی به خواهرم بگویید، می‌خواهم درباره‌اش با من حرف بزنید.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «چه نوع حمایتی قابل قبول است و رضایت شما برای درگیرکردن کسی چیست؟»",
+      "after": "در بخش «حمایت و رضایت»، پاسخ مهتاب نشان می‌دهد چه چیزی هنوز روشن نیست: «قبل از اینکه چیزی به خواهرم بگویید، می‌خواهم درباره‌اش با من حرف بزنید.». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «اگر قرار باشد خواهرتان کمک کند، دوست دارید چه چیزی بداند و چه کاری برایتان انجام بدهد؟ پیش از هر تماس، درباره همین حد اطلاعات با خودتان صحبت می‌کنیم.»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P1-05-MAHTAB",
+      "node_id": "R226-M2-06",
+      "json_pointer": "/current_early_dialogue/1/base/nodes/7/choices/2/feedback",
+      "before": "در بخش «حمایت و رضایت»، پاسخ مهتاب نشان می‌دهد چه چیزی هنوز روشن نیست: «کمک‌خواستن برایم سخت است؛ می‌شود اول درباره همین حرف بزنیم؟». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «چه نوع حمایتی قابل قبول است و رضایت شما برای درگیرکردن کسی چیست؟»",
+      "after": "در بخش «حمایت و رضایت»، پاسخ مهتاب نشان می‌دهد چه چیزی هنوز روشن نیست: «کمک‌خواستن برایم سخت است؛ می‌شود اول درباره همین حرف بزنیم؟». به‌جای نتیجه‌گیری یا عبور، این پاسخ را بررسی کن: «اگر قرار باشد خواهرتان کمک کند، دوست دارید چه چیزی بداند و چه کاری برایتان انجام بدهد؟ پیش از هر تماس، درباره همین حد اطلاعات با خودتان صحبت می‌کنیم.»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P2-04-KAMRAN",
+      "node_id": "R233-KAM1-MEASURE",
+      "json_pointer": "/current_early_dialogue/0/base/nodes/8/choices/1/feedback",
+      "before": "در «پایش و کیفیت داده» پاسخ شما این بود: «فقط تعداد روزهای عصبانیت را بنویسید؟». مراجع گفت: «ممکن است در یک روز عصبانی باشم اما پیام ندهم؛ رفتارها فرق می‌کند.». ثبت باید محرک، تعبیر، رفتار و پیامد را جدا کند. پاسخ مناسب‌تر: «موقعیت، تعبیر، علامت بدنی، رفتار و پیامد را ثبت کنیم؛ هدف را کاهش آسیب در رفتار بگذاریم، نه حق‌دادن به توهین.»",
+      "after": "در «پایش و کیفیت داده» پاسخ شما این بود: «فقط تعداد روزهای عصبانیت را بنویسید؟». مراجع گفت: «ممکن است در یک روز عصبانی باشم اما پیام ندهم؛ رفتارها فرق می‌کند.». ثبت باید محرک، تعبیر، رفتار و پیامد را جدا کند. پاسخ مناسب‌تر: «برای فهمیدن لحظه قبل از پیام، همان اتفاق را ثبت کنیم: چه شد، چه برداشتی کردید، بدنتان چه علامتی داد و بعد چه کردید. می‌خواهیم جلوی رفتار آسیب‌زننده را بگیریم؛ ناراحتی شما مجوز توهین نیست.»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P2-04-KAMRAN",
+      "node_id": "R233-KAM1-CONSENT",
+      "json_pointer": "/current_early_dialogue/0/base/nodes/10/choices/1/feedback",
+      "before": "در «انتخاب و رضایت مراجع» پاسخ شما این بود: «وقتی ناراحت شدید همه ارتباط‌ها را قطع کنید؟». مراجع گفت: «می‌خواهم بتوانم درباره کار حرف بزنم؛ قطع کامل کار را هم بدتر می‌کند.». پس از انتخاب هدف و برنامه، نگرانی و حدود توافق را روشن کن؛ انتخاب همان هدف را دوباره از ابتدا نپرس. پاسخ مناسب‌تر: «یک دیدار برای تشخیص شخصیت کافی نیست. فعلاً رفتار مشخص، پیامد و نیاز به کمک را روشن کرده‌ایم؛ ارزیابی و مسیر مناسب را با شما و دکتر شعبانی ادامه می‌دهیم.»",
+      "after": "در «انتخاب و رضایت مراجع» پاسخ شما این بود: «وقتی ناراحت شدید همه ارتباط‌ها را قطع کنید؟». مراجع گفت: «می‌خواهم بتوانم درباره کار حرف بزنم؛ قطع کامل کار را هم بدتر می‌کند.». پس از انتخاب هدف و برنامه، نگرانی و حدود توافق را روشن کن؛ انتخاب همان هدف را دوباره از ابتدا نپرس. پاسخ مناسب‌تر: «از یک دیدار نمی‌توانم اسم قطعی روی مشکل بگذارم. فعلاً الگویی را که در بحث و پیام‌دادن توصیف کردید بررسی می‌کنیم؛ برای شناخت بیشتر هم به اطلاعات بیشتری نیاز داریم.»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P2-04-KAMRAN",
+      "node_id": "R233-KAM2-CONTEXT",
+      "json_pointer": "/current_early_dialogue/1/base/nodes/4/choices/1/feedback",
+      "before": "در «فهم مانع و زمینه» پاسخ شما این بود: «انتقال تصمیم مرکز است؛ لازم نیست دلیلش را بدانید؟». مراجع گفت: «می‌ترسم کنار گذاشته شوم و دوباره همه چیز را از اول بگویم.». دلیل و تداوم باید روشن شود تا انتقال به رهاشدن تعبیر نشود. پاسخ مناسب‌تر: «انتقال برای تناسب بیشتر کمک است؛ تا تأیید دریافت و وقت بعد مسئولیت پیگیری رها نمی‌شود. نگرانی اصلی شما چیست؟»",
+      "after": "در «فهم مانع و زمینه» پاسخ شما این بود: «انتقال تصمیم مرکز است؛ لازم نیست دلیلش را بدانید؟». مراجع گفت: «می‌ترسم کنار گذاشته شوم و دوباره همه چیز را از اول بگویم.». دلیل و تداوم باید روشن شود تا انتقال به رهاشدن تعبیر نشود. پاسخ مناسب‌تر: «می‌خواهیم کمک متناسب‌تری برای ادامه پیدا کنیم؛ قرار نیست بی‌خبر یا بدون هماهنگی تنها بمانید. تا دریافت پرونده و وقت بعد روشن نشود، پیگیری ادامه دارد. درباره رفتن پیش دکتر شعبانی چه چیزی بیشتر نگرانتان می‌کند؟»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P2-04-KAMRAN",
+      "node_id": "R233-KAM2-K3",
+      "json_pointer": "/current_early_dialogue/1/base/nodes/7/choices/1/feedback",
+      "before": "در «رضایت و حد خلاصه انتقال» پاسخ شما این بود: «پرونده را برای مرکز می‌فرستم؟». مراجع گفت: «برای چه کسی و چه قسمت‌هایی می‌فرستید؟». در «رضایت و حد خلاصه انتقال» از اطلاعات گفته‌شده جلوتر برو؛ تصمیم را به تجربه مشخص همین مراجع وصل کن. پاسخ مناسب‌تر: «با رضایت شما، درخواست ادامه کار و خلاصه محدود را برای دکتر شعبانی می‌فرستیم؛ پذیرش و وقت بعد باید جدا تأیید شود. برای این مرور موافقید؟»",
+      "after": "در «رضایت و حد خلاصه انتقال» پاسخ شما این بود: «پرونده را برای مرکز می‌فرستم؟». مراجع گفت: «برای چه کسی و چه قسمت‌هایی می‌فرستید؟». در «رضایت و حد خلاصه انتقال» از اطلاعات گفته‌شده جلوتر برو؛ تصمیم را به تجربه مشخص همین مراجع وصل کن. پاسخ مناسب‌تر: «اگر با ادامه کار پیش دکتر شعبانی موافق باشید، خلاصه‌ای از همین جلسات برای ایشان آماده می‌کنیم و پیش از ارسال با خودتان مرور می‌کنیم. چه اطلاعاتی را می‌توانیم بفرستیم و درباره تماس با شریک‌تان چه ترجیحی دارید؟»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P2-04-KAMRAN",
+      "node_id": "R233-KAM2-K3",
+      "json_pointer": "/current_early_dialogue/1/base/nodes/7/choices/2/feedback",
+      "before": "در «رضایت و حد خلاصه انتقال» پاسخ شما این بود: «همه جزئیات را برای شریک‌تان هم می‌فرستیم.». مراجع گفت: «نمی‌خواهم شریکم اطلاعات جلسه‌ام را بگیرد.». در «رضایت و حد خلاصه انتقال» از اطلاعات گفته‌شده جلوتر برو؛ تصمیم را به تجربه مشخص همین مراجع وصل کن. پاسخ مناسب‌تر: «با رضایت شما، درخواست ادامه کار و خلاصه محدود را برای دکتر شعبانی می‌فرستیم؛ پذیرش و وقت بعد باید جدا تأیید شود. برای این مرور موافقید؟»",
+      "after": "در «رضایت و حد خلاصه انتقال» پاسخ شما این بود: «همه جزئیات را برای شریک‌تان هم می‌فرستیم.». مراجع گفت: «نمی‌خواهم شریکم اطلاعات جلسه‌ام را بگیرد.». در «رضایت و حد خلاصه انتقال» از اطلاعات گفته‌شده جلوتر برو؛ تصمیم را به تجربه مشخص همین مراجع وصل کن. پاسخ مناسب‌تر: «اگر با ادامه کار پیش دکتر شعبانی موافق باشید، خلاصه‌ای از همین جلسات برای ایشان آماده می‌کنیم و پیش از ارسال با خودتان مرور می‌کنیم. چه اطلاعاتی را می‌توانیم بفرستیم و درباره تماس با شریک‌تان چه ترجیحی دارید؟»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "node_id": "R233-MAH1-K4",
+      "json_pointer": "/current_early_dialogue/0/base/nodes/9/choices/1/feedback",
+      "before": "در intake شناخت و هدف مشترک مقدم‌اند؛ قدم کوچک را با خواسته/توان مراجع تنظیم کن. در این انتخاب، مراجع گفت: «همین الان کارها هم برایم سخت است؛ فهرست بیشتر خسته‌ام می‌کند.». برای ادامه بهتر: «این هدف از طرف خود شماست. برای شروع فقط یک تماس کوتاه یا حتی ثبت یک روز را انتخاب کنیم؛ کدام با انرژی این هفته‌تان جورتر است؟»",
+      "after": "در intake شناخت و هدف مشترک مقدم‌اند؛ قدم کوچک را با خواسته/توان مراجع تنظیم کن. در این انتخاب، مراجع گفت: «همین الان کارها هم برایم سخت است؛ فهرست بیشتر خسته‌ام می‌کند.». برای ادامه بهتر: «دوست دارید برای خودتان هم وقتی بماند. با انرژی این هفته، یک تماس کوتاه با خواهرتان شدنی‌تر است یا فعلاً فقط ببینیم روزتان چطور می‌گذرد؟»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "node_id": "R233-MAH2-DETAIL",
+      "json_pointer": "/current_early_dialogue/1/base/nodes/2/choices/1/feedback",
+      "before": "در «بررسی یک نمونه مشخص» پاسخ شما این بود: «فقط حال آخر روز را ثبت کنیم؟». مراجع گفت: «آن وقت فرق قبل از تماس و بعد از سرزنش معلوم نمی‌شود.». یک بخش روشن‌نشده را بگشا یا معنای تجربه شنیده‌شده را بازتاب بده؛ اطلاعات قبلاً گفته‌شده را دوباره از مراجع نخواه. پاسخ مناسب‌تر: «پس اثر خودِ ارتباط با اثر فکری که بعدش آمد فرق داشت؛ این تفاوت کمک می‌کند بفهمیم کجا نیاز به کار داریم.»",
+      "after": "در «بررسی یک نمونه مشخص» پاسخ شما این بود: «فقط حال آخر روز را ثبت کنیم؟». مراجع گفت: «آن وقت فرق قبل از تماس و بعد از سرزنش معلوم نمی‌شود.». یک بخش روشن‌نشده را بگشا یا معنای تجربه شنیده‌شده را بازتاب بده؛ اطلاعات قبلاً گفته‌شده را دوباره از مراجع نخواه. پاسخ مناسب‌تر: «خود تماس کمی آرامتان کرد، اما بعد با فکرِ مزاحم‌شدن تنها ماندید. دوست دارم این دو قسمت را جدا ببینیم تا خودِ ارتباط را زود کنار نگذاریم.»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "node_id": "R233-MAH2-CONTEXT",
+      "json_pointer": "/current_early_dialogue/1/base/nodes/4/choices/1/feedback",
+      "before": "در «فهم مانع و زمینه» پاسخ شما این بود: «تا کار خانه تمام نشده فعالیت شخصی نکنید؟». مراجع گفت: «کار خانه همیشه تمام نمی‌شود؛ دوباره نوبت خودم عقب می‌افتد.». قاعده دست‌نیافتنی می‌تواند کناره‌گیری را حفظ کند. پاسخ مناسب‌تر: «در زندگی واقعی آیا آن شرط تمام می‌شود؟ چه فعالیت کوچکی هم ارزش شخصی شما را حفظ می‌کند و هم شدنی است؟»",
+      "after": "در «فهم مانع و زمینه» پاسخ شما این بود: «تا کار خانه تمام نشده فعالیت شخصی نکنید؟». مراجع گفت: «کار خانه همیشه تمام نمی‌شود؛ دوباره نوبت خودم عقب می‌افتد.». قاعده دست‌نیافتنی می‌تواند کناره‌گیری را حفظ کند. پاسخ مناسب‌تر: «اگر منتظر تمام‌شدن همه کارهای خانه بمانید، فرصتی برای خودتان می‌ماند؟ برای یک تماس کوتاه چه شکلی از برنامه شدنی‌تر است؟»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "node_id": "R233-MAH2-K4",
+      "json_pointer": "/current_early_dialogue/1/base/nodes/9/choices/1/feedback",
+      "before": "در «ثبت کوتاه روز معمولی» پاسخ شما این بود: «همین هفته چند برنامه تازه اضافه کنید.». مراجع گفت: «چند برنامه با هم برایم زیاد است؛ یک روز ساده را می‌توانم بنویسم.». در «ثبت کوتاه روز معمولی» از اطلاعات گفته‌شده جلوتر برو؛ تصمیم را به تجربه مشخص همین مراجع وصل کن. پاسخ مناسب‌تر: «ثبت را به سه زمان کوتاه در یک روز معمولی محدود می‌کنیم: کار یا ارتباط، و حالتان. چه روشی کمک می‌کند یادتان بماند؟»",
+      "after": "در «ثبت کوتاه روز معمولی» پاسخ شما این بود: «همین هفته چند برنامه تازه اضافه کنید.». مراجع گفت: «چند برنامه با هم برایم زیاد است؛ یک روز ساده را می‌توانم بنویسم.». در «ثبت کوتاه روز معمولی» از اطلاعات گفته‌شده جلوتر برو؛ تصمیم را به تجربه مشخص همین مراجع وصل کن. پاسخ مناسب‌تر: «همان سه زمان کوتاه در یک روز را نگه داریم؛ فقط چند کلمه درباره کار و حالتان. برگه کجا باشد که همان موقع یادتان بماند؟»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "node_id": "R233-MAH2-K4",
+      "json_pointer": "/current_early_dialogue/1/base/nodes/9/choices/2/feedback",
+      "before": "در «ثبت کوتاه روز معمولی» پاسخ شما این بود: «هر روز باید نشاطتان بیشتر شود.». مراجع گفت: «اگر یک روز حالم بهتر نشود، یعنی دارم اشتباه می‌کنم؟». در «ثبت کوتاه روز معمولی» از اطلاعات گفته‌شده جلوتر برو؛ تصمیم را به تجربه مشخص همین مراجع وصل کن. پاسخ مناسب‌تر: «ثبت را به سه زمان کوتاه در یک روز معمولی محدود می‌کنیم: کار یا ارتباط، و حالتان. چه روشی کمک می‌کند یادتان بماند؟»",
+      "after": "در «ثبت کوتاه روز معمولی» پاسخ شما این بود: «هر روز باید نشاطتان بیشتر شود.». مراجع گفت: «اگر یک روز حالم بهتر نشود، یعنی دارم اشتباه می‌کنم؟». در «ثبت کوتاه روز معمولی» از اطلاعات گفته‌شده جلوتر برو؛ تصمیم را به تجربه مشخص همین مراجع وصل کن. پاسخ مناسب‌تر: «همان سه زمان کوتاه در یک روز را نگه داریم؛ فقط چند کلمه درباره کار و حالتان. برگه کجا باشد که همان موقع یادتان بماند؟»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "node_id": "R233-MAH3-OPENING",
+      "json_pointer": "/current_early_dialogue/2/base/nodes/0/choices/1/feedback",
+      "before": "در «شروع و توافق بر موضوع» پاسخ شما این بود: «تا جدول کامل نشود از آن استفاده نکنیم؟». مراجع گفت: «همین دو نمونه را یادم هست؛ بقیه را دقیق نمی‌دانم.». موضوع گفته‌شده را بپذیر و تجربه مراجع را بشنو؛ موضوع جلسه را دوباره از ابتدا نپرس و پیش از فهم تجربه، برنامه تحمیل نکن. پاسخ مناسب‌تر: «همین دو نمونه واقعی را می‌بینیم؛ ننوشتنِ بقیه روزها هم می‌تواند مانعی را نشان بدهد، نه کم‌ارزشیِ تلاش شما.»",
+      "after": "در «شروع و توافق بر موضوع» پاسخ شما این بود: «تا جدول کامل نشود از آن استفاده نکنیم؟». مراجع گفت: «همین دو نمونه را یادم هست؛ بقیه را دقیق نمی‌دانم.». موضوع گفته‌شده را بپذیر و تجربه مراجع را بشنو؛ موضوع جلسه را دوباره از ابتدا نپرس و پیش از فهم تجربه، برنامه تحمیل نکن. پاسخ مناسب‌تر: «خوش آمدید مهین. این هفته چطور بودید؟ همان دو نمونه‌ای را که نوشته‌اید می‌بینیم؛ دوست دارم از آنچه سخت شد هم بشنوم.»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "node_id": "R233-MAH3-K4",
+      "json_pointer": "/current_early_dialogue/2/base/nodes/9/choices/1/feedback",
+      "before": "در «اثر فعالیت و مانع حضور» پاسخ شما این بود: «جلسه بعد حتماً بهتر می‌شوید؟». مراجع گفت: «امیدوارم، ولی نمی‌دانم حالم چه می‌شود؛ برای آمدن هم باید هماهنگ کنم.». انجام فعالیت، اثر آن، اختیار و مانع حضور را مرور کن؛ ادامه کمک را مشروط به تکلیف نکن. پاسخ مناسب‌تر: «در کنار انجام‌شدن، اثر آن بر حال و حس اختیار شما را هم مرور کنیم؛ برای آمدن جلسه بعد مانعی هست؟»",
+      "after": "در «اثر فعالیت و مانع حضور» پاسخ شما این بود: «جلسه بعد حتماً بهتر می‌شوید؟». مراجع گفت: «امیدوارم، ولی نمی‌دانم حالم چه می‌شود؛ برای آمدن هم باید هماهنگ کنم.». انجام فعالیت، اثر آن، اختیار و مانع حضور را مرور کن؛ ادامه کمک را مشروط به تکلیف نکن. پاسخ مناسب‌تر: «برای آمدن به جلسه بعد چه مانعی پیش رو دارید؟ دوست دارم قبل از گذاشتن قرار، وقت و رفت‌وآمدتان را هم در نظر بگیریم.»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "node_id": "R233-MAH3-K4",
+      "json_pointer": "/current_early_dialogue/2/base/nodes/9/choices/2/feedback",
+      "before": "در «اثر فعالیت و مانع حضور» پاسخ شما این بود: «اگر برنامه را انجام ندهید وقت بعد را نمی‌دهیم.». مراجع گفت: «اگر سخت شد شاید از گفتنش خجالت بکشم.». انجام فعالیت، اثر آن، اختیار و مانع حضور را مرور کن؛ ادامه کمک را مشروط به تکلیف نکن. پاسخ مناسب‌تر: «در کنار انجام‌شدن، اثر آن بر حال و حس اختیار شما را هم مرور کنیم؛ برای آمدن جلسه بعد مانعی هست؟»",
+      "after": "در «اثر فعالیت و مانع حضور» پاسخ شما این بود: «اگر برنامه را انجام ندهید وقت بعد را نمی‌دهیم.». مراجع گفت: «اگر سخت شد شاید از گفتنش خجالت بکشم.». انجام فعالیت، اثر آن، اختیار و مانع حضور را مرور کن؛ ادامه کمک را مشروط به تکلیف نکن. پاسخ مناسب‌تر: «برای آمدن به جلسه بعد چه مانعی پیش رو دارید؟ دوست دارم قبل از گذاشتن قرار، وقت و رفت‌وآمدتان را هم در نظر بگیریم.»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "node_id": "R233-MAH3-TEACH",
+      "json_pointer": "/current_early_dialogue/2/base/nodes/11/choices/1/feedback",
+      "before": "در «بررسی برداشت مراجع» پاسخ شما این بود: «یادتان باشد بیشتر به خودتان برسید؟». مراجع گفت: «می‌خواهم بدانم چه وقت و چقدر؛ جمله کلی کمکم نمی‌کند.». برنامه باید فعالیت، زمان و نسخه کوچک را روشن کند. پاسخ مناسب‌تر: «زمان، نسخه کوچک‌تر و چیزی که ثبت می‌کنید را جمع‌بندی می‌کنید؟»",
+      "after": "در «بررسی برداشت مراجع» پاسخ شما این بود: «یادتان باشد بیشتر به خودتان برسید؟». مراجع گفت: «می‌خواهم بدانم چه وقت و چقدر؛ جمله کلی کمکم نمی‌کند.». برنامه باید فعالیت، زمان و نسخه کوچک را روشن کند. پاسخ مناسب‌تر: «برای اینکه روشن باشد، با زبان خودتان بگویید چه وقت به گلدان می‌رسید، اگر خیلی خسته بودید چه می‌کنید و از تجربه‌تان چه چیزی می‌نویسید؟»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "node_id": "R233-MAH4-DETAIL",
+      "json_pointer": "/current_early_dialogue/3/base/nodes/2/choices/1/feedback",
+      "before": "در «بررسی یک نمونه مشخص» پاسخ شما این بود: «اگر یک بار اثر نداشت، روش را عوض کنیم؟». مراجع گفت: «آن بار عجله داشتم؛ بار دیگر حس کردم برای خودم کاری کرده‌ام.». یک بخش روشن‌نشده را بگشا یا معنای تجربه شنیده‌شده را بازتاب بده؛ اطلاعات قبلاً گفته‌شده را دوباره از مراجع نخواه. پاسخ مناسب‌تر: «معنای شخصی و عجله می‌توانند تجربه را متفاوت کنند؛ از این دو نمونه به‌تنهایی درباره همه روزها نتیجه نمی‌گیریم.»",
+      "after": "در «بررسی یک نمونه مشخص» پاسخ شما این بود: «اگر یک بار اثر نداشت، روش را عوض کنیم؟». مراجع گفت: «آن بار عجله داشتم؛ بار دیگر حس کردم برای خودم کاری کرده‌ام.». یک بخش روشن‌نشده را بگشا یا معنای تجربه شنیده‌شده را بازتاب بده؛ اطلاعات قبلاً گفته‌شده را دوباره از مراجع نخواه. پاسخ مناسب‌تر: «آن چند دقیقه وقتی انتخاب خودتان بود تجربه دیگری داشت. این تفاوت را نگه می‌داریم؛ از همین دو بار هم درباره همه روزها نتیجه نمی‌گیریم.»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "node_id": "R233-MAH4-K3",
+      "json_pointer": "/current_early_dialogue/3/base/nodes/7/choices/1/feedback",
+      "before": "در «تنظیم برنامه و پیگیری» پاسخ شما این بود: «فقط همان تمرین را تکرار کنید.». مراجع گفت: «دوست دارم ادامه بدهم، ولی خستگی بدن و فشار خانه هم باید دیده شود.». پاسخ نسبی را برای تنظیم فعالیت و پیگیری جسمی به کار ببر؛ تجویز خارج از نقش نده. پاسخ مناسب‌تر: «برنامه را با این داده چطور تنظیم کنیم و چه کمک/بررسی دیگری نیاز دارید؟»",
+      "after": "در «تنظیم برنامه و پیگیری» پاسخ شما این بود: «فقط همان تمرین را تکرار کنید.». مراجع گفت: «دوست دارم ادامه بدهم، ولی خستگی بدن و فشار خانه هم باید دیده شود.». پاسخ نسبی را برای تنظیم فعالیت و پیگیری جسمی به کار ببر؛ تجویز خارج از نقش نده. پاسخ مناسب‌تر: «در ادامه می‌توانیم روی جاگرفتن همین وقتِ خودتان و سرزنشی که بعدش می‌آید کار کنیم. خستگی و پیگیری جسمی هم کنار گذاشته نمی‌شود. اندازه این برنامه برایتان مناسب است یا چیزی باید عوض شود؟»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "node_id": "R233-MAH4-K3",
+      "json_pointer": "/current_early_dialogue/3/base/nodes/7/choices/2/feedback",
+      "before": "در «تنظیم برنامه و پیگیری» پاسخ شما این بود: «باید داروی خاصی را شروع کنید.». مراجع گفت: «می‌خواهم درباره دارو با پزشک مربوط صحبت کنم، نه خودم شروع کنم.». پاسخ نسبی را برای تنظیم فعالیت و پیگیری جسمی به کار ببر؛ تجویز خارج از نقش نده. پاسخ مناسب‌تر: «برنامه را با این داده چطور تنظیم کنیم و چه کمک/بررسی دیگری نیاز دارید؟»",
+      "after": "در «تنظیم برنامه و پیگیری» پاسخ شما این بود: «باید داروی خاصی را شروع کنید.». مراجع گفت: «می‌خواهم درباره دارو با پزشک مربوط صحبت کنم، نه خودم شروع کنم.». پاسخ نسبی را برای تنظیم فعالیت و پیگیری جسمی به کار ببر؛ تجویز خارج از نقش نده. پاسخ مناسب‌تر: «در ادامه می‌توانیم روی جاگرفتن همین وقتِ خودتان و سرزنشی که بعدش می‌آید کار کنیم. خستگی و پیگیری جسمی هم کنار گذاشته نمی‌شود. اندازه این برنامه برایتان مناسب است یا چیزی باید عوض شود؟»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "node_id": "R233-MAH4-K4",
+      "json_pointer": "/current_early_dialogue/3/base/nodes/9/choices/1/feedback",
+      "before": "در «ادامه و تماس خصوصی» پاسخ شما این بود: «می‌بینمتان، فعلاًخداحافظ.». مراجع گفت: «اگر آمدن سخت شد چطور خصوصی به مرکز خبر بدهم؟». وقت بعد، ترجیح فعلی و راه تماس خصوصی را روشن کن؛ غیبت آینده را از پیش فرض نکن. پاسخ مناسب‌تر: «برای ادامه و اگرآمدن سخت شد، وقت و راه تماس خصوصی‌مان را مرور کنیم؛ ترجیح فعلی‌تان چیست؟»",
+      "after": "در «ادامه و تماس خصوصی» پاسخ شما این بود: «می‌بینمتان، فعلاًخداحافظ.». مراجع گفت: «اگر آمدن سخت شد چطور خصوصی به مرکز خبر بدهم؟». وقت بعد، ترجیح فعلی و راه تماس خصوصی را روشن کن؛ غیبت آینده را از پیش فرض نکن. پاسخ مناسب‌تر: «الان ترجیح می‌دهید ادامه بدهید؟ برای هماهنگی وقت، از چه راهی فقط با خودتان تماس بگیریم و اگر مانعی بود چطور خبر می‌دهید؟»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "node_id": "R233-MAH4-K4",
+      "json_pointer": "/current_early_dialogue/3/base/nodes/9/choices/2/feedback",
+      "before": "در «ادامه و تماس خصوصی» پاسخ شما این بود: «اگرنیایید یعنی نمی‌خواهید بهتر شوید.». مراجع گفت: «ممکن است مانعی پیش بیاید؛ نمی‌خواهم به معنی بی‌میلی من حساب شود.». وقت بعد، ترجیح فعلی و راه تماس خصوصی را روشن کن؛ غیبت آینده را از پیش فرض نکن. پاسخ مناسب‌تر: «برای ادامه و اگرآمدن سخت شد، وقت و راه تماس خصوصی‌مان را مرور کنیم؛ ترجیح فعلی‌تان چیست؟»",
+      "after": "در «ادامه و تماس خصوصی» پاسخ شما این بود: «اگرنیایید یعنی نمی‌خواهید بهتر شوید.». مراجع گفت: «ممکن است مانعی پیش بیاید؛ نمی‌خواهم به معنی بی‌میلی من حساب شود.». وقت بعد، ترجیح فعلی و راه تماس خصوصی را روشن کن؛ غیبت آینده را از پیش فرض نکن. پاسخ مناسب‌تر: «الان ترجیح می‌دهید ادامه بدهید؟ برای هماهنگی وقت، از چه راهی فقط با خودتان تماس بگیریم و اگر مانعی بود چطور خبر می‌دهید؟»",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "node_id": "P4-W1-MAH-05-D05",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/0/turns/7/choices/0/supervisorAlternative",
+      "before": "بعد از این فکر چه می‌کنید و چه چیزی در کوتاه‌مدت و بعدتر عوض می‌شود؟",
+      "after": "وقتی با خودتان می‌گویید خودخواه شده‌اید، با خواسته‌تان چه می‌کنید؟ همان موقع چه می‌شود و بعد حال خودتان چطور است؟",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "node_id": "P4-W1-MAH-05-D05",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/0/turns/7/choices/1/supervisorAlternative",
+      "before": "بعد از این فکر چه می‌کنید و چه چیزی در کوتاه‌مدت و بعدتر عوض می‌شود؟",
+      "after": "وقتی با خودتان می‌گویید خودخواه شده‌اید، با خواسته‌تان چه می‌کنید؟ همان موقع چه می‌شود و بعد حال خودتان چطور است؟",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "node_id": "P4-W1-MAH-05-D05",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/0/turns/7/choices/2/supervisorAlternative",
+      "before": "بعد از این فکر چه می‌کنید و چه چیزی در کوتاه‌مدت و بعدتر عوض می‌شود؟",
+      "after": "وقتی با خودتان می‌گویید خودخواه شده‌اید، با خواسته‌تان چه می‌کنید؟ همان موقع چه می‌شود و بعد حال خودتان چطور است؟",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "node_id": "P4-W1-MAH-05-D07",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/0/turns/10/choices/0/supervisorAlternative",
+      "before": "با پیام خنثی به خودتان و وقت قابل‌اجرا موافقید؟ محتوای جلسه برای خانواده فرستاده نمی‌شود.",
+      "after": "برای هماهنگی، فقط پیام وقت به تلفن خودتان بفرستیم؟ جزئیات جلسه در آن نمی‌آید. اگر آن زمان مناسب نبود، با پذیرش درباره زمان دیگری صحبت می‌کنید.",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "node_id": "P4-W1-MAH-05-D07",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/0/turns/10/choices/1/supervisorAlternative",
+      "before": "با پیام خنثی به خودتان و وقت قابل‌اجرا موافقید؟ محتوای جلسه برای خانواده فرستاده نمی‌شود.",
+      "after": "برای هماهنگی، فقط پیام وقت به تلفن خودتان بفرستیم؟ جزئیات جلسه در آن نمی‌آید. اگر آن زمان مناسب نبود، با پذیرش درباره زمان دیگری صحبت می‌کنید.",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "node_id": "P4-W1-MAH-05-D07",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/0/turns/10/choices/2/supervisorAlternative",
+      "before": "با پیام خنثی به خودتان و وقت قابل‌اجرا موافقید؟ محتوای جلسه برای خانواده فرستاده نمی‌شود.",
+      "after": "برای هماهنگی، فقط پیام وقت به تلفن خودتان بفرستیم؟ جزئیات جلسه در آن نمی‌آید. اگر آن زمان مناسب نبود، با پذیرش درباره زمان دیگری صحبت می‌کنید.",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "node_id": "P4-MAH-ACTIVE-D12-D06",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/1/turns/9/choices/0/supervisorAlternative",
+      "before": "چه چیزی را برای تماس بعد بررسی می‌کنیم؟",
+      "after": "جلسه بعد ببینیم درخواست جابه‌جایی را مطرح کردید یا نه، چه پاسخی گرفتید و اگر نشد چه مانعی ماند. از این برنامه چه برداشتی دارید؟",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "node_id": "P4-MAH-ACTIVE-D12-D06",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/1/turns/9/choices/1/supervisorAlternative",
+      "before": "چه چیزی را برای تماس بعد بررسی می‌کنیم؟",
+      "after": "جلسه بعد ببینیم درخواست جابه‌جایی را مطرح کردید یا نه، چه پاسخی گرفتید و اگر نشد چه مانعی ماند. از این برنامه چه برداشتی دارید؟",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "node_id": "P4-MAH-ACTIVE-D12-D06",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/1/turns/9/choices/2/supervisorAlternative",
+      "before": "چه چیزی را برای تماس بعد بررسی می‌کنیم؟",
+      "after": "جلسه بعد ببینیم درخواست جابه‌جایی را مطرح کردید یا نه، چه پاسخی گرفتید و اگر نشد چه مانعی ماند. از این برنامه چه برداشتی دارید؟",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "node_id": "P4-MAH-ACTIVE-D18-D01",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/2/turns/3/choices/0/supervisorAlternative",
+      "before": "پیش از این دوره چه کاری، هرچند ساده، برای خودتان معنا داشت؟",
+      "after": "قبلاً از تماس با خواهرتان و گلدان‌ها گفتید. امروز هم این‌ها برایتان معنا دارند یا چیز دیگری را ترجیح می‌دهید؟",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "node_id": "P4-MAH-ACTIVE-D18-D01",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/2/turns/3/choices/1/supervisorAlternative",
+      "before": "پیش از این دوره چه کاری، هرچند ساده، برای خودتان معنا داشت؟",
+      "after": "قبلاً از تماس با خواهرتان و گلدان‌ها گفتید. امروز هم این‌ها برایتان معنا دارند یا چیز دیگری را ترجیح می‌دهید؟",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "node_id": "P4-MAH-ACTIVE-D18-D01",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/2/turns/3/choices/2/supervisorAlternative",
+      "before": "پیش از این دوره چه کاری، هرچند ساده، برای خودتان معنا داشت؟",
+      "after": "قبلاً از تماس با خواهرتان و گلدان‌ها گفتید. امروز هم این‌ها برایتان معنا دارند یا چیز دیگری را ترجیح می‌دهید؟",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "node_id": "P4-W6-MAH-07-D01",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/5/turns/3/choices/0/supervisorAlternative",
+      "before": "چه چیزی الآن به شما کمک می‌کند حد اطلاعات و اختیار ادامه را روشن‌تر ببینید؟",
+      "after": "از سؤال‌هایی که درباره اطلاعاتتان داشتید کدام هنوز بی‌پاسخ مانده؟ همان اتفاقی را که واقعاً افتاده روشن می‌کنیم؛ لازم نیست برای ادامه نگرانی‌تان را کنار بگذارید.",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "node_id": "P4-W6-MAH-07-D01",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/5/turns/3/choices/1/supervisorAlternative",
+      "before": "چه چیزی الآن به شما کمک می‌کند حد اطلاعات و اختیار ادامه را روشن‌تر ببینید؟",
+      "after": "از سؤال‌هایی که درباره اطلاعاتتان داشتید کدام هنوز بی‌پاسخ مانده؟ همان اتفاقی را که واقعاً افتاده روشن می‌کنیم؛ لازم نیست برای ادامه نگرانی‌تان را کنار بگذارید.",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "node_id": "P4-W6-MAH-07-D01",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/5/turns/3/choices/2/supervisorAlternative",
+      "before": "چه چیزی الآن به شما کمک می‌کند حد اطلاعات و اختیار ادامه را روشن‌تر ببینید؟",
+      "after": "از سؤال‌هایی که درباره اطلاعاتتان داشتید کدام هنوز بی‌پاسخ مانده؟ همان اتفاقی را که واقعاً افتاده روشن می‌کنیم؛ لازم نیست برای ادامه نگرانی‌تان را کنار بگذارید.",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "node_id": "P4-W6-MAH-07-D08",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/5/turns/11/choices/0/supervisorAlternative",
+      "before": "امروز کدام قسمت را درست فهمیدم و کدام قسمت از تجربه شما هنوز خوب شنیده نشده؟",
+      "after": "امروز از گفتن خواسته‌تان در خانه و احساس گناه بعدش حرف زدیم. نگرانی درباره حرف‌های اینجا هم جدا باقی است. کدام قسمت را درست نفهمیدم یا لازم است در یادداشت دقیق‌تر بنویسم؟",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "node_id": "P4-W6-MAH-07-D08",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/5/turns/11/choices/1/supervisorAlternative",
+      "before": "امروز کدام قسمت را درست فهمیدم و کدام قسمت از تجربه شما هنوز خوب شنیده نشده؟",
+      "after": "امروز از گفتن خواسته‌تان در خانه و احساس گناه بعدش حرف زدیم. نگرانی درباره حرف‌های اینجا هم جدا باقی است. کدام قسمت را درست نفهمیدم یا لازم است در یادداشت دقیق‌تر بنویسم؟",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "node_id": "P4-W6-MAH-07-D08",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/5/turns/11/choices/2/supervisorAlternative",
+      "before": "امروز کدام قسمت را درست فهمیدم و کدام قسمت از تجربه شما هنوز خوب شنیده نشده؟",
+      "after": "امروز از گفتن خواسته‌تان در خانه و احساس گناه بعدش حرف زدیم. نگرانی درباره حرف‌های اینجا هم جدا باقی است. کدام قسمت را درست نفهمیدم یا لازم است در یادداشت دقیق‌تر بنویسم؟",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "node_id": "P4-MAH-ACTIVE-D46-D03",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/6/turns/5/choices/0/supervisorAlternative",
+      "before": "این شرم چه پیش‌بینی‌ای درباره واکنش مرکز دارد؟",
+      "after": "وقتی می‌خواهید به پذیرش بگویید وقت نمی‌رسید، فکر می‌کنید چه جوابی می‌شنوید؟",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "node_id": "P4-MAH-ACTIVE-D46-D03",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/6/turns/5/choices/1/supervisorAlternative",
+      "before": "این شرم چه پیش‌بینی‌ای درباره واکنش مرکز دارد؟",
+      "after": "وقتی می‌خواهید به پذیرش بگویید وقت نمی‌رسید، فکر می‌کنید چه جوابی می‌شنوید؟",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "node_id": "P4-MAH-ACTIVE-D46-D03",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/6/turns/5/choices/2/supervisorAlternative",
+      "before": "این شرم چه پیش‌بینی‌ای درباره واکنش مرکز دارد؟",
+      "after": "وقتی می‌خواهید به پذیرش بگویید وقت نمی‌رسید، فکر می‌کنید چه جوابی می‌شنوید؟",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "node_id": "P4-MAH-ACTIVE-D46-D06",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/6/turns/9/choices/0/supervisorAlternative",
+      "before": "کدام نشانه را برای مرور جلسه بعد نگه می‌داریم؟",
+      "after": "جلسه بعد هم می‌شنوم هماهنگی چه شد، هم حال و توانتان را مرور می‌کنیم. فقط رسیدن به نوبت را به معنی خوب‌شدن حساب نمی‌کنیم. با زبان خودتان بگویید چه چیزهایی را با هم مرور خواهیم کرد؟",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "node_id": "P4-MAH-ACTIVE-D46-D06",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/6/turns/9/choices/1/supervisorAlternative",
+      "before": "کدام نشانه را برای مرور جلسه بعد نگه می‌داریم؟",
+      "after": "جلسه بعد هم می‌شنوم هماهنگی چه شد، هم حال و توانتان را مرور می‌کنیم. فقط رسیدن به نوبت را به معنی خوب‌شدن حساب نمی‌کنیم. با زبان خودتان بگویید چه چیزهایی را با هم مرور خواهیم کرد؟",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "node_id": "P4-MAH-ACTIVE-D46-D06",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/6/turns/9/choices/2/supervisorAlternative",
+      "before": "کدام نشانه را برای مرور جلسه بعد نگه می‌داریم؟",
+      "after": "جلسه بعد هم می‌شنوم هماهنگی چه شد، هم حال و توانتان را مرور می‌کنیم. فقط رسیدن به نوبت را به معنی خوب‌شدن حساب نمی‌کنیم. با زبان خودتان بگویید چه چیزهایی را با هم مرور خواهیم کرد؟",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "node_id": "P4-W8-MAH-08-D05",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/7/turns/7/choices/0/supervisorAlternative",
+      "before": "کدام نسخه کوتاه از فعالیت انتخابی هنوز ارزش خودش را دارد؟",
+      "after": "در روزی که خیلی درگیر مراقبت هستید، چه اندازه از همان ارتباطی که خودتان انتخاب کرده‌اید هنوز شدنی است؟",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "node_id": "P4-W8-MAH-08-D05",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/7/turns/7/choices/1/supervisorAlternative",
+      "before": "کدام نسخه کوتاه از فعالیت انتخابی هنوز ارزش خودش را دارد؟",
+      "after": "در روزی که خیلی درگیر مراقبت هستید، چه اندازه از همان ارتباطی که خودتان انتخاب کرده‌اید هنوز شدنی است؟",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "node_id": "P4-W8-MAH-08-D05",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/7/turns/7/choices/2/supervisorAlternative",
+      "before": "کدام نسخه کوتاه از فعالیت انتخابی هنوز ارزش خودش را دارد؟",
+      "after": "در روزی که خیلی درگیر مراقبت هستید، چه اندازه از همان ارتباطی که خودتان انتخاب کرده‌اید هنوز شدنی است؟",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "node_id": "P4-W8-MAH-08-D06",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/7/turns/9/choices/0/supervisorAlternative",
+      "before": "بر اساس نیاز باقی و ترجیح شما انتخاب می‌کنیم؛ فعلاً کدام هدف هنوز کار فعال می‌خواهد؟",
+      "after": "پیش از فاصله‌دادن یا ادامه نزدیک‌تر، ببینیم کدام مشکل هنوز به کار منظم نیاز دارد. خودتان بیشتر برای چه چیزی کمک می‌خواهید؟",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "node_id": "P4-W8-MAH-08-D06",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/7/turns/9/choices/1/supervisorAlternative",
+      "before": "بر اساس نیاز باقی و ترجیح شما انتخاب می‌کنیم؛ فعلاً کدام هدف هنوز کار فعال می‌خواهد؟",
+      "after": "پیش از فاصله‌دادن یا ادامه نزدیک‌تر، ببینیم کدام مشکل هنوز به کار منظم نیاز دارد. خودتان بیشتر برای چه چیزی کمک می‌خواهید؟",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "node_id": "P4-W8-MAH-08-D06",
+      "json_pointer": "/current_chapter4_dialogue/data/sessions/7/turns/9/choices/2/supervisorAlternative",
+      "before": "بر اساس نیاز باقی و ترجیح شما انتخاب می‌کنیم؛ فعلاً کدام هدف هنوز کار فعال می‌خواهد؟",
+      "after": "پیش از فاصله‌دادن یا ادامه نزدیک‌تر، ببینیم کدام مشکل هنوز به کار منظم نیاز دارد. خودتان بیشتر برای چه چیزی کمک می‌خواهید؟",
+      "reason": "Synchronize exact quoted wording within this node; no assessment, score, method, safety or history change.",
+      "apply_after": "root case patches, on authoring candidate only",
+      "status": "paired_editorial_proposal"
+    }
+  ]
+}

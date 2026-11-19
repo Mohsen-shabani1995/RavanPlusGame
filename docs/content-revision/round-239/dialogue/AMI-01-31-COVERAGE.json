@@ -1,0 +1,22 @@
+{
+  "status": "authoring_structure_checked_not_gameplay_or_clinical_validation",
+  "case_id": "P9-NEW-01",
+  "canonical_templates": 31,
+  "distinct_templates": 31,
+  "canonical_nodes": 93,
+  "distinct_nodes": 93,
+  "source_choice_reply_pairs": 279,
+  "explicit_variants": 50,
+  "additional_current_scene_pairs": 87,
+  "distinct_session_arcs": 31,
+  "anchor_errors": [],
+  "runtime_applied": false,
+  "remaining": [
+    "All31 templates remain conditional; planned calendar is not attendance or consent.",
+    "All-path integration/playtest and branch-specific closure are not implemented or validated.",
+    "Method/dose completeness and clinical validation unresolved;45minute display is not dose.",
+    "Some actual-record substitutions remain explicit bindings; no placeholder may reach player UI.",
+    "New87current-scene pairs need source/clinical review; not historical facts.",
+    "Not every unasked differential question has a supplied patient response; do not auto-complete diagnosis from limited dialogue."
+  ]
+}

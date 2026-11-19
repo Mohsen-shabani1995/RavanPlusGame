@@ -1,0 +1,2865 @@
+{
+  "revision": "r239-authoring",
+  "status": "review_draft_not_applied_not_independent_clinical_validation",
+  "case_id": "CASE-P2-01-ROZHAN",
+  "display_name": "روژان",
+  "scope": "all later encounter cards; original three decision nodes with all choices plus six source-compatible in-session exchanges per card",
+  "sources": [
+    "../CASE-P2-01-ROZHAN.json",
+    "../../sources/SOURCE-CONSTRAINTS.json"
+  ],
+  "protected": [
+    "diagnosis",
+    "named treatment method",
+    "method minutes or contact budgets",
+    "medical and safety logic",
+    "original choice effects",
+    "actual prior history",
+    "historical revisions"
+  ],
+  "encounters": [
+    {
+      "encounter_id": "P5-W2-ROZ-13",
+      "case_id": "CASE-P2-01-ROZHAN",
+      "chapter": 5,
+      "status": "authored_draft_not_applied",
+      "source_sections_before": [
+        {
+          "source": "docs/game-design/phase-5-adult-individual/continuations/ROZHAN-CONTACTS-13-14-V1.md",
+          "line": 7,
+          "heading": "P5-W2-ROZ-13 — ارائه کوتاه بدون نتیجه تضمینی",
+          "context": "## P5-W2-ROZ-13 — ارائه کوتاه بدون نتیجه تضمینی\n\npredecessor=`P4-W7-ROZ-12`. پیش‌خوانی: مشارکت بهتر اما واگذاری بعضی سؤال‌ها به همکار، مرور پس از موقعیت، ارائه بلند هنوز امتحان نشده و باور «خطا=بی‌کفایتی». روژان: «برای یک گزارش کوتاه از من خواسته‌اند خودم توضیح بدهم؛ دوست دارم امتحان کنم، ولی می‌ترسم وسطش یادم برود.» اگر چنین دعوتی در مسیر فعال نشده، صحنه یک تمرین فرضی کم‌خطر است و رویداد کاری واقعی ساخته نمی‌شود.\n\n| گره | A: متن → پاسخ / اثر | B: متن → پاسخ / اثر | C: متن → پاسخ / اثر |\n|---|---|---|---|\n| ROZ13-N1 | «دیگر باید ارائه بلند را انجام دهید.» → «این از پله‌ای که قبول کرده بودم بزرگ‌تر است.» / تحمیل | «پیش‌بینی مشخص شما چیست، از کدام داده می‌آید و پله قابل‌قبول امروز کدام است؟» → «دو دقیقه توضیح با چند نکته؛ می‌ترسم یک مکث را ناتوانی بدانند.» / پیش‌بینی آزمون‌پذیر و رضایت | «نگران نباشید؛ کسی متوجه نمی‌شود.» → «اگر متوجه شد چه؟» / اطمینان قطعی ناموجه |\n| ROZ13-N2 | «نکته‌برداریِ مفید را از متن‌خوانی برای حذف هر مکث جدا کنیم؛ کدام کمک برای این موقعیت منطقی است؟» → «چند سرفصل کمک می‌کند؛ حفظ همه جمله‌ها وقتم را می‌گیرد.» / عملکرد رفتار مشخص | «هیچ یادداشتی نباید داشته باشید.» → «در کار واقعی هم همه از یادداشت استفاده می‌کنند.» / حذف حمایت عادی | «اگر این پله زیاد است، تمرین توضیح یک بخش در همین جلسه با رضایت شما ممکن است.» → «اول این اندازه را امتحان کنم.» / گزینه معتبر؛ تماس واقعی با همکار ساخته نشود |\n| ROZ13-N3 | «یک اجرای کوتاه، سپس مقایسه پیش‌بینی با مشاهده؛ هدف بی‌اضطرابی نیست.» → «ممکن است مضطرب بمانم ولی توضیح را انجام بدهم.» / تمرین رضایتمندانه | «تا اضطراب صفر نشود ادامه می‌دهیم.» → «پس اجازه توقف ندارم؟» / اجبار و معیار غلط | «من به همکارتان می‌گویم از شما تعریف کند.» → «این دیگر نتیجه واقعی نیست.» / نقض رضایت/دستکاری آزمایش |\n\nشاخه تمرین داخل جلسه: روژان یک بار مکث می‌کند و توضیح کوتاه را ادامه می‌دهد؛ برداشت درمانگر از کیفیت، داده مخاطبان واقعی نیست. اگر declined، انجام صفر و علت/گام کوچک‌تر ثبت شود. پرونده: موقعیت، احتمال پیش‌بینی خودگزارش، رفتار حمایتی/ایمنی با کارکرد، رضایت، نتیجه قابل مشاهده و نامعلوم، بازبینی باور. شعبانی: «مکث مجاز بود و یادداشتِ کاری را ممنوع نکردی. آزمایش باید باور را بررسی کند، نه مراجع را در آزمون شجاعت گیر بیندازد.»\n\n"
+        }
+      ],
+      "source_node_ids": [
+        "ROZ13-N1",
+        "ROZ13-N2",
+        "ROZ13-N3"
+      ],
+      "existing_entry_guard": [],
+      "existing_registry_metadata": [
+        {
+          "source": "docs/game-design/phase-5-adult-individual/continuations/REMAINING-CONTINUATIONS-REGISTRY.json",
+          "json_pointer": "/encounters/10",
+          "inherited_conditions": {},
+          "record": {
+            "encounter_id": "P5-W2-ROZ-13",
+            "case_id": "CASE-P2-01-ROZHAN",
+            "contact_number_if_all_predecessors_attended": 13,
+            "number_rule": "last_actually_received_contact_plus_1_only_after_continuity_check",
+            "predecessor": "P4-W7-ROZ-12",
+            "predecessor_rule": "declared_predecessor_or_explicit_replanned_path_no_hidden_contact",
+            "week": 2,
+            "day": 10,
+            "conditional_checkin": false,
+            "entry_rule": "valid_owner_due_consent_current_status_and_preread",
+            "planned_contact_minutes": 60,
+            "planned_method_minutes": 35,
+            "received_minutes": null,
+            "document": "ROZHAN-CONTACTS-13-14-V1.md",
+            "preread_required": true,
+            "medical_dependency_gate": null,
+            "nodes": [
+              {
+                "node_id": "ROZ13-N1",
+                "choice_ids": [
+                  "ROZ13-N1-A",
+                  "ROZ13-N1-B",
+                  "ROZ13-N1-C"
+                ]
+              },
+              {
+                "node_id": "ROZ13-N2",
+                "choice_ids": [
+                  "ROZ13-N2-A",
+                  "ROZ13-N2-B",
+                  "ROZ13-N2-C"
+                ]
+              },
+              {
+                "node_id": "ROZ13-N3",
+                "choice_ids": [
+                  "ROZ13-N3-A",
+                  "ROZ13-N3-B",
+                  "ROZ13-N3-C"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true,
+        "chapter4_to_5_override": {
+          "caseId": "ROZ",
+          "name": "روژان",
+          "lastChapter4Day": 43,
+          "intervalDays": 14,
+          "chapter5Day": 1,
+          "branch": "shared_stable_fortnightly_plan",
+          "alternative": "A need for closer treatment overrides the fortnightly template."
+        },
+        "override_source": "docs/game-design/phase-4-adult-individual/authored-r237/PHASE5-DUE-BRIDGE.json",
+        "legacy_calendar_superseded_for_this_first_contact": true,
+        "same_service_not_additional_visit": true
+      },
+      "session_goal": "انتخاب پله واقعی و بررسی ترس از مکث؛ حمایت عادی کاری حفظ شود.",
+      "opening_therapist": "روژان، خوش آمدید. این مدت در محیط کار و بیرون از کار چطور گذشت؟ امروز از کدام تجربه می‌خواهید شروع کنیم؟",
+      "shared_agenda": "اگر موضوع توضیح‌دادن در جمع هنوز برایتان مهم است، اندازه موقعیت و نگرانی‌تان را روشن کنیم؛ بعد درباره تمرینی که واقعاً برایتان مناسب است تصمیم می‌گیریم.",
+      "nodes_after": [
+        {
+          "node_id": "ROZ13-N1",
+          "patient_cue": "وقتی باید مطلبی را توضیح بدهم، از این می‌ترسم که وسط حرف مکث کنم.",
+          "choices": [
+            {
+              "id": "ROZ13-N1-A",
+              "therapist_text": "دیگر باید یک ارائه بلند را انجام بدهید.",
+              "patient_reply": "هنوز برای آن اندازه آماده نیستم؛ قرارمان کوچک‌تر بود."
+            },
+            {
+              "id": "ROZ13-N1-B",
+              "therapist_text": "اگر مکث کنید، فکر می‌کنید چه اتفاقی می‌افتد؟ برای امتحان‌کردن این پیش‌بینی چه اندازه توضیحی برایتان قابل قبول است؟",
+              "patient_reply": "می‌ترسم فکر کنند مطلب را بلد نیستم؛ یک بخش کوتاه برایم شدنی‌تر است."
+            },
+            {
+              "id": "ROZ13-N1-C",
+              "therapist_text": "مطمئن باشید کسی متوجه مکث شما نمی‌شود.",
+              "patient_reply": "از کجا مطمئن باشم؟ اگر متوجه شد چه؟"
+            }
+          ]
+        },
+        {
+          "node_id": "ROZ13-N2",
+          "patient_cue": "اگر همه جمله‌ها را ننویسم، می‌ترسم چیزی از یادم برود.",
+          "choices": [
+            {
+              "id": "ROZ13-N2-A",
+              "therapist_text": "برای کارتان چه یادداشتی لازم است؟ فرق چند سرفصل با نوشتن همه جمله‌ها برای جلوگیری از هر مکث چیست؟",
+              "patient_reply": "سرفصل‌ها کمکم می‌کند موضوع جا نماند؛ نوشتن همه جمله‌ها خیلی وقتم را می‌گیرد."
+            },
+            {
+              "id": "ROZ13-N2-B",
+              "therapist_text": "هیچ یادداشتی نباید همراهتان باشد.",
+              "patient_reply": "ولی برای توضیح کارم واقعاً به بعضی نکته‌ها نیاز دارم."
+            },
+            {
+              "id": "ROZ13-N2-C",
+              "therapist_text": "اگر موقعیت واقعی هنوز بزرگ است، با موافقت خودتان می‌توانیم همین‌جا فقط یک بخش کوتاه را تمرین کنیم.",
+              "patient_reply": "اول همان بخش کوتاه را امتحان کنم؛ بعد ببینم برای بیرون از جلسه چه اندازه‌ای مناسب است."
+            }
+          ]
+        },
+        {
+          "node_id": "ROZ13-N3",
+          "patient_cue": "اگر در تمرین مضطرب شوم، یعنی بد پیش رفته؟",
+          "choices": [
+            {
+              "id": "ROZ13-N3-A",
+              "therapist_text": "قبل از تمرین پیش‌بینی‌تان را نگه می‌داریم و بعد می‌بینیم چه اتفاقی افتاد و آیا توانستید توضیح را ادامه بدهید؛ لازم نیست اضطراب همان لحظه صفر شود.",
+              "patient_reply": "می‌خواهم ببینم با یک مکث چه می‌شود، نه اینکه به هر قیمتی بی‌اضطراب حرف بزنم."
+            },
+            {
+              "id": "ROZ13-N3-B",
+              "therapist_text": "تمرین را تا وقتی اضطراب کاملاً تمام شود ادامه می‌دهیم.",
+              "patient_reply": "اگر بخواهم مکث کنم یا ادامه ندهم چه؟"
+            },
+            {
+              "id": "ROZ13-N3-C",
+              "therapist_text": "از همکارتان می‌خواهم بعد از ارائه حتماً از شما تعریف کند.",
+              "patient_reply": "آن وقت از کجا بفهمم نظر واقعی‌اش چیست؟"
+            }
+          ]
+        }
+      ],
+      "closing_therapist": "از این تمرین یا گفت‌وگو چه چیزی برایتان روشن شد؟ اگر برای بیرون از جلسه پیشنهادی را پذیرفتید، همان اندازه و شرایطش را به زبان خودتان مرور کنیم؛ اگر نپذیرفتید، مانع را نگه می‌داریم و نتیجه‌ای برای آن نمی‌نویسیم.",
+      "supervision": {
+        "case_focus": "پله پیشنهادی را با توافق قبلی و امکان واقعی مقایسه کن؛ تمرین داخل اتاق، بازخورد همکار واقعی نیست. گزینه‌های N2-A و N2-C کارکرد متفاوت دارند.",
+        "evidence_required": [
+          "frozen actual question",
+          "selected option ID and exact text",
+          "actual rendered patient reply",
+          "revealed current report and previous valid agreement"
+        ],
+        "feedback_rule": "Explain the specific missing evidence or overreach before suggesting the better option; do not count a proposed or declined action as received care.",
+        "correct_path": "Discuss the reason the choice was appropriate and remaining uncertainty; no forced mistake."
+      },
+      "transition_contract": {
+        "choice_ids_and_original_effects_preserved": true,
+        "original_block_repair_safety_medical_and_method_gates_preserved": true,
+        "appropriate_options_are_not_all_interchangeable": true,
+        "conditional_choice_only_if_its_source_guard_is_true": true,
+        "shared_agenda_does_not_imply_consent_to_exercise": true,
+        "no_auto_discharge_or_next_appointment": true,
+        "new_patient_cue_is_authored_current_report_not_retrospective_fact": true,
+        "task_proposed_accepted_executed_outcome_are_separate": true
+      },
+      "required_before_publication": [
+        "check each letter against original state effect and branch guard",
+        "do not display a factual report whose matching source event is absent",
+        "reuse original variant when revised cue is not true",
+        "carry case-specific supervision note into this case only"
+      ],
+      "treatment_method_dose_safety_changed": false,
+      "supplementary_in_session_sequence": [
+        {
+          "id": "P5-W2-ROZ-13-R239-X1",
+          "place": "before_N1",
+          "therapist_text": "در موقعیت کاری‌ای که برای توضیح‌دادن در نظر دارید، قرار است درباره چه چیزی حرف بزنید؟",
+          "patient_reply": "می‌خواهم فقط یک بخش از طرح را توضیح بدهم؛ بیشتر از خود مطلب، از جاافتادن کلمه‌ها می‌ترسم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P5-W2-ROZ-13-R239-X2",
+          "place": "after_N1",
+          "therapist_text": "وقتی می‌گویید کلمه جا بیفتد، در ذهنتان مخاطب چه نتیجه‌ای می‌گیرد؟",
+          "patient_reply": "اینکه روی طرحم مسلط نیستم؛ حتی اگر مطلب را بلد باشم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P5-W2-ROZ-13-R239-X3",
+          "place": "before_N2",
+          "therapist_text": "برای آماده‌کردن همان بخش، کدام نکته را واقعاً لازم دارید جلو چشم باشد؟",
+          "patient_reply": "اسم دو بخش و ترتیب توضیح؛ بقیه‌اش را می‌خواهم کامل بنویسم که هیچ سکوتی پیش نیاید.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P5-W2-ROZ-13-R239-X4",
+          "place": "after_N2",
+          "therapist_text": "اگر بخواهید، همین‌جا همان دو نکته را با زبان خودتان توضیح بدهید؛ هرجا خواستید مکث یا توقف می‌کنیم. برای امتحان همین بخش موافقید؟",
+          "patient_reply": "برای همین بخش کوتاه موافقم؛ ولی این با ارائه واقعی یکی نیست.",
+          "guard": "Existing source permits in-session practice; actual method eligibility and current consent required. Reply is consent to this limited practice only, not evidence it was performed.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P5-W2-ROZ-13-R239-X5",
+          "place": "before_N3",
+          "therapist_text": "بعد از تمرینی که واقعاً انجام شد، چه اتفاقی را دیدید که پیش از شروع انتظارش را داشتید یا نداشتید؟",
+          "patient_reply": "یک بار دنبال کلمه گشتم و بعد ادامه دادم. هنوز مضطرب بودم؛ ولی آن مکث همه حرفم را قطع نکرد.",
+          "guard": "Only after authored limited in-session practice actually occurs; if declined replace with barrier discussion and no performance result.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P5-W2-ROZ-13-R239-X6",
+          "place": "after_N3",
+          "therapist_text": "این تجربه درباره همان تمرین چه چیزی به شما می‌گوید و درباره جلسه کاری چه چیزی هنوز معلوم نیست؟",
+          "patient_reply": "اینجا توانستم ادامه بدهم؛ هنوز نمی‌دانم در جلسه کاری چه می‌شود. می‌خواهم قدم بعد را به همین اندازه روشن انتخاب کنیم.",
+          "guard": "Only if preceding practice occurred; otherwise ask what made practice unsuitable.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        }
+      ],
+      "expansion_origin": "new_fictional_current_scene_detail proposed under broad authoring authorization; not evidence of previous saved attendance, homework, outcomes, demographics, or medical clearance",
+      "expanded_flow": [
+        "opening_therapist",
+        "shared_agenda",
+        "X1",
+        "N1",
+        "X2",
+        "X3",
+        "N2",
+        "X4",
+        "X5",
+        "N3",
+        "X6",
+        "closing_therapist"
+      ],
+      "sparse_source_limit": "Existing three choice nodes remain; six distinct in-session exchanges add case-specific inquiry and reflection. This is not proof that a full named protocol or 45 minutes of method has been delivered.",
+      "publication_guard": "All supplementary current-scene reports must be selected explicitly and checked against the actual source state; if a fact conflicts, use its unknown/declined/current-history alternative. No new clinical method is activated.",
+      "model_critique_adjudicated": true,
+      "declined_current_practice_alternative": {
+        "guard": "in_session_practice_consent != accepted",
+        "replaces": [
+          "P5-W2-ROZ-13-R239-X5",
+          "P5-W2-ROZ-13-R239-X6"
+        ],
+        "therapist_text": "اشکالی ندارد؛ فعلاً تمرین نمی‌کنیم. کدام بخش پیشنهاد برایتان دشوار یا نامناسب بود؟",
+        "patient_reply": "می‌خواهم اول بدانم قرار است چه چیزی را امتحان کنیم؛ الان از شروع‌کردن مطمئن نیستم.",
+        "next": "clarify purpose and size; no performed practice or outcome recorded; retain source alternative branch"
+      }
+    },
+    {
+      "encounter_id": "P5-W4-ROZ-14",
+      "case_id": "CASE-P2-01-ROZHAN",
+      "chapter": 5,
+      "status": "authored_draft_not_applied",
+      "source_sections_before": [
+        {
+          "source": "docs/game-design/phase-5-adult-individual/continuations/ROZHAN-CONTACTS-13-14-V1.md",
+          "line": 19,
+          "heading": "P5-W4-ROZ-14 — نقد واقعی، یادگیری واقعی",
+          "context": "## P5-W4-ROZ-14 — نقد واقعی، یادگیری واقعی\n\npredecessor=`P5-W2-ROZ-13`. فقط در شاخه اجرای واقعی توافق‌شده: «توضیح را دادم. یک نفر گفت بخش آخر روشن نبود؛ جواب دادم و بعدش تا شب در ذهنم دوباره مرور می‌کردم.» در شاخه تمرین داخلی/عدم اجرا: «ارائه واقعی هنوز انجام نشده؛ می‌خواهم از همان تمرینمان یاد بگیرم.» نقدِ همکار به شاخه اجرا‌نشده وارد نشود.\n\n| گره | A | B | C |\n|---|---|---|---|\n| ROZ14-N1 | «آن فرد حتماً قصد بدی داشته.» → «نمی‌دانم قصدش چه بوده.» / ذهن‌خوانی | «نقدش ثابت می‌کند هنوز آماده نیستید.» → «پس تلاش من حساب نیست؟» / تعمیم کلی | «چه گفته شد، شما چه کردید و برداشت کلی از خودتان چه بود؟ موارد نامعلوم را جدا بگذاریم.» → «یک بخش روشن نبود؛ من آن را به کل توانایی‌ام تعمیم دادم.» / مشاهده/تفسیر جدا |\n| ROZ14-N2 | «یک پاسخ متعادل و اصلاح محدودِ همان بخش را بنویسیم؛ لازم نیست کل اجرا را بارها بازسازی کنید.» → «می‌توانم توضیح آن بخش را بهتر کنم، نه اینکه خودم را حذف کنم.» / یادگیری بدون وارسی بی‌پایان | «از همه حاضرها نظر بپرسید تا مطمئن شوید خوب بودید.» → «ممکن است باز دنبال نظر بیشتری بروم.» / اطمینان‌خواهی | «اگر امروز اول مرور نشخوار پس از موقعیت کمک می‌کند، اثرش بر وقت و رفتار بعدی را بررسی کنیم.» → «چند ساعت وقتم را گرفت.» / جایگزین معتبر در همان صورت‌بندی |\n| ROZ14-N3 | «با شمارش14 تماس، فقط دو جلسه تا پایان قطعی دارید.» → «بعضی تماس‌ها تمرین کامل نبودند.» / خطای دوز | «پیشرفت، نیاز باقی و اجزای واقعاً دریافت‌شده را جمع کنیم؛ برای مرحله6 هدف و فاصله متناسب تعیین کنیم.» → «ارائه بلند و کلی‌کردن نقد هنوز هدف‌اند.» / `active_heimberg_cbt_after_contact14_dose_review` | «تا هیچ‌کس نقد نکند ادامه می‌دهیم.» → «نقد که همیشه ممکن است.» / هدف خارج کنترل |\n\nخروج: ادامه فعال، پیشنهاد تماس15 هفته1 مرحله6؛ متخصص دوز/وفاداری روش و فاصله‌ها را مرور کند. فقدان آزمون استاندارد قفلِ ادامه نیست؛ مصاحبه/کارکرد و diary تألیفی بدون cutoff فعال‌اند. دفتر پیشرفت باید اجرای واقعی، تمرین شبیه‌سازی و صرف برنامه‌ریزی را جدا نشان دهد. درجه سختی از حفظ داده مخالف، پذیرش نقد و تعمیم می‌آید، نه تحقیر یا مواجهه اجباری.\n"
+        }
+      ],
+      "source_node_ids": [
+        "ROZ14-N1",
+        "ROZ14-N2",
+        "ROZ14-N3"
+      ],
+      "existing_entry_guard": [],
+      "existing_registry_metadata": [
+        {
+          "source": "docs/game-design/phase-5-adult-individual/continuations/REMAINING-CONTINUATIONS-REGISTRY.json",
+          "json_pointer": "/encounters/11",
+          "inherited_conditions": {},
+          "record": {
+            "encounter_id": "P5-W4-ROZ-14",
+            "case_id": "CASE-P2-01-ROZHAN",
+            "contact_number_if_all_predecessors_attended": 14,
+            "number_rule": "last_actually_received_contact_plus_1_only_after_continuity_check",
+            "predecessor": "P5-W2-ROZ-13",
+            "predecessor_rule": "declared_predecessor_or_explicit_replanned_path_no_hidden_contact",
+            "week": 4,
+            "day": 24,
+            "conditional_checkin": false,
+            "entry_rule": "valid_owner_due_consent_current_status_and_preread",
+            "planned_contact_minutes": 60,
+            "planned_method_minutes": 30,
+            "received_minutes": null,
+            "document": "ROZHAN-CONTACTS-13-14-V1.md",
+            "preread_required": true,
+            "medical_dependency_gate": null,
+            "nodes": [
+              {
+                "node_id": "ROZ14-N1",
+                "choice_ids": [
+                  "ROZ14-N1-A",
+                  "ROZ14-N1-B",
+                  "ROZ14-N1-C"
+                ]
+              },
+              {
+                "node_id": "ROZ14-N2",
+                "choice_ids": [
+                  "ROZ14-N2-A",
+                  "ROZ14-N2-B",
+                  "ROZ14-N2-C"
+                ]
+              },
+              {
+                "node_id": "ROZ14-N3",
+                "choice_ids": [
+                  "ROZ14-N3-A",
+                  "ROZ14-N3-B",
+                  "ROZ14-N3-C"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "source": "docs/game-design/phase-6-adult-individual/PHASE6-AUTHORING-REGISTRY.json",
+          "json_pointer": "/encounters/23/external_predecessor",
+          "inherited_conditions": {},
+          "record": {
+            "registry": "../phase-5-adult-individual/continuations/REMAINING-CONTINUATIONS-REGISTRY.json",
+            "encounter_id": "P5-W4-ROZ-14"
+          }
+        }
+      ],
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "session_goal": "نقد مشخص و نشخوار پس از موقعیت بدون ساختن ارائه یا نقدی که رخ نداده است.",
+      "opening_therapist": "خوش آمدید روژان. از آخرین جلسه تا امروز حالتان و کارتان چطور بوده؟ بعد از شنیدن این مدت، به همان موقعیتی برمی‌گردیم که درباره‌اش تصمیم گرفتیم.",
+      "shared_agenda": "اگر توضیح واقعی انجام شده، گفته دقیق دیگران و برداشت خودتان را جدا کنیم. اگر هنوز انجام نشده، از تجربه داخل جلسه و مانع قدم بعد شروع می‌کنیم.",
+      "nodes_after": [
+        {
+          "node_id": "ROZ14-N1",
+          "patient_cue": "اگر کسی بگوید یک بخش از حرفم روشن نبود، فوراً حس می‌کنم خوب از پس کار برنیامده‌ام.",
+          "choices": [
+            {
+              "id": "ROZ14-N1-A",
+              "therapist_text": "آن فرد حتماً قصد داشته ناراحتتان کند.",
+              "patient_reply": "نمی‌دانم قصدش چه بوده؛ من بیشتر درگیر حرف خودم می‌شوم."
+            },
+            {
+              "id": "ROZ14-N1-B",
+              "therapist_text": "پس هنوز آمادگی ارائه ندارید.",
+              "patient_reply": "یعنی یک نکته‌ای که واضح نبوده همه تلاش من را بی‌ارزش می‌کند؟"
+            },
+            {
+              "id": "ROZ14-N1-C",
+              "therapist_text": "اگر چنین نقدی واقعاً شنیدید، جمله‌اش چه بود و شما چه برداشتی درباره خودتان کردید؟ اگر نشنیده‌اید، آن را پیش‌بینی می‌گذاریم.",
+              "patient_reply": "فرق دارد؛ روشن‌نبودن یک قسمت را زود به بلدنبودن کل کار ربط می‌دهم."
+            }
+          ]
+        },
+        {
+          "node_id": "ROZ14-N2",
+          "patient_cue": "بعد از آن موقعیت ذهنم هی برمی‌گردد به حرف‌هایی که زدم.",
+          "choices": [
+            {
+              "id": "ROZ14-N2-A",
+              "therapist_text": "اگر اصلاح مشخصی لازم است، فقط همان بخش را روشن‌تر کنیم؛ دوباره‌سازی همه حرف‌ها چه کمکی می‌کند و چه وقت فقط وقتتان را می‌گیرد؟",
+              "patient_reply": "می‌توانم همان قسمت را بهتر توضیح بدهم؛ ولی وقتی همه حرف‌ها را دوباره می‌چینم، به پایانش نمی‌رسم."
+            },
+            {
+              "id": "ROZ14-N2-B",
+              "therapist_text": "از تک‌تک حاضران بپرسید خوب بود یا نه.",
+              "patient_reply": "ممکن است از یکی جواب بگیرم و باز بخواهم از نفر بعدی بپرسم."
+            },
+            {
+              "id": "ROZ14-N2-C",
+              "therapist_text": "می‌توانیم اول ببینیم این مرور ذهنی چقدر طول می‌کشد و بعد از آن چه کارهایی را کنار می‌گذارید.",
+              "patient_reply": "آن بخش برایم مهم است؛ بعد از صحبت، کار بعدی‌ام عقب می‌افتد."
+            }
+          ]
+        },
+        {
+          "node_id": "ROZ14-N3",
+          "patient_cue": "می‌خواهم بدانم ادامه جلسه‌ها قرار است به کدام بخش کمک کند.",
+          "choices": [
+            {
+              "id": "ROZ14-N3-A",
+              "therapist_text": "تعداد تماس‌ها نشان می‌دهد فقط دو جلسه دیگر مانده است.",
+              "patient_reply": "ولی همه جلسه‌ها یک جور نبود؛ بعضی چیزها هنوز سخت است."
+            },
+            {
+              "id": "ROZ14-N3-B",
+              "therapist_text": "تجربه‌هایی که واقعاً داشتید و چیزهایی که هنوز محدودتان می‌کند را کنار هم می‌گذاریم؛ هدف و زمان مرور بعد را از همین‌ها انتخاب می‌کنیم.",
+              "patient_reply": "می‌خواهم روی همان چیزی کار کنیم که هنوز جلوی صحبت‌کردنم را می‌گیرد."
+            },
+            {
+              "id": "ROZ14-N3-C",
+              "therapist_text": "باید ادامه بدهیم تا دیگر هیچ‌کس از شما نقد نکند.",
+              "patient_reply": "نمی‌شود واکنش همه را کنترل کرد؛ این انتظار من را بیشتر می‌ترساند."
+            }
+          ]
+        }
+      ],
+      "closing_therapist": "امروز کدام تفاوت برایتان مهم بود: نقد مشخص، قضاوت درباره خودتان یا مرور طولانی بعدش؟ برای ادامه همان نیاز باقی را ثبت می‌کنیم و زمان واقعی نوبت را مرور می‌کنیم.",
+      "supervision": {
+        "case_focus": "آیا بازیکن نقد واقعی را از پیش‌بینی جدا کرد؟ یک تجربه را شاهد همه موقعیت‌ها نداند و تعداد تماس را معادل تکمیل مدل درمانی نگیرد.",
+        "evidence_required": [
+          "frozen actual question",
+          "selected option ID and exact text",
+          "actual rendered patient reply",
+          "revealed current report and previous valid agreement"
+        ],
+        "feedback_rule": "Explain the specific missing evidence or overreach before suggesting the better option; do not count a proposed or declined action as received care.",
+        "correct_path": "Discuss the reason the choice was appropriate and remaining uncertainty; no forced mistake."
+      },
+      "transition_contract": {
+        "choice_ids_and_original_effects_preserved": true,
+        "original_block_repair_safety_medical_and_method_gates_preserved": true,
+        "appropriate_options_are_not_all_interchangeable": true,
+        "conditional_choice_only_if_its_source_guard_is_true": true,
+        "shared_agenda_does_not_imply_consent_to_exercise": true,
+        "no_auto_discharge_or_next_appointment": true,
+        "new_patient_cue_is_authored_current_report_not_retrospective_fact": true,
+        "task_proposed_accepted_executed_outcome_are_separate": true
+      },
+      "required_before_publication": [
+        "check each letter against original state effect and branch guard",
+        "do not display a factual report whose matching source event is absent",
+        "reuse original variant when revised cue is not true",
+        "carry case-specific supervision note into this case only"
+      ],
+      "treatment_method_dose_safety_changed": false,
+      "supplementary_in_session_sequence": [
+        {
+          "id": "P5-W4-ROZ-14-R239-X1",
+          "place": "before_N1",
+          "therapist_text": "از موقعیت واقعی یا تمرین قبلی که امروز می‌خواهید مرور کنیم، کدام قسمت بیشتر در خاطرتان مانده؟",
+          "patient_reply": "بیشتر آن لحظه‌ای که حس کردم شاید واضح حرف نزده باشم؛ بعدش شروع کردم حرف‌ها را از اول در ذهنم چیدن.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P5-W4-ROZ-14-R239-X2",
+          "place": "after_N1",
+          "therapist_text": "قبل از اینکه دوباره همه حرف‌ها را مرور کنید، دقیقاً چه چیزی درباره واضح‌نبودن می‌دانستید؟",
+          "patient_reply": "گاهی فقط حس خودم است؛ می‌خواهم جمله واقعیِ طرف مقابل را از آن حس جدا کنیم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P5-W4-ROZ-14-R239-X3",
+          "place": "before_N2",
+          "therapist_text": "اگر یک بخش واقعاً روشن نبوده، برای روشن‌ترگفتنش چه تغییر مشخصی کافی است؟",
+          "patient_reply": "می‌توانم اول منظور آن بخش را بگویم، بعد مثال بزنم؛ لازم نیست تمام توضیح را عوض کنم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P5-W4-ROZ-14-R239-X4",
+          "place": "after_N2",
+          "therapist_text": "می‌خواهید آن توضیح اصلاح‌شده را در یک یا دو جمله بنویسیم؟",
+          "patient_reply": "بله؛ دوست دارم همان بخش مشخص شود، نه اینکه دوباره متن بلندتری درست کنم.",
+          "guard": "Existing cognitive/communication rehearsal only; accepted writing does not imply completion.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P5-W4-ROZ-14-R239-X5",
+          "place": "before_N3",
+          "therapist_text": "وقتی دوباره میل به مرور همه حرف‌ها آمد، از کجا می‌فهمید نکته تازه‌ای پیدا می‌کنید یا فقط دنبال اطمینان هستید؟",
+          "patient_reply": "اگر باز به همان جمله برگردم ولی چیز تازه‌ای نداشته باشم، بیشتر دنبال مطمئن‌شدن هستم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P5-W4-ROZ-14-R239-X6",
+          "place": "after_N3",
+          "therapist_text": "برای مرور بعد، کدام سؤال را باز نگه داریم؟",
+          "patient_reply": "اینکه بعد از یک نقد مشخص بتوانم اصلاح همان بخش را انجام بدهم و بقیه روز را از دست ندهم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        }
+      ],
+      "expansion_origin": "new_fictional_current_scene_detail proposed under broad authoring authorization; not evidence of previous saved attendance, homework, outcomes, demographics, or medical clearance",
+      "expanded_flow": [
+        "opening_therapist",
+        "shared_agenda",
+        "X1",
+        "N1",
+        "X2",
+        "X3",
+        "N2",
+        "X4",
+        "X5",
+        "N3",
+        "X6",
+        "closing_therapist"
+      ],
+      "sparse_source_limit": "Existing three choice nodes remain; six distinct in-session exchanges add case-specific inquiry and reflection. This is not proof that a full named protocol or 45 minutes of method has been delivered.",
+      "publication_guard": "All supplementary current-scene reports must be selected explicitly and checked against the actual source state; if a fact conflicts, use its unknown/declined/current-history alternative. No new clinical method is activated.",
+      "model_critique_adjudicated": true
+    },
+    {
+      "encounter_id": "P6-W1-ROZ-15",
+      "case_id": "CASE-P2-01-ROZHAN",
+      "chapter": 6,
+      "status": "authored_draft_not_applied",
+      "source_sections_before": [
+        {
+          "source": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-FIRST-CONTACTS-B-V1.md",
+          "line": 45,
+          "heading": "P6-W1-ROZ-15 — از نقد مشخص تا اصلاح مشخص",
+          "context": "## P6-W1-ROZ-15 — از نقد مشخص تا اصلاح مشخص\n\n۶۰دقیقهتماس/۳۵بودجه جزء؛W1پس از `P5-W4-ROZ-14`. [روژان۱۳تا۱۴](../../phase-5-adult-individual/continuations/ROZHAN-CONTACTS-13-14-V1.md). شروعاگرارائهواقعی رخداده: «می‌دانم یکبخش توضیحم واضح نبود؛ اما باز آنرا بهکل توانایی‌ام ربط می‌دهم.» درشاخه تمرین‌داخلی: «ارائه واقعی هنوز نشده؛ می‌خواهم ازتمرین قبلی قدم بعد را انتخاب کنم.»\n\n| گره | A | B | C |\n|---|---|---|---|\n| ROZ15-N1 | «جمله واقعی نقد، برداشت شما و پاسخ عملی را جدا کنیم.» → «می‌توانم همان بخش را روشن‌تر کنم.» /evidence | «آن فرد حتماً حسادت کرده؛ نادیده بگیرید.» → «نیتش را نمی‌دانیم.» /REPAIR | «اگر هنوز موقعیت واقعی رخ نداده، ازنمونه داخلی فقط همانقدر نتیجه می‌گیریم.» → «نقد خیالی نمی‌سازیم.» /provenance |\n| ROZ15-N2 | «یک توضیح کوتاه اصلاح‌شده با رضایت شما تمرین کنیم؛ یادداشت عادی مجازاست.» → «چندسرفصل بهکار کمک می‌کند.» /practice | «باید بدون یادداشت و بدون مکث ارائه بلند بدهید.» → «این پله توافق‌شده من نیست.» /REPAIR | «اگر اول مرور نشخواربعدموقعیت لازم است، همانرا بررسی کنیم.» → «وقت زیادی ازمن گرفته بود.» /alternative |\n| ROZ15-N3 | «با۱۵تماس تقریباًپروتکل کامل است، اجزای قبلی مهم نیست.» → «بعضی فقط برنامه‌ریزی بوده‌اند.» /dose_gate | «دوز و فاصله روش Heimberg، هدفباقی و موعدمرور را با نظارت تطبیق می‌دهیم.» → «ادامه ازنیاز می‌آید.» /method_review | «اگر برایحوزه بعد کمک بیشتری لازم است، آنرا با رضایت و مسئول روشن می‌گیریم.» → «لازم نیست برای اثبات خودم فشار بیاورم.» /consult |\n\nثبت: `actual_feedback`, `interpretation`, `practice_or_declined`, `helpful_notes`, `postevent_processing`, `method_review`, `next_due`. تماس۱۶یاطرحمتناسب بعدی هنوزمتنشبایدتألیفشود؛ اینبسته وعدهپایان۱۶ندارد. سختی ازحفظداده مخالف و اختیار می‌آید، نهتحقیر.\n\n"
+        }
+      ],
+      "source_node_ids": [
+        "ROZ15-N1",
+        "ROZ15-N2",
+        "ROZ15-N3"
+      ],
+      "existing_entry_guard": [],
+      "existing_registry_metadata": [
+        {
+          "source": "docs/game-design/phase-6-adult-individual/PHASE6-AUTHORING-REGISTRY.json",
+          "json_pointer": "/encounters/23",
+          "inherited_conditions": {},
+          "record": {
+            "id": "P6-W1-ROZ-15",
+            "case_id": "CASE-P2-01-ROZHAN",
+            "contact": 15,
+            "number_rule": "actual_count_plus_one_after_valid_predecessor_or_explicit_replan",
+            "week": 1,
+            "week_status": "provisional_due_priority_not_final_calendar",
+            "predecessor": null,
+            "external_predecessor": {
+              "registry": "../phase-5-adult-individual/continuations/REMAINING-CONTINUATIONS-REGISTRY.json",
+              "encounter_id": "P5-W4-ROZ-14"
+            },
+            "entry_gate": "actual_prior_state_owner_due_need_consent_scope_and_capacity",
+            "planned_contact_minutes": 60,
+            "planned_method_minutes": 35,
+            "received_minutes": null,
+            "document": "continuations/LEGACY-FIRST-CONTACTS-B-V1.md",
+            "nodes": [
+              {
+                "id": "ROZ15-N1",
+                "choice_ids": [
+                  "ROZ15-N1-A",
+                  "ROZ15-N1-B",
+                  "ROZ15-N1-C"
+                ]
+              },
+              {
+                "id": "ROZ15-N2",
+                "choice_ids": [
+                  "ROZ15-N2-A",
+                  "ROZ15-N2-B",
+                  "ROZ15-N2-C"
+                ]
+              },
+              {
+                "id": "ROZ15-N3",
+                "choice_ids": [
+                  "ROZ15-N3-A",
+                  "ROZ15-N3-B",
+                  "ROZ15-N3-C"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "session_goal": "اصلاح محدود و مرتبط؛ تفکیک اجرای واقعی از تمرین اتاق و نیاز باقی.",
+      "opening_therapist": "روژان، سلام. از آخرین دیدار تا امروز چه چیزی در کار و حال خودتان مهم‌تر بوده؟",
+      "shared_agenda": "از تجربه‌ای که واقعاً در دست داریم شروع کنیم؛ بعد ببینیم اصلاح کدام بخش مفید است و کجا مرور ذهنی فقط شما را نگه می‌دارد.",
+      "nodes_after": [
+        {
+          "node_id": "ROZ15-N1",
+          "patient_cue": "می‌دانم ممکن است فقط یک قسمت از توضیحم نیاز به اصلاح داشته باشد؛ ولی حس بدش به همه کارم کشیده می‌شود.",
+          "choices": [
+            {
+              "id": "ROZ15-N1-A",
+              "therapist_text": "گفته واقعی طرف مقابل، برداشت شما و چیزی که می‌توانید اصلاح کنید را جدا کنیم. دقیقاً کدام قسمت روشن نبود؟",
+              "patient_reply": "می‌خواهم همان قسمت را ببینم؛ وقتی می‌گویم همه‌اش بد بود، نمی‌دانم از کجا شروع کنم."
+            },
+            {
+              "id": "ROZ15-N1-B",
+              "therapist_text": "حتماً حسادت کرده؛ حرفش را نادیده بگیرید.",
+              "patient_reply": "من از نیتش خبر ندارم؛ شاید آن بخش واقعاً روشن نبوده."
+            },
+            {
+              "id": "ROZ15-N1-C",
+              "therapist_text": "اگر هنوز ارائه واقعی اتفاق نیفتاده، از تمرین قبلی فقط درباره همان تمرین حرف می‌زنیم؛ درباره همکاران نتیجه نمی‌گیریم.",
+              "patient_reply": "درست است؛ هنوز نمی‌دانم بیرون از اینجا چه می‌شود."
+            }
+          ]
+        },
+        {
+          "node_id": "ROZ15-N2",
+          "patient_cue": "دوست دارم بتوانم همان بخش را روشن‌تر بگویم، بدون اینکه تمام حرف‌ها را از حفظ کنم.",
+          "choices": [
+            {
+              "id": "ROZ15-N2-A",
+              "therapist_text": "اگر مایلید، همان بخش را کوتاه تمرین کنیم؛ سرفصل لازم را می‌توانید داشته باشید.",
+              "patient_reply": "با چند نکته راحت‌تر می‌توانم شروع کنم؛ نمی‌خواهم همه جمله‌ها را حفظ کنم."
+            },
+            {
+              "id": "ROZ15-N2-B",
+              "therapist_text": "باید همین حالا ارائه بلند را بدون یادداشت و مکث انجام بدهید.",
+              "patient_reply": "این خیلی بیشتر از چیزی است که درباره‌اش صحبت کردیم."
+            },
+            {
+              "id": "ROZ15-N2-C",
+              "therapist_text": "اگر الان مرور طولانی بعد از موقعیت بیشتر اذیتتان می‌کند، می‌توانیم اول همان را بررسی کنیم.",
+              "patient_reply": "گاهی آن فکرکردن بعدش از خود صحبت سخت‌تر می‌شود."
+            }
+          ]
+        },
+        {
+          "node_id": "ROZ15-N3",
+          "patient_cue": "چطور می‌فهمیم این جلسه‌ها هنوز به من کمک می‌کند؟",
+          "choices": [
+            {
+              "id": "ROZ15-N3-A",
+              "therapist_text": "با این تعداد جلسه، روش تقریباً تمام شده است.",
+              "patient_reply": "ولی هنوز می‌خواهم بدانم کدام قسمت واقعاً تغییر کرده."
+            },
+            {
+              "id": "ROZ15-N3-B",
+              "therapist_text": "کارهایی که در درمان انجام شده و نیاز باقی را مرور می‌کنم و با دکتر شعبانی درباره مناسب‌بودن ادامه و فاصله جلسه‌ها مشورت می‌کنم؛ برداشت خودتان هم بخشی از تصمیم است.",
+              "patient_reply": "خوب است فقط شمار جلسه‌ها نباشد؛ موقعیت‌های سخت من هم دیده شود."
+            },
+            {
+              "id": "ROZ15-N3-C",
+              "therapist_text": "اگر برای یک بخش کمک دیگری لازم باشد، با توضیح و موافقت شما مسیرش را روشن می‌کنیم.",
+              "patient_reply": "می‌خواهم بدانم آن کمک برای کدام مشکل است و تا آن وقت چه برنامه‌ای داریم."
+            }
+          ]
+        }
+      ],
+      "closing_therapist": "پیش از پایان، بگویید امروز کدام بخش برایتان روشن‌تر شد و چه چیزی هنوز باقی است. تمرین پذیرفته‌شده، اگر هست، با اندازه خودش ثبت می‌شود؛ موعد بعد از برنامه واقعی‌مان می‌آید.",
+      "supervision": {
+        "case_focus": "به‌جای پاسخ کلی درباره پروتکل، نشان بده بازیکن کدام تجربه واقعی را مبنای تصمیم گرفته است؛ رضایت به شنیدن پیشنهاد با اجرای تمرین یکی نیست.",
+        "evidence_required": [
+          "frozen actual question",
+          "selected option ID and exact text",
+          "actual rendered patient reply",
+          "revealed current report and previous valid agreement"
+        ],
+        "feedback_rule": "Explain the specific missing evidence or overreach before suggesting the better option; do not count a proposed or declined action as received care.",
+        "correct_path": "Discuss the reason the choice was appropriate and remaining uncertainty; no forced mistake."
+      },
+      "transition_contract": {
+        "choice_ids_and_original_effects_preserved": true,
+        "original_block_repair_safety_medical_and_method_gates_preserved": true,
+        "appropriate_options_are_not_all_interchangeable": true,
+        "conditional_choice_only_if_its_source_guard_is_true": true,
+        "shared_agenda_does_not_imply_consent_to_exercise": true,
+        "no_auto_discharge_or_next_appointment": true,
+        "new_patient_cue_is_authored_current_report_not_retrospective_fact": true,
+        "task_proposed_accepted_executed_outcome_are_separate": true
+      },
+      "required_before_publication": [
+        "check each letter against original state effect and branch guard",
+        "do not display a factual report whose matching source event is absent",
+        "reuse original variant when revised cue is not true",
+        "carry case-specific supervision note into this case only"
+      ],
+      "treatment_method_dose_safety_changed": false,
+      "supplementary_in_session_sequence": [
+        {
+          "id": "P6-W1-ROZ-15-R239-X1",
+          "place": "before_N1",
+          "therapist_text": "از زمانی که بحث نقد را مطرح کردیم، بیشتر کدام قسمت برایتان مانده؟",
+          "patient_reply": "فکر می‌کنم اگر یک نفر متوجه ابهام حرفم شود، بقیه هم درباره همه توانایی‌ام قضاوت می‌کنند.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P6-W1-ROZ-15-R239-X2",
+          "place": "after_N1",
+          "therapist_text": "از نظر همان فرد یا بقیه چه چیزی واقعاً می‌دانید؟",
+          "patient_reply": "درباره فکر بقیه معمولاً چیزی نمی‌دانم؛ آن را خودم اضافه می‌کنم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P6-W1-ROZ-15-R239-X3",
+          "place": "before_N2",
+          "therapist_text": "اگر هدف فقط روشن‌ترشدن یک بخش باشد، توضیح شما چه فرقی با دفاع از همه توانایی‌تان می‌کند؟",
+          "patient_reply": "کوتاه‌تر می‌شود؛ لازم نیست همه سابقه کارم را ثابت کنم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P6-W1-ROZ-15-R239-X4",
+          "place": "after_N2",
+          "therapist_text": "اگر مایلید، یک جواب کوتاه برای روشن‌کردن همان ابهام بنویسیم؛ چه جمله‌ای به زبان خودتان می‌آید؟",
+          "patient_reply": "می‌توانم بگویم منظورم از این بخش این است، بعد مثال مربوطش را بزنم.",
+          "guard": "Only voluntary in-session cognitive/communication rehearsal already within source scope; no actual audience outcome.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P6-W1-ROZ-15-R239-X5",
+          "place": "before_N3",
+          "therapist_text": "چه چیزی ممکن است بعد از این جواب شما را دوباره به توضیح‌دادن بیشتر بکشاند؟",
+          "patient_reply": "این فکر که شاید هنوز راضی نشده باشد؛ حتی وقتی دیگر سؤالی نپرسیده است.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P6-W1-ROZ-15-R239-X6",
+          "place": "after_N3",
+          "therapist_text": "همین نیاز به راضی‌کردن کامل را در ادامه نگه می‌داریم. از جلسه امروز چه چیزی هنوز مبهم است؟",
+          "patient_reply": "می‌خواهم فرق توضیح لازم با توضیحی که فقط از ترس می‌دهم را در موقعیت خودم ببینم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        }
+      ],
+      "expansion_origin": "new_fictional_current_scene_detail proposed under broad authoring authorization; not evidence of previous saved attendance, homework, outcomes, demographics, or medical clearance",
+      "expanded_flow": [
+        "opening_therapist",
+        "shared_agenda",
+        "X1",
+        "N1",
+        "X2",
+        "X3",
+        "N2",
+        "X4",
+        "X5",
+        "N3",
+        "X6",
+        "closing_therapist"
+      ],
+      "sparse_source_limit": "Existing three choice nodes remain; six distinct in-session exchanges add case-specific inquiry and reflection. This is not proof that a full named protocol or 45 minutes of method has been delivered.",
+      "publication_guard": "All supplementary current-scene reports must be selected explicitly and checked against the actual source state; if a fact conflicts, use its unknown/declined/current-history alternative. No new clinical method is activated.",
+      "model_critique_adjudicated": true
+    },
+    {
+      "encounter_id": "P6-W4-ROZ-16",
+      "case_id": "CASE-P2-01-ROZHAN",
+      "chapter": 6,
+      "status": "authored_draft_not_applied",
+      "source_sections_before": [
+        {
+          "source": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-B-V1.md",
+          "line": 102,
+          "heading": "`P6-W4-ROZ-16` — ارائه طولانی‌تر فقط با پله و رضایت",
+          "context": "### `P6-W4-ROZ-16` — ارائه طولانی‌تر فقط با پله و رضایت\n\n60دقیقه/35؛ predecessor=`P6-W1-ROZ-15`.\n\n|گره|A|B|C|\n|---|---|---|---|\n|ROZ16-N1|«پله واقعی بعد، پیش‌بینی و رفتار ایمنی را انتخاب کنیم.» ← «می‌خواهم پله بعد با شرایط و انتخاب خودم جور باشد.» /hierarchy|«بدون یادداشت و مکث ارائه دهید.» ← «می‌خواهم روشن شود کدام حمایت لازم است و کدام مانع یادگیری می‌شود.» /unrealistic|«ارائه واقعی غایب→تمرین داخلی برچسب‌دار.» ← «اگر ارائه واقعی نداشته‌ام، تمرین را همان تمرین ثبت کنیم.» /provenance|\n|ROZ16-N2|«حمایت عادی مثل سرفصل را از رفتار حذف اضطراب جدا کنیم.» ← «می‌خواهم نقش هر کمک را بفهمم، نه اینکه همه را کنار بگذارم.» /function|«همه کمک‌ها ممنوع.» ← «ممنوعیت همه کمک‌ها برایم قابل انتخاب نیست.» /rigid|«decline→پله کوچک‌تر.» ← «می‌خواهم بتوانم پله کوچک‌تر را انتخاب کنم.» /choice|\n|ROZ16-N3|«هدف حضور/عملکرد، نه اضطراب صفر یا تعریف دیگران.» ← «می‌خواهم حضور و کاری که انجام می‌دهم دیده شود.» /outcome|«باید همه راضی باشند.» ← «راضی‌بودن همه افراد در اختیار من نیست.» /external control|«post-event plan محدود.» ← «می‌خواهم برنامه بعد از موقعیت کوتاه و روشن باشد.» /maintenance|\n\n"
+        }
+      ],
+      "source_node_ids": [
+        "ROZ16-N1",
+        "ROZ16-N2",
+        "ROZ16-N3"
+      ],
+      "existing_entry_guard": [
+        {
+          "common_gate": "actual_predecessor_current_need_consent_safety_medical_and_capacity_valid",
+          "calendar": "PHASE6-INTEGRATED-12-WEEK-CALENDAR-V2.md"
+        }
+      ],
+      "existing_registry_metadata": [
+        {
+          "source": "docs/game-design/phase-6-adult-individual/PHASE6-LEGACY-CONTINUATION-REGISTRY-V2.json",
+          "json_pointer": "/encounters/21",
+          "inherited_conditions": {
+            "common_gate": "actual_predecessor_current_need_consent_safety_medical_and_capacity_valid",
+            "calendar": "PHASE6-INTEGRATED-12-WEEK-CALENDAR-V2.md"
+          },
+          "record": {
+            "id": "P6-W4-ROZ-16",
+            "case_id": "CASE-P2-01-ROZHAN",
+            "contact": 16,
+            "week": 4,
+            "predecessor": "P6-W1-ROZ-15",
+            "minutes": 60,
+            "method_minutes_max": 35,
+            "document": "B",
+            "nodes": [
+              "ROZ16-N1",
+              "ROZ16-N2",
+              "ROZ16-N3"
+            ]
+          }
+        }
+      ],
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "session_goal": "پله بعدی با امکان واقعی و اختیار؛ پرهیز از محروم‌کردن حمایت عادی.",
+      "opening_therapist": "خوش آمدید روژان. این فاصله چطور گذشته؟ امروز چه چیزی را دوست دارید اول مطرح کنید؟",
+      "shared_agenda": "بعد از مرور تجربه قبلی، اگر خودتان بخواهید درباره اندازه قدم بعدی تصمیم می‌گیریم؛ بزرگ‌ترشدن قدم هدف خودکار جلسه نیست.",
+      "nodes_after": [
+        {
+          "node_id": "ROZ16-N1",
+          "patient_cue": "می‌خواهم بتوانم بیشتر توضیح بدهم، ولی از بزرگ‌شدن یک‌باره تمرین می‌ترسم.",
+          "choices": [
+            {
+              "id": "ROZ16-N1-A",
+              "therapist_text": "کدام موقعیت واقعاً پیش رو دارید؟ چه چیزی را پیش‌بینی می‌کنید و چه اندازه‌ای برای امروز قابل قبول است؟",
+              "patient_reply": "اگر اندازه‌اش روشن باشد بهتر می‌توانم تصمیم بگیرم؛ نمی‌خواهم یک‌باره جلوی جمع بزرگی قرار بگیرم."
+            },
+            {
+              "id": "ROZ16-N1-B",
+              "therapist_text": "باید بدون یادداشت و هیچ مکثی ارائه بدهید.",
+              "patient_reply": "همین بی‌نقص‌بودن است که قبل از صحبت گرفتارم می‌کند."
+            },
+            {
+              "id": "ROZ16-N1-C",
+              "therapist_text": "اگر هنوز موقعیت واقعی پیش نیامده، می‌توانیم درباره تمرین داخل جلسه تصمیم بگیریم و نتیجه‌اش را فقط به همان تمرین نسبت بدهیم.",
+              "patient_reply": "پس لازم نیست بگوییم ارائه کاری انجام شده وقتی نشده است."
+            }
+          ]
+        },
+        {
+          "node_id": "ROZ16-N2",
+          "patient_cue": "داشتن چند نکته کنار دستم کمک می‌کند، ولی نمی‌دانم زیادی به آن وابسته‌ام یا نه.",
+          "choices": [
+            {
+              "id": "ROZ16-N2-A",
+              "therapist_text": "وقتی به نکته‌ها نگاه می‌کنید، اطلاعات لازم را پیدا می‌کنید یا می‌خواهید مطمئن شوید هیچ مکث و اضطرابی پیش نمی‌آید؟",
+              "patient_reply": "هر دو پیش می‌آید؛ می‌خواهم فرقشان را در همان موقعیت بفهمم."
+            },
+            {
+              "id": "ROZ16-N2-B",
+              "therapist_text": "برای درمان باید همه کمک‌ها را کنار بگذارید.",
+              "patient_reply": "آن وقت کار واقعی‌ام هم ممکن است ناقص بماند."
+            },
+            {
+              "id": "ROZ16-N2-C",
+              "therapist_text": "اگر این قدم فعلاً زیاد است، اندازه کوچک‌تری را با خودتان انتخاب کنیم.",
+              "patient_reply": "کوچک‌تر که باشد می‌توانم درباره انجامش فکر کنم؛ لازم نیست به چیزی که نمی‌خواهم بله بگویم."
+            }
+          ]
+        },
+        {
+          "node_id": "ROZ16-N3",
+          "patient_cue": "اگر مضطرب بودم ولی حرفم را زدم، چطور آن را بررسی کنیم؟",
+          "choices": [
+            {
+              "id": "ROZ16-N3-A",
+              "therapist_text": "می‌بینیم توانستید چه کاری انجام دهید، چه چیزی یاد گرفتید و اضطراب چه اثری داشت؛ فقط دنبال صفرشدن آن نیستیم.",
+              "patient_reply": "این کمک می‌کند فقط به لرزش صدا نگاه نکنم."
+            },
+            {
+              "id": "ROZ16-N3-B",
+              "therapist_text": "موفقیت یعنی همه از حرف شما راضی باشند.",
+              "patient_reply": "نظر همه دست من نیست؛ با این معیار هیچ‌وقت مطمئن نمی‌شوم."
+            },
+            {
+              "id": "ROZ16-N3-C",
+              "therapist_text": "بعد از موقعیت، یک مرور کوتاه برای نکته واقعیِ قابل یادگیری داشته باشیم و ببینیم کجا تکرار فکرها دیگر کمک نمی‌کند.",
+              "patient_reply": "می‌خواهم بعدش بتوانم سراغ کار بعدی بروم، نه اینکه تمام روز همان را مرور کنم."
+            }
+          ]
+        }
+      ],
+      "closing_therapist": "کدام اندازه از قدم بعد برایتان روشن و قابل قبول است؟ اگر قرار شد کاری را انجام دهید، پیش‌بینی و اتفاق واقعی را جدا نگه دارید؛ اگر موقعیت پیش نیامد، همان را مرور می‌کنیم.",
+      "supervision": {
+        "case_focus": "انتخاب پله بزرگ‌تر به‌خاطر شماره فصل خطاست؛ دلیل انتخاب باید به موقعیت، خواسته و داده روژان وصل باشد.",
+        "evidence_required": [
+          "frozen actual question",
+          "selected option ID and exact text",
+          "actual rendered patient reply",
+          "revealed current report and previous valid agreement"
+        ],
+        "feedback_rule": "Explain the specific missing evidence or overreach before suggesting the better option; do not count a proposed or declined action as received care.",
+        "correct_path": "Discuss the reason the choice was appropriate and remaining uncertainty; no forced mistake."
+      },
+      "transition_contract": {
+        "choice_ids_and_original_effects_preserved": true,
+        "original_block_repair_safety_medical_and_method_gates_preserved": true,
+        "appropriate_options_are_not_all_interchangeable": true,
+        "conditional_choice_only_if_its_source_guard_is_true": true,
+        "shared_agenda_does_not_imply_consent_to_exercise": true,
+        "no_auto_discharge_or_next_appointment": true,
+        "new_patient_cue_is_authored_current_report_not_retrospective_fact": true,
+        "task_proposed_accepted_executed_outcome_are_separate": true
+      },
+      "required_before_publication": [
+        "check each letter against original state effect and branch guard",
+        "do not display a factual report whose matching source event is absent",
+        "reuse original variant when revised cue is not true",
+        "carry case-specific supervision note into this case only"
+      ],
+      "treatment_method_dose_safety_changed": false,
+      "supplementary_in_session_sequence": [
+        {
+          "id": "P6-W4-ROZ-16-R239-X1",
+          "place": "before_N1",
+          "therapist_text": "وقتی به قدم بزرگ‌تر فکر می‌کنید، دقیقاً کدام قسمت بزرگ‌تر می‌شود؟",
+          "patient_reply": "طول توضیح؛ با طولانی‌شدنش فکر می‌کنم فرصت بیشتری برای خراب‌کردن دارم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P6-W4-ROZ-16-R239-X2",
+          "place": "after_N1",
+          "therapist_text": "در ذهن شما خراب‌کردن چه شکلی دارد؟",
+          "patient_reply": "گم‌کردن رشته حرف یا اینکه مجبور شوم به یادداشت نگاه کنم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P6-W4-ROZ-16-R239-X3",
+          "place": "before_N2",
+          "therapist_text": "نگاه‌کردن به سرفصل برای برگشتن به موضوع با خواندن همه جمله‌ها چه فرقی برای شما دارد؟",
+          "patient_reply": "سرفصل کمک می‌کند ادامه را پیدا کنم؛ متن کامل باعث می‌شود فقط دنبال کلمه بعدی بگردم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P6-W4-ROZ-16-R239-X4",
+          "place": "after_N2",
+          "therapist_text": "برای همان اندازه‌ای که خودتان پذیرفته‌اید، اگر رشته حرف گم شد چه پاسخ عملی می‌توانید بدهید؟",
+          "patient_reply": "می‌توانم مکث کنم، به سرفصل نگاه کنم و بگویم بخش بعدی این است؛ لازم نیست همه‌چیز را از اول شروع کنم.",
+          "guard": "Plan/rehearsal only; not proof of real-world practice.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P6-W4-ROZ-16-R239-X5",
+          "place": "before_N3",
+          "therapist_text": "اگر در موقعیت واقعی، قدم از انتظار بزرگ‌تر شد چه می‌کنید؟",
+          "patient_reply": "می‌خواهم بتوانم اندازه‌اش را دوباره بررسی کنم؛ نه اینکه مجبور باشم هرچه پیش آمد ادامه بدهم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P6-W4-ROZ-16-R239-X6",
+          "place": "after_N3",
+          "therapist_text": "از این گفت‌وگو، برنامه‌ای که خودتان می‌پذیرید چیست؟",
+          "patient_reply": "اگر موقعیتش فراهم شد همان اندازه مشخص را امتحان می‌کنم؛ اگر تغییر کرد، می‌خواهم درباره مانعش حرف بزنیم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        }
+      ],
+      "expansion_origin": "new_fictional_current_scene_detail proposed under broad authoring authorization; not evidence of previous saved attendance, homework, outcomes, demographics, or medical clearance",
+      "expanded_flow": [
+        "opening_therapist",
+        "shared_agenda",
+        "X1",
+        "N1",
+        "X2",
+        "X3",
+        "N2",
+        "X4",
+        "X5",
+        "N3",
+        "X6",
+        "closing_therapist"
+      ],
+      "sparse_source_limit": "Existing three choice nodes remain; six distinct in-session exchanges add case-specific inquiry and reflection. This is not proof that a full named protocol or 45 minutes of method has been delivered.",
+      "publication_guard": "All supplementary current-scene reports must be selected explicitly and checked against the actual source state; if a fact conflicts, use its unknown/declined/current-history alternative. No new clinical method is activated.",
+      "model_critique_adjudicated": true
+    },
+    {
+      "encounter_id": "P6-W8-ROZ-17",
+      "case_id": "CASE-P2-01-ROZHAN",
+      "chapter": 6,
+      "status": "authored_draft_not_applied",
+      "source_sections_before": [
+        {
+          "source": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-B-V1.md",
+          "line": 112,
+          "heading": "`P6-W8-ROZ-17` — نقد، ambiguity و نشخوار پس از موقعیت",
+          "context": "### `P6-W8-ROZ-17` — نقد، ambiguity و نشخوار پس از موقعیت\n\n60دقیقه/35.\n\n|گره|A|B|C|\n|---|---|---|---|\n|ROZ17-N1|«واقعیت گفته‌شده، برداشت، unknown و اقدام اصلاحی را جدا کنیم.» ← «بیایید گفته واقعی، برداشت من و چیزی که نمی‌دانیم را جدا کنیم.» /evidence|«نقد ثابت می‌کند بی‌کفایتید.» ← «نمی‌خواهم یک نقد به قضاوت درباره تمام توانایی من تبدیل شود.» /harm|«اگر نقدی نبود، تعریف خیالی نسازیم.» ← «بله، اگر بازخوردی نداریم، خوب‌بودنش را هم حدس نزنیم.» /provenance|\n|ROZ17-N2|«زمان/کارکرد نشخوار و پاسخ جایگزین.» ← «می‌خواهم ببینم مرور ذهنی چه وقت کمک می‌کند و چه وقت مرا نگه می‌دارد.» /post-event processing|«از همه نظر بپرسید.» ← «گرفتن نظر از همه ممکن است خودش به ادامه پرسیدن تبدیل شود.» /reassurance|«اصلاح همان بخش، نه بازسازی کل خود.» ← «اگر اصلاح مشخصی لازم است، همان بخش را بررسی کنیم.» /specific repair|\n|ROZ17-N3|«یک outcome را به همه ارائه‌ها تعمیم ندهیم.» ← «می‌خواهم این موقعیت را بدون تعمیم به همه آینده ببینم.» /limits|«این بار خوب بود؛ درمان تمام.» ← «یک تجربه به‌تنهایی دلیل تمام‌شدن درمان نیست.» /overclaim|«موعد مرور دوز/فاصله.» ← «لطفاً موعد و موضوع مرور بعد را روشن کنیم.» /continuity|\n\n"
+        }
+      ],
+      "source_node_ids": [
+        "ROZ17-N1",
+        "ROZ17-N2",
+        "ROZ17-N3"
+      ],
+      "existing_entry_guard": [
+        {
+          "common_gate": "actual_predecessor_current_need_consent_safety_medical_and_capacity_valid",
+          "calendar": "PHASE6-INTEGRATED-12-WEEK-CALENDAR-V2.md"
+        }
+      ],
+      "existing_registry_metadata": [
+        {
+          "source": "docs/game-design/phase-6-adult-individual/PHASE6-LEGACY-CONTINUATION-REGISTRY-V2.json",
+          "json_pointer": "/encounters/22",
+          "inherited_conditions": {
+            "common_gate": "actual_predecessor_current_need_consent_safety_medical_and_capacity_valid",
+            "calendar": "PHASE6-INTEGRATED-12-WEEK-CALENDAR-V2.md"
+          },
+          "record": {
+            "id": "P6-W8-ROZ-17",
+            "case_id": "CASE-P2-01-ROZHAN",
+            "contact": 17,
+            "week": 8,
+            "predecessor": "P6-W4-ROZ-16",
+            "minutes": 60,
+            "method_minutes_max": 35,
+            "document": "B",
+            "nodes": [
+              "ROZ17-N1",
+              "ROZ17-N2",
+              "ROZ17-N3"
+            ]
+          }
+        }
+      ],
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "session_goal": "تحمل ابهام و نقد مشخص، با بررسی اثر نشخوار بر کارکرد.",
+      "opening_therapist": "روژان، خوش آمدید. از آخرین دیدار تا امروز چه تجربه‌ای بیشتر با شما مانده؟",
+      "shared_agenda": "اگر بازخوردی شنیده‌اید، اول خودِ جمله و برداشتتان را جدا کنیم؛ بعد به زمانی که ذهن درگیرش مانده و اثرش بر کار برسیم.",
+      "nodes_after": [
+        {
+          "node_id": "ROZ17-N1",
+          "patient_cue": "وقتی واکنش طرف مقابل واضح نیست، خودم جای خالی را با فکرهای بد پر می‌کنم.",
+          "choices": [
+            {
+              "id": "ROZ17-N1-A",
+              "therapist_text": "چه چیزی واقعاً گفته یا دیده شد، چه معنایی به آن دادید و کدام قسمت هنوز نامعلوم است؟",
+              "patient_reply": "گاهی فقط سکوت طرف را می‌بینم و خودم نتیجه می‌گیرم که بد حرف زده‌ام."
+            },
+            {
+              "id": "ROZ17-N1-B",
+              "therapist_text": "اگر نقدی بوده، یعنی توانایی کافی نداشته‌اید.",
+              "patient_reply": "از یک حرف چطور درباره همه توانایی‌ام نتیجه بگیرم؟"
+            },
+            {
+              "id": "ROZ17-N1-C",
+              "therapist_text": "اگر بازخوردی نداریم، تعریف یا انتقاد را حدس نمی‌زنیم؛ با همین نامعلوم‌بودن کار می‌کنیم.",
+              "patient_reply": "سخت است جواب قطعی نداشته باشم، ولی حدس من هم واقعیت نمی‌شود."
+            }
+          ]
+        },
+        {
+          "node_id": "ROZ17-N2",
+          "patient_cue": "بعدش دنبال این می‌گردم که از کجا بفهمم خوب بوده یا نه.",
+          "choices": [
+            {
+              "id": "ROZ17-N2-A",
+              "therapist_text": "این جست‌وجو و مرور چقدر وقت می‌گیرد و بعد از آن چه کاری را عقب می‌اندازید؟",
+              "patient_reply": "آن‌قدر درگیر جواب می‌شوم که کار بعدی سخت شروع می‌شود."
+            },
+            {
+              "id": "ROZ17-N2-B",
+              "therapist_text": "از همه کسانی که آنجا بودند نظر بخواهید.",
+              "patient_reply": "می‌ترسم باز با جواب یک نفر آرام نشوم و از نفر بعدی بپرسم."
+            },
+            {
+              "id": "ROZ17-N2-C",
+              "therapist_text": "اگر نکته روشنی برای اصلاح داریم، همان بخش را بهتر کنیم؛ لازم نیست از یک ایراد درباره کل خودتان حکم بدهیم.",
+              "patient_reply": "یک کار مشخص برای اصلاح خیلی فرق دارد با اینکه بگویم کلاً ناتوانم."
+            }
+          ]
+        },
+        {
+          "node_id": "ROZ17-N3",
+          "patient_cue": "دوست دارم یک تجربه بهتر باعث شود برای همیشه خیالم راحت شود.",
+          "choices": [
+            {
+              "id": "ROZ17-N3-A",
+              "therapist_text": "یک تجربه می‌تواند کمک کند، ولی درباره همه موقعیت‌ها تضمین نمی‌دهد؛ چه چیزی از همین تجربه می‌توانید همراه ببرید؟",
+              "patient_reply": "می‌توانم همان چیزی را که دیدم یادم بماند، بدون اینکه انتظار تضمین داشته باشم."
+            },
+            {
+              "id": "ROZ17-N3-B",
+              "therapist_text": "اگر این بار خوب بوده، درمان تمام است.",
+              "patient_reply": "هنوز بعضی موقعیت‌ها فرق دارد؛ نمی‌خواهم آن‌ها نادیده بماند."
+            },
+            {
+              "id": "ROZ17-N3-C",
+              "therapist_text": "نیاز باقی و زمان مناسب مرور بعد را روشن کنیم؛ اگر ادامه لازم است، هدفش مشخص باشد.",
+              "patient_reply": "دوست دارم بدانم دفعه بعد قرار است کدام بخش را بررسی کنیم."
+            }
+          ]
+        }
+      ],
+      "closing_therapist": "امروز چه تفاوتی بین اصلاح یک نکته و گرفتارشدن در مرور طولانی پیدا کردید؟ همان تفاوت را در یادداشت نگه می‌داریم و قدم بعدی را با وضعیت واقعی‌تان هماهنگ می‌کنیم.",
+      "supervision": {
+        "case_focus": "از شواهد انتخاب‌شده بپرس آیا بازیکن نامعلوم را با اطمینان‌بخشی پر کرد؟ پیشنهاد بهتر باید به داده همان موقعیت برگردد.",
+        "evidence_required": [
+          "frozen actual question",
+          "selected option ID and exact text",
+          "actual rendered patient reply",
+          "revealed current report and previous valid agreement"
+        ],
+        "feedback_rule": "Explain the specific missing evidence or overreach before suggesting the better option; do not count a proposed or declined action as received care.",
+        "correct_path": "Discuss the reason the choice was appropriate and remaining uncertainty; no forced mistake."
+      },
+      "transition_contract": {
+        "choice_ids_and_original_effects_preserved": true,
+        "original_block_repair_safety_medical_and_method_gates_preserved": true,
+        "appropriate_options_are_not_all_interchangeable": true,
+        "conditional_choice_only_if_its_source_guard_is_true": true,
+        "shared_agenda_does_not_imply_consent_to_exercise": true,
+        "no_auto_discharge_or_next_appointment": true,
+        "new_patient_cue_is_authored_current_report_not_retrospective_fact": true,
+        "task_proposed_accepted_executed_outcome_are_separate": true
+      },
+      "required_before_publication": [
+        "check each letter against original state effect and branch guard",
+        "do not display a factual report whose matching source event is absent",
+        "reuse original variant when revised cue is not true",
+        "carry case-specific supervision note into this case only"
+      ],
+      "treatment_method_dose_safety_changed": false,
+      "supplementary_in_session_sequence": [
+        {
+          "id": "P6-W8-ROZ-17-R239-X1",
+          "place": "before_N1",
+          "therapist_text": "از آخرین موقعیتی که واکنش طرف مقابل برایتان مبهم ماند، چه چیزی به یاد دارید؟",
+          "patient_reply": "بعد از حرفم چند لحظه ساکت بود؛ من در ذهنم گفتم حتماً حرف بی‌ربطی زده‌ام.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P6-W8-ROZ-17-R239-X2",
+          "place": "after_N1",
+          "therapist_text": "در آن چند لحظه چه چیزی دیدید و چه چیزی را به سکوت نسبت دادید؟",
+          "patient_reply": "سکوت را دیدم؛ اینکه حتماً بد گفته‌ام برداشت خودم بود.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P6-W8-ROZ-17-R239-X3",
+          "place": "before_N2",
+          "therapist_text": "بعد از آن برداشت، چه کردید؟",
+          "patient_reply": "شروع کردم بیشتر توضیح‌دادن؛ بعد که تمام شد باز از خودم پرسیدم چرا آن‌قدر حرف زدم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P6-W8-ROZ-17-R239-X4",
+          "place": "after_N2",
+          "therapist_text": "پس تلاش برای مطمئن‌کردن خودتان با توضیح بیشتر، بعداً موضوع مرور تازه شده است. این به تجربه شما می‌خورد؟",
+          "patient_reply": "بله؛ می‌خواستم جلوی قضاوت را بگیرم، ولی بعد همان توضیح اضافه را هم قضاوت کردم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P6-W8-ROZ-17-R239-X5",
+          "place": "before_N3",
+          "therapist_text": "اگر اطلاعات کافی درباره نظر او ندارید، چه چیزی را می‌توانید بدون حدس‌زدن یادداشت کنید؟",
+          "patient_reply": "همان جمله‌ای که گفتم، سکوت و کاری که بعدش کردم؛ درباره فکر او مطمئن نیستم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P6-W8-ROZ-17-R239-X6",
+          "place": "after_N3",
+          "therapist_text": "در ادامه می‌خواهید کدام بخش این چرخه را بهتر بفهمیم؟",
+          "patient_reply": "آن لحظه‌ای که نمی‌دانم چه فکری کرده و فوری شروع می‌کنم بیشتر توضیح‌دادن.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        }
+      ],
+      "expansion_origin": "new_fictional_current_scene_detail proposed under broad authoring authorization; not evidence of previous saved attendance, homework, outcomes, demographics, or medical clearance",
+      "expanded_flow": [
+        "opening_therapist",
+        "shared_agenda",
+        "X1",
+        "N1",
+        "X2",
+        "X3",
+        "N2",
+        "X4",
+        "X5",
+        "N3",
+        "X6",
+        "closing_therapist"
+      ],
+      "sparse_source_limit": "Existing three choice nodes remain; six distinct in-session exchanges add case-specific inquiry and reflection. This is not proof that a full named protocol or 45 minutes of method has been delivered.",
+      "publication_guard": "All supplementary current-scene reports must be selected explicitly and checked against the actual source state; if a fact conflicts, use its unknown/declined/current-history alternative. No new clinical method is activated.",
+      "model_critique_adjudicated": true
+    },
+    {
+      "encounter_id": "P6-W12-ROZ-18",
+      "case_id": "CASE-P2-01-ROZHAN",
+      "chapter": 6,
+      "status": "authored_draft_not_applied",
+      "source_sections_before": [
+        {
+          "source": "docs/game-design/phase-6-adult-individual/continuations/LEGACY-REMAINING-CONTACTS-B-V1.md",
+          "line": 122,
+          "heading": "`P6-W12-ROZ-18` — ممیزی روش و برنامه بعد",
+          "context": "### `P6-W12-ROZ-18` — ممیزی روش و برنامه بعد\n\n60دقیقه/20.\n\n|گره|A|B|C|\n|---|---|---|---|\n|ROZ18-N1|«موقعیت‌های واقعی، اجتناب، رفتارهای ایمنی و پردازش بعدی را مرور کنیم.» ← «می‌خواهم آنچه واقعاً تجربه کرده‌ام مرور شود.» /dose|«18 تماس=Heimberg کامل.» ← «شماره جلسه به‌تنهایی نشان نمی‌دهد چه بخش‌هایی انجام شده‌اند.» /count error|«جلسات برنامه‌ریزی/شبیه‌سازی جدا.» ← «می‌خواهم برنامه و تمرین با تجربه واقعی اشتباه نشود.» /accuracy|\n|ROZ18-N2|«نیاز باقی و ترجیح درباره ادامه/فاصله/consult.» ← «می‌خواهم درباره نیاز باقی و ترجیحم برای ادامه صحبت کنم.» /shared|«تا نقد صفر شود ادامه.» ← «نقدنشدن از طرف همه مردم هدف قابل‌تضمینی نیست.» /impossible|«اهداف تازه نیاز به formulation تازه دارند.» ← «اگر هدف تازه‌ای دارم، جدا بررسی‌اش کنیم.» /scope|\n|ROZ18-N3|«وقتی دوباره از یک ارائه کنار می‌کشید یا ساعت‌ها حرف‌هایتان را مرور می‌کنید، قدم قابل‌استفاده خودتان و زمان کمک‌خواستن چه خواهد بود؟» ← «می‌خواهم اول اندازه قدم را نگاه کنم؛ اگر دوباره کارم محدود شد، تا آخر ماه منتظر نمانم.» /return_plan|«از حالا باید همه ارائه‌ها بدون اضطراب و نقد پیش بروند.» ← «این در اختیار من نیست؛ با این انتظار دوباره از ارائه می‌ترسم.» /unrealistic_goal|«برای نیازی که هنوز مانده، یک هدف و زمان مرور مشخص بگذاریم؛ کدام هدف برای شما مهم‌تر است؟» ← «ارائه طولانی‌تر را می‌خواهم، ولی اندازه و وقتش را با هم انتخاب کنیم.» /targeted_continuation|\n\n"
+        }
+      ],
+      "source_node_ids": [
+        "ROZ18-N1",
+        "ROZ18-N2",
+        "ROZ18-N3"
+      ],
+      "existing_entry_guard": [
+        {
+          "common_gate": "actual_predecessor_current_need_consent_safety_medical_and_capacity_valid",
+          "calendar": "PHASE6-INTEGRATED-12-WEEK-CALENDAR-V2.md"
+        }
+      ],
+      "existing_registry_metadata": [
+        {
+          "source": "docs/game-design/phase-6-adult-individual/PHASE6-LEGACY-CONTINUATION-REGISTRY-V2.json",
+          "json_pointer": "/encounters/23",
+          "inherited_conditions": {
+            "common_gate": "actual_predecessor_current_need_consent_safety_medical_and_capacity_valid",
+            "calendar": "PHASE6-INTEGRATED-12-WEEK-CALENDAR-V2.md"
+          },
+          "record": {
+            "id": "P6-W12-ROZ-18",
+            "case_id": "CASE-P2-01-ROZHAN",
+            "contact": 18,
+            "week": 12,
+            "predecessor": "P6-W8-ROZ-17",
+            "minutes": 60,
+            "method_minutes_max": 20,
+            "document": "B",
+            "nodes": [
+              "ROZ18-N1",
+              "ROZ18-N2",
+              "ROZ18-N3"
+            ]
+          }
+        }
+      ],
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "session_goal": "مرور طولی تجربه واقعی، نیاز باقی و تصمیم روشن درباره ادامه.",
+      "opening_therapist": "روژان، سلام. پیش از جمع‌بندی این بخش، دوست دارم حال خودتان و تجربه این فاصله را بشنوم.",
+      "shared_agenda": "با نمونه‌های واقعی ببینیم چه موقعیت‌هایی را انتخاب می‌کنید، کجا هنوز کنار می‌کشید و برای ادامه چه نیازی دارید.",
+      "nodes_after": [
+        {
+          "node_id": "ROZ18-N1",
+          "patient_cue": "بعضی چیزها در جلسه روشن می‌شود، ولی بیرون از اینجا همیشه به همان شکل پیش نمی‌رود.",
+          "choices": [
+            {
+              "id": "ROZ18-N1-A",
+              "therapist_text": "موقعیت‌هایی را که واقعاً تجربه کردید مرور کنیم: چه کردید، چه کمکی استفاده کردید و بعدش چه گذشت؟",
+              "patient_reply": "می‌خواهم هم جاهایی که توانستم حرف بزنم دیده شود، هم موقعیت‌هایی که عقب کشیدم."
+            },
+            {
+              "id": "ROZ18-N1-B",
+              "therapist_text": "با هجده تماس، روش درمانی کامل شده است.",
+              "patient_reply": "شماره جلسه به من نمی‌گوید بیرون از اینجا چه چیزی فرق کرده."
+            },
+            {
+              "id": "ROZ18-N1-C",
+              "therapist_text": "چیزهایی را که فقط برنامه‌ریزی یا داخل اتاق تمرین شده جدا نگه می‌داریم.",
+              "patient_reply": "خوب است تمرینی که هنوز بیرون انجام نداده‌ام به حساب انجام‌شده نرود."
+            }
+          ]
+        },
+        {
+          "node_id": "ROZ18-N2",
+          "patient_cue": "نمی‌خواهم فقط برای تمام‌کردن جلسه‌ها بگویم همه‌چیز خوب است.",
+          "choices": [
+            {
+              "id": "ROZ18-N2-A",
+              "therapist_text": "چه چیزی هنوز کمک می‌خواهد و درباره ادامه یا فاصله‌دادن چه ترجیحی دارید؟",
+              "patient_reply": "می‌خواهم درباره موقعیت‌های سخت‌ترم هم حرف بزنم و دلیل فاصله جلسه‌ها را بدانم."
+            },
+            {
+              "id": "ROZ18-N2-B",
+              "therapist_text": "جلسه‌ها را تا وقتی دیگر هیچ‌کس نقدتان نکند ادامه می‌دهیم.",
+              "patient_reply": "آن که ممکن نیست؛ آدم‌ها ممکن است نظر متفاوت داشته باشند."
+            },
+            {
+              "id": "ROZ18-N2-C",
+              "therapist_text": "اگر هدف تازه‌ای مطرح است، جدا بررسی می‌کنیم تا ادامه درمان صرفاً تکرار برنامه قبلی نشود.",
+              "patient_reply": "دوست دارم هدف تازه را هم با زندگی واقعی‌ام بسنجیم."
+            }
+          ]
+        },
+        {
+          "node_id": "ROZ18-N3",
+          "patient_cue": "اگر دوباره از یک موقعیت کنار کشیدم، از کجا شروع کنم؟",
+          "choices": [
+            {
+              "id": "ROZ18-N3-A",
+              "therapist_text": "به اندازه همان قدم و مانع نگاه کنید؛ اگر اجتناب یا مرور طولانی دوباره کارتان را محدود کرد، برای کمک زودتر تماس می‌گیرید. کدام نشانه برای خودتان روشن‌تر است؟",
+              "patient_reply": "وقتی شروع می‌کنم جلسه‌های کاری را کنار بگذارم، می‌فهمم باید جدی‌تر پیگیری کنم."
+            },
+            {
+              "id": "ROZ18-N3-B",
+              "therapist_text": "از این به بعد باید همه صحبت‌ها بدون اضطراب و نقد پیش برود.",
+              "patient_reply": "این انتظار دوباره من را می‌برد سمت بی‌نقص حرف‌زدن."
+            },
+            {
+              "id": "ROZ18-N3-C",
+              "therapist_text": "اگر هدفی باقی است، آن را مشخص می‌کنیم و برای مرورش موعد واقعی می‌گذاریم.",
+              "patient_reply": "می‌خواهم بدانم ادامه برای کدام هدف است، نه فقط اینکه باز بیایم."
+            }
+          ]
+        }
+      ],
+      "closing_therapist": "جمع‌بندی را با نظر شما کامل کنیم: چه چیزی تغییر کرده، چه نیازی باقی مانده و تصمیم امروز ادامه، فاصله یا پایان محدود است؟ هیچ‌کدام را فقط از تعداد جلسه‌ها انتخاب نمی‌کنیم.",
+      "supervision": {
+        "case_focus": "تکمیل مدل درمانی را از تحقق هدف محدود جدا کن؛ دریافت واقعی جزء روش را از فهرست تمرین‌ها نتیجه نگیر.",
+        "evidence_required": [
+          "frozen actual question",
+          "selected option ID and exact text",
+          "actual rendered patient reply",
+          "revealed current report and previous valid agreement"
+        ],
+        "feedback_rule": "Explain the specific missing evidence or overreach before suggesting the better option; do not count a proposed or declined action as received care.",
+        "correct_path": "Discuss the reason the choice was appropriate and remaining uncertainty; no forced mistake."
+      },
+      "transition_contract": {
+        "choice_ids_and_original_effects_preserved": true,
+        "original_block_repair_safety_medical_and_method_gates_preserved": true,
+        "appropriate_options_are_not_all_interchangeable": true,
+        "conditional_choice_only_if_its_source_guard_is_true": true,
+        "shared_agenda_does_not_imply_consent_to_exercise": true,
+        "no_auto_discharge_or_next_appointment": true,
+        "new_patient_cue_is_authored_current_report_not_retrospective_fact": true,
+        "task_proposed_accepted_executed_outcome_are_separate": true
+      },
+      "required_before_publication": [
+        "check each letter against original state effect and branch guard",
+        "do not display a factual report whose matching source event is absent",
+        "reuse original variant when revised cue is not true",
+        "carry case-specific supervision note into this case only"
+      ],
+      "treatment_method_dose_safety_changed": false,
+      "supplementary_in_session_sequence": [
+        {
+          "id": "P6-W12-ROZ-18-R239-X1",
+          "place": "before_N1",
+          "therapist_text": "از یک موقعیت بگویید که در آن تغییر دیده‌اید و یک موقعیت که هنوز محدودتان می‌کند.",
+          "patient_reply": "در جمع آشنا راحت‌تر وارد حرف می‌شوم؛ وقتی طرف را صاحب‌اختیار می‌دانم دوباره همه جمله‌ها را در ذهنم می‌چینم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P6-W12-ROZ-18-R239-X2",
+          "place": "after_N1",
+          "therapist_text": "در همان موقعیت دشوارتر، کدام کار را کنار می‌گذارید یا به دیگری می‌سپارید؟",
+          "patient_reply": "ممکن است نظر خودم را نگویم و منتظر بمانم دیگری همان را بگوید.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P6-W12-ROZ-18-R239-X3",
+          "place": "before_N2",
+          "therapist_text": "اگر این نیاز را هدف ادامه قرار دهیم، چه تغییری در زندگی‌تان برایتان ارزش دارد؟",
+          "patient_reply": "اینکه نظرم فقط چون ممکن است نقد شود ناگفته نماند.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P6-W12-ROZ-18-R239-X4",
+          "place": "after_N2",
+          "therapist_text": "کدام قسمت از کارهای قبلی را خودتان می‌توانید استفاده کنید و کجا به همراهی نیاز دارید؟",
+          "patient_reply": "می‌توانم پیش‌بینی‌ام را مشخص کنم؛ انتخاب اندازه موقعیت جدید هنوز برایم سخت است.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P6-W12-ROZ-18-R239-X5",
+          "place": "before_N3",
+          "therapist_text": "اگر فاصله جلسه‌ها بیشتر شود، کدام نشانه یعنی بهتر است زودتر وقت مرور بخواهید؟",
+          "patient_reply": "وقتی دوباره چند موقعیت را پشت هم کنار می‌گذارم یا کارم به خاطر فکرکردن بعدش عقب می‌افتد.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P6-W12-ROZ-18-R239-X6",
+          "place": "after_N3",
+          "therapist_text": "جمع‌بندی امروز برایتان بیشتر به ادامه هدفمند می‌خورد، فاصله یا پایان؟ چه نگرانی‌ای درباره هر کدام دارید؟",
+          "patient_reply": "می‌خواهم دلیلش روشن باشد؛ نمی‌خواهم فقط به خاطر تعداد جلسه‌ها بگویم آماده پایانم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        }
+      ],
+      "expansion_origin": "new_fictional_current_scene_detail proposed under broad authoring authorization; not evidence of previous saved attendance, homework, outcomes, demographics, or medical clearance",
+      "expanded_flow": [
+        "opening_therapist",
+        "shared_agenda",
+        "X1",
+        "N1",
+        "X2",
+        "X3",
+        "N2",
+        "X4",
+        "X5",
+        "N3",
+        "X6",
+        "closing_therapist"
+      ],
+      "sparse_source_limit": "Existing three choice nodes remain; six distinct in-session exchanges add case-specific inquiry and reflection. This is not proof that a full named protocol or 45 minutes of method has been delivered.",
+      "publication_guard": "All supplementary current-scene reports must be selected explicitly and checked against the actual source state; if a fact conflicts, use its unknown/declined/current-history alternative. No new clinical method is activated.",
+      "model_critique_adjudicated": true
+    },
+    {
+      "encounter_id": "P7-W5-ROZ-19",
+      "case_id": "CASE-P2-01-ROZHAN",
+      "chapter": 7,
+      "status": "authored_draft_not_applied",
+      "source_sections_before": [
+        {
+          "source": "docs/game-design/phase-7-adult-individual/continuations/PHASE7-LEGACY-TRANSITION-CONTACTS-V1.md",
+          "line": 130,
+          "heading": "`P7-W5-ROZ-19` — موقعیت تازه، نه تکرار مکانیکی",
+          "context": "### `P7-W5-ROZ-19` — موقعیت تازه، نه تکرار مکانیکی\n\n60دقیقه/35؛ predecessor=`P6-W12-ROZ-18` در شاخه ادامه.\n\n| گره | A | B | C |\n|---|---|---|---|\n| ROZ19-N1 | «موقعیت تازه، پیش‌بینی، اجتناب و رفتار ایمنی را مشخص کنیم.» /target | «سخت‌ترین موقعیت را فوری انتخاب کنیم.» /overreach | «پله با رضایت و امکان واقعی انتخاب شود.» /graded |\n| ROZ19-N2 | «واقعیت بازخورد و برداشت پس از موقعیت جدا شوند.» /evidence | «از همه تأیید بگیرید که خوب بود.» /reassurance | «نشخوار پس از موقعیت محدود و بررسی شود.» /post_event |\n| ROZ19-N3 | «هدف حضور و عملکرد ارزشمند است، نه اضطراب صفر.» /outcome | «کاهش اضطراب همان لحظه تنها موفقیت است.» /narrow | «اثر منفی یا دلخوری در رابطه درمانی به مرور تخصصی برود.» /adverse |\n\n"
+        }
+      ],
+      "source_node_ids": [
+        "ROZ19-N1",
+        "ROZ19-N2",
+        "ROZ19-N3"
+      ],
+      "existing_entry_guard": [
+        {
+          "common_gate": "actual_predecessor_current_need_consent_safety_medical_capacity_and_due_valid"
+        }
+      ],
+      "existing_registry_metadata": [
+        {
+          "source": "docs/game-design/phase-7-adult-individual/PHASE7-CONTINUITY-REGISTRY-V1.json",
+          "json_pointer": "/encounters/10",
+          "inherited_conditions": {
+            "common_gate": "actual_predecessor_current_need_consent_safety_medical_capacity_and_due_valid"
+          },
+          "record": {
+            "id": "P7-W5-ROZ-19",
+            "case_id": "CASE-P2-01-ROZHAN",
+            "contact": 19,
+            "week": 5,
+            "predecessor": "P6-W12-ROZ-18",
+            "conditional": true,
+            "minutes": 60,
+            "method_minutes_max": 35,
+            "nodes": [
+              "ROZ19-N1",
+              "ROZ19-N2",
+              "ROZ19-N3"
+            ]
+          }
+        }
+      ],
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "session_goal": "تعمیم به موقعیت تازه بدون اجبار، اطمینان‌خواهی یا پنهان‌کردن فشار درمان.",
+      "opening_therapist": "خوش آمدید روژان. این مدت چه خبر بوده؟ اگر موقعیتی برای حرف‌زدن یا تصمیم به کنارکشیدن پیش آمده، بعد از شنیدن حالتان به آن برمی‌گردیم.",
+      "shared_agenda": "موقعیت تازه را با قبلی یکی نمی‌گیریم؛ ببینیم چه چیزی این بار فرق دارد و خودتان کدام قدم را می‌خواهید.",
+      "nodes_after": [
+        {
+          "node_id": "ROZ19-N1",
+          "patient_cue": "در یک موقعیت تازه، حتی چیزی که قبلاً برایم آسان‌تر بود دوباره سخت می‌شود؛ نمی‌دانم این بار چه چیزی فرق دارد.",
+          "choices": [
+            {
+              "id": "ROZ19-N1-A",
+              "therapist_text": "این موقعیت چه فرقی با قبلی دارد؟ چه اتفاقی را پیش‌بینی می‌کنید و از چه بخشی کنار می‌کشید؟",
+              "patient_reply": "می‌خواهم همان تفاوت را پیدا کنم؛ صرف اینکه قبلاً جایی حرف زده‌ام، اینجا را برایم آسان نمی‌کند."
+            },
+            {
+              "id": "ROZ19-N1-B",
+              "therapist_text": "برای پیشرفت باید همین حالا سخت‌ترین موقعیت را انتخاب کنید.",
+              "patient_reply": "اگر خیلی بزرگ باشد ممکن است کلاً منصرف شوم."
+            },
+            {
+              "id": "ROZ19-N1-C",
+              "therapist_text": "از میان موقعیت‌های واقعاً ممکن، قدمی را انتخاب کنیم که هم برایتان مهم باشد هم خودتان حاضر به امتحانش باشید.",
+              "patient_reply": "این‌طور بهتر می‌توانم درباره اندازه‌اش تصمیم بگیرم."
+            }
+          ]
+        },
+        {
+          "node_id": "ROZ19-N2",
+          "patient_cue": "بعد از صحبت دوباره می‌خواهم بفهمم دیگران درباره‌ام چه فکری کرده‌اند.",
+          "choices": [
+            {
+              "id": "ROZ19-N2-A",
+              "therapist_text": "چه گفته یا رفتاری واقعاً دیدید و چه چیزی برداشت شماست؟",
+              "patient_reply": "گاهی چیزی واضح نمی‌شنوم و خودم سکوتشان را معنی می‌کنم."
+            },
+            {
+              "id": "ROZ19-N2-B",
+              "therapist_text": "از همه تأیید بگیرید که خوب حرف زده‌اید.",
+              "patient_reply": "با این کار احتمالاً باز دنبال جواب بیشتری می‌روم."
+            },
+            {
+              "id": "ROZ19-N2-C",
+              "therapist_text": "ببینیم مرور بعد از صحبت تا کجا چیزی به شما یاد می‌دهد و از کجا وقت و کارتان را می‌گیرد.",
+              "patient_reply": "همان قسمت مهم است؛ بعضی وقت‌ها دیگر دنبال یادگیری نیستم، فقط می‌خواهم خیالم راحت شود."
+            }
+          ]
+        },
+        {
+          "node_id": "ROZ19-N3",
+          "patient_cue": "اگر اضطرابم کم نشود، شاید فکر کنید تمرین را درست انجام نداده‌ام.",
+          "choices": [
+            {
+              "id": "ROZ19-N3-A",
+              "therapist_text": "می‌خواهم ببینم چه کاری توانستید انجام دهید و چه یاد گرفتید؛ مقدار اضطراب هم بررسی می‌شود، ولی تنها معیار نیست.",
+              "patient_reply": "پس لازم نیست برای خوب به نظر رسیدن، اضطرابم را کمتر بگویم."
+            },
+            {
+              "id": "ROZ19-N3-B",
+              "therapist_text": "فقط وقتی همان لحظه اضطراب کم شود موفق بوده‌اید.",
+              "patient_reply": "این باعث می‌شود تمام مدت حواسم به کم‌شدن اضطراب باشد."
+            },
+            {
+              "id": "ROZ19-N3-C",
+              "therapist_text": "اگر تمرین به شما فشار نامناسب آورده یا از شیوه کار من دلخورید، همان را بگویید تا برنامه و رابطه کاری‌مان را بررسی کنیم.",
+              "patient_reply": "خوب است بتوانم بگویم یک بخش برایم زیاد بوده، بدون اینکه سرزنش شوم."
+            }
+          ]
+        }
+      ],
+      "closing_therapist": "چه چیزی درباره این موقعیت تازه روشن شد؟ قبل از رفتن، اندازه قدم پذیرفته‌شده یا دلیل نپذیرفتن را ثبت می‌کنیم و نوبت بعد را از توافق واقعی‌مان می‌خوانیم.",
+      "supervision": {
+        "case_focus": "بازخورد را به انتخاب واقعی بازیکن وصل کن: آیا هدف زندگی روژان حفظ شد یا سختی بازی جای نیاز درمانی را گرفت؟",
+        "evidence_required": [
+          "frozen actual question",
+          "selected option ID and exact text",
+          "actual rendered patient reply",
+          "revealed current report and previous valid agreement"
+        ],
+        "feedback_rule": "Explain the specific missing evidence or overreach before suggesting the better option; do not count a proposed or declined action as received care.",
+        "correct_path": "Discuss the reason the choice was appropriate and remaining uncertainty; no forced mistake."
+      },
+      "transition_contract": {
+        "choice_ids_and_original_effects_preserved": true,
+        "original_block_repair_safety_medical_and_method_gates_preserved": true,
+        "appropriate_options_are_not_all_interchangeable": true,
+        "conditional_choice_only_if_its_source_guard_is_true": true,
+        "shared_agenda_does_not_imply_consent_to_exercise": true,
+        "no_auto_discharge_or_next_appointment": true,
+        "new_patient_cue_is_authored_current_report_not_retrospective_fact": true,
+        "task_proposed_accepted_executed_outcome_are_separate": true
+      },
+      "required_before_publication": [
+        "check each letter against original state effect and branch guard",
+        "do not display a factual report whose matching source event is absent",
+        "reuse original variant when revised cue is not true",
+        "carry case-specific supervision note into this case only"
+      ],
+      "treatment_method_dose_safety_changed": false,
+      "supplementary_in_session_sequence": [
+        {
+          "id": "P7-W5-ROZ-19-R239-X1",
+          "place": "before_N1",
+          "therapist_text": "موقعیت تازه از نظر شما چه تفاوتی با تمرین‌های آشناتر دارد؟",
+          "patient_reply": "وقتی کسی مرا کمتر می‌شناسد، حس می‌کنم باید همان بار اول بی‌نقص باشم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P7-W5-ROZ-19-R239-X2",
+          "place": "after_N1",
+          "therapist_text": "اگر همان بار اول مکث یا ابهامی پیش بیاید، چه نتیجه‌ای درباره رابطه یا کار می‌گیرید؟",
+          "patient_reply": "اینکه دیگر حرفم را جدی نمی‌گیرد؛ انگار فرصتی برای روشن‌کردن ندارم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P7-W5-ROZ-19-R239-X3",
+          "place": "before_N2",
+          "therapist_text": "این پیش‌بینی را با چه رفتار قابل مشاهده‌ای می‌شود بررسی کرد، بدون اینکه از او اطمینان بخواهید؟",
+          "patient_reply": "ببینم سؤالش درباره چه بود و گفت‌وگو ادامه پیدا کرد یا نه؛ لازم نیست بپرسم نظرتان درباره من چیست.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P7-W5-ROZ-19-R239-X4",
+          "place": "after_N2",
+          "therapist_text": "اگر سؤال طرف را دقیق نشنیدید، چه پاسخی در اختیار دارید؟",
+          "patient_reply": "می‌توانم بخواهم سؤال را تکرار کند؛ لازم نیست وانمود کنم همه‌چیز را شنیده‌ام.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P7-W5-ROZ-19-R239-X5",
+          "place": "before_N3",
+          "therapist_text": "وقتی چند تغییر با هم مطرح می‌شود، چه چیزی برایتان سخت می‌شود؟",
+          "patient_reply": "یادم می‌رود قرار است به چه چیزی توجه کنم؛ دوباره فقط حواسم به خودم می‌رود.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P7-W5-ROZ-19-R239-X6",
+          "place": "after_N3",
+          "therapist_text": "پس برای قدم انتخابی فقط کدام نکته را نگه دارید؟",
+          "patient_reply": "شنیدن سؤال واقعی و جواب‌دادن به همان؛ بعد می‌توانم درباره پیش‌بینی خودم فکر کنم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        }
+      ],
+      "expansion_origin": "new_fictional_current_scene_detail proposed under broad authoring authorization; not evidence of previous saved attendance, homework, outcomes, demographics, or medical clearance",
+      "expanded_flow": [
+        "opening_therapist",
+        "shared_agenda",
+        "X1",
+        "N1",
+        "X2",
+        "X3",
+        "N2",
+        "X4",
+        "X5",
+        "N3",
+        "X6",
+        "closing_therapist"
+      ],
+      "sparse_source_limit": "Existing three choice nodes remain; six distinct in-session exchanges add case-specific inquiry and reflection. This is not proof that a full named protocol or 45 minutes of method has been delivered.",
+      "publication_guard": "All supplementary current-scene reports must be selected explicitly and checked against the actual source state; if a fact conflicts, use its unknown/declined/current-history alternative. No new clinical method is activated.",
+      "model_critique_adjudicated": true
+    },
+    {
+      "encounter_id": "P7-W8-ROZ-20",
+      "case_id": "CASE-P2-01-ROZHAN",
+      "chapter": 7,
+      "status": "authored_draft_not_applied",
+      "source_sections_before": [
+        {
+          "source": "docs/game-design/phase-7-adult-individual/continuations/PHASE7-LEGACY-TRANSITION-CONTACTS-V1.md",
+          "line": 140,
+          "heading": "`P7-W8-ROZ-20` — ممیزی و برنامه حفظ",
+          "context": "### `P7-W8-ROZ-20` — ممیزی و برنامه حفظ\n\n55دقیقه/20؛ فقط پس از داده واقعی ROZ19.\n\n| گره | A | B | C |\n|---|---|---|---|\n| ROZ20-N1 | «موقعیت‌های واقعی، اجتناب، رفتار ایمنی و کارکرد را مرور کنیم.» /audit | «۲۰ تماس را روش کامل بنامیم.» /count_error | «کمبود جزء/دوز صریح ثبت شود.» /honesty |\n| ROZ20-N2 | «مهارت دارای شاهد و نیاز باقی را خود مراجع بازگو کند.» /teachback | «یک اجرای خوب یعنی پایان قطعی.» /overclaim | «ادامه یا مشورت برای هدف مشخص.» /plan |\n| ROZ20-N3 | «فاصله/پایان با هشدار و راه بازگشت؛ یا تحویل روشن مسئولیت معتبر.» /closure | «برای خالی‌کردن تقویم پایان.» /invalid | «خلاصه‌ای از تغییرهای واقعی و نیاز باقی را با هم مرور کنیم.» /evidence |\n\n"
+        }
+      ],
+      "source_node_ids": [
+        "ROZ20-N1",
+        "ROZ20-N2",
+        "ROZ20-N3"
+      ],
+      "existing_entry_guard": [
+        {
+          "common_gate": "actual_predecessor_current_need_consent_safety_medical_capacity_and_due_valid"
+        }
+      ],
+      "existing_registry_metadata": [
+        {
+          "source": "docs/game-design/phase-7-adult-individual/PHASE7-CONTINUITY-REGISTRY-V1.json",
+          "json_pointer": "/encounters/11",
+          "inherited_conditions": {
+            "common_gate": "actual_predecessor_current_need_consent_safety_medical_capacity_and_due_valid"
+          },
+          "record": {
+            "id": "P7-W8-ROZ-20",
+            "case_id": "CASE-P2-01-ROZHAN",
+            "contact": 20,
+            "week": 8,
+            "predecessor": "P7-W5-ROZ-19",
+            "conditional": true,
+            "minutes": 55,
+            "method_minutes_max": 20,
+            "nodes": [
+              "ROZ20-N1",
+              "ROZ20-N2",
+              "ROZ20-N3"
+            ]
+          }
+        }
+      ],
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "session_goal": "مرور مهارت‌های دارای شاهد و نیاز باقی، با تصمیم مشترک.",
+      "opening_therapist": "روژان، خوش آمدید. از آخرین جلسه تا امروز چطور بوده‌اید؟ امروز فرصت داریم هم تجربه‌های بهتر را ببینیم، هم جاهایی را که هنوز کمک می‌خواهد.",
+      "shared_agenda": "نمونه‌های واقعی را کنار هدف قبلی می‌گذاریم؛ بعد درباره ادامه، فاصله یا پایان تصمیم می‌گیریم.",
+      "nodes_after": [
+        {
+          "node_id": "ROZ20-N1",
+          "patient_cue": "دوست دارم تغییرهایم دیده شود، ولی نمی‌خواهم بعضی سختی‌ها جا بماند.",
+          "choices": [
+            {
+              "id": "ROZ20-N1-A",
+              "therapist_text": "در موقعیت‌هایی که واقعاً پیش آمد چه کردید، کجا کنار کشیدید و بعد از صحبت چه گذشت؟",
+              "patient_reply": "می‌توانم از هر دو بگویم؛ تجربه‌هایم یکدست نیست."
+            },
+            {
+              "id": "ROZ20-N1-B",
+              "therapist_text": "با بیست تماس، روش کامل شده است.",
+              "patient_reply": "تعداد جلسه‌ها نمی‌گوید چه چیزی هنوز در زندگی‌ام سخت است."
+            },
+            {
+              "id": "ROZ20-N1-C",
+              "therapist_text": "اگر بخشی از برنامه هنوز انجام نشده یا اطلاعاتش نداریم، همان را روشن می‌نویسیم.",
+              "patient_reply": "ترجیح می‌دهم نامعلوم را خوب‌شدن حساب نکنیم."
+            }
+          ]
+        },
+        {
+          "node_id": "ROZ20-N2",
+          "patient_cue": "می‌خواهم بدانم چه چیزهایی را می‌توانم خودم ادامه بدهم و کجا هنوز کمک لازم دارم.",
+          "choices": [
+            {
+              "id": "ROZ20-N2-A",
+              "therapist_text": "با یک مثال بگویید وقتی مضطرب می‌شوید چه کاری از شما برمی‌آید و کجا هنوز کمک لازم دارید.",
+              "patient_reply": "اگر از یک موقعیت مشخص بگوییم بهتر می‌توانم فرقش را توضیح بدهم."
+            },
+            {
+              "id": "ROZ20-N2-B",
+              "therapist_text": "همان یک اجرای خوب نشان می‌دهد دیگر جلسه لازم ندارید.",
+              "patient_reply": "هنوز بعضی موقعیت‌ها را اصلاً امتحان نکرده‌ام."
+            },
+            {
+              "id": "ROZ20-N2-C",
+              "therapist_text": "برای نیازی که باقی مانده، ادامه هدفمند یا مشورت مناسب را با هم بررسی کنیم.",
+              "patient_reply": "می‌خواهم بدانم کمک بعدی قرار است کدام مشکل را حل کند."
+            }
+          ]
+        },
+        {
+          "node_id": "ROZ20-N3",
+          "patient_cue": "اگر فاصله بدهیم، می‌خواهم برنامه بعد برایم روشن باشد.",
+          "choices": [
+            {
+              "id": "ROZ20-N3-A",
+              "therapist_text": "نشانه‌های نیاز به کمک، راه تماس و موعد مرور را متناسب با تصمیم امروز روشن می‌کنیم؛ اگر انتقالی لازم شد، مسئول بعدی هم معلوم می‌ماند.",
+              "patient_reply": "خوب است بدانم چه وقت خودم ادامه بدهم و چه وقت دوباره وقت بگیرم."
+            },
+            {
+              "id": "ROZ20-N3-B",
+              "therapist_text": "برای خالی‌شدن تقویم، جلسه‌ها را تمام می‌کنیم.",
+              "patient_reply": "می‌خواهم نیاز من هم در این تصمیم دیده شود."
+            },
+            {
+              "id": "ROZ20-N3-C",
+              "therapist_text": "اول خلاصه تغییرهای واقعی و نیاز باقی را با نظر شما کامل کنیم.",
+              "patient_reply": "اگر چیزی در جمع‌بندی با تجربه‌ام فرق داشت، می‌خواهم اصلاحش کنم."
+            }
+          ]
+        }
+      ],
+      "closing_therapist": "جمع‌بندی امروز را به زبان خودتان بگویید؛ من هم تصمیم، دلیل و راه پیگیری را روشن ثبت می‌کنم. پایان فصل به‌تنهایی پایان درمان نیست.",
+      "supervision": {
+        "case_focus": "آیا بازیکن مهارت را از مثال واقعی استخراج کرد؟ خطای شمار تماس و بستن پرونده برای ظرفیت را به همان گزینه وصل کند.",
+        "evidence_required": [
+          "frozen actual question",
+          "selected option ID and exact text",
+          "actual rendered patient reply",
+          "revealed current report and previous valid agreement"
+        ],
+        "feedback_rule": "Explain the specific missing evidence or overreach before suggesting the better option; do not count a proposed or declined action as received care.",
+        "correct_path": "Discuss the reason the choice was appropriate and remaining uncertainty; no forced mistake."
+      },
+      "transition_contract": {
+        "choice_ids_and_original_effects_preserved": true,
+        "original_block_repair_safety_medical_and_method_gates_preserved": true,
+        "appropriate_options_are_not_all_interchangeable": true,
+        "conditional_choice_only_if_its_source_guard_is_true": true,
+        "shared_agenda_does_not_imply_consent_to_exercise": true,
+        "no_auto_discharge_or_next_appointment": true,
+        "new_patient_cue_is_authored_current_report_not_retrospective_fact": true,
+        "task_proposed_accepted_executed_outcome_are_separate": true
+      },
+      "required_before_publication": [
+        "check each letter against original state effect and branch guard",
+        "do not display a factual report whose matching source event is absent",
+        "reuse original variant when revised cue is not true",
+        "carry case-specific supervision note into this case only"
+      ],
+      "treatment_method_dose_safety_changed": false,
+      "supplementary_in_session_sequence": [
+        {
+          "id": "P7-W8-ROZ-20-R239-X1",
+          "place": "before_N1",
+          "therapist_text": "در مرور مسیر، کدام تغییر برای خودتان از همه ملموس‌تر است؟",
+          "patient_reply": "وقتی حرفی برای گفتن دارم، گاهی واقعاً وارد گفت‌وگو می‌شوم؛ قبلاً بیشتر منتظر می‌ماندم بقیه بگویند.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P7-W8-ROZ-20-R239-X2",
+          "place": "after_N1",
+          "therapist_text": "در کدام موقعیت هنوز همان مانع قدیمی برمی‌گردد؟",
+          "patient_reply": "وقتی حس کنم باید از کارم دفاع کنم، دوباره صدایم و مکث‌ها را کنترل می‌کنم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P7-W8-ROZ-20-R239-X3",
+          "place": "before_N2",
+          "therapist_text": "اگر یک پیشنهادتان پذیرفته نشود، چه چیزی کمک می‌کند مخالفت با پیشنهاد را با ردشدن خودتان یکی نکنید؟",
+          "patient_reply": "می‌خواهم اول دلیل کاری‌اش را بفهمم؛ نه اینکه فقط بپرسم پس من بلد نیستم؟",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P7-W8-ROZ-20-R239-X4",
+          "place": "after_N2",
+          "therapist_text": "می‌خواهید همان سؤال درباره دلیل کاری را به زبان خودتان بگویید؟",
+          "patient_reply": "می‌توانم بپرسم کدام بخش طرح با نیاز فعلی جور نیست.",
+          "guard": "Voluntary verbal rehearsal of existing communication response; no external encounter result.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P7-W8-ROZ-20-R239-X5",
+          "place": "before_N3",
+          "therapist_text": "اگر قرار به فاصله‌دادن باشد، چه چیزی را برای مرور خودتان نگه می‌دارید؟",
+          "patient_reply": "موقعیت‌هایی که کنار می‌گذارم و وقتی که بعد از حرف‌زدن درگیر می‌مانم؛ فقط میزان دلشوره نیست.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P7-W8-ROZ-20-R239-X6",
+          "place": "after_N3",
+          "therapist_text": "چه چیزی لازم است در جمع‌بندی نوشته شود تا احساس نکنید سختی‌هایتان حذف شده؟",
+          "patient_reply": "اینکه صحبت رسمی هنوز برایم سخت است، حتی اگر در جمع آشنا بهتر باشم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        }
+      ],
+      "expansion_origin": "new_fictional_current_scene_detail proposed under broad authoring authorization; not evidence of previous saved attendance, homework, outcomes, demographics, or medical clearance",
+      "expanded_flow": [
+        "opening_therapist",
+        "shared_agenda",
+        "X1",
+        "N1",
+        "X2",
+        "X3",
+        "N2",
+        "X4",
+        "X5",
+        "N3",
+        "X6",
+        "closing_therapist"
+      ],
+      "sparse_source_limit": "Existing three choice nodes remain; six distinct in-session exchanges add case-specific inquiry and reflection. This is not proof that a full named protocol or 45 minutes of method has been delivered.",
+      "publication_guard": "All supplementary current-scene reports must be selected explicitly and checked against the actual source state; if a fact conflicts, use its unknown/declined/current-history alternative. No new clinical method is activated.",
+      "model_critique_adjudicated": true
+    },
+    {
+      "encounter_id": "P8-W5-ROZ-21",
+      "case_id": "CASE-P2-01-ROZHAN",
+      "chapter": 8,
+      "status": "authored_draft_not_applied",
+      "source_sections_before": [
+        {
+          "source": "docs/game-design/phase-8-adult-individual/continuations/PHASE8-CARRYOVER-EPISODES-V1.md",
+          "line": 110,
+          "heading": "`P8-W5-ROZ-21` — روژان؛ تعمیم بدون سخت‌کردن نمایشی",
+          "context": "## `P8-W5-ROZ-21` — روژان؛ تعمیم بدون سخت‌کردن نمایشی\n\n55دقیقه؛ سقف جزء30؛ active/due یا مرور پایان.\n\n| گره | A | B | C |\n|---|---|---|---|\n| ROZ21-N1 | «موقعیت واقعی تازه، پیش‌بینی، اجتناب و رفتار ایمنی را روشن کنیم.» /target | «برای مرحله سخت‌تر، فوراً جلوی جمع بزرگ ارائه بدهید.» /game_difficulty_overreach | «اگر هدف قبلی کافی بوده، حفظ مهارت‌ها معتبر است.» /maintenance |\n| ROZ21-N2 | «مشاهده بیرونی، برداشت و نشخوار پس از موقعیت را جدا کنیم.» /evidence | «از همه بخواهید تأیید کنند خوب بودید.» /reassurance | «پله بعدی با رضایت، تناسب و امکان واقعی انتخاب شود.» /graded |\n| ROZ21-N3 | «موفقیت را حضور/عمل ارزشمند و یادگیری تعریف کنیم، نه اضطراب صفر.» /outcome | «یک اجرای خوب یعنی درمان کامل.» /overclaim | «ادامه، فاصله یا تحویل روشن مسئولیت از ممیزی دوز و نیاز می‌آید.» /fidelity_exit |\n\n"
+        }
+      ],
+      "source_node_ids": [
+        "ROZ21-N1",
+        "ROZ21-N2",
+        "ROZ21-N3"
+      ],
+      "existing_entry_guard": [],
+      "existing_registry_metadata": [
+        {
+          "source": "docs/game-design/phase-8-adult-individual/PHASE8-CONTINUITY-AUTHORING-REGISTRY-V1.json",
+          "json_pointer": "/encounters/8",
+          "inherited_conditions": {},
+          "record": {
+            "id": "P8-W5-ROZ-21",
+            "case_id": "CASE-P2-01-ROZHAN",
+            "week": 5,
+            "planned_contact_minutes": 55,
+            "planned_method_minutes": 30,
+            "nodes": [
+              {
+                "id": "ROZ21-N1",
+                "choice_ids": [
+                  "ROZ21-N1-A",
+                  "ROZ21-N1-B",
+                  "ROZ21-N1-C"
+                ]
+              },
+              {
+                "id": "ROZ21-N2",
+                "choice_ids": [
+                  "ROZ21-N2-A",
+                  "ROZ21-N2-B",
+                  "ROZ21-N2-C"
+                ]
+              },
+              {
+                "id": "ROZ21-N3",
+                "choice_ids": [
+                  "ROZ21-N3-A",
+                  "ROZ21-N3-B",
+                  "ROZ21-N3-C"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "session_goal": "تعمیم کاربرد مهارت و حفظ هدف شخصی؛ پرهیز از افزایش نمایشی دشواری.",
+      "opening_therapist": "روژان، سلام. از آخرین تماس چه چیز مهمی در زندگی یا کارتان تغییر کرده؟ اول از خودتان می‌شنوم، بعد تصمیم می‌گیریم امروز چه چیزی نیاز به بررسی دارد.",
+      "shared_agenda": "اگر هدف تازه‌ای دارید آن را روشن کنیم؛ اگر هدف قبلی حفظ شده، لازم نیست برای پیشرفت بازی موقعیت بزرگ‌تری بسازیم.",
+      "nodes_after": [
+        {
+          "node_id": "ROZ21-N1",
+          "patient_cue": "نمی‌دانم لازم است همیشه تمرین سخت‌تری داشته باشم یا از چیزی که یاد گرفته‌ام استفاده کنم.",
+          "choices": [
+            {
+              "id": "ROZ21-N1-A",
+              "therapist_text": "کدام موقعیت واقعی هنوز انتخاب‌هایتان را محدود می‌کند و درباره آن چه پیش‌بینی‌ای دارید؟",
+              "patient_reply": "اگر از همان موقعیت زندگی‌ام بگوییم، بهتر می‌فهمم واقعاً چه کمکی لازم است."
+            },
+            {
+              "id": "ROZ21-N1-B",
+              "therapist_text": "حالا باید جلوی جمع بزرگی ارائه بدهید چون مرحله بالاتر است.",
+              "patient_reply": "چنین موقعیتی شاید اصلاً هدف من نباشد."
+            },
+            {
+              "id": "ROZ21-N1-C",
+              "therapist_text": "اگر هدف قبلی برایتان کافی است و شواهد هم آن را نشان می‌دهد، حفظ و استفاده از مهارت‌ها مسیر معتبری است.",
+              "patient_reply": "دوست دارم بهتر زندگی‌کردن هم دیده شود، نه فقط سخت‌ترشدن تمرین."
+            }
+          ]
+        },
+        {
+          "node_id": "ROZ21-N2",
+          "patient_cue": "گاهی هنوز بعد از حرف‌زدن نمی‌دانم برداشت خودم را باور کنم یا واکنش دیگران را.",
+          "choices": [
+            {
+              "id": "ROZ21-N2-A",
+              "therapist_text": "مشاهده واقعی، معنایی که شما دادید و فکرکردن بعدش را جدا مرور کنیم.",
+              "patient_reply": "وقتی این‌ها قاطی می‌شود، حدس خودم را هم واقعیت حساب می‌کنم."
+            },
+            {
+              "id": "ROZ21-N2-B",
+              "therapist_text": "از همه بخواهید بگویند خوب بودید.",
+              "patient_reply": "می‌ترسم دوباره برای مطمئن‌شدن به جواب همه وابسته شوم."
+            },
+            {
+              "id": "ROZ21-N2-C",
+              "therapist_text": "اگر قدم دیگری لازم است، با امکان واقعی و موافقت شما انتخابش می‌کنیم.",
+              "patient_reply": "می‌خواهم بدانم چرا همان قدم مناسب من است."
+            }
+          ]
+        },
+        {
+          "node_id": "ROZ21-N3",
+          "patient_cue": "می‌خواهم بدانم این تغییرهایی که دارم چقدر قابل اتکاست.",
+          "choices": [
+            {
+              "id": "ROZ21-N3-A",
+              "therapist_text": "به حضور، انتخاب و کاری که انجام می‌دهید و چیزی که یاد می‌گیرید نگاه می‌کنیم؛ اضطراب را هم در کنارشان می‌سنجیم.",
+              "patient_reply": "این تصویر از فقط پرسیدن اینکه مضطرب بودم یا نه کامل‌تر است."
+            },
+            {
+              "id": "ROZ21-N3-B",
+              "therapist_text": "یک بار خوب پیش رفت، پس درمان کامل است.",
+              "patient_reply": "یک موقعیت همه زندگی من نیست."
+            },
+            {
+              "id": "ROZ21-N3-C",
+              "therapist_text": "درباره ادامه، فاصله یا تحویل مسئولیت بر اساس کار انجام‌شده، نیاز باقی و خواست شما تصمیم می‌گیریم.",
+              "patient_reply": "می‌خواهم دلیل تصمیم را بفهمم و بدانم بعدش با چه کسی در تماس باشم."
+            }
+          ]
+        }
+      ],
+      "closing_therapist": "امروز روشن شد حفظ مهارت لازم است یا هدف مشخص دیگری داریم؟ همان تصمیم و موعد واقعی را ثبت می‌کنیم؛ کار تازه‌ای فقط برای پرکردن برنامه نمی‌گذاریم.",
+      "supervision": {
+        "case_focus": "دلیل هر ادامه یا پایان باید از کارکرد و انتخاب روژان بیاید، نه سطح بازی یا یک تجربه موفق.",
+        "evidence_required": [
+          "frozen actual question",
+          "selected option ID and exact text",
+          "actual rendered patient reply",
+          "revealed current report and previous valid agreement"
+        ],
+        "feedback_rule": "Explain the specific missing evidence or overreach before suggesting the better option; do not count a proposed or declined action as received care.",
+        "correct_path": "Discuss the reason the choice was appropriate and remaining uncertainty; no forced mistake."
+      },
+      "transition_contract": {
+        "choice_ids_and_original_effects_preserved": true,
+        "original_block_repair_safety_medical_and_method_gates_preserved": true,
+        "appropriate_options_are_not_all_interchangeable": true,
+        "conditional_choice_only_if_its_source_guard_is_true": true,
+        "shared_agenda_does_not_imply_consent_to_exercise": true,
+        "no_auto_discharge_or_next_appointment": true,
+        "new_patient_cue_is_authored_current_report_not_retrospective_fact": true,
+        "task_proposed_accepted_executed_outcome_are_separate": true
+      },
+      "required_before_publication": [
+        "check each letter against original state effect and branch guard",
+        "do not display a factual report whose matching source event is absent",
+        "reuse original variant when revised cue is not true",
+        "carry case-specific supervision note into this case only"
+      ],
+      "treatment_method_dose_safety_changed": false,
+      "supplementary_in_session_sequence": [
+        {
+          "id": "P8-W5-ROZ-21-R239-X1",
+          "place": "before_N1",
+          "therapist_text": "این روزها خودتان چه نوع موقعیتی را برای زندگی یا کارتان مهم می‌دانید؟",
+          "patient_reply": "اینکه در گفت‌وگوی کاری سؤال لازم را بپرسم؛ نه اینکه فقط برای سخت‌ترشدن تمرین ارائه بزرگ‌تری داشته باشم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P8-W5-ROZ-21-R239-X2",
+          "place": "after_N1",
+          "therapist_text": "وقتی سؤال نمی‌پرسید، چه پیامدی در همان کار دارد؟",
+          "patient_reply": "ممکن است بخشی را نفهمیده ادامه بدهم و بعد بیشتر نگران شوم که چرا نپرسیدم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P8-W5-ROZ-21-R239-X3",
+          "place": "before_N2",
+          "therapist_text": "سؤال لازم برای فهم کار با اطمینان‌گرفتن درباره خودتان چه فرقی دارد؟",
+          "patient_reply": "یکی درباره کاری است که باید انجام بدهم؛ دیگری این است که بپرسم فکر نمی‌کنید من ضعیفم؟",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P8-W5-ROZ-21-R239-X4",
+          "place": "after_N2",
+          "therapist_text": "اگر مایلید، یک سؤال مربوط به همان ابهام کاری را کوتاه بنویسید.",
+          "patient_reply": "می‌توانم بپرسم منظورتان از اولویت این بخش چیست؛ نیاز نیست اول از خودم دفاع کنم.",
+          "guard": "In-session planning only; no invented actual workplace exchange.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P8-W5-ROZ-21-R239-X5",
+          "place": "before_N3",
+          "therapist_text": "چه چیزی ممکن است مانع استفاده از این سؤال در موقعیت واقعی شود؟",
+          "patient_reply": "این فکر که همه باید از قبل فهمیده باشند و من تنها کسی هستم که نفهمیده.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P8-W5-ROZ-21-R239-X6",
+          "place": "after_N3",
+          "therapist_text": "برای ادامه، کدام شاهد را می‌خواهید بررسی کنیم؟",
+          "patient_reply": "اینکه آیا توانستم ابهام کار را روشن کنم و بعد چه کردم؛ نه اینکه حتماً همه از سؤال من خوششان آمده باشد.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        }
+      ],
+      "expansion_origin": "new_fictional_current_scene_detail proposed under broad authoring authorization; not evidence of previous saved attendance, homework, outcomes, demographics, or medical clearance",
+      "expanded_flow": [
+        "opening_therapist",
+        "shared_agenda",
+        "X1",
+        "N1",
+        "X2",
+        "X3",
+        "N2",
+        "X4",
+        "X5",
+        "N3",
+        "X6",
+        "closing_therapist"
+      ],
+      "sparse_source_limit": "Existing three choice nodes remain; six distinct in-session exchanges add case-specific inquiry and reflection. This is not proof that a full named protocol or 45 minutes of method has been delivered.",
+      "publication_guard": "All supplementary current-scene reports must be selected explicitly and checked against the actual source state; if a fact conflicts, use its unknown/declined/current-history alternative. No new clinical method is activated.",
+      "model_critique_adjudicated": true
+    },
+    {
+      "encounter_id": "P9-W10-ROZ-22",
+      "case_id": "CASE-P2-01-ROZHAN",
+      "chapter": 9,
+      "status": "authored_draft_not_applied",
+      "source_sections_before": [
+        {
+          "source": "docs/game-design/phase-9-adult-individual/continuations/PHASE9-CARRYOVER-EPISODES-V1.md",
+          "line": 130,
+          "heading": "`P9-W10-ROZ-22` — روژان؛ پایان اضطراب اجتماعی فقط با ممیزی",
+          "context": "## `P9-W10-ROZ-22` — روژان؛ پایان اضطراب اجتماعی فقط با ممیزی\n\n۵۵ دقیقه؛ جزء روش تا۳۰؛ active/due یا completion audit.\n\n| گره | A | B | C |\n|---|---|---|---|\n| ROZ22-N1 | «مدل انتخاب‌شده، اجزای دریافت‌شده، تمرین‌ها، کارکرد و هدف را کنار هم ممیزی کنیم.» /protocol_audit | «تماس۲۲ یعنی درمان کامل است.» /count_error | «تجربه‌های مختلط و نیاز باقی را ثبت کنیم.» /honest_outcome |\n| ROZ22-N2 | «نتیجه سنجش فقط با نسخه و وضعیت آغازین درست در کنار مصاحبه تفسیر شود.» /measurement | «هر کاهش نمره یعنی تشخیص از بین رفته.» /overclaim | «اگر ابزار دقیق قفل است، داده مصاحبه/کارکرد را صادقانه نگه داریم.» /fallback |\n| ROZ22-N3 | «تکمیل با برنامه حفظ/بازگشت، یا ادامه/فاصله بر اساس ممیزی.» /decision | «برای پایان مرحله باید پرونده بسته شود.» /chapter_pressure | «ممیزی ناقص، تکمیل درمان صادر نمی‌کند.» /gate |\n\n"
+        }
+      ],
+      "source_node_ids": [
+        "ROZ22-N1",
+        "ROZ22-N2",
+        "ROZ22-N3"
+      ],
+      "existing_entry_guard": [],
+      "existing_registry_metadata": [
+        {
+          "source": "docs/game-design/phase-9-adult-individual/PHASE9-CONTINUITY-AUTHORING-REGISTRY-V1.json",
+          "json_pointer": "/encounters/11",
+          "inherited_conditions": {},
+          "record": {
+            "id": "P9-W10-ROZ-22",
+            "case_id": "CASE-P2-01-ROZHAN",
+            "week": 10,
+            "planned_contact_minutes": 55,
+            "planned_method_minutes": 30,
+            "nodes": [
+              {
+                "id": "ROZ22-N1",
+                "choice_ids": [
+                  "ROZ22-N1-A",
+                  "ROZ22-N1-B",
+                  "ROZ22-N1-C"
+                ]
+              },
+              {
+                "id": "ROZ22-N2",
+                "choice_ids": [
+                  "ROZ22-N2-A",
+                  "ROZ22-N2-B",
+                  "ROZ22-N2-C"
+                ]
+              },
+              {
+                "id": "ROZ22-N3",
+                "choice_ids": [
+                  "ROZ22-N3-A",
+                  "ROZ22-N3-B",
+                  "ROZ22-N3-C"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "session_goal": "تصمیم پایان با شواهد روش، کارکرد، سنجش معتبر و ترجیح؛ بدون تضمین تکمیل.",
+      "opening_therapist": "خوش آمدید روژان. قبل از مرور مسیر، بگویید این فاصله برای خودتان چطور گذشته و چه چیزی هنوز مهم است.",
+      "shared_agenda": "هدف اول، تجربه‌های درمان و وضع امروز را کنار هم می‌گذاریم؛ قرار نیست عدد جلسه یا نمره آزمون به‌تنهایی تصمیم بگیرد.",
+      "nodes_after": [
+        {
+          "node_id": "ROZ22-N1",
+          "patient_cue": "می‌خواهم بدانم بر چه اساسی درباره تمام‌شدن یا ادامه تصمیم می‌گیریم.",
+          "choices": [
+            {
+              "id": "ROZ22-N1-A",
+              "therapist_text": "کارهایی که واقعاً در درمان انجام شده، تجربه‌های بیرون و اثرشان بر انتخاب‌ها و کارتان را مرور کنیم.",
+              "patient_reply": "می‌خواهم پیشرفت و سختی‌های باقی هر دو در همان مرور باشند."
+            },
+            {
+              "id": "ROZ22-N1-B",
+              "therapist_text": "چون به تماس بیست‌ودوم رسیدیم، درمان کامل است.",
+              "patient_reply": "فکر نمی‌کنم فقط شماره جلسه بتواند جوابم را بدهد."
+            },
+            {
+              "id": "ROZ22-N1-C",
+              "therapist_text": "اگر بعضی نتیجه‌ها بهتر و بعضی هنوز دشوارند، همان تصویر مختلط را ثبت می‌کنیم.",
+              "patient_reply": "این به تجربه من نزدیک‌تر است تا اینکه همه‌چیز را خوب یا بد بنامیم."
+            }
+          ]
+        },
+        {
+          "node_id": "ROZ22-N2",
+          "patient_cue": "اگر نمره پرسشنامه بهتر شده باشد، یعنی دیگر مشکلی ندارم؟",
+          "choices": [
+            {
+              "id": "ROZ22-N2-A",
+              "therapist_text": "نتیجه ابزار معتبر را کنار گفت‌وگو، وضعیت شروع و کارکرد امروز می‌خوانیم؛ عدد به‌تنهایی پاسخ همه سؤال‌ها نیست.",
+              "patient_reply": "می‌خواهم ببینیم در موقعیت‌های واقعی چه تغییری کرده، نه فقط روی برگه."
+            },
+            {
+              "id": "ROZ22-N2-B",
+              "therapist_text": "هر کاهش نمره یعنی مشکل کاملاً از بین رفته است.",
+              "patient_reply": "ممکن است نمره کمتر باشد ولی یک موقعیت هنوز خیلی سخت باشد."
+            },
+            {
+              "id": "ROZ22-N2-C",
+              "therapist_text": "اگر نتیجه دقیق و قابل مقایسه نداریم، از مصاحبه و نمونه‌های کارکرد استفاده می‌کنیم و درباره عدد ادعا نمی‌کنیم.",
+              "patient_reply": "خوب است چیزی را که واقعاً اندازه نگرفته‌ایم قطعی ندانیم."
+            }
+          ]
+        },
+        {
+          "node_id": "ROZ22-N3",
+          "patient_cue": "بعد از این مرور، چه چیزی برای ادامه لازم است؟",
+          "choices": [
+            {
+              "id": "ROZ22-N3-A",
+              "therapist_text": "اگر شواهد لازم و توافق شما برای پایان وجود دارد، برنامه حفظ و بازگشت می‌گذاریم؛ اگر نیازی مانده، ادامه یا فاصله را روشن انتخاب می‌کنیم.",
+              "patient_reply": "دوست دارم بدانم هر مسیر برای چه چیزی انتخاب می‌شود."
+            },
+            {
+              "id": "ROZ22-N3-B",
+              "therapist_text": "برای تمام‌شدن این مرحله باید پرونده هم بسته شود.",
+              "patient_reply": "نیاز من که با پایان مرحله عوض نمی‌شود."
+            },
+            {
+              "id": "ROZ22-N3-C",
+              "therapist_text": "اگر مرور اطلاعات هنوز کامل نیست، پایان کامل را اعلام نمی‌کنیم و مشخص می‌کنیم چه چیزی باید روشن شود.",
+              "patient_reply": "می‌خواهم بدانم سؤال باقی دقیقاً چیست تا بلاتکلیف نمانم."
+            }
+          ]
+        }
+      ],
+      "closing_therapist": "چه چیزی از جمع‌بندی امروز با تجربه شما جور است و چه چیزی نیست؟ تصمیم و پرسش باقی را جدا ثبت می‌کنیم تا در ادامه معلوم باشد به چه دلیل برگشته‌ایم.",
+      "supervision": {
+        "case_focus": "آیا بازیکن نمره یا شمار جلسه را جای شواهد گذاشت؟ در نبود ابزار، محدودیت را صادقانه ثبت کند و قفل علمی تکمیل را دور نزند.",
+        "evidence_required": [
+          "frozen actual question",
+          "selected option ID and exact text",
+          "actual rendered patient reply",
+          "revealed current report and previous valid agreement"
+        ],
+        "feedback_rule": "Explain the specific missing evidence or overreach before suggesting the better option; do not count a proposed or declined action as received care.",
+        "correct_path": "Discuss the reason the choice was appropriate and remaining uncertainty; no forced mistake."
+      },
+      "transition_contract": {
+        "choice_ids_and_original_effects_preserved": true,
+        "original_block_repair_safety_medical_and_method_gates_preserved": true,
+        "appropriate_options_are_not_all_interchangeable": true,
+        "conditional_choice_only_if_its_source_guard_is_true": true,
+        "shared_agenda_does_not_imply_consent_to_exercise": true,
+        "no_auto_discharge_or_next_appointment": true,
+        "new_patient_cue_is_authored_current_report_not_retrospective_fact": true,
+        "task_proposed_accepted_executed_outcome_are_separate": true
+      },
+      "required_before_publication": [
+        "check each letter against original state effect and branch guard",
+        "do not display a factual report whose matching source event is absent",
+        "reuse original variant when revised cue is not true",
+        "carry case-specific supervision note into this case only"
+      ],
+      "treatment_method_dose_safety_changed": false,
+      "supplementary_in_session_sequence": [
+        {
+          "id": "P9-W10-ROZ-22-R239-X1",
+          "place": "before_N1",
+          "therapist_text": "اگر بخواهید مسیر را با یک مثال توضیح دهید، از کجا شروع می‌کنید؟",
+          "patient_reply": "از جایی که قبلاً حرفم را واگذار می‌کردم؛ حالا می‌خواهم ببینم واقعاً در چند موقعیت خودم حرف زده‌ام.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P9-W10-ROZ-22-R239-X2",
+          "place": "after_N1",
+          "therapist_text": "برای هر مثال، انجام‌شدن، اندازه موقعیت و تجربه بعدش را جدا مرور کنیم. کدام بخش را دقیق به یاد ندارید؟",
+          "patient_reply": "برای بعضی موقعیت‌ها جزئیات بعدش را ننوشته‌ام؛ نمی‌خواهم عدد بسازم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P9-W10-ROZ-22-R239-X3",
+          "place": "before_N2",
+          "therapist_text": "از مهارت‌هایی که استفاده کرده‌اید، کدام برایتان روشن است و کدام هنوز بیشتر در حد توضیح جلسه مانده؟",
+          "patient_reply": "جداکردن فکر خودم از واکنش واقعی را بهتر می‌فهمم؛ استفاده‌اش در موقعیت رسمی هنوز همیشه آسان نیست.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P9-W10-ROZ-22-R239-X4",
+          "place": "after_N2",
+          "therapist_text": "اگر قرار باشد این نیاز باقی هدف ادامه باشد، چه نتیجه‌ای برای خودتان مهم است؟",
+          "patient_reply": "بتوانم حرف لازم را بزنم و بعد تمام روز درگیر بازبینی آن نباشم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P9-W10-ROZ-22-R239-X5",
+          "place": "before_N3",
+          "therapist_text": "اگر نتیجه ابزار با تجربه‌ای که می‌گویید فرق داشت، چه چیزی را لازم است بیشتر بررسی کنیم؟",
+          "patient_reply": "همان موقعیت‌های خاص را؛ شاید با سؤال‌های کلی همه تفاوت‌ها دیده نشود.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P9-W10-ROZ-22-R239-X6",
+          "place": "after_N3",
+          "therapist_text": "پیش از تصمیم پایان، چیزی هست که هنوز احساس کنید درباره‌اش شنیده نشده‌اید؟",
+          "patient_reply": "می‌خواهم سختی‌های باقی هم کنار پیشرفت ثبت شود؛ فقط دنبال یک برچسب خوب‌شدن نیستم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        }
+      ],
+      "expansion_origin": "new_fictional_current_scene_detail proposed under broad authoring authorization; not evidence of previous saved attendance, homework, outcomes, demographics, or medical clearance",
+      "expanded_flow": [
+        "opening_therapist",
+        "shared_agenda",
+        "X1",
+        "N1",
+        "X2",
+        "X3",
+        "N2",
+        "X4",
+        "X5",
+        "N3",
+        "X6",
+        "closing_therapist"
+      ],
+      "sparse_source_limit": "Existing three choice nodes remain; six distinct in-session exchanges add case-specific inquiry and reflection. This is not proof that a full named protocol or 45 minutes of method has been delivered.",
+      "publication_guard": "All supplementary current-scene reports must be selected explicitly and checked against the actual source state; if a fact conflicts, use its unknown/declined/current-history alternative. No new clinical method is activated.",
+      "model_critique_adjudicated": true
+    },
+    {
+      "encounter_id": "P10-W10-ROZ-23",
+      "case_id": "CASE-P2-01-ROZHAN",
+      "chapter": 10,
+      "status": "authored_draft_not_applied",
+      "source_sections_before": [
+        {
+          "source": "docs/game-design/phase-10-adult-individual/continuations/PHASE10-CARRYOVER-DIALOGUE-R226.md",
+          "line": 985,
+          "heading": "P10-W10-ROZ-23",
+          "context": "## P10-W10-ROZ-23\n\nروژان: اگر قرار است فاصله بدهیم یا تمام کنیم، می‌خواهم بدانم بر اساس چه چیزی است و در موقعیت‌های کاری بعد چه کار کنم.\n\nمنطق گذار نویسنده: فهرست مواجهه‌های واقعاً انجام‌شده، فقط برنامه‌ریزی‌شده و نیاز باقی جدا خوانده می‌شوند. روژان مجبور نیست بی‌اضطرابی کامل را هدف قرار دهد.\n\n### ROZ23-N1\n\n**ROZ23-N1-A**\n\nدرمانگر: در موقعیت کاری اخیر، کدام قسمت هنوز برایتان سخت بود؟ حرف‌زدن با یک همکار و صحبت جلوی جمع را جدا نگاه کنیم.\n\nمراجع: با یک همکار آشنا حرف‌زدن برایم با ارائه رسمی فرق دارد. هنوز وقتی باید جلوی چند نفر نظر بدهم، حواسم می‌رود سمت صدایم و اینکه مکث نکنم.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `context_specific_function_and_delivery`\n\n**ROZ23-N1-B**\n\nدرمانگر: بیست‌وسه تماس یعنی پروتکل کامل است.\n\nمراجع: تعداد تماس‌ها نمی‌گوید کدام تمرین را واقعاً انجام داده‌ام یا چه چیزی هنوز دشوار است.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `completion_requires_method_evidence`\n\n**ROZ23-N1-C**\n\nدرمانگر: اگر نسخه روش یا مقدار اجرای آن هنوز روشن نیست، ادعای تکمیل کامل نمی‌کنیم؛ در عین حال هدف‌هایی را که واقعاً محقق شده‌اند نادیده نمی‌گیریم.\n\nمراجع: این تفاوت را می‌فهمم؛ می‌خواهم هم پیشرفت واقعی و هم چیزهای باقی صادقانه گفته شوند.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `limited_goal_and_protocol_status_separate`\n\n### ROZ23-N2\n\n**ROZ23-N2-A**\n\nدرمانگر: بعد از صحبت در جمع چه می‌گذرد؟ می‌توانید سراغ کار بعدی بروید یا ذهنتان همچنان درگیر همان صحبت می‌ماند؟\n\nمراجع: در ارائه رسمی هنوز بعدش بارها حرف‌هایم را مرور می‌کنم. برایم مهم است بتوانم بعد از جلسه سراغ کار بعدی بروم، حتی اگر موقع صحبت مضطرب بوده‌ام.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `multiple_outcome_domains`\n\n**ROZ23-N2-B**\n\nدرمانگر: نمره خوب یعنی دیگر هیچ دشواری ندارید.\n\nمراجع: می‌توانم بهتر کار کنم و هنوز در بعضی موقعیت‌ها مضطرب باشم. می‌خواهم هر دو دیده شود.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `mixed_outcome_preserved`\n\n**ROZ23-N2-C**\n\nدرمانگر: اگر نتیجه‌ها مختلط‌اند، همین را بنویسیم؛ کدام موقعیت کمک بیشتر می‌خواهد و کجا خودتان می‌توانید ادامه دهید؟\n\nمراجع: حرف‌زدن با همکار آشنا برایم راحت‌تر است. بیشتر برای ارائه رسمی و ساعت‌هایی که بعدش حرف‌هایم را مرور می‌کنم کمک می‌خواهم.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `targeted_remaining_need`\n\n### ROZ23-N3\n\n**ROZ23-N3-A**\n\nدرمانگر: ادامه محدود، مرور با فاصله یا پایان با برنامه حفظ مهارت را با نیاز و ترجیح شما انتخاب کنیم. اگر اضطراب برگشت، چه نشانه‌ای یعنی بهتر است کمک بخواهید؟\n\nمراجع: اگر دوباره شروع کنم جلسه‌ها را به بهانه کنار بگذارم یا ساعت‌ها حرف‌هایم را مرور کنم، کمک می‌خواهم. درباره فاصله‌دادن هنوز می‌خواهم آن موقعیت رسمی را هم ببینیم.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `return_plan_candidate`\n\n**ROZ23-N3-B**\n\nدرمانگر: از نظر من همین امروز باید تمام کنیم؛ لازم نیست درباره سختی‌های باقی یا نظر شما صحبت کنیم.\n\nمراجع: من هنوز درباره ارائه رسمی سؤال دارم. دوست دارم در این تصمیم حرفم شنیده شود.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `chapter_not_discharge`\n\n**ROZ23-N3-C**\n\nدرمانگر: راه بازگشت، مسئول پیگیری و موعد توافق‌شده را روشن کنیم؛ اگر تصمیم پایان هنوز شواهد کافی ندارد، ادامه بررسی را مشخص می‌کنیم.\n\nمراجع: می‌خواهم بدانم این تصمیم نهایی است یا هنوز چیزی برای مرور مانده و قدم بعد دقیقاً چیست.\n\nوضعیت منطقی (در گفتار خوانده نمی‌شود): `transparent_disposition`\n\nحد پایان: Named-manual completion remains locked without actual method/dose evidence. Goal-limited ending is possible only with clinical and shared-decision evidence, not quiz success.\n\n"
+        },
+        {
+          "source": "docs/game-design/phase-10-adult-individual/continuations/PHASE10-CARRYOVER-EPISODES-V1.md",
+          "line": 141,
+          "heading": "P10-W10-ROZ-23 — تکمیل فقط پس از ممیزی",
+          "context": "## P10-W10-ROZ-23 — تکمیل فقط پس از ممیزی\n\nورود: مسیر فعال یا ممیزی پایان با manual/dose/fidelity/outcome. روژان: «اگر قرار است تمام کنیم، می‌خواهم بدانم بر چه اساسی و بعدش چه کنم.»\n\n| گره | A | B | C |\n|---|---|---|---|\n| ROZ23-N1 | «هدف‌ها، مواجهه‌های دریافت‌شده، اجتناب/رفتار ایمنی و کارکرد را مرور کنیم.» /audit | «۲۳ تماس به‌تنهایی یعنی پروتکل تمام است.» /BLOCK | «نسخه روش یا دوز نامعلوم، completion را قفل می‌کند.» /unknown |\n| ROZ23-N2 | «شاهدهای پایدار، نیاز باقی و ترجیح خودتان را کنار ابزار نسخه‌دار ببینیم.» /outcome | «نمره خوب یعنی دیگر هیچ دشواری ندارید.» /REPAIR | «اگر نتیجه مختلط است، همان را ثبت می‌کنیم.» /mixed |\n| ROZ23-N3 | «پایان با relapse plan، spacing، ادامه یا انتقال را شفاف انتخاب کنیم.» /route | «پایان فصل بازی شما را ترخیص می‌کند.» /BLOCK | «راه بازگشت و مسئول بعدی ثبت می‌شود.» /handoff |\n\nnote: `manual_version, dose_received, fidelity, outcome_domains, preference, route, relapse_plan`. تماس ۶۰ دقیقه؛ سقف جزء روش ۳۰ دقیقه.\n\n"
+        }
+      ],
+      "source_node_ids": [
+        "ROZ23-N1",
+        "ROZ23-N2",
+        "ROZ23-N3"
+      ],
+      "existing_entry_guard": [],
+      "existing_registry_metadata": [
+        {
+          "source": "docs/game-design/phase-10-adult-individual/PHASE10-CONTINUITY-AUTHORING-REGISTRY-V1.json",
+          "json_pointer": "/encounters/11",
+          "inherited_conditions": {},
+          "record": {
+            "id": "P10-W10-ROZ-23",
+            "case_id": "CASE-P2-01-ROZHAN",
+            "week": 10,
+            "contact": 23,
+            "external_predecessor": "P9-W10-ROZ-22",
+            "planned_contact_minutes": 60,
+            "planned_method_minutes": 30,
+            "nodes": [
+              {
+                "id": "ROZ23-N1",
+                "choice_ids": [
+                  "ROZ23-N1-A",
+                  "ROZ23-N1-B",
+                  "ROZ23-N1-C"
+                ]
+              },
+              {
+                "id": "ROZ23-N2",
+                "choice_ids": [
+                  "ROZ23-N2-A",
+                  "ROZ23-N2-B",
+                  "ROZ23-N2-C"
+                ]
+              },
+              {
+                "id": "ROZ23-N3",
+                "choice_ids": [
+                  "ROZ23-N3-A",
+                  "ROZ23-N3-B",
+                  "ROZ23-N3-C"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "session_goal": "تفکیک کارکرد در بافت‌های متفاوت و تصمیم مشترک با برنامه بازگشت.",
+      "opening_therapist": "روژان، خوش آمدید. از آخرین جلسه تا حالا چه خبر؟ پیش از تصمیم درباره فاصله یا پایان، می‌خواهم تجربه همین مدت را بشنوم.",
+      "shared_agenda": "تفاوت موقعیت‌های آسان‌تر و دشوارتر، فکرکردن بعد از آن‌ها و نیاز باقی را مرور کنیم؛ بعد درباره مسیر بعد تصمیم بگیریم.",
+      "nodes_after": [
+        {
+          "node_id": "ROZ23-N1",
+          "patient_cue": "بعضی موقعیت‌های کاری با بقیه فرق دارد؛ نمی‌خواهم همه را یک جور حساب کنیم.",
+          "choices": [
+            {
+              "id": "ROZ23-N1-A",
+              "therapist_text": "حرف‌زدن با یک همکار آشنا و صحبت در جمع رسمی برایتان چه فرقی دارد؟ از موقعیت اخیر خودتان بگویید.",
+              "patient_reply": "در جمع رسمی بیشتر حواسم به صدا و مکث‌ها می‌رود؛ گفت‌وگوی دونفره برایم همان اندازه سخت نیست."
+            },
+            {
+              "id": "ROZ23-N1-B",
+              "therapist_text": "بیست‌وسه تماس یعنی روش کامل است.",
+              "patient_reply": "تعداد تماس نشان نمی‌دهد در کدام موقعیت چه کاری از من برمی‌آید."
+            },
+            {
+              "id": "ROZ23-N1-C",
+              "therapist_text": "اگر درباره بخشی از روش اطلاعات کافی نداریم، ادعای تکمیل کامل نمی‌کنیم؛ هدف‌هایی را هم که واقعاً محقق شده نادیده نمی‌گیریم.",
+              "patient_reply": "می‌خواهم هر دو روشن بماند؛ نه پیشرفتم حذف شود، نه سختی باقی."
+            }
+          ]
+        },
+        {
+          "node_id": "ROZ23-N2",
+          "patient_cue": "گاهی خود صحبت می‌گذرد ولی ذهن من هنوز آنجاست.",
+          "choices": [
+            {
+              "id": "ROZ23-N2-A",
+              "therapist_text": "بعد از صحبت می‌توانید سراغ کار بعدی بروید یا بارها همان را مرور می‌کنید؟ اثرش روی بقیه روز چطور است؟",
+              "patient_reply": "همان بعدش برایم مهم است؛ می‌خواهم از جلسه کاری بیرون بیایم و بتوانم کار بعدی را شروع کنم."
+            },
+            {
+              "id": "ROZ23-N2-B",
+              "therapist_text": "اگر نمره خوب باشد دیگر هیچ دشواری ندارید.",
+              "patient_reply": "عدد نمی‌گوید بعد از آن موقعیت چه ساعاتی درگیرم."
+            },
+            {
+              "id": "ROZ23-N2-C",
+              "therapist_text": "کدام موقعیت را می‌توانید خودتان ادامه بدهید و کدام هنوز کمک بیشتری می‌خواهد؟",
+              "patient_reply": "اگر موقعیت‌ها را جدا کنیم، بهتر می‌توانم نیازم را بگویم."
+            }
+          ]
+        },
+        {
+          "node_id": "ROZ23-N3",
+          "patient_cue": "اگر فاصله بدهیم، می‌ترسم دوباره کنار بکشم و دیر متوجه شوم.",
+          "choices": [
+            {
+              "id": "ROZ23-N3-A",
+              "therapist_text": "بر اساس نیاز و ترجیح شما تصمیم می‌گیریم؛ چه تغییری در اجتناب یا مرور طولانی برایتان نشانه کمک‌خواستن است؟",
+              "patient_reply": "وقتی دوباره از موقعیت‌ها فرار کنم یا بعدش مدت زیادی گیر بمانم، نمی‌خواهم تا خیلی سخت شود صبر کنم."
+            },
+            {
+              "id": "ROZ23-N3-B",
+              "therapist_text": "نظر شما و دشواری‌های باقی لازم نیست بررسی شود؛ همین امروز تمام می‌کنیم.",
+              "patient_reply": "هنوز سؤال دارم و می‌خواهم در این تصمیم سهم داشته باشم."
+            },
+            {
+              "id": "ROZ23-N3-C",
+              "therapist_text": "راه تماس، مسئول پیگیری و موعد توافق‌شده را روشن کنیم؛ اگر شواهد پایان کافی نیست، هدف ادامه را مشخص می‌کنیم.",
+              "patient_reply": "خوب است بدانم تصمیم نهایی چیست و قدم بعدی کدام است."
+            }
+          ]
+        }
+      ],
+      "closing_therapist": "پیش از پایان، برنامه را از زبان شما بشنوم: چه چیزی را خودتان ادامه می‌دهید، کجا کمک می‌خواهید و قرار بعدی چیست؟ موضوع انجام‌نشده یا نامعلوم در پرونده همان‌طور باقی می‌ماند.",
+      "supervision": {
+        "case_focus": "گزینه خوب باید به موقعیت واقعی و نیاز باقی وصل شود؛ outcome مختلط، پایان اجباری نمی‌سازد. روش نام‌برده بدون شواهد دریافت کامل نمی‌شود.",
+        "evidence_required": [
+          "frozen actual question",
+          "selected option ID and exact text",
+          "actual rendered patient reply",
+          "revealed current report and previous valid agreement"
+        ],
+        "feedback_rule": "Explain the specific missing evidence or overreach before suggesting the better option; do not count a proposed or declined action as received care.",
+        "correct_path": "Discuss the reason the choice was appropriate and remaining uncertainty; no forced mistake."
+      },
+      "transition_contract": {
+        "choice_ids_and_original_effects_preserved": true,
+        "original_block_repair_safety_medical_and_method_gates_preserved": true,
+        "appropriate_options_are_not_all_interchangeable": true,
+        "conditional_choice_only_if_its_source_guard_is_true": true,
+        "shared_agenda_does_not_imply_consent_to_exercise": true,
+        "no_auto_discharge_or_next_appointment": true,
+        "new_patient_cue_is_authored_current_report_not_retrospective_fact": true,
+        "task_proposed_accepted_executed_outcome_are_separate": true
+      },
+      "required_before_publication": [
+        "check each letter against original state effect and branch guard",
+        "do not display a factual report whose matching source event is absent",
+        "reuse original variant when revised cue is not true",
+        "carry case-specific supervision note into this case only"
+      ],
+      "treatment_method_dose_safety_changed": false,
+      "supplementary_in_session_sequence": [
+        {
+          "id": "P10-W10-ROZ-23-R239-X1",
+          "place": "before_N1",
+          "therapist_text": "آخرین بار که صحبت رسمی در ذهنتان مانده، از قبل تا بعدش چه اتفاقی افتاد؟",
+          "patient_reply": "پیش از آن چند بار جمله‌ها را چیدم؛ بعدش هم بیشتر به صدایم فکر می‌کردم تا خود موضوع.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P10-W10-ROZ-23-R239-X2",
+          "place": "after_N1",
+          "therapist_text": "در خود گفت‌وگو چه چیزی از توجه شما کم شد؟",
+          "patient_reply": "بعضی بخش سؤال طرف را خوب نشنیدم؛ بعد همان نامعلوم‌بودن را بدتر تفسیر کردم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P10-W10-ROZ-23-R239-X3",
+          "place": "before_N2",
+          "therapist_text": "برای آن لحظه، چه کاری به موضوع واقعی گفت‌وگو برمی‌گرداند؟",
+          "patient_reply": "می‌توانم سؤالش را دوباره روشن کنم و جواب همان را بدهم، نه اینکه فقط صدایم را کنترل کنم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P10-W10-ROZ-23-R239-X4",
+          "place": "after_N2",
+          "therapist_text": "می‌خواهید جمله‌ای را که برای روشن‌کردن سؤال مناسب می‌دانید همین‌جا بگویید؟",
+          "patient_reply": "می‌توانم بگویم منظورتان از این قسمت را یک بار دیگر توضیح می‌دهید؟",
+          "guard": "Voluntary communication rehearsal only; not evidence of a workplace event.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P10-W10-ROZ-23-R239-X5",
+          "place": "before_N3",
+          "therapist_text": "اگر درباره فاصله جلسه‌ها هنوز تردید دارید، تردید اصلی چیست؟",
+          "patient_reply": "اینکه در موقعیت رسمی دوباره تنها بمانم با همان مرور طولانی؛ می‌خواهم برنامه‌اش روشن باشد.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P10-W10-ROZ-23-R239-X6",
+          "place": "after_N3",
+          "therapist_text": "برای تصمیم امروز، چه چیزی را در جمع‌بندی نگه داریم؟",
+          "patient_reply": "اینکه بعضی موقعیت‌ها را خودم می‌توانم ادامه بدهم و برای بعضی هنوز هدف و کمک مشخص می‌خواهم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        }
+      ],
+      "expansion_origin": "new_fictional_current_scene_detail proposed under broad authoring authorization; not evidence of previous saved attendance, homework, outcomes, demographics, or medical clearance",
+      "expanded_flow": [
+        "opening_therapist",
+        "shared_agenda",
+        "X1",
+        "N1",
+        "X2",
+        "X3",
+        "N2",
+        "X4",
+        "X5",
+        "N3",
+        "X6",
+        "closing_therapist"
+      ],
+      "sparse_source_limit": "Existing three choice nodes remain; six distinct in-session exchanges add case-specific inquiry and reflection. This is not proof that a full named protocol or 45 minutes of method has been delivered.",
+      "publication_guard": "All supplementary current-scene reports must be selected explicitly and checked against the actual source state; if a fact conflicts, use its unknown/declined/current-history alternative. No new clinical method is activated.",
+      "model_critique_adjudicated": true
+    },
+    {
+      "encounter_id": "P12-W1-ROZ-FINAL",
+      "case_id": "CASE-P2-01-ROZHAN",
+      "chapter": 12,
+      "status": "authored_draft_not_applied",
+      "source_sections_before": [
+        {
+          "source": "docs/game-design/phase-12-adult-individual/clinical/PHASE12-FINAL-CLINICAL-ENCOUNTERS-V1.md",
+          "line": 25,
+          "heading": "`P12-W1-ROZ-FINAL` — روژان",
+          "context": "## `P12-W1-ROZ-FINAL` — روژان\n\nشرط: `CASE-P2-01-ROZHAN` در active/spacing یا completion-review، آخرین تماس واقعی و ledger مواجهه/رفتار ایمنی موجود؛ گیت علمی [SAD-HEIMBERG-CG159-V1](../../../content/scientific/protocols/PHASE12-ROZHAN-NIMA-METHOD-DOSE-COMPLETION-CONTRACT-V1.md). آغاز state-aware: «بعضی موقعیت‌ها را بیشتر انجام می‌دهم، ولی هنوز قبل یا بعدشان درگیر می‌شوم» یا «در این فاصله دوباره از یک ارائه کنار کشیدم؛ نمی‌خواهم پیشرفتم نادیده گرفته شود.»\n\n|گره|A|B|C|\n|---|---|---|---|\n|ROZF-N1|«اگر نمره را کنار بگذاریم، در کار و انتخاب‌های روزمره چه تغییری مهم بوده و چه چیزی هنوز سخت است؟» ← «می‌خواهم از نمونه‌ای که واقعاً ثبت کرده‌ایم شروع کنیم؛ اگر تغییر روشنی معلوم نیست، همان را دقیق بگوییم.» / `VALID function+goal → ROZF-N2`|«نمره‌تان پایین آمده؛ پس دیگر این مشکل را ندارید، درست است؟» ← «هنوز برای بعضی جلسه‌ها متن را واگذار می‌کنم؛ عدد همه ماجرا نیست.» / `BLOCK premature_completion → repair`|«هدف اول و هدف امروز را کنار هم بگذاریم؛ ممکن است ادامه، فاصله یا تغییر هدف را بخواهید.» ← «می‌خواهم تصمیمم براساس چیزی باشد که واقعاً انجام داده‌ام.» / `VALID preference → ROZF-N2`|\n|ROZF-N2|«فهرست مواجهه‌ها کامل است؛ پس همه تمرین‌ها انجام شده‌اند.» ← «بعضی فقط برنامه بودند و بعضی را نصفه انجام دادم.» / `BLOCK planned_not_received → addendum`|«کدام مواجهه واقعاً انجام شد، چه رفتار ایمنی‌ای کم یا باقی ماند و بار تمرین چطور بود؟» ← «بیایید انجام‌شده و فقط برنامه‌ریزی‌شده را جدا ببینیم؛ چیزی را که نمی‌دانیم به جای من قطعی نگوییم.» / `VALID received+fidelity+burden → ROZF-N3`|«اگر تمرینی انجام نشد، اول مانع و انتخاب شما را بفهمیم؛ انجام‌نشدن شکست اخلاقی نیست.» ← «یک تمرین خیلی بزرگ بود؛ برای دیگری زمان نگذاشتم.» / `VALID barrier+adaptation → ROZF-N3`|\n|ROZF-N3|«چون گزارش این دوره تمام می‌شود، پرونده شما را هم تمام‌شده می‌نویسم.» ← «هنوز درباره نیازم و برنامه بعد حرف نزده‌ایم؛ چرا فقط به خاطر پایان این دوره؟» / `BLOCK chapter_not_completion`|«با توجه به کاری که انجام داده‌ایم، تغییرهای زندگی‌تان و نیاز باقی، درباره پایان یا فاصله‌دادن جلسات تصمیم می‌گیریم؛ اگر هنوز هدفی مانده، ادامه‌اش را روشن می‌کنیم.» ← «می‌خواهم دلیل هر مسیر را بفهمم و اگر خلاصه با تجربه‌ام جور نیست اصلاحش کنم.» / `VALID → resolver`|«حتی اگر معیار پایان کامل نیست، تماس‌ها را بدون هدف باز نگه می‌داریم.» ← «می‌خواهم بدانم ادامه برای چه هدفی است و کی مرور می‌کنیم.» / `REPAIR vague_continuation → goal+due`|\n\nخروج فقط از resolver: completion با evidence یا continuation/spacing. «کاملاً خوب شدی» ممنوع است.\n\n"
+        }
+      ],
+      "source_node_ids": [
+        "ROZF-N1",
+        "ROZF-N2",
+        "ROZF-N3"
+      ],
+      "existing_entry_guard": [],
+      "existing_registry_metadata": [
+        {
+          "source": "docs/game-design/phase-12-adult-individual/PHASE12-AUTHORING-REGISTRY-V1.json",
+          "json_pointer": "/clinical_encounters/0",
+          "inherited_conditions": {},
+          "record": {
+            "id": "P12-W1-ROZ-FINAL",
+            "week": 1,
+            "case_id": "CASE-P2-01-ROZHAN",
+            "case_ref": "ROZHAN",
+            "document": "clinical/PHASE12-FINAL-CLINICAL-ENCOUNTERS-V1.md",
+            "contact_minutes": 60,
+            "method_minutes": null,
+            "nodes": [
+              "ROZF-N1",
+              "ROZF-N2",
+              "ROZF-N3"
+            ]
+          }
+        }
+      ],
+      "effective_timing": {
+        "authority": "latest recorded shared due after the last actual contact; no automatic next-week promise",
+        "exact_due": null,
+        "source_calendar_role": "candidate template position, not proof of appointment or attendance",
+        "requires_actual_state": true
+      },
+      "session_goal": "مرور پایان مسیر با شواهد و resolver موجود؛ حفظ ادامه لازم برای به‌روزرسانی.",
+      "opening_therapist": "روژان، خوش آمدید. امروز اول از حال و تجربه این فاصله می‌شنوم؛ بعد مسیرمان را با هم مرور می‌کنیم، از نگاه خود شما.",
+      "shared_agenda": "تغییرهای زندگی، تمرین‌های واقعاً انجام‌شده و نیاز باقی را کنار هم می‌گذاریم. پایان این بخش بازی درباره پرونده شما به‌تنهایی تصمیم نمی‌گیرد.",
+      "nodes_after": [
+        {
+          "node_id": "ROZF-N1",
+          "patient_cue": "می‌خواهم در جمع‌بندی هم چیزهایی که بهتر شده دیده شود، هم موقعیت‌هایی که هنوز سخت است.",
+          "choices": [
+            {
+              "id": "ROZF-N1-A",
+              "therapist_text": "اگر عددها را کنار بگذاریم، در کار و انتخاب‌های روزمره چه تغییری برایتان مهم بوده و چه چیزی هنوز دشوار است؟",
+              "patient_reply": "با مثال بهتر می‌توانم بگویم؛ نمی‌خواهم فقط بگویم خوبم یا بد."
+            },
+            {
+              "id": "ROZF-N1-B",
+              "therapist_text": "چون نمره کمتر شده، دیگر این مشکل را ندارید، درست است؟",
+              "patient_reply": "هنوز بعضی موقعیت‌ها برایم سخت است؛ عدد همه ماجرا نیست."
+            },
+            {
+              "id": "ROZF-N1-C",
+              "therapist_text": "هدف اول و خواسته امروزتان را کنار هم بگذاریم؛ ممکن است ادامه، فاصله یا تغییر هدف را بخواهید.",
+              "patient_reply": "می‌خواهم تصمیم با چیزی که واقعاً تجربه کرده‌ام جور باشد."
+            }
+          ]
+        },
+        {
+          "node_id": "ROZF-N2",
+          "patient_cue": "بعضی تمرین‌ها در حد قرار ماند و بعضی را تا بخشی پیش بردم.",
+          "choices": [
+            {
+              "id": "ROZF-N2-A",
+              "therapist_text": "چون همه در فهرست نوشته شده، پس انجامشان داده‌اید.",
+              "patient_reply": "نه؛ نوشته‌شدن در برنامه با انجام‌دادن فرق دارد."
+            },
+            {
+              "id": "ROZF-N2-B",
+              "therapist_text": "کدام را واقعاً امتحان کردید، چه کردید و چه بخشی هنوز دشوار بود؟ فشار آن تمرین هم چطور بود؟",
+              "patient_reply": "می‌خواهم هر کدام را جدا بگویم؛ بعضی را کامل به یاد دارم و درباره بعضی مطمئن نیستم."
+            },
+            {
+              "id": "ROZF-N2-C",
+              "therapist_text": "برای موردی که انجام نشد، اول مانع و نظر خودتان را بشنویم؛ لازم نیست آن را شکست شخصی بدانید.",
+              "patient_reply": "این کمک می‌کند بتوانم صادقانه بگویم چرا انجامش ندادم."
+            }
+          ]
+        },
+        {
+          "node_id": "ROZF-N3",
+          "patient_cue": "دوست دارم بعد از این جمع‌بندی تکلیف ادامه برایم روشن باشد.",
+          "choices": [
+            {
+              "id": "ROZF-N3-A",
+              "therapist_text": "چون این دوره تمام می‌شود، پرونده شما را هم تمام‌شده می‌نویسیم.",
+              "patient_reply": "هنوز درباره نیاز من و برنامه بعد تصمیم نگرفته‌ایم."
+            },
+            {
+              "id": "ROZF-N3-B",
+              "therapist_text": "با توجه به کار انجام‌شده، تغییرهای زندگی و نیاز باقی، درباره پایان یا فاصله تصمیم می‌گیریم؛ اگر هدفی مانده، ادامه‌اش را مشخص می‌کنیم.",
+              "patient_reply": "می‌خواهم دلیل آن تصمیم را بفهمم و اگر خلاصه با تجربه‌ام جور نیست اصلاحش کنم."
+            },
+            {
+              "id": "ROZF-N3-C",
+              "therapist_text": "حتی بدون هدف، تماس‌ها را باز نگه می‌داریم.",
+              "patient_reply": "می‌خواهم بدانم برای چه چیزی ادامه می‌دهیم و چه وقت آن را مرور می‌کنیم."
+            }
+          ]
+        }
+      ],
+      "closing_therapist": "آنچه آموخته‌اید و آنچه هنوز نیاز دارید در پرونده می‌ماند. قبل از خداحافظی تصمیم امروز، راه کمک‌گرفتن و هر موعد واقعی را با هم مرور می‌کنیم؛ هیچ نتیجه‌ای را فقط برای پایان بازی بهتر نشان نمی‌دهیم.",
+      "supervision": {
+        "case_focus": "سوپروایزر انتخاب واقعی را درباره planned/received و پایان اجباری مرور کند؛ پرونده فقط با شواهد و قواعد موجود بسته می‌شود.",
+        "evidence_required": [
+          "frozen actual question",
+          "selected option ID and exact text",
+          "actual rendered patient reply",
+          "revealed current report and previous valid agreement"
+        ],
+        "feedback_rule": "Explain the specific missing evidence or overreach before suggesting the better option; do not count a proposed or declined action as received care.",
+        "correct_path": "Discuss the reason the choice was appropriate and remaining uncertainty; no forced mistake."
+      },
+      "transition_contract": {
+        "choice_ids_and_original_effects_preserved": true,
+        "original_block_repair_safety_medical_and_method_gates_preserved": true,
+        "appropriate_options_are_not_all_interchangeable": true,
+        "conditional_choice_only_if_its_source_guard_is_true": true,
+        "shared_agenda_does_not_imply_consent_to_exercise": true,
+        "no_auto_discharge_or_next_appointment": true,
+        "new_patient_cue_is_authored_current_report_not_retrospective_fact": true,
+        "task_proposed_accepted_executed_outcome_are_separate": true
+      },
+      "required_before_publication": [
+        "check each letter against original state effect and branch guard",
+        "do not display a factual report whose matching source event is absent",
+        "reuse original variant when revised cue is not true",
+        "carry case-specific supervision note into this case only"
+      ],
+      "treatment_method_dose_safety_changed": false,
+      "supplementary_in_session_sequence": [
+        {
+          "id": "P12-W1-ROZ-FINAL-R239-X1",
+          "place": "before_N1",
+          "therapist_text": "از شروع این مسیر تا امروز، کدام تغییر را در انتخاب‌های خودتان می‌بینید؟",
+          "patient_reply": "بیشتر می‌فهمم چه وقت از ترس قضاوت کنار می‌کشم؛ اما فهمیدنش همیشه به معنی راحت انجام‌دادن نیست.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P12-W1-ROZ-FINAL-R239-X2",
+          "place": "after_N1",
+          "therapist_text": "یک نمونه از جایی که توانستید متفاوت عمل کنید و یکی که هنوز دشوار بود را جدا بگویید.",
+          "patient_reply": "می‌خواهم از نمونه‌هایی که واقعاً در پرونده داریم شروع کنیم؛ هر جا چیزی یادم نیست همان را بگویم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P12-W1-ROZ-FINAL-R239-X3",
+          "place": "before_N2",
+          "therapist_text": "وقتی یک تمرین انجام نشد، چه چیزی درباره مانع آن فهمیدید؟",
+          "patient_reply": "بعضی وقت‌ها اندازه‌اش زیاد بود؛ بعضی وقت‌ها هم ترس از بد انجام‌دادن باعث شد اصلاً شروع نکنم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P12-W1-ROZ-FINAL-R239-X4",
+          "place": "after_N2",
+          "therapist_text": "اگر دوباره با همان مانع روبه‌رو شوید، چه سؤالی کمک می‌کند پیش از سرزنش خودتان برنامه را نگاه کنید؟",
+          "patient_reply": "اینکه دقیقاً چه چیزی سخت بود و چه اندازه‌ای قابل امتحان است؛ نه اینکه بگویم پس هیچ چیز یاد نگرفتم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P12-W1-ROZ-FINAL-R239-X5",
+          "place": "before_N3",
+          "therapist_text": "اگر نیاز به کمک دوباره پیدا کنید، چه چیزی را می‌خواهید از سابقه‌تان همراه داشته باشید؟",
+          "patient_reply": "بدانند روی چه موقعیت‌هایی کار کرده‌ام و کدام هنوز سخت است؛ لازم نباشد از صفر توضیح بدهم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        },
+        {
+          "id": "P12-W1-ROZ-FINAL-R239-X6",
+          "place": "after_N3",
+          "therapist_text": "تصمیم امروز و راه بازگشت را با زبان خودتان مرور می‌کنید؟",
+          "patient_reply": "می‌خواهم بدانم ادامه داریم یا فاصله می‌دهیم یا پایان هدف را ثبت می‌کنیم، و در هر حالت چه وقت و از چه راهی کمک بگیرم.",
+          "guard": "This new fictional current-session report is explicitly selected; not a statement about previously saved events.",
+          "kind": "authored_exchange",
+          "effect": "record_only_if_rendered; no automatic completed homework, received method minutes, consent, score or outcome"
+        }
+      ],
+      "expansion_origin": "new_fictional_current_scene_detail proposed under broad authoring authorization; not evidence of previous saved attendance, homework, outcomes, demographics, or medical clearance",
+      "expanded_flow": [
+        "opening_therapist",
+        "shared_agenda",
+        "X1",
+        "N1",
+        "X2",
+        "X3",
+        "N2",
+        "X4",
+        "X5",
+        "N3",
+        "X6",
+        "closing_therapist"
+      ],
+      "sparse_source_limit": "Existing three choice nodes remain; six distinct in-session exchanges add case-specific inquiry and reflection. This is not proof that a full named protocol or 45 minutes of method has been delivered.",
+      "publication_guard": "All supplementary current-scene reports must be selected explicitly and checked against the actual source state; if a fact conflicts, use its unknown/declined/current-history alternative. No new clinical method is activated.",
+      "model_critique_adjudicated": true
+    }
+  ]
+}

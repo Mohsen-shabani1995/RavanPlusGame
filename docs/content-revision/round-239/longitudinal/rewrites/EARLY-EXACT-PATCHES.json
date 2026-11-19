@@ -1,0 +1,953 @@
+{
+  "revision": "r239",
+  "status": "proposed_exact_editorial_changes_not_applied",
+  "protected": [
+    "method",
+    "dose",
+    "safety",
+    "actual historical evidence",
+    "choice effects"
+  ],
+  "patches": [
+    {
+      "change_id": "EARLY-THREE-001",
+      "encounter_id": "P1-ARA-01",
+      "node_id": "R233-A03",
+      "field": "response",
+      "before_variants": [
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-01.json",
+          "pointer": "/encounters/24/nodes/2/choices/0/response",
+          "path": "preferred",
+          "authoring_context": null,
+          "before": "اندوه اول با افت کارکرد شش هفته اخیر فرق دارد."
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-01.json",
+          "pointer": "/encounters/25/nodes/2/choices/0/response",
+          "path": "weak",
+          "authoring_context": null,
+          "before": "اندوه اول با افت کارکرد شش هفته اخیر فرق دارد."
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-01.json",
+          "pointer": "/encounters/26/nodes/2/choices/0/response",
+          "path": "preferred",
+          "authoring_context": null,
+          "before": "اندوه اول با افت کارکرد شش هفته اخیر فرق دارد."
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-01.json",
+          "pointer": "/encounters/27/nodes/2/choices/0/response",
+          "path": "weak",
+          "authoring_context": null,
+          "before": "اندوه اول با افت کارکرد شش هفته اخیر فرق دارد."
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-01.json",
+          "pointer": "/encounters/28/nodes/2/choices/0/response",
+          "path": "preferred",
+          "authoring_context": null,
+          "before": "اندوه اول با افت کارکرد شش هفته اخیر فرق دارد."
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-01.json",
+          "pointer": "/encounters/29/nodes/2/choices/0/response",
+          "path": "weak",
+          "authoring_context": null,
+          "before": "اندوه اول با افت کارکرد شش هفته اخیر فرق دارد."
+        }
+      ],
+      "after": "اول بیشتر دلم برایش تنگ می‌شد؛ در این شش هفته خواب و کارم هم سخت‌تر شده.",
+      "reason": "همان زمان‌بندی سه ماه پس از فقدان و شش هفته افت حفظ شود؛ مراجع به زبان انسانی از تجربه می‌گوید و تشخیص افتراقی را به جای درمانگر اعلام نمی‌کند.",
+      "apply_rule": "Exact source text and clinical revision must still match. Apply only to this field in a compatible variant; do not overwrite differing conditional response, frozen history or score/gate/effects.",
+      "supervision_prompt": "همان زمان‌بندی سه ماه پس از فقدان و شش هفته افت حفظ شود؛ مراجع به زبان انسانی از تجربه می‌گوید و تشخیص افتراقی را به جای درمانگر اعلام نمی‌کند.",
+      "method_dose_safety_change": false
+    },
+    {
+      "change_id": "EARLY-THREE-002",
+      "encounter_id": "P1-ARA-01",
+      "node_id": "R233-A10",
+      "field": "response",
+      "before_variants": [
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-01.json",
+          "pointer": "/encounters/24/nodes/9/choices/0/response",
+          "path": "preferred",
+          "authoring_context": null,
+          "before": "بله، نمی‌خواهم سوگ یا افت کارکرد نادیده گرفته شود."
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-01.json",
+          "pointer": "/encounters/25/nodes/9/choices/0/response",
+          "path": "weak",
+          "authoring_context": null,
+          "before": "بله، نمی‌خواهم سوگ یا افت کارکرد نادیده گرفته شود."
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-01.json",
+          "pointer": "/encounters/26/nodes/9/choices/0/response",
+          "path": "preferred",
+          "authoring_context": null,
+          "before": "بله، نمی‌خواهم سوگ یا افت کارکرد نادیده گرفته شود."
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-01.json",
+          "pointer": "/encounters/27/nodes/9/choices/0/response",
+          "path": "weak",
+          "authoring_context": null,
+          "before": "بله، نمی‌خواهم سوگ یا افت کارکرد نادیده گرفته شود."
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-01.json",
+          "pointer": "/encounters/28/nodes/9/choices/0/response",
+          "path": "preferred",
+          "authoring_context": null,
+          "before": "بله، نمی‌خواهم سوگ یا افت کارکرد نادیده گرفته شود."
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-01.json",
+          "pointer": "/encounters/29/nodes/9/choices/0/response",
+          "path": "weak",
+          "authoring_context": null,
+          "before": "بله، نمی‌خواهم سوگ یا افت کارکرد نادیده گرفته شود."
+        }
+      ],
+      "after": "بله؛ هم دلم برای پدرم تنگ است، هم می‌خواهم بفهمم چرا خواب و کارهای روزمره‌ام این‌قدر سخت شده.",
+      "reason": "پاسخ به جمع‌بندی با تجربه مراجع هماهنگ شود؛ از جمله بالینی «سوگ یا افت کارکرد نادیده گرفته نشود» به گفتار طبیعی می‌رویم.",
+      "apply_rule": "Exact source text and clinical revision must still match. Apply only to this field in a compatible variant; do not overwrite differing conditional response, frozen history or score/gate/effects.",
+      "supervision_prompt": "پاسخ به جمع‌بندی با تجربه مراجع هماهنگ شود؛ از جمله بالینی «سوگ یا افت کارکرد نادیده گرفته نشود» به گفتار طبیعی می‌رویم.",
+      "method_dose_safety_change": false
+    },
+    {
+      "change_id": "EARLY-THREE-003",
+      "encounter_id": "P2-W1-ARA-01",
+      "node_id": "R233-ARA3-K3",
+      "field": "clientLine",
+      "before_variants": [
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/6/nodes/7/clientLine",
+          "path": "preferred",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": null,
+            "previousPlan": "agreed"
+          },
+          "before": "می‌خواهم کمتر از همسرم و بچه‌ها فاصله بگیرم، حتی اگر دلتنگم."
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/7/nodes/7/clientLine",
+          "path": "weak",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": null,
+            "previousPlan": "agreed"
+          },
+          "before": "می‌خواهم کمتر از همسرم و بچه‌ها فاصله بگیرم، حتی اگر دلتنگم."
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/8/nodes/7/clientLine",
+          "path": "preferred",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": null,
+            "previousPlan": "not-agreed"
+          },
+          "before": "می‌خواهم کمتر از همسرم و بچه‌ها فاصله بگیرم، حتی اگر دلتنگم."
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/9/nodes/7/clientLine",
+          "path": "weak",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": null,
+            "previousPlan": "not-agreed"
+          },
+          "before": "می‌خواهم کمتر از همسرم و بچه‌ها فاصله بگیرم، حتی اگر دلتنگم."
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/10/nodes/7/clientLine",
+          "path": "preferred",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": null,
+            "previousPlan": "unknown"
+          },
+          "before": "می‌خواهم کمتر از همسرم و بچه‌ها فاصله بگیرم، حتی اگر دلتنگم."
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/11/nodes/7/clientLine",
+          "path": "weak",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": null,
+            "previousPlan": "unknown"
+          },
+          "before": "می‌خواهم کمتر از همسرم و بچه‌ها فاصله بگیرم، حتی اگر دلتنگم."
+        }
+      ],
+      "after": "می‌خواهم کمتر از همسرم و خانواده فاصله بگیرم، حتی اگر دلتنگم.",
+      "reason": "وجود فرزند در اطلاعات تأییدشده این پرونده روشن نیست. جمله نباید برای آرش فرزند قطعی بسازد؛ همسر و خانواده قبلاً شناخته شده‌اند.",
+      "apply_rule": "Exact source text and clinical revision must still match. Apply only to this field in a compatible variant; do not overwrite differing conditional response, frozen history or score/gate/effects.",
+      "supervision_prompt": "وجود فرزند در اطلاعات تأییدشده این پرونده روشن نیست. جمله نباید برای آرش فرزند قطعی بسازد؛ همسر و خانواده قبلاً شناخته شده‌اند.",
+      "method_dose_safety_change": false
+    },
+    {
+      "change_id": "EARLY-THREE-004",
+      "encounter_id": "P2-W2-ARA-02",
+      "node_id": "R233-ARA4-CONTEXT",
+      "field": "text",
+      "before_variants": [
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/30/nodes/4/choices/0/text",
+          "path": "preferred",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": "P2-W1-ARA-01",
+            "previousPlan": "agreed"
+          },
+          "before": "وقتی می‌گویید «اگر کامل نتوانم، فایده ندارد»، چه بخشی از تجربه‌تان را نادیده می‌گیرید؟"
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/31/nodes/4/choices/0/text",
+          "path": "weak",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": "P2-W1-ARA-01",
+            "previousPlan": "agreed"
+          },
+          "before": "وقتی می‌گویید «اگر کامل نتوانم، فایده ندارد»، چه بخشی از تجربه‌تان را نادیده می‌گیرید؟"
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/32/nodes/4/choices/0/text",
+          "path": "preferred",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": "P2-W1-ARA-01",
+            "previousPlan": "not-agreed"
+          },
+          "before": "برای برنامه امروز، چه چیزی را نباید نادیده بگیریم؟"
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/33/nodes/4/choices/0/text",
+          "path": "weak",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": "P2-W1-ARA-01",
+            "previousPlan": "not-agreed"
+          },
+          "before": "برای برنامه امروز، چه چیزی را نباید نادیده بگیریم؟"
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/34/nodes/4/choices/0/text",
+          "path": "preferred",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": "P2-W1-ARA-01",
+            "previousPlan": "unknown"
+          },
+          "before": "برای برنامه امروز، چه چیزی را نباید نادیده بگیریم؟"
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/35/nodes/4/choices/0/text",
+          "path": "weak",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": "P2-W1-ARA-01",
+            "previousPlan": "unknown"
+          },
+          "before": "برای برنامه امروز، چه چیزی را نباید نادیده بگیریم؟"
+        }
+      ],
+      "after": "وقتی صبح می‌گویید «باز یک روز بدون پدرم»، چه احساسی می‌آید و بعد معمولاً چه می‌کنید؟",
+      "reason": "گزینه فعلی درباره جمله «اگر کامل نتوانم فایده ندارد» سؤال می‌کند که در cue این گره گفته نشده. سؤال به همان صبح و معنای فقدان برگردد.",
+      "apply_rule": "Exact source text and clinical revision must still match. Apply only to this field in a compatible variant; do not overwrite differing conditional response, frozen history or score/gate/effects.",
+      "supervision_prompt": "گزینه فعلی درباره جمله «اگر کامل نتوانم فایده ندارد» سؤال می‌کند که در cue این گره گفته نشده. سؤال به همان صبح و معنای فقدان برگردد.",
+      "method_dose_safety_change": false
+    },
+    {
+      "change_id": "EARLY-THREE-005",
+      "encounter_id": "P2-W2-ARA-02",
+      "node_id": "R233-ARA4-CONTEXT",
+      "field": "response",
+      "before_variants": [
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/30/nodes/4/choices/0/response",
+          "path": "preferred",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": "P2-W1-ARA-01",
+            "previousPlan": "agreed"
+          },
+          "before": "همان زمانی را که کنار همسرم بودم؛ هنوز غم داشتم، ولی تمام آن مدت تنها نبودم."
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/31/nodes/4/choices/0/response",
+          "path": "weak",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": "P2-W1-ARA-01",
+            "previousPlan": "agreed"
+          },
+          "before": "همان زمانی را که کنار همسرم بودم؛ هنوز غم داشتم، ولی تمام آن مدت تنها نبودم."
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/32/nodes/4/choices/0/response",
+          "path": "preferred",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": "P2-W1-ARA-01",
+            "previousPlan": "not-agreed"
+          },
+          "before": "دلتنگی با تنها‌ماندن و خودسرزنشی قاطی می‌شود؛ خواب و شروع صبح هم هنوز مهم‌اند."
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/33/nodes/4/choices/0/response",
+          "path": "weak",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": "P2-W1-ARA-01",
+            "previousPlan": "not-agreed"
+          },
+          "before": "دلتنگی با تنها‌ماندن و خودسرزنشی قاطی می‌شود؛ خواب و شروع صبح هم هنوز مهم‌اند."
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/34/nodes/4/choices/0/response",
+          "path": "preferred",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": "P2-W1-ARA-01",
+            "previousPlan": "unknown"
+          },
+          "before": "دلتنگی با تنها‌ماندن و خودسرزنشی قاطی می‌شود؛ خواب و شروع صبح هم هنوز مهم‌اند."
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/35/nodes/4/choices/0/response",
+          "path": "weak",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": "P2-W1-ARA-01",
+            "previousPlan": "unknown"
+          },
+          "before": "دلتنگی با تنها‌ماندن و خودسرزنشی قاطی می‌شود؛ خواب و شروع صبح هم هنوز مهم‌اند."
+        }
+      ],
+      "after": "دلم می‌گیرد و شروع روز سخت‌تر می‌شود. بعضی وقت‌ها همان‌جا می‌مانم و بعد از عقب‌افتادن کارها خودم را سرزنش می‌کنم.",
+      "reason": "پاسخ با سؤال جدید درباره احساس و رفتار صبح هماهنگ است؛ روایت جاریِ پیشنهادی است و نتیجه تکلیف گذشته یا تشخیص تازه نمی‌سازد.",
+      "apply_rule": "Exact source text and clinical revision must still match. Apply only to this field in a compatible variant; do not overwrite differing conditional response, frozen history or score/gate/effects.",
+      "supervision_prompt": "پاسخ با سؤال جدید درباره احساس و رفتار صبح هماهنگ است؛ روایت جاریِ پیشنهادی است و نتیجه تکلیف گذشته یا تشخیص تازه نمی‌سازد.",
+      "method_dose_safety_change": false
+    },
+    {
+      "change_id": "EARLY-THREE-006",
+      "encounter_id": "P2-W2-ARA-02",
+      "node_id": "R233-ARA4-K3",
+      "field": "text",
+      "before_variants": [
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/30/nodes/7/choices/0/text",
+          "path": "preferred",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": "P2-W1-ARA-01",
+            "previousPlan": "agreed"
+          },
+          "before": "وقتی کار را کنار گذاشتید، کدام بخش سخت بود: توان بدنی نداشتید، شروعش روشن نبود، یا همان فکرِ «ضعیفم» ادامه را گرفت؟"
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/31/nodes/7/choices/0/text",
+          "path": "weak",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": "P2-W1-ARA-01",
+            "previousPlan": "agreed"
+          },
+          "before": "وقتی کار را کنار گذاشتید، کدام بخش سخت بود: توان بدنی نداشتید، شروعش روشن نبود، یا همان فکرِ «ضعیفم» ادامه را گرفت؟"
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/32/nodes/7/choices/0/text",
+          "path": "preferred",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": "P2-W1-ARA-01",
+            "previousPlan": "not-agreed"
+          },
+          "before": "هدف شما را نگه می‌داریم: هم برای حرف‌زدن درباره پدرم جا داشته باشم و هم کمتر از خانواده و کار فاصله بگیرم. پیش از انتخاب قدم، اجازه بدهید پیشنهاد و محدودیتش را روشن کنیم."
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/33/nodes/7/choices/0/text",
+          "path": "weak",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": "P2-W1-ARA-01",
+            "previousPlan": "not-agreed"
+          },
+          "before": "هدف شما را نگه می‌داریم: هم برای حرف‌زدن درباره پدرم جا داشته باشم و هم کمتر از خانواده و کار فاصله بگیرم. پیش از انتخاب قدم، اجازه بدهید پیشنهاد و محدودیتش را روشن کنیم."
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/34/nodes/7/choices/0/text",
+          "path": "preferred",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": "P2-W1-ARA-01",
+            "previousPlan": "unknown"
+          },
+          "before": "هدف شما را نگه می‌داریم: هم برای حرف‌زدن درباره پدرم جا داشته باشم و هم کمتر از خانواده و کار فاصله بگیرم. پیش از انتخاب قدم، اجازه بدهید پیشنهاد و محدودیتش را روشن کنیم."
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/35/nodes/7/choices/0/text",
+          "path": "weak",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": "P2-W1-ARA-01",
+            "previousPlan": "unknown"
+          },
+          "before": "هدف شما را نگه می‌داریم: هم برای حرف‌زدن درباره پدرم جا داشته باشم و هم کمتر از خانواده و کار فاصله بگیرم. پیش از انتخاب قدم، اجازه بدهید پیشنهاد و محدودیتش را روشن کنیم."
+        }
+      ],
+      "after": "از یک صبح مشخص بگویید؛ خستگی بعد از خواب سبک چه نقشی داشت و چه فکری شروع‌کردن را سخت‌تر کرد؟",
+      "reason": "cue درباره خواب سبک و بیرون‌آمدن از تخت است؛ سؤال نباید ناگهان به کار نامشخص کنارگذاشته‌شده بپرد. خواب و خودسرزنشی را بدون یکسان‌گرفتن بررسی کند.",
+      "apply_rule": "Exact source text and clinical revision must still match. Apply only to this field in a compatible variant; do not overwrite differing conditional response, frozen history or score/gate/effects.",
+      "supervision_prompt": "cue درباره خواب سبک و بیرون‌آمدن از تخت است؛ سؤال نباید ناگهان به کار نامشخص کنارگذاشته‌شده بپرد. خواب و خودسرزنشی را بدون یکسان‌گرفتن بررسی کند.",
+      "method_dose_safety_change": false
+    },
+    {
+      "change_id": "EARLY-THREE-007",
+      "encounter_id": "P2-W2-ARA-02",
+      "node_id": "R233-ARA4-K3",
+      "field": "response",
+      "before_variants": [
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/30/nodes/7/choices/0/response",
+          "path": "preferred",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": "P2-W1-ARA-01",
+            "previousPlan": "agreed"
+          },
+          "before": "کار آن‌قدر بزرگ نبود؛ وقتی گفتم باز کم آوردم دیگر دلم نخواست همان بخش کوچک را هم ادامه بدهم."
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/31/nodes/7/choices/0/response",
+          "path": "weak",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": "P2-W1-ARA-01",
+            "previousPlan": "agreed"
+          },
+          "before": "کار آن‌قدر بزرگ نبود؛ وقتی گفتم باز کم آوردم دیگر دلم نخواست همان بخش کوچک را هم ادامه بدهم."
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/32/nodes/7/choices/0/response",
+          "path": "preferred",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": "P2-W1-ARA-01",
+            "previousPlan": "not-agreed"
+          },
+          "before": "می‌خواهم پیشنهاد را بشنوم و بعد بگویم با آن موافقم یا نیاز به تغییر دارد."
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/33/nodes/7/choices/0/response",
+          "path": "weak",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": "P2-W1-ARA-01",
+            "previousPlan": "not-agreed"
+          },
+          "before": "می‌خواهم پیشنهاد را بشنوم و بعد بگویم با آن موافقم یا نیاز به تغییر دارد."
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/34/nodes/7/choices/0/response",
+          "path": "preferred",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": "P2-W1-ARA-01",
+            "previousPlan": "unknown"
+          },
+          "before": "می‌خواهم پیشنهاد را بشنوم و بعد بگویم با آن موافقم یا نیاز به تغییر دارد."
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/35/nodes/7/choices/0/response",
+          "path": "weak",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": "P2-W1-ARA-01",
+            "previousPlan": "unknown"
+          },
+          "before": "می‌خواهم پیشنهاد را بشنوم و بعد بگویم با آن موافقم یا نیاز به تغییر دارد."
+        }
+      ],
+      "after": "خسته بیدار شدم و بعد گفتم باز نمی‌توانی روزت را شروع کنی. خستگی بود، ولی آن حرف هم باعث شد بیشتر همان‌جا بمانم.",
+      "reason": "پاسخ پیشنهادی به همان نمونه صبح برمی‌گردد؛ اثر خواب از فکر خودسرزنشگر جداست و توصیه تازه خواب یا دارو اضافه نمی‌شود.",
+      "apply_rule": "Exact source text and clinical revision must still match. Apply only to this field in a compatible variant; do not overwrite differing conditional response, frozen history or score/gate/effects.",
+      "supervision_prompt": "پاسخ پیشنهادی به همان نمونه صبح برمی‌گردد؛ اثر خواب از فکر خودسرزنشگر جداست و توصیه تازه خواب یا دارو اضافه نمی‌شود.",
+      "method_dose_safety_change": false
+    },
+    {
+      "change_id": "EARLY-THREE-008",
+      "encounter_id": "ARA8",
+      "node_id": "ARA8-09",
+      "field": "text",
+      "before_variants": [
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-03.json",
+          "pointer": "/encounters/13/turns/11/choices/0/text",
+          "path": null,
+          "authoring_context": null,
+          "before": "برای ادامه هدف خواب و شروع روز را نگه می‌داریم؛ وقتی کمک لازم دارید هم نیازتان را روشن می‌گویید و پاسخ واقعی را از حدس سرباربودن جدا می‌کنید. این تمرکز برایتان مناسب‌تر است؟"
+        }
+      ],
+      "after": "ممنون که گفتید توضیح‌ها گاهی زیاد بوده. کدام بخش گیج‌کننده شد؟ برای ادامه یک هدف روشن را نگه می‌داریم و پیش از رفتن می‌خواهم با زبان خودتان بگویید قرارمان چیست.",
+      "reason": "مراجع درباره رابطه و زیادبودن توضیح‌ها بازخورد داده است؛ قبل از اعلام برنامه باید همان بازخورد شنیده و روشن شود.",
+      "apply_rule": "Exact source text and clinical revision must still match. Apply only to this field in a compatible variant; do not overwrite differing conditional response, frozen history or score/gate/effects.",
+      "supervision_prompt": "مراجع درباره رابطه و زیادبودن توضیح‌ها بازخورد داده است؛ قبل از اعلام برنامه باید همان بازخورد شنیده و روشن شود.",
+      "method_dose_safety_change": false
+    },
+    {
+      "change_id": "EARLY-THREE-009",
+      "encounter_id": "ARA8",
+      "node_id": "ARA8-09",
+      "field": "response",
+      "before_variants": [
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-03.json",
+          "pointer": "/encounters/13/turns/11/choices/0/response",
+          "path": null,
+          "authoring_context": null,
+          "before": "بله؛ می‌خواهم بدانم هر دیدار روی کدام مشکل واقعی کار می‌کنیم."
+        }
+      ],
+      "after": "وقتی چند کار با هم گفته می‌شود نمی‌دانم از کدام شروع کنم. اگر همان هدف خواب و شروع روز روشن باشد، بهتر می‌توانم درباره‌اش حرف بزنم.",
+      "reason": "پاسخ به سؤال ترمیم ارتباط مربوط است و هدف موجود خواب/شروع روز را حفظ می‌کند.",
+      "apply_rule": "Exact source text and clinical revision must still match. Apply only to this field in a compatible variant; do not overwrite differing conditional response, frozen history or score/gate/effects.",
+      "supervision_prompt": "پاسخ به سؤال ترمیم ارتباط مربوط است و هدف موجود خواب/شروع روز را حفظ می‌کند.",
+      "method_dose_safety_change": false
+    },
+    {
+      "change_id": "EARLY-THREE-010",
+      "encounter_id": "P2-W1-ROZ-01",
+      "node_id": "R233-ROZ1-TEACH",
+      "field": "text",
+      "before_variants": [
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/12/nodes/11/choices/0/text",
+          "path": "preferred",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": null,
+            "previousPlan": "agreed"
+          },
+          "before": "می‌توانید با یک مثال بگویید چه داده‌ای می‌آورید؟"
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/13/nodes/11/choices/0/text",
+          "path": "weak",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": null,
+            "previousPlan": "agreed"
+          },
+          "before": "حق دارید. پیشنهاد مشخص و قابل تغییر این است: فقط یک موقعیت کاری، پیش‌بینی قضاوت، کاری که انجام دادید و واکنش قابل مشاهده را ثبت کنید؛ ارائه اجباری در این مرحله نداریم. می‌توانید نپذیرید؛ آیا با همین قدم و بدون تضمین نتیجه موافقید؟"
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/14/nodes/11/choices/0/text",
+          "path": "preferred",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": null,
+            "previousPlan": "not-agreed"
+          },
+          "before": "می‌توانید با یک مثال بگویید چه داده‌ای می‌آورید؟"
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/15/nodes/11/choices/0/text",
+          "path": "weak",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": null,
+            "previousPlan": "not-agreed"
+          },
+          "before": "حق دارید. پیشنهاد مشخص و قابل تغییر این است: فقط یک موقعیت کاری، پیش‌بینی قضاوت، کاری که انجام دادید و واکنش قابل مشاهده را ثبت کنید؛ ارائه اجباری در این مرحله نداریم. می‌توانید نپذیرید؛ آیا با همین قدم و بدون تضمین نتیجه موافقید؟"
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/16/nodes/11/choices/0/text",
+          "path": "preferred",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": null,
+            "previousPlan": "unknown"
+          },
+          "before": "می‌توانید با یک مثال بگویید چه داده‌ای می‌آورید؟"
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/17/nodes/11/choices/0/text",
+          "path": "weak",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": null,
+            "previousPlan": "unknown"
+          },
+          "before": "حق دارید. پیشنهاد مشخص و قابل تغییر این است: فقط یک موقعیت کاری، پیش‌بینی قضاوت، کاری که انجام دادید و واکنش قابل مشاهده را ثبت کنید؛ ارائه اجباری در این مرحله نداریم. می‌توانید نپذیرید؛ آیا با همین قدم و بدون تضمین نتیجه موافقید؟"
+        }
+      ],
+      "after": "برای اینکه ببینیم توضیحم روشن بوده، با یک مثال بگویید از آن موقعیت چه چیزهایی را برای دیدار بعد نگه می‌دارید؟",
+      "reason": "درخواست بازگویی برنامه باید قابل فهم باشد؛ واژه «چه داده‌ای» برای گفتار درمانگر طبیعی نیست.",
+      "apply_rule": "Exact source text and clinical revision must still match. Apply only to this field in a compatible variant; do not overwrite differing conditional response, frozen history or score/gate/effects.",
+      "supervision_prompt": "درخواست بازگویی برنامه باید قابل فهم باشد؛ واژه «چه داده‌ای» برای گفتار درمانگر طبیعی نیست.",
+      "method_dose_safety_change": false
+    },
+    {
+      "change_id": "EARLY-THREE-011",
+      "encounter_id": "P2-W1-ROZ-01",
+      "node_id": "R233-ROZ1-TEACH",
+      "field": "response",
+      "before_variants": [
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/12/nodes/11/choices/0/response",
+          "path": "preferred",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": null,
+            "previousPlan": "agreed"
+          },
+          "before": "یک جلسه کاری، پیش‌بینی قضاوت، کاری که انجام دادم یا از آن دوری کردم و واکنش واقعی دیگران."
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/13/nodes/11/choices/0/response",
+          "path": "weak",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": null,
+            "previousPlan": "agreed"
+          },
+          "before": "موافقم. یک موقعیت کاری، پیش‌بینی‌ام، کاری که کردم و واکنش قابل مشاهده را می‌نویسم؛ فعلاً ارائه اجباری ندارم. نتیجه را تا انجام و مرور واقعی معلوم نمی‌دانم."
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/14/nodes/11/choices/0/response",
+          "path": "preferred",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": null,
+            "previousPlan": "not-agreed"
+          },
+          "before": "یک جلسه کاری، پیش‌بینی قضاوت، کاری که انجام دادم یا از آن دوری کردم و واکنش واقعی دیگران."
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/15/nodes/11/choices/0/response",
+          "path": "weak",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": null,
+            "previousPlan": "not-agreed"
+          },
+          "before": "موافقم. یک موقعیت کاری، پیش‌بینی‌ام، کاری که کردم و واکنش قابل مشاهده را می‌نویسم؛ فعلاً ارائه اجباری ندارم. نتیجه را تا انجام و مرور واقعی معلوم نمی‌دانم."
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/16/nodes/11/choices/0/response",
+          "path": "preferred",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": null,
+            "previousPlan": "unknown"
+          },
+          "before": "یک جلسه کاری، پیش‌بینی قضاوت، کاری که انجام دادم یا از آن دوری کردم و واکنش واقعی دیگران."
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/17/nodes/11/choices/0/response",
+          "path": "weak",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": null,
+            "previousPlan": "unknown"
+          },
+          "before": "موافقم. یک موقعیت کاری، پیش‌بینی‌ام، کاری که کردم و واکنش قابل مشاهده را می‌نویسم؛ فعلاً ارائه اجباری ندارم. نتیجه را تا انجام و مرور واقعی معلوم نمی‌دانم."
+        }
+      ],
+      "after": "می‌نویسم کجا می‌خواستم حرف بزنم، از چه چیزی ترسیدم، چه کردم و واقعاً چه پاسخی دیدم؛ اگر چیزی را ندانم حدس نمی‌زنم.",
+      "reason": "بازگویی روشنِ همان برنامه موجود، نه آموزش اصطلاحات پرونده‌نویسی به مراجع.",
+      "apply_rule": "Exact source text and clinical revision must still match. Apply only to this field in a compatible variant; do not overwrite differing conditional response, frozen history or score/gate/effects.",
+      "supervision_prompt": "بازگویی روشنِ همان برنامه موجود، نه آموزش اصطلاحات پرونده‌نویسی به مراجع.",
+      "method_dose_safety_change": false
+    },
+    {
+      "change_id": "EARLY-THREE-012",
+      "encounter_id": "P2-W2-ROZ-02",
+      "node_id": "R233-ROZ2-CONTEXT",
+      "field": "text",
+      "before_variants": [
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/36/nodes/4/choices/0/text",
+          "path": "preferred",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": "P2-W1-ROZ-01",
+            "previousPlan": "agreed"
+          },
+          "before": "در این مرور انگار بیشتر دنبال نشانه نقص خودتان می‌گردید، نه اطلاعات تازه از واکنش دیگران."
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/37/nodes/4/choices/0/text",
+          "path": "weak",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": "P2-W1-ROZ-01",
+            "previousPlan": "agreed"
+          },
+          "before": "در این مرور انگار بیشتر دنبال نشانه نقص خودتان می‌گردید، نه اطلاعات تازه از واکنش دیگران."
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/38/nodes/4/choices/0/text",
+          "path": "preferred",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": "P2-W1-ROZ-01",
+            "previousPlan": "not-agreed"
+          },
+          "before": "برای برنامه امروز، چه چیزی را نباید نادیده بگیریم؟"
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/39/nodes/4/choices/0/text",
+          "path": "weak",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": "P2-W1-ROZ-01",
+            "previousPlan": "not-agreed"
+          },
+          "before": "برای برنامه امروز، چه چیزی را نباید نادیده بگیریم؟"
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/40/nodes/4/choices/0/text",
+          "path": "preferred",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": "P2-W1-ROZ-01",
+            "previousPlan": "unknown"
+          },
+          "before": "برای برنامه امروز، چه چیزی را نباید نادیده بگیریم؟"
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/41/nodes/4/choices/0/text",
+          "path": "weak",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": "P2-W1-ROZ-01",
+            "previousPlan": "unknown"
+          },
+          "before": "برای برنامه امروز، چه چیزی را نباید نادیده بگیریم؟"
+        }
+      ],
+      "after": "وقتی مکث را دوباره در ذهن مرور می‌کنید، اطلاعات تازه‌ای از واکنش دیگران پیدا می‌شود یا بیشتر دنبال ایراد حرف خودتان می‌گردید؟",
+      "reason": "فرمولاسیون را به‌صورت قطعی به مراجع تحمیل نکن؛ سؤال مرتبط، پاسخ موجود درباره نبود اطلاعات تازه را قابل فهم می‌کند.",
+      "apply_rule": "Exact source text and clinical revision must still match. Apply only to this field in a compatible variant; do not overwrite differing conditional response, frozen history or score/gate/effects.",
+      "supervision_prompt": "فرمولاسیون را به‌صورت قطعی به مراجع تحمیل نکن؛ سؤال مرتبط، پاسخ موجود درباره نبود اطلاعات تازه را قابل فهم می‌کند.",
+      "method_dose_safety_change": false
+    },
+    {
+      "change_id": "EARLY-THREE-013",
+      "encounter_id": "P2-W2-FAR-01",
+      "node_id": "R233-FAR1-TEACH",
+      "field": "text",
+      "before_variants": [
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/42/nodes/11/choices/0/text",
+          "path": "preferred",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": null,
+            "previousPlan": "agreed"
+          },
+          "before": "با زبان خودتان بگویید چه چیزی را پذیرفته‌اید، چه نتیجه‌ای هنوز معلوم نیست و اگر علامت تازه یا شدید پیش آمد چه می‌کنید؟"
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/43/nodes/11/choices/0/text",
+          "path": "weak",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": null,
+            "previousPlan": "agreed"
+          },
+          "before": "پیشنهاد قابل تغییر فقط این است: زمان و موقعیت رخداد بدنی، برداشت خودتان و اجتناب را ثبت کنید و اطلاعات بررسی پزشکی را بیاورید؛ تمرین ایجاد علامت یا تغییر دارو اضافه نمی‌کنیم. اگر با همین قدم موافقید بگویید؛ می‌توانید فعلاً نپذیرید."
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/44/nodes/11/choices/0/text",
+          "path": "preferred",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": null,
+            "previousPlan": "not-agreed"
+          },
+          "before": "با زبان خودتان بگویید چه چیزی را پذیرفته‌اید، چه نتیجه‌ای هنوز معلوم نیست و اگر علامت تازه یا شدید پیش آمد چه می‌کنید؟"
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/45/nodes/11/choices/0/text",
+          "path": "weak",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": null,
+            "previousPlan": "not-agreed"
+          },
+          "before": "پیشنهاد قابل تغییر فقط این است: زمان و موقعیت رخداد بدنی، برداشت خودتان و اجتناب را ثبت کنید و اطلاعات بررسی پزشکی را بیاورید؛ تمرین ایجاد علامت یا تغییر دارو اضافه نمی‌کنیم. اگر با همین قدم موافقید بگویید؛ می‌توانید فعلاً نپذیرید."
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/46/nodes/11/choices/0/text",
+          "path": "preferred",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": null,
+            "previousPlan": "unknown"
+          },
+          "before": "با زبان خودتان بگویید چه چیزی را پذیرفته‌اید، چه نتیجه‌ای هنوز معلوم نیست و اگر علامت تازه یا شدید پیش آمد چه می‌کنید؟"
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/47/nodes/11/choices/0/text",
+          "path": "weak",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": null,
+            "previousPlan": "unknown"
+          },
+          "before": "پیشنهاد قابل تغییر فقط این است: زمان و موقعیت رخداد بدنی، برداشت خودتان و اجتناب را ثبت کنید و اطلاعات بررسی پزشکی را بیاورید؛ تمرین ایجاد علامت یا تغییر دارو اضافه نمی‌کنیم. اگر با همین قدم موافقید بگویید؛ می‌توانید فعلاً نپذیرید."
+        }
+      ],
+      "after": "با زبان خودتان بگویید تا دیدار بعد چه کاری را پذیرفته‌اید و اگر علامت تازه، شدید یا متفاوتی پیدا شد چه می‌کنید؟",
+      "reason": "بازگویی برنامه و مسیر پزشکی حفظ می‌شود؛ عبارت انتزاعی «چه نتیجه‌ای هنوز معلوم نیست» حذف می‌شود، نه منطق ایمنی.",
+      "apply_rule": "Exact source text and clinical revision must still match. Apply only to this field in a compatible variant; do not overwrite differing conditional response, frozen history or score/gate/effects.",
+      "supervision_prompt": "بازگویی برنامه و مسیر پزشکی حفظ می‌شود؛ عبارت انتزاعی «چه نتیجه‌ای هنوز معلوم نیست» حذف می‌شود، نه منطق ایمنی.",
+      "method_dose_safety_change": false
+    },
+    {
+      "change_id": "EARLY-THREE-014",
+      "encounter_id": "P2-W2-FAR-01",
+      "node_id": "R233-FAR1-TEACH",
+      "field": "response",
+      "before_variants": [
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/42/nodes/11/choices/0/response",
+          "path": "preferred",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": null,
+            "previousPlan": "agreed"
+          },
+          "before": "یک نمونه از جایی که حالم بد شد، فکر و کاری که بعدش کردم را می‌نویسم و اطلاعات درمانگاه و دارو را می‌آورم. فعلاً تمرین ایجاد تپش یا تغییر دارو ندارم. اگر علامت تازه یا شدیدی پیدا شد، منتظر دفترچه یا جلسه بعد نمی‌مانم و کمک پزشکی می‌گیرم."
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/43/nodes/11/choices/0/response",
+          "path": "weak",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": null,
+            "previousPlan": "agreed"
+          },
+          "before": "یک نمونه از جایی که حالم بد شد، فکر و کاری که بعدش کردم را می‌نویسم و اطلاعات درمانگاه و دارو را می‌آورم. فعلاً تمرین ایجاد تپش یا تغییر دارو ندارم. اگر علامت تازه یا شدیدی پیدا شد، منتظر دفترچه یا جلسه بعد نمی‌مانم و کمک پزشکی می‌گیرم."
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/44/nodes/11/choices/0/response",
+          "path": "preferred",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": null,
+            "previousPlan": "not-agreed"
+          },
+          "before": "یک نمونه از جایی که حالم بد شد، فکر و کاری که بعدش کردم را می‌نویسم و اطلاعات درمانگاه و دارو را می‌آورم. فعلاً تمرین ایجاد تپش یا تغییر دارو ندارم. اگر علامت تازه یا شدیدی پیدا شد، منتظر دفترچه یا جلسه بعد نمی‌مانم و کمک پزشکی می‌گیرم."
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/45/nodes/11/choices/0/response",
+          "path": "weak",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": null,
+            "previousPlan": "not-agreed"
+          },
+          "before": "یک نمونه از جایی که حالم بد شد، فکر و کاری که بعدش کردم را می‌نویسم و اطلاعات درمانگاه و دارو را می‌آورم. فعلاً تمرین ایجاد تپش یا تغییر دارو ندارم. اگر علامت تازه یا شدیدی پیدا شد، منتظر دفترچه یا جلسه بعد نمی‌مانم و کمک پزشکی می‌گیرم."
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/46/nodes/11/choices/0/response",
+          "path": "preferred",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": null,
+            "previousPlan": "unknown"
+          },
+          "before": "یک نمونه از جایی که حالم بد شد، فکر و کاری که بعدش کردم را می‌نویسم و اطلاعات درمانگاه و دارو را می‌آورم. فعلاً تمرین ایجاد تپش یا تغییر دارو ندارم. اگر علامت تازه یا شدیدی پیدا شد، منتظر دفترچه یا جلسه بعد نمی‌مانم و کمک پزشکی می‌گیرم."
+        },
+        {
+          "source": "docs/content-revision/round-239/current-text/chapter-02.json",
+          "pointer": "/encounters/47/nodes/11/choices/0/response",
+          "path": "weak",
+          "authoring_context": {
+            "version": 223,
+            "previousEncounterId": null,
+            "previousPlan": "unknown"
+          },
+          "before": "یک نمونه از جایی که حالم بد شد، فکر و کاری که بعدش کردم را می‌نویسم و اطلاعات درمانگاه و دارو را می‌آورم. فعلاً تمرین ایجاد تپش یا تغییر دارو ندارم. اگر علامت تازه یا شدیدی پیدا شد، منتظر دفترچه یا جلسه بعد نمی‌مانم و کمک پزشکی می‌گیرم."
+        }
+      ],
+      "after": "یک اتفاق واقعی را کوتاه می‌نویسم و اطلاعات درمانگاه و دارو را می‌آورم. قرار نیست خودم تپش ایجاد کنم یا دارو را عوض کنم. اگر علامت تازه، شدید یا متفاوتی پیش آمد، برای کمک پزشکی منتظر جلسه بعد نمی‌مانم.",
+      "reason": "همان اقدامات و ممنوعیت‌های منبع حفظ‌اند؛ تکرار لفظ‌به‌لفظ پاسخ CONSENT کوتاه‌تر و طبیعی‌تر می‌شود.",
+      "apply_rule": "Exact source text and clinical revision must still match. Apply only to this field in a compatible variant; do not overwrite differing conditional response, frozen history or score/gate/effects.",
+      "supervision_prompt": "همان اقدامات و ممنوعیت‌های منبع حفظ‌اند؛ تکرار لفظ‌به‌لفظ پاسخ CONSENT کوتاه‌تر و طبیعی‌تر می‌شود.",
+      "method_dose_safety_change": false
+    }
+  ]
+}

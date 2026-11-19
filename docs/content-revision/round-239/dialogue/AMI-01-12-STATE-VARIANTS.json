@@ -1,0 +1,210 @@
+{
+  "revision": "r239-draft",
+  "client": "P9-NEW-01",
+  "source": "AMIRREZA-CONTACTS-01-12-V1.md / R226 conditional overlay",
+  "status": "authoring_conditions_not_runtime_code",
+  "unmatched_state_policy": "Do not show default outcome-bearing reply; ask status and leave undisclosed fact unknown.",
+  "variants": [
+    {
+      "node_id": "AMI05-N2",
+      "choice_id": "A",
+      "entry_guard": "in_session_roleplay.actual_completed != true",
+      "therapist": "وقتی پیشنهاد تمرین را مطرح کردم، چه نگرانی‌ای برایتان پیش آمد؟",
+      "client": "می‌ترسیدم اگر جمله‌ام کامل نشود، قضاوتم کنید.",
+      "record_policy": "Record fear about proposed practice, not observed therapist reaction during practice."
+    },
+    {
+      "node_id": "AMI05-N2",
+      "choice_id": "B",
+      "entry_guard": "in_session_roleplay.actual_completed != true",
+      "therapist": "پس این تمرین نشان داد ترستان بی‌منطق بوده است.",
+      "client": "هنوز جمله را تمرین نکرده‌ام؛ از کجا می‌گویید ترسم بی‌منطق بود؟",
+      "record_policy": "No new clinical fact or dose inferred; preserve original branch effect."
+    },
+    {
+      "node_id": "AMI05-N2",
+      "choice_id": "C",
+      "entry_guard": "in_session_roleplay.actual_completed != true",
+      "therapist": "دوست دارید اول جمله را بنویسید، یا فعلاً درباره نگرانی از گفتنش حرف بزنیم؟",
+      "client": "فعلاً درباره نگرانی حرف بزنیم.",
+      "record_policy": "No new clinical fact or dose inferred; preserve original branch effect."
+    },
+    {
+      "node_id": "AMI06-N1",
+      "choice_id": "A",
+      "entry_guard": "chosen_step.status == agreed_not_done",
+      "therapist": "بین تصمیم به گفتن آن جمله و زمانی که منصرف شدید، چه اتفاقی افتاد؟",
+      "client": "وقتی خواستم بگویم، افراد بیشتری آمدند و منصرف شدم.",
+      "record_policy": "Record reported crowd barrier; no colleague response."
+    },
+    {
+      "node_id": "AMI06-N1",
+      "choice_id": "B",
+      "entry_guard": "chosen_step.status == agreed_not_done",
+      "therapist": "پس همان پاسخ مثبت نشان می‌دهد دیگر مشکلی ندارید.",
+      "client": "هنوز چیزی نگفتم؛ نمی‌دانیم همکارم چه فکری می‌کند.",
+      "record_policy": "No new clinical fact or dose inferred; preserve original branch effect."
+    },
+    {
+      "node_id": "AMI06-N1",
+      "choice_id": "C",
+      "entry_guard": "chosen_step.status == not_agreed",
+      "therapist": "اگر آن قدم انجام نشد، می‌توانیم مانعش را بررسی کنیم. چه چیزی سخت بود؟",
+      "client": "هنوز آن قدم را قبول نکرده بودم. اول می‌خواهم درباره ترسم از مخالفت با شما حرف بزنم.",
+      "record_policy": "Not agreeing is not homework failure; preserve patient correction."
+    },
+    {
+      "node_id": "AMI06-N2",
+      "choice_id": "A",
+      "entry_guard": "chosen_step.status in [agreed_not_done,not_agreed,considering]",
+      "therapist": "درباره پیش‌بینی شما پیش از گفتن چه می‌دانیم؟ کدام قسمت هنوز در عمل امتحان نشده؟",
+      "client": "می‌دانیم از قضاوت می‌ترسیدم؛ واکنش واقعی همکارم را هنوز نمی‌دانیم.",
+      "record_policy": "No new clinical fact or dose inferred; preserve original branch effect."
+    },
+    {
+      "node_id": "AMI06-N2",
+      "choice_id": "B",
+      "entry_guard": "chosen_step.status == agreed_not_done",
+      "therapist": "اگر هنوز تردید دارید، شاید آن تمرین فایده‌ای نداشته است.",
+      "client": "هنوز آن جمله را بیرون نگفتم؛ می‌خواهم بفهمیم چه چیزی جلویم را گرفت.",
+      "record_policy": "No new clinical fact or dose inferred; preserve original branch effect."
+    },
+    {
+      "node_id": "AMI06-N2",
+      "choice_id": "C",
+      "entry_guard": "chosen_step.status == agreed_not_done",
+      "therapist": "از جایی که متوقف شدید، چه چیزی درباره کمک موردنیازتان فهمیدیم؟",
+      "client": "برای شروع به موقعیت خلوت‌تر و قدم کوچک‌تری نیاز دارم؛ اگر خودم انتخابش کنم.",
+      "record_policy": "No new clinical fact or dose inferred; preserve original branch effect."
+    },
+    {
+      "node_id": "AMI06-N3",
+      "choice_id": "A",
+      "entry_guard": "outside_experience.actual_completed != true",
+      "therapist": "دوست دارید آن قدم را کوچک‌تر کنیم، یا فعلاً روی نگرانی پیش از شروع کار کنیم؟",
+      "client": "فعلاً روی نگرانی پیش از شروع کار کنیم.",
+      "record_policy": "No new clinical fact or dose inferred; preserve original branch effect."
+    },
+    {
+      "node_id": "AMI08-N1",
+      "choice_id": "A",
+      "entry_guard": "rupture.actual_reported == false",
+      "therapist": "الان از اتفاقی که بین ما افتاده حرف می‌زنید، یا می‌خواهید برای مواقعی که پیشنهادی مناسب شما نیست راه گفتنش روشن باشد؟",
+      "client": "می‌خواهم بدانم اگر پیشنهادی مناسبم نبود می‌توانم بگویم.",
+      "record_policy": "Prospective permission discussion, not prior rupture or repair."
+    },
+    {
+      "node_id": "AMI08-N1",
+      "choice_id": "B",
+      "entry_guard": "rupture.actual_reported == false",
+      "therapist": "وقتی قبلاً درباره آن توافق کرده بودیم، بهتر بود مخالفت نکنید.",
+      "client": "توافق قبلی را زیر پا نگذاشته‌ام؛ می‌پرسم اگر چیزی مناسب نبود می‌توانم بگویم؟",
+      "record_policy": "No new clinical fact or dose inferred; preserve original branch effect."
+    },
+    {
+      "node_id": "AMI08-N2",
+      "choice_id": "A",
+      "entry_guard": "rupture.actual_reported == false",
+      "therapist": "اگر پیشنهادی برایتان بزرگ یا نامناسب بود، می‌توانیم اندازه یا شکلش را با هم عوض کنیم. درباره این امکان چه نظری دارید؟",
+      "client": "برایم مهم است بتوانم بگویم چیزی مناسبم نیست.",
+      "record_policy": "Authored prospective response only; not evidence of repaired alliance."
+    },
+    {
+      "node_id": "AMI09-OPEN",
+      "choice_id": "cue",
+      "entry_guard": "work_progress.evidence_exists == false",
+      "therapist": "این هفته در کار و رابطه‌ها چه گذشت؟ کدام موضوع را امروز مهم‌تر می‌دانید؟",
+      "client": "در کار هنوز گفتن نظرم سخت است. درباره دعوت دوستم هم می‌ترسم مزاحمش شوم؛ می‌خواهم ببینیم این دو موقعیت چه فرقی دارند.",
+      "record_policy": "No new clinical fact or dose inferred; preserve original branch effect."
+    },
+    {
+      "node_id": "AMI09-OPEN",
+      "choice_id": "cue",
+      "entry_guard": "work_progress.evidence_exists == true",
+      "therapist": "این هفته چطور گذشت؟ اگر مایل باشید، تجربه کاری و موضوع دعوت دوستتان را هم کنار هم مرور کنیم.",
+      "client": "در کار کمی راحت‌تر شده‌ام؛ اما برای دعوت دوستم هنوز فکر می‌کنم مزاحمش می‌شوم.",
+      "record_policy": "Use only actual work progress evidence; cite record in notes."
+    },
+    {
+      "node_id": "AMI10-N1",
+      "choice_id": "A",
+      "entry_guard": "invitation.status == agreed_not_done",
+      "therapist": "در مورد قدمی که انتخاب کرده بودید چه اتفاقی افتاد؟ اگر از گفتنش به من هم نگرانی دارید، درباره آن حرف بزنیم.",
+      "client": "فکر کردم اگر انجامش نداده باشم، شما هم قضاوتم می‌کنید.",
+      "record_policy": "No new clinical fact or dose inferred; preserve original branch effect."
+    },
+    {
+      "node_id": "AMI10-N1",
+      "choice_id": "A",
+      "entry_guard": "invitation.status == done_and_actual_reply_recorded",
+      "therapist": "در مورد دعوتی که مطرح کردید چه اتفاقی افتاد؟ خودتان آن پاسخ را چطور فهمیدید؟",
+      "client": "دعوت را مطرح کردم؛ گفت این هفته نمی‌تواند و زمان دیگری پیشنهاد کرد.",
+      "record_policy": "Use only source-authored occurred event. No response invented from done checkbox alone."
+    },
+    {
+      "node_id": "AMI10-N1",
+      "choice_id": "A",
+      "entry_guard": "invitation.status in [not_agreed,considering]",
+      "therapist": "درباره دعوتی که صحبت کرده بودیم، تصمیم شما به کجا رسید؟",
+      "client": "هنوز دعوت را انتخاب نکرده بودم؛ قرار بود درباره‌اش بیشتر حرف بزنیم.",
+      "record_policy": "No new clinical fact or dose inferred; preserve original branch effect."
+    },
+    {
+      "node_id": "AMI10-N1",
+      "choice_id": "C",
+      "entry_guard": "invitation.status != done_and_actual_reply_recorded",
+      "therapist": "گفتید دعوت را مطرح کردید و زمان دیگری پیشنهاد شد. از آن پاسخ چه برداشتی داشتید؟",
+      "client": "هنوز دعوتی نکرده‌ام؛ پاسخی وجود ندارد که بررسی کنیم.",
+      "record_policy": "Patient correction of therapist state mismatch; no friend reply."
+    },
+    {
+      "node_id": "AMI10-N2",
+      "choice_id": "A",
+      "entry_guard": "invitation.status == done_and_actual_reply_recorded",
+      "therapist": "حالا که پاسخ واقعی را داریم، می‌خواهید درباره زمان پیشنهادی فکر کنید یا موضوع دیگری مهم‌تر است؟",
+      "client": "اول ببینم آن زمان برای خودم مناسب است؛ لازم نیست برای راضی‌کردنش فوری قبول کنم.",
+      "record_policy": "No new clinical fact or dose inferred; preserve original branch effect."
+    },
+    {
+      "node_id": "AMI10-N3",
+      "choice_id": "C",
+      "entry_guard": "new_mood_or_function_decline.disclosed == false",
+      "therapist": "اگر تغییری در حالتان یا کارهای روزمره پیش آمده، پیش از زیاد کردن تمرین‌ها آن را بررسی کنیم. این هفته تغییری بوده که هنوز نگفته باشید؟",
+      "client": "تغییر تازه‌ای در حالم حس نکرده‌ام؛ هنوز همین گفتن خواسته برایم سخت است.",
+      "record_policy": "No new symptom inferred from clinician asking; current safety logic unchanged."
+    },
+    {
+      "node_id": "AMI10-N3",
+      "choice_id": "C",
+      "entry_guard": "new_mood_or_function_decline.disclosed == true",
+      "therapist": "گفتید حالتان یا کارهای روزمره هم تغییر کرده است. پیش از اضافه کردن تمرین، همان تغییر را دقیق‌تر بررسی کنیم.",
+      "client": "این موضوع را هم می‌خواهم بگویم.",
+      "record_policy": "Exact current disclosed change must be available. Details not supplied by this reply; existing assessment/safety branch applies."
+    },
+    {
+      "node_id": "AMI11-N1",
+      "choice_id": "A",
+      "entry_guard": "rupture.actual_reported == true and expression_of_need.actual_recorded == true",
+      "therapist": "در چه موقعیتی توانستید خواسته‌تان را بگویید و کجا هنوز سخت است؟",
+      "client": "اینجا گفتم تمرین برایم بزرگ است؛ بیرون هنوز کمتر خواسته‌ام را می‌گویم.",
+      "record_policy": "Requires actual statement about oversized practice, not hypothetical permission discussion."
+    },
+    {
+      "node_id": "AMI11-N1",
+      "choice_id": "A",
+      "entry_guard": "expression_of_need.actual_recorded == true and rupture.actual_reported != true",
+      "therapist": "یک نمونه واقعی از گفتن خواسته‌تان را مرور کنیم. کجا هنوز مانع دارید؟",
+      "client": "{{actual_client_choice_quote}}",
+      "record_policy": "Only exact recorded client quote with date; missing quote must route no_evidence. Placeholder is not publishable prose."
+    },
+    {
+      "node_id": "AMI11-N1",
+      "choice_id": "A",
+      "entry_guard": "expression_of_need.actual_recorded != true",
+      "therapist": "آیا نمونه روشنی از گفتن خواسته‌تان دارید؟ اگر نه، همان دشواری باقی‌مانده را بررسی کنیم.",
+      "client": "نمونه روشنی ندارم؛ هنوز پیش از گفتنش عقب می‌کشم.",
+      "record_policy": "No new clinical fact or dose inferred; preserve original branch effect."
+    }
+  ],
+  "priority": "Specific guard replaces matching base choice before display; not appended after closing."
+}

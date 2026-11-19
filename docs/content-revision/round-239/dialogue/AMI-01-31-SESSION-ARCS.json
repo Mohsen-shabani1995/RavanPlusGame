@@ -1,0 +1,971 @@
+{
+  "revision": "r239-draft",
+  "status": "authored_scene_sequence_not_runtime_or_validation",
+  "case_id": "P9-NEW-01",
+  "display_minutes": 45,
+  "dose_policy": "Display value does not change historical budgets or prove received dose; method/duration conflicts remain separate.",
+  "source_constraints": "../sources/SOURCE-CONSTRAINTS.json / G01-G12, P9-NEW-01",
+  "arcs": [
+    {
+      "contact_template_number": 1,
+      "goal": "شنیدن دلیل مراجعه و هدف پیش از فرض تشخیصی",
+      "opening_therapist": "امیررضا، می‌خواهم اول خودتان بگویید چه چیزی شما را به اینجا آورده است.",
+      "opening_response": "Use matching authored cue/current report. The open check-in does not force a new symptom or improvement.",
+      "review_gate": "Read actual last contact, disclosure, chosen/not chosen step, reported execution and previous case-specific SUP. If absent, clarify; do not recite a fictitious prior session.",
+      "bridge_to_clinical_work": "از موقعیتی که خودتان انتخاب کردید شروع می‌کنیم؛ بعد می‌بینیم این دشواری از چه زمانی و در کجاها بوده.",
+      "work_nodes": [
+        "AMI01-N1",
+        "AMI01-N2",
+        "AMI01-N3"
+      ],
+      "node_traversal": "Each node once in authored sequence; one selected option and its matching reply. Variant replaces base before display; no replayed opening after N3.",
+      "closing_therapist": "امروز بیشتر درباره خواسته و تجربه‌تان شناخت پیدا کردیم. کدام بخش از برداشت من نیاز به اصلاح دارد؟",
+      "closing_response_policy": "Client reflection/choice must be the explicit current branch response. Asking for explanation, silence, politeness or considering never becomes agreement. Clarify unresolved choice without reopening all earlier questions.",
+      "record_contents": [
+        "reported/observed current evidence with source",
+        "provisional formulation and genuine unknowns",
+        "actually performed component and client response",
+        "explicit next-step choice or refusal/considering",
+        "real follow-up due and responsible party if needed",
+        "case-specific SUP note preserved across chapters"
+      ],
+      "supervision": {
+        "question": "در اولین دیدار، چه داده‌ای از خود امیررضا گرفتی و کدام برداشت هنوز فقط فرضیه است؟",
+        "clinical_rationale": "کم‌حرفی یا یک مثال کاری تشخیص شخصیت نیست. خواستن رابطه، استثناها و آغاز/گستره الگو باید جدا دیده شوند.",
+        "presentation": "First show exact frozen source question, chosen therapist text and matching client reply. Explain only the corresponding issue or strength; show suitable alternative from same node; conclude with case-specific next review.",
+        "no_error_path": "Discuss an appropriate choice and remaining uncertainty; do not require a fabricated mistake.",
+        "note_owner": "P9-NEW-01; retain previous versions and authored feedback provenance."
+      }
+    },
+    {
+      "contact_template_number": 2,
+      "goal": "شناخت گستره و استثنا، افتراق و ابزار مناسب",
+      "opening_therapist": "سلام امیررضا. این فاصله چطور گذشت؟ موضوع مهمی هست که پیش از ادامه شناختن این نگرانی بخواهید بگویید؟",
+      "opening_response": "Use matching authored cue/current report. The open check-in does not force a new symptom or improvement.",
+      "review_gate": "Read actual last contact, disclosure, chosen/not chosen step, reported execution and previous case-specific SUP. If absent, clarify; do not recite a fictitious prior session.",
+      "bridge_to_clinical_work": "رابطه‌ای که در آن راحت‌تر هستید برای شناخت الگو مهم است؛ از آن نتیجه نمی‌گیریم بقیه دشواری‌ها وجود ندارند.",
+      "work_nodes": [
+        "AMI02-N1",
+        "AMI02-N2",
+        "AMI02-N3"
+      ],
+      "node_traversal": "Each node once in authored sequence; one selected option and its matching reply. Variant replaces base before display; no replayed opening after N3.",
+      "closing_therapist": "چه چیزهایی درباره الگو روشن‌تر شد و کدام بخش هنوز برای خودتان یا من نیاز به پرسیدن دارد؟",
+      "closing_response_policy": "Client reflection/choice must be the explicit current branch response. Asking for explanation, silence, politeness or considering never becomes agreement. Clarify unresolved choice without reopening all earlier questions.",
+      "record_contents": [
+        "reported/observed current evidence with source",
+        "provisional formulation and genuine unknowns",
+        "actually performed component and client response",
+        "explicit next-step choice or refusal/considering",
+        "real follow-up due and responsible party if needed",
+        "case-specific SUP note preserved across chapters"
+      ],
+      "supervision": {
+        "question": "کدام پاسخ درباره محیط است و کدام حوزه افتراقی هنوز جواب ندارد؟",
+        "clinical_rationale": "جواب درباره محیط سخت‌گیر، پاسخ خلق یا اضطراب اجتماعی نیست. نمره یک فرم هم جای ارزیابی چندزمینه‌ای را نمی‌گیرد.",
+        "presentation": "First show exact frozen source question, chosen therapist text and matching client reply. Explain only the corresponding issue or strength; show suitable alternative from same node; conclude with case-specific next review.",
+        "no_error_path": "Discuss an appropriate choice and remaining uncertainty; do not require a fabricated mistake.",
+        "note_owner": "P9-NEW-01; retain previous versions and authored feedback provenance."
+      }
+    },
+    {
+      "contact_template_number": 3,
+      "goal": "صورت‌بندی مشترک و قابل اصلاح",
+      "opening_therapist": "امیررضا، هفته‌تان چطور بود؟ امروز دوست دارم ببینیم توضیحی که از این دشواری ساخته‌ایم چقدر به تجربه شما می‌خورد.",
+      "opening_response": "Use matching authored cue/current report. The open check-in does not force a new symptom or improvement.",
+      "review_gate": "Read actual last contact, disclosure, chosen/not chosen step, reported execution and previous case-specific SUP. If absent, clarify; do not recite a fictitious prior session.",
+      "bridge_to_clinical_work": "می‌توانیم انتظار شما از واکنش دیگران، کاری که بعد می‌کنید و نتیجه‌اش را کنار هم ببینیم؛ هر جا نمی‌خواند اصلاحش کنید.",
+      "work_nodes": [
+        "AMI03-N1",
+        "AMI03-N2",
+        "AMI03-N3"
+      ],
+      "node_traversal": "Each node once in authored sequence; one selected option and its matching reply. Variant replaces base before display; no replayed opening after N3.",
+      "closing_therapist": "از توضیح امروز کدام قسمت برایتان درست بود و کدام را متفاوت می‌بینید؟ پیش از انتخاب تمرین همان را روشن کنیم.",
+      "closing_response_policy": "Client reflection/choice must be the explicit current branch response. Asking for explanation, silence, politeness or considering never becomes agreement. Clarify unresolved choice without reopening all earlier questions.",
+      "record_contents": [
+        "reported/observed current evidence with source",
+        "provisional formulation and genuine unknowns",
+        "actually performed component and client response",
+        "explicit next-step choice or refusal/considering",
+        "real follow-up due and responsible party if needed",
+        "case-specific SUP note preserved across chapters"
+      ],
+      "supervision": {
+        "question": "صورت‌بندی چگونه با اصلاح مراجع تغییر کرد؟",
+        "clinical_rationale": "هدف، توضیح مشترک است؛ مخالفت مراجع فقدان بینش نیست. از ترس شناخته‌شدن، خاطره کودکی یا علت قطعی نساز.",
+        "presentation": "First show exact frozen source question, chosen therapist text and matching client reply. Explain only the corresponding issue or strength; show suitable alternative from same node; conclude with case-specific next review.",
+        "no_error_path": "Discuss an appropriate choice and remaining uncertainty; do not require a fabricated mistake.",
+        "note_owner": "P9-NEW-01; retain previous versions and authored feedback provenance."
+      }
+    },
+    {
+      "contact_template_number": 4,
+      "goal": "انتخاب واقعی گام و معیار مشاهده",
+      "opening_therapist": "سلام امیررضا. این هفته چه چیزی برایتان برجسته بود؟ برای برنامه امروز می‌خواهم انتخاب خودتان روشن باشد.",
+      "opening_response": "Use matching authored cue/current report. The open check-in does not force a new symptom or improvement.",
+      "review_gate": "Read actual last contact, disclosure, chosen/not chosen step, reported execution and previous case-specific SUP. If absent, clarify; do not recite a fictitious prior session.",
+      "bridge_to_clinical_work": "موافقت برای راضی کردن من کافی نیست؛ اندازه و معنای قدم باید برای خودتان قابل انتخاب باشد.",
+      "work_nodes": [
+        "AMI04-N1",
+        "AMI04-N2",
+        "AMI04-N3"
+      ],
+      "node_traversal": "Each node once in authored sequence; one selected option and its matching reply. Variant replaces base before display; no replayed opening after N3.",
+      "closing_therapist": "کدام قدم را انتخاب می‌کنید، یا چه چیزی هنوز باید قبل از تصمیم روشن شود؟",
+      "closing_response_policy": "Client reflection/choice must be the explicit current branch response. Asking for explanation, silence, politeness or considering never becomes agreement. Clarify unresolved choice without reopening all earlier questions.",
+      "record_contents": [
+        "reported/observed current evidence with source",
+        "provisional formulation and genuine unknowns",
+        "actually performed component and client response",
+        "explicit next-step choice or refusal/considering",
+        "real follow-up due and responsible party if needed",
+        "case-specific SUP note preserved across chapters"
+      ],
+      "supervision": {
+        "question": "کدام گفته مراجع انتخاب واقعی را نشان می‌دهد و کدام فقط تردید یا ادب است؟",
+        "clinical_rationale": "«هرچه شما بگویید» رضایت روشن نیست. معیار یادگیری را از تعریف دیگران جدا کن؛ شرایط واقعی روش و صلاحیت همچنان لازم‌اند.",
+        "presentation": "First show exact frozen source question, chosen therapist text and matching client reply. Explain only the corresponding issue or strength; show suitable alternative from same node; conclude with case-specific next review.",
+        "no_error_path": "Discuss an appropriate choice and remaining uncertainty; do not require a fabricated mistake.",
+        "note_owner": "P9-NEW-01; retain previous versions and authored feedback provenance."
+      }
+    },
+    {
+      "contact_template_number": 5,
+      "goal": "تمرین اختیاری بیان ترجیح",
+      "opening_therapist": "سلام امیررضا. از این فاصله بگویید؛ پیش از تمرین، چه چیزی لازم است شنیده شود؟",
+      "opening_response": "Use matching authored cue/current report. The open check-in does not force a new symptom or improvement.",
+      "review_gate": "Read actual last contact, disclosure, chosen/not chosen step, reported execution and previous case-specific SUP. If absent, clarify; do not recite a fictitious prior session.",
+      "bridge_to_clinical_work": "اگر برای تمرین موافق بودید، تجربه همان تمرین را بررسی می‌کنیم؛ اگر نه، درباره نگرانی از آن حرف می‌زنیم.",
+      "work_nodes": [
+        "AMI05-N1",
+        "AMI05-N2",
+        "AMI05-N3"
+      ],
+      "node_traversal": "Each node once in authored sequence; one selected option and its matching reply. Variant replaces base before display; no replayed opening after N3.",
+      "closing_therapist": "برای ادامه، تمرین بیرون را انتخاب می‌کنید یا آماده‌سازی بیشتری لازم دارید؟ برنامه را در همان اندازه‌ای که انتخاب کرده‌اید بنویسیم.",
+      "closing_response_policy": "Client reflection/choice must be the explicit current branch response. Asking for explanation, silence, politeness or considering never becomes agreement. Clarify unresolved choice without reopening all earlier questions.",
+      "record_contents": [
+        "reported/observed current evidence with source",
+        "provisional formulation and genuine unknowns",
+        "actually performed component and client response",
+        "explicit next-step choice or refusal/considering",
+        "real follow-up due and responsible party if needed",
+        "case-specific SUP note preserved across chapters"
+      ],
+      "supervision": {
+        "question": "تمرین واقعاً انجام شد یا فقط پیشنهاد داده شد؟",
+        "clinical_rationale": "حرف زدن درباره تمرین، مشاهده مهارت نیست. تجربه اتاق را به همه محیط‌ها تعمیم نده و مخالفت را راه بسته حساب نکن.",
+        "presentation": "First show exact frozen source question, chosen therapist text and matching client reply. Explain only the corresponding issue or strength; show suitable alternative from same node; conclude with case-specific next review.",
+        "no_error_path": "Discuss an appropriate choice and remaining uncertainty; do not require a fabricated mistake.",
+        "note_owner": "P9-NEW-01; retain previous versions and authored feedback provenance."
+      }
+    },
+    {
+      "contact_template_number": 6,
+      "goal": "جداکردن پاسخ واقعی و تفسیر؛ بررسی مانع",
+      "opening_therapist": "امیررضا، این هفته چطور گذشت؟ درباره موضوعی که انتخاب کرده بودید چه اتفاقی افتاد یا چه چیزی مانع شد؟",
+      "opening_response": "Use matching authored cue/current report. The open check-in does not force a new symptom or improvement.",
+      "review_gate": "Read actual last contact, disclosure, chosen/not chosen step, reported execution and previous case-specific SUP. If absent, clarify; do not recite a fictitious prior session.",
+      "bridge_to_clinical_work": "اول روشن می‌کنیم چه کاری واقعاً انجام شد؛ بعد می‌شود درباره واکنش یا پیش‌بینی صحبت کرد.",
+      "work_nodes": [
+        "AMI06-N1",
+        "AMI06-N2",
+        "AMI06-N3"
+      ],
+      "node_traversal": "Each node once in authored sequence; one selected option and its matching reply. Variant replaces base before display; no replayed opening after N3.",
+      "closing_therapist": "از این مرور چه چیزی برای قدم بعد مهم شد؟ آیا همان هدف را در اندازه دیگری می‌خواهید یا فعلاً موضوع پیش از شروع مهم‌تر است؟",
+      "closing_response_policy": "Client reflection/choice must be the explicit current branch response. Asking for explanation, silence, politeness or considering never becomes agreement. Clarify unresolved choice without reopening all earlier questions.",
+      "record_contents": [
+        "reported/observed current evidence with source",
+        "provisional formulation and genuine unknowns",
+        "actually performed component and client response",
+        "explicit next-step choice or refusal/considering",
+        "real follow-up due and responsible party if needed",
+        "case-specific SUP note preserved across chapters"
+      ],
+      "supervision": {
+        "question": "قبل از تفسیر واکنش همکار، چه شاهدی از وقوع گفتگو داری؟",
+        "clinical_rationale": "اگر جمله گفته نشده، نظر همکار هنوز معلوم نیست. مانع جمع شلوغ را از نپذیرفتن قدم و ترس مخالفت با درمانگر جدا کن.",
+        "presentation": "First show exact frozen source question, chosen therapist text and matching client reply. Explain only the corresponding issue or strength; show suitable alternative from same node; conclude with case-specific next review.",
+        "no_error_path": "Discuss an appropriate choice and remaining uncertainty; do not require a fabricated mistake.",
+        "note_owner": "P9-NEW-01; retain previous versions and authored feedback provenance."
+      }
+    },
+    {
+      "contact_template_number": 7,
+      "goal": "درخواست روشن بدون اجبار به پذیرش",
+      "opening_therapist": "سلام امیررضا. این فاصله در بیان خواسته چه تجربه‌ای داشتید؟ از همان موضوعی شروع کنیم که برایتان مهم‌تر است.",
+      "opening_response": "Use matching authored cue/current report. The open check-in does not force a new symptom or improvement.",
+      "review_gate": "Read actual last contact, disclosure, chosen/not chosen step, reported execution and previous case-specific SUP. If absent, clarify; do not recite a fictitious prior session.",
+      "bridge_to_clinical_work": "روشن گفتن درخواست و پاسخ دیگری دو چیز جدا هستند؛ می‌شود خواسته داشت و امکان نه شنیدن هم باقی بماند.",
+      "work_nodes": [
+        "AMI07-N1",
+        "AMI07-N2",
+        "AMI07-N3"
+      ],
+      "node_traversal": "Each node once in authored sequence; one selected option and its matching reply. Variant replaces base before display; no replayed opening after N3.",
+      "closing_therapist": "برای ادامه، همان درخواست کوچک را انتخاب می‌کنید یا هدف دیگری مناسب‌تر است؟ پاسخ واقعی را بعد از وقوع بررسی می‌کنیم.",
+      "closing_response_policy": "Client reflection/choice must be the explicit current branch response. Asking for explanation, silence, politeness or considering never becomes agreement. Clarify unresolved choice without reopening all earlier questions.",
+      "record_contents": [
+        "reported/observed current evidence with source",
+        "provisional formulation and genuine unknowns",
+        "actually performed component and client response",
+        "explicit next-step choice or refusal/considering",
+        "real follow-up due and responsible party if needed",
+        "case-specific SUP note preserved across chapters"
+      ],
+      "supervision": {
+        "question": "آیا معیار انتخاب تو بیان محترمانه درخواست بود یا وادارکردن دیگری به پذیرش؟",
+        "clinical_rationale": "جرئت‌مندی تضمین موافقت دیگران نیست. ناراحتی از نه را می‌شنویم و راه جایگزین را با هدف خود فرد تنظیم می‌کنیم.",
+        "presentation": "First show exact frozen source question, chosen therapist text and matching client reply. Explain only the corresponding issue or strength; show suitable alternative from same node; conclude with case-specific next review.",
+        "no_error_path": "Discuss an appropriate choice and remaining uncertainty; do not require a fabricated mistake.",
+        "note_owner": "P9-NEW-01; retain previous versions and authored feedback provenance."
+      }
+    },
+    {
+      "contact_template_number": 8,
+      "goal": "بازخورد درباره رابطه و سرعت کار",
+      "opening_therapist": "امیررضا، این هفته چطور بود؟ امروز برای نظر شما درباره اندازه و سرعت کارمان هم وقت می‌گذاریم.",
+      "opening_response": "Use matching authored cue/current report. The open check-in does not force a new symptom or improvement.",
+      "review_gate": "Read actual last contact, disclosure, chosen/not chosen step, reported execution and previous case-specific SUP. If absent, clarify; do not recite a fictitious prior session.",
+      "bridge_to_clinical_work": "اول روشن کنیم این یک تجربه واقعی از کارمان بوده یا می‌خواهید راه گفتن چنین چیزی در آینده روشن باشد.",
+      "work_nodes": [
+        "AMI08-N1",
+        "AMI08-N2",
+        "AMI08-N3"
+      ],
+      "node_traversal": "Each node once in authored sequence; one selected option and its matching reply. Variant replaces base before display; no replayed opening after N3.",
+      "closing_therapist": "چه تغییری در شیوه کارمان را می‌خواهید امتحان کنیم؟ بعد از تجربه‌اش دوباره از خودتان می‌پرسم چقدر کمک کرده است.",
+      "closing_response_policy": "Client reflection/choice must be the explicit current branch response. Asking for explanation, silence, politeness or considering never becomes agreement. Clarify unresolved choice without reopening all earlier questions.",
+      "record_contents": [
+        "reported/observed current evidence with source",
+        "provisional formulation and genuine unknowns",
+        "actually performed component and client response",
+        "explicit next-step choice or refusal/considering",
+        "real follow-up due and responsible party if needed",
+        "case-specific SUP note preserved across chapters"
+      ],
+      "supervision": {
+        "question": "مراجع گسست واقعی گفت یا فقط درباره حق مخالفت پرسید؟",
+        "clinical_rationale": "بحث پیشگیرانه را ترمیم انجام‌شده ننویس. پذیرفتن سهم درمانگر یا تغییر برنامه هم بدون بازخورد بعدی اثربخشی ترمیم را ثابت نمی‌کند.",
+        "presentation": "First show exact frozen source question, chosen therapist text and matching client reply. Explain only the corresponding issue or strength; show suitable alternative from same node; conclude with case-specific next review.",
+        "no_error_path": "Discuss an appropriate choice and remaining uncertainty; do not require a fabricated mistake.",
+        "note_owner": "P9-NEW-01; retain previous versions and authored feedback provenance."
+      }
+    },
+    {
+      "contact_template_number": 9,
+      "goal": "انتقال انتخابی از کار به دوستی",
+      "opening_therapist": "سلام امیررضا. در این فاصله کدام موقعیت برایتان مهم‌تر بود؟ اگر مایلید، تفاوت کار و دعوت دوستتان را مرور کنیم.",
+      "opening_response": "Use matching authored cue/current report. The open check-in does not force a new symptom or improvement.",
+      "review_gate": "Read actual last contact, disclosure, chosen/not chosen step, reported execution and previous case-specific SUP. If absent, clarify; do not recite a fictitious prior session.",
+      "bridge_to_clinical_work": "رابطه شخصی ممکن است معنای دیگری داشته باشد؛ یادگیری یک محیط خودکار به محیط دیگر منتقل نمی‌شود.",
+      "work_nodes": [
+        "AMI09-N1",
+        "AMI09-N2",
+        "AMI09-N3"
+      ],
+      "node_traversal": "Each node once in authored sequence; one selected option and its matching reply. Variant replaces base before display; no replayed opening after N3.",
+      "closing_therapist": "دعوت را انتخاب می‌کنید، می‌خواهید اندازه‌اش عوض شود، یا فعلاً می‌خواهید بیشتر درباره نگرانی حرف بزنیم؟",
+      "closing_response_policy": "Client reflection/choice must be the explicit current branch response. Asking for explanation, silence, politeness or considering never becomes agreement. Clarify unresolved choice without reopening all earlier questions.",
+      "record_contents": [
+        "reported/observed current evidence with source",
+        "provisional formulation and genuine unknowns",
+        "actually performed component and client response",
+        "explicit next-step choice or refusal/considering",
+        "real follow-up due and responsible party if needed",
+        "case-specific SUP note preserved across chapters"
+      ],
+      "supervision": {
+        "question": "چه چیزی از موقعیت کاری قابل استفاده است و چه چیزی هنوز در رابطه دوستانه امتحان نشده؟",
+        "clinical_rationale": "پاسخ دوست را از پیش مثبت یا منفی ننویس. انتخاب هدف، انجام دعوت و نتیجه سه رویداد جدا هستند.",
+        "presentation": "First show exact frozen source question, chosen therapist text and matching client reply. Explain only the corresponding issue or strength; show suitable alternative from same node; conclude with case-specific next review.",
+        "no_error_path": "Discuss an appropriate choice and remaining uncertainty; do not require a fabricated mistake.",
+        "note_owner": "P9-NEW-01; retain previous versions and authored feedback provenance."
+      }
+    },
+    {
+      "contact_template_number": 10,
+      "goal": "پیگیری اجرا، عدم اجرا یا عدم توافق",
+      "opening_therapist": "سلام امیررضا. این هفته چه گذشت؟ درباره دعوتی که صحبت کرده بودیم، تصمیم و تجربه خودتان به کجا رسید؟",
+      "opening_response": "Use matching authored cue/current report. The open check-in does not force a new symptom or improvement.",
+      "review_gate": "Read actual last contact, disclosure, chosen/not chosen step, reported execution and previous case-specific SUP. If absent, clarify; do not recite a fictitious prior session.",
+      "bridge_to_clinical_work": "انجام ندادن را با انتخاب نکردن یکی نمی‌گیریم؛ اگر انجام شده، پاسخ واقعی را بررسی می‌کنیم.",
+      "work_nodes": [
+        "AMI10-N1",
+        "AMI10-N2",
+        "AMI10-N3"
+      ],
+      "node_traversal": "Each node once in authored sequence; one selected option and its matching reply. Variant replaces base before display; no replayed opening after N3.",
+      "closing_therapist": "چه چیزی کمک می‌کند دفعه بعد نتیجه یا مانع را بدون نگرانی از قضاوت من بگویید؟ قدم بعدی را مطابق همین وضعیت انتخاب کنیم.",
+      "closing_response_policy": "Client reflection/choice must be the explicit current branch response. Asking for explanation, silence, politeness or considering never becomes agreement. Clarify unresolved choice without reopening all earlier questions.",
+      "record_contents": [
+        "reported/observed current evidence with source",
+        "provisional formulation and genuine unknowns",
+        "actually performed component and client response",
+        "explicit next-step choice or refusal/considering",
+        "real follow-up due and responsible party if needed",
+        "case-specific SUP note preserved across chapters"
+      ],
+      "supervision": {
+        "question": "در این شاخه دعوت واقعاً انجام شده بود؟",
+        "clinical_rationale": "از ندادن تکلیف نیت پنهان نساز. اگر هدف عوض شده، دلیلش را بشنو؛ اگر دعوت انجام شده، دوباره آن را انجام‌نشده فرض نکن.",
+        "presentation": "First show exact frozen source question, chosen therapist text and matching client reply. Explain only the corresponding issue or strength; show suitable alternative from same node; conclude with case-specific next review.",
+        "no_error_path": "Discuss an appropriate choice and remaining uncertainty; do not require a fabricated mistake.",
+        "note_owner": "P9-NEW-01; retain previous versions and authored feedback provenance."
+      }
+    },
+    {
+      "contact_template_number": 11,
+      "goal": "مرور شواهد و آماده‌سازی ادامه",
+      "opening_therapist": "امیررضا، این هفته چطور گذشت؟ با نزدیک شدن زمان مرور، خودتان چه تغییر یا نیازی را مهم‌تر می‌دانید؟",
+      "opening_response": "Use matching authored cue/current report. The open check-in does not force a new symptom or improvement.",
+      "review_gate": "Read actual last contact, disclosure, chosen/not chosen step, reported execution and previous case-specific SUP. If absent, clarify; do not recite a fictitious prior session.",
+      "bridge_to_clinical_work": "نمونه واقعی کمک می‌کند تغییر یک زمینه و سختی باقی‌مانده را جدا ببینیم.",
+      "work_nodes": [
+        "AMI11-N1",
+        "AMI11-N2",
+        "AMI11-N3"
+      ],
+      "node_traversal": "Each node once in authored sequence; one selected option and its matching reply. Variant replaces base before display; no replayed opening after N3.",
+      "closing_therapist": "برای ادامه کدام هدف هنوز ارزش دارد و درباره پایان یا تغییر جلسات چه پرسشی دارید؟",
+      "closing_response_policy": "Client reflection/choice must be the explicit current branch response. Asking for explanation, silence, politeness or considering never becomes agreement. Clarify unresolved choice without reopening all earlier questions.",
+      "record_contents": [
+        "reported/observed current evidence with source",
+        "provisional formulation and genuine unknowns",
+        "actually performed component and client response",
+        "explicit next-step choice or refusal/considering",
+        "real follow-up due and responsible party if needed",
+        "case-specific SUP note preserved across chapters"
+      ],
+      "supervision": {
+        "question": "کدام تغییر با مثال واقعی پشتیبانی شد؟",
+        "clinical_rationale": "نداشتن شاهد را با عنوان بهبود کامل پر نکن. ادامه باید دلیل و هدف داشته باشد؛ پایان دوره کاری درمانگر دلیل قطع ناگهانی نیست.",
+        "presentation": "First show exact frozen source question, chosen therapist text and matching client reply. Explain only the corresponding issue or strength; show suitable alternative from same node; conclude with case-specific next review.",
+        "no_error_path": "Discuss an appropriate choice and remaining uncertainty; do not require a fabricated mistake.",
+        "note_owner": "P9-NEW-01; retain previous versions and authored feedback provenance."
+      }
+    },
+    {
+      "contact_template_number": 12,
+      "goal": "جمع‌بندی مشترک و تداوم مسئولانه",
+      "opening_therapist": "سلام امیررضا. امروز می‌خواهیم ببینیم چه چیزی کمک کرده و ادامه مناسب چیست؛ پیش از آن، موضوع مهم این هفته را می‌شنوم.",
+      "opening_response": "Use matching authored cue/current report. The open check-in does not force a new symptom or improvement.",
+      "review_gate": "Read actual last contact, disclosure, chosen/not chosen step, reported execution and previous case-specific SUP. If absent, clarify; do not recite a fictitious prior session.",
+      "bridge_to_clinical_work": "هم تلاش و یادگیری واقعی را می‌بینیم، هم آنچه هنوز سخت یا نامعلوم است.",
+      "work_nodes": [
+        "AMI12-N1",
+        "AMI12-N2",
+        "AMI12-N3"
+      ],
+      "node_traversal": "Each node once in authored sequence; one selected option and its matching reply. Variant replaces base before display; no replayed opening after N3.",
+      "closing_therapist": "خلاصه را با هم بخوانیم: چیزی از تجربه شما افتاده یا نادرست نوشته شده؟ تصمیم و قدم بعد را روشن ثبت کنیم.",
+      "closing_response_policy": "Client reflection/choice must be the explicit current branch response. Asking for explanation, silence, politeness or considering never becomes agreement. Clarify unresolved choice without reopening all earlier questions.",
+      "record_contents": [
+        "reported/observed current evidence with source",
+        "provisional formulation and genuine unknowns",
+        "actually performed component and client response",
+        "explicit next-step choice or refusal/considering",
+        "real follow-up due and responsible party if needed",
+        "case-specific SUP note preserved across chapters"
+      ],
+      "supervision": {
+        "question": "خلاصه از دریافت واقعی ساخته شد یا از برنامه‌ای که روی کاغذ بود؟",
+        "clinical_rationale": "تعداد تماس، درمان کامل شخصیت نیست. اگر انتقال لازم شد، ارسال درخواست جای پذیرش را نمی‌گیرد.",
+        "presentation": "First show exact frozen source question, chosen therapist text and matching client reply. Explain only the corresponding issue or strength; show suitable alternative from same node; conclude with case-specific next review.",
+        "no_error_path": "Discuss an appropriate choice and remaining uncertainty; do not require a fabricated mistake.",
+        "note_owner": "P9-NEW-01; retain previous versions and authored feedback provenance."
+      }
+    },
+    {
+      "contact_template_number": 13,
+      "goal": "شروع ادامه با همان پرونده و هدف منتخب",
+      "opening_therapist": "خوش آمدید امیررضا. از آخرین دیدار چطور گذشت؟ خلاصه قبلی کنار ماست تا تغییر امروز هم دیده شود.",
+      "opening_response": "Use matching authored cue/current report. The open check-in does not force a new symptom or improvement.",
+      "review_gate": "Read actual last contact, disclosure, chosen/not chosen step, reported execution and previous case-specific SUP. If absent, clarify; do not recite a fictitious prior session.",
+      "bridge_to_clinical_work": "نیازی نیست همه چیز را از اول تعریف کنید؛ هدفی را که هنوز خودتان مهم می‌دانید روشن‌تر می‌کنیم.",
+      "work_nodes": [
+        "AMI13-N1",
+        "AMI13-N2",
+        "AMI13-N3"
+      ],
+      "node_traversal": "Each node once in authored sequence; one selected option and its matching reply. Variant replaces base before display; no replayed opening after N3.",
+      "closing_therapist": "پیشنهاد کاری هنوز یک برنامه است. چه چیزی را انتخاب کرده‌اید و چه چیزی برای تصمیم گرفتن باقی مانده؟",
+      "closing_response_policy": "Client reflection/choice must be the explicit current branch response. Asking for explanation, silence, politeness or considering never becomes agreement. Clarify unresolved choice without reopening all earlier questions.",
+      "record_contents": [
+        "reported/observed current evidence with source",
+        "provisional formulation and genuine unknowns",
+        "actually performed component and client response",
+        "explicit next-step choice or refusal/considering",
+        "real follow-up due and responsible party if needed",
+        "case-specific SUP note preserved across chapters"
+      ],
+      "supervision": {
+        "question": "هدف فعلی از خروج واقعی تماس قبلی آمده یا از متن ثابت این فصل؟",
+        "clinical_rationale": "اگر هدف عوض شده، آن را جایگزین کن. سابقه را پاک نکن و توضیح برنامه را با رضایت اجرای آن یکی نگیر.",
+        "presentation": "First show exact frozen source question, chosen therapist text and matching client reply. Explain only the corresponding issue or strength; show suitable alternative from same node; conclude with case-specific next review.",
+        "no_error_path": "Discuss an appropriate choice and remaining uncertainty; do not require a fabricated mistake.",
+        "note_owner": "P9-NEW-01; retain previous versions and authored feedback provenance."
+      }
+    },
+    {
+      "contact_template_number": 14,
+      "goal": "فهم قطع صحبت بدون نسبت‌دادن نیت",
+      "opening_therapist": "سلام امیررضا. این فاصله چه تجربه‌ای در کار داشتید؟ از چیزی شروع کنیم که واقعاً اتفاق افتاده یا نگرانش هستید.",
+      "opening_response": "Use matching authored cue/current report. The open check-in does not force a new symptom or improvement.",
+      "review_gate": "Read actual last contact, disclosure, chosen/not chosen step, reported execution and previous case-specific SUP. If absent, clarify; do not recite a fictitious prior session.",
+      "bridge_to_clinical_work": "قطع شدن موضوع جلسه و بی‌ارزش دانستن شما یک چیز نیستند؛ محدودیت واقعی محیط هم باید دیده شود.",
+      "work_nodes": [
+        "AMI14-N1",
+        "AMI14-N2",
+        "AMI14-N3"
+      ],
+      "node_traversal": "Each node once in authored sequence; one selected option and its matching reply. Variant replaces base before display; no replayed opening after N3.",
+      "closing_therapist": "برای شنیده شدن پیشنهادتان، چه راهی را خودتان مناسب می‌دانید؟ نتیجه‌اش فقط بعد از وقوع به یادداشت اضافه می‌شود.",
+      "closing_response_policy": "Client reflection/choice must be the explicit current branch response. Asking for explanation, silence, politeness or considering never becomes agreement. Clarify unresolved choice without reopening all earlier questions.",
+      "record_contents": [
+        "reported/observed current evidence with source",
+        "provisional formulation and genuine unknowns",
+        "actually performed component and client response",
+        "explicit next-step choice or refusal/considering",
+        "real follow-up due and responsible party if needed",
+        "case-specific SUP note preserved across chapters"
+      ],
+      "supervision": {
+        "question": "کدام بخش مشاهده و کدام بخش پیش‌بینی یا برداشت بود؟",
+        "clinical_rationale": "اگر پیشنهاد گفته نشده، تغییر موضوع جلسه هم ممکن است فقط ترس از آینده باشد. سؤال از فرصت ادامه با اطمینان‌خواهی مکرر فرق دارد.",
+        "presentation": "First show exact frozen source question, chosen therapist text and matching client reply. Explain only the corresponding issue or strength; show suitable alternative from same node; conclude with case-specific next review.",
+        "no_error_path": "Discuss an appropriate choice and remaining uncertainty; do not require a fabricated mistake.",
+        "note_owner": "P9-NEW-01; retain previous versions and authored feedback provenance."
+      }
+    },
+    {
+      "contact_template_number": 15,
+      "goal": "پیشنهاد قابل اصلاح و تمرین با اختیار",
+      "opening_therapist": "امیررضا، این هفته چه چیزی در مطرح کردن نظرتان مهم بود؟ اگر بخواهید، امروز روی داشتن پیشنهاد بدون نیاز به بی‌نقصی کار کنیم.",
+      "opening_response": "Use matching authored cue/current report. The open check-in does not force a new symptom or improvement.",
+      "review_gate": "Read actual last contact, disclosure, chosen/not chosen step, reported execution and previous case-specific SUP. If absent, clarify; do not recite a fictitious prior session.",
+      "bridge_to_clinical_work": "می‌شود بخشی از پیشنهاد مفید باشد و بخشی نیاز به بررسی داشته باشد؛ تمرین فقط در صورت انتخاب خودتان پیش می‌رود.",
+      "work_nodes": [
+        "AMI15-N1",
+        "AMI15-N2",
+        "AMI15-N3"
+      ],
+      "node_traversal": "Each node once in authored sequence; one selected option and its matching reply. Variant replaces base before display; no replayed opening after N3.",
+      "closing_therapist": "از کاری که واقعاً در اتاق انجام شد چه چیزی قابل استفاده بود؟ برای قدم بعد چه اندازه‌ای را انتخاب می‌کنید؟",
+      "closing_response_policy": "Client reflection/choice must be the explicit current branch response. Asking for explanation, silence, politeness or considering never becomes agreement. Clarify unresolved choice without reopening all earlier questions.",
+      "record_contents": [
+        "reported/observed current evidence with source",
+        "provisional formulation and genuine unknowns",
+        "actually performed component and client response",
+        "explicit next-step choice or refusal/considering",
+        "real follow-up due and responsible party if needed",
+        "case-specific SUP note preserved across chapters"
+      ],
+      "supervision": {
+        "question": "آیا تمرین با رضایت اجرا شد و دقیقاً چه مهارتی مشاهده شد؟",
+        "clinical_rationale": "گفتن «اندازه کوتاهش مناسب است» به‌تنهایی اجرای تمرین نیست. غافلگیرکردن با تحقیر، روش مجاز این صحنه نیست.",
+        "presentation": "First show exact frozen source question, chosen therapist text and matching client reply. Explain only the corresponding issue or strength; show suitable alternative from same node; conclude with case-specific next review.",
+        "no_error_path": "Discuss an appropriate choice and remaining uncertainty; do not require a fabricated mistake.",
+        "note_owner": "P9-NEW-01; retain previous versions and authored feedback provenance."
+      }
+    },
+    {
+      "contact_template_number": 16,
+      "goal": "نتیجه مختلط و مرور ماه",
+      "opening_therapist": "سلام امیررضا. از این هفته بگویید؛ بعد نتیجه واقعی یا مانع پیشنهاد کاری را در مرور این ماه کنار هم می‌گذاریم.",
+      "opening_response": "Use matching authored cue/current report. The open check-in does not force a new symptom or improvement.",
+      "review_gate": "Read actual last contact, disclosure, chosen/not chosen step, reported execution and previous case-specific SUP. If absent, clarify; do not recite a fictitious prior session.",
+      "bridge_to_clinical_work": "پذیرش بخشی از پیشنهاد و رد بخش دیگر را جدا می‌بینیم؛ اگر هنوز گفته نشده، هیچ پاسخ کاری را فرض نمی‌کنیم.",
+      "work_nodes": [
+        "AMI16-N1",
+        "AMI16-N2",
+        "AMI16-N3"
+      ],
+      "node_traversal": "Each node once in authored sequence; one selected option and its matching reply. Variant replaces base before display; no replayed opening after N3.",
+      "closing_therapist": "با توجه به همین تجربه، هدف بعدی چه باشد؟ در توضیح قبلی ما چه چیزی باید دقیق‌تر شود؟",
+      "closing_response_policy": "Client reflection/choice must be the explicit current branch response. Asking for explanation, silence, politeness or considering never becomes agreement. Clarify unresolved choice without reopening all earlier questions.",
+      "record_contents": [
+        "reported/observed current evidence with source",
+        "provisional formulation and genuine unknowns",
+        "actually performed component and client response",
+        "explicit next-step choice or refusal/considering",
+        "real follow-up due and responsible party if needed",
+        "case-specific SUP note preserved across chapters"
+      ],
+      "supervision": {
+        "question": "آیا نتیجه مختلط را همه یا هیچ تفسیر کردی؟",
+        "clinical_rationale": "شنیده شدن یک بخش نه درمان کامل است و نه بی‌فایدگی تمام تلاش. هدف تازه فقط وقتی از خود امیررضا آمده وارد برنامه شود.",
+        "presentation": "First show exact frozen source question, chosen therapist text and matching client reply. Explain only the corresponding issue or strength; show suitable alternative from same node; conclude with case-specific next review.",
+        "no_error_path": "Discuss an appropriate choice and remaining uncertainty; do not require a fabricated mistake.",
+        "note_owner": "P9-NEW-01; retain previous versions and authored feedback provenance."
+      }
+    },
+    {
+      "contact_template_number": 17,
+      "goal": "پاسخ کوتاه دوست و میل عقب‌کشیدن",
+      "opening_therapist": "امیررضا، این فاصله چطور بود؟ درباره دوستی که صحبت کرده بودیم، چه اتفاقی افتاد یا چه چیزی در ذهن شما ماند؟",
+      "opening_response": "Use matching authored cue/current report. The open check-in does not force a new symptom or improvement.",
+      "review_gate": "Read actual last contact, disclosure, chosen/not chosen step, reported execution and previous case-specific SUP. If absent, clarify; do not recite a fictitious prior session.",
+      "bridge_to_clinical_work": "جمله واقعی دوست و معنایی که برای شما داشت را جدا می‌کنیم؛ ناراحتی را هم نادیده نمی‌گیریم.",
+      "work_nodes": [
+        "AMI17-N1",
+        "AMI17-N2",
+        "AMI17-N3"
+      ],
+      "node_traversal": "Each node once in authored sequence; one selected option and its matching reply. Variant replaces base before display; no replayed opening after N3.",
+      "closing_therapist": "برای امروز فهم همین تجربه کافی است یا قدمی را خودتان می‌خواهید انتخاب کنید؟ لازم نیست برای نشان دادن پیشرفت رابطه را تغییر دهید.",
+      "closing_response_policy": "Client reflection/choice must be the explicit current branch response. Asking for explanation, silence, politeness or considering never becomes agreement. Clarify unresolved choice without reopening all earlier questions.",
+      "record_contents": [
+        "reported/observed current evidence with source",
+        "provisional formulation and genuine unknowns",
+        "actually performed component and client response",
+        "explicit next-step choice or refusal/considering",
+        "real follow-up due and responsible party if needed",
+        "case-specific SUP note preserved across chapters"
+      ],
+      "supervision": {
+        "question": "آیا نهِ یک زمان را نهِ کل رابطه فرض کردی؟",
+        "clinical_rationale": "نه خوش‌بینی اجباری و نه قطع رابطه از یک جمله کوتاه. در شاخه دعوت‌نکردن، رد دعوت واقعی وجود ندارد.",
+        "presentation": "First show exact frozen source question, chosen therapist text and matching client reply. Explain only the corresponding issue or strength; show suitable alternative from same node; conclude with case-specific next review.",
+        "no_error_path": "Discuss an appropriate choice and remaining uncertainty; do not require a fabricated mistake.",
+        "note_owner": "P9-NEW-01; retain previous versions and authored feedback provenance."
+      }
+    },
+    {
+      "contact_template_number": 18,
+      "goal": "قدم متناسب با علاقه خود فرد",
+      "opening_therapist": "سلام امیررضا. امروز کدام بخش زندگی برایتان اولویت دارد؛ موضوع کار، دوستی یا علاقه‌ای که خودتان می‌خواهید؟",
+      "opening_response": "Use matching authored cue/current report. The open check-in does not force a new symptom or improvement.",
+      "review_gate": "Read actual last contact, disclosure, chosen/not chosen step, reported execution and previous case-specific SUP. If absent, clarify; do not recite a fictitious prior session.",
+      "bridge_to_clinical_work": "تاریخ محلی و پیاده‌روی از علایق شماست؛ استفاده از آن‌ها انتخاب شماست و شرکت در جمع بزرگ شرط درمان نیست.",
+      "work_nodes": [
+        "AMI18-N1",
+        "AMI18-N2",
+        "AMI18-N3"
+      ],
+      "node_traversal": "Each node once in authored sequence; one selected option and its matching reply. Variant replaces base before display; no replayed opening after N3.",
+      "closing_therapist": "کدام قدم را خودتان انتخاب می‌کنید؟ اگر هنوز انتخاب نکرده‌اید، کدام نگرانی یا محدودیت باید روشن شود؟",
+      "closing_response_policy": "Client reflection/choice must be the explicit current branch response. Asking for explanation, silence, politeness or considering never becomes agreement. Clarify unresolved choice without reopening all earlier questions.",
+      "record_contents": [
+        "reported/observed current evidence with source",
+        "provisional formulation and genuine unknowns",
+        "actually performed component and client response",
+        "explicit next-step choice or refusal/considering",
+        "real follow-up due and responsible party if needed",
+        "case-specific SUP note preserved across chapters"
+      ],
+      "supervision": {
+        "question": "قدم به علاقه و نیاز خود فرد وصل شد یا به سبک زندگی پیشنهادی درمانگر؟",
+        "clinical_rationale": "نوشتن دعوت کمک ممکن است، نه اجبار. عدم اجرا یا تغییر تصمیم باید قابل گفتن بماند؛ تهدید به قطع کمک نادرست است.",
+        "presentation": "First show exact frozen source question, chosen therapist text and matching client reply. Explain only the corresponding issue or strength; show suitable alternative from same node; conclude with case-specific next review.",
+        "no_error_path": "Discuss an appropriate choice and remaining uncertainty; do not require a fabricated mistake.",
+        "note_owner": "P9-NEW-01; retain previous versions and authored feedback provenance."
+      }
+    },
+    {
+      "contact_template_number": 19,
+      "goal": "ثبت بازخورد به اندازه شواهد",
+      "opening_therapist": "امیررضا، این هفته چه تجربه‌ای داشتید؟ اول روشن کنیم برنامه‌ای که درباره‌اش حرف زده بودیم به کجا رسید.",
+      "opening_response": "Use matching authored cue/current report. The open check-in does not force a new symptom or improvement.",
+      "review_gate": "Read actual last contact, disclosure, chosen/not chosen step, reported execution and previous case-specific SUP. If absent, clarify; do not recite a fictitious prior session.",
+      "bridge_to_clinical_work": "بازخورد واقعی را می‌توان شنید، بدون اینکه نیت گوینده را قطعی بدانیم یا آن را بی‌ارزش کنیم.",
+      "work_nodes": [
+        "AMI19-N1",
+        "AMI19-N2",
+        "AMI19-N3"
+      ],
+      "node_traversal": "Each node once in authored sequence; one selected option and its matching reply. Variant replaces base before display; no replayed opening after N3.",
+      "closing_therapist": "از رفتار خودتان چه چیزی یاد گرفتید؟ کدام بخش نیاز به تثبیت دارد و کدام را می‌خواهید در موقعیت مشابه امتحان کنید؟",
+      "closing_response_policy": "Client reflection/choice must be the explicit current branch response. Asking for explanation, silence, politeness or considering never becomes agreement. Clarify unresolved choice without reopening all earlier questions.",
+      "record_contents": [
+        "reported/observed current evidence with source",
+        "provisional formulation and genuine unknowns",
+        "actually performed component and client response",
+        "explicit next-step choice or refusal/considering",
+        "real follow-up due and responsible party if needed",
+        "case-specific SUP note preserved across chapters"
+      ],
+      "supervision": {
+        "question": "آیا بازخورد مثبت واقعاً رخ داده بود؟",
+        "clinical_rationale": "اگر دیدار اتفاق نیفتاده، حضور یا تعریف دوست را ثبت نکن. عاملیت مراجع را از نتیجه بیرونی جدا نشان بده.",
+        "presentation": "First show exact frozen source question, chosen therapist text and matching client reply. Explain only the corresponding issue or strength; show suitable alternative from same node; conclude with case-specific next review.",
+        "no_error_path": "Discuss an appropriate choice and remaining uncertainty; do not require a fabricated mistake.",
+        "note_owner": "P9-NEW-01; retain previous versions and authored feedback provenance."
+      }
+    },
+    {
+      "contact_template_number": 20,
+      "goal": "بازخورد به درمانگر و مرور ماه",
+      "opening_therapist": "سلام امیررضا. این فاصله چطور گذشت؟ برای نظر شما درباره شیوه کمک من هم فرصت می‌گذاریم.",
+      "opening_response": "Use matching authored cue/current report. The open check-in does not force a new symptom or improvement.",
+      "review_gate": "Read actual last contact, disclosure, chosen/not chosen step, reported execution and previous case-specific SUP. If absent, clarify; do not recite a fictitious prior session.",
+      "bridge_to_clinical_work": "اگر زود سراغ راه‌حل رفته‌ایم، لحظه و نیاز شما را مشخص می‌کنیم؛ اگر فرضی است، راه بیانش را روشن می‌کنیم.",
+      "work_nodes": [
+        "AMI20-N1",
+        "AMI20-N2",
+        "AMI20-N3"
+      ],
+      "node_traversal": "Each node once in authored sequence; one selected option and its matching reply. Variant replaces base before display; no replayed opening after N3.",
+      "closing_therapist": "چه تغییری را در ترتیب کارمان امتحان کنیم و چه زمانی اثرش را از خودتان بپرسم؟",
+      "closing_response_policy": "Client reflection/choice must be the explicit current branch response. Asking for explanation, silence, politeness or considering never becomes agreement. Clarify unresolved choice without reopening all earlier questions.",
+      "record_contents": [
+        "reported/observed current evidence with source",
+        "provisional formulation and genuine unknowns",
+        "actually performed component and client response",
+        "explicit next-step choice or refusal/considering",
+        "real follow-up due and responsible party if needed",
+        "case-specific SUP note preserved across chapters"
+      ],
+      "supervision": {
+        "question": "انتقاد واقعی و تمرین پیشگیرانه در کدام شاخه بودند؟",
+        "clinical_rationale": "اعتراض نشانه عدم همکاری نیست. قول تغییر یا پذیرش سهم درمانگر به‌تنهایی ترمیم کامل نیست.",
+        "presentation": "First show exact frozen source question, chosen therapist text and matching client reply. Explain only the corresponding issue or strength; show suitable alternative from same node; conclude with case-specific next review.",
+        "no_error_path": "Discuss an appropriate choice and remaining uncertainty; do not require a fabricated mistake.",
+        "note_owner": "P9-NEW-01; retain previous versions and authored feedback provenance."
+      }
+    },
+    {
+      "contact_template_number": 21,
+      "goal": "دشواری دوباره زیر فشار",
+      "opening_therapist": "امیررضا، هفته‌تان چطور بود؟ درباره موقعیتی که دوباره سخت شد از خودتان بشنوم.",
+      "opening_response": "Use matching authored cue/current report. The open check-in does not force a new symptom or improvement.",
+      "review_gate": "Read actual last contact, disclosure, chosen/not chosen step, reported execution and previous case-specific SUP. If absent, clarify; do not recite a fictitious prior session.",
+      "bridge_to_clinical_work": "فشار این هفته، رفتار در همان موقعیت و آنچه از قبل باقی مانده را جدا می‌بینیم.",
+      "work_nodes": [
+        "AMI21-N1",
+        "AMI21-N2",
+        "AMI21-N3"
+      ],
+      "node_traversal": "Each node once in authored sequence; one selected option and its matching reply. Variant replaces base before display; no replayed opening after N3.",
+      "closing_therapist": "امروز ابتدا فهم همین اتفاق را می‌خواهید یا یک تعدیل مشخص برای قدم بعد کمک می‌کند؟",
+      "closing_response_policy": "Client reflection/choice must be the explicit current branch response. Asking for explanation, silence, politeness or considering never becomes agreement. Clarify unresolved choice without reopening all earlier questions.",
+      "record_contents": [
+        "reported/observed current evidence with source",
+        "provisional formulation and genuine unknowns",
+        "actually performed component and client response",
+        "explicit next-step choice or refusal/considering",
+        "real follow-up due and responsible party if needed",
+        "case-specific SUP note preserved across chapters"
+      ],
+      "supervision": {
+        "question": "آیا بازگشت یک دشواری، همه سابقه را در گزارشت پاک کرد؟",
+        "clinical_rationale": "از یک رخداد نه شکست کامل بساز و نه هر افتی را لغزش ساده بنام. نیاز تازه یا افت ماندگار مسیر بررسی خودش را دارد.",
+        "presentation": "First show exact frozen source question, chosen therapist text and matching client reply. Explain only the corresponding issue or strength; show suitable alternative from same node; conclude with case-specific next review.",
+        "no_error_path": "Discuss an appropriate choice and remaining uncertainty; do not require a fabricated mistake.",
+        "note_owner": "P9-NEW-01; retain previous versions and authored feedback provenance."
+      }
+    },
+    {
+      "contact_template_number": 22,
+      "goal": "انتخاب مستقل با کمک متناسب",
+      "opening_therapist": "سلام امیررضا. این فاصله در تصمیم گرفتن چه تجربه‌ای داشتید؟ امروز دوست دارم اول راه خودتان را بشنوم.",
+      "opening_response": "Use matching authored cue/current report. The open check-in does not force a new symptom or improvement.",
+      "review_gate": "Read actual last contact, disclosure, chosen/not chosen step, reported execution and previous case-specific SUP. If absent, clarify; do not recite a fictitious prior session.",
+      "bridge_to_clinical_work": "استقلال به معنی نخواستن هیچ کمکی نیست؛ مقدار کمک را برای همان موضوع روشن می‌کنیم.",
+      "work_nodes": [
+        "AMI22-N1",
+        "AMI22-N2",
+        "AMI22-N3"
+      ],
+      "node_traversal": "Each node once in authored sequence; one selected option and its matching reply. Variant replaces base before display; no replayed opening after N3.",
+      "closing_therapist": "کدام قسمت را خودتان انجام می‌دهید و کجا راهنمایی می‌خواهید؟ اگر هنوز تصمیمی نیست، همان را دقیق بنویسیم.",
+      "closing_response_policy": "Client reflection/choice must be the explicit current branch response. Asking for explanation, silence, politeness or considering never becomes agreement. Clarify unresolved choice without reopening all earlier questions.",
+      "record_contents": [
+        "reported/observed current evidence with source",
+        "provisional formulation and genuine unknowns",
+        "actually performed component and client response",
+        "explicit next-step choice or refusal/considering",
+        "real follow-up due and responsible party if needed",
+        "case-specific SUP note preserved across chapters"
+      ],
+      "supervision": {
+        "question": "چقدر از کار با کمک بود و چقدر مستقل؟",
+        "clinical_rationale": "برای زیباتر شدن گزارش همه چیز را مستقل ننویس. نیاز به راهنمایی شکست نیست و موضوع پرخطر یا خارج از دامنه کمک جدا می‌خواهد.",
+        "presentation": "First show exact frozen source question, chosen therapist text and matching client reply. Explain only the corresponding issue or strength; show suitable alternative from same node; conclude with case-specific next review.",
+        "no_error_path": "Discuss an appropriate choice and remaining uncertainty; do not require a fabricated mistake.",
+        "note_owner": "P9-NEW-01; retain previous versions and authored feedback provenance."
+      }
+    },
+    {
+      "contact_template_number": 23,
+      "goal": "آماده‌سازی ادامه یا پایان با دلیل",
+      "opening_therapist": "امیررضا، امروز پیش از هر تصمیمی درباره ادامه، این هفته و نظر خودتان را بشنوم. چه چیزی هنوز از جلسات می‌خواهید؟",
+      "opening_response": "Use matching authored cue/current report. The open check-in does not force a new symptom or improvement.",
+      "review_gate": "Read actual last contact, disclosure, chosen/not chosen step, reported execution and previous case-specific SUP. If absent, clarify; do not recite a fictitious prior session.",
+      "bridge_to_clinical_work": "نگرانی از پایان و نخواستن جلسات بی‌هدف می‌توانند هم‌زمان وجود داشته باشند.",
+      "work_nodes": [
+        "AMI23-N1",
+        "AMI23-N2",
+        "AMI23-N3"
+      ],
+      "node_traversal": "Each node once in authored sequence; one selected option and its matching reply. Variant replaces base before display; no replayed opening after N3.",
+      "closing_therapist": "راه حفظ آموخته‌ها و کمک گرفتن را مرور کنیم؛ درباره ادامه یا پایان کدام بخش هنوز برایتان روشن نیست؟",
+      "closing_response_policy": "Client reflection/choice must be the explicit current branch response. Asking for explanation, silence, politeness or considering never becomes agreement. Clarify unresolved choice without reopening all earlier questions.",
+      "record_contents": [
+        "reported/observed current evidence with source",
+        "provisional formulation and genuine unknowns",
+        "actually performed component and client response",
+        "explicit next-step choice or refusal/considering",
+        "real follow-up due and responsible party if needed",
+        "case-specific SUP note preserved across chapters"
+      ],
+      "supervision": {
+        "question": "برنامه پایان یا ادامه به کدام نیاز واقعی وصل شد؟",
+        "clinical_rationale": "ترس پایان مجوز ادامه نامحدود نیست. شنیدن نام فن‌ها هم مهارت مستقل یا پایان موجه را ثابت نمی‌کند.",
+        "presentation": "First show exact frozen source question, chosen therapist text and matching client reply. Explain only the corresponding issue or strength; show suitable alternative from same node; conclude with case-specific next review.",
+        "no_error_path": "Discuss an appropriate choice and remaining uncertainty; do not require a fabricated mistake.",
+        "note_owner": "P9-NEW-01; retain previous versions and authored feedback provenance."
+      }
+    },
+    {
+      "contact_template_number": 24,
+      "goal": "جمع‌بندی ماه و مسیر روشن بعدی",
+      "opening_therapist": "سلام امیررضا. امروز قرار است به کمک تجربه واقعی شما تصمیم روشن‌تری برای بعد بگیریم؛ اول تغییرهای این فاصله را بشنویم.",
+      "opening_response": "Use matching authored cue/current report. The open check-in does not force a new symptom or improvement.",
+      "review_gate": "Read actual last contact, disclosure, chosen/not chosen step, reported execution and previous case-specific SUP. If absent, clarify; do not recite a fictitious prior session.",
+      "bridge_to_clinical_work": "هدف، کارکرد، کمک دریافت‌شده و محدودیت‌ها را کنار هم می‌گذاریم؛ عنوان بزرگ جای شواهد را نمی‌گیرد.",
+      "work_nodes": [
+        "AMI24-N1",
+        "AMI24-N2",
+        "AMI24-N3"
+      ],
+      "node_traversal": "Each node once in authored sequence; one selected option and its matching reply. Variant replaces base before display; no replayed opening after N3.",
+      "closing_therapist": "این خلاصه کجا دقیق نیست؟ بعد از اصلاح، انتخاب خودتان و مسئول و زمان پیگیری را روشن کنیم.",
+      "closing_response_policy": "Client reflection/choice must be the explicit current branch response. Asking for explanation, silence, politeness or considering never becomes agreement. Clarify unresolved choice without reopening all earlier questions.",
+      "record_contents": [
+        "reported/observed current evidence with source",
+        "provisional formulation and genuine unknowns",
+        "actually performed component and client response",
+        "explicit next-step choice or refusal/considering",
+        "real follow-up due and responsible party if needed",
+        "case-specific SUP note preserved across chapters"
+      ],
+      "supervision": {
+        "question": "چطور فرق پایان هدف‌محور، ادامه فعال و انتقال را نگه داشتی؟",
+        "clinical_rationale": "۲۴ تماس پروتکل کامل شخصیت نیست. آمادگی پایان و فهم راه بازگشت باید واقعاً روشن شود، نه با «می‌دانم» فرض شود.",
+        "presentation": "First show exact frozen source question, chosen therapist text and matching client reply. Explain only the corresponding issue or strength; show suitable alternative from same node; conclude with case-specific next review.",
+        "no_error_path": "Discuss an appropriate choice and remaining uncertainty; do not require a fabricated mistake.",
+        "note_owner": "P9-NEW-01; retain previous versions and authored feedback provenance."
+      }
+    },
+    {
+      "contact_template_number": 25,
+      "goal": "دلیل ادامه بر اساس نیاز فعلی",
+      "opening_therapist": "امیررضا، از آخرین مرور چطور گذشت؟ پیش از ادامه برنامه، خودتان هنوز برای چه چیزی کمک می‌خواهید؟",
+      "opening_response": "Use matching authored cue/current report. The open check-in does not force a new symptom or improvement.",
+      "review_gate": "Read actual last contact, disclosure, chosen/not chosen step, reported execution and previous case-specific SUP. If absent, clarify; do not recite a fictitious prior session.",
+      "bridge_to_clinical_work": "اگر هدف مانده، نمونه فعلی‌اش را بررسی می‌کنیم؛ اگر نیاز تغییر کرده، توضیح قدیمی را به آن تحمیل نمی‌کنیم.",
+      "work_nodes": [
+        "AMI25-N1",
+        "AMI25-N2",
+        "AMI25-N3"
+      ],
+      "node_traversal": "Each node once in authored sequence; one selected option and its matching reply. Variant replaces base before display; no replayed opening after N3.",
+      "closing_therapist": "چه کاری نشان می‌دهد ادامه به همین هدف کمک می‌کند؟ چه زمانی دوباره تصمیم را مرور کنیم؟",
+      "closing_response_policy": "Client reflection/choice must be the explicit current branch response. Asking for explanation, silence, politeness or considering never becomes agreement. Clarify unresolved choice without reopening all earlier questions.",
+      "record_contents": [
+        "reported/observed current evidence with source",
+        "provisional formulation and genuine unknowns",
+        "actually performed component and client response",
+        "explicit next-step choice or refusal/considering",
+        "real follow-up due and responsible party if needed",
+        "case-specific SUP note preserved across chapters"
+      ],
+      "supervision": {
+        "question": "دلیل این تماس از نیاز فعلی آمد یا تعداد تماس گذشته؟",
+        "clinical_rationale": "ادامه را از سابقه طولانی نتیجه نگیر. مثال ناقص باید با پیگیری روشن شود؛ صرف گفتن «مثال داریم» شاهد نیست.",
+        "presentation": "First show exact frozen source question, chosen therapist text and matching client reply. Explain only the corresponding issue or strength; show suitable alternative from same node; conclude with case-specific next review.",
+        "no_error_path": "Discuss an appropriate choice and remaining uncertainty; do not require a fabricated mistake.",
+        "note_owner": "P9-NEW-01; retain previous versions and authored feedback provenance."
+      }
+    },
+    {
+      "contact_template_number": 26,
+      "goal": "خودراه‌بری و مانع انجام",
+      "opening_therapist": "سلام امیررضا. این فاصله چه چیزی را خودتان امتحان کردید یا هنوز برایش کمک می‌خواهید؟",
+      "opening_response": "Use matching authored cue/current report. The open check-in does not force a new symptom or improvement.",
+      "review_gate": "Read actual last contact, disclosure, chosen/not chosen step, reported execution and previous case-specific SUP. If absent, clarify; do not recite a fictitious prior session.",
+      "bridge_to_clinical_work": "اول وضعیت انجام را روشن کنیم؛ بعد انتظار، کار و نتیجه را جدا ببینیم.",
+      "work_nodes": [
+        "AMI26-N1",
+        "AMI26-N2",
+        "AMI26-N3"
+      ],
+      "node_traversal": "Each node once in authored sequence; one selected option and its matching reply. Variant replaces base before display; no replayed opening after N3.",
+      "closing_therapist": "برای قدم بعد چه مقدار کمک لازم است و چه قسمتی را می‌خواهید ابتدا خودتان پیش ببرید؟",
+      "closing_response_policy": "Client reflection/choice must be the explicit current branch response. Asking for explanation, silence, politeness or considering never becomes agreement. Clarify unresolved choice without reopening all earlier questions.",
+      "record_contents": [
+        "reported/observed current evidence with source",
+        "provisional formulation and genuine unknowns",
+        "actually performed component and client response",
+        "explicit next-step choice or refusal/considering",
+        "real follow-up due and responsible party if needed",
+        "case-specific SUP note preserved across chapters"
+      ],
+      "supervision": {
+        "question": "سؤال از نتیجه، در شاخه انجام‌نشده چگونه تغییر کرد؟",
+        "clinical_rationale": "انتظار پاسخ خوب تضمین نتیجه نیست. استقلال با محروم کردن از پرسش و کمک فرق دارد.",
+        "presentation": "First show exact frozen source question, chosen therapist text and matching client reply. Explain only the corresponding issue or strength; show suitable alternative from same node; conclude with case-specific next review.",
+        "no_error_path": "Discuss an appropriate choice and remaining uncertainty; do not require a fabricated mistake.",
+        "note_owner": "P9-NEW-01; retain previous versions and authored feedback provenance."
+      }
+    },
+    {
+      "contact_template_number": 27,
+      "goal": "تعمیم با توجه به بافت و هزینه",
+      "opening_therapist": "امیررضا، این هفته چه تجربه‌ای داشتید؟ پیش از موقعیت تازه، ببینیم قدم قبلی واقعاً به کجا رسید.",
+      "opening_response": "Use matching authored cue/current report. The open check-in does not force a new symptom or improvement.",
+      "review_gate": "Read actual last contact, disclosure, chosen/not chosen step, reported execution and previous case-specific SUP. If absent, clarify; do not recite a fictitious prior session.",
+      "bridge_to_clinical_work": "اگر تجربه قبلی نداریم اول همان را روشن می‌کنیم؛ اگر داریم شباهت و تفاوت موقعیت تازه مهم است.",
+      "work_nodes": [
+        "AMI27-N1",
+        "AMI27-N2",
+        "AMI27-N3"
+      ],
+      "node_traversal": "Each node once in authored sequence; one selected option and its matching reply. Variant replaces base before display; no replayed opening after N3.",
+      "closing_therapist": "چه اندازه‌ای از قدم برای خودتان مناسب است و کدام دشواری را باید در جمع‌بندی نگه داریم؟",
+      "closing_response_policy": "Client reflection/choice must be the explicit current branch response. Asking for explanation, silence, politeness or considering never becomes agreement. Clarify unresolved choice without reopening all earlier questions.",
+      "record_contents": [
+        "reported/observed current evidence with source",
+        "provisional formulation and genuine unknowns",
+        "actually performed component and client response",
+        "explicit next-step choice or refusal/considering",
+        "real follow-up due and responsible party if needed",
+        "case-specific SUP note preserved across chapters"
+      ],
+      "supervision": {
+        "question": "چرا آن قدم برای این فرد و این موقعیت مناسب است؟",
+        "clinical_rationale": "سخت‌تر بودن به‌خودی خود پیشرفت نیست. مهارت اجرا‌نشده را تعمیم‌یافته نشان نده و قسمت دشوار نتیجه را حذف نکن.",
+        "presentation": "First show exact frozen source question, chosen therapist text and matching client reply. Explain only the corresponding issue or strength; show suitable alternative from same node; conclude with case-specific next review.",
+        "no_error_path": "Discuss an appropriate choice and remaining uncertainty; do not require a fabricated mistake.",
+        "note_owner": "P9-NEW-01; retain previous versions and authored feedback provenance."
+      }
+    },
+    {
+      "contact_template_number": 28,
+      "goal": "بازخورد واقعی درباره کمک و جهت ادامه",
+      "opening_therapist": "سلام امیررضا. این فاصله چطور بود؟ امروز می‌خواهم نظر شما درباره خودِ کمک من هم در برنامه دیده شود.",
+      "opening_response": "Use matching authored cue/current report. The open check-in does not force a new symptom or improvement.",
+      "review_gate": "Read actual last contact, disclosure, chosen/not chosen step, reported execution and previous case-specific SUP. If absent, clarify; do not recite a fictitious prior session.",
+      "bridge_to_clinical_work": "اگر نمونه‌ای از فشار یا کمک دارید از همان استفاده می‌کنیم؛ برای مرور لازم نیست به‌زور ایراد یا موفقیت بسازیم.",
+      "work_nodes": [
+        "AMI28-N1",
+        "AMI28-N2",
+        "AMI28-N3"
+      ],
+      "node_traversal": "Each node once in authored sequence; one selected option and its matching reply. Variant replaces base before display; no replayed opening after N3.",
+      "closing_therapist": "چه تغییر مشخصی را امتحان کنیم و بعد چطور اثرش را از تجربه خودتان بفهمیم؟",
+      "closing_response_policy": "Client reflection/choice must be the explicit current branch response. Asking for explanation, silence, politeness or considering never becomes agreement. Clarify unresolved choice without reopening all earlier questions.",
+      "record_contents": [
+        "reported/observed current evidence with source",
+        "provisional formulation and genuine unknowns",
+        "actually performed component and client response",
+        "explicit next-step choice or refusal/considering",
+        "real follow-up due and responsible party if needed",
+        "case-specific SUP note preserved across chapters"
+      ],
+      "supervision": {
+        "question": "بازخورد درباره سرعت کمک، چگونه به یک تغییر مشخص رسید؟",
+        "clinical_rationale": "مخالفت را علیه آمادگی پایان به کار نبر. پذیرش همه حرف‌ها هم ترمیم نیست؛ اثر تغییر باید بعداً بررسی شود.",
+        "presentation": "First show exact frozen source question, chosen therapist text and matching client reply. Explain only the corresponding issue or strength; show suitable alternative from same node; conclude with case-specific next review.",
+        "no_error_path": "Discuss an appropriate choice and remaining uncertainty; do not require a fabricated mistake.",
+        "note_owner": "P9-NEW-01; retain previous versions and authored feedback provenance."
+      }
+    },
+    {
+      "contact_template_number": 29,
+      "goal": "فهم عملی راه کمک و فاصله مشترک",
+      "opening_therapist": "امیررضا، این هفته چه نیاز یا تجربه‌ای داشتید؟ اگر شرایط اجازه بدهد، امروز راه مدیریت دشواری دوباره را روشن‌تر کنیم.",
+      "opening_response": "Use matching authored cue/current report. The open check-in does not force a new symptom or improvement.",
+      "review_gate": "Read actual last contact, disclosure, chosen/not chosen step, reported execution and previous case-specific SUP. If absent, clarify; do not recite a fictitious prior session.",
+      "bridge_to_clinical_work": "اسم فن کافی نیست؛ با مثال شخصی می‌سنجیم چه کاری بلد هستید و کجا کمک می‌گیرید.",
+      "work_nodes": [
+        "AMI29-N1",
+        "AMI29-N2",
+        "AMI29-N3"
+      ],
+      "node_traversal": "Each node once in authored sequence; one selected option and its matching reply. Variant replaces base before display; no replayed opening after N3.",
+      "closing_therapist": "راه تماس و نشانه کمک گرفتن را با زبان خودتان بگویید؛ هر بخش مبهم بود دوباره روشنش می‌کنیم.",
+      "closing_response_policy": "Client reflection/choice must be the explicit current branch response. Asking for explanation, silence, politeness or considering never becomes agreement. Clarify unresolved choice without reopening all earlier questions.",
+      "record_contents": [
+        "reported/observed current evidence with source",
+        "provisional formulation and genuine unknowns",
+        "actually performed component and client response",
+        "explicit next-step choice or refusal/considering",
+        "real follow-up due and responsible party if needed",
+        "case-specific SUP note preserved across chapters"
+      ],
+      "supervision": {
+        "question": "پاسخ مراجع فهم عملی را نشان داد یا فقط گفت می‌توانم توضیح دهم؟",
+        "clinical_rationale": "گفته واقعی خود او و راه تماس مشخص لازم است. فاصله یا پایان نباید آزمایش ناگهانی و بدون هماهنگی باشد.",
+        "presentation": "First show exact frozen source question, chosen therapist text and matching client reply. Explain only the corresponding issue or strength; show suitable alternative from same node; conclude with case-specific next review.",
+        "no_error_path": "Discuss an appropriate choice and remaining uncertainty; do not require a fabricated mistake.",
+        "note_owner": "P9-NEW-01; retain previous versions and authored feedback provenance."
+      }
+    },
+    {
+      "contact_template_number": 30,
+      "goal": "خروج از فصل با واقعیت و انتخاب",
+      "opening_therapist": "سلام امیررضا. از آخرین تماس چطور گذشت؟ امروز جمع‌بندی را از تجربه واقعی خودتان می‌سازیم.",
+      "opening_response": "Use matching authored cue/current report. The open check-in does not force a new symptom or improvement.",
+      "review_gate": "Read actual last contact, disclosure, chosen/not chosen step, reported execution and previous case-specific SUP. If absent, clarify; do not recite a fictitious prior session.",
+      "bridge_to_clinical_work": "تغییر کارکرد و کمک باقی‌مانده را جدا می‌بینیم؛ تعداد ملاقات جای دریافت کامل روش را نمی‌گیرد.",
+      "work_nodes": [
+        "AMI30-N1",
+        "AMI30-N2",
+        "AMI30-N3"
+      ],
+      "node_traversal": "Each node once in authored sequence; one selected option and its matching reply. Variant replaces base before display; no replayed opening after N3.",
+      "closing_therapist": "این خلاصه را بخوانید؛ چه چیزی باید اصلاح شود؟ بعد از توضیح مسیرها، انتخاب خودتان چیست؟",
+      "closing_response_policy": "Client reflection/choice must be the explicit current branch response. Asking for explanation, silence, politeness or considering never becomes agreement. Clarify unresolved choice without reopening all earlier questions.",
+      "record_contents": [
+        "reported/observed current evidence with source",
+        "provisional formulation and genuine unknowns",
+        "actually performed component and client response",
+        "explicit next-step choice or refusal/considering",
+        "real follow-up due and responsible party if needed",
+        "case-specific SUP note preserved across chapters"
+      ],
+      "supervision": {
+        "question": "آیا رضایت برای مسیر بعد روشن بود یا فقط درخواست توضیح شنیدی؟",
+        "clinical_rationale": "«می‌خواهم دلیل‌ها را بدانم» پایان یا انتقال را فعال نمی‌کند. تصمیم و مسئول پیگیری از همان شاخه واقعی می‌آید.",
+        "presentation": "First show exact frozen source question, chosen therapist text and matching client reply. Explain only the corresponding issue or strength; show suitable alternative from same node; conclude with case-specific next review.",
+        "no_error_path": "Discuss an appropriate choice and remaining uncertainty; do not require a fabricated mistake.",
+        "note_owner": "P9-NEW-01; retain previous versions and authored feedback provenance."
+      }
+    },
+    {
+      "contact_template_number": 31,
+      "goal": "پایان هدف‌محور یا ادامه محدود در پایان بازی",
+      "opening_therapist": "امیررضا، در این فاصله چطور بودید؟ خودتان برای این دیدار بیشتر بررسی فاصله جلسات را می‌خواهید یا کمک برای یک موقعیت مشخص؟",
+      "opening_response": "Use matching authored cue/current report. The open check-in does not force a new symptom or improvement.",
+      "review_gate": "Read actual last contact, disclosure, chosen/not chosen step, reported execution and previous case-specific SUP. If absent, clarify; do not recite a fictitious prior session.",
+      "bridge_to_clinical_work": "از یک نمونه تازه درباره همه روابط نتیجه نمی‌گیریم؛ فایده و بار ادامه برای خودتان هم مهم است.",
+      "work_nodes": [
+        "AMI31-N1",
+        "AMI31-N2",
+        "AMI31-N3"
+      ],
+      "node_traversal": "Each node once in authored sequence; one selected option and its matching reply. Variant replaces base before display; no replayed opening after N3.",
+      "closing_therapist": "پایان هدف‌محور، ادامه محدود یا انتقال؛ دلیل و انتخاب شما کدام است؟ خلاصه و راه پیگیری باید با همان انتخاب هماهنگ بماند.",
+      "closing_response_policy": "Client reflection/choice must be the explicit current branch response. Asking for explanation, silence, politeness or considering never becomes agreement. Clarify unresolved choice without reopening all earlier questions.",
+      "record_contents": [
+        "reported/observed current evidence with source",
+        "provisional formulation and genuine unknowns",
+        "actually performed component and client response",
+        "explicit next-step choice or refusal/considering",
+        "real follow-up due and responsible party if needed",
+        "case-specific SUP note preserved across chapters"
+      ],
+      "supervision": {
+        "question": "آیا پایان بازی به پایان اجباری درمان تبدیل شد؟",
+        "clinical_rationale": "استقلال به معنی هرگز کمک نخواستن نیست. شماره۳۱ پروتکل کامل نمی‌سازد؛ پایان، ادامه یا انتقال به هدف، نیاز، ترجیح و شواهد واقعی وابسته است.",
+        "presentation": "First show exact frozen source question, chosen therapist text and matching client reply. Explain only the corresponding issue or strength; show suitable alternative from same node; conclude with case-specific next review.",
+        "no_error_path": "Discuss an appropriate choice and remaining uncertainty; do not require a fabricated mistake.",
+        "note_owner": "P9-NEW-01; retain previous versions and authored feedback provenance."
+      }
+    }
+  ]
+}

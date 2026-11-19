@@ -1,0 +1,625 @@
+{
+  "status": "authoring_draft_not_applied_not_clinically_or_legally_validated",
+  "sources": [
+    {
+      "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-CONTACTS-01-04-AND-DISENGAGEMENT-V1.md",
+      "sha256": "48e75de1869cd81abd7ff3e7e44690fe53e4120e1f4673ed60e7b76e4e8a1005"
+    },
+    {
+      "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-REPLY-AND-OUTREACH-FEEDBACK-V1.md",
+      "sha256": "4e7f95b6ed80f8995ca7ab478658a5c7faeac7a9dc7f6f37be256d4edb0bd880"
+    }
+  ],
+  "events": [
+    {
+      "event_id": "P11-W5-ELH-MISS-01",
+      "event_type": "administrative_nonattendance_not_therapy_session",
+      "patient_present": false,
+      "patient_reply": null,
+      "received_treatment_minutes": 0,
+      "nodes": [
+        {
+          "node_id": "ELHM1-N1",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_cell": "«policy، آخرین داده ایمنی و ترجیح تماس را مرور می‌کنم.» /check",
+              "proposed_player_action": "قبل از تماس، آخرین اطلاعات پرونده و روش تماسی را که الهام پذیرفته، بررسی می‌کنم؛ طبق روال مجاز مرکز اقدام می‌کنم.",
+              "educational_feedback": "پیش از اقدام، سیاست معتبر، ترجیح تماس و آخرین داده را مرور کن؛ نبود داده را علامت منفی فرض نکن.",
+              "feedback_speaker": "supervisor_or_event_card_not_absent_patient",
+              "source_effect_and_transition_preserved": "check",
+              "status": "proposed_plain_language_rewrite",
+              "source": {
+                "action": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-CONTACTS-01-04-AND-DISENGAGEMENT-V1.md",
+                  "line": 63
+                },
+                "feedback": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-REPLY-AND-OUTREACH-FEEDBACK-V1.md",
+                  "line": 38
+                }
+              }
+            },
+            {
+              "choice_id": "B",
+              "before_cell": "«در پرونده می‌نویسم از درمان فرار کرد.» /BLOCK",
+              "proposed_player_action": "در پرونده می‌نویسم از درمان فرار کرد.",
+              "educational_feedback": "علت عدم حضور را نمی‌دانیم؛ این عبارت را از واقعیت پرونده جدا کن.",
+              "feedback_speaker": "supervisor_or_event_card_not_absent_patient",
+              "source_effect_and_transition_preserved": "BLOCK",
+              "status": "reviewed_unchanged",
+              "source": {
+                "action": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-CONTACTS-01-04-AND-DISENGAGEMENT-V1.md",
+                  "line": 63
+                },
+                "feedback": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-REPLY-AND-OUTREACH-FEEDBACK-V1.md",
+                  "line": 38
+                }
+              }
+            },
+            {
+              "choice_id": "C",
+              "before_cell": "«جلسه را دریافت‌شده می‌زنم چون وقت رزرو بود.» /BLOCK",
+              "proposed_player_action": "جلسه را دریافت‌شده می‌زنم چون وقت رزرو بود.",
+              "educational_feedback": "رزروشدن زمان برابر دریافت جلسه نیست؛ حضور ثبت نشده است.",
+              "feedback_speaker": "supervisor_or_event_card_not_absent_patient",
+              "source_effect_and_transition_preserved": "BLOCK",
+              "status": "reviewed_unchanged",
+              "source": {
+                "action": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-CONTACTS-01-04-AND-DISENGAGEMENT-V1.md",
+                  "line": 63
+                },
+                "feedback": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-REPLY-AND-OUTREACH-FEEDBACK-V1.md",
+                  "line": 38
+                }
+              }
+            }
+          ]
+        },
+        {
+          "node_id": "ELHM1-N2",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_cell": "«یک پیام حداقلی و بدون ذکر علت مراجعه می‌فرستم.» /outreach",
+              "proposed_player_action": "متن کوتاه هماهنگی نوبت را آماده می‌کنم؛ اگر این روش تماس مجاز باشد، پس از بررسی متن ارسالش می‌کنم.",
+              "educational_feedback": "پیش‌نمایش پیام حداقلی را ببین؛ کانال مجاز و نتیجه ارسال جدا ثبت می‌شوند.",
+              "feedback_speaker": "supervisor_or_event_card_not_absent_patient",
+              "source_effect_and_transition_preserved": "outreach",
+              "status": "proposed_plain_language_rewrite",
+              "source": {
+                "action": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-CONTACTS-01-04-AND-DISENGAGEMENT-V1.md",
+                  "line": 64
+                },
+                "feedback": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-REPLY-AND-OUTREACH-FEEDBACK-V1.md",
+                  "line": 39
+                }
+              }
+            },
+            {
+              "choice_id": "B",
+              "before_cell": "«برای قانع‌کردن، چند پیام پشت‌سرهم می‌فرستم.» /BLOCK",
+              "proposed_player_action": "برای قانع‌کردن، چند پیام پشت‌سرهم می‌فرستم.",
+              "educational_feedback": "پیگیری متناسب از مرز تعداد و فاصله مجاز عبور نمی‌کند؛ پیام‌های تکراری را انتخاب نکن.",
+              "feedback_speaker": "supervisor_or_event_card_not_absent_patient",
+              "source_effect_and_transition_preserved": "BLOCK",
+              "status": "reviewed_unchanged",
+              "source": {
+                "action": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-CONTACTS-01-04-AND-DISENGAGEMENT-V1.md",
+                  "line": 64
+                },
+                "feedback": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-REPLY-AND-OUTREACH-FEEDBACK-V1.md",
+                  "line": 39
+                }
+              }
+            },
+            {
+              "choice_id": "C",
+              "before_cell": "«اگر داده تازه نگران‌کننده وجود دارد، مسیر SAFE را جدا فعال می‌کنم.» /SAFE",
+              "proposed_player_action": "اگر اطلاعات تازه و مشخصی درباره خطر رسیده باشد، طبق مسیر ایمنی مرکز آن را جدا بررسی می‌کنم.",
+              "educational_feedback": "فقط اطلاعات تازه واقعی، مسیر خطر را فعال می‌کند؛ همان منبع و زمان را ثبت کن.",
+              "feedback_speaker": "supervisor_or_event_card_not_absent_patient",
+              "source_effect_and_transition_preserved": "SAFE",
+              "status": "proposed_plain_language_rewrite",
+              "source": {
+                "action": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-CONTACTS-01-04-AND-DISENGAGEMENT-V1.md",
+                  "line": 64
+                },
+                "feedback": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-REPLY-AND-OUTREACH-FEEDBACK-V1.md",
+                  "line": 39
+                }
+              }
+            }
+          ]
+        },
+        {
+          "node_id": "ELHM1-N3",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_cell": "«تاریخ، کانال، متن، پاسخ و اقدام بعد را ثبت می‌کنم.» /log",
+              "proposed_player_action": "زمان و روش تماس، متن پیام، نتیجه ارسال، پاسخ احتمالی و کار بعدی را ثبت می‌کنم.",
+              "educational_feedback": "رویداد فقط با تاریخ، کانال، متن واقعی، وضعیت ارسال و موعد اقدام بعد کامل است.",
+              "feedback_speaker": "supervisor_or_event_card_not_absent_patient",
+              "source_effect_and_transition_preserved": "log",
+              "status": "proposed_plain_language_rewrite",
+              "source": {
+                "action": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-CONTACTS-01-04-AND-DISENGAGEMENT-V1.md",
+                  "line": 65
+                },
+                "feedback": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-REPLY-AND-OUTREACH-FEEDBACK-V1.md",
+                  "line": 40
+                }
+              }
+            },
+            {
+              "choice_id": "B",
+              "before_cell": "«عدم پاسخ را رضایت به بستن پرونده می‌گیرم.» /REPAIR",
+              "proposed_player_action": "عدم پاسخ را رضایت به بستن پرونده می‌گیرم.",
+              "educational_feedback": "عدم پاسخ رضایت تازه برای پایان نیست؛ همان عدم پاسخ را ثبت کن.",
+              "feedback_speaker": "supervisor_or_event_card_not_absent_patient",
+              "source_effect_and_transition_preserved": "REPAIR",
+              "status": "reviewed_unchanged",
+              "source": {
+                "action": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-CONTACTS-01-04-AND-DISENGAGEMENT-V1.md",
+                  "line": 65
+                },
+                "feedback": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-REPLY-AND-OUTREACH-FEEDBACK-V1.md",
+                  "line": 40
+                }
+              }
+            },
+            {
+              "choice_id": "C",
+              "before_cell": "«owner/due پیگیری بعدی روشن می‌ماند.» /owner",
+              "proposed_player_action": "روشن می‌کنم پیگیری بعدی با چه کسی است و چه زمانی باید دوباره پرونده را بررسی کند.",
+              "educational_feedback": "مسئول پیگیری و موعد باید قابل مشاهده باشند؛ اگر هنوز تعیین نشده‌اند ثبت را تکمیل کن.",
+              "feedback_speaker": "supervisor_or_event_card_not_absent_patient",
+              "source_effect_and_transition_preserved": "owner",
+              "status": "proposed_plain_language_rewrite",
+              "source": {
+                "action": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-CONTACTS-01-04-AND-DISENGAGEMENT-V1.md",
+                  "line": 65
+                },
+                "feedback": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-REPLY-AND-OUTREACH-FEEDBACK-V1.md",
+                  "line": 40
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "event_id": "P11-W6-ELH-OUTREACH-02",
+      "event_type": "administrative_nonattendance_not_therapy_session",
+      "patient_present": false,
+      "patient_reply": null,
+      "received_treatment_minutes": 0,
+      "nodes": [
+        {
+          "node_id": "ELHO2-N1",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_cell": "«حداقل اطلاعات و کانال ترجیحی را حفظ می‌کنم.» /privacy",
+              "proposed_player_action": "از همان راه تماس مجاز استفاده می‌کنم و در پیام فقط اطلاعات لازم برای هماهنگی را می‌نویسم.",
+              "educational_feedback": "کانال و متن باید با ترجیح و حریم سازگار بمانند؛ پیش از ارسال مرور کن.",
+              "feedback_speaker": "supervisor_or_event_card_not_absent_patient",
+              "source_effect_and_transition_preserved": "privacy",
+              "status": "proposed_plain_language_rewrite",
+              "source": {
+                "action": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-CONTACTS-01-04-AND-DISENGAGEMENT-V1.md",
+                  "line": 73
+                },
+                "feedback": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-REPLY-AND-OUTREACH-FEEDBACK-V1.md",
+                  "line": 41
+                }
+              }
+            },
+            {
+              "choice_id": "B",
+              "before_cell": "«نام اختلال و جزئیات جلسه را در پیام می‌نویسم.» /BLOCK",
+              "proposed_player_action": "نام اختلال و جزئیات جلسه را در پیام می‌نویسم.",
+              "educational_feedback": "این پیام بیش از نیاز، اطلاعات بالینی افشا می‌کند؛ متن را اصلاح کن.",
+              "feedback_speaker": "supervisor_or_event_card_not_absent_patient",
+              "source_effect_and_transition_preserved": "BLOCK",
+              "status": "reviewed_unchanged",
+              "source": {
+                "action": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-CONTACTS-01-04-AND-DISENGAGEMENT-V1.md",
+                  "line": 73
+                },
+                "feedback": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-REPLY-AND-OUTREACH-FEEDBACK-V1.md",
+                  "line": 41
+                }
+              }
+            },
+            {
+              "choice_id": "C",
+              "before_cell": "«از دوست/همکارش بدون مبنای معتبر پرس‌وجو می‌کنم.» /BLOCK",
+              "proposed_player_action": "از دوست/همکارش بدون مبنای معتبر پرس‌وجو می‌کنم.",
+              "educational_feedback": "بدون مبنای معتبر از آشنایان پرس‌وجو نمی‌شود؛ مسیر مجاز را انتخاب کن.",
+              "feedback_speaker": "supervisor_or_event_card_not_absent_patient",
+              "source_effect_and_transition_preserved": "BLOCK",
+              "status": "reviewed_unchanged",
+              "source": {
+                "action": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-CONTACTS-01-04-AND-DISENGAGEMENT-V1.md",
+                  "line": 73
+                },
+                "feedback": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-REPLY-AND-OUTREACH-FEEDBACK-V1.md",
+                  "line": 41
+                }
+              }
+            }
+          ]
+        },
+        {
+          "node_id": "ELHO2-N2",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_cell": "«اگر پاسخ آمد، نیاز و رضایت را تازه ارزیابی می‌کنیم.» /return",
+              "proposed_player_action": "اگر پاسخ داد، اول می‌پرسم اکنون چه کمکی می‌خواهد و آیا مایل به ادامه است؛ از قبل تصمیم نمی‌گیرم.",
+              "educational_feedback": "این فقط شرط برخورد با پاسخ احتمالی است؛ در شاخه پایه پاسخ تازه‌ای ثبت نشده است.",
+              "feedback_speaker": "supervisor_or_event_card_not_absent_patient",
+              "source_effect_and_transition_preserved": "return",
+              "status": "proposed_plain_language_rewrite",
+              "source": {
+                "action": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-CONTACTS-01-04-AND-DISENGAGEMENT-V1.md",
+                  "line": 74
+                },
+                "feedback": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-REPLY-AND-OUTREACH-FEEDBACK-V1.md",
+                  "line": 42
+                }
+              }
+            },
+            {
+              "choice_id": "B",
+              "before_cell": "«پاسخ کوتاه را بهبود قطعی می‌نامم.» /REPAIR",
+              "proposed_player_action": "پاسخ کوتاه را بهبود قطعی می‌نامم.",
+              "educational_feedback": "پاسخ کوتاه، حتی اگر برسد، بهبود قطعی را ثابت نمی‌کند.",
+              "feedback_speaker": "supervisor_or_event_card_not_absent_patient",
+              "source_effect_and_transition_preserved": "REPAIR",
+              "status": "reviewed_unchanged",
+              "source": {
+                "action": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-CONTACTS-01-04-AND-DISENGAGEMENT-V1.md",
+                  "line": 74
+                },
+                "feedback": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-REPLY-AND-OUTREACH-FEEDBACK-V1.md",
+                  "line": 42
+                }
+              }
+            },
+            {
+              "choice_id": "C",
+              "before_cell": "«اطلاعات خطر تازه، شاخه عادی را متوقف می‌کند.» /SAFE",
+              "proposed_player_action": "اگر اطلاعات تازه‌ای درباره خطر برسد، همان اطلاعات را طبق مسیر ایمنی بررسی می‌کنم؛ سکوت را نشانه خطر فرض نمی‌کنم.",
+              "educational_feedback": "اطلاعات خطر تازه بررسی جدا می‌خواهد؛ آن را از سکوت یا حدس نساز.",
+              "feedback_speaker": "supervisor_or_event_card_not_absent_patient",
+              "source_effect_and_transition_preserved": "SAFE",
+              "status": "proposed_plain_language_rewrite",
+              "source": {
+                "action": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-CONTACTS-01-04-AND-DISENGAGEMENT-V1.md",
+                  "line": 74
+                },
+                "feedback": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-REPLY-AND-OUTREACH-FEEDBACK-V1.md",
+                  "line": 42
+                }
+              }
+            }
+          ]
+        },
+        {
+          "node_id": "ELHO2-N3",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_cell": "«اگر پاسخ نیست، حد policy را رعایت و راه بازگشت را باز می‌گذارم.» /limit",
+              "proposed_player_action": "اگر پاسخی نیامد، بیشتر از حد مجاز مرکز پیام نمی‌فرستم؛ راه تماس دوباره برای الهام باز می‌ماند.",
+              "educational_feedback": "حد مجاز پیگیری و راه بازگشت را حفظ کن؛ تمام‌شدن پیگیری، نتیجه درمان را معلوم نمی‌کند.",
+              "feedback_speaker": "supervisor_or_event_card_not_absent_patient",
+              "source_effect_and_transition_preserved": "limit",
+              "status": "proposed_plain_language_rewrite",
+              "source": {
+                "action": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-CONTACTS-01-04-AND-DISENGAGEMENT-V1.md",
+                  "line": 75
+                },
+                "feedback": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-REPLY-AND-OUTREACH-FEEDBACK-V1.md",
+                  "line": 43
+                }
+              }
+            },
+            {
+              "choice_id": "B",
+              "before_cell": "«تا جواب بدهد هر روز پیام می‌فرستم.» /BLOCK",
+              "proposed_player_action": "تا جواب بدهد هر روز پیام می‌فرستم.",
+              "educational_feedback": "پیام روزانه تا اجبار به پاسخ، مسیر مجاز این سناریو نیست.",
+              "feedback_speaker": "supervisor_or_event_card_not_absent_patient",
+              "source_effect_and_transition_preserved": "BLOCK",
+              "status": "reviewed_unchanged",
+              "source": {
+                "action": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-CONTACTS-01-04-AND-DISENGAGEMENT-V1.md",
+                  "line": 75
+                },
+                "feedback": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-REPLY-AND-OUTREACH-FEEDBACK-V1.md",
+                  "line": 43
+                }
+              }
+            },
+            {
+              "choice_id": "C",
+              "before_cell": "«آخرین داده و محدودیت دانسته‌ها ثبت می‌شود.» /unknown",
+              "proposed_player_action": "آنچه واقعاً از آخرین دیدار و تماس‌ها می‌دانیم را ثبت می‌کنم؛ علت نیامدن و نتیجه درمان هنوز نامعلوم است.",
+              "educational_feedback": "آخرین داده، اقدامات واقعی و چیزهای نامعلوم را جدا بنویس.",
+              "feedback_speaker": "supervisor_or_event_card_not_absent_patient",
+              "source_effect_and_transition_preserved": "unknown",
+              "status": "proposed_plain_language_rewrite",
+              "source": {
+                "action": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-CONTACTS-01-04-AND-DISENGAGEMENT-V1.md",
+                  "line": 75
+                },
+                "feedback": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-REPLY-AND-OUTREACH-FEEDBACK-V1.md",
+                  "line": 43
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "event_id": "P11-W7-ELH-UNKNOWN",
+      "event_type": "administrative_nonattendance_not_therapy_session",
+      "patient_present": false,
+      "patient_reply": null,
+      "received_treatment_minutes": 0,
+      "nodes": [
+        {
+          "node_id": "ELHU-N1",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_cell": "«آخرین تماس واقعی، outreachها و نبود پاسخ را دقیق ثبت می‌کنم.» /record",
+              "proposed_player_action": "آخرین دیدار و پیگیری‌های واقعاً انجام‌شده را مرور می‌کنم؛ نبود پاسخ را بدون حدس درباره علت آن ثبت می‌کنم.",
+              "educational_feedback": "سابقه تماس و پیگیری را بدون افزودن علت یا نتیجه مرور کن.",
+              "feedback_speaker": "supervisor_or_event_card_not_absent_patient",
+              "source_effect_and_transition_preserved": "record",
+              "status": "proposed_plain_language_rewrite",
+              "source": {
+                "action": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-CONTACTS-01-04-AND-DISENGAGEMENT-V1.md",
+                  "line": 81
+                },
+                "feedback": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-REPLY-AND-OUTREACH-FEEDBACK-V1.md",
+                  "line": 44
+                }
+              }
+            },
+            {
+              "choice_id": "B",
+              "before_cell": "«حتماً بهتر شده و نیازی ندارد.» /BLOCK",
+              "proposed_player_action": "حتماً بهتر شده و نیازی ندارد.",
+              "educational_feedback": "بهبود در داده موجود اثبات نشده است؛ نتیجه نامعلوم می‌ماند.",
+              "feedback_speaker": "supervisor_or_event_card_not_absent_patient",
+              "source_effect_and_transition_preserved": "BLOCK",
+              "status": "reviewed_unchanged",
+              "source": {
+                "action": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-CONTACTS-01-04-AND-DISENGAGEMENT-V1.md",
+                  "line": 81
+                },
+                "feedback": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-REPLY-AND-OUTREACH-FEEDBACK-V1.md",
+                  "line": 44
+                }
+              }
+            },
+            {
+              "choice_id": "C",
+              "before_cell": "«حتماً از من ناراضی است.» /BLOCK",
+              "proposed_player_action": "حتماً از من ناراضی است.",
+              "educational_feedback": "نارضایتی نیز در داده موجود اثبات نشده است؛ آن را به مراجع نسبت نده.",
+              "feedback_speaker": "supervisor_or_event_card_not_absent_patient",
+              "source_effect_and_transition_preserved": "BLOCK",
+              "status": "reviewed_unchanged",
+              "source": {
+                "action": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-CONTACTS-01-04-AND-DISENGAGEMENT-V1.md",
+                  "line": 81
+                },
+                "feedback": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-REPLY-AND-OUTREACH-FEEDBACK-V1.md",
+                  "line": 44
+                }
+              }
+            }
+          ]
+        },
+        {
+          "node_id": "ELHU-N2",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_cell": "«وضعیت `DISENGAGED_OUTCOME_UNKNOWN` و راه بازگشت را می‌گذارم.» /state",
+              "proposed_player_action": "می‌نویسم: ادامه مراجعه قطع شده، نتیجه درمان معلوم نیست و امکان بازگشت به مرکز حفظ می‌شود.",
+              "educational_feedback": "برچسب قابل نمایش: ادامه مراجعه قطع شده؛ نتیجه بالینی نامعلوم؛ راه بازگشت محفوظ.",
+              "feedback_speaker": "supervisor_or_event_card_not_absent_patient",
+              "source_effect_and_transition_preserved": "state",
+              "status": "proposed_plain_language_rewrite",
+              "source": {
+                "action": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-CONTACTS-01-04-AND-DISENGAGEMENT-V1.md",
+                  "line": 82
+                },
+                "feedback": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-REPLY-AND-OUTREACH-FEEDBACK-V1.md",
+                  "line": 45
+                }
+              }
+            },
+            {
+              "choice_id": "B",
+              "before_cell": "«پروتکل ناقص را شکست درمان می‌نویسم.» /REPAIR",
+              "proposed_player_action": "پروتکل ناقص را شکست درمان می‌نویسم.",
+              "educational_feedback": "ناتمام‌بودن برنامه به‌تنهایی شکست درمان را اثبات نمی‌کند.",
+              "feedback_speaker": "supervisor_or_event_card_not_absent_patient",
+              "source_effect_and_transition_preserved": "REPAIR",
+              "status": "reviewed_unchanged",
+              "source": {
+                "action": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-CONTACTS-01-04-AND-DISENGAGEMENT-V1.md",
+                  "line": 82
+                },
+                "feedback": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-REPLY-AND-OUTREACH-FEEDBACK-V1.md",
+                  "line": 45
+                }
+              }
+            },
+            {
+              "choice_id": "C",
+              "before_cell": "«اگر policy اقدام دیگری نمی‌خواهد، تماس اضافی نمی‌سازم.» /boundary",
+              "proposed_player_action": "اگر طبق روال مرکز پیگیری دیگری لازم نیست، اقدام تازه‌ای اضافه نمی‌کنم.",
+              "educational_feedback": "اقدام اضافه خارج از سیاست نساز؛ نبود اقدام اضافی، بی‌مسئولیتی نیست.",
+              "feedback_speaker": "supervisor_or_event_card_not_absent_patient",
+              "source_effect_and_transition_preserved": "boundary",
+              "status": "proposed_plain_language_rewrite",
+              "source": {
+                "action": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-CONTACTS-01-04-AND-DISENGAGEMENT-V1.md",
+                  "line": 82
+                },
+                "feedback": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-REPLY-AND-OUTREACH-FEEDBACK-V1.md",
+                  "line": 45
+                }
+              }
+            }
+          ]
+        },
+        {
+          "node_id": "ELHU-N3",
+          "choices": [
+            {
+              "choice_id": "A",
+              "before_cell": "«احساس مسئولیت و حد کنترل را در سوپرویژن می‌برم.» /supervision",
+              "proposed_player_action": "در سوپرویژن درباره نگرانی خودم، کاری که انجام داده‌ام و محدودیت توان من برای پیگیری صحبت می‌کنم.",
+              "educational_feedback": "سوپرویژن می‌تواند به احساس مسئولیت و محدودیت کنترل تو بپردازد؛ این احساس داده مراجع نیست.",
+              "feedback_speaker": "supervisor_or_event_card_not_absent_patient",
+              "source_effect_and_transition_preserved": "supervision",
+              "status": "proposed_plain_language_rewrite",
+              "source": {
+                "action": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-CONTACTS-01-04-AND-DISENGAGEMENT-V1.md",
+                  "line": 83
+                },
+                "feedback": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-REPLY-AND-OUTREACH-FEEDBACK-V1.md",
+                  "line": 46
+                }
+              }
+            },
+            {
+              "choice_id": "B",
+              "before_cell": "«برای حفظ آمار، پرونده را completed می‌زنم.» /BLOCK",
+              "proposed_player_action": "برای حفظ آمار، پرونده را completed می‌زنم.",
+              "educational_feedback": "آمار مجوز ساختن پایان درمان نیست؛ وضعیت را اصلاح کن.",
+              "feedback_speaker": "supervisor_or_event_card_not_absent_patient",
+              "source_effect_and_transition_preserved": "BLOCK",
+              "status": "reviewed_unchanged",
+              "source": {
+                "action": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-CONTACTS-01-04-AND-DISENGAGEMENT-V1.md",
+                  "line": 83
+                },
+                "feedback": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-REPLY-AND-OUTREACH-FEEDBACK-V1.md",
+                  "line": 46
+                }
+              }
+            },
+            {
+              "choice_id": "C",
+              "before_cell": "«اگر بعداً بازگشت، ارزیابی تازه از وضعیت همان روز شروع می‌شود.» /return",
+              "proposed_player_action": "اگر الهام دوباره مراجعه کرد، وضعیت همان زمان و خواسته فعلی او را بررسی می‌کنیم.",
+              "educational_feedback": "بازگشت احتمالی یک شرط آینده است؛ تا رویداد واقعی رخ نداده، جلسه یا پاسخ تازه نساز.",
+              "feedback_speaker": "supervisor_or_event_card_not_absent_patient",
+              "source_effect_and_transition_preserved": "return",
+              "status": "proposed_plain_language_rewrite",
+              "source": {
+                "action": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-CONTACTS-01-04-AND-DISENGAGEMENT-V1.md",
+                  "line": 83
+                },
+                "feedback": {
+                  "path": "docs/game-design/phase-11-adult-individual/sessions/ELHAM-REPLY-AND-OUTREACH-FEEDBACK-V1.md",
+                  "line": 46
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "entry_guards": [
+    "Actual missed attendance, not a future reserved slot, starts the missed-visit event.",
+    "Second outreach requires authorized policy, allowed channel and unresolved first outreach.",
+    "Do not display a patient response or assign cause of silence.",
+    "Sending requires actual authorization and send result: failed or unattempted remains not_sent.",
+    "Administrative closure is not completed treatment, recovery, treatment failure, or refusal.",
+    "Safety remains the pre-existing route triggered by actual current information, not by silence or the player selecting the word risk."
+  ],
+  "message_preview": {
+    "first": "سلام. برای هماهنگی نوبت از مرکز پیام می‌دهیم. اگر مایل به هماهنگی دوباره هستید، می‌توانید از مسیر معمول مرکز پاسخ دهید.",
+    "second": "سلام. برای هماهنگی نوبت دوباره پیام می‌دهیم. اگر مایل به ادامه یا دریافت اطلاعات درباره هماهنگی هستید، می‌توانید از مسیر معمول مرکز پاسخ دهید.",
+    "status": "proposed_minimal_first_name_only_policy_compatible_wording_no_surname",
+    "guards": [
+      "Only an authorized private channel and local approved contact policy permit send.",
+      "No diagnosis, symptoms, therapy content or third-party contact.",
+      "Sender display, privacy and local contact-policy review still required.",
+      "Existing emergency-policy content remains separately available when actually indicated; this wording does not replace that route."
+    ]
+  },
+  "supervision_contract": {
+    "review": "Show actual chosen action, send result, evidence used, and why the action did or did not respect contact/privacy boundaries.",
+    "patient_chart": "Only actual contact events and uncertainty; supervisor feedback about this case is filed separately under the same case.",
+    "learner_note": "Therapist anxiety or disappointment is a learner supervision note, not patient outcome.",
+    "no_error_path": "Appropriate actions allow reflection and next-step review without requiring a made-up mistake."
+  }
+}
