@@ -1,0 +1,822 @@
+{
+  "schema_version": "3.0.0",
+  "project": "RavanPlus (روان‌پلاس) — Complete Phase 1 Three-Track Bundle",
+  "clinical_release_allowed": false,
+  "summary_totals": {
+    "total_tracks": 3,
+    "total_cases": 85,
+    "couples_sessions": 290,
+    "couples_turns": 2900,
+    "child_sessions": 249,
+    "child_turns": 2490
+  },
+  "phase_1_tracks": {
+    "track_1_adult_individual": {
+      "status": "completed",
+      "chapters": 12,
+      "cases": 25,
+      "handoff_doc_url": "https://docs.google.com/document/d/1eiuRep13hwxypohmPL-zEZBwbspuhpoXw4tb9rBIJ6w/edit?usp=drivesdk",
+      "json_bundle_url": "https://drive.google.com/file/d/1wzR_UBXr6h5nk40smGp00BqRWKBzZl3B/view?usp=drivesdk"
+    },
+    "track_2_couples_therapy": {
+      "status": "completed",
+      "chapters": 15,
+      "cases": 32,
+      "turns_per_session": 10,
+      "supervision_turns_per_case": 4,
+      "roadmap_doc_url": "https://docs.google.com/document/d/1ByItw8HGQuhK7Ml_bJoEjWQdm7gNwAzuSOHEqOQ2_xs/edit?usp=drivesdk",
+      "drive_folder_url": "https://drive.google.com/drive/folders/1k1fgl8pu8sgEMa9cK1_ba9v9Drdb2xcV"
+    },
+    "track_3_child_adolescent": {
+      "status": "completed",
+      "chapters": 14,
+      "cases": 28,
+      "turns_per_session": 10,
+      "supervision_turns_per_case": 4,
+      "roadmap_doc_url": "https://docs.google.com/document/d/1OpMmiKRtCsWeanYQOwuF2N0eDnPnq130brzjkjNSO_4/edit?usp=drivesdk",
+      "drive_folder_url": "https://drive.google.com/drive/folders/12UfHRAYVsj81QeTJsJyAOhLYbHIxXSRU"
+    }
+  },
+  "master_docs": {
+    "master_game_overview": "https://docs.google.com/document/d/1I3JrrFVPe6UhJb17gylIdysUhRcLxGph9I7aW4vWsbw/edit?usp=drivesdk",
+    "master_systems_and_json_blueprint": "https://docs.google.com/document/d/1TcF4cj6vBqo3Xz-esSWc4zcokpKEVfzE3Jv15iYnXro/edit?usp=drivesdk",
+    "clinic_operations_and_letters": "https://docs.google.com/document/d/1MyMXFaQ_sYTqjsLDu0xy-Mv9bZZX9j_hYGgivNqw7-w/edit?usp=drivesdk",
+    "assets_folder_34_images": "https://drive.google.com/drive/folders/1EUNvfPhK79fbK4cZzfLekScaFEeQqAWh"
+  },
+  "final_code_ui_fixes_queued": [
+    "Left rail must be global career/world navigation (Home, Calendar, Clients, Supervisors, Training [locked in Ch.1], City/Map, Finance, Network, Settings + avatar card), NOT a linear stage/case list.",
+    "Separate two distinct cinematic scenes: full-width Job Interview scene vs. 3D Therapy Room scene with right 4-tab panel (Dialogue, Notes, Assessment, Tools).",
+    "Remove raw alliance/data-quality numbers and mid-session yellow Dr. Shabani popups; move all 3-layer feedback strictly post-session into 'My Learning'.",
+    "Enforce in-world entry gating (Calendar -> 2-3 min File Review & 2 Priorities -> Therapy Room) and lock quick notes until Session 1 frame/consent.",
+    "Clean top bar (45-min fictional clock + event/client info) and bottom toolbar (immediate session actions only: End Session, Pause, Quick Note, Assessment Tool, Client Info)."
+  ],
+  "couples_session_formats": [
+    {
+      "id": "conjoint_2p",
+      "label_fa": "جلسه مشترک دو نفره",
+      "description": "Standard couples therapy format maintaining balanced therapeutic alliance with both partners."
+    },
+    {
+      "id": "individual_1on1",
+      "label_fa": "جلسه تکی یک‌نفره",
+      "description": "Individual sessions for romantic breakup grief, post-divorce recovery, or parallel individual history."
+    },
+    {
+      "id": "mixed_gottman_assessment",
+      "label_fa": "ارزیابی مختلط ۴بخشی گاتمن",
+      "description": "Session 1 Joint -> Session 2 Individual Partner A -> Session 3 Individual Partner B -> Session 4 Joint Feedback."
+    },
+    {
+      "id": "discernment_mixed",
+      "label_fa": "مشاوره تمیز پیش از طلاق (ویلیام دوهرتی)",
+      "description": "1-5 sessions emphasizing individual conversations for mixed-agenda couples choosing among status quo, divorce, or 6-month couples therapy."
+    },
+    {
+      "id": "safety_individual_split",
+      "label_fa": "پروتکل ایمنی و تفکیک فردی (NICE PH50)",
+      "description": "Immediate cessation of conjoint therapy and split to confidential individual safety planning & referral when domestic abuse or coercive control is detected."
+    },
+    {
+      "id": "solo_in_relationship",
+      "label_fa": "درمان فردی با محوریت رابطه در غیاب شریک",
+      "description": "Working with one partnered client when the other partner refuses to attend or does not know; strict non-labeling of absent partner and safety screening."
+    }
+  ],
+  "child_session_formats": [
+    {
+      "id": "parent_only_intake",
+      "label_fa": "مصاحبه فقط با والدین"
+    },
+    {
+      "id": "child_play_observation",
+      "label_fa": "بازی‌درمانی و مشاهده رشدی"
+    },
+    {
+      "id": "adolescent_1on1",
+      "label_fa": "جلسه فردی نوجوان با قرارداد محرمانگی"
+    },
+    {
+      "id": "parent_child_dyadic",
+      "label_fa": "جلسه دونفره والد-کودک"
+    },
+    {
+      "id": "parent_training_cbt",
+      "label_fa": "آموزش والدین (PMT / SPACE)"
+    },
+    {
+      "id": "family_systemic",
+      "label_fa": "جلسه خانوادگی مشترک"
+    },
+    {
+      "id": "safeguarding_emergency",
+      "label_fa": "پروتکل ایمنی فوری و گزارش‌دهی"
+    }
+  ],
+  "verified_clinical_references": {
+    "gottman_method": "https://www.gottman.com/about/the-gottman-method/",
+    "sound_relationship_house": "https://www.gottman.com/blog/what-is-the-sound-relationship-house/",
+    "four_horsemen": "https://www.gottman.com/blog/the-four-horsemen-the-antidotes/",
+    "cbct_and_eft": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9645475/",
+    "ibct": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5096782/",
+    "cbct_ptsd": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4404628/",
+    "nice_ng222_depression": "https://www.nice.org.uk/guidance/ng222/chapter/recommendations",
+    "nice_ph50_domestic_abuse": "https://www.nice.org.uk/guidance/ph50/chapter/recommendations",
+    "discernment_counseling_pubmed": "https://pubmed.ncbi.nlm.nih.gov/26189438/",
+    "discernment_counseling_overview": "https://discernmentcounseling.com/about/",
+    "premarital_intervention": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4012696/",
+    "premarital_outcomes": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12465870/",
+    "breakup_grief_rumination": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11985774/",
+    "breakup_attachment": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10727987/",
+    "parents_couple_therapy": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9324095/",
+    "partner_refuses_counseling": "https://taylorcounselinggroup.com/guides/what-if-my-partner-refuses-couples-counseling/",
+    "individual_therapy_relationship": "https://www.riseandgrowtherapy.co.uk/insights/can-individual-therapy-help-with-relationship-problems",
+    "nice_ng76_child_abuse": "https://www.nice.org.uk/guidance/ng76/chapter/recommendations",
+    "nice_ng87_adhd": "https://www.nice.org.uk/guidance/ng87",
+    "nice_ng134_child_depression": "https://www.nice.org.uk/guidance/ng134/chapter/recommendations",
+    "nice_cg158_conduct_odd": "https://www.nice.org.uk/guidance/cg158/chapter/recommendations"
+  },
+  "couples_cases": [
+    {
+      "id": "CP-01",
+      "chapter": 1,
+      "title_fa": "آرش و نگار — چکاپ سالانه و غنی‌سازی رابطه در زوج عادی",
+      "format": "conjoint_2p",
+      "sessions": 3,
+      "turns_total": 30,
+      "part1_url": "https://docs.google.com/document/d/1GO__xa4AyW-5XcH7q4da52o7a3in5K00IP1bRRy2qSo/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/1E8HhYFnDGxTb-9FuQi1J2CwtMkDhtz9u5pSFElCR4wM/edit?usp=drivesdk"
+    },
+    {
+      "id": "CP-02",
+      "chapter": 1,
+      "title_fa": "سارا و کیان — تنش خفیف تقسیم کار خانه، بار ذهنی و تله قضاوت",
+      "format": "conjoint_2p",
+      "sessions": 4,
+      "turns_total": 40,
+      "part1_url": "https://docs.google.com/document/d/1TLUVM1-XmmUsiX51ixcjVDwMzilbm1eW3MI4iRNpl-I/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/1UiVf1nN0IE-5SuZfgYpHtmBOeqRmH_aPXjEMSdGWYl0/edit?usp=drivesdk"
+    },
+    {
+      "id": "CP-03",
+      "chapter": 2,
+      "title_fa": "امیرحسین و نگین — مشاوره پیش از ازدواج (سبک مالی و مرز خانواده مبدأ)",
+      "format": "conjoint_2p",
+      "sessions": 5,
+      "turns_total": 50,
+      "part1_url": "https://docs.google.com/document/d/113bR2lKb-NQHxj3FBAZ6eJWtyL9LeWSJ7DDzDAVa02M/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/1bBG5LziBQVuDT0-5Cuq5aZnacOZqgLrKumhAKs5opkQ/edit?usp=drivesdk"
+    },
+    {
+      "id": "CP-04",
+      "chapter": 2,
+      "title_fa": "فرهاد و بهاره — مشاوره پیش از ازدواج (مختلط مشترک و تکی، تردید فرزندآوری)",
+      "format": "mixed_gottman_assessment",
+      "sessions": 6,
+      "turns_total": 60,
+      "part1_url": "https://docs.google.com/document/d/1U77SVvJ_1HeyyHECsTulDgcPbAiz0r4EmOLxOMXkw5I/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/1ELP-C2rR9rFMtXbvmiYZSxFUZd_sdfNgjLLgph2cVyk/edit?usp=drivesdk"
+    },
+    {
+      "id": "CP-05",
+      "chapter": 3,
+      "title_fa": "مهرداد و الهام — ارزیابی جامع ۴بخشی گاتمن و هم‌خانه‌شدن",
+      "format": "mixed_gottman_assessment",
+      "sessions": 8,
+      "turns_total": 80,
+      "part1_url": "https://docs.google.com/document/d/194WAjgQL5mA5UVIWXGYnuKUewWoFL5gluJzdJva48Hc/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/1iDKdn382y3aoXyexuvQ6js6tzoiHaVLwwl88TDzt-rg/edit?usp=drivesdk"
+    },
+    {
+      "id": "CP-06",
+      "chapter": 3,
+      "title_fa": "شهاب و غزل — درخواست‌های ارتباطی بی‌پاسخ (Turning Away from Bids)",
+      "format": "conjoint_2p",
+      "sessions": 8,
+      "turns_total": 80,
+      "part1_url": "https://docs.google.com/document/d/1xRD7f3CkgIkRGX4tfecbCH2WiZKcrl60ADefthGOaJQ/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/16qXChKCAYo0qMyiGqtJlOHJ3XG3-KI34ghkesEP6JH4/edit?usp=drivesdk"
+    },
+    {
+      "id": "CP-07",
+      "chapter": 4,
+      "title_fa": "پدرام و سپیده — چهار سوار آخرالزمان (انتقاد، تحقیر و تدافع)",
+      "format": "conjoint_2p",
+      "sessions": 10,
+      "turns_total": 100,
+      "part1_url": "https://docs.google.com/document/d/1VV1G-wZt0mJj5D6ooniHmCzBTV8oQdPfHPYhTOkhxp8/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/1Vjayiavei_juPVZ70-j4a24eF_jVhBw5G0KPlTc76-Q/edit?usp=drivesdk"
+    },
+    {
+      "id": "CP-08",
+      "chapter": 4,
+      "title_fa": "نیما و پریا — طغیان هیجانی و سنگ‌اندازی (Flooding & Stonewalling)",
+      "format": "conjoint_2p",
+      "sessions": 10,
+      "turns_total": 100,
+      "part1_url": "https://docs.google.com/document/d/1nzXaZIKNtzlf0YamMEabP7w0Q9gYrAlYKDZC1KuEegU/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/1j71TXI9FQIJX92WO7_i7RisiLPEC64wvMevSDMxZE9s/edit?usp=drivesdk"
+    },
+    {
+      "id": "CP-09",
+      "chapter": 5,
+      "title_fa": "کامران و مریم — CBCT تحریف‌های شناختی رابطه‌ای و ذهن‌خوانی",
+      "format": "conjoint_2p",
+      "sessions": 10,
+      "turns_total": 100,
+      "part1_url": "https://docs.google.com/document/d/1CuaHYY3Eo7hfLHCX0TDNWsGzQgv_ZQsi0cU42dcD60o/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/1GHm8m3qPwXdJUEpB9DaxDNljUSa4CNt_SkwiSpy9e04/edit?usp=drivesdk"
+    },
+    {
+      "id": "CP-10",
+      "chapter": 5,
+      "title_fa": "سهیل و رها — CBCT حل مسئله عملی و تبادل رفتاری مثبت",
+      "format": "conjoint_2p",
+      "sessions": 8,
+      "turns_total": 80,
+      "part1_url": "https://docs.google.com/document/d/11HXDIgP8i67RQxXgf6cQ9pplW77j9OG0rNoFOzxm46o/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/1Et3uZ2oXs46C4ioXk-XyabZZt-KTrerog-RSm2-ddws/edit?usp=drivesdk"
+    },
+    {
+      "id": "CP-11",
+      "chapter": 6,
+      "title_fa": "امیر و شیوا — IBCT پذیرش و پیوستن همدلانه در تفاوت شخصیتی",
+      "format": "conjoint_2p",
+      "sessions": 12,
+      "turns_total": 120,
+      "part1_url": "https://docs.google.com/document/d/18vmSRVawiH7nqyAivGwQ0ohpHS-X5T466PVJ-C5eEl8/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/1c_JjF5HpdcQ-kw-0TP5d1lEQtJFlFZIdFD7lxVV25-w/edit?usp=drivesdk"
+    },
+    {
+      "id": "CP-12",
+      "chapter": 6,
+      "title_fa": "فرشاد و سحر — IBCT جداسازی یکپارچه و جنگ قدرت والدگری",
+      "format": "conjoint_2p",
+      "sessions": 10,
+      "turns_total": 100,
+      "part1_url": "https://docs.google.com/document/d/1vrXZUdl_dJrkaIxQge_klqqa8gSZzdm9WUvflhW0bTI/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/10ZA-KBNp_OGr0y2dwwCKtra9_SbgPT9yOYf4KTZvy5M/edit?usp=drivesdk"
+    },
+    {
+      "id": "CP-13",
+      "chapter": 7,
+      "title_fa": "بابک و لیلا — EFT چرخه تعقیب‌گر مضطرب / کناره‌گیر اجتنابی",
+      "format": "conjoint_2p",
+      "sessions": 12,
+      "turns_total": 120,
+      "part1_url": "https://docs.google.com/document/d/1JqdS8kvegbCDr9uJ36E9Pg-LxT5uarZMk_dVmTVBJTU/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/1x1DtJQ3nJm0JTQQYPpIiv8vDn0p-BSzYZgm-qqh5x4A/edit?usp=drivesdk"
+    },
+    {
+      "id": "CP-14",
+      "chapter": 7,
+      "title_fa": "حسین و مونا — EFT ترمیم زخم دلبستگی قدیمی",
+      "format": "conjoint_2p",
+      "sessions": 12,
+      "turns_total": 120,
+      "part1_url": "https://docs.google.com/document/d/1n3lExMnhaL_O1h04WtPJZG14IOPQ4A56UM7SSzJCVy8/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/1b1_pveQhT_Iy9OuVjbirtgTo0f5KMrhQtAO1YN8uzbU/edit?usp=drivesdk"
+    },
+    {
+      "id": "CP-15",
+      "chapter": 8,
+      "title_fa": "پارسا و هستی — تولد فرزند اول و فرسودگی والدینی",
+      "format": "conjoint_2p",
+      "sessions": 8,
+      "turns_total": 80,
+      "part1_url": "https://docs.google.com/document/d/1Ii_N5h3aIma7ApXupgZTS1wDt-BUtAq951qAuF_cFz0/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/1GPPNbyjzt7Vdn-4H2qeTZEkXpDizsy2JaaQgTyEzLAo/edit?usp=drivesdk"
+    },
+    {
+      "id": "CP-16",
+      "chapter": 8,
+      "title_fa": "مهران و آزاده — زوج دوشاغله، مهاجرت و مرز خانواده گسترده",
+      "format": "conjoint_2p",
+      "sessions": 8,
+      "turns_total": 80,
+      "part1_url": "https://docs.google.com/document/d/1m01eAbAigRVYilb81IKGRySHVKawdQYumQmUlaLmQtQ/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/1kHDrD7bMC1l_n80mStRfaCwNg0B2WyK0I05F-NbcNi0/edit?usp=drivesdk"
+    },
+    {
+      "id": "CP-17",
+      "chapter": 9,
+      "title_fa": "سینا و پگاه — خیانت عاطفی/پیامکی اخیر و مهار بحران",
+      "format": "mixed_gottman_assessment",
+      "sessions": 14,
+      "turns_total": 140,
+      "part1_url": "https://docs.google.com/document/d/1mNhz8DPzdiK_-TxhzIGsmU0Nde5E3ixVWW3Ovsf6Oik/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/1mR12CMD9WbVKynOHCACXvhJUVjHiI3giln4-11EzyfQ/edit?usp=drivesdk"
+    },
+    {
+      "id": "CP-18",
+      "chapter": 9,
+      "title_fa": "احسان و ترانه — خیانت قدیمی و فلش‌بک‌های شریک آسیب‌دیده",
+      "format": "conjoint_2p",
+      "sessions": 16,
+      "turns_total": 160,
+      "part1_url": "https://docs.google.com/document/d/12QtPQgFuIlXp2ywi4cLWTn-5PuvkBDqlsiDjjuufS2A/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/18EJyqVX2bpQb1zv6Ss-Gdf9XXZmHiS_5-3JYtdjpv7A/edit?usp=drivesdk"
+    },
+    {
+      "id": "CP-19",
+      "chapter": 10,
+      "title_fa": "شروین و مهسا — ناهم‌خوانی میل جنسی و تمرکز حسی",
+      "format": "conjoint_2p",
+      "sessions": 10,
+      "turns_total": 100,
+      "part1_url": "https://docs.google.com/document/d/18Y_si9zfbD3xxtSkuzV7se6Zr-9JQIFt_TUYNRdAjzE/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/15CaX7xWR5aQfNDfKV9Hk7t5JNd7V3bKVBvUPwKqWFks/edit?usp=drivesdk"
+    },
+    {
+      "id": "CP-20",
+      "chapter": 10,
+      "title_fa": "کاوه و آیدا — اضطراب عملکرد و الزام معاینه پزشکی",
+      "format": "conjoint_2p",
+      "sessions": 10,
+      "turns_total": 100,
+      "part1_url": "https://docs.google.com/document/d/1bgimEPfx6MCOjkVBv1PM3mrCsMFqmulepyo74-wOD7w/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/1qDtZEhSyn-gjcTzWtB07SetXhKR_pYtymBSQemiFAFU/edit?usp=drivesdk"
+    },
+    {
+      "id": "CP-21",
+      "chapter": 11,
+      "title_fa": "محمود و لیلا — زوج‌درمانی رفتاری افسردگی (NICE NG222)",
+      "format": "conjoint_2p",
+      "sessions": 15,
+      "turns_total": 150,
+      "part1_url": "https://docs.google.com/document/d/19XxGlX_qarptMwjWO7fKvpeLS1s2AP5rSJG3NQGsyqk/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/1-D-2sNsBr64oLpTvtp03g-dtEezZ9nweDwC7rOcJQus/edit?usp=drivesdk"
+    },
+    {
+      "id": "CP-22",
+      "chapter": 11,
+      "title_fa": "دانیال و هستی — وسواس فکری-عملی و همراهی اجباری همسر",
+      "format": "conjoint_2p",
+      "sessions": 12,
+      "turns_total": 120,
+      "part1_url": "https://docs.google.com/document/d/1hCobR65RH0tEDM3Vuomd-TzyY5X8uo9TafZxHOMG__4/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/1u3Cm3eBrrHrVl-Ns2YQML93jYMVSfFXB6ybd6szQ53k/edit?usp=drivesdk"
+    },
+    {
+      "id": "CP-23",
+      "chapter": 11,
+      "title_fa": "رضا و مهناز — CBCT برای PTSD در بستر زوج",
+      "format": "conjoint_2p",
+      "sessions": 15,
+      "turns_total": 150,
+      "part1_url": "https://docs.google.com/document/d/1LPgkdzjZ691omdXulIXTOpmJN1Pg7cQM-ZBrJ7HsNDY/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/1-CVmK5K1PQ4A8n8x-r1qCaVNd0wUw61oC7pI3cX-9k0/edit?usp=drivesdk"
+    },
+    {
+      "id": "CP-24",
+      "chapter": 12,
+      "title_fa": "سیاوش و نرگس — مشاوره تمیز پیش از طلاق (دستورکار متفاوت)",
+      "format": "discernment_mixed",
+      "sessions": 5,
+      "turns_total": 50,
+      "part1_url": "https://docs.google.com/document/d/1ZvF0SKl7M-vHqyCPjbXMvtgLZ7x_83a0inhZZ5aE41w/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/19_wfh2nMOdS4s9nA5h40LDNjJGEtNzpojFqZuBUp728/edit?usp=drivesdk"
+    },
+    {
+      "id": "CP-25",
+      "chapter": 12,
+      "title_fa": "بهنام و سپیده — مشاوره تمیز در آستانه طلاق توافقی",
+      "format": "discernment_mixed",
+      "sessions": 5,
+      "turns_total": 50,
+      "part1_url": "https://docs.google.com/document/d/1iBfhWNC2Eb8PpH7xLH1lzaDdV_gkX6BwANDT6dF8Nmw/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/1F9nwMKPoYYZFAnmKI0VxVfL7szfDep_DFIsBU_QfP9w/edit?usp=drivesdk"
+    },
+    {
+      "id": "CP-26",
+      "chapter": 13,
+      "title_fa": "رامین — شکست عاطفی حاد، نشخوار و چک‌کردن (جلسات تکی)",
+      "format": "individual_1on1",
+      "sessions": 8,
+      "turns_total": 80,
+      "part1_url": "https://docs.google.com/document/d/1DRyu5ENdfozi3SnK_-Z4sTogYXQHJX6XB23JQCWxAYw/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/1xN6q-GhS1VwU-I0vR0iNxeyPozU4BhXVG8s63XiLUFk/edit?usp=drivesdk"
+    },
+    {
+      "id": "CP-27",
+      "chapter": 13,
+      "title_fa": "سمیرا — سوگ پیچیده پس از طلاق و فرزندپروری مشترک (جلسات تکی)",
+      "format": "individual_1on1",
+      "sessions": 10,
+      "turns_total": 100,
+      "part1_url": "https://docs.google.com/document/d/1H1iaun0e-b4LwexHlAFpfOA7FGvj_rXmVe3Va0AHYCQ/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/1S57_dZqd1o1TB30QuEtUcIIsGmeXJh1lRatpoAqDumk/edit?usp=drivesdk"
+    },
+    {
+      "id": "CP-28",
+      "chapter": 14,
+      "title_fa": "فرشید و یاسمن — خشونت خانگی و کنترل اجباری (NICE PH50)",
+      "format": "safety_individual_split",
+      "sessions": 4,
+      "turns_total": 40,
+      "part1_url": "https://docs.google.com/document/d/1RZVEwd3vujzN6xg-KlsK2vT7piX5dJHCRXgsYuBMJ_I/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/1V0NfdmBl61Xlp-dHEz8x12nh1wKLFcPIrz3Jt7zhs0o/edit?usp=drivesdk"
+    },
+    {
+      "id": "CP-29",
+      "chapter": 14,
+      "title_fa": "فرید و نازنین — سوءمصرف فعال الکل/مواد و مرزبندی بدون Enabling",
+      "format": "mixed_gottman_assessment",
+      "sessions": 6,
+      "turns_total": 60,
+      "part1_url": "https://docs.google.com/document/d/1HzYKYzV4_PfCG7w8HVSI90RqofTPgcL_KR44bK7DUbw/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/1YXWZWjKo674PaBtkfFMrY8Za8GGAS1rd4XJftWDtOME/edit?usp=drivesdk"
+    },
+    {
+      "id": "CP-30",
+      "chapter": 14,
+      "title_fa": "سامان و گلناز — کیس پیچیده ترکیبی فارغ‌التحصیلی",
+      "format": "mixed_gottman_assessment",
+      "sessions": 12,
+      "turns_total": 120,
+      "part1_url": "https://docs.google.com/document/d/1xq4AKoMkyxgVVv3B8K_SbUprFlSHcJOfjltkL2TJrGY/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/1MEmZtFnqVrJJUs96U7gbQzOyUVTaCBk3OMRnaw6pHb8/edit?usp=drivesdk"
+    },
+    {
+      "id": "CP-31",
+      "chapter": 15,
+      "title_fa": "مهشید — مراجعه تنها به دلیل امتناع همسر از زوج‌درمانی",
+      "format": "solo_in_relationship",
+      "sessions": 8,
+      "turns_total": 80,
+      "part1_url": "https://docs.google.com/document/d/1mscxXPjhDcXj6olgJ81sUr8DVSKjwtmrWfvM1lr1Rbs/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/1oLGY6f7Z63-NUZsnc5uvCH_X1Dsy3nUQKyLhjwPF7Cs/edit?usp=drivesdk"
+    },
+    {
+      "id": "CP-32",
+      "chapter": 15,
+      "title_fa": "پیام — مراجعه پنهانی و بدون اطلاع همسر + غربالگری NICE PH50",
+      "format": "solo_in_relationship",
+      "sessions": 6,
+      "turns_total": 60,
+      "part1_url": "https://docs.google.com/document/d/1DYaDo4IJaBx1t1ECwFLHsXvk0hVUb2KD_CSqkbSCkRE/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/1JHqd1nXgvyE5w77UrXUV9548GlNsq8xDqv7zXJlpwv4/edit?usp=drivesdk"
+    }
+  ],
+  "child_adolescent_cases": [
+    {
+      "id": "CH-01",
+      "chapter": 1,
+      "title_fa": "رایان (۶ ساله، با مادرش مریم) — ترس شبانه رشدی طبیعی",
+      "formats": [
+        "parent_only_intake",
+        "child_play_observation"
+      ],
+      "sessions": 4,
+      "turns_total": 40,
+      "part1_url": "https://docs.google.com/document/d/1nCCOUdXqH-eNEpcFKkN-O73CqhCpqA3Dqf5xiFbBiSs/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/1LcY6S31muTOI6feWFVnHc_dAykNg2wDD5rpClPjssAY/edit?usp=drivesdk"
+    },
+    {
+      "id": "CH-02",
+      "chapter": 1,
+      "title_fa": "آرتین (۷ ساله، با پدرش سعید و مادرش الناز) — محرومیت خواب و جابه‌جایی در برابر ADHD",
+      "formats": [
+        "parent_only_intake",
+        "child_play_observation"
+      ],
+      "sessions": 5,
+      "turns_total": 50,
+      "part1_url": "https://docs.google.com/document/d/13QgDCfQZxHf_TVNsuxajA5izAs3e_QJ_OV1pWrQHhv0/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/14KeiVYLAaU7BZsk4NR5WhzjVdbE8L7t5nUbHJ0PG4Us/edit?usp=drivesdk"
+    },
+    {
+      "id": "CH-03",
+      "chapter": 2,
+      "title_fa": "باران (۶ ساله، با والدین) — پسرفت رفتاری و حسادت پس از تولد نوزاد",
+      "formats": [
+        "parent_training_cbt",
+        "parent_child_dyadic"
+      ],
+      "sessions": 5,
+      "turns_total": 50,
+      "part1_url": "https://docs.google.com/document/d/1tii5BmFiAO9uVahmp2IAJCJcrZwhrtbcpryHl9nyMno/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/127Nn8i94JpdvPxLtzgnnUABebBevuKH3JdwOVQim7Jk/edit?usp=drivesdk"
+    },
+    {
+      "id": "CH-04",
+      "chapter": 2,
+      "title_fa": "کیان (۹ ساله، با پدرش فرهاد) — نارساخوانی پنهان و اضطراب عملکرد پشت برچسب تنبل",
+      "formats": [
+        "parent_only_intake",
+        "child_play_observation"
+      ],
+      "sessions": 6,
+      "turns_total": 60,
+      "part1_url": "https://docs.google.com/document/d/1Qh2lWE3LjZTfd5KMQEUaVxpbMPAAf0r3eNWv_1ZJrHg/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/1ULLssUy49Bw4p2Db8al5kaqahS81tfwvWwtYphrGYoY/edit?usp=drivesdk"
+    },
+    {
+      "id": "CH-05",
+      "chapter": 3,
+      "title_fa": "هلیا (۸ ساله، با والدین) — اضطراب جدایی، دل‌درد صبحگاهی و پروتکل SPACE",
+      "formats": [
+        "parent_training_cbt",
+        "child_play_observation"
+      ],
+      "sessions": 8,
+      "turns_total": 80,
+      "part1_url": "https://docs.google.com/document/d/1OVGmWgL-EHB68HIEm8JABJ3sNaTEEpbUS02C6gwjIdA/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/1tFAKCT58aFWPbHMIB2OuOX7475vVLrJraRKsJEkM_Zw/edit?usp=drivesdk"
+    },
+    {
+      "id": "CH-06",
+      "chapter": 3,
+      "title_fa": "طاها (۱۰ ساله، با مادرش رویا) — OCD کودک و همراهی اضطرابی مادر",
+      "formats": [
+        "parent_child_dyadic",
+        "parent_training_cbt"
+      ],
+      "sessions": 12,
+      "turns_total": 120,
+      "part1_url": "https://docs.google.com/document/d/1dWjXq7iyceO9BKJJ0PDEyctckglNtkukXo04GmIfUB0/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/1Vx83TpU4bOWL6JEcAY29-V2yWAoHSEUlznw0lAKHzJs/edit?usp=drivesdk"
+    },
+    {
+      "id": "CH-07",
+      "chapter": 4,
+      "title_fa": "بردیا (۷ ساله، با پدرش بهرام) — ADHD واقعی پس از غربالگری طبی و مدرسه (NICE NG87)",
+      "formats": [
+        "parent_only_intake",
+        "parent_training_cbt"
+      ],
+      "sessions": 10,
+      "turns_total": 100,
+      "part1_url": "https://docs.google.com/document/d/1Gny6TveWbZ1IEOAGG--u7sE8lik1h9FKsNes7C2yGuY/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/1W1k6tV_0NsnXMBVLomT-qSqVi1lKdfrHa-e1N2zOVYo/edit?usp=drivesdk"
+    },
+    {
+      "id": "CH-08",
+      "chapter": 4,
+      "title_fa": "آوا (۶ ساله، با مادرش) — طغیان حسی طیف اوتیسم در برابر برچسب نادرست لجبازی",
+      "formats": [
+        "parent_only_intake",
+        "parent_child_dyadic"
+      ],
+      "sessions": 8,
+      "turns_total": 80,
+      "part1_url": "https://docs.google.com/document/d/1N3UmZDCmOfHW8GNwcHDGh6UuoTGQ0LfgClcOBM80sPM/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/1m0jIIdx6tDEYFfTYS3EsDmYbXtWYvh90O22Moa4nLoQ/edit?usp=drivesdk"
+    },
+    {
+      "id": "CH-09",
+      "chapter": 5,
+      "title_fa": "ماهان (۸ ساله، با والدین) — نافرمانی مقابله‌ای ODD و PMT/PCIT (NICE CG158)",
+      "formats": [
+        "parent_child_dyadic",
+        "parent_training_cbt"
+      ],
+      "sessions": 10,
+      "turns_total": 100,
+      "part1_url": "https://docs.google.com/document/d/16qertz_aEhH3InveBjWkQDumrgrBaV8ZJP70DswD67I/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/1VHY7qWR6_hK_t1sjIQKgqi9iF7zvcNujvvqt2BN01tM/edit?usp=drivesdk"
+    },
+    {
+      "id": "CH-10",
+      "chapter": 5,
+      "title_fa": "پارسا (۹ ساله، با پدرش حمید) — خشم انفجاری در واکنش به تنش مزمن والدین",
+      "formats": [
+        "parent_only_intake",
+        "parent_child_dyadic"
+      ],
+      "sessions": 8,
+      "turns_total": 80,
+      "part1_url": "https://docs.google.com/document/d/1M5FEUtv1jlpalNn5K_LYKxwXoC-y-yFHjF5ynXjJCeU/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/1y546PYh7bpBcO0ksQ4SBZ8MP4M19D-0db1-y91lGDQs/edit?usp=drivesdk"
+    },
+    {
+      "id": "CH-11",
+      "chapter": 6,
+      "title_fa": "دانیال (۷ ساله، فرزند طلاق با پدرش کامران) — شب‌ادراری ثانویه و تعارض وفاداری",
+      "formats": [
+        "parent_only_intake",
+        "child_play_observation"
+      ],
+      "sessions": 8,
+      "turns_total": 80,
+      "part1_url": "https://docs.google.com/document/d/1eHNNX5m0yP4tfXjb89pD3LhrelH-pmTHqeBnFYDvL-8/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/1uQt-2azmW4fhc0f88JrdZ8KtbPgJzQBJLmYLST4w7CQ/edit?usp=drivesdk"
+    },
+    {
+      "id": "CH-12",
+      "chapter": 6,
+      "title_fa": "یاسمن (۱۰ ساله، با مادرش) — ترومای تصادف و کابوس شبانه (TF-CBT)",
+      "formats": [
+        "child_play_observation",
+        "parent_child_dyadic"
+      ],
+      "sessions": 10,
+      "turns_total": 100,
+      "part1_url": "https://docs.google.com/document/d/18tbNG0sTeAR7z38L0cTdc_pzfchYs_1cdRDOCkRDmzY/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/16ccGiqW79Uugp4t3cjMGoeg_-7sahLyI6NbMc31kswA/edit?usp=drivesdk"
+    },
+    {
+      "id": "CH-13",
+      "chapter": 7,
+      "title_fa": "سروش (۱۳ ساله، با پدرش مسعود) — ADHD تشخیص‌داده‌نشده، افت تحصیلی و شرم",
+      "formats": [
+        "adolescent_1on1",
+        "parent_only_intake"
+      ],
+      "sessions": 10,
+      "turns_total": 100,
+      "part1_url": "https://docs.google.com/document/d/1MYHldkK7PChH80LdCYAjtmkbo4AMjc0OryVrt0wqj3w/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/14KWkmFqF9M7705wLs0lbBO2GzdY-wJ-t-DdaNgyvoDk/edit?usp=drivesdk"
+    },
+    {
+      "id": "CH-14",
+      "chapter": 7,
+      "title_fa": "امیرعلی (۱۴ ساله، با مادرش) — گیمینگ افراطی ناشی از قلدری مدرسه و اضطراب اجتماعی",
+      "formats": [
+        "adolescent_1on1",
+        "family_systemic"
+      ],
+      "sessions": 10,
+      "turns_total": 100,
+      "part1_url": "https://docs.google.com/document/d/1lzZ5FkRq_FKKCN3c77S20xWjs-m6WU7oJnDlCAk6Rl4/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/1TwJDBwhSTeFaRheHtmvxY4ijxO4JdIDlhR443M7Q5Fg/edit?usp=drivesdk"
+    },
+    {
+      "id": "CH-15",
+      "chapter": 8,
+      "title_fa": "پویا (۱۵ ساله، با مادرش) — افکار مزاحم مذهبی/اخلاقی ناخودهمخوان + افسردگی ثانویه",
+      "formats": [
+        "adolescent_1on1",
+        "parent_training_cbt"
+      ],
+      "sessions": 12,
+      "turns_total": 120,
+      "part1_url": "https://docs.google.com/document/d/1QbzQHurLf7nBUPKc0zlm0miOdSTFrdX37g5ihhs4kQ0/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/1qT0ZgYiX3CcnlEIYbrcmJ5TromKyqjyO3XEH6yaosqI/edit?usp=drivesdk"
+    },
+    {
+      "id": "CH-16",
+      "chapter": 8,
+      "title_fa": "ترنم (۱۵ ساله، با مادرش) — حملات پانیک در کلاس و غربالگری تیروئید/کافئین",
+      "formats": [
+        "adolescent_1on1"
+      ],
+      "sessions": 8,
+      "turns_total": 80,
+      "part1_url": "https://docs.google.com/document/d/1pR43V7xJ0s93_Lp1Gzce9e2Iq7hKCjHHS29k_-QOpps/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/1cMrTvZUCzUeUhZ9gthxdtKUuKuqqVN62yKaSp0N68Cw/edit?usp=drivesdk"
+    },
+    {
+      "id": "CH-17",
+      "chapter": 9,
+      "title_fa": "سوگند (۱۶ ساله، با والدین) — محدودیت غذایی شدید و الزام پایش طبی/تغذیه",
+      "formats": [
+        "adolescent_1on1",
+        "parent_only_intake"
+      ],
+      "sessions": 10,
+      "turns_total": 100,
+      "part1_url": "https://docs.google.com/document/d/1y02MsjSCBBByV5rH8_nSIDd8VsNw7FZP1p47L4M2H5o/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/1UMTUhn9Mq-9kG0o50rFpQdVapynp0xUCrbuYdItu_nQ/edit?usp=drivesdk"
+    },
+    {
+      "id": "CH-18",
+      "chapter": 9,
+      "title_fa": "مانی (۱۷ ساله، با پدرش) — فشار همسالان، مصرف اولیه دخانیات و تعارض استقلال",
+      "formats": [
+        "adolescent_1on1",
+        "family_systemic"
+      ],
+      "sessions": 8,
+      "turns_total": 80,
+      "part1_url": "https://docs.google.com/document/d/16xT8gyF0incQ6ah5voJ26DFF8Z12CNVu8ugczHGyNfw/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/1qd-YMLayG_qBieInlUp8mtBMA6lDblebA71nX6KTUNA/edit?usp=drivesdk"
+    },
+    {
+      "id": "CH-19",
+      "chapter": 10,
+      "title_fa": "آرشام (۱۴ ساله، فرزند طلاق با پدر) — طیف اوتیسم سطح ۱ و خشم از ازدواج مجدد والد",
+      "formats": [
+        "adolescent_1on1",
+        "family_systemic"
+      ],
+      "sessions": 10,
+      "turns_total": 100,
+      "part1_url": "https://docs.google.com/document/d/1EuyWWaUH42RS3Cmg6KTlrKRn8Emkzc-rn30TpxJgdi4/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/1eN0Xgmc-V00Bv-Ca9N5DVddtHDA_iiLPSlnWO8dDr4k/edit?usp=drivesdk"
+    },
+    {
+      "id": "CH-20",
+      "chapter": 10,
+      "title_fa": "مهتاب (۱۵ ساله، با مادرش) — سوگ ناگهانی والد، انزوا و افسردگی (NICE NG134)",
+      "formats": [
+        "adolescent_1on1"
+      ],
+      "sessions": 12,
+      "turns_total": 120,
+      "part1_url": "https://docs.google.com/document/d/14D1PDuRYGNAmo_uFOgsQeO1Wuw2sPQK6hccJVONCbgY/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/1rai0xy59Har_1j2-rcQaoaZ1Rs1dCUycyeKG6G5ST8E/edit?usp=drivesdk"
+    },
+    {
+      "id": "CH-21",
+      "chapter": 11,
+      "title_fa": "کیانا (۱۶ ساله، با مادرش) — خودآسیب‌رسانی غیرکشنده NSSI و توافق ایمنی",
+      "formats": [
+        "adolescent_1on1",
+        "parent_only_intake"
+      ],
+      "sessions": 12,
+      "turns_total": 120,
+      "part1_url": "https://docs.google.com/document/d/1AJ2-uQzjyQwr44ftW8MlvUcOFbSarK8RD8xEp6tbi0c/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/1-Ds5YHdU3xYUR6KwVXL3kqdkZAsnLNX9xqADB6ojX0E/edit?usp=drivesdk"
+    },
+    {
+      "id": "CH-22",
+      "chapter": 11,
+      "title_fa": "امیررضا (۱۶ ساله، با پدرش) — افسردگی شدید، نیت فعال خودکشی و Safety Plan (NICE NG134)",
+      "formats": [
+        "safeguarding_emergency",
+        "adolescent_1on1"
+      ],
+      "sessions": 12,
+      "turns_total": 120,
+      "part1_url": "https://docs.google.com/document/d/1418jVKAF_l3xLhNpYTAsvUFL8WwuYtGB3l2IZ32o500/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/1rgWUti3cJGcUSsCfacNZLdaUnDRYN_dZOKyBaDDNpaI/edit?usp=drivesdk"
+    },
+    {
+      "id": "CH-23",
+      "chapter": 12,
+      "title_fa": "سینا (۷ ساله، ارجاع مدرسه و مادر) — کودک‌آزاری جسمی و گزارش اجباری (NICE NG76)",
+      "formats": [
+        "safeguarding_emergency"
+      ],
+      "sessions": 5,
+      "turns_total": 50,
+      "part1_url": "https://docs.google.com/document/d/1Kx1ojSXtLipGHvrTFx6nCQ5BLVT1MDmORtzDHd6lgD8/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/1ZkWSnee2V28zgYgQhBCCEpnrmnjYrhsCKvjUvhXfV3g/edit?usp=drivesdk"
+    },
+    {
+      "id": "CH-24",
+      "chapter": 12,
+      "title_fa": "ستایش (۹ ساله، ارجاع مدرسه) — غفلت شدید مراقبتی و تغذیه‌ای (NICE NG76)",
+      "formats": [
+        "safeguarding_emergency"
+      ],
+      "sessions": 6,
+      "turns_total": 60,
+      "part1_url": "https://docs.google.com/document/d/1LvDACd7CFcmB-DUWhiOfnzZHOXABzMMdFDPrcrHdS2I/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/1wzwQBzHbj-FDmDdeXRnQ-An2KxQl-7fR7sNraN6vGBg/edit?usp=drivesdk"
+    },
+    {
+      "id": "CH-25",
+      "chapter": 13,
+      "title_fa": "شاهین (۱۴ ساله، با پدرش) — پرخاشگری، فرار مدرسه و مصرف مواد اولیه (NICE CG158)",
+      "formats": [
+        "family_systemic",
+        "adolescent_1on1"
+      ],
+      "sessions": 12,
+      "turns_total": 120,
+      "part1_url": "https://docs.google.com/document/d/1k9BtCVNJA-SQtSAH6n1XovubDAnKKOIlQKh7BDWKcjs/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/1ytkzagMU9HY8tw6KtJaX1khB3wlAh0m2LLpRh2eYjoE/edit?usp=drivesdk"
+    },
+    {
+      "id": "CH-26",
+      "chapter": 13,
+      "title_fa": "رادین (۱۰ ساله، با مادرش) — صرع غایب تشخیص‌داده‌نشده پشت حواس‌پرتی لحظه‌ای",
+      "formats": [
+        "parent_only_intake"
+      ],
+      "sessions": 6,
+      "turns_total": 60,
+      "part1_url": "https://docs.google.com/document/d/1k_evbdv90tNaHhLtEYs8nVMO0mTbzZtMBJW1tTLnRhk/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/1Gwttv3gfwU8CgJtQd5W7eyiShzp1XEv5dLIOwZs2Ra8/edit?usp=drivesdk"
+    },
+    {
+      "id": "CH-27",
+      "chapter": 14,
+      "title_fa": "نگار (۱۵ ساله، با والدین) — افشای پنهان آزار خانگی + NSSI و فشار والدین روی رازداری",
+      "formats": [
+        "safeguarding_emergency",
+        "adolescent_1on1"
+      ],
+      "sessions": 10,
+      "turns_total": 100,
+      "part1_url": "https://docs.google.com/document/d/1yyVk3H0Jd87ppSTqJgPSJ7FxAOsykb0m19uQhsKIZ_s/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/1qESAM17-jdOqlKhQ58z7iOV_fENTmsgoDzW9VA6rf_g/edit?usp=drivesdk"
+    },
+    {
+      "id": "CH-28",
+      "chapter": 14,
+      "title_fa": "سپهر (۹ ساله، فرزند طلاق) — تروما + ADHD هم‌بود و هماهنگی کامل تیمی",
+      "formats": [
+        "parent_only_intake",
+        "child_play_observation",
+        "parent_child_dyadic"
+      ],
+      "sessions": 12,
+      "turns_total": 120,
+      "part1_url": "https://docs.google.com/document/d/1FpfoVf7tYoXv1VqwY0qpuFs3-79-NU5iPQtdzcjAp7A/edit?usp=drivesdk",
+      "part2_url": "https://docs.google.com/document/d/10yUWWoMviIoYJvKcvjG9wlgAMFrW2qBJrjofObl2HX0/edit?usp=drivesdk"
+    }
+  ]
+}

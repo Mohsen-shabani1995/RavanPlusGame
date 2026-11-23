@@ -1,0 +1,73 @@
+{
+  "scope": "Syntax parsing only. No imported program executed; no dependencies installed; no browser playthrough.",
+  "checks": [
+    {
+      "source_id": "F049",
+      "member": "ravanplus-json-v1/scripts/build_and_validate_cases.py",
+      "python_syntax": "pass"
+    },
+    {
+      "source_id": "F082",
+      "member": "ravanplus-web-electron/main.js",
+      "script": 1,
+      "syntax_exit_code": 0,
+      "output": ""
+    },
+    {
+      "source_id": "F082",
+      "member": "ravanplus-web-electron/ravanplus-full-game.html",
+      "script": 1,
+      "syntax_exit_code": 0,
+      "output": ""
+    },
+    {
+      "source_id": "F119",
+      "member": "ravanplus-web-electron/main.js",
+      "script": 1,
+      "syntax_exit_code": 0,
+      "output": ""
+    },
+    {
+      "source_id": "F119",
+      "member": "ravanplus-web-electron/ravanplus-full-game.html",
+      "script": 1,
+      "syntax_exit_code": 0,
+      "output": ""
+    },
+    {
+      "source_id": "F120",
+      "member": "ravanplus-web-electron/main.js",
+      "script": 1,
+      "syntax_exit_code": 0,
+      "output": ""
+    },
+    {
+      "source_id": "F120",
+      "member": "ravanplus-web-electron/ravanplus-full-game.html",
+      "script": 1,
+      "syntax_exit_code": 0,
+      "output": ""
+    },
+    {
+      "source_id": "F231",
+      "member": "ravanplus-final-simulator.html",
+      "script": 1,
+      "syntax_exit_code": 0,
+      "output": ""
+    },
+    {
+      "source_id": "F254",
+      "member": "ravanplus-web-electron/main.js",
+      "script": 1,
+      "syntax_exit_code": 0,
+      "output": ""
+    },
+    {
+      "source_id": "F254",
+      "member": "ravanplus-web-electron/ravanplus-full-game.html",
+      "script": 1,
+      "syntax_exit_code": 0,
+      "output": ""
+    }
+  ]
+}

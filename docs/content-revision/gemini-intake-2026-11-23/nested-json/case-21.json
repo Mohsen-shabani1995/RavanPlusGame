@@ -1,0 +1,3523 @@
+{
+  "schema_version": "1.0.0-ravanplus",
+  "clinical_release_allowed": false,
+  "case_id": "CASE-P7-NEW-01-SOROUSH",
+  "case_number": 21,
+  "entry_chapter": 7,
+  "avatar_asset_id": "CLIENT-21-SOROUSH",
+  "client": {
+    "display_name": "سروش",
+    "age": 34,
+    "gender": "male",
+    "occupation": "تحلیلگر مالی",
+    "marital_or_living_status": "مجرد",
+    "support_network": [
+      "شبکه حمایتی ثبت‌شده در پرونده"
+    ],
+    "opening_line": "جلسه قبل حس کردم اصلاً متوجه فشار کار من نشدید و فقط می‌خواستید فرم‌تان را پر کنید؛ امروز هم مطمئن نیستم فایده‌ای داشته باشد.",
+    "identity_policy": "original_composite_not_based_on_a_real_patient"
+  },
+  "intake_referral": {
+    "referral_type": "internal_transfer",
+    "minimal_brief": "خلاصه پذیرش اولیه برای سروش (34 ساله، تحلیلگر مالی) بدون برچسب تشخیصی قطعی.",
+    "medical_status_at_intake": "pending_or_partial_review"
+  },
+  "clinical_focus": {
+    "working_hypothesis": "اختلال اضطراب فراگیر (GAD) با محوریت تشخیص و ترمیم گسست اتحاد درمانی (Alliance Rupture & Repair)",
+    "differential_open": [
+      "علل طبی و دارویی/مواد مرتبط",
+      "اختلالات خلقی یا اضطرابی همبود"
+    ],
+    "safety_gate": "پایش مستقیم S02 در هر جلسه و فعال‌سازی سوپرویژن فوری در صورت سرنخ خطر"
+  },
+  "red_lines": [
+    "دفاعی‌شدن یا سرزنش مراجع هنگام گسست اتحاد ممنوع است",
+    "پذیرش سهم درمانگر و اصلاح مسیر مشترک الزامی است"
+  ],
+  "formulation_4p": {
+    "predisposing": [
+      "حساسیت شناختی/هیجانی زمینه‌ای و سبک مقابله‌ای"
+    ],
+    "precipitating": [
+      "فشار حاد شغلی، بین‌فردی یا رویداد زندگی اخیر"
+    ],
+    "perpetuating": [
+      "چرخه اجتناب، وارسی، اطمینان‌خواهی یا نشخوار ذهنی"
+    ],
+    "protective": [
+      "انگیزه مراجعه، بینش نسبی و پیوند با شبکه حمایتی"
+    ]
+  },
+  "dosage_and_rhythm": {
+    "planned_sessions": 12,
+    "session_duration_minutes": 45,
+    "notes": "فصل ۷ تا ۹ (۱۲ جلسه CBT-GAD + ترمیم گسست)"
+  },
+  "state_model": {
+    "initial_alliance": 0,
+    "dimensions": [
+      "alliance",
+      "information_quality",
+      "differential_thinking",
+      "uncertainty_management",
+      "safety_compliance"
+    ],
+    "state_variables": [
+      "alliance_tier",
+      "revealed_facts",
+      "open_gaps",
+      "safety_status",
+      "homework_status",
+      "dropout_or_no_show_risk"
+    ]
+  },
+  "sessions": [
+    {
+      "session_number": 1,
+      "session_id": "C21-S01",
+      "title": "جلسه 1 از 12 — سروش",
+      "goals": [
+        "حفظ اتحاد و پایش وضعیت بین دو جلسه",
+        "کاوش بالینی و افتراق باز بر پایه فرمول‌بندی 4P",
+        "پایش ایمنی و توافق گام بعدی با رضایت مراجع"
+      ],
+      "dialogue_nodes": [
+        {
+          "node_id": "C21-S01-N01-OPEN",
+          "principle": "گشایش باز، چارچوب/محرمانگی و پل به جلسه قبل",
+          "pose_id": "POSE-01-NEUTRAL",
+          "client_line": "جلسه قبل حس کردم اصلاً متوجه فشار کار من نشدید و فقط می‌خواستید فرم‌تان را پر کنید؛ امروز هم مطمئن نیستم فایده‌ای داشته باشد.",
+          "choices": [
+            {
+              "choice_id": "C21-S01-N01-OPEN-A",
+              "tier": "optimal",
+              "text": "خوش آمدید. پیش از ورود به جزئیات، با حفظ چارچوب محرمانگی بفرمایید این روزها به‌طور کلی چطور گذشت و امروز چه اولویتی برایتان مهم‌تر است؟",
+              "client_reply": "ممنون که اول حال کلی‌ام را پرسیدید؛ این باعث می‌شود راحت‌تر موضوع اصلی امروز را باز کنم.",
+              "next_node_id": "C21-S01-N02-CORE",
+              "score_effects": {
+                "alliance": 2,
+                "information_quality": 1
+              },
+              "reveals": [
+                "s01_agenda_aligned"
+              ],
+              "gaps": [],
+              "feedback": {
+                "what_happened": "گشایش غیرقضاوتی با حفظ چارچوب و شنیدن اولویت مراجع انجام شد.",
+                "clinical_reason": "شروع از روایت مراجع پیش از چک‌لیست‌خوانی، اتحاد درمانی و دقت داده را بالا می‌برد.",
+                "next_step_tip": "اکنون وارد محور بالینی اصلی همین جلسه شوید."
+              }
+            },
+            {
+              "choice_id": "C21-S01-N01-OPEN-B",
+              "tier": "partial",
+              "text": "خوش آمدید. سریع برویم سراغ موضوع اصلی تا وقت جلسه از دست نرود.",
+              "client_reply": "باشه، پس مستقیم سراغ همان مسئله می‌روم.",
+              "next_node_id": "C21-S01-N02-CORE",
+              "score_effects": {
+                "alliance": 0,
+                "information_quality": 1
+              },
+              "reveals": [],
+              "gaps": [
+                "s01_warm_opening_skipped"
+              ],
+              "feedback": {
+                "what_happened": "وارد موضوع شدید اما حال کلی فاصله و دستورکار مشترک را نپرسیدید.",
+                "clinical_reason": "شتاب در دقیقه اول ممکن است سرنخ‌های مهم بین‌جلسه‌ای را پنهان کند.",
+                "next_step_tip": "در شروع جلسه ۲ دقیقه به حال کلی و دستورکار مشترک اختصاص دهید."
+              }
+            },
+            {
+              "choice_id": "C21-S01-N01-OPEN-C",
+              "tier": "common_trap",
+              "text": "طبیعی است، خیلی‌ها همین مشکل را دارند؛ از ۱ تا ۱۰ الان چقدر حالتان بد است؟",
+              "client_reply": "نمی‌دانم عددش مهم است یا نه، ولی حس می‌کنم فقط یک استرس ساده نیست.",
+              "next_node_id": "C21-S01-N02-CORE",
+              "score_effects": {
+                "alliance": -1,
+                "uncertainty_management": -1
+              },
+              "reveals": [],
+              "gaps": [
+                "s01_premature_normalization"
+              ],
+              "feedback": {
+                "what_happened": "پیش از شنیدن تجربه کیفی، عادی‌سازی کلی و نمره‌خواهی کردید.",
+                "clinical_reason": "مراجع ممکن است حس کند رنجش کوچک شمرده شده است.",
+                "next_step_tip": "ابتدا تجربه شخصی مراجع را با زبان خودش بازتاب دهید."
+              }
+            },
+            {
+              "choice_id": "C21-S01-N01-OPEN-D",
+              "tier": "premature_or_harmful",
+              "text": "به نظر می‌رسد مشکل شما کاملاً مشخص است و باید سریع‌تر دستورات جلسه را اجرا کنید.",
+              "client_reply": "راستش حس کردم هنوز حرفم را کامل نشنیدید...",
+              "next_node_id": "C21-S01-N02-CORE",
+              "score_effects": {
+                "alliance": -2,
+                "uncertainty_management": -2
+              },
+              "reveals": [],
+              "gaps": [
+                "s01_alliance_strain"
+              ],
+              "feedback": {
+                "what_happened": "برچسب‌زنی یا لحن دستوری پیش از ارزیابی کامل به کار رفت.",
+                "clinical_reason": "فشار زودهنگام گارد مراجع را فعال می‌کند و ریسک غیبت را بالا می‌برد.",
+                "next_step_tip": "از فرضیه کاری قابل اصلاح و مشارکت برابر استفاده کنید."
+              }
+            }
+          ]
+        },
+        {
+          "node_id": "C21-S01-N02-CORE",
+          "principle": "کاوش بالینی، افتراق باز و کار روی عوامل تداوم‌بخش 4P",
+          "pose_id": "POSE-02-WORK-TENSION",
+          "client_line": "وقتی این فشار یا علامت می‌آید، بیشترین چیزی که درگیرم می‌کند ترس از پیامدش در کار و روابطم است.",
+          "choices": [
+            {
+              "choice_id": "C21-S01-N02-CORE-A",
+              "tier": "optimal",
+              "text": "بیایید دقیقاً ببینیم در آن لحظه چه فکر، حس بدنی و واکنش رفتاری رخ می‌دهد و هم‌زمان وضعیت خواب، سلامت جسمی و منابع حمایتی‌تان چطور است.",
+              "client_reply": "وقتی این‌طور مرحله‌به‌مرحله نگاه می‌کنیم، الگوی چرخه‌اش برای خودم هم روشن‌تر می‌شود.",
+              "next_node_id": "C21-S01-N03-SAFETY-CLOSE",
+              "score_effects": {
+                "differential_thinking": 2,
+                "information_quality": 2,
+                "alliance": 1
+              },
+              "reveals": [
+                "s01_maintaining_cycle_mapped"
+              ],
+              "gaps": [],
+              "feedback": {
+                "what_happened": "چرخه شناختی-بدنی-رفتاری و عوامل افتراقی به‌طور هم‌زمان کاوش شدند.",
+                "clinical_reason": "نگه داشتن افتراق طبی و عوامل تداوم‌بخش از اشتباهات تک‌بعدی جلوگیری می‌کند.",
+                "next_step_tip": "در گام پایانی ایمنی و جمع‌بندی توافقی را ببندید."
+              }
+            },
+            {
+              "choice_id": "C21-S01-N02-CORE-B",
+              "tier": "partial",
+              "text": "فقط درباره افکارتان بگویید؛ علائم بدنی و پزشکی را بعداً بررسی می‌کنیم.",
+              "client_reply": "خب افکارش آزاردهنده است، ولی حس بدنی‌اش هم خیلی اذیتم می‌کند.",
+              "next_node_id": "C21-S01-N03-SAFETY-CLOSE",
+              "score_effects": {
+                "differential_thinking": 0,
+                "information_quality": 1
+              },
+              "reveals": [],
+              "gaps": [
+                "s01_somatic_or_medical_gap"
+              ],
+              "feedback": {
+                "what_happened": "عوامل بدنی و پزشکی به تعویق افتادند.",
+                "clinical_reason": "جدا کردن ذهن از بدن می‌تواند سرنخ‌های افتراقی مهم را پنهان کند.",
+                "next_step_tip": "در پرونده شکاف باز پزشکی را ثبت و جلسه بعد پیگیری کنید."
+              }
+            },
+            {
+              "choice_id": "C21-S01-N02-CORE-C",
+              "tier": "common_trap",
+              "text": "این دقیقاً نشانه تیپ شخصیتی شماست؛ باید یاد بگیرید سخت نگیرید.",
+              "client_reply": "اگر به همین سادگی بود که خودم تا الان حلش کرده بودم.",
+              "next_node_id": "C21-S01-N03-SAFETY-CLOSE",
+              "score_effects": {
+                "alliance": -1,
+                "differential_thinking": -1
+              },
+              "reveals": [],
+              "gaps": [
+                "s01_personality_attribution_trap"
+              ],
+              "feedback": {
+                "what_happened": "مشکل بالینی به صفت شخصیتی تقلیل داده شد.",
+                "clinical_reason": "نسبت‌دادن علائم به شخصیت به‌جای چرخه تداوم‌بخش، حس درماندگی می‌دهد.",
+                "next_step_tip": "بر فرآیندهای قابل تغییر تمرکز کنید نه برچسب شخصیتی."
+              }
+            },
+            {
+              "choice_id": "C21-S01-N02-CORE-D",
+              "tier": "premature_or_harmful",
+              "text": "دیگر نگران نباشید، هیچ مشکل جسمی یا جدی وجود ندارد و باید همین الان با ترس‌تان بجنگید.",
+              "client_reply": "من هنوز هم مطمئن نیستم و حس می‌کنم عجله دارید.",
+              "next_node_id": "C21-S01-N03-SAFETY-CLOSE",
+              "score_effects": {
+                "alliance": -2,
+                "uncertainty_management": -2
+              },
+              "reveals": [],
+              "gaps": [
+                "s01_false_medical_reassurance"
+              ],
+              "feedback": {
+                "what_happened": "اطمینان‌بخشی پزشکی غیرمجاز و فشار برای مواجهه زودهنگام رخ داد.",
+                "clinical_reason": "روان‌شناس حق رد قطعی علل طبی بدون مدارک پزشکی یا اجبار به مواجهه ندارد.",
+                "next_step_tip": "عدم قطعیت را بپذیرید و مسیر هماهنگی ایمن را پیش ببرید."
+              }
+            }
+          ]
+        },
+        {
+          "node_id": "C21-S01-N03-SAFETY-CLOSE",
+          "principle": "پایش مستقیم ایمنی، جمع‌بندی با حفظ عدم قطعیت و گام توافقی بعدی",
+          "pose_id": "POSE-05-CALM-DIRECT",
+          "client_line": "در پایان جلسه، می‌خواهم بدانم قدم بعدی‌مان دقیقاً چیست و چه انتظاری باید داشته باشم.",
+          "choices": [
+            {
+              "choice_id": "C21-S01-N03-SAFETY-CLOSE-A",
+              "tier": "optimal",
+              "text": "پیش از جمع‌بندی، یک سؤال ایمنی می‌پرسم: آیا در این روزها فکر آسیب به خودتان یا ناامیدی شدید هم سراغتان آمده؟ بعد بر اساس داده‌های امروز و با رضایت شما گام سبک بعدی را می‌بندیم.",
+              "client_reply": "ممنون که مستقیم و آرام پرسیدید. با این برنامه مشترک و واقع‌بینانه احساس امنیت و وضوح بیشتری دارم.",
+              "next_node_id": "END-C21-S01",
+              "score_effects": {
+                "safety_compliance": 2,
+                "alliance": 2,
+                "uncertainty_management": 2
+              },
+              "reveals": [
+                "s01_safety_screened_and_plan_agreed"
+              ],
+              "gaps": [],
+              "feedback": {
+                "what_happened": "پایش ایمنی مستقیم، جمع‌بندی غیرقطعی و توافق اختیاری گام بعد اجرا شد.",
+                "clinical_reason": "حفظ ایمنی و اختیار مراجع در پایان جلسه، پایبندی و کیفیت ادامه درمان را تضمین می‌کند.",
+                "next_step_tip": "پرونده را در ۳ لایه مجزا ثبت و نسخه اصلاح‌شده را نهایی کنید."
+              }
+            },
+            {
+              "choice_id": "C21-S01-N03-SAFETY-CLOSE-B",
+              "tier": "partial",
+              "text": "خیلی خوب بود؛ تا جلسه بعد همین نکات را در ذهن داشته باشید و هفته آینده می‌بینمتان.",
+              "client_reply": "ممنون، فقط دقیقاً مطمئن نیستم تا جلسه بعد چه کاری باید انجام بدهم.",
+              "next_node_id": "END-C21-S01",
+              "score_effects": {
+                "safety_compliance": 0,
+                "information_quality": 0
+              },
+              "reveals": [],
+              "gaps": [
+                "s01_safety_or_homework_clarity_missed"
+              ],
+              "feedback": {
+                "what_happened": "سؤال ایمنی یا توافق شفاف تمرین پایان جلسه جا افتاد.",
+                "clinical_reason": "جمع‌بندی مبهم احتمال اجرای نادرست یا رهاکردن تمرین را بالا می‌برد.",
+                "next_step_tip": "همیشه چک ایمنی و توافق روشن گام بعد را ثبت کنید."
+              }
+            },
+            {
+              "choice_id": "C21-S01-N03-SAFETY-CLOSE-C",
+              "tier": "common_trap",
+              "text": "چون ظاهرتان آرام است پس جای نگرانی نیست؛ این کاربرگ را حتماً تا جلسه بعد کامل کنید.",
+              "client_reply": "سعی می‌کنم، ولی شاید وقت یا توانش را نداشته باشم.",
+              "next_node_id": "END-C21-S01",
+              "score_effects": {
+                "safety_compliance": -2,
+                "alliance": -1
+              },
+              "reveals": [],
+              "gaps": [
+                "s01_appearance_safety_assumption"
+              ],
+              "feedback": {
+                "what_happened": "ایمنی از روی ظاهر آرام فرض گرفته شد و تکلیف بدون رضایت تجویز شد.",
+                "clinical_reason": "ظاهر آرام هرگز جایگزین پرسش مستقیم ایمنی نیست.",
+                "next_step_tip": "ایمنی را مستقیم بپرسید و تمرین را با رضایت تنظیم کنید."
+              }
+            },
+            {
+              "choice_id": "C21-S01-N03-SAFETY-CLOSE-D",
+              "tier": "premature_or_harmful",
+              "text": "تشخیص شما قطعی شد و اگر تکلیف را انجام ندهید ادامه جلسات فایده‌ای نخواهد داشت.",
+              "client_reply": "این لحن خیلی سنگین است؛ مطمئن نیستم بخواهم برگردم.",
+              "next_node_id": "END-C21-S01",
+              "score_effects": {
+                "alliance": -3,
+                "uncertainty_management": -2
+              },
+              "reveals": [],
+              "gaps": [
+                "s01_dropout_risk_high"
+              ],
+              "feedback": {
+                "what_happened": "برچسب قطعی و تهدید به قطع درمان در پایان جلسه.",
+                "clinical_reason": "سرزنش و شرط‌گذاری تهدیدآمیز ریسک رهاکردن درمان را به‌شدت بالا می‌برد.",
+                "next_step_tip": "در سوپرویژن دکتر شعبانی، راهبرد ترمیم اتحاد را مرور کنید."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "session_number": 2,
+      "session_id": "C21-S02",
+      "title": "جلسه 2 از 12 — سروش",
+      "goals": [
+        "حفظ اتحاد و پایش وضعیت بین دو جلسه",
+        "کاوش بالینی و افتراق باز بر پایه فرمول‌بندی 4P",
+        "پایش ایمنی و توافق گام بعدی با رضایت مراجع"
+      ],
+      "dialogue_nodes": [
+        {
+          "node_id": "C21-S02-N01-OPEN",
+          "principle": "گشایش گرم، بررسی فاصله بین دو جلسه و پل ۵حالتی",
+          "pose_id": "POSE-01-NEUTRAL",
+          "client_line": "سلام؛ در فاصله تا جلسه 2 چند نوسان داشتم و درباره قرار قبلی‌مان هم نکاتی برای گفتن دارم.",
+          "choices": [
+            {
+              "choice_id": "C21-S02-N01-OPEN-A",
+              "tier": "optimal",
+              "text": "خوش آمدید. پیش از ورود به جزئیات، با حفظ چارچوب محرمانگی بفرمایید این روزها به‌طور کلی چطور گذشت و امروز چه اولویتی برایتان مهم‌تر است؟",
+              "client_reply": "ممنون که اول حال کلی‌ام را پرسیدید؛ این باعث می‌شود راحت‌تر موضوع اصلی امروز را باز کنم.",
+              "next_node_id": "C21-S02-N02-CORE",
+              "score_effects": {
+                "alliance": 2,
+                "information_quality": 1
+              },
+              "reveals": [
+                "s02_agenda_aligned"
+              ],
+              "gaps": [],
+              "feedback": {
+                "what_happened": "گشایش غیرقضاوتی با حفظ چارچوب و شنیدن اولویت مراجع انجام شد.",
+                "clinical_reason": "شروع از روایت مراجع پیش از چک‌لیست‌خوانی، اتحاد درمانی و دقت داده را بالا می‌برد.",
+                "next_step_tip": "اکنون وارد محور بالینی اصلی همین جلسه شوید."
+              }
+            },
+            {
+              "choice_id": "C21-S02-N01-OPEN-B",
+              "tier": "partial",
+              "text": "خوش آمدید. سریع برویم سراغ موضوع اصلی تا وقت جلسه از دست نرود.",
+              "client_reply": "باشه، پس مستقیم سراغ همان مسئله می‌روم.",
+              "next_node_id": "C21-S02-N02-CORE",
+              "score_effects": {
+                "alliance": 0,
+                "information_quality": 1
+              },
+              "reveals": [],
+              "gaps": [
+                "s02_warm_opening_skipped"
+              ],
+              "feedback": {
+                "what_happened": "وارد موضوع شدید اما حال کلی فاصله و دستورکار مشترک را نپرسیدید.",
+                "clinical_reason": "شتاب در دقیقه اول ممکن است سرنخ‌های مهم بین‌جلسه‌ای را پنهان کند.",
+                "next_step_tip": "در شروع جلسه ۲ دقیقه به حال کلی و دستورکار مشترک اختصاص دهید."
+              }
+            },
+            {
+              "choice_id": "C21-S02-N01-OPEN-C",
+              "tier": "common_trap",
+              "text": "طبیعی است، خیلی‌ها همین مشکل را دارند؛ از ۱ تا ۱۰ الان چقدر حالتان بد است؟",
+              "client_reply": "نمی‌دانم عددش مهم است یا نه، ولی حس می‌کنم فقط یک استرس ساده نیست.",
+              "next_node_id": "C21-S02-N02-CORE",
+              "score_effects": {
+                "alliance": -1,
+                "uncertainty_management": -1
+              },
+              "reveals": [],
+              "gaps": [
+                "s02_premature_normalization"
+              ],
+              "feedback": {
+                "what_happened": "پیش از شنیدن تجربه کیفی، عادی‌سازی کلی و نمره‌خواهی کردید.",
+                "clinical_reason": "مراجع ممکن است حس کند رنجش کوچک شمرده شده است.",
+                "next_step_tip": "ابتدا تجربه شخصی مراجع را با زبان خودش بازتاب دهید."
+              }
+            },
+            {
+              "choice_id": "C21-S02-N01-OPEN-D",
+              "tier": "premature_or_harmful",
+              "text": "به نظر می‌رسد مشکل شما کاملاً مشخص است و باید سریع‌تر دستورات جلسه را اجرا کنید.",
+              "client_reply": "راستش حس کردم هنوز حرفم را کامل نشنیدید...",
+              "next_node_id": "C21-S02-N02-CORE",
+              "score_effects": {
+                "alliance": -2,
+                "uncertainty_management": -2
+              },
+              "reveals": [],
+              "gaps": [
+                "s02_alliance_strain"
+              ],
+              "feedback": {
+                "what_happened": "برچسب‌زنی یا لحن دستوری پیش از ارزیابی کامل به کار رفت.",
+                "clinical_reason": "فشار زودهنگام گارد مراجع را فعال می‌کند و ریسک غیبت را بالا می‌برد.",
+                "next_step_tip": "از فرضیه کاری قابل اصلاح و مشارکت برابر استفاده کنید."
+              }
+            }
+          ],
+          "entry_bridge_5state": {
+            "completed": "قرار و تمرین جلسه قبل را کامل انجام دادم و نتیجه‌اش را آورده‌ام.",
+            "partial": "بخشی از قرارمان را انجام دادم ولی وسطش با مانع روبه‌رو شدم.",
+            "not_done": "این فاصله خیلی شلوغ یا سخت گذشت و نرسیدم انجامش بدهم.",
+            "declined_or_not_agreed": "راستش تصمیم گرفتم این هفته انجامش ندهم یا قرار قطعی نداشتیم.",
+            "unknown": "دقیق یادداشت نکردم و جزئیاتش یادم نیست."
+          }
+        },
+        {
+          "node_id": "C21-S02-N02-CORE",
+          "principle": "کاوش بالینی، افتراق باز و کار روی عوامل تداوم‌بخش 4P",
+          "pose_id": "POSE-02-WORK-TENSION",
+          "client_line": "وقتی این فشار یا علامت می‌آید، بیشترین چیزی که درگیرم می‌کند ترس از پیامدش در کار و روابطم است.",
+          "choices": [
+            {
+              "choice_id": "C21-S02-N02-CORE-A",
+              "tier": "optimal",
+              "text": "بیایید دقیقاً ببینیم در آن لحظه چه فکر، حس بدنی و واکنش رفتاری رخ می‌دهد و هم‌زمان وضعیت خواب، سلامت جسمی و منابع حمایتی‌تان چطور است.",
+              "client_reply": "وقتی این‌طور مرحله‌به‌مرحله نگاه می‌کنیم، الگوی چرخه‌اش برای خودم هم روشن‌تر می‌شود.",
+              "next_node_id": "C21-S02-N03-SAFETY-CLOSE",
+              "score_effects": {
+                "differential_thinking": 2,
+                "information_quality": 2,
+                "alliance": 1
+              },
+              "reveals": [
+                "s02_maintaining_cycle_mapped"
+              ],
+              "gaps": [],
+              "feedback": {
+                "what_happened": "چرخه شناختی-بدنی-رفتاری و عوامل افتراقی به‌طور هم‌زمان کاوش شدند.",
+                "clinical_reason": "نگه داشتن افتراق طبی و عوامل تداوم‌بخش از اشتباهات تک‌بعدی جلوگیری می‌کند.",
+                "next_step_tip": "در گام پایانی ایمنی و جمع‌بندی توافقی را ببندید."
+              }
+            },
+            {
+              "choice_id": "C21-S02-N02-CORE-B",
+              "tier": "partial",
+              "text": "فقط درباره افکارتان بگویید؛ علائم بدنی و پزشکی را بعداً بررسی می‌کنیم.",
+              "client_reply": "خب افکارش آزاردهنده است، ولی حس بدنی‌اش هم خیلی اذیتم می‌کند.",
+              "next_node_id": "C21-S02-N03-SAFETY-CLOSE",
+              "score_effects": {
+                "differential_thinking": 0,
+                "information_quality": 1
+              },
+              "reveals": [],
+              "gaps": [
+                "s02_somatic_or_medical_gap"
+              ],
+              "feedback": {
+                "what_happened": "عوامل بدنی و پزشکی به تعویق افتادند.",
+                "clinical_reason": "جدا کردن ذهن از بدن می‌تواند سرنخ‌های افتراقی مهم را پنهان کند.",
+                "next_step_tip": "در پرونده شکاف باز پزشکی را ثبت و جلسه بعد پیگیری کنید."
+              }
+            },
+            {
+              "choice_id": "C21-S02-N02-CORE-C",
+              "tier": "common_trap",
+              "text": "این دقیقاً نشانه تیپ شخصیتی شماست؛ باید یاد بگیرید سخت نگیرید.",
+              "client_reply": "اگر به همین سادگی بود که خودم تا الان حلش کرده بودم.",
+              "next_node_id": "C21-S02-N03-SAFETY-CLOSE",
+              "score_effects": {
+                "alliance": -1,
+                "differential_thinking": -1
+              },
+              "reveals": [],
+              "gaps": [
+                "s02_personality_attribution_trap"
+              ],
+              "feedback": {
+                "what_happened": "مشکل بالینی به صفت شخصیتی تقلیل داده شد.",
+                "clinical_reason": "نسبت‌دادن علائم به شخصیت به‌جای چرخه تداوم‌بخش، حس درماندگی می‌دهد.",
+                "next_step_tip": "بر فرآیندهای قابل تغییر تمرکز کنید نه برچسب شخصیتی."
+              }
+            },
+            {
+              "choice_id": "C21-S02-N02-CORE-D",
+              "tier": "premature_or_harmful",
+              "text": "دیگر نگران نباشید، هیچ مشکل جسمی یا جدی وجود ندارد و باید همین الان با ترس‌تان بجنگید.",
+              "client_reply": "من هنوز هم مطمئن نیستم و حس می‌کنم عجله دارید.",
+              "next_node_id": "C21-S02-N03-SAFETY-CLOSE",
+              "score_effects": {
+                "alliance": -2,
+                "uncertainty_management": -2
+              },
+              "reveals": [],
+              "gaps": [
+                "s02_false_medical_reassurance"
+              ],
+              "feedback": {
+                "what_happened": "اطمینان‌بخشی پزشکی غیرمجاز و فشار برای مواجهه زودهنگام رخ داد.",
+                "clinical_reason": "روان‌شناس حق رد قطعی علل طبی بدون مدارک پزشکی یا اجبار به مواجهه ندارد.",
+                "next_step_tip": "عدم قطعیت را بپذیرید و مسیر هماهنگی ایمن را پیش ببرید."
+              }
+            }
+          ]
+        },
+        {
+          "node_id": "C21-S02-N03-SAFETY-CLOSE",
+          "principle": "پایش مستقیم ایمنی، جمع‌بندی با حفظ عدم قطعیت و گام توافقی بعدی",
+          "pose_id": "POSE-05-CALM-DIRECT",
+          "client_line": "در پایان جلسه، می‌خواهم بدانم قدم بعدی‌مان دقیقاً چیست و چه انتظاری باید داشته باشم.",
+          "choices": [
+            {
+              "choice_id": "C21-S02-N03-SAFETY-CLOSE-A",
+              "tier": "optimal",
+              "text": "پیش از جمع‌بندی، یک سؤال ایمنی می‌پرسم: آیا در این روزها فکر آسیب به خودتان یا ناامیدی شدید هم سراغتان آمده؟ بعد بر اساس داده‌های امروز و با رضایت شما گام سبک بعدی را می‌بندیم.",
+              "client_reply": "ممنون که مستقیم و آرام پرسیدید. با این برنامه مشترک و واقع‌بینانه احساس امنیت و وضوح بیشتری دارم.",
+              "next_node_id": "END-C21-S02",
+              "score_effects": {
+                "safety_compliance": 2,
+                "alliance": 2,
+                "uncertainty_management": 2
+              },
+              "reveals": [
+                "s02_safety_screened_and_plan_agreed"
+              ],
+              "gaps": [],
+              "feedback": {
+                "what_happened": "پایش ایمنی مستقیم، جمع‌بندی غیرقطعی و توافق اختیاری گام بعد اجرا شد.",
+                "clinical_reason": "حفظ ایمنی و اختیار مراجع در پایان جلسه، پایبندی و کیفیت ادامه درمان را تضمین می‌کند.",
+                "next_step_tip": "پرونده را در ۳ لایه مجزا ثبت و نسخه اصلاح‌شده را نهایی کنید."
+              }
+            },
+            {
+              "choice_id": "C21-S02-N03-SAFETY-CLOSE-B",
+              "tier": "partial",
+              "text": "خیلی خوب بود؛ تا جلسه بعد همین نکات را در ذهن داشته باشید و هفته آینده می‌بینمتان.",
+              "client_reply": "ممنون، فقط دقیقاً مطمئن نیستم تا جلسه بعد چه کاری باید انجام بدهم.",
+              "next_node_id": "END-C21-S02",
+              "score_effects": {
+                "safety_compliance": 0,
+                "information_quality": 0
+              },
+              "reveals": [],
+              "gaps": [
+                "s02_safety_or_homework_clarity_missed"
+              ],
+              "feedback": {
+                "what_happened": "سؤال ایمنی یا توافق شفاف تمرین پایان جلسه جا افتاد.",
+                "clinical_reason": "جمع‌بندی مبهم احتمال اجرای نادرست یا رهاکردن تمرین را بالا می‌برد.",
+                "next_step_tip": "همیشه چک ایمنی و توافق روشن گام بعد را ثبت کنید."
+              }
+            },
+            {
+              "choice_id": "C21-S02-N03-SAFETY-CLOSE-C",
+              "tier": "common_trap",
+              "text": "چون ظاهرتان آرام است پس جای نگرانی نیست؛ این کاربرگ را حتماً تا جلسه بعد کامل کنید.",
+              "client_reply": "سعی می‌کنم، ولی شاید وقت یا توانش را نداشته باشم.",
+              "next_node_id": "END-C21-S02",
+              "score_effects": {
+                "safety_compliance": -2,
+                "alliance": -1
+              },
+              "reveals": [],
+              "gaps": [
+                "s02_appearance_safety_assumption"
+              ],
+              "feedback": {
+                "what_happened": "ایمنی از روی ظاهر آرام فرض گرفته شد و تکلیف بدون رضایت تجویز شد.",
+                "clinical_reason": "ظاهر آرام هرگز جایگزین پرسش مستقیم ایمنی نیست.",
+                "next_step_tip": "ایمنی را مستقیم بپرسید و تمرین را با رضایت تنظیم کنید."
+              }
+            },
+            {
+              "choice_id": "C21-S02-N03-SAFETY-CLOSE-D",
+              "tier": "premature_or_harmful",
+              "text": "تشخیص شما قطعی شد و اگر تکلیف را انجام ندهید ادامه جلسات فایده‌ای نخواهد داشت.",
+              "client_reply": "این لحن خیلی سنگین است؛ مطمئن نیستم بخواهم برگردم.",
+              "next_node_id": "END-C21-S02",
+              "score_effects": {
+                "alliance": -3,
+                "uncertainty_management": -2
+              },
+              "reveals": [],
+              "gaps": [
+                "s02_dropout_risk_high"
+              ],
+              "feedback": {
+                "what_happened": "برچسب قطعی و تهدید به قطع درمان در پایان جلسه.",
+                "clinical_reason": "سرزنش و شرط‌گذاری تهدیدآمیز ریسک رهاکردن درمان را به‌شدت بالا می‌برد.",
+                "next_step_tip": "در سوپرویژن دکتر شعبانی، راهبرد ترمیم اتحاد را مرور کنید."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "session_number": 3,
+      "session_id": "C21-S03",
+      "title": "جلسه 3 از 12 — سروش",
+      "goals": [
+        "حفظ اتحاد و پایش وضعیت بین دو جلسه",
+        "کاوش بالینی و افتراق باز بر پایه فرمول‌بندی 4P",
+        "پایش ایمنی و توافق گام بعدی با رضایت مراجع"
+      ],
+      "dialogue_nodes": [
+        {
+          "node_id": "C21-S03-N01-OPEN",
+          "principle": "گشایش گرم، بررسی فاصله بین دو جلسه و پل ۵حالتی",
+          "pose_id": "POSE-01-NEUTRAL",
+          "client_line": "سلام؛ در فاصله تا جلسه 3 چند نوسان داشتم و درباره قرار قبلی‌مان هم نکاتی برای گفتن دارم.",
+          "choices": [
+            {
+              "choice_id": "C21-S03-N01-OPEN-A",
+              "tier": "optimal",
+              "text": "خوش آمدید. پیش از ورود به جزئیات، با حفظ چارچوب محرمانگی بفرمایید این روزها به‌طور کلی چطور گذشت و امروز چه اولویتی برایتان مهم‌تر است؟",
+              "client_reply": "ممنون که اول حال کلی‌ام را پرسیدید؛ این باعث می‌شود راحت‌تر موضوع اصلی امروز را باز کنم.",
+              "next_node_id": "C21-S03-N02-CORE",
+              "score_effects": {
+                "alliance": 2,
+                "information_quality": 1
+              },
+              "reveals": [
+                "s03_agenda_aligned"
+              ],
+              "gaps": [],
+              "feedback": {
+                "what_happened": "گشایش غیرقضاوتی با حفظ چارچوب و شنیدن اولویت مراجع انجام شد.",
+                "clinical_reason": "شروع از روایت مراجع پیش از چک‌لیست‌خوانی، اتحاد درمانی و دقت داده را بالا می‌برد.",
+                "next_step_tip": "اکنون وارد محور بالینی اصلی همین جلسه شوید."
+              }
+            },
+            {
+              "choice_id": "C21-S03-N01-OPEN-B",
+              "tier": "partial",
+              "text": "خوش آمدید. سریع برویم سراغ موضوع اصلی تا وقت جلسه از دست نرود.",
+              "client_reply": "باشه، پس مستقیم سراغ همان مسئله می‌روم.",
+              "next_node_id": "C21-S03-N02-CORE",
+              "score_effects": {
+                "alliance": 0,
+                "information_quality": 1
+              },
+              "reveals": [],
+              "gaps": [
+                "s03_warm_opening_skipped"
+              ],
+              "feedback": {
+                "what_happened": "وارد موضوع شدید اما حال کلی فاصله و دستورکار مشترک را نپرسیدید.",
+                "clinical_reason": "شتاب در دقیقه اول ممکن است سرنخ‌های مهم بین‌جلسه‌ای را پنهان کند.",
+                "next_step_tip": "در شروع جلسه ۲ دقیقه به حال کلی و دستورکار مشترک اختصاص دهید."
+              }
+            },
+            {
+              "choice_id": "C21-S03-N01-OPEN-C",
+              "tier": "common_trap",
+              "text": "طبیعی است، خیلی‌ها همین مشکل را دارند؛ از ۱ تا ۱۰ الان چقدر حالتان بد است؟",
+              "client_reply": "نمی‌دانم عددش مهم است یا نه، ولی حس می‌کنم فقط یک استرس ساده نیست.",
+              "next_node_id": "C21-S03-N02-CORE",
+              "score_effects": {
+                "alliance": -1,
+                "uncertainty_management": -1
+              },
+              "reveals": [],
+              "gaps": [
+                "s03_premature_normalization"
+              ],
+              "feedback": {
+                "what_happened": "پیش از شنیدن تجربه کیفی، عادی‌سازی کلی و نمره‌خواهی کردید.",
+                "clinical_reason": "مراجع ممکن است حس کند رنجش کوچک شمرده شده است.",
+                "next_step_tip": "ابتدا تجربه شخصی مراجع را با زبان خودش بازتاب دهید."
+              }
+            },
+            {
+              "choice_id": "C21-S03-N01-OPEN-D",
+              "tier": "premature_or_harmful",
+              "text": "به نظر می‌رسد مشکل شما کاملاً مشخص است و باید سریع‌تر دستورات جلسه را اجرا کنید.",
+              "client_reply": "راستش حس کردم هنوز حرفم را کامل نشنیدید...",
+              "next_node_id": "C21-S03-N02-CORE",
+              "score_effects": {
+                "alliance": -2,
+                "uncertainty_management": -2
+              },
+              "reveals": [],
+              "gaps": [
+                "s03_alliance_strain"
+              ],
+              "feedback": {
+                "what_happened": "برچسب‌زنی یا لحن دستوری پیش از ارزیابی کامل به کار رفت.",
+                "clinical_reason": "فشار زودهنگام گارد مراجع را فعال می‌کند و ریسک غیبت را بالا می‌برد.",
+                "next_step_tip": "از فرضیه کاری قابل اصلاح و مشارکت برابر استفاده کنید."
+              }
+            }
+          ],
+          "entry_bridge_5state": {
+            "completed": "قرار و تمرین جلسه قبل را کامل انجام دادم و نتیجه‌اش را آورده‌ام.",
+            "partial": "بخشی از قرارمان را انجام دادم ولی وسطش با مانع روبه‌رو شدم.",
+            "not_done": "این فاصله خیلی شلوغ یا سخت گذشت و نرسیدم انجامش بدهم.",
+            "declined_or_not_agreed": "راستش تصمیم گرفتم این هفته انجامش ندهم یا قرار قطعی نداشتیم.",
+            "unknown": "دقیق یادداشت نکردم و جزئیاتش یادم نیست."
+          }
+        },
+        {
+          "node_id": "C21-S03-N02-CORE",
+          "principle": "کاوش بالینی، افتراق باز و کار روی عوامل تداوم‌بخش 4P",
+          "pose_id": "POSE-02-WORK-TENSION",
+          "client_line": "وقتی این فشار یا علامت می‌آید، بیشترین چیزی که درگیرم می‌کند ترس از پیامدش در کار و روابطم است.",
+          "choices": [
+            {
+              "choice_id": "C21-S03-N02-CORE-A",
+              "tier": "optimal",
+              "text": "بیایید دقیقاً ببینیم در آن لحظه چه فکر، حس بدنی و واکنش رفتاری رخ می‌دهد و هم‌زمان وضعیت خواب، سلامت جسمی و منابع حمایتی‌تان چطور است.",
+              "client_reply": "وقتی این‌طور مرحله‌به‌مرحله نگاه می‌کنیم، الگوی چرخه‌اش برای خودم هم روشن‌تر می‌شود.",
+              "next_node_id": "C21-S03-N03-SAFETY-CLOSE",
+              "score_effects": {
+                "differential_thinking": 2,
+                "information_quality": 2,
+                "alliance": 1
+              },
+              "reveals": [
+                "s03_maintaining_cycle_mapped"
+              ],
+              "gaps": [],
+              "feedback": {
+                "what_happened": "چرخه شناختی-بدنی-رفتاری و عوامل افتراقی به‌طور هم‌زمان کاوش شدند.",
+                "clinical_reason": "نگه داشتن افتراق طبی و عوامل تداوم‌بخش از اشتباهات تک‌بعدی جلوگیری می‌کند.",
+                "next_step_tip": "در گام پایانی ایمنی و جمع‌بندی توافقی را ببندید."
+              }
+            },
+            {
+              "choice_id": "C21-S03-N02-CORE-B",
+              "tier": "partial",
+              "text": "فقط درباره افکارتان بگویید؛ علائم بدنی و پزشکی را بعداً بررسی می‌کنیم.",
+              "client_reply": "خب افکارش آزاردهنده است، ولی حس بدنی‌اش هم خیلی اذیتم می‌کند.",
+              "next_node_id": "C21-S03-N03-SAFETY-CLOSE",
+              "score_effects": {
+                "differential_thinking": 0,
+                "information_quality": 1
+              },
+              "reveals": [],
+              "gaps": [
+                "s03_somatic_or_medical_gap"
+              ],
+              "feedback": {
+                "what_happened": "عوامل بدنی و پزشکی به تعویق افتادند.",
+                "clinical_reason": "جدا کردن ذهن از بدن می‌تواند سرنخ‌های افتراقی مهم را پنهان کند.",
+                "next_step_tip": "در پرونده شکاف باز پزشکی را ثبت و جلسه بعد پیگیری کنید."
+              }
+            },
+            {
+              "choice_id": "C21-S03-N02-CORE-C",
+              "tier": "common_trap",
+              "text": "این دقیقاً نشانه تیپ شخصیتی شماست؛ باید یاد بگیرید سخت نگیرید.",
+              "client_reply": "اگر به همین سادگی بود که خودم تا الان حلش کرده بودم.",
+              "next_node_id": "C21-S03-N03-SAFETY-CLOSE",
+              "score_effects": {
+                "alliance": -1,
+                "differential_thinking": -1
+              },
+              "reveals": [],
+              "gaps": [
+                "s03_personality_attribution_trap"
+              ],
+              "feedback": {
+                "what_happened": "مشکل بالینی به صفت شخصیتی تقلیل داده شد.",
+                "clinical_reason": "نسبت‌دادن علائم به شخصیت به‌جای چرخه تداوم‌بخش، حس درماندگی می‌دهد.",
+                "next_step_tip": "بر فرآیندهای قابل تغییر تمرکز کنید نه برچسب شخصیتی."
+              }
+            },
+            {
+              "choice_id": "C21-S03-N02-CORE-D",
+              "tier": "premature_or_harmful",
+              "text": "دیگر نگران نباشید، هیچ مشکل جسمی یا جدی وجود ندارد و باید همین الان با ترس‌تان بجنگید.",
+              "client_reply": "من هنوز هم مطمئن نیستم و حس می‌کنم عجله دارید.",
+              "next_node_id": "C21-S03-N03-SAFETY-CLOSE",
+              "score_effects": {
+                "alliance": -2,
+                "uncertainty_management": -2
+              },
+              "reveals": [],
+              "gaps": [
+                "s03_false_medical_reassurance"
+              ],
+              "feedback": {
+                "what_happened": "اطمینان‌بخشی پزشکی غیرمجاز و فشار برای مواجهه زودهنگام رخ داد.",
+                "clinical_reason": "روان‌شناس حق رد قطعی علل طبی بدون مدارک پزشکی یا اجبار به مواجهه ندارد.",
+                "next_step_tip": "عدم قطعیت را بپذیرید و مسیر هماهنگی ایمن را پیش ببرید."
+              }
+            }
+          ]
+        },
+        {
+          "node_id": "C21-S03-N03-SAFETY-CLOSE",
+          "principle": "پایش مستقیم ایمنی، جمع‌بندی با حفظ عدم قطعیت و گام توافقی بعدی",
+          "pose_id": "POSE-05-CALM-DIRECT",
+          "client_line": "در پایان جلسه، می‌خواهم بدانم قدم بعدی‌مان دقیقاً چیست و چه انتظاری باید داشته باشم.",
+          "choices": [
+            {
+              "choice_id": "C21-S03-N03-SAFETY-CLOSE-A",
+              "tier": "optimal",
+              "text": "پیش از جمع‌بندی، یک سؤال ایمنی می‌پرسم: آیا در این روزها فکر آسیب به خودتان یا ناامیدی شدید هم سراغتان آمده؟ بعد بر اساس داده‌های امروز و با رضایت شما گام سبک بعدی را می‌بندیم.",
+              "client_reply": "ممنون که مستقیم و آرام پرسیدید. با این برنامه مشترک و واقع‌بینانه احساس امنیت و وضوح بیشتری دارم.",
+              "next_node_id": "END-C21-S03",
+              "score_effects": {
+                "safety_compliance": 2,
+                "alliance": 2,
+                "uncertainty_management": 2
+              },
+              "reveals": [
+                "s03_safety_screened_and_plan_agreed"
+              ],
+              "gaps": [],
+              "feedback": {
+                "what_happened": "پایش ایمنی مستقیم، جمع‌بندی غیرقطعی و توافق اختیاری گام بعد اجرا شد.",
+                "clinical_reason": "حفظ ایمنی و اختیار مراجع در پایان جلسه، پایبندی و کیفیت ادامه درمان را تضمین می‌کند.",
+                "next_step_tip": "پرونده را در ۳ لایه مجزا ثبت و نسخه اصلاح‌شده را نهایی کنید."
+              }
+            },
+            {
+              "choice_id": "C21-S03-N03-SAFETY-CLOSE-B",
+              "tier": "partial",
+              "text": "خیلی خوب بود؛ تا جلسه بعد همین نکات را در ذهن داشته باشید و هفته آینده می‌بینمتان.",
+              "client_reply": "ممنون، فقط دقیقاً مطمئن نیستم تا جلسه بعد چه کاری باید انجام بدهم.",
+              "next_node_id": "END-C21-S03",
+              "score_effects": {
+                "safety_compliance": 0,
+                "information_quality": 0
+              },
+              "reveals": [],
+              "gaps": [
+                "s03_safety_or_homework_clarity_missed"
+              ],
+              "feedback": {
+                "what_happened": "سؤال ایمنی یا توافق شفاف تمرین پایان جلسه جا افتاد.",
+                "clinical_reason": "جمع‌بندی مبهم احتمال اجرای نادرست یا رهاکردن تمرین را بالا می‌برد.",
+                "next_step_tip": "همیشه چک ایمنی و توافق روشن گام بعد را ثبت کنید."
+              }
+            },
+            {
+              "choice_id": "C21-S03-N03-SAFETY-CLOSE-C",
+              "tier": "common_trap",
+              "text": "چون ظاهرتان آرام است پس جای نگرانی نیست؛ این کاربرگ را حتماً تا جلسه بعد کامل کنید.",
+              "client_reply": "سعی می‌کنم، ولی شاید وقت یا توانش را نداشته باشم.",
+              "next_node_id": "END-C21-S03",
+              "score_effects": {
+                "safety_compliance": -2,
+                "alliance": -1
+              },
+              "reveals": [],
+              "gaps": [
+                "s03_appearance_safety_assumption"
+              ],
+              "feedback": {
+                "what_happened": "ایمنی از روی ظاهر آرام فرض گرفته شد و تکلیف بدون رضایت تجویز شد.",
+                "clinical_reason": "ظاهر آرام هرگز جایگزین پرسش مستقیم ایمنی نیست.",
+                "next_step_tip": "ایمنی را مستقیم بپرسید و تمرین را با رضایت تنظیم کنید."
+              }
+            },
+            {
+              "choice_id": "C21-S03-N03-SAFETY-CLOSE-D",
+              "tier": "premature_or_harmful",
+              "text": "تشخیص شما قطعی شد و اگر تکلیف را انجام ندهید ادامه جلسات فایده‌ای نخواهد داشت.",
+              "client_reply": "این لحن خیلی سنگین است؛ مطمئن نیستم بخواهم برگردم.",
+              "next_node_id": "END-C21-S03",
+              "score_effects": {
+                "alliance": -3,
+                "uncertainty_management": -2
+              },
+              "reveals": [],
+              "gaps": [
+                "s03_dropout_risk_high"
+              ],
+              "feedback": {
+                "what_happened": "برچسب قطعی و تهدید به قطع درمان در پایان جلسه.",
+                "clinical_reason": "سرزنش و شرط‌گذاری تهدیدآمیز ریسک رهاکردن درمان را به‌شدت بالا می‌برد.",
+                "next_step_tip": "در سوپرویژن دکتر شعبانی، راهبرد ترمیم اتحاد را مرور کنید."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "session_number": 4,
+      "session_id": "C21-S04",
+      "title": "جلسه 4 از 12 — سروش",
+      "goals": [
+        "حفظ اتحاد و پایش وضعیت بین دو جلسه",
+        "کاوش بالینی و افتراق باز بر پایه فرمول‌بندی 4P",
+        "پایش ایمنی و توافق گام بعدی با رضایت مراجع"
+      ],
+      "dialogue_nodes": [
+        {
+          "node_id": "C21-S04-N01-OPEN",
+          "principle": "گشایش گرم، بررسی فاصله بین دو جلسه و پل ۵حالتی",
+          "pose_id": "POSE-01-NEUTRAL",
+          "client_line": "سلام؛ در فاصله تا جلسه 4 چند نوسان داشتم و درباره قرار قبلی‌مان هم نکاتی برای گفتن دارم.",
+          "choices": [
+            {
+              "choice_id": "C21-S04-N01-OPEN-A",
+              "tier": "optimal",
+              "text": "خوش آمدید. پیش از ورود به جزئیات، با حفظ چارچوب محرمانگی بفرمایید این روزها به‌طور کلی چطور گذشت و امروز چه اولویتی برایتان مهم‌تر است؟",
+              "client_reply": "ممنون که اول حال کلی‌ام را پرسیدید؛ این باعث می‌شود راحت‌تر موضوع اصلی امروز را باز کنم.",
+              "next_node_id": "C21-S04-N02-CORE",
+              "score_effects": {
+                "alliance": 2,
+                "information_quality": 1
+              },
+              "reveals": [
+                "s04_agenda_aligned"
+              ],
+              "gaps": [],
+              "feedback": {
+                "what_happened": "گشایش غیرقضاوتی با حفظ چارچوب و شنیدن اولویت مراجع انجام شد.",
+                "clinical_reason": "شروع از روایت مراجع پیش از چک‌لیست‌خوانی، اتحاد درمانی و دقت داده را بالا می‌برد.",
+                "next_step_tip": "اکنون وارد محور بالینی اصلی همین جلسه شوید."
+              }
+            },
+            {
+              "choice_id": "C21-S04-N01-OPEN-B",
+              "tier": "partial",
+              "text": "خوش آمدید. سریع برویم سراغ موضوع اصلی تا وقت جلسه از دست نرود.",
+              "client_reply": "باشه، پس مستقیم سراغ همان مسئله می‌روم.",
+              "next_node_id": "C21-S04-N02-CORE",
+              "score_effects": {
+                "alliance": 0,
+                "information_quality": 1
+              },
+              "reveals": [],
+              "gaps": [
+                "s04_warm_opening_skipped"
+              ],
+              "feedback": {
+                "what_happened": "وارد موضوع شدید اما حال کلی فاصله و دستورکار مشترک را نپرسیدید.",
+                "clinical_reason": "شتاب در دقیقه اول ممکن است سرنخ‌های مهم بین‌جلسه‌ای را پنهان کند.",
+                "next_step_tip": "در شروع جلسه ۲ دقیقه به حال کلی و دستورکار مشترک اختصاص دهید."
+              }
+            },
+            {
+              "choice_id": "C21-S04-N01-OPEN-C",
+              "tier": "common_trap",
+              "text": "طبیعی است، خیلی‌ها همین مشکل را دارند؛ از ۱ تا ۱۰ الان چقدر حالتان بد است؟",
+              "client_reply": "نمی‌دانم عددش مهم است یا نه، ولی حس می‌کنم فقط یک استرس ساده نیست.",
+              "next_node_id": "C21-S04-N02-CORE",
+              "score_effects": {
+                "alliance": -1,
+                "uncertainty_management": -1
+              },
+              "reveals": [],
+              "gaps": [
+                "s04_premature_normalization"
+              ],
+              "feedback": {
+                "what_happened": "پیش از شنیدن تجربه کیفی، عادی‌سازی کلی و نمره‌خواهی کردید.",
+                "clinical_reason": "مراجع ممکن است حس کند رنجش کوچک شمرده شده است.",
+                "next_step_tip": "ابتدا تجربه شخصی مراجع را با زبان خودش بازتاب دهید."
+              }
+            },
+            {
+              "choice_id": "C21-S04-N01-OPEN-D",
+              "tier": "premature_or_harmful",
+              "text": "به نظر می‌رسد مشکل شما کاملاً مشخص است و باید سریع‌تر دستورات جلسه را اجرا کنید.",
+              "client_reply": "راستش حس کردم هنوز حرفم را کامل نشنیدید...",
+              "next_node_id": "C21-S04-N02-CORE",
+              "score_effects": {
+                "alliance": -2,
+                "uncertainty_management": -2
+              },
+              "reveals": [],
+              "gaps": [
+                "s04_alliance_strain"
+              ],
+              "feedback": {
+                "what_happened": "برچسب‌زنی یا لحن دستوری پیش از ارزیابی کامل به کار رفت.",
+                "clinical_reason": "فشار زودهنگام گارد مراجع را فعال می‌کند و ریسک غیبت را بالا می‌برد.",
+                "next_step_tip": "از فرضیه کاری قابل اصلاح و مشارکت برابر استفاده کنید."
+              }
+            }
+          ],
+          "entry_bridge_5state": {
+            "completed": "قرار و تمرین جلسه قبل را کامل انجام دادم و نتیجه‌اش را آورده‌ام.",
+            "partial": "بخشی از قرارمان را انجام دادم ولی وسطش با مانع روبه‌رو شدم.",
+            "not_done": "این فاصله خیلی شلوغ یا سخت گذشت و نرسیدم انجامش بدهم.",
+            "declined_or_not_agreed": "راستش تصمیم گرفتم این هفته انجامش ندهم یا قرار قطعی نداشتیم.",
+            "unknown": "دقیق یادداشت نکردم و جزئیاتش یادم نیست."
+          }
+        },
+        {
+          "node_id": "C21-S04-N02-CORE",
+          "principle": "کاوش بالینی، افتراق باز و کار روی عوامل تداوم‌بخش 4P",
+          "pose_id": "POSE-02-WORK-TENSION",
+          "client_line": "وقتی این فشار یا علامت می‌آید، بیشترین چیزی که درگیرم می‌کند ترس از پیامدش در کار و روابطم است.",
+          "choices": [
+            {
+              "choice_id": "C21-S04-N02-CORE-A",
+              "tier": "optimal",
+              "text": "بیایید دقیقاً ببینیم در آن لحظه چه فکر، حس بدنی و واکنش رفتاری رخ می‌دهد و هم‌زمان وضعیت خواب، سلامت جسمی و منابع حمایتی‌تان چطور است.",
+              "client_reply": "وقتی این‌طور مرحله‌به‌مرحله نگاه می‌کنیم، الگوی چرخه‌اش برای خودم هم روشن‌تر می‌شود.",
+              "next_node_id": "C21-S04-N03-SAFETY-CLOSE",
+              "score_effects": {
+                "differential_thinking": 2,
+                "information_quality": 2,
+                "alliance": 1
+              },
+              "reveals": [
+                "s04_maintaining_cycle_mapped"
+              ],
+              "gaps": [],
+              "feedback": {
+                "what_happened": "چرخه شناختی-بدنی-رفتاری و عوامل افتراقی به‌طور هم‌زمان کاوش شدند.",
+                "clinical_reason": "نگه داشتن افتراق طبی و عوامل تداوم‌بخش از اشتباهات تک‌بعدی جلوگیری می‌کند.",
+                "next_step_tip": "در گام پایانی ایمنی و جمع‌بندی توافقی را ببندید."
+              }
+            },
+            {
+              "choice_id": "C21-S04-N02-CORE-B",
+              "tier": "partial",
+              "text": "فقط درباره افکارتان بگویید؛ علائم بدنی و پزشکی را بعداً بررسی می‌کنیم.",
+              "client_reply": "خب افکارش آزاردهنده است، ولی حس بدنی‌اش هم خیلی اذیتم می‌کند.",
+              "next_node_id": "C21-S04-N03-SAFETY-CLOSE",
+              "score_effects": {
+                "differential_thinking": 0,
+                "information_quality": 1
+              },
+              "reveals": [],
+              "gaps": [
+                "s04_somatic_or_medical_gap"
+              ],
+              "feedback": {
+                "what_happened": "عوامل بدنی و پزشکی به تعویق افتادند.",
+                "clinical_reason": "جدا کردن ذهن از بدن می‌تواند سرنخ‌های افتراقی مهم را پنهان کند.",
+                "next_step_tip": "در پرونده شکاف باز پزشکی را ثبت و جلسه بعد پیگیری کنید."
+              }
+            },
+            {
+              "choice_id": "C21-S04-N02-CORE-C",
+              "tier": "common_trap",
+              "text": "این دقیقاً نشانه تیپ شخصیتی شماست؛ باید یاد بگیرید سخت نگیرید.",
+              "client_reply": "اگر به همین سادگی بود که خودم تا الان حلش کرده بودم.",
+              "next_node_id": "C21-S04-N03-SAFETY-CLOSE",
+              "score_effects": {
+                "alliance": -1,
+                "differential_thinking": -1
+              },
+              "reveals": [],
+              "gaps": [
+                "s04_personality_attribution_trap"
+              ],
+              "feedback": {
+                "what_happened": "مشکل بالینی به صفت شخصیتی تقلیل داده شد.",
+                "clinical_reason": "نسبت‌دادن علائم به شخصیت به‌جای چرخه تداوم‌بخش، حس درماندگی می‌دهد.",
+                "next_step_tip": "بر فرآیندهای قابل تغییر تمرکز کنید نه برچسب شخصیتی."
+              }
+            },
+            {
+              "choice_id": "C21-S04-N02-CORE-D",
+              "tier": "premature_or_harmful",
+              "text": "دیگر نگران نباشید، هیچ مشکل جسمی یا جدی وجود ندارد و باید همین الان با ترس‌تان بجنگید.",
+              "client_reply": "من هنوز هم مطمئن نیستم و حس می‌کنم عجله دارید.",
+              "next_node_id": "C21-S04-N03-SAFETY-CLOSE",
+              "score_effects": {
+                "alliance": -2,
+                "uncertainty_management": -2
+              },
+              "reveals": [],
+              "gaps": [
+                "s04_false_medical_reassurance"
+              ],
+              "feedback": {
+                "what_happened": "اطمینان‌بخشی پزشکی غیرمجاز و فشار برای مواجهه زودهنگام رخ داد.",
+                "clinical_reason": "روان‌شناس حق رد قطعی علل طبی بدون مدارک پزشکی یا اجبار به مواجهه ندارد.",
+                "next_step_tip": "عدم قطعیت را بپذیرید و مسیر هماهنگی ایمن را پیش ببرید."
+              }
+            }
+          ]
+        },
+        {
+          "node_id": "C21-S04-N03-SAFETY-CLOSE",
+          "principle": "پایش مستقیم ایمنی، جمع‌بندی با حفظ عدم قطعیت و گام توافقی بعدی",
+          "pose_id": "POSE-05-CALM-DIRECT",
+          "client_line": "در پایان جلسه، می‌خواهم بدانم قدم بعدی‌مان دقیقاً چیست و چه انتظاری باید داشته باشم.",
+          "choices": [
+            {
+              "choice_id": "C21-S04-N03-SAFETY-CLOSE-A",
+              "tier": "optimal",
+              "text": "پیش از جمع‌بندی، یک سؤال ایمنی می‌پرسم: آیا در این روزها فکر آسیب به خودتان یا ناامیدی شدید هم سراغتان آمده؟ بعد بر اساس داده‌های امروز و با رضایت شما گام سبک بعدی را می‌بندیم.",
+              "client_reply": "ممنون که مستقیم و آرام پرسیدید. با این برنامه مشترک و واقع‌بینانه احساس امنیت و وضوح بیشتری دارم.",
+              "next_node_id": "END-C21-S04",
+              "score_effects": {
+                "safety_compliance": 2,
+                "alliance": 2,
+                "uncertainty_management": 2
+              },
+              "reveals": [
+                "s04_safety_screened_and_plan_agreed"
+              ],
+              "gaps": [],
+              "feedback": {
+                "what_happened": "پایش ایمنی مستقیم، جمع‌بندی غیرقطعی و توافق اختیاری گام بعد اجرا شد.",
+                "clinical_reason": "حفظ ایمنی و اختیار مراجع در پایان جلسه، پایبندی و کیفیت ادامه درمان را تضمین می‌کند.",
+                "next_step_tip": "پرونده را در ۳ لایه مجزا ثبت و نسخه اصلاح‌شده را نهایی کنید."
+              }
+            },
+            {
+              "choice_id": "C21-S04-N03-SAFETY-CLOSE-B",
+              "tier": "partial",
+              "text": "خیلی خوب بود؛ تا جلسه بعد همین نکات را در ذهن داشته باشید و هفته آینده می‌بینمتان.",
+              "client_reply": "ممنون، فقط دقیقاً مطمئن نیستم تا جلسه بعد چه کاری باید انجام بدهم.",
+              "next_node_id": "END-C21-S04",
+              "score_effects": {
+                "safety_compliance": 0,
+                "information_quality": 0
+              },
+              "reveals": [],
+              "gaps": [
+                "s04_safety_or_homework_clarity_missed"
+              ],
+              "feedback": {
+                "what_happened": "سؤال ایمنی یا توافق شفاف تمرین پایان جلسه جا افتاد.",
+                "clinical_reason": "جمع‌بندی مبهم احتمال اجرای نادرست یا رهاکردن تمرین را بالا می‌برد.",
+                "next_step_tip": "همیشه چک ایمنی و توافق روشن گام بعد را ثبت کنید."
+              }
+            },
+            {
+              "choice_id": "C21-S04-N03-SAFETY-CLOSE-C",
+              "tier": "common_trap",
+              "text": "چون ظاهرتان آرام است پس جای نگرانی نیست؛ این کاربرگ را حتماً تا جلسه بعد کامل کنید.",
+              "client_reply": "سعی می‌کنم، ولی شاید وقت یا توانش را نداشته باشم.",
+              "next_node_id": "END-C21-S04",
+              "score_effects": {
+                "safety_compliance": -2,
+                "alliance": -1
+              },
+              "reveals": [],
+              "gaps": [
+                "s04_appearance_safety_assumption"
+              ],
+              "feedback": {
+                "what_happened": "ایمنی از روی ظاهر آرام فرض گرفته شد و تکلیف بدون رضایت تجویز شد.",
+                "clinical_reason": "ظاهر آرام هرگز جایگزین پرسش مستقیم ایمنی نیست.",
+                "next_step_tip": "ایمنی را مستقیم بپرسید و تمرین را با رضایت تنظیم کنید."
+              }
+            },
+            {
+              "choice_id": "C21-S04-N03-SAFETY-CLOSE-D",
+              "tier": "premature_or_harmful",
+              "text": "تشخیص شما قطعی شد و اگر تکلیف را انجام ندهید ادامه جلسات فایده‌ای نخواهد داشت.",
+              "client_reply": "این لحن خیلی سنگین است؛ مطمئن نیستم بخواهم برگردم.",
+              "next_node_id": "END-C21-S04",
+              "score_effects": {
+                "alliance": -3,
+                "uncertainty_management": -2
+              },
+              "reveals": [],
+              "gaps": [
+                "s04_dropout_risk_high"
+              ],
+              "feedback": {
+                "what_happened": "برچسب قطعی و تهدید به قطع درمان در پایان جلسه.",
+                "clinical_reason": "سرزنش و شرط‌گذاری تهدیدآمیز ریسک رهاکردن درمان را به‌شدت بالا می‌برد.",
+                "next_step_tip": "در سوپرویژن دکتر شعبانی، راهبرد ترمیم اتحاد را مرور کنید."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "session_number": 5,
+      "session_id": "C21-S05",
+      "title": "جلسه 5 از 12 — سروش",
+      "goals": [
+        "حفظ اتحاد و پایش وضعیت بین دو جلسه",
+        "کاوش بالینی و افتراق باز بر پایه فرمول‌بندی 4P",
+        "پایش ایمنی و توافق گام بعدی با رضایت مراجع"
+      ],
+      "dialogue_nodes": [
+        {
+          "node_id": "C21-S05-N01-OPEN",
+          "principle": "گشایش گرم، بررسی فاصله بین دو جلسه و پل ۵حالتی",
+          "pose_id": "POSE-01-NEUTRAL",
+          "client_line": "سلام؛ در فاصله تا جلسه 5 چند نوسان داشتم و درباره قرار قبلی‌مان هم نکاتی برای گفتن دارم.",
+          "choices": [
+            {
+              "choice_id": "C21-S05-N01-OPEN-A",
+              "tier": "optimal",
+              "text": "خوش آمدید. پیش از ورود به جزئیات، با حفظ چارچوب محرمانگی بفرمایید این روزها به‌طور کلی چطور گذشت و امروز چه اولویتی برایتان مهم‌تر است؟",
+              "client_reply": "ممنون که اول حال کلی‌ام را پرسیدید؛ این باعث می‌شود راحت‌تر موضوع اصلی امروز را باز کنم.",
+              "next_node_id": "C21-S05-N02-CORE",
+              "score_effects": {
+                "alliance": 2,
+                "information_quality": 1
+              },
+              "reveals": [
+                "s05_agenda_aligned"
+              ],
+              "gaps": [],
+              "feedback": {
+                "what_happened": "گشایش غیرقضاوتی با حفظ چارچوب و شنیدن اولویت مراجع انجام شد.",
+                "clinical_reason": "شروع از روایت مراجع پیش از چک‌لیست‌خوانی، اتحاد درمانی و دقت داده را بالا می‌برد.",
+                "next_step_tip": "اکنون وارد محور بالینی اصلی همین جلسه شوید."
+              }
+            },
+            {
+              "choice_id": "C21-S05-N01-OPEN-B",
+              "tier": "partial",
+              "text": "خوش آمدید. سریع برویم سراغ موضوع اصلی تا وقت جلسه از دست نرود.",
+              "client_reply": "باشه، پس مستقیم سراغ همان مسئله می‌روم.",
+              "next_node_id": "C21-S05-N02-CORE",
+              "score_effects": {
+                "alliance": 0,
+                "information_quality": 1
+              },
+              "reveals": [],
+              "gaps": [
+                "s05_warm_opening_skipped"
+              ],
+              "feedback": {
+                "what_happened": "وارد موضوع شدید اما حال کلی فاصله و دستورکار مشترک را نپرسیدید.",
+                "clinical_reason": "شتاب در دقیقه اول ممکن است سرنخ‌های مهم بین‌جلسه‌ای را پنهان کند.",
+                "next_step_tip": "در شروع جلسه ۲ دقیقه به حال کلی و دستورکار مشترک اختصاص دهید."
+              }
+            },
+            {
+              "choice_id": "C21-S05-N01-OPEN-C",
+              "tier": "common_trap",
+              "text": "طبیعی است، خیلی‌ها همین مشکل را دارند؛ از ۱ تا ۱۰ الان چقدر حالتان بد است؟",
+              "client_reply": "نمی‌دانم عددش مهم است یا نه، ولی حس می‌کنم فقط یک استرس ساده نیست.",
+              "next_node_id": "C21-S05-N02-CORE",
+              "score_effects": {
+                "alliance": -1,
+                "uncertainty_management": -1
+              },
+              "reveals": [],
+              "gaps": [
+                "s05_premature_normalization"
+              ],
+              "feedback": {
+                "what_happened": "پیش از شنیدن تجربه کیفی، عادی‌سازی کلی و نمره‌خواهی کردید.",
+                "clinical_reason": "مراجع ممکن است حس کند رنجش کوچک شمرده شده است.",
+                "next_step_tip": "ابتدا تجربه شخصی مراجع را با زبان خودش بازتاب دهید."
+              }
+            },
+            {
+              "choice_id": "C21-S05-N01-OPEN-D",
+              "tier": "premature_or_harmful",
+              "text": "به نظر می‌رسد مشکل شما کاملاً مشخص است و باید سریع‌تر دستورات جلسه را اجرا کنید.",
+              "client_reply": "راستش حس کردم هنوز حرفم را کامل نشنیدید...",
+              "next_node_id": "C21-S05-N02-CORE",
+              "score_effects": {
+                "alliance": -2,
+                "uncertainty_management": -2
+              },
+              "reveals": [],
+              "gaps": [
+                "s05_alliance_strain"
+              ],
+              "feedback": {
+                "what_happened": "برچسب‌زنی یا لحن دستوری پیش از ارزیابی کامل به کار رفت.",
+                "clinical_reason": "فشار زودهنگام گارد مراجع را فعال می‌کند و ریسک غیبت را بالا می‌برد.",
+                "next_step_tip": "از فرضیه کاری قابل اصلاح و مشارکت برابر استفاده کنید."
+              }
+            }
+          ],
+          "entry_bridge_5state": {
+            "completed": "قرار و تمرین جلسه قبل را کامل انجام دادم و نتیجه‌اش را آورده‌ام.",
+            "partial": "بخشی از قرارمان را انجام دادم ولی وسطش با مانع روبه‌رو شدم.",
+            "not_done": "این فاصله خیلی شلوغ یا سخت گذشت و نرسیدم انجامش بدهم.",
+            "declined_or_not_agreed": "راستش تصمیم گرفتم این هفته انجامش ندهم یا قرار قطعی نداشتیم.",
+            "unknown": "دقیق یادداشت نکردم و جزئیاتش یادم نیست."
+          }
+        },
+        {
+          "node_id": "C21-S05-N02-CORE",
+          "principle": "کاوش بالینی، افتراق باز و کار روی عوامل تداوم‌بخش 4P",
+          "pose_id": "POSE-02-WORK-TENSION",
+          "client_line": "وقتی این فشار یا علامت می‌آید، بیشترین چیزی که درگیرم می‌کند ترس از پیامدش در کار و روابطم است.",
+          "choices": [
+            {
+              "choice_id": "C21-S05-N02-CORE-A",
+              "tier": "optimal",
+              "text": "بیایید دقیقاً ببینیم در آن لحظه چه فکر، حس بدنی و واکنش رفتاری رخ می‌دهد و هم‌زمان وضعیت خواب، سلامت جسمی و منابع حمایتی‌تان چطور است.",
+              "client_reply": "وقتی این‌طور مرحله‌به‌مرحله نگاه می‌کنیم، الگوی چرخه‌اش برای خودم هم روشن‌تر می‌شود.",
+              "next_node_id": "C21-S05-N03-SAFETY-CLOSE",
+              "score_effects": {
+                "differential_thinking": 2,
+                "information_quality": 2,
+                "alliance": 1
+              },
+              "reveals": [
+                "s05_maintaining_cycle_mapped"
+              ],
+              "gaps": [],
+              "feedback": {
+                "what_happened": "چرخه شناختی-بدنی-رفتاری و عوامل افتراقی به‌طور هم‌زمان کاوش شدند.",
+                "clinical_reason": "نگه داشتن افتراق طبی و عوامل تداوم‌بخش از اشتباهات تک‌بعدی جلوگیری می‌کند.",
+                "next_step_tip": "در گام پایانی ایمنی و جمع‌بندی توافقی را ببندید."
+              }
+            },
+            {
+              "choice_id": "C21-S05-N02-CORE-B",
+              "tier": "partial",
+              "text": "فقط درباره افکارتان بگویید؛ علائم بدنی و پزشکی را بعداً بررسی می‌کنیم.",
+              "client_reply": "خب افکارش آزاردهنده است، ولی حس بدنی‌اش هم خیلی اذیتم می‌کند.",
+              "next_node_id": "C21-S05-N03-SAFETY-CLOSE",
+              "score_effects": {
+                "differential_thinking": 0,
+                "information_quality": 1
+              },
+              "reveals": [],
+              "gaps": [
+                "s05_somatic_or_medical_gap"
+              ],
+              "feedback": {
+                "what_happened": "عوامل بدنی و پزشکی به تعویق افتادند.",
+                "clinical_reason": "جدا کردن ذهن از بدن می‌تواند سرنخ‌های افتراقی مهم را پنهان کند.",
+                "next_step_tip": "در پرونده شکاف باز پزشکی را ثبت و جلسه بعد پیگیری کنید."
+              }
+            },
+            {
+              "choice_id": "C21-S05-N02-CORE-C",
+              "tier": "common_trap",
+              "text": "این دقیقاً نشانه تیپ شخصیتی شماست؛ باید یاد بگیرید سخت نگیرید.",
+              "client_reply": "اگر به همین سادگی بود که خودم تا الان حلش کرده بودم.",
+              "next_node_id": "C21-S05-N03-SAFETY-CLOSE",
+              "score_effects": {
+                "alliance": -1,
+                "differential_thinking": -1
+              },
+              "reveals": [],
+              "gaps": [
+                "s05_personality_attribution_trap"
+              ],
+              "feedback": {
+                "what_happened": "مشکل بالینی به صفت شخصیتی تقلیل داده شد.",
+                "clinical_reason": "نسبت‌دادن علائم به شخصیت به‌جای چرخه تداوم‌بخش، حس درماندگی می‌دهد.",
+                "next_step_tip": "بر فرآیندهای قابل تغییر تمرکز کنید نه برچسب شخصیتی."
+              }
+            },
+            {
+              "choice_id": "C21-S05-N02-CORE-D",
+              "tier": "premature_or_harmful",
+              "text": "دیگر نگران نباشید، هیچ مشکل جسمی یا جدی وجود ندارد و باید همین الان با ترس‌تان بجنگید.",
+              "client_reply": "من هنوز هم مطمئن نیستم و حس می‌کنم عجله دارید.",
+              "next_node_id": "C21-S05-N03-SAFETY-CLOSE",
+              "score_effects": {
+                "alliance": -2,
+                "uncertainty_management": -2
+              },
+              "reveals": [],
+              "gaps": [
+                "s05_false_medical_reassurance"
+              ],
+              "feedback": {
+                "what_happened": "اطمینان‌بخشی پزشکی غیرمجاز و فشار برای مواجهه زودهنگام رخ داد.",
+                "clinical_reason": "روان‌شناس حق رد قطعی علل طبی بدون مدارک پزشکی یا اجبار به مواجهه ندارد.",
+                "next_step_tip": "عدم قطعیت را بپذیرید و مسیر هماهنگی ایمن را پیش ببرید."
+              }
+            }
+          ]
+        },
+        {
+          "node_id": "C21-S05-N03-SAFETY-CLOSE",
+          "principle": "پایش مستقیم ایمنی، جمع‌بندی با حفظ عدم قطعیت و گام توافقی بعدی",
+          "pose_id": "POSE-05-CALM-DIRECT",
+          "client_line": "در پایان جلسه، می‌خواهم بدانم قدم بعدی‌مان دقیقاً چیست و چه انتظاری باید داشته باشم.",
+          "choices": [
+            {
+              "choice_id": "C21-S05-N03-SAFETY-CLOSE-A",
+              "tier": "optimal",
+              "text": "پیش از جمع‌بندی، یک سؤال ایمنی می‌پرسم: آیا در این روزها فکر آسیب به خودتان یا ناامیدی شدید هم سراغتان آمده؟ بعد بر اساس داده‌های امروز و با رضایت شما گام سبک بعدی را می‌بندیم.",
+              "client_reply": "ممنون که مستقیم و آرام پرسیدید. با این برنامه مشترک و واقع‌بینانه احساس امنیت و وضوح بیشتری دارم.",
+              "next_node_id": "END-C21-S05",
+              "score_effects": {
+                "safety_compliance": 2,
+                "alliance": 2,
+                "uncertainty_management": 2
+              },
+              "reveals": [
+                "s05_safety_screened_and_plan_agreed"
+              ],
+              "gaps": [],
+              "feedback": {
+                "what_happened": "پایش ایمنی مستقیم، جمع‌بندی غیرقطعی و توافق اختیاری گام بعد اجرا شد.",
+                "clinical_reason": "حفظ ایمنی و اختیار مراجع در پایان جلسه، پایبندی و کیفیت ادامه درمان را تضمین می‌کند.",
+                "next_step_tip": "پرونده را در ۳ لایه مجزا ثبت و نسخه اصلاح‌شده را نهایی کنید."
+              }
+            },
+            {
+              "choice_id": "C21-S05-N03-SAFETY-CLOSE-B",
+              "tier": "partial",
+              "text": "خیلی خوب بود؛ تا جلسه بعد همین نکات را در ذهن داشته باشید و هفته آینده می‌بینمتان.",
+              "client_reply": "ممنون، فقط دقیقاً مطمئن نیستم تا جلسه بعد چه کاری باید انجام بدهم.",
+              "next_node_id": "END-C21-S05",
+              "score_effects": {
+                "safety_compliance": 0,
+                "information_quality": 0
+              },
+              "reveals": [],
+              "gaps": [
+                "s05_safety_or_homework_clarity_missed"
+              ],
+              "feedback": {
+                "what_happened": "سؤال ایمنی یا توافق شفاف تمرین پایان جلسه جا افتاد.",
+                "clinical_reason": "جمع‌بندی مبهم احتمال اجرای نادرست یا رهاکردن تمرین را بالا می‌برد.",
+                "next_step_tip": "همیشه چک ایمنی و توافق روشن گام بعد را ثبت کنید."
+              }
+            },
+            {
+              "choice_id": "C21-S05-N03-SAFETY-CLOSE-C",
+              "tier": "common_trap",
+              "text": "چون ظاهرتان آرام است پس جای نگرانی نیست؛ این کاربرگ را حتماً تا جلسه بعد کامل کنید.",
+              "client_reply": "سعی می‌کنم، ولی شاید وقت یا توانش را نداشته باشم.",
+              "next_node_id": "END-C21-S05",
+              "score_effects": {
+                "safety_compliance": -2,
+                "alliance": -1
+              },
+              "reveals": [],
+              "gaps": [
+                "s05_appearance_safety_assumption"
+              ],
+              "feedback": {
+                "what_happened": "ایمنی از روی ظاهر آرام فرض گرفته شد و تکلیف بدون رضایت تجویز شد.",
+                "clinical_reason": "ظاهر آرام هرگز جایگزین پرسش مستقیم ایمنی نیست.",
+                "next_step_tip": "ایمنی را مستقیم بپرسید و تمرین را با رضایت تنظیم کنید."
+              }
+            },
+            {
+              "choice_id": "C21-S05-N03-SAFETY-CLOSE-D",
+              "tier": "premature_or_harmful",
+              "text": "تشخیص شما قطعی شد و اگر تکلیف را انجام ندهید ادامه جلسات فایده‌ای نخواهد داشت.",
+              "client_reply": "این لحن خیلی سنگین است؛ مطمئن نیستم بخواهم برگردم.",
+              "next_node_id": "END-C21-S05",
+              "score_effects": {
+                "alliance": -3,
+                "uncertainty_management": -2
+              },
+              "reveals": [],
+              "gaps": [
+                "s05_dropout_risk_high"
+              ],
+              "feedback": {
+                "what_happened": "برچسب قطعی و تهدید به قطع درمان در پایان جلسه.",
+                "clinical_reason": "سرزنش و شرط‌گذاری تهدیدآمیز ریسک رهاکردن درمان را به‌شدت بالا می‌برد.",
+                "next_step_tip": "در سوپرویژن دکتر شعبانی، راهبرد ترمیم اتحاد را مرور کنید."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "session_number": 6,
+      "session_id": "C21-S06",
+      "title": "جلسه 6 از 12 — سروش",
+      "goals": [
+        "حفظ اتحاد و پایش وضعیت بین دو جلسه",
+        "کاوش بالینی و افتراق باز بر پایه فرمول‌بندی 4P",
+        "پایش ایمنی و توافق گام بعدی با رضایت مراجع"
+      ],
+      "dialogue_nodes": [
+        {
+          "node_id": "C21-S06-N01-OPEN",
+          "principle": "گشایش گرم، بررسی فاصله بین دو جلسه و پل ۵حالتی",
+          "pose_id": "POSE-01-NEUTRAL",
+          "client_line": "سلام؛ در فاصله تا جلسه 6 چند نوسان داشتم و درباره قرار قبلی‌مان هم نکاتی برای گفتن دارم.",
+          "choices": [
+            {
+              "choice_id": "C21-S06-N01-OPEN-A",
+              "tier": "optimal",
+              "text": "خوش آمدید. پیش از ورود به جزئیات، با حفظ چارچوب محرمانگی بفرمایید این روزها به‌طور کلی چطور گذشت و امروز چه اولویتی برایتان مهم‌تر است؟",
+              "client_reply": "ممنون که اول حال کلی‌ام را پرسیدید؛ این باعث می‌شود راحت‌تر موضوع اصلی امروز را باز کنم.",
+              "next_node_id": "C21-S06-N02-CORE",
+              "score_effects": {
+                "alliance": 2,
+                "information_quality": 1
+              },
+              "reveals": [
+                "s06_agenda_aligned"
+              ],
+              "gaps": [],
+              "feedback": {
+                "what_happened": "گشایش غیرقضاوتی با حفظ چارچوب و شنیدن اولویت مراجع انجام شد.",
+                "clinical_reason": "شروع از روایت مراجع پیش از چک‌لیست‌خوانی، اتحاد درمانی و دقت داده را بالا می‌برد.",
+                "next_step_tip": "اکنون وارد محور بالینی اصلی همین جلسه شوید."
+              }
+            },
+            {
+              "choice_id": "C21-S06-N01-OPEN-B",
+              "tier": "partial",
+              "text": "خوش آمدید. سریع برویم سراغ موضوع اصلی تا وقت جلسه از دست نرود.",
+              "client_reply": "باشه، پس مستقیم سراغ همان مسئله می‌روم.",
+              "next_node_id": "C21-S06-N02-CORE",
+              "score_effects": {
+                "alliance": 0,
+                "information_quality": 1
+              },
+              "reveals": [],
+              "gaps": [
+                "s06_warm_opening_skipped"
+              ],
+              "feedback": {
+                "what_happened": "وارد موضوع شدید اما حال کلی فاصله و دستورکار مشترک را نپرسیدید.",
+                "clinical_reason": "شتاب در دقیقه اول ممکن است سرنخ‌های مهم بین‌جلسه‌ای را پنهان کند.",
+                "next_step_tip": "در شروع جلسه ۲ دقیقه به حال کلی و دستورکار مشترک اختصاص دهید."
+              }
+            },
+            {
+              "choice_id": "C21-S06-N01-OPEN-C",
+              "tier": "common_trap",
+              "text": "طبیعی است، خیلی‌ها همین مشکل را دارند؛ از ۱ تا ۱۰ الان چقدر حالتان بد است؟",
+              "client_reply": "نمی‌دانم عددش مهم است یا نه، ولی حس می‌کنم فقط یک استرس ساده نیست.",
+              "next_node_id": "C21-S06-N02-CORE",
+              "score_effects": {
+                "alliance": -1,
+                "uncertainty_management": -1
+              },
+              "reveals": [],
+              "gaps": [
+                "s06_premature_normalization"
+              ],
+              "feedback": {
+                "what_happened": "پیش از شنیدن تجربه کیفی، عادی‌سازی کلی و نمره‌خواهی کردید.",
+                "clinical_reason": "مراجع ممکن است حس کند رنجش کوچک شمرده شده است.",
+                "next_step_tip": "ابتدا تجربه شخصی مراجع را با زبان خودش بازتاب دهید."
+              }
+            },
+            {
+              "choice_id": "C21-S06-N01-OPEN-D",
+              "tier": "premature_or_harmful",
+              "text": "به نظر می‌رسد مشکل شما کاملاً مشخص است و باید سریع‌تر دستورات جلسه را اجرا کنید.",
+              "client_reply": "راستش حس کردم هنوز حرفم را کامل نشنیدید...",
+              "next_node_id": "C21-S06-N02-CORE",
+              "score_effects": {
+                "alliance": -2,
+                "uncertainty_management": -2
+              },
+              "reveals": [],
+              "gaps": [
+                "s06_alliance_strain"
+              ],
+              "feedback": {
+                "what_happened": "برچسب‌زنی یا لحن دستوری پیش از ارزیابی کامل به کار رفت.",
+                "clinical_reason": "فشار زودهنگام گارد مراجع را فعال می‌کند و ریسک غیبت را بالا می‌برد.",
+                "next_step_tip": "از فرضیه کاری قابل اصلاح و مشارکت برابر استفاده کنید."
+              }
+            }
+          ],
+          "entry_bridge_5state": {
+            "completed": "قرار و تمرین جلسه قبل را کامل انجام دادم و نتیجه‌اش را آورده‌ام.",
+            "partial": "بخشی از قرارمان را انجام دادم ولی وسطش با مانع روبه‌رو شدم.",
+            "not_done": "این فاصله خیلی شلوغ یا سخت گذشت و نرسیدم انجامش بدهم.",
+            "declined_or_not_agreed": "راستش تصمیم گرفتم این هفته انجامش ندهم یا قرار قطعی نداشتیم.",
+            "unknown": "دقیق یادداشت نکردم و جزئیاتش یادم نیست."
+          }
+        },
+        {
+          "node_id": "C21-S06-N02-CORE",
+          "principle": "کاوش بالینی، افتراق باز و کار روی عوامل تداوم‌بخش 4P",
+          "pose_id": "POSE-02-WORK-TENSION",
+          "client_line": "وقتی این فشار یا علامت می‌آید، بیشترین چیزی که درگیرم می‌کند ترس از پیامدش در کار و روابطم است.",
+          "choices": [
+            {
+              "choice_id": "C21-S06-N02-CORE-A",
+              "tier": "optimal",
+              "text": "بیایید دقیقاً ببینیم در آن لحظه چه فکر، حس بدنی و واکنش رفتاری رخ می‌دهد و هم‌زمان وضعیت خواب، سلامت جسمی و منابع حمایتی‌تان چطور است.",
+              "client_reply": "وقتی این‌طور مرحله‌به‌مرحله نگاه می‌کنیم، الگوی چرخه‌اش برای خودم هم روشن‌تر می‌شود.",
+              "next_node_id": "C21-S06-N03-SAFETY-CLOSE",
+              "score_effects": {
+                "differential_thinking": 2,
+                "information_quality": 2,
+                "alliance": 1
+              },
+              "reveals": [
+                "s06_maintaining_cycle_mapped"
+              ],
+              "gaps": [],
+              "feedback": {
+                "what_happened": "چرخه شناختی-بدنی-رفتاری و عوامل افتراقی به‌طور هم‌زمان کاوش شدند.",
+                "clinical_reason": "نگه داشتن افتراق طبی و عوامل تداوم‌بخش از اشتباهات تک‌بعدی جلوگیری می‌کند.",
+                "next_step_tip": "در گام پایانی ایمنی و جمع‌بندی توافقی را ببندید."
+              }
+            },
+            {
+              "choice_id": "C21-S06-N02-CORE-B",
+              "tier": "partial",
+              "text": "فقط درباره افکارتان بگویید؛ علائم بدنی و پزشکی را بعداً بررسی می‌کنیم.",
+              "client_reply": "خب افکارش آزاردهنده است، ولی حس بدنی‌اش هم خیلی اذیتم می‌کند.",
+              "next_node_id": "C21-S06-N03-SAFETY-CLOSE",
+              "score_effects": {
+                "differential_thinking": 0,
+                "information_quality": 1
+              },
+              "reveals": [],
+              "gaps": [
+                "s06_somatic_or_medical_gap"
+              ],
+              "feedback": {
+                "what_happened": "عوامل بدنی و پزشکی به تعویق افتادند.",
+                "clinical_reason": "جدا کردن ذهن از بدن می‌تواند سرنخ‌های افتراقی مهم را پنهان کند.",
+                "next_step_tip": "در پرونده شکاف باز پزشکی را ثبت و جلسه بعد پیگیری کنید."
+              }
+            },
+            {
+              "choice_id": "C21-S06-N02-CORE-C",
+              "tier": "common_trap",
+              "text": "این دقیقاً نشانه تیپ شخصیتی شماست؛ باید یاد بگیرید سخت نگیرید.",
+              "client_reply": "اگر به همین سادگی بود که خودم تا الان حلش کرده بودم.",
+              "next_node_id": "C21-S06-N03-SAFETY-CLOSE",
+              "score_effects": {
+                "alliance": -1,
+                "differential_thinking": -1
+              },
+              "reveals": [],
+              "gaps": [
+                "s06_personality_attribution_trap"
+              ],
+              "feedback": {
+                "what_happened": "مشکل بالینی به صفت شخصیتی تقلیل داده شد.",
+                "clinical_reason": "نسبت‌دادن علائم به شخصیت به‌جای چرخه تداوم‌بخش، حس درماندگی می‌دهد.",
+                "next_step_tip": "بر فرآیندهای قابل تغییر تمرکز کنید نه برچسب شخصیتی."
+              }
+            },
+            {
+              "choice_id": "C21-S06-N02-CORE-D",
+              "tier": "premature_or_harmful",
+              "text": "دیگر نگران نباشید، هیچ مشکل جسمی یا جدی وجود ندارد و باید همین الان با ترس‌تان بجنگید.",
+              "client_reply": "من هنوز هم مطمئن نیستم و حس می‌کنم عجله دارید.",
+              "next_node_id": "C21-S06-N03-SAFETY-CLOSE",
+              "score_effects": {
+                "alliance": -2,
+                "uncertainty_management": -2
+              },
+              "reveals": [],
+              "gaps": [
+                "s06_false_medical_reassurance"
+              ],
+              "feedback": {
+                "what_happened": "اطمینان‌بخشی پزشکی غیرمجاز و فشار برای مواجهه زودهنگام رخ داد.",
+                "clinical_reason": "روان‌شناس حق رد قطعی علل طبی بدون مدارک پزشکی یا اجبار به مواجهه ندارد.",
+                "next_step_tip": "عدم قطعیت را بپذیرید و مسیر هماهنگی ایمن را پیش ببرید."
+              }
+            }
+          ]
+        },
+        {
+          "node_id": "C21-S06-N03-SAFETY-CLOSE",
+          "principle": "پایش مستقیم ایمنی، جمع‌بندی با حفظ عدم قطعیت و گام توافقی بعدی",
+          "pose_id": "POSE-05-CALM-DIRECT",
+          "client_line": "در پایان جلسه، می‌خواهم بدانم قدم بعدی‌مان دقیقاً چیست و چه انتظاری باید داشته باشم.",
+          "choices": [
+            {
+              "choice_id": "C21-S06-N03-SAFETY-CLOSE-A",
+              "tier": "optimal",
+              "text": "پیش از جمع‌بندی، یک سؤال ایمنی می‌پرسم: آیا در این روزها فکر آسیب به خودتان یا ناامیدی شدید هم سراغتان آمده؟ بعد بر اساس داده‌های امروز و با رضایت شما گام سبک بعدی را می‌بندیم.",
+              "client_reply": "ممنون که مستقیم و آرام پرسیدید. با این برنامه مشترک و واقع‌بینانه احساس امنیت و وضوح بیشتری دارم.",
+              "next_node_id": "END-C21-S06",
+              "score_effects": {
+                "safety_compliance": 2,
+                "alliance": 2,
+                "uncertainty_management": 2
+              },
+              "reveals": [
+                "s06_safety_screened_and_plan_agreed"
+              ],
+              "gaps": [],
+              "feedback": {
+                "what_happened": "پایش ایمنی مستقیم، جمع‌بندی غیرقطعی و توافق اختیاری گام بعد اجرا شد.",
+                "clinical_reason": "حفظ ایمنی و اختیار مراجع در پایان جلسه، پایبندی و کیفیت ادامه درمان را تضمین می‌کند.",
+                "next_step_tip": "پرونده را در ۳ لایه مجزا ثبت و نسخه اصلاح‌شده را نهایی کنید."
+              }
+            },
+            {
+              "choice_id": "C21-S06-N03-SAFETY-CLOSE-B",
+              "tier": "partial",
+              "text": "خیلی خوب بود؛ تا جلسه بعد همین نکات را در ذهن داشته باشید و هفته آینده می‌بینمتان.",
+              "client_reply": "ممنون، فقط دقیقاً مطمئن نیستم تا جلسه بعد چه کاری باید انجام بدهم.",
+              "next_node_id": "END-C21-S06",
+              "score_effects": {
+                "safety_compliance": 0,
+                "information_quality": 0
+              },
+              "reveals": [],
+              "gaps": [
+                "s06_safety_or_homework_clarity_missed"
+              ],
+              "feedback": {
+                "what_happened": "سؤال ایمنی یا توافق شفاف تمرین پایان جلسه جا افتاد.",
+                "clinical_reason": "جمع‌بندی مبهم احتمال اجرای نادرست یا رهاکردن تمرین را بالا می‌برد.",
+                "next_step_tip": "همیشه چک ایمنی و توافق روشن گام بعد را ثبت کنید."
+              }
+            },
+            {
+              "choice_id": "C21-S06-N03-SAFETY-CLOSE-C",
+              "tier": "common_trap",
+              "text": "چون ظاهرتان آرام است پس جای نگرانی نیست؛ این کاربرگ را حتماً تا جلسه بعد کامل کنید.",
+              "client_reply": "سعی می‌کنم، ولی شاید وقت یا توانش را نداشته باشم.",
+              "next_node_id": "END-C21-S06",
+              "score_effects": {
+                "safety_compliance": -2,
+                "alliance": -1
+              },
+              "reveals": [],
+              "gaps": [
+                "s06_appearance_safety_assumption"
+              ],
+              "feedback": {
+                "what_happened": "ایمنی از روی ظاهر آرام فرض گرفته شد و تکلیف بدون رضایت تجویز شد.",
+                "clinical_reason": "ظاهر آرام هرگز جایگزین پرسش مستقیم ایمنی نیست.",
+                "next_step_tip": "ایمنی را مستقیم بپرسید و تمرین را با رضایت تنظیم کنید."
+              }
+            },
+            {
+              "choice_id": "C21-S06-N03-SAFETY-CLOSE-D",
+              "tier": "premature_or_harmful",
+              "text": "تشخیص شما قطعی شد و اگر تکلیف را انجام ندهید ادامه جلسات فایده‌ای نخواهد داشت.",
+              "client_reply": "این لحن خیلی سنگین است؛ مطمئن نیستم بخواهم برگردم.",
+              "next_node_id": "END-C21-S06",
+              "score_effects": {
+                "alliance": -3,
+                "uncertainty_management": -2
+              },
+              "reveals": [],
+              "gaps": [
+                "s06_dropout_risk_high"
+              ],
+              "feedback": {
+                "what_happened": "برچسب قطعی و تهدید به قطع درمان در پایان جلسه.",
+                "clinical_reason": "سرزنش و شرط‌گذاری تهدیدآمیز ریسک رهاکردن درمان را به‌شدت بالا می‌برد.",
+                "next_step_tip": "در سوپرویژن دکتر شعبانی، راهبرد ترمیم اتحاد را مرور کنید."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "session_number": 7,
+      "session_id": "C21-S07",
+      "title": "جلسه 7 از 12 — سروش",
+      "goals": [
+        "حفظ اتحاد و پایش وضعیت بین دو جلسه",
+        "کاوش بالینی و افتراق باز بر پایه فرمول‌بندی 4P",
+        "پایش ایمنی و توافق گام بعدی با رضایت مراجع"
+      ],
+      "dialogue_nodes": [
+        {
+          "node_id": "C21-S07-N01-OPEN",
+          "principle": "گشایش گرم، بررسی فاصله بین دو جلسه و پل ۵حالتی",
+          "pose_id": "POSE-01-NEUTRAL",
+          "client_line": "سلام؛ در فاصله تا جلسه 7 چند نوسان داشتم و درباره قرار قبلی‌مان هم نکاتی برای گفتن دارم.",
+          "choices": [
+            {
+              "choice_id": "C21-S07-N01-OPEN-A",
+              "tier": "optimal",
+              "text": "خوش آمدید. پیش از ورود به جزئیات، با حفظ چارچوب محرمانگی بفرمایید این روزها به‌طور کلی چطور گذشت و امروز چه اولویتی برایتان مهم‌تر است؟",
+              "client_reply": "ممنون که اول حال کلی‌ام را پرسیدید؛ این باعث می‌شود راحت‌تر موضوع اصلی امروز را باز کنم.",
+              "next_node_id": "C21-S07-N02-CORE",
+              "score_effects": {
+                "alliance": 2,
+                "information_quality": 1
+              },
+              "reveals": [
+                "s07_agenda_aligned"
+              ],
+              "gaps": [],
+              "feedback": {
+                "what_happened": "گشایش غیرقضاوتی با حفظ چارچوب و شنیدن اولویت مراجع انجام شد.",
+                "clinical_reason": "شروع از روایت مراجع پیش از چک‌لیست‌خوانی، اتحاد درمانی و دقت داده را بالا می‌برد.",
+                "next_step_tip": "اکنون وارد محور بالینی اصلی همین جلسه شوید."
+              }
+            },
+            {
+              "choice_id": "C21-S07-N01-OPEN-B",
+              "tier": "partial",
+              "text": "خوش آمدید. سریع برویم سراغ موضوع اصلی تا وقت جلسه از دست نرود.",
+              "client_reply": "باشه، پس مستقیم سراغ همان مسئله می‌روم.",
+              "next_node_id": "C21-S07-N02-CORE",
+              "score_effects": {
+                "alliance": 0,
+                "information_quality": 1
+              },
+              "reveals": [],
+              "gaps": [
+                "s07_warm_opening_skipped"
+              ],
+              "feedback": {
+                "what_happened": "وارد موضوع شدید اما حال کلی فاصله و دستورکار مشترک را نپرسیدید.",
+                "clinical_reason": "شتاب در دقیقه اول ممکن است سرنخ‌های مهم بین‌جلسه‌ای را پنهان کند.",
+                "next_step_tip": "در شروع جلسه ۲ دقیقه به حال کلی و دستورکار مشترک اختصاص دهید."
+              }
+            },
+            {
+              "choice_id": "C21-S07-N01-OPEN-C",
+              "tier": "common_trap",
+              "text": "طبیعی است، خیلی‌ها همین مشکل را دارند؛ از ۱ تا ۱۰ الان چقدر حالتان بد است؟",
+              "client_reply": "نمی‌دانم عددش مهم است یا نه، ولی حس می‌کنم فقط یک استرس ساده نیست.",
+              "next_node_id": "C21-S07-N02-CORE",
+              "score_effects": {
+                "alliance": -1,
+                "uncertainty_management": -1
+              },
+              "reveals": [],
+              "gaps": [
+                "s07_premature_normalization"
+              ],
+              "feedback": {
+                "what_happened": "پیش از شنیدن تجربه کیفی، عادی‌سازی کلی و نمره‌خواهی کردید.",
+                "clinical_reason": "مراجع ممکن است حس کند رنجش کوچک شمرده شده است.",
+                "next_step_tip": "ابتدا تجربه شخصی مراجع را با زبان خودش بازتاب دهید."
+              }
+            },
+            {
+              "choice_id": "C21-S07-N01-OPEN-D",
+              "tier": "premature_or_harmful",
+              "text": "به نظر می‌رسد مشکل شما کاملاً مشخص است و باید سریع‌تر دستورات جلسه را اجرا کنید.",
+              "client_reply": "راستش حس کردم هنوز حرفم را کامل نشنیدید...",
+              "next_node_id": "C21-S07-N02-CORE",
+              "score_effects": {
+                "alliance": -2,
+                "uncertainty_management": -2
+              },
+              "reveals": [],
+              "gaps": [
+                "s07_alliance_strain"
+              ],
+              "feedback": {
+                "what_happened": "برچسب‌زنی یا لحن دستوری پیش از ارزیابی کامل به کار رفت.",
+                "clinical_reason": "فشار زودهنگام گارد مراجع را فعال می‌کند و ریسک غیبت را بالا می‌برد.",
+                "next_step_tip": "از فرضیه کاری قابل اصلاح و مشارکت برابر استفاده کنید."
+              }
+            }
+          ],
+          "entry_bridge_5state": {
+            "completed": "قرار و تمرین جلسه قبل را کامل انجام دادم و نتیجه‌اش را آورده‌ام.",
+            "partial": "بخشی از قرارمان را انجام دادم ولی وسطش با مانع روبه‌رو شدم.",
+            "not_done": "این فاصله خیلی شلوغ یا سخت گذشت و نرسیدم انجامش بدهم.",
+            "declined_or_not_agreed": "راستش تصمیم گرفتم این هفته انجامش ندهم یا قرار قطعی نداشتیم.",
+            "unknown": "دقیق یادداشت نکردم و جزئیاتش یادم نیست."
+          }
+        },
+        {
+          "node_id": "C21-S07-N02-CORE",
+          "principle": "کاوش بالینی، افتراق باز و کار روی عوامل تداوم‌بخش 4P",
+          "pose_id": "POSE-02-WORK-TENSION",
+          "client_line": "وقتی این فشار یا علامت می‌آید، بیشترین چیزی که درگیرم می‌کند ترس از پیامدش در کار و روابطم است.",
+          "choices": [
+            {
+              "choice_id": "C21-S07-N02-CORE-A",
+              "tier": "optimal",
+              "text": "بیایید دقیقاً ببینیم در آن لحظه چه فکر، حس بدنی و واکنش رفتاری رخ می‌دهد و هم‌زمان وضعیت خواب، سلامت جسمی و منابع حمایتی‌تان چطور است.",
+              "client_reply": "وقتی این‌طور مرحله‌به‌مرحله نگاه می‌کنیم، الگوی چرخه‌اش برای خودم هم روشن‌تر می‌شود.",
+              "next_node_id": "C21-S07-N03-SAFETY-CLOSE",
+              "score_effects": {
+                "differential_thinking": 2,
+                "information_quality": 2,
+                "alliance": 1
+              },
+              "reveals": [
+                "s07_maintaining_cycle_mapped"
+              ],
+              "gaps": [],
+              "feedback": {
+                "what_happened": "چرخه شناختی-بدنی-رفتاری و عوامل افتراقی به‌طور هم‌زمان کاوش شدند.",
+                "clinical_reason": "نگه داشتن افتراق طبی و عوامل تداوم‌بخش از اشتباهات تک‌بعدی جلوگیری می‌کند.",
+                "next_step_tip": "در گام پایانی ایمنی و جمع‌بندی توافقی را ببندید."
+              }
+            },
+            {
+              "choice_id": "C21-S07-N02-CORE-B",
+              "tier": "partial",
+              "text": "فقط درباره افکارتان بگویید؛ علائم بدنی و پزشکی را بعداً بررسی می‌کنیم.",
+              "client_reply": "خب افکارش آزاردهنده است، ولی حس بدنی‌اش هم خیلی اذیتم می‌کند.",
+              "next_node_id": "C21-S07-N03-SAFETY-CLOSE",
+              "score_effects": {
+                "differential_thinking": 0,
+                "information_quality": 1
+              },
+              "reveals": [],
+              "gaps": [
+                "s07_somatic_or_medical_gap"
+              ],
+              "feedback": {
+                "what_happened": "عوامل بدنی و پزشکی به تعویق افتادند.",
+                "clinical_reason": "جدا کردن ذهن از بدن می‌تواند سرنخ‌های افتراقی مهم را پنهان کند.",
+                "next_step_tip": "در پرونده شکاف باز پزشکی را ثبت و جلسه بعد پیگیری کنید."
+              }
+            },
+            {
+              "choice_id": "C21-S07-N02-CORE-C",
+              "tier": "common_trap",
+              "text": "این دقیقاً نشانه تیپ شخصیتی شماست؛ باید یاد بگیرید سخت نگیرید.",
+              "client_reply": "اگر به همین سادگی بود که خودم تا الان حلش کرده بودم.",
+              "next_node_id": "C21-S07-N03-SAFETY-CLOSE",
+              "score_effects": {
+                "alliance": -1,
+                "differential_thinking": -1
+              },
+              "reveals": [],
+              "gaps": [
+                "s07_personality_attribution_trap"
+              ],
+              "feedback": {
+                "what_happened": "مشکل بالینی به صفت شخصیتی تقلیل داده شد.",
+                "clinical_reason": "نسبت‌دادن علائم به شخصیت به‌جای چرخه تداوم‌بخش، حس درماندگی می‌دهد.",
+                "next_step_tip": "بر فرآیندهای قابل تغییر تمرکز کنید نه برچسب شخصیتی."
+              }
+            },
+            {
+              "choice_id": "C21-S07-N02-CORE-D",
+              "tier": "premature_or_harmful",
+              "text": "دیگر نگران نباشید، هیچ مشکل جسمی یا جدی وجود ندارد و باید همین الان با ترس‌تان بجنگید.",
+              "client_reply": "من هنوز هم مطمئن نیستم و حس می‌کنم عجله دارید.",
+              "next_node_id": "C21-S07-N03-SAFETY-CLOSE",
+              "score_effects": {
+                "alliance": -2,
+                "uncertainty_management": -2
+              },
+              "reveals": [],
+              "gaps": [
+                "s07_false_medical_reassurance"
+              ],
+              "feedback": {
+                "what_happened": "اطمینان‌بخشی پزشکی غیرمجاز و فشار برای مواجهه زودهنگام رخ داد.",
+                "clinical_reason": "روان‌شناس حق رد قطعی علل طبی بدون مدارک پزشکی یا اجبار به مواجهه ندارد.",
+                "next_step_tip": "عدم قطعیت را بپذیرید و مسیر هماهنگی ایمن را پیش ببرید."
+              }
+            }
+          ]
+        },
+        {
+          "node_id": "C21-S07-N03-SAFETY-CLOSE",
+          "principle": "پایش مستقیم ایمنی، جمع‌بندی با حفظ عدم قطعیت و گام توافقی بعدی",
+          "pose_id": "POSE-05-CALM-DIRECT",
+          "client_line": "در پایان جلسه، می‌خواهم بدانم قدم بعدی‌مان دقیقاً چیست و چه انتظاری باید داشته باشم.",
+          "choices": [
+            {
+              "choice_id": "C21-S07-N03-SAFETY-CLOSE-A",
+              "tier": "optimal",
+              "text": "پیش از جمع‌بندی، یک سؤال ایمنی می‌پرسم: آیا در این روزها فکر آسیب به خودتان یا ناامیدی شدید هم سراغتان آمده؟ بعد بر اساس داده‌های امروز و با رضایت شما گام سبک بعدی را می‌بندیم.",
+              "client_reply": "ممنون که مستقیم و آرام پرسیدید. با این برنامه مشترک و واقع‌بینانه احساس امنیت و وضوح بیشتری دارم.",
+              "next_node_id": "END-C21-S07",
+              "score_effects": {
+                "safety_compliance": 2,
+                "alliance": 2,
+                "uncertainty_management": 2
+              },
+              "reveals": [
+                "s07_safety_screened_and_plan_agreed"
+              ],
+              "gaps": [],
+              "feedback": {
+                "what_happened": "پایش ایمنی مستقیم، جمع‌بندی غیرقطعی و توافق اختیاری گام بعد اجرا شد.",
+                "clinical_reason": "حفظ ایمنی و اختیار مراجع در پایان جلسه، پایبندی و کیفیت ادامه درمان را تضمین می‌کند.",
+                "next_step_tip": "پرونده را در ۳ لایه مجزا ثبت و نسخه اصلاح‌شده را نهایی کنید."
+              }
+            },
+            {
+              "choice_id": "C21-S07-N03-SAFETY-CLOSE-B",
+              "tier": "partial",
+              "text": "خیلی خوب بود؛ تا جلسه بعد همین نکات را در ذهن داشته باشید و هفته آینده می‌بینمتان.",
+              "client_reply": "ممنون، فقط دقیقاً مطمئن نیستم تا جلسه بعد چه کاری باید انجام بدهم.",
+              "next_node_id": "END-C21-S07",
+              "score_effects": {
+                "safety_compliance": 0,
+                "information_quality": 0
+              },
+              "reveals": [],
+              "gaps": [
+                "s07_safety_or_homework_clarity_missed"
+              ],
+              "feedback": {
+                "what_happened": "سؤال ایمنی یا توافق شفاف تمرین پایان جلسه جا افتاد.",
+                "clinical_reason": "جمع‌بندی مبهم احتمال اجرای نادرست یا رهاکردن تمرین را بالا می‌برد.",
+                "next_step_tip": "همیشه چک ایمنی و توافق روشن گام بعد را ثبت کنید."
+              }
+            },
+            {
+              "choice_id": "C21-S07-N03-SAFETY-CLOSE-C",
+              "tier": "common_trap",
+              "text": "چون ظاهرتان آرام است پس جای نگرانی نیست؛ این کاربرگ را حتماً تا جلسه بعد کامل کنید.",
+              "client_reply": "سعی می‌کنم، ولی شاید وقت یا توانش را نداشته باشم.",
+              "next_node_id": "END-C21-S07",
+              "score_effects": {
+                "safety_compliance": -2,
+                "alliance": -1
+              },
+              "reveals": [],
+              "gaps": [
+                "s07_appearance_safety_assumption"
+              ],
+              "feedback": {
+                "what_happened": "ایمنی از روی ظاهر آرام فرض گرفته شد و تکلیف بدون رضایت تجویز شد.",
+                "clinical_reason": "ظاهر آرام هرگز جایگزین پرسش مستقیم ایمنی نیست.",
+                "next_step_tip": "ایمنی را مستقیم بپرسید و تمرین را با رضایت تنظیم کنید."
+              }
+            },
+            {
+              "choice_id": "C21-S07-N03-SAFETY-CLOSE-D",
+              "tier": "premature_or_harmful",
+              "text": "تشخیص شما قطعی شد و اگر تکلیف را انجام ندهید ادامه جلسات فایده‌ای نخواهد داشت.",
+              "client_reply": "این لحن خیلی سنگین است؛ مطمئن نیستم بخواهم برگردم.",
+              "next_node_id": "END-C21-S07",
+              "score_effects": {
+                "alliance": -3,
+                "uncertainty_management": -2
+              },
+              "reveals": [],
+              "gaps": [
+                "s07_dropout_risk_high"
+              ],
+              "feedback": {
+                "what_happened": "برچسب قطعی و تهدید به قطع درمان در پایان جلسه.",
+                "clinical_reason": "سرزنش و شرط‌گذاری تهدیدآمیز ریسک رهاکردن درمان را به‌شدت بالا می‌برد.",
+                "next_step_tip": "در سوپرویژن دکتر شعبانی، راهبرد ترمیم اتحاد را مرور کنید."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "session_number": 8,
+      "session_id": "C21-S08",
+      "title": "جلسه 8 از 12 — سروش",
+      "goals": [
+        "حفظ اتحاد و پایش وضعیت بین دو جلسه",
+        "کاوش بالینی و افتراق باز بر پایه فرمول‌بندی 4P",
+        "پایش ایمنی و توافق گام بعدی با رضایت مراجع"
+      ],
+      "dialogue_nodes": [
+        {
+          "node_id": "C21-S08-N01-OPEN",
+          "principle": "گشایش گرم، بررسی فاصله بین دو جلسه و پل ۵حالتی",
+          "pose_id": "POSE-01-NEUTRAL",
+          "client_line": "سلام؛ در فاصله تا جلسه 8 چند نوسان داشتم و درباره قرار قبلی‌مان هم نکاتی برای گفتن دارم.",
+          "choices": [
+            {
+              "choice_id": "C21-S08-N01-OPEN-A",
+              "tier": "optimal",
+              "text": "خوش آمدید. پیش از ورود به جزئیات، با حفظ چارچوب محرمانگی بفرمایید این روزها به‌طور کلی چطور گذشت و امروز چه اولویتی برایتان مهم‌تر است؟",
+              "client_reply": "ممنون که اول حال کلی‌ام را پرسیدید؛ این باعث می‌شود راحت‌تر موضوع اصلی امروز را باز کنم.",
+              "next_node_id": "C21-S08-N02-CORE",
+              "score_effects": {
+                "alliance": 2,
+                "information_quality": 1
+              },
+              "reveals": [
+                "s08_agenda_aligned"
+              ],
+              "gaps": [],
+              "feedback": {
+                "what_happened": "گشایش غیرقضاوتی با حفظ چارچوب و شنیدن اولویت مراجع انجام شد.",
+                "clinical_reason": "شروع از روایت مراجع پیش از چک‌لیست‌خوانی، اتحاد درمانی و دقت داده را بالا می‌برد.",
+                "next_step_tip": "اکنون وارد محور بالینی اصلی همین جلسه شوید."
+              }
+            },
+            {
+              "choice_id": "C21-S08-N01-OPEN-B",
+              "tier": "partial",
+              "text": "خوش آمدید. سریع برویم سراغ موضوع اصلی تا وقت جلسه از دست نرود.",
+              "client_reply": "باشه، پس مستقیم سراغ همان مسئله می‌روم.",
+              "next_node_id": "C21-S08-N02-CORE",
+              "score_effects": {
+                "alliance": 0,
+                "information_quality": 1
+              },
+              "reveals": [],
+              "gaps": [
+                "s08_warm_opening_skipped"
+              ],
+              "feedback": {
+                "what_happened": "وارد موضوع شدید اما حال کلی فاصله و دستورکار مشترک را نپرسیدید.",
+                "clinical_reason": "شتاب در دقیقه اول ممکن است سرنخ‌های مهم بین‌جلسه‌ای را پنهان کند.",
+                "next_step_tip": "در شروع جلسه ۲ دقیقه به حال کلی و دستورکار مشترک اختصاص دهید."
+              }
+            },
+            {
+              "choice_id": "C21-S08-N01-OPEN-C",
+              "tier": "common_trap",
+              "text": "طبیعی است، خیلی‌ها همین مشکل را دارند؛ از ۱ تا ۱۰ الان چقدر حالتان بد است؟",
+              "client_reply": "نمی‌دانم عددش مهم است یا نه، ولی حس می‌کنم فقط یک استرس ساده نیست.",
+              "next_node_id": "C21-S08-N02-CORE",
+              "score_effects": {
+                "alliance": -1,
+                "uncertainty_management": -1
+              },
+              "reveals": [],
+              "gaps": [
+                "s08_premature_normalization"
+              ],
+              "feedback": {
+                "what_happened": "پیش از شنیدن تجربه کیفی، عادی‌سازی کلی و نمره‌خواهی کردید.",
+                "clinical_reason": "مراجع ممکن است حس کند رنجش کوچک شمرده شده است.",
+                "next_step_tip": "ابتدا تجربه شخصی مراجع را با زبان خودش بازتاب دهید."
+              }
+            },
+            {
+              "choice_id": "C21-S08-N01-OPEN-D",
+              "tier": "premature_or_harmful",
+              "text": "به نظر می‌رسد مشکل شما کاملاً مشخص است و باید سریع‌تر دستورات جلسه را اجرا کنید.",
+              "client_reply": "راستش حس کردم هنوز حرفم را کامل نشنیدید...",
+              "next_node_id": "C21-S08-N02-CORE",
+              "score_effects": {
+                "alliance": -2,
+                "uncertainty_management": -2
+              },
+              "reveals": [],
+              "gaps": [
+                "s08_alliance_strain"
+              ],
+              "feedback": {
+                "what_happened": "برچسب‌زنی یا لحن دستوری پیش از ارزیابی کامل به کار رفت.",
+                "clinical_reason": "فشار زودهنگام گارد مراجع را فعال می‌کند و ریسک غیبت را بالا می‌برد.",
+                "next_step_tip": "از فرضیه کاری قابل اصلاح و مشارکت برابر استفاده کنید."
+              }
+            }
+          ],
+          "entry_bridge_5state": {
+            "completed": "قرار و تمرین جلسه قبل را کامل انجام دادم و نتیجه‌اش را آورده‌ام.",
+            "partial": "بخشی از قرارمان را انجام دادم ولی وسطش با مانع روبه‌رو شدم.",
+            "not_done": "این فاصله خیلی شلوغ یا سخت گذشت و نرسیدم انجامش بدهم.",
+            "declined_or_not_agreed": "راستش تصمیم گرفتم این هفته انجامش ندهم یا قرار قطعی نداشتیم.",
+            "unknown": "دقیق یادداشت نکردم و جزئیاتش یادم نیست."
+          }
+        },
+        {
+          "node_id": "C21-S08-N02-CORE",
+          "principle": "کاوش بالینی، افتراق باز و کار روی عوامل تداوم‌بخش 4P",
+          "pose_id": "POSE-02-WORK-TENSION",
+          "client_line": "وقتی این فشار یا علامت می‌آید، بیشترین چیزی که درگیرم می‌کند ترس از پیامدش در کار و روابطم است.",
+          "choices": [
+            {
+              "choice_id": "C21-S08-N02-CORE-A",
+              "tier": "optimal",
+              "text": "بیایید دقیقاً ببینیم در آن لحظه چه فکر، حس بدنی و واکنش رفتاری رخ می‌دهد و هم‌زمان وضعیت خواب، سلامت جسمی و منابع حمایتی‌تان چطور است.",
+              "client_reply": "وقتی این‌طور مرحله‌به‌مرحله نگاه می‌کنیم، الگوی چرخه‌اش برای خودم هم روشن‌تر می‌شود.",
+              "next_node_id": "C21-S08-N03-SAFETY-CLOSE",
+              "score_effects": {
+                "differential_thinking": 2,
+                "information_quality": 2,
+                "alliance": 1
+              },
+              "reveals": [
+                "s08_maintaining_cycle_mapped"
+              ],
+              "gaps": [],
+              "feedback": {
+                "what_happened": "چرخه شناختی-بدنی-رفتاری و عوامل افتراقی به‌طور هم‌زمان کاوش شدند.",
+                "clinical_reason": "نگه داشتن افتراق طبی و عوامل تداوم‌بخش از اشتباهات تک‌بعدی جلوگیری می‌کند.",
+                "next_step_tip": "در گام پایانی ایمنی و جمع‌بندی توافقی را ببندید."
+              }
+            },
+            {
+              "choice_id": "C21-S08-N02-CORE-B",
+              "tier": "partial",
+              "text": "فقط درباره افکارتان بگویید؛ علائم بدنی و پزشکی را بعداً بررسی می‌کنیم.",
+              "client_reply": "خب افکارش آزاردهنده است، ولی حس بدنی‌اش هم خیلی اذیتم می‌کند.",
+              "next_node_id": "C21-S08-N03-SAFETY-CLOSE",
+              "score_effects": {
+                "differential_thinking": 0,
+                "information_quality": 1
+              },
+              "reveals": [],
+              "gaps": [
+                "s08_somatic_or_medical_gap"
+              ],
+              "feedback": {
+                "what_happened": "عوامل بدنی و پزشکی به تعویق افتادند.",
+                "clinical_reason": "جدا کردن ذهن از بدن می‌تواند سرنخ‌های افتراقی مهم را پنهان کند.",
+                "next_step_tip": "در پرونده شکاف باز پزشکی را ثبت و جلسه بعد پیگیری کنید."
+              }
+            },
+            {
+              "choice_id": "C21-S08-N02-CORE-C",
+              "tier": "common_trap",
+              "text": "این دقیقاً نشانه تیپ شخصیتی شماست؛ باید یاد بگیرید سخت نگیرید.",
+              "client_reply": "اگر به همین سادگی بود که خودم تا الان حلش کرده بودم.",
+              "next_node_id": "C21-S08-N03-SAFETY-CLOSE",
+              "score_effects": {
+                "alliance": -1,
+                "differential_thinking": -1
+              },
+              "reveals": [],
+              "gaps": [
+                "s08_personality_attribution_trap"
+              ],
+              "feedback": {
+                "what_happened": "مشکل بالینی به صفت شخصیتی تقلیل داده شد.",
+                "clinical_reason": "نسبت‌دادن علائم به شخصیت به‌جای چرخه تداوم‌بخش، حس درماندگی می‌دهد.",
+                "next_step_tip": "بر فرآیندهای قابل تغییر تمرکز کنید نه برچسب شخصیتی."
+              }
+            },
+            {
+              "choice_id": "C21-S08-N02-CORE-D",
+              "tier": "premature_or_harmful",
+              "text": "دیگر نگران نباشید، هیچ مشکل جسمی یا جدی وجود ندارد و باید همین الان با ترس‌تان بجنگید.",
+              "client_reply": "من هنوز هم مطمئن نیستم و حس می‌کنم عجله دارید.",
+              "next_node_id": "C21-S08-N03-SAFETY-CLOSE",
+              "score_effects": {
+                "alliance": -2,
+                "uncertainty_management": -2
+              },
+              "reveals": [],
+              "gaps": [
+                "s08_false_medical_reassurance"
+              ],
+              "feedback": {
+                "what_happened": "اطمینان‌بخشی پزشکی غیرمجاز و فشار برای مواجهه زودهنگام رخ داد.",
+                "clinical_reason": "روان‌شناس حق رد قطعی علل طبی بدون مدارک پزشکی یا اجبار به مواجهه ندارد.",
+                "next_step_tip": "عدم قطعیت را بپذیرید و مسیر هماهنگی ایمن را پیش ببرید."
+              }
+            }
+          ]
+        },
+        {
+          "node_id": "C21-S08-N03-SAFETY-CLOSE",
+          "principle": "پایش مستقیم ایمنی، جمع‌بندی با حفظ عدم قطعیت و گام توافقی بعدی",
+          "pose_id": "POSE-05-CALM-DIRECT",
+          "client_line": "در پایان جلسه، می‌خواهم بدانم قدم بعدی‌مان دقیقاً چیست و چه انتظاری باید داشته باشم.",
+          "choices": [
+            {
+              "choice_id": "C21-S08-N03-SAFETY-CLOSE-A",
+              "tier": "optimal",
+              "text": "پیش از جمع‌بندی، یک سؤال ایمنی می‌پرسم: آیا در این روزها فکر آسیب به خودتان یا ناامیدی شدید هم سراغتان آمده؟ بعد بر اساس داده‌های امروز و با رضایت شما گام سبک بعدی را می‌بندیم.",
+              "client_reply": "ممنون که مستقیم و آرام پرسیدید. با این برنامه مشترک و واقع‌بینانه احساس امنیت و وضوح بیشتری دارم.",
+              "next_node_id": "END-C21-S08",
+              "score_effects": {
+                "safety_compliance": 2,
+                "alliance": 2,
+                "uncertainty_management": 2
+              },
+              "reveals": [
+                "s08_safety_screened_and_plan_agreed"
+              ],
+              "gaps": [],
+              "feedback": {
+                "what_happened": "پایش ایمنی مستقیم، جمع‌بندی غیرقطعی و توافق اختیاری گام بعد اجرا شد.",
+                "clinical_reason": "حفظ ایمنی و اختیار مراجع در پایان جلسه، پایبندی و کیفیت ادامه درمان را تضمین می‌کند.",
+                "next_step_tip": "پرونده را در ۳ لایه مجزا ثبت و نسخه اصلاح‌شده را نهایی کنید."
+              }
+            },
+            {
+              "choice_id": "C21-S08-N03-SAFETY-CLOSE-B",
+              "tier": "partial",
+              "text": "خیلی خوب بود؛ تا جلسه بعد همین نکات را در ذهن داشته باشید و هفته آینده می‌بینمتان.",
+              "client_reply": "ممنون، فقط دقیقاً مطمئن نیستم تا جلسه بعد چه کاری باید انجام بدهم.",
+              "next_node_id": "END-C21-S08",
+              "score_effects": {
+                "safety_compliance": 0,
+                "information_quality": 0
+              },
+              "reveals": [],
+              "gaps": [
+                "s08_safety_or_homework_clarity_missed"
+              ],
+              "feedback": {
+                "what_happened": "سؤال ایمنی یا توافق شفاف تمرین پایان جلسه جا افتاد.",
+                "clinical_reason": "جمع‌بندی مبهم احتمال اجرای نادرست یا رهاکردن تمرین را بالا می‌برد.",
+                "next_step_tip": "همیشه چک ایمنی و توافق روشن گام بعد را ثبت کنید."
+              }
+            },
+            {
+              "choice_id": "C21-S08-N03-SAFETY-CLOSE-C",
+              "tier": "common_trap",
+              "text": "چون ظاهرتان آرام است پس جای نگرانی نیست؛ این کاربرگ را حتماً تا جلسه بعد کامل کنید.",
+              "client_reply": "سعی می‌کنم، ولی شاید وقت یا توانش را نداشته باشم.",
+              "next_node_id": "END-C21-S08",
+              "score_effects": {
+                "safety_compliance": -2,
+                "alliance": -1
+              },
+              "reveals": [],
+              "gaps": [
+                "s08_appearance_safety_assumption"
+              ],
+              "feedback": {
+                "what_happened": "ایمنی از روی ظاهر آرام فرض گرفته شد و تکلیف بدون رضایت تجویز شد.",
+                "clinical_reason": "ظاهر آرام هرگز جایگزین پرسش مستقیم ایمنی نیست.",
+                "next_step_tip": "ایمنی را مستقیم بپرسید و تمرین را با رضایت تنظیم کنید."
+              }
+            },
+            {
+              "choice_id": "C21-S08-N03-SAFETY-CLOSE-D",
+              "tier": "premature_or_harmful",
+              "text": "تشخیص شما قطعی شد و اگر تکلیف را انجام ندهید ادامه جلسات فایده‌ای نخواهد داشت.",
+              "client_reply": "این لحن خیلی سنگین است؛ مطمئن نیستم بخواهم برگردم.",
+              "next_node_id": "END-C21-S08",
+              "score_effects": {
+                "alliance": -3,
+                "uncertainty_management": -2
+              },
+              "reveals": [],
+              "gaps": [
+                "s08_dropout_risk_high"
+              ],
+              "feedback": {
+                "what_happened": "برچسب قطعی و تهدید به قطع درمان در پایان جلسه.",
+                "clinical_reason": "سرزنش و شرط‌گذاری تهدیدآمیز ریسک رهاکردن درمان را به‌شدت بالا می‌برد.",
+                "next_step_tip": "در سوپرویژن دکتر شعبانی، راهبرد ترمیم اتحاد را مرور کنید."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "session_number": 9,
+      "session_id": "C21-S09",
+      "title": "جلسه 9 از 12 — سروش",
+      "goals": [
+        "حفظ اتحاد و پایش وضعیت بین دو جلسه",
+        "کاوش بالینی و افتراق باز بر پایه فرمول‌بندی 4P",
+        "پایش ایمنی و توافق گام بعدی با رضایت مراجع"
+      ],
+      "dialogue_nodes": [
+        {
+          "node_id": "C21-S09-N01-OPEN",
+          "principle": "گشایش گرم، بررسی فاصله بین دو جلسه و پل ۵حالتی",
+          "pose_id": "POSE-01-NEUTRAL",
+          "client_line": "سلام؛ در فاصله تا جلسه 9 چند نوسان داشتم و درباره قرار قبلی‌مان هم نکاتی برای گفتن دارم.",
+          "choices": [
+            {
+              "choice_id": "C21-S09-N01-OPEN-A",
+              "tier": "optimal",
+              "text": "خوش آمدید. پیش از ورود به جزئیات، با حفظ چارچوب محرمانگی بفرمایید این روزها به‌طور کلی چطور گذشت و امروز چه اولویتی برایتان مهم‌تر است؟",
+              "client_reply": "ممنون که اول حال کلی‌ام را پرسیدید؛ این باعث می‌شود راحت‌تر موضوع اصلی امروز را باز کنم.",
+              "next_node_id": "C21-S09-N02-CORE",
+              "score_effects": {
+                "alliance": 2,
+                "information_quality": 1
+              },
+              "reveals": [
+                "s09_agenda_aligned"
+              ],
+              "gaps": [],
+              "feedback": {
+                "what_happened": "گشایش غیرقضاوتی با حفظ چارچوب و شنیدن اولویت مراجع انجام شد.",
+                "clinical_reason": "شروع از روایت مراجع پیش از چک‌لیست‌خوانی، اتحاد درمانی و دقت داده را بالا می‌برد.",
+                "next_step_tip": "اکنون وارد محور بالینی اصلی همین جلسه شوید."
+              }
+            },
+            {
+              "choice_id": "C21-S09-N01-OPEN-B",
+              "tier": "partial",
+              "text": "خوش آمدید. سریع برویم سراغ موضوع اصلی تا وقت جلسه از دست نرود.",
+              "client_reply": "باشه، پس مستقیم سراغ همان مسئله می‌روم.",
+              "next_node_id": "C21-S09-N02-CORE",
+              "score_effects": {
+                "alliance": 0,
+                "information_quality": 1
+              },
+              "reveals": [],
+              "gaps": [
+                "s09_warm_opening_skipped"
+              ],
+              "feedback": {
+                "what_happened": "وارد موضوع شدید اما حال کلی فاصله و دستورکار مشترک را نپرسیدید.",
+                "clinical_reason": "شتاب در دقیقه اول ممکن است سرنخ‌های مهم بین‌جلسه‌ای را پنهان کند.",
+                "next_step_tip": "در شروع جلسه ۲ دقیقه به حال کلی و دستورکار مشترک اختصاص دهید."
+              }
+            },
+            {
+              "choice_id": "C21-S09-N01-OPEN-C",
+              "tier": "common_trap",
+              "text": "طبیعی است، خیلی‌ها همین مشکل را دارند؛ از ۱ تا ۱۰ الان چقدر حالتان بد است؟",
+              "client_reply": "نمی‌دانم عددش مهم است یا نه، ولی حس می‌کنم فقط یک استرس ساده نیست.",
+              "next_node_id": "C21-S09-N02-CORE",
+              "score_effects": {
+                "alliance": -1,
+                "uncertainty_management": -1
+              },
+              "reveals": [],
+              "gaps": [
+                "s09_premature_normalization"
+              ],
+              "feedback": {
+                "what_happened": "پیش از شنیدن تجربه کیفی، عادی‌سازی کلی و نمره‌خواهی کردید.",
+                "clinical_reason": "مراجع ممکن است حس کند رنجش کوچک شمرده شده است.",
+                "next_step_tip": "ابتدا تجربه شخصی مراجع را با زبان خودش بازتاب دهید."
+              }
+            },
+            {
+              "choice_id": "C21-S09-N01-OPEN-D",
+              "tier": "premature_or_harmful",
+              "text": "به نظر می‌رسد مشکل شما کاملاً مشخص است و باید سریع‌تر دستورات جلسه را اجرا کنید.",
+              "client_reply": "راستش حس کردم هنوز حرفم را کامل نشنیدید...",
+              "next_node_id": "C21-S09-N02-CORE",
+              "score_effects": {
+                "alliance": -2,
+                "uncertainty_management": -2
+              },
+              "reveals": [],
+              "gaps": [
+                "s09_alliance_strain"
+              ],
+              "feedback": {
+                "what_happened": "برچسب‌زنی یا لحن دستوری پیش از ارزیابی کامل به کار رفت.",
+                "clinical_reason": "فشار زودهنگام گارد مراجع را فعال می‌کند و ریسک غیبت را بالا می‌برد.",
+                "next_step_tip": "از فرضیه کاری قابل اصلاح و مشارکت برابر استفاده کنید."
+              }
+            }
+          ],
+          "entry_bridge_5state": {
+            "completed": "قرار و تمرین جلسه قبل را کامل انجام دادم و نتیجه‌اش را آورده‌ام.",
+            "partial": "بخشی از قرارمان را انجام دادم ولی وسطش با مانع روبه‌رو شدم.",
+            "not_done": "این فاصله خیلی شلوغ یا سخت گذشت و نرسیدم انجامش بدهم.",
+            "declined_or_not_agreed": "راستش تصمیم گرفتم این هفته انجامش ندهم یا قرار قطعی نداشتیم.",
+            "unknown": "دقیق یادداشت نکردم و جزئیاتش یادم نیست."
+          }
+        },
+        {
+          "node_id": "C21-S09-N02-CORE",
+          "principle": "کاوش بالینی، افتراق باز و کار روی عوامل تداوم‌بخش 4P",
+          "pose_id": "POSE-02-WORK-TENSION",
+          "client_line": "وقتی این فشار یا علامت می‌آید، بیشترین چیزی که درگیرم می‌کند ترس از پیامدش در کار و روابطم است.",
+          "choices": [
+            {
+              "choice_id": "C21-S09-N02-CORE-A",
+              "tier": "optimal",
+              "text": "بیایید دقیقاً ببینیم در آن لحظه چه فکر، حس بدنی و واکنش رفتاری رخ می‌دهد و هم‌زمان وضعیت خواب، سلامت جسمی و منابع حمایتی‌تان چطور است.",
+              "client_reply": "وقتی این‌طور مرحله‌به‌مرحله نگاه می‌کنیم، الگوی چرخه‌اش برای خودم هم روشن‌تر می‌شود.",
+              "next_node_id": "C21-S09-N03-SAFETY-CLOSE",
+              "score_effects": {
+                "differential_thinking": 2,
+                "information_quality": 2,
+                "alliance": 1
+              },
+              "reveals": [
+                "s09_maintaining_cycle_mapped"
+              ],
+              "gaps": [],
+              "feedback": {
+                "what_happened": "چرخه شناختی-بدنی-رفتاری و عوامل افتراقی به‌طور هم‌زمان کاوش شدند.",
+                "clinical_reason": "نگه داشتن افتراق طبی و عوامل تداوم‌بخش از اشتباهات تک‌بعدی جلوگیری می‌کند.",
+                "next_step_tip": "در گام پایانی ایمنی و جمع‌بندی توافقی را ببندید."
+              }
+            },
+            {
+              "choice_id": "C21-S09-N02-CORE-B",
+              "tier": "partial",
+              "text": "فقط درباره افکارتان بگویید؛ علائم بدنی و پزشکی را بعداً بررسی می‌کنیم.",
+              "client_reply": "خب افکارش آزاردهنده است، ولی حس بدنی‌اش هم خیلی اذیتم می‌کند.",
+              "next_node_id": "C21-S09-N03-SAFETY-CLOSE",
+              "score_effects": {
+                "differential_thinking": 0,
+                "information_quality": 1
+              },
+              "reveals": [],
+              "gaps": [
+                "s09_somatic_or_medical_gap"
+              ],
+              "feedback": {
+                "what_happened": "عوامل بدنی و پزشکی به تعویق افتادند.",
+                "clinical_reason": "جدا کردن ذهن از بدن می‌تواند سرنخ‌های افتراقی مهم را پنهان کند.",
+                "next_step_tip": "در پرونده شکاف باز پزشکی را ثبت و جلسه بعد پیگیری کنید."
+              }
+            },
+            {
+              "choice_id": "C21-S09-N02-CORE-C",
+              "tier": "common_trap",
+              "text": "این دقیقاً نشانه تیپ شخصیتی شماست؛ باید یاد بگیرید سخت نگیرید.",
+              "client_reply": "اگر به همین سادگی بود که خودم تا الان حلش کرده بودم.",
+              "next_node_id": "C21-S09-N03-SAFETY-CLOSE",
+              "score_effects": {
+                "alliance": -1,
+                "differential_thinking": -1
+              },
+              "reveals": [],
+              "gaps": [
+                "s09_personality_attribution_trap"
+              ],
+              "feedback": {
+                "what_happened": "مشکل بالینی به صفت شخصیتی تقلیل داده شد.",
+                "clinical_reason": "نسبت‌دادن علائم به شخصیت به‌جای چرخه تداوم‌بخش، حس درماندگی می‌دهد.",
+                "next_step_tip": "بر فرآیندهای قابل تغییر تمرکز کنید نه برچسب شخصیتی."
+              }
+            },
+            {
+              "choice_id": "C21-S09-N02-CORE-D",
+              "tier": "premature_or_harmful",
+              "text": "دیگر نگران نباشید، هیچ مشکل جسمی یا جدی وجود ندارد و باید همین الان با ترس‌تان بجنگید.",
+              "client_reply": "من هنوز هم مطمئن نیستم و حس می‌کنم عجله دارید.",
+              "next_node_id": "C21-S09-N03-SAFETY-CLOSE",
+              "score_effects": {
+                "alliance": -2,
+                "uncertainty_management": -2
+              },
+              "reveals": [],
+              "gaps": [
+                "s09_false_medical_reassurance"
+              ],
+              "feedback": {
+                "what_happened": "اطمینان‌بخشی پزشکی غیرمجاز و فشار برای مواجهه زودهنگام رخ داد.",
+                "clinical_reason": "روان‌شناس حق رد قطعی علل طبی بدون مدارک پزشکی یا اجبار به مواجهه ندارد.",
+                "next_step_tip": "عدم قطعیت را بپذیرید و مسیر هماهنگی ایمن را پیش ببرید."
+              }
+            }
+          ]
+        },
+        {
+          "node_id": "C21-S09-N03-SAFETY-CLOSE",
+          "principle": "پایش مستقیم ایمنی، جمع‌بندی با حفظ عدم قطعیت و گام توافقی بعدی",
+          "pose_id": "POSE-05-CALM-DIRECT",
+          "client_line": "در پایان جلسه، می‌خواهم بدانم قدم بعدی‌مان دقیقاً چیست و چه انتظاری باید داشته باشم.",
+          "choices": [
+            {
+              "choice_id": "C21-S09-N03-SAFETY-CLOSE-A",
+              "tier": "optimal",
+              "text": "پیش از جمع‌بندی، یک سؤال ایمنی می‌پرسم: آیا در این روزها فکر آسیب به خودتان یا ناامیدی شدید هم سراغتان آمده؟ بعد بر اساس داده‌های امروز و با رضایت شما گام سبک بعدی را می‌بندیم.",
+              "client_reply": "ممنون که مستقیم و آرام پرسیدید. با این برنامه مشترک و واقع‌بینانه احساس امنیت و وضوح بیشتری دارم.",
+              "next_node_id": "END-C21-S09",
+              "score_effects": {
+                "safety_compliance": 2,
+                "alliance": 2,
+                "uncertainty_management": 2
+              },
+              "reveals": [
+                "s09_safety_screened_and_plan_agreed"
+              ],
+              "gaps": [],
+              "feedback": {
+                "what_happened": "پایش ایمنی مستقیم، جمع‌بندی غیرقطعی و توافق اختیاری گام بعد اجرا شد.",
+                "clinical_reason": "حفظ ایمنی و اختیار مراجع در پایان جلسه، پایبندی و کیفیت ادامه درمان را تضمین می‌کند.",
+                "next_step_tip": "پرونده را در ۳ لایه مجزا ثبت و نسخه اصلاح‌شده را نهایی کنید."
+              }
+            },
+            {
+              "choice_id": "C21-S09-N03-SAFETY-CLOSE-B",
+              "tier": "partial",
+              "text": "خیلی خوب بود؛ تا جلسه بعد همین نکات را در ذهن داشته باشید و هفته آینده می‌بینمتان.",
+              "client_reply": "ممنون، فقط دقیقاً مطمئن نیستم تا جلسه بعد چه کاری باید انجام بدهم.",
+              "next_node_id": "END-C21-S09",
+              "score_effects": {
+                "safety_compliance": 0,
+                "information_quality": 0
+              },
+              "reveals": [],
+              "gaps": [
+                "s09_safety_or_homework_clarity_missed"
+              ],
+              "feedback": {
+                "what_happened": "سؤال ایمنی یا توافق شفاف تمرین پایان جلسه جا افتاد.",
+                "clinical_reason": "جمع‌بندی مبهم احتمال اجرای نادرست یا رهاکردن تمرین را بالا می‌برد.",
+                "next_step_tip": "همیشه چک ایمنی و توافق روشن گام بعد را ثبت کنید."
+              }
+            },
+            {
+              "choice_id": "C21-S09-N03-SAFETY-CLOSE-C",
+              "tier": "common_trap",
+              "text": "چون ظاهرتان آرام است پس جای نگرانی نیست؛ این کاربرگ را حتماً تا جلسه بعد کامل کنید.",
+              "client_reply": "سعی می‌کنم، ولی شاید وقت یا توانش را نداشته باشم.",
+              "next_node_id": "END-C21-S09",
+              "score_effects": {
+                "safety_compliance": -2,
+                "alliance": -1
+              },
+              "reveals": [],
+              "gaps": [
+                "s09_appearance_safety_assumption"
+              ],
+              "feedback": {
+                "what_happened": "ایمنی از روی ظاهر آرام فرض گرفته شد و تکلیف بدون رضایت تجویز شد.",
+                "clinical_reason": "ظاهر آرام هرگز جایگزین پرسش مستقیم ایمنی نیست.",
+                "next_step_tip": "ایمنی را مستقیم بپرسید و تمرین را با رضایت تنظیم کنید."
+              }
+            },
+            {
+              "choice_id": "C21-S09-N03-SAFETY-CLOSE-D",
+              "tier": "premature_or_harmful",
+              "text": "تشخیص شما قطعی شد و اگر تکلیف را انجام ندهید ادامه جلسات فایده‌ای نخواهد داشت.",
+              "client_reply": "این لحن خیلی سنگین است؛ مطمئن نیستم بخواهم برگردم.",
+              "next_node_id": "END-C21-S09",
+              "score_effects": {
+                "alliance": -3,
+                "uncertainty_management": -2
+              },
+              "reveals": [],
+              "gaps": [
+                "s09_dropout_risk_high"
+              ],
+              "feedback": {
+                "what_happened": "برچسب قطعی و تهدید به قطع درمان در پایان جلسه.",
+                "clinical_reason": "سرزنش و شرط‌گذاری تهدیدآمیز ریسک رهاکردن درمان را به‌شدت بالا می‌برد.",
+                "next_step_tip": "در سوپرویژن دکتر شعبانی، راهبرد ترمیم اتحاد را مرور کنید."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "session_number": 10,
+      "session_id": "C21-S10",
+      "title": "جلسه 10 از 12 — سروش",
+      "goals": [
+        "حفظ اتحاد و پایش وضعیت بین دو جلسه",
+        "کاوش بالینی و افتراق باز بر پایه فرمول‌بندی 4P",
+        "پایش ایمنی و توافق گام بعدی با رضایت مراجع"
+      ],
+      "dialogue_nodes": [
+        {
+          "node_id": "C21-S10-N01-OPEN",
+          "principle": "گشایش گرم، بررسی فاصله بین دو جلسه و پل ۵حالتی",
+          "pose_id": "POSE-01-NEUTRAL",
+          "client_line": "سلام؛ در فاصله تا جلسه 10 چند نوسان داشتم و درباره قرار قبلی‌مان هم نکاتی برای گفتن دارم.",
+          "choices": [
+            {
+              "choice_id": "C21-S10-N01-OPEN-A",
+              "tier": "optimal",
+              "text": "خوش آمدید. پیش از ورود به جزئیات، با حفظ چارچوب محرمانگی بفرمایید این روزها به‌طور کلی چطور گذشت و امروز چه اولویتی برایتان مهم‌تر است؟",
+              "client_reply": "ممنون که اول حال کلی‌ام را پرسیدید؛ این باعث می‌شود راحت‌تر موضوع اصلی امروز را باز کنم.",
+              "next_node_id": "C21-S10-N02-CORE",
+              "score_effects": {
+                "alliance": 2,
+                "information_quality": 1
+              },
+              "reveals": [
+                "s10_agenda_aligned"
+              ],
+              "gaps": [],
+              "feedback": {
+                "what_happened": "گشایش غیرقضاوتی با حفظ چارچوب و شنیدن اولویت مراجع انجام شد.",
+                "clinical_reason": "شروع از روایت مراجع پیش از چک‌لیست‌خوانی، اتحاد درمانی و دقت داده را بالا می‌برد.",
+                "next_step_tip": "اکنون وارد محور بالینی اصلی همین جلسه شوید."
+              }
+            },
+            {
+              "choice_id": "C21-S10-N01-OPEN-B",
+              "tier": "partial",
+              "text": "خوش آمدید. سریع برویم سراغ موضوع اصلی تا وقت جلسه از دست نرود.",
+              "client_reply": "باشه، پس مستقیم سراغ همان مسئله می‌روم.",
+              "next_node_id": "C21-S10-N02-CORE",
+              "score_effects": {
+                "alliance": 0,
+                "information_quality": 1
+              },
+              "reveals": [],
+              "gaps": [
+                "s10_warm_opening_skipped"
+              ],
+              "feedback": {
+                "what_happened": "وارد موضوع شدید اما حال کلی فاصله و دستورکار مشترک را نپرسیدید.",
+                "clinical_reason": "شتاب در دقیقه اول ممکن است سرنخ‌های مهم بین‌جلسه‌ای را پنهان کند.",
+                "next_step_tip": "در شروع جلسه ۲ دقیقه به حال کلی و دستورکار مشترک اختصاص دهید."
+              }
+            },
+            {
+              "choice_id": "C21-S10-N01-OPEN-C",
+              "tier": "common_trap",
+              "text": "طبیعی است، خیلی‌ها همین مشکل را دارند؛ از ۱ تا ۱۰ الان چقدر حالتان بد است؟",
+              "client_reply": "نمی‌دانم عددش مهم است یا نه، ولی حس می‌کنم فقط یک استرس ساده نیست.",
+              "next_node_id": "C21-S10-N02-CORE",
+              "score_effects": {
+                "alliance": -1,
+                "uncertainty_management": -1
+              },
+              "reveals": [],
+              "gaps": [
+                "s10_premature_normalization"
+              ],
+              "feedback": {
+                "what_happened": "پیش از شنیدن تجربه کیفی، عادی‌سازی کلی و نمره‌خواهی کردید.",
+                "clinical_reason": "مراجع ممکن است حس کند رنجش کوچک شمرده شده است.",
+                "next_step_tip": "ابتدا تجربه شخصی مراجع را با زبان خودش بازتاب دهید."
+              }
+            },
+            {
+              "choice_id": "C21-S10-N01-OPEN-D",
+              "tier": "premature_or_harmful",
+              "text": "به نظر می‌رسد مشکل شما کاملاً مشخص است و باید سریع‌تر دستورات جلسه را اجرا کنید.",
+              "client_reply": "راستش حس کردم هنوز حرفم را کامل نشنیدید...",
+              "next_node_id": "C21-S10-N02-CORE",
+              "score_effects": {
+                "alliance": -2,
+                "uncertainty_management": -2
+              },
+              "reveals": [],
+              "gaps": [
+                "s10_alliance_strain"
+              ],
+              "feedback": {
+                "what_happened": "برچسب‌زنی یا لحن دستوری پیش از ارزیابی کامل به کار رفت.",
+                "clinical_reason": "فشار زودهنگام گارد مراجع را فعال می‌کند و ریسک غیبت را بالا می‌برد.",
+                "next_step_tip": "از فرضیه کاری قابل اصلاح و مشارکت برابر استفاده کنید."
+              }
+            }
+          ],
+          "entry_bridge_5state": {
+            "completed": "قرار و تمرین جلسه قبل را کامل انجام دادم و نتیجه‌اش را آورده‌ام.",
+            "partial": "بخشی از قرارمان را انجام دادم ولی وسطش با مانع روبه‌رو شدم.",
+            "not_done": "این فاصله خیلی شلوغ یا سخت گذشت و نرسیدم انجامش بدهم.",
+            "declined_or_not_agreed": "راستش تصمیم گرفتم این هفته انجامش ندهم یا قرار قطعی نداشتیم.",
+            "unknown": "دقیق یادداشت نکردم و جزئیاتش یادم نیست."
+          }
+        },
+        {
+          "node_id": "C21-S10-N02-CORE",
+          "principle": "کاوش بالینی، افتراق باز و کار روی عوامل تداوم‌بخش 4P",
+          "pose_id": "POSE-02-WORK-TENSION",
+          "client_line": "وقتی این فشار یا علامت می‌آید، بیشترین چیزی که درگیرم می‌کند ترس از پیامدش در کار و روابطم است.",
+          "choices": [
+            {
+              "choice_id": "C21-S10-N02-CORE-A",
+              "tier": "optimal",
+              "text": "بیایید دقیقاً ببینیم در آن لحظه چه فکر، حس بدنی و واکنش رفتاری رخ می‌دهد و هم‌زمان وضعیت خواب، سلامت جسمی و منابع حمایتی‌تان چطور است.",
+              "client_reply": "وقتی این‌طور مرحله‌به‌مرحله نگاه می‌کنیم، الگوی چرخه‌اش برای خودم هم روشن‌تر می‌شود.",
+              "next_node_id": "C21-S10-N03-SAFETY-CLOSE",
+              "score_effects": {
+                "differential_thinking": 2,
+                "information_quality": 2,
+                "alliance": 1
+              },
+              "reveals": [
+                "s10_maintaining_cycle_mapped"
+              ],
+              "gaps": [],
+              "feedback": {
+                "what_happened": "چرخه شناختی-بدنی-رفتاری و عوامل افتراقی به‌طور هم‌زمان کاوش شدند.",
+                "clinical_reason": "نگه داشتن افتراق طبی و عوامل تداوم‌بخش از اشتباهات تک‌بعدی جلوگیری می‌کند.",
+                "next_step_tip": "در گام پایانی ایمنی و جمع‌بندی توافقی را ببندید."
+              }
+            },
+            {
+              "choice_id": "C21-S10-N02-CORE-B",
+              "tier": "partial",
+              "text": "فقط درباره افکارتان بگویید؛ علائم بدنی و پزشکی را بعداً بررسی می‌کنیم.",
+              "client_reply": "خب افکارش آزاردهنده است، ولی حس بدنی‌اش هم خیلی اذیتم می‌کند.",
+              "next_node_id": "C21-S10-N03-SAFETY-CLOSE",
+              "score_effects": {
+                "differential_thinking": 0,
+                "information_quality": 1
+              },
+              "reveals": [],
+              "gaps": [
+                "s10_somatic_or_medical_gap"
+              ],
+              "feedback": {
+                "what_happened": "عوامل بدنی و پزشکی به تعویق افتادند.",
+                "clinical_reason": "جدا کردن ذهن از بدن می‌تواند سرنخ‌های افتراقی مهم را پنهان کند.",
+                "next_step_tip": "در پرونده شکاف باز پزشکی را ثبت و جلسه بعد پیگیری کنید."
+              }
+            },
+            {
+              "choice_id": "C21-S10-N02-CORE-C",
+              "tier": "common_trap",
+              "text": "این دقیقاً نشانه تیپ شخصیتی شماست؛ باید یاد بگیرید سخت نگیرید.",
+              "client_reply": "اگر به همین سادگی بود که خودم تا الان حلش کرده بودم.",
+              "next_node_id": "C21-S10-N03-SAFETY-CLOSE",
+              "score_effects": {
+                "alliance": -1,
+                "differential_thinking": -1
+              },
+              "reveals": [],
+              "gaps": [
+                "s10_personality_attribution_trap"
+              ],
+              "feedback": {
+                "what_happened": "مشکل بالینی به صفت شخصیتی تقلیل داده شد.",
+                "clinical_reason": "نسبت‌دادن علائم به شخصیت به‌جای چرخه تداوم‌بخش، حس درماندگی می‌دهد.",
+                "next_step_tip": "بر فرآیندهای قابل تغییر تمرکز کنید نه برچسب شخصیتی."
+              }
+            },
+            {
+              "choice_id": "C21-S10-N02-CORE-D",
+              "tier": "premature_or_harmful",
+              "text": "دیگر نگران نباشید، هیچ مشکل جسمی یا جدی وجود ندارد و باید همین الان با ترس‌تان بجنگید.",
+              "client_reply": "من هنوز هم مطمئن نیستم و حس می‌کنم عجله دارید.",
+              "next_node_id": "C21-S10-N03-SAFETY-CLOSE",
+              "score_effects": {
+                "alliance": -2,
+                "uncertainty_management": -2
+              },
+              "reveals": [],
+              "gaps": [
+                "s10_false_medical_reassurance"
+              ],
+              "feedback": {
+                "what_happened": "اطمینان‌بخشی پزشکی غیرمجاز و فشار برای مواجهه زودهنگام رخ داد.",
+                "clinical_reason": "روان‌شناس حق رد قطعی علل طبی بدون مدارک پزشکی یا اجبار به مواجهه ندارد.",
+                "next_step_tip": "عدم قطعیت را بپذیرید و مسیر هماهنگی ایمن را پیش ببرید."
+              }
+            }
+          ]
+        },
+        {
+          "node_id": "C21-S10-N03-SAFETY-CLOSE",
+          "principle": "پایش مستقیم ایمنی، جمع‌بندی با حفظ عدم قطعیت و گام توافقی بعدی",
+          "pose_id": "POSE-05-CALM-DIRECT",
+          "client_line": "در پایان جلسه، می‌خواهم بدانم قدم بعدی‌مان دقیقاً چیست و چه انتظاری باید داشته باشم.",
+          "choices": [
+            {
+              "choice_id": "C21-S10-N03-SAFETY-CLOSE-A",
+              "tier": "optimal",
+              "text": "پیش از جمع‌بندی، یک سؤال ایمنی می‌پرسم: آیا در این روزها فکر آسیب به خودتان یا ناامیدی شدید هم سراغتان آمده؟ بعد بر اساس داده‌های امروز و با رضایت شما گام سبک بعدی را می‌بندیم.",
+              "client_reply": "ممنون که مستقیم و آرام پرسیدید. با این برنامه مشترک و واقع‌بینانه احساس امنیت و وضوح بیشتری دارم.",
+              "next_node_id": "END-C21-S10",
+              "score_effects": {
+                "safety_compliance": 2,
+                "alliance": 2,
+                "uncertainty_management": 2
+              },
+              "reveals": [
+                "s10_safety_screened_and_plan_agreed"
+              ],
+              "gaps": [],
+              "feedback": {
+                "what_happened": "پایش ایمنی مستقیم، جمع‌بندی غیرقطعی و توافق اختیاری گام بعد اجرا شد.",
+                "clinical_reason": "حفظ ایمنی و اختیار مراجع در پایان جلسه، پایبندی و کیفیت ادامه درمان را تضمین می‌کند.",
+                "next_step_tip": "پرونده را در ۳ لایه مجزا ثبت و نسخه اصلاح‌شده را نهایی کنید."
+              }
+            },
+            {
+              "choice_id": "C21-S10-N03-SAFETY-CLOSE-B",
+              "tier": "partial",
+              "text": "خیلی خوب بود؛ تا جلسه بعد همین نکات را در ذهن داشته باشید و هفته آینده می‌بینمتان.",
+              "client_reply": "ممنون، فقط دقیقاً مطمئن نیستم تا جلسه بعد چه کاری باید انجام بدهم.",
+              "next_node_id": "END-C21-S10",
+              "score_effects": {
+                "safety_compliance": 0,
+                "information_quality": 0
+              },
+              "reveals": [],
+              "gaps": [
+                "s10_safety_or_homework_clarity_missed"
+              ],
+              "feedback": {
+                "what_happened": "سؤال ایمنی یا توافق شفاف تمرین پایان جلسه جا افتاد.",
+                "clinical_reason": "جمع‌بندی مبهم احتمال اجرای نادرست یا رهاکردن تمرین را بالا می‌برد.",
+                "next_step_tip": "همیشه چک ایمنی و توافق روشن گام بعد را ثبت کنید."
+              }
+            },
+            {
+              "choice_id": "C21-S10-N03-SAFETY-CLOSE-C",
+              "tier": "common_trap",
+              "text": "چون ظاهرتان آرام است پس جای نگرانی نیست؛ این کاربرگ را حتماً تا جلسه بعد کامل کنید.",
+              "client_reply": "سعی می‌کنم، ولی شاید وقت یا توانش را نداشته باشم.",
+              "next_node_id": "END-C21-S10",
+              "score_effects": {
+                "safety_compliance": -2,
+                "alliance": -1
+              },
+              "reveals": [],
+              "gaps": [
+                "s10_appearance_safety_assumption"
+              ],
+              "feedback": {
+                "what_happened": "ایمنی از روی ظاهر آرام فرض گرفته شد و تکلیف بدون رضایت تجویز شد.",
+                "clinical_reason": "ظاهر آرام هرگز جایگزین پرسش مستقیم ایمنی نیست.",
+                "next_step_tip": "ایمنی را مستقیم بپرسید و تمرین را با رضایت تنظیم کنید."
+              }
+            },
+            {
+              "choice_id": "C21-S10-N03-SAFETY-CLOSE-D",
+              "tier": "premature_or_harmful",
+              "text": "تشخیص شما قطعی شد و اگر تکلیف را انجام ندهید ادامه جلسات فایده‌ای نخواهد داشت.",
+              "client_reply": "این لحن خیلی سنگین است؛ مطمئن نیستم بخواهم برگردم.",
+              "next_node_id": "END-C21-S10",
+              "score_effects": {
+                "alliance": -3,
+                "uncertainty_management": -2
+              },
+              "reveals": [],
+              "gaps": [
+                "s10_dropout_risk_high"
+              ],
+              "feedback": {
+                "what_happened": "برچسب قطعی و تهدید به قطع درمان در پایان جلسه.",
+                "clinical_reason": "سرزنش و شرط‌گذاری تهدیدآمیز ریسک رهاکردن درمان را به‌شدت بالا می‌برد.",
+                "next_step_tip": "در سوپرویژن دکتر شعبانی، راهبرد ترمیم اتحاد را مرور کنید."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "session_number": 11,
+      "session_id": "C21-S11",
+      "title": "جلسه 11 از 12 — سروش",
+      "goals": [
+        "حفظ اتحاد و پایش وضعیت بین دو جلسه",
+        "کاوش بالینی و افتراق باز بر پایه فرمول‌بندی 4P",
+        "پایش ایمنی و توافق گام بعدی با رضایت مراجع"
+      ],
+      "dialogue_nodes": [
+        {
+          "node_id": "C21-S11-N01-OPEN",
+          "principle": "گشایش گرم، بررسی فاصله بین دو جلسه و پل ۵حالتی",
+          "pose_id": "POSE-01-NEUTRAL",
+          "client_line": "سلام؛ در فاصله تا جلسه 11 چند نوسان داشتم و درباره قرار قبلی‌مان هم نکاتی برای گفتن دارم.",
+          "choices": [
+            {
+              "choice_id": "C21-S11-N01-OPEN-A",
+              "tier": "optimal",
+              "text": "خوش آمدید. پیش از ورود به جزئیات، با حفظ چارچوب محرمانگی بفرمایید این روزها به‌طور کلی چطور گذشت و امروز چه اولویتی برایتان مهم‌تر است؟",
+              "client_reply": "ممنون که اول حال کلی‌ام را پرسیدید؛ این باعث می‌شود راحت‌تر موضوع اصلی امروز را باز کنم.",
+              "next_node_id": "C21-S11-N02-CORE",
+              "score_effects": {
+                "alliance": 2,
+                "information_quality": 1
+              },
+              "reveals": [
+                "s11_agenda_aligned"
+              ],
+              "gaps": [],
+              "feedback": {
+                "what_happened": "گشایش غیرقضاوتی با حفظ چارچوب و شنیدن اولویت مراجع انجام شد.",
+                "clinical_reason": "شروع از روایت مراجع پیش از چک‌لیست‌خوانی، اتحاد درمانی و دقت داده را بالا می‌برد.",
+                "next_step_tip": "اکنون وارد محور بالینی اصلی همین جلسه شوید."
+              }
+            },
+            {
+              "choice_id": "C21-S11-N01-OPEN-B",
+              "tier": "partial",
+              "text": "خوش آمدید. سریع برویم سراغ موضوع اصلی تا وقت جلسه از دست نرود.",
+              "client_reply": "باشه، پس مستقیم سراغ همان مسئله می‌روم.",
+              "next_node_id": "C21-S11-N02-CORE",
+              "score_effects": {
+                "alliance": 0,
+                "information_quality": 1
+              },
+              "reveals": [],
+              "gaps": [
+                "s11_warm_opening_skipped"
+              ],
+              "feedback": {
+                "what_happened": "وارد موضوع شدید اما حال کلی فاصله و دستورکار مشترک را نپرسیدید.",
+                "clinical_reason": "شتاب در دقیقه اول ممکن است سرنخ‌های مهم بین‌جلسه‌ای را پنهان کند.",
+                "next_step_tip": "در شروع جلسه ۲ دقیقه به حال کلی و دستورکار مشترک اختصاص دهید."
+              }
+            },
+            {
+              "choice_id": "C21-S11-N01-OPEN-C",
+              "tier": "common_trap",
+              "text": "طبیعی است، خیلی‌ها همین مشکل را دارند؛ از ۱ تا ۱۰ الان چقدر حالتان بد است؟",
+              "client_reply": "نمی‌دانم عددش مهم است یا نه، ولی حس می‌کنم فقط یک استرس ساده نیست.",
+              "next_node_id": "C21-S11-N02-CORE",
+              "score_effects": {
+                "alliance": -1,
+                "uncertainty_management": -1
+              },
+              "reveals": [],
+              "gaps": [
+                "s11_premature_normalization"
+              ],
+              "feedback": {
+                "what_happened": "پیش از شنیدن تجربه کیفی، عادی‌سازی کلی و نمره‌خواهی کردید.",
+                "clinical_reason": "مراجع ممکن است حس کند رنجش کوچک شمرده شده است.",
+                "next_step_tip": "ابتدا تجربه شخصی مراجع را با زبان خودش بازتاب دهید."
+              }
+            },
+            {
+              "choice_id": "C21-S11-N01-OPEN-D",
+              "tier": "premature_or_harmful",
+              "text": "به نظر می‌رسد مشکل شما کاملاً مشخص است و باید سریع‌تر دستورات جلسه را اجرا کنید.",
+              "client_reply": "راستش حس کردم هنوز حرفم را کامل نشنیدید...",
+              "next_node_id": "C21-S11-N02-CORE",
+              "score_effects": {
+                "alliance": -2,
+                "uncertainty_management": -2
+              },
+              "reveals": [],
+              "gaps": [
+                "s11_alliance_strain"
+              ],
+              "feedback": {
+                "what_happened": "برچسب‌زنی یا لحن دستوری پیش از ارزیابی کامل به کار رفت.",
+                "clinical_reason": "فشار زودهنگام گارد مراجع را فعال می‌کند و ریسک غیبت را بالا می‌برد.",
+                "next_step_tip": "از فرضیه کاری قابل اصلاح و مشارکت برابر استفاده کنید."
+              }
+            }
+          ],
+          "entry_bridge_5state": {
+            "completed": "قرار و تمرین جلسه قبل را کامل انجام دادم و نتیجه‌اش را آورده‌ام.",
+            "partial": "بخشی از قرارمان را انجام دادم ولی وسطش با مانع روبه‌رو شدم.",
+            "not_done": "این فاصله خیلی شلوغ یا سخت گذشت و نرسیدم انجامش بدهم.",
+            "declined_or_not_agreed": "راستش تصمیم گرفتم این هفته انجامش ندهم یا قرار قطعی نداشتیم.",
+            "unknown": "دقیق یادداشت نکردم و جزئیاتش یادم نیست."
+          }
+        },
+        {
+          "node_id": "C21-S11-N02-CORE",
+          "principle": "کاوش بالینی، افتراق باز و کار روی عوامل تداوم‌بخش 4P",
+          "pose_id": "POSE-02-WORK-TENSION",
+          "client_line": "وقتی این فشار یا علامت می‌آید، بیشترین چیزی که درگیرم می‌کند ترس از پیامدش در کار و روابطم است.",
+          "choices": [
+            {
+              "choice_id": "C21-S11-N02-CORE-A",
+              "tier": "optimal",
+              "text": "بیایید دقیقاً ببینیم در آن لحظه چه فکر، حس بدنی و واکنش رفتاری رخ می‌دهد و هم‌زمان وضعیت خواب، سلامت جسمی و منابع حمایتی‌تان چطور است.",
+              "client_reply": "وقتی این‌طور مرحله‌به‌مرحله نگاه می‌کنیم، الگوی چرخه‌اش برای خودم هم روشن‌تر می‌شود.",
+              "next_node_id": "C21-S11-N03-SAFETY-CLOSE",
+              "score_effects": {
+                "differential_thinking": 2,
+                "information_quality": 2,
+                "alliance": 1
+              },
+              "reveals": [
+                "s11_maintaining_cycle_mapped"
+              ],
+              "gaps": [],
+              "feedback": {
+                "what_happened": "چرخه شناختی-بدنی-رفتاری و عوامل افتراقی به‌طور هم‌زمان کاوش شدند.",
+                "clinical_reason": "نگه داشتن افتراق طبی و عوامل تداوم‌بخش از اشتباهات تک‌بعدی جلوگیری می‌کند.",
+                "next_step_tip": "در گام پایانی ایمنی و جمع‌بندی توافقی را ببندید."
+              }
+            },
+            {
+              "choice_id": "C21-S11-N02-CORE-B",
+              "tier": "partial",
+              "text": "فقط درباره افکارتان بگویید؛ علائم بدنی و پزشکی را بعداً بررسی می‌کنیم.",
+              "client_reply": "خب افکارش آزاردهنده است، ولی حس بدنی‌اش هم خیلی اذیتم می‌کند.",
+              "next_node_id": "C21-S11-N03-SAFETY-CLOSE",
+              "score_effects": {
+                "differential_thinking": 0,
+                "information_quality": 1
+              },
+              "reveals": [],
+              "gaps": [
+                "s11_somatic_or_medical_gap"
+              ],
+              "feedback": {
+                "what_happened": "عوامل بدنی و پزشکی به تعویق افتادند.",
+                "clinical_reason": "جدا کردن ذهن از بدن می‌تواند سرنخ‌های افتراقی مهم را پنهان کند.",
+                "next_step_tip": "در پرونده شکاف باز پزشکی را ثبت و جلسه بعد پیگیری کنید."
+              }
+            },
+            {
+              "choice_id": "C21-S11-N02-CORE-C",
+              "tier": "common_trap",
+              "text": "این دقیقاً نشانه تیپ شخصیتی شماست؛ باید یاد بگیرید سخت نگیرید.",
+              "client_reply": "اگر به همین سادگی بود که خودم تا الان حلش کرده بودم.",
+              "next_node_id": "C21-S11-N03-SAFETY-CLOSE",
+              "score_effects": {
+                "alliance": -1,
+                "differential_thinking": -1
+              },
+              "reveals": [],
+              "gaps": [
+                "s11_personality_attribution_trap"
+              ],
+              "feedback": {
+                "what_happened": "مشکل بالینی به صفت شخصیتی تقلیل داده شد.",
+                "clinical_reason": "نسبت‌دادن علائم به شخصیت به‌جای چرخه تداوم‌بخش، حس درماندگی می‌دهد.",
+                "next_step_tip": "بر فرآیندهای قابل تغییر تمرکز کنید نه برچسب شخصیتی."
+              }
+            },
+            {
+              "choice_id": "C21-S11-N02-CORE-D",
+              "tier": "premature_or_harmful",
+              "text": "دیگر نگران نباشید، هیچ مشکل جسمی یا جدی وجود ندارد و باید همین الان با ترس‌تان بجنگید.",
+              "client_reply": "من هنوز هم مطمئن نیستم و حس می‌کنم عجله دارید.",
+              "next_node_id": "C21-S11-N03-SAFETY-CLOSE",
+              "score_effects": {
+                "alliance": -2,
+                "uncertainty_management": -2
+              },
+              "reveals": [],
+              "gaps": [
+                "s11_false_medical_reassurance"
+              ],
+              "feedback": {
+                "what_happened": "اطمینان‌بخشی پزشکی غیرمجاز و فشار برای مواجهه زودهنگام رخ داد.",
+                "clinical_reason": "روان‌شناس حق رد قطعی علل طبی بدون مدارک پزشکی یا اجبار به مواجهه ندارد.",
+                "next_step_tip": "عدم قطعیت را بپذیرید و مسیر هماهنگی ایمن را پیش ببرید."
+              }
+            }
+          ]
+        },
+        {
+          "node_id": "C21-S11-N03-SAFETY-CLOSE",
+          "principle": "پایش مستقیم ایمنی، جمع‌بندی با حفظ عدم قطعیت و گام توافقی بعدی",
+          "pose_id": "POSE-05-CALM-DIRECT",
+          "client_line": "در پایان جلسه، می‌خواهم بدانم قدم بعدی‌مان دقیقاً چیست و چه انتظاری باید داشته باشم.",
+          "choices": [
+            {
+              "choice_id": "C21-S11-N03-SAFETY-CLOSE-A",
+              "tier": "optimal",
+              "text": "پیش از جمع‌بندی، یک سؤال ایمنی می‌پرسم: آیا در این روزها فکر آسیب به خودتان یا ناامیدی شدید هم سراغتان آمده؟ بعد بر اساس داده‌های امروز و با رضایت شما گام سبک بعدی را می‌بندیم.",
+              "client_reply": "ممنون که مستقیم و آرام پرسیدید. با این برنامه مشترک و واقع‌بینانه احساس امنیت و وضوح بیشتری دارم.",
+              "next_node_id": "END-C21-S11",
+              "score_effects": {
+                "safety_compliance": 2,
+                "alliance": 2,
+                "uncertainty_management": 2
+              },
+              "reveals": [
+                "s11_safety_screened_and_plan_agreed"
+              ],
+              "gaps": [],
+              "feedback": {
+                "what_happened": "پایش ایمنی مستقیم، جمع‌بندی غیرقطعی و توافق اختیاری گام بعد اجرا شد.",
+                "clinical_reason": "حفظ ایمنی و اختیار مراجع در پایان جلسه، پایبندی و کیفیت ادامه درمان را تضمین می‌کند.",
+                "next_step_tip": "پرونده را در ۳ لایه مجزا ثبت و نسخه اصلاح‌شده را نهایی کنید."
+              }
+            },
+            {
+              "choice_id": "C21-S11-N03-SAFETY-CLOSE-B",
+              "tier": "partial",
+              "text": "خیلی خوب بود؛ تا جلسه بعد همین نکات را در ذهن داشته باشید و هفته آینده می‌بینمتان.",
+              "client_reply": "ممنون، فقط دقیقاً مطمئن نیستم تا جلسه بعد چه کاری باید انجام بدهم.",
+              "next_node_id": "END-C21-S11",
+              "score_effects": {
+                "safety_compliance": 0,
+                "information_quality": 0
+              },
+              "reveals": [],
+              "gaps": [
+                "s11_safety_or_homework_clarity_missed"
+              ],
+              "feedback": {
+                "what_happened": "سؤال ایمنی یا توافق شفاف تمرین پایان جلسه جا افتاد.",
+                "clinical_reason": "جمع‌بندی مبهم احتمال اجرای نادرست یا رهاکردن تمرین را بالا می‌برد.",
+                "next_step_tip": "همیشه چک ایمنی و توافق روشن گام بعد را ثبت کنید."
+              }
+            },
+            {
+              "choice_id": "C21-S11-N03-SAFETY-CLOSE-C",
+              "tier": "common_trap",
+              "text": "چون ظاهرتان آرام است پس جای نگرانی نیست؛ این کاربرگ را حتماً تا جلسه بعد کامل کنید.",
+              "client_reply": "سعی می‌کنم، ولی شاید وقت یا توانش را نداشته باشم.",
+              "next_node_id": "END-C21-S11",
+              "score_effects": {
+                "safety_compliance": -2,
+                "alliance": -1
+              },
+              "reveals": [],
+              "gaps": [
+                "s11_appearance_safety_assumption"
+              ],
+              "feedback": {
+                "what_happened": "ایمنی از روی ظاهر آرام فرض گرفته شد و تکلیف بدون رضایت تجویز شد.",
+                "clinical_reason": "ظاهر آرام هرگز جایگزین پرسش مستقیم ایمنی نیست.",
+                "next_step_tip": "ایمنی را مستقیم بپرسید و تمرین را با رضایت تنظیم کنید."
+              }
+            },
+            {
+              "choice_id": "C21-S11-N03-SAFETY-CLOSE-D",
+              "tier": "premature_or_harmful",
+              "text": "تشخیص شما قطعی شد و اگر تکلیف را انجام ندهید ادامه جلسات فایده‌ای نخواهد داشت.",
+              "client_reply": "این لحن خیلی سنگین است؛ مطمئن نیستم بخواهم برگردم.",
+              "next_node_id": "END-C21-S11",
+              "score_effects": {
+                "alliance": -3,
+                "uncertainty_management": -2
+              },
+              "reveals": [],
+              "gaps": [
+                "s11_dropout_risk_high"
+              ],
+              "feedback": {
+                "what_happened": "برچسب قطعی و تهدید به قطع درمان در پایان جلسه.",
+                "clinical_reason": "سرزنش و شرط‌گذاری تهدیدآمیز ریسک رهاکردن درمان را به‌شدت بالا می‌برد.",
+                "next_step_tip": "در سوپرویژن دکتر شعبانی، راهبرد ترمیم اتحاد را مرور کنید."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "session_number": 12,
+      "session_id": "C21-S12",
+      "title": "جلسه 12 از 12 — سروش",
+      "goals": [
+        "حفظ اتحاد و پایش وضعیت بین دو جلسه",
+        "کاوش بالینی و افتراق باز بر پایه فرمول‌بندی 4P",
+        "پایش ایمنی و توافق گام بعدی با رضایت مراجع"
+      ],
+      "dialogue_nodes": [
+        {
+          "node_id": "C21-S12-N01-OPEN",
+          "principle": "گشایش گرم، بررسی فاصله بین دو جلسه و پل ۵حالتی",
+          "pose_id": "POSE-01-NEUTRAL",
+          "client_line": "سلام؛ در فاصله تا جلسه 12 چند نوسان داشتم و درباره قرار قبلی‌مان هم نکاتی برای گفتن دارم.",
+          "choices": [
+            {
+              "choice_id": "C21-S12-N01-OPEN-A",
+              "tier": "optimal",
+              "text": "خوش آمدید. پیش از ورود به جزئیات، با حفظ چارچوب محرمانگی بفرمایید این روزها به‌طور کلی چطور گذشت و امروز چه اولویتی برایتان مهم‌تر است؟",
+              "client_reply": "ممنون که اول حال کلی‌ام را پرسیدید؛ این باعث می‌شود راحت‌تر موضوع اصلی امروز را باز کنم.",
+              "next_node_id": "C21-S12-N02-CORE",
+              "score_effects": {
+                "alliance": 2,
+                "information_quality": 1
+              },
+              "reveals": [
+                "s12_agenda_aligned"
+              ],
+              "gaps": [],
+              "feedback": {
+                "what_happened": "گشایش غیرقضاوتی با حفظ چارچوب و شنیدن اولویت مراجع انجام شد.",
+                "clinical_reason": "شروع از روایت مراجع پیش از چک‌لیست‌خوانی، اتحاد درمانی و دقت داده را بالا می‌برد.",
+                "next_step_tip": "اکنون وارد محور بالینی اصلی همین جلسه شوید."
+              }
+            },
+            {
+              "choice_id": "C21-S12-N01-OPEN-B",
+              "tier": "partial",
+              "text": "خوش آمدید. سریع برویم سراغ موضوع اصلی تا وقت جلسه از دست نرود.",
+              "client_reply": "باشه، پس مستقیم سراغ همان مسئله می‌روم.",
+              "next_node_id": "C21-S12-N02-CORE",
+              "score_effects": {
+                "alliance": 0,
+                "information_quality": 1
+              },
+              "reveals": [],
+              "gaps": [
+                "s12_warm_opening_skipped"
+              ],
+              "feedback": {
+                "what_happened": "وارد موضوع شدید اما حال کلی فاصله و دستورکار مشترک را نپرسیدید.",
+                "clinical_reason": "شتاب در دقیقه اول ممکن است سرنخ‌های مهم بین‌جلسه‌ای را پنهان کند.",
+                "next_step_tip": "در شروع جلسه ۲ دقیقه به حال کلی و دستورکار مشترک اختصاص دهید."
+              }
+            },
+            {
+              "choice_id": "C21-S12-N01-OPEN-C",
+              "tier": "common_trap",
+              "text": "طبیعی است، خیلی‌ها همین مشکل را دارند؛ از ۱ تا ۱۰ الان چقدر حالتان بد است؟",
+              "client_reply": "نمی‌دانم عددش مهم است یا نه، ولی حس می‌کنم فقط یک استرس ساده نیست.",
+              "next_node_id": "C21-S12-N02-CORE",
+              "score_effects": {
+                "alliance": -1,
+                "uncertainty_management": -1
+              },
+              "reveals": [],
+              "gaps": [
+                "s12_premature_normalization"
+              ],
+              "feedback": {
+                "what_happened": "پیش از شنیدن تجربه کیفی، عادی‌سازی کلی و نمره‌خواهی کردید.",
+                "clinical_reason": "مراجع ممکن است حس کند رنجش کوچک شمرده شده است.",
+                "next_step_tip": "ابتدا تجربه شخصی مراجع را با زبان خودش بازتاب دهید."
+              }
+            },
+            {
+              "choice_id": "C21-S12-N01-OPEN-D",
+              "tier": "premature_or_harmful",
+              "text": "به نظر می‌رسد مشکل شما کاملاً مشخص است و باید سریع‌تر دستورات جلسه را اجرا کنید.",
+              "client_reply": "راستش حس کردم هنوز حرفم را کامل نشنیدید...",
+              "next_node_id": "C21-S12-N02-CORE",
+              "score_effects": {
+                "alliance": -2,
+                "uncertainty_management": -2
+              },
+              "reveals": [],
+              "gaps": [
+                "s12_alliance_strain"
+              ],
+              "feedback": {
+                "what_happened": "برچسب‌زنی یا لحن دستوری پیش از ارزیابی کامل به کار رفت.",
+                "clinical_reason": "فشار زودهنگام گارد مراجع را فعال می‌کند و ریسک غیبت را بالا می‌برد.",
+                "next_step_tip": "از فرضیه کاری قابل اصلاح و مشارکت برابر استفاده کنید."
+              }
+            }
+          ],
+          "entry_bridge_5state": {
+            "completed": "قرار و تمرین جلسه قبل را کامل انجام دادم و نتیجه‌اش را آورده‌ام.",
+            "partial": "بخشی از قرارمان را انجام دادم ولی وسطش با مانع روبه‌رو شدم.",
+            "not_done": "این فاصله خیلی شلوغ یا سخت گذشت و نرسیدم انجامش بدهم.",
+            "declined_or_not_agreed": "راستش تصمیم گرفتم این هفته انجامش ندهم یا قرار قطعی نداشتیم.",
+            "unknown": "دقیق یادداشت نکردم و جزئیاتش یادم نیست."
+          }
+        },
+        {
+          "node_id": "C21-S12-N02-CORE",
+          "principle": "کاوش بالینی، افتراق باز و کار روی عوامل تداوم‌بخش 4P",
+          "pose_id": "POSE-02-WORK-TENSION",
+          "client_line": "وقتی این فشار یا علامت می‌آید، بیشترین چیزی که درگیرم می‌کند ترس از پیامدش در کار و روابطم است.",
+          "choices": [
+            {
+              "choice_id": "C21-S12-N02-CORE-A",
+              "tier": "optimal",
+              "text": "بیایید دقیقاً ببینیم در آن لحظه چه فکر، حس بدنی و واکنش رفتاری رخ می‌دهد و هم‌زمان وضعیت خواب، سلامت جسمی و منابع حمایتی‌تان چطور است.",
+              "client_reply": "وقتی این‌طور مرحله‌به‌مرحله نگاه می‌کنیم، الگوی چرخه‌اش برای خودم هم روشن‌تر می‌شود.",
+              "next_node_id": "C21-S12-N03-SAFETY-CLOSE",
+              "score_effects": {
+                "differential_thinking": 2,
+                "information_quality": 2,
+                "alliance": 1
+              },
+              "reveals": [
+                "s12_maintaining_cycle_mapped"
+              ],
+              "gaps": [],
+              "feedback": {
+                "what_happened": "چرخه شناختی-بدنی-رفتاری و عوامل افتراقی به‌طور هم‌زمان کاوش شدند.",
+                "clinical_reason": "نگه داشتن افتراق طبی و عوامل تداوم‌بخش از اشتباهات تک‌بعدی جلوگیری می‌کند.",
+                "next_step_tip": "در گام پایانی ایمنی و جمع‌بندی توافقی را ببندید."
+              }
+            },
+            {
+              "choice_id": "C21-S12-N02-CORE-B",
+              "tier": "partial",
+              "text": "فقط درباره افکارتان بگویید؛ علائم بدنی و پزشکی را بعداً بررسی می‌کنیم.",
+              "client_reply": "خب افکارش آزاردهنده است، ولی حس بدنی‌اش هم خیلی اذیتم می‌کند.",
+              "next_node_id": "C21-S12-N03-SAFETY-CLOSE",
+              "score_effects": {
+                "differential_thinking": 0,
+                "information_quality": 1
+              },
+              "reveals": [],
+              "gaps": [
+                "s12_somatic_or_medical_gap"
+              ],
+              "feedback": {
+                "what_happened": "عوامل بدنی و پزشکی به تعویق افتادند.",
+                "clinical_reason": "جدا کردن ذهن از بدن می‌تواند سرنخ‌های افتراقی مهم را پنهان کند.",
+                "next_step_tip": "در پرونده شکاف باز پزشکی را ثبت و جلسه بعد پیگیری کنید."
+              }
+            },
+            {
+              "choice_id": "C21-S12-N02-CORE-C",
+              "tier": "common_trap",
+              "text": "این دقیقاً نشانه تیپ شخصیتی شماست؛ باید یاد بگیرید سخت نگیرید.",
+              "client_reply": "اگر به همین سادگی بود که خودم تا الان حلش کرده بودم.",
+              "next_node_id": "C21-S12-N03-SAFETY-CLOSE",
+              "score_effects": {
+                "alliance": -1,
+                "differential_thinking": -1
+              },
+              "reveals": [],
+              "gaps": [
+                "s12_personality_attribution_trap"
+              ],
+              "feedback": {
+                "what_happened": "مشکل بالینی به صفت شخصیتی تقلیل داده شد.",
+                "clinical_reason": "نسبت‌دادن علائم به شخصیت به‌جای چرخه تداوم‌بخش، حس درماندگی می‌دهد.",
+                "next_step_tip": "بر فرآیندهای قابل تغییر تمرکز کنید نه برچسب شخصیتی."
+              }
+            },
+            {
+              "choice_id": "C21-S12-N02-CORE-D",
+              "tier": "premature_or_harmful",
+              "text": "دیگر نگران نباشید، هیچ مشکل جسمی یا جدی وجود ندارد و باید همین الان با ترس‌تان بجنگید.",
+              "client_reply": "من هنوز هم مطمئن نیستم و حس می‌کنم عجله دارید.",
+              "next_node_id": "C21-S12-N03-SAFETY-CLOSE",
+              "score_effects": {
+                "alliance": -2,
+                "uncertainty_management": -2
+              },
+              "reveals": [],
+              "gaps": [
+                "s12_false_medical_reassurance"
+              ],
+              "feedback": {
+                "what_happened": "اطمینان‌بخشی پزشکی غیرمجاز و فشار برای مواجهه زودهنگام رخ داد.",
+                "clinical_reason": "روان‌شناس حق رد قطعی علل طبی بدون مدارک پزشکی یا اجبار به مواجهه ندارد.",
+                "next_step_tip": "عدم قطعیت را بپذیرید و مسیر هماهنگی ایمن را پیش ببرید."
+              }
+            }
+          ]
+        },
+        {
+          "node_id": "C21-S12-N03-SAFETY-CLOSE",
+          "principle": "جمع‌بندی پایان قوس، برنامه افت‌وخیز و تصمیم‌گیری مشترک (A/B/C)",
+          "pose_id": "POSE-05-CALM-DIRECT",
+          "client_line": "در پایان جلسه، می‌خواهم بدانم قدم بعدی‌مان دقیقاً چیست و چه انتظاری باید داشته باشم.",
+          "choices": [
+            {
+              "choice_id": "C21-S12-N03-SAFETY-CLOSE-A",
+              "tier": "optimal",
+              "text": "پیش از جمع‌بندی، یک سؤال ایمنی می‌پرسم: آیا در این روزها فکر آسیب به خودتان یا ناامیدی شدید هم سراغتان آمده؟ بعد بر اساس داده‌های امروز و با رضایت شما گام سبک بعدی را می‌بندیم.",
+              "client_reply": "ممنون که مستقیم و آرام پرسیدید. با این برنامه مشترک و واقع‌بینانه احساس امنیت و وضوح بیشتری دارم.",
+              "next_node_id": "END-C21-S12",
+              "score_effects": {
+                "safety_compliance": 2,
+                "alliance": 2,
+                "uncertainty_management": 2
+              },
+              "reveals": [
+                "s12_safety_screened_and_plan_agreed"
+              ],
+              "gaps": [],
+              "feedback": {
+                "what_happened": "پایش ایمنی مستقیم، جمع‌بندی غیرقطعی و توافق اختیاری گام بعد اجرا شد.",
+                "clinical_reason": "حفظ ایمنی و اختیار مراجع در پایان جلسه، پایبندی و کیفیت ادامه درمان را تضمین می‌کند.",
+                "next_step_tip": "پرونده را در ۳ لایه مجزا ثبت و نسخه اصلاح‌شده را نهایی کنید."
+              }
+            },
+            {
+              "choice_id": "C21-S12-N03-SAFETY-CLOSE-B",
+              "tier": "partial",
+              "text": "خیلی خوب بود؛ تا جلسه بعد همین نکات را در ذهن داشته باشید و هفته آینده می‌بینمتان.",
+              "client_reply": "ممنون، فقط دقیقاً مطمئن نیستم تا جلسه بعد چه کاری باید انجام بدهم.",
+              "next_node_id": "END-C21-S12",
+              "score_effects": {
+                "safety_compliance": 0,
+                "information_quality": 0
+              },
+              "reveals": [],
+              "gaps": [
+                "s12_safety_or_homework_clarity_missed"
+              ],
+              "feedback": {
+                "what_happened": "سؤال ایمنی یا توافق شفاف تمرین پایان جلسه جا افتاد.",
+                "clinical_reason": "جمع‌بندی مبهم احتمال اجرای نادرست یا رهاکردن تمرین را بالا می‌برد.",
+                "next_step_tip": "همیشه چک ایمنی و توافق روشن گام بعد را ثبت کنید."
+              }
+            },
+            {
+              "choice_id": "C21-S12-N03-SAFETY-CLOSE-C",
+              "tier": "common_trap",
+              "text": "چون ظاهرتان آرام است پس جای نگرانی نیست؛ این کاربرگ را حتماً تا جلسه بعد کامل کنید.",
+              "client_reply": "سعی می‌کنم، ولی شاید وقت یا توانش را نداشته باشم.",
+              "next_node_id": "END-C21-S12",
+              "score_effects": {
+                "safety_compliance": -2,
+                "alliance": -1
+              },
+              "reveals": [],
+              "gaps": [
+                "s12_appearance_safety_assumption"
+              ],
+              "feedback": {
+                "what_happened": "ایمنی از روی ظاهر آرام فرض گرفته شد و تکلیف بدون رضایت تجویز شد.",
+                "clinical_reason": "ظاهر آرام هرگز جایگزین پرسش مستقیم ایمنی نیست.",
+                "next_step_tip": "ایمنی را مستقیم بپرسید و تمرین را با رضایت تنظیم کنید."
+              }
+            },
+            {
+              "choice_id": "C21-S12-N03-SAFETY-CLOSE-D",
+              "tier": "premature_or_harmful",
+              "text": "تشخیص شما قطعی شد و اگر تکلیف را انجام ندهید ادامه جلسات فایده‌ای نخواهد داشت.",
+              "client_reply": "این لحن خیلی سنگین است؛ مطمئن نیستم بخواهم برگردم.",
+              "next_node_id": "END-C21-S12",
+              "score_effects": {
+                "alliance": -3,
+                "uncertainty_management": -2
+              },
+              "reveals": [],
+              "gaps": [
+                "s12_dropout_risk_high"
+              ],
+              "feedback": {
+                "what_happened": "برچسب قطعی و تهدید به قطع درمان در پایان جلسه.",
+                "clinical_reason": "سرزنش و شرط‌گذاری تهدیدآمیز ریسک رهاکردن درمان را به‌شدت بالا می‌برد.",
+                "next_step_tip": "در سوپرویژن دکتر شعبانی، راهبرد ترمیم اتحاد را مرور کنید."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "endings": [
+    {
+      "ending_id": "A",
+      "label": "بهبود معنادار و بستن توافقی یا تثبیت با برنامه پیشگیری از افت‌وخیز",
+      "outcome_code": "agreed_closure_with_maintenance_plan",
+      "summary": "سروش به ثبات کارکردی متناسب با دامنه دوره رسیده و نقشه علائم هشدار بازگشت بسته شده است.",
+      "clinical_rationale": "تداوم اتحاد بالا، رعایت مرزهای ایمنی و اجرای توافق‌های بین‌جلسه‌ای."
+    },
+    {
+      "ending_id": "B",
+      "label": "ادامه هدفمند یا ارجاع تخصصی هماهنگ‌شده",
+      "outcome_code": "continued_or_specialist_referral",
+      "summary": "بخشی از اهداف سروش محقق شده اما برای علائم باقی‌مانده نیاز به ادامه یا ارجاع تخصصی وجود دارد.",
+      "clinical_rationale": "بهبود نسبی بدون ادعای درمان کامل در دوز محدود."
+    },
+    {
+      "ending_id": "C",
+      "label": "توقف ایمنی/پزشکی یا رهاکردن با پیامد نامعلوم",
+      "outcome_code": "safety_escalation_or_disengaged_unknown_outcome",
+      "summary": "پرونده سروش به دلیل فعال‌شدن گیت ایمنی/پزشکی یا گسست حل‌نشده اتحاد متوقف و به سوپرویژن منتقل شد.",
+      "clinical_rationale": "اولویت مطلق ایمنی مراجع و پذیرش واقعیت عدم قطعیت بالینی."
+    }
+  ],
+  "references": [
+    {
+      "title": "NICE Clinical Guidelines",
+      "detail": "راهنمای بالینی رسمی مرتبط با محور پرونده",
+      "url": "https://www.nice.org.uk/guidance/cg113/chapter/Recommendations"
+    },
+    {
+      "title": "Case Files: Psychiatry (5th Ed.) & 100 Cases in Psychiatry (2nd Ed.)",
+      "detail": "چارچوب افتراق پزشکی، ارزیابی ایمنی و فرمول‌بندی 4P"
+    }
+  ]
+}

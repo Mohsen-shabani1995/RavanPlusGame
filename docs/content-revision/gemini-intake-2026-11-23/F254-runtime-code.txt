@@ -1,0 +1,1443 @@
+Extracted runtime excerpt after embedded data. Source HTML hash in JSON-STATIC-AUDIT.json. Not executed.
+const SAVE_KEY = "ravanplus_full_save_v1";
+
+    const DEFAULT_STATE = {
+      view: "home",
+      activeTrack: "adult",
+      activeCaseId: "P1-NIL-01",
+      calendarChapterFilter: "all",
+      calendarSearch: "",
+      preSessionReviewed: false,
+      preSessionPriorities: ["", ""],
+      activeSessionIdx: 0,
+      sessionTurnIdx: 0,
+      hiddenQuality: 0,
+      sessionHistory: [],
+      frameSet: false,
+      assessmentStatus: "هنوز پیشنهاد نشده",
+      revealedFacts: [],
+      quickNotes: "",
+      paused: false,
+      clockMinutes: 585,
+      interviewStep: 0,
+      interviewDone: false,
+      chapter1Done: false,
+      soundEnabled: false,
+      postStep: 1,
+      rightTab: "notes",
+      completedCases: {}, // { caseId: { completedAt, priorities, notes, assessmentStatus, lastFeedback } }
+      learningLog: [], // [{ caseId, caseName, trackTitle, summary, what, reason, tip, timestamp }]
+      referralsSent: [],
+      selectedConsultTopic: 0,
+      clientPayments: {},
+      activeCampaigns: ["workshop_anxiety"],
+      invitedFriends: ["دکتر مریم رضایی (کارآموز ارشد)"],
+      storyTemplateIdx: 0
+    };
+
+    const state = JSON.parse(JSON.stringify(DEFAULT_STATE));
+
+    // ============== WEB AUDIO (SUBTLE SYNTHESIZED CLINIC SOUNDS) ==============
+    let audioCtx = null;
+    function playTone(freq, dur, type = "sine") {
+      if (!state.soundEnabled) return;
+      try {
+        if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        if (audioCtx.state === "suspended") audioCtx.resume();
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = type;
+        osc.frequency.value = freq;
+        gain.gain.setValueAtTime(0.03, audioCtx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + dur);
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        osc.start();
+        osc.stop(audioCtx.currentTime + dur);
+      } catch (e) {}
+    }
+
+    // ============== SAVE / LOAD ==============
+    function saveState(showNotify = false) {
+      try {
+        const toSave = {
+          activeTrack: state.activeTrack,
+          activeCaseId: state.activeCaseId,
+          interviewDone: state.interviewDone,
+          chapter1Done: state.chapter1Done,
+          soundEnabled: state.soundEnabled,
+          completedCases: state.completedCases,
+          learningLog: state.learningLog,
+          referralsSent: state.referralsSent,
+          clientPayments: state.clientPayments,
+          activeCampaigns: state.activeCampaigns,
+          invitedFriends: state.invitedFriends
+        };
+        localStorage.setItem(SAVE_KEY, JSON.stringify(toSave));
+        if (showNotify) showToast("پیشرفت بازی با موفقیت ذخیره شد.");
+      } catch (e) {
+        if (showNotify) showToast("ذخیره موقت در حافظه نشست انجام شد.");
+      }
+    }
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(SAVE_KEY);
+        if (!raw) return;
+        const parsed = JSON.parse(raw);
+        Object.assign(state, parsed);
+      } catch (e) {}
+    }
+
+    // ============== UTILITIES ==============
+    function toFa(n) {
+      return String(n).replace(/\d/g, d => "۰۱۲۳۴۵۶۷۸۹"[d]);
+    }
+
+    function getCase() {
+      const track = TRACKS[state.activeTrack] || TRACKS.adult;
+      const found = track.cases.find(c => c.id === state.activeCaseId) || track.cases[0];
+      if (found && !found.image.startsWith("data:") && ASSETS[found.image]) {
+        found.image = ASSETS[found.image];
+      }
+      return found;
+    }
+    function getSession(c) {
+      const sessList = c.sessions && c.sessions.length ? c.sessions : [{ sessionNumber: 1, title: c.sessionTitle, goals: c.priorities || [], turns: c.turns || [] }];
+      const idx = Math.min(state.activeSessionIdx || 0, sessList.length - 1);
+      return sessList[idx];
+    }
+
+    function formatClock(mins) {
+      const h = Math.floor(mins / 60) % 24;
+      const m = mins % 60;
+      return `${toFa(String(h).padStart(2, "0"))}:${toFa(String(m).padStart(2, "0"))}`;
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.remove("hidden");
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => el.classList.add("hidden"), 2600);
+    }
+
+    function showModal(title, bodyHtml, buttons) {
+      document.getElementById("modal-title").textContent = title;
+      document.getElementById("modal-body").innerHTML = bodyHtml;
+      const act = document.getElementById("modal-actions");
+      act.innerHTML = "";
+      buttons.forEach(b => {
+        const btn = document.createElement("button");
+        btn.className = b.cls || "px-4 py-2 rounded-lg text-xs font-semibold bg-sky-600 hover:bg-sky-500 text-white";
+        btn.textContent = b.label;
+        btn.addEventListener("click", () => {
+          document.getElementById("modal-overlay").classList.add("hidden");
+          if (b.onClick) b.onClick();
+        });
+        act.appendChild(btn);
+      });
+      document.getElementById("modal-overlay").classList.remove("hidden");
+    }
+
+    function updateChrome() {
+      const track = TRACKS[state.activeTrack];
+      const c = getCase();
+      const labels = {
+        home: "خانه کلینیک — انتخاب مسیر تخصصی (۸۵ کیس)",
+        calendar: `تقویم بالینی — ${track.title}`,
+        interview: "مصاحبه ورودی با دکتر محسن شعبانی (STG-04)",
+        pre_session: `مرور پرونده پیش از جلسه (بدون تایمر) — ${c.name}`,
+        session: `جلسه فعال: ${c.name}`,
+        post_session: `پایان جلسه — پرونده بالینی و سوپرویژن ${c.name}`,
+        clients: "دفترچه پرونده مراجعان (۸۵ کیس)",
+        supervisors: "اتاق سوپرویژن دکتر محسن شعبانی",
+        training: "آکادمی آموزش بالینی (فصل ۱ و منشورها)",
+        city: "نقشه کلینیک روان‌پلاس و مراکز ارجاع",
+        finance: "پذیرش سارا احمدی و عملیات کلینیک",
+        network: "شبکه همکاران و ارجاع بین‌رشته‌ای",
+        marketing: "تبلیغات اخلاقی و توسعه مراجعان کلینیک",
+        invite: "دعوت از همکاران و دوستان در روان‌پلاس",
+        story: "ساخت کارت استوری دستاورد (با حفظ محرمانگی)",
+        settings: "تنظیمات صدا، ذخیره و خروجی فایل"
+      };
+      document.getElementById("topbar-context").textContent = labels[state.view] || "روان‌پلاس";
+      document.getElementById("clock-pill").textContent = formatClock(state.clockMinutes);
+      document.getElementById("cal-badge").textContent = toFa(track.cases.length);
+      document.getElementById("rail-avatar").src = ASSETS.trainee;
+
+      const doneCount = Object.keys(state.completedCases).length;
+      document.getElementById("rail-progress").textContent = `${toFa(doneCount)} از ۸۵ کیس تکمیل‌شده`;
+
+      const tBadge = document.getElementById("training-badge");
+      if (state.chapter1Done) {
+        tBadge.textContent = "تکمیل‌شده";
+        tBadge.className = "text-[10px] px-1.5 py-0.5 rounded bg-emerald-500/20 text-emerald-300 border border-emerald-500/30";
+      } else {
+        tBadge.textContent = "فصل ۱";
+        tBadge.className = "text-[10px] px-1.5 py-0.5 rounded bg-amber-500/20 text-amber-300 border border-amber-500/30";
+      }
+
+      const soundBtn = document.getElementById("btn-sound-toggle");
+      soundBtn.textContent = state.soundEnabled ? "🔊 صدا روشن" : "🔇 صدا خاموش";
+
+      document.querySelectorAll(".nav-btn").forEach(btn => {
+        const active = btn.dataset.nav === state.view;
+        btn.className = active
+          ? "nav-btn w-full flex items-center justify-between px-3 py-2 rounded-lg text-sm font-medium bg-sky-500/15 text-sky-300 border border-sky-500/30"
+          : "nav-btn w-full flex items-center justify-between px-3 py-2 rounded-lg text-sm font-medium text-slate-300 hover:bg-slate-800/70";
+      });
+    }
+
+    function navigate(target) {
+      playTone(520, 0.05);
+      if (state.view === "session" && target !== "session") {
+        showModal("خروج از جلسه فعال", "شما در میانه یک جلسه فعال هستید. آیا مایلید جلسه را متوقف کرده و به بخش دیگری بروید؟", [
+          { label: "ماندن در جلسه", cls: "px-4 py-2 rounded-lg text-xs font-semibold bg-slate-700 text-white" },
+          { label: "خروج موقت", cls: "px-4 py-2 rounded-lg text-xs font-semibold bg-amber-600 text-white", onClick: () => { state.view = target; render(); } }
+        ]);
+        return;
+      }
+      state.view = target;
+      const rail = document.getElementById("left-rail");
+      if (window.innerWidth < 768) rail.classList.add("hidden");
+      render();
+    }
+
+    // ============== VIEWS ==============
+    function renderHome(root) {
+      const doneTotal = Object.keys(state.completedCases).length;
+      root.innerHTML = `
+        <div class="flex-1 overflow-y-auto p-5 md:p-6 space-y-6">
+          <div class="rounded-2xl overflow-hidden border border-slate-800 relative min-h-[210px] flex items-end p-6 room-backdrop" style="background-image: linear-gradient(to top, rgba(11,17,26,0.96), rgba(11,17,26,0.45)), url('${ASSETS.reception}');">
+            <div class="max-w-2xl space-y-2">
+              <div class="inline-flex items-center gap-2 text-xs px-2.5 py-1 rounded-full bg-sky-500/20 text-sky-300 border border-sky-400/30">
+                فاز ۱ تکمیل‌شده • ۸۵ کیس بالینی در ۳ مسیر • پیشرفت ذخیره: ${toFa(doneTotal)}/۸۵
+              </div>
+              <h1 class="text-2xl font-extrabold text-white">به کلینیک تخصصی روان‌پلاس خوش آمدید</h1>
+              <p class="text-xs md:text-sm text-slate-300 leading-relaxed">
+                این نسخه کامل وب شامل هر ۸۵ کیس فاز یک، سیستم ذخیره خودکار، مرور پرونده با دکمه تایید (بدون تایمر)، اتاق مصاحبه STG-04، فضای درمان بدون امتیازدهی عددی و سوپرویژن ۳لایه دکتر شعبانی است.
+              </p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+            ${Object.values(TRACKS).map(t => {
+              const isSelected = state.activeTrack === t.id;
+              const tDone = t.cases.filter(x => state.completedCases[x.id]).length;
+              return `
+                <div class="rounded-2xl p-5 bg-slate-950 border ${isSelected ? 'border-sky-500/60 ring-1 ring-sky-500/30' : 'border-slate-800'} flex flex-col justify-between gap-4">
+                  <div class="space-y-2">
+                    <div class="flex items-center justify-between">
+                      <span class="text-xs px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">${t.badge}</span>
+                      <span class="text-xs text-slate-400">تکمیل‌شده: ${toFa(tDone)} / ${toFa(t.cases.length)}</span>
+                    </div>
+                    <h2 class="text-lg font-bold text-white">${t.title}</h2>
+                    <p class="text-xs text-slate-400 leading-relaxed">${t.subtitle}</p>
+                  </div>
+                  <button data-select-track="${t.id}" class="w-full py-2.5 rounded-xl text-xs font-bold ${isSelected ? 'bg-sky-500 text-slate-950' : 'bg-slate-800 hover:bg-slate-700 text-white'} transition">
+                    ${isSelected ? 'مسیر فعال — ورود به تقویم ۸۵ کیس' : 'انتخاب این مسیر و ورود به تقویم'}
+                  </button>
+                </div>
+              `;
+            }).join("")}
+          </div>
+
+          <div class="rounded-2xl p-5 bg-slate-950 border border-slate-800 flex flex-col md:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-4">
+              <img src="${ASSETS.shabani}" alt="دکتر محسن شعبانی" class="w-14 h-14 rounded-2xl object-cover border border-amber-400/40" />
+              <div>
+                <div class="text-sm font-bold text-white">مصاحبه ورودی (STG-04) با دکتر محسن شعبانی</div>
+                <div class="text-xs text-slate-400 mt-0.5">پیش از ورود به تقویم روزانه، می‌توانید مصاحبه آشنایی با اصول کلینیک و فصل ۱ آموزش را تکمیل کنید.</div>
+              </div>
+            </div>
+            <div class="flex gap-2 shrink-0 flex-wrap">
+              <button id="btn-go-interview" class="px-4 py-2 rounded-lg text-xs font-semibold bg-amber-500/20 hover:bg-amber-500/30 text-amber-300 border border-amber-500/40">
+                ${state.interviewDone ? 'مرور مجدد مصاحبه STG-04' : 'شروع مصاحبه با دکتر شعبانی (STG-04)'}
+              </button>
+              <button id="btn-go-calendar" class="px-4 py-2 rounded-lg text-xs font-semibold bg-emerald-600 hover:bg-emerald-500 text-white">
+                رفتن به تقویم روزانه
+              </button>
+            </div>
+          </div>
+        </div>
+      `;
+
+      root.querySelectorAll("[data-select-track]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const tid = btn.dataset.selectTrack;
+          state.activeTrack = tid;
+          state.activeCaseId = TRACKS[tid].cases[0].id;
+          state.calendarChapterFilter = "all";
+          state.preSessionReviewed = false;
+          saveState();
+          state.view = "calendar";
+          render();
+        });
+      });
+      document.getElementById("btn-go-interview").addEventListener("click", () => {
+        state.interviewStep = 0;
+        state.view = "interview";
+        render();
+      });
+      document.getElementById("btn-go-calendar").addEventListener("click", () => {
+        state.view = "calendar";
+        render();
+      });
+    }
+
+    function renderInterview(root) {
+      const steps = [
+        {
+          q: "خوش آمدید به کلینیک روان‌پلاس. در رزومه‌تان دیدم تجربه کارآموزی داشته‌اید؛ اگر مراجعی در دقیقه ۵ جلسه اول بگوید «قبلاً دو جا رفتم و فقط کلیشه‌گویی شنیدم»، اولین واکنش شما چیست؟",
+          choices: [
+            { text: "ابتدا تجربه تلخ قبلی‌اش را اعتباربخشی می‌کنم، نصیحت نمی‌کنم و چارچوب امن جلسه را با هم روشن می‌کنیم.", note: "هم‌راستا با اتحاد درمانی و خط قرمز ضدکلیشه" },
+            { text: "سریع یک پرسشنامه تشخیصی می‌دهم تا نشان دهم اینجا علمی‌تر کار می‌کنیم.", note: "ریسک تکرار تجربه مکانیکی و افت اتحاد" }
+          ]
+        },
+        {
+          q: "بسیار خب. در کلینیک ما هیچ امتیاز عددی یا چراغ سبز و قرمزی وسط جلسه به شما نشان داده نمی‌شود تا تمرکزتان روی مراجع بماند. آماده شروع پرونده‌ها از تقویم کلینیک هستید؟",
+          choices: [
+            { text: "بله، با مرور پرونده پیش از ورود (با دکمه تایید و بدون عجله) و ثبت یادداشت بالینی شروع می‌کنم.", note: "تکمیل گام مصاحبه STG-04" }
+          ]
+        }
+      ];
+
+      if (state.interviewStep >= steps.length) {
+        state.interviewDone = true;
+        saveState();
+        root.innerHTML = `
+          <div class="flex-1 flex items-center justify-center p-6">
+            <div class="max-w-xl w-full rounded-2xl bg-slate-950 border border-slate-800 p-6 space-y-4">
+              <div class="flex items-center gap-3">
+                <img src="${ASSETS.shabani}" class="w-12 h-12 rounded-xl object-cover border border-amber-400/50" />
+                <div>
+                  <h2 class="text-base font-bold text-white">جمع‌بندی مصاحبه — دکتر محسن شعبانی</h2>
+                  <p class="text-xs text-slate-400">دفترچه یادگیری شما آماده ثبت بازخوردهای ۳لایه شد.</p>
+                </div>
+              </div>
+              <div class="p-4 rounded-xl bg-slate-900 border border-slate-800 text-xs space-y-2 leading-relaxed">
+                <div><strong class="text-emerald-300">نقطه قوت:</strong> اولویت‌دادن به شنیدن روایت مراجع پیش از اجرای ابزار.</div>
+                <div><strong class="text-amber-300">حوزه رشد:</strong> مدیریت سکوت و ریتم ۴۵ دقیقه‌ای در برخورد اول.</div>
+                <div><strong class="text-sky-300">گام بعدی:</strong> ورود به تقویم روزانه و مرور پرونده اولین مراجع (بدون تایمر و با دکمه ورود).</div>
+              </div>
+              <button id="btn-after-interview" class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-sm font-semibold">
+                ورود به تقویم کلینیک
+              </button>
+            </div>
+          </div>
+        `;
+        document.getElementById("btn-after-interview").addEventListener("click", () => {
+          state.view = "calendar";
+          render();
+        });
+        return;
+      }
+
+      const cur = steps[state.interviewStep];
+      root.innerHTML = `
+        <div class="flex-1 relative flex flex-col justify-between overflow-hidden">
+          <img src="${ASSETS.shabani}" alt="دکتر شعبانی" class="absolute inset-0 w-full h-full object-cover opacity-30" />
+          <div class="relative z-10 p-5 bg-gradient-to-b from-slate-950/90 to-transparent">
+            <span class="text-xs px-2.5 py-1 rounded-full bg-amber-500/20 text-amber-300 border border-amber-500/30">فضای مصاحبه ورودی (STG-04 — مجزا از اتاق درمان)</span>
+          </div>
+          <div class="relative z-10 p-6 bg-gradient-to-t from-slate-950 via-slate-950/95 to-transparent space-y-4 max-w-3xl mx-auto w-full">
+            <div class="p-4 rounded-2xl glass-panel space-y-2">
+              <div class="text-xs font-bold text-amber-300">دکتر محسن شعبانی</div>
+              <p class="text-sm text-white leading-relaxed">${cur.q}</p>
+            </div>
+            <div class="space-y-2">
+              ${cur.choices.map((ch, idx) => `
+                <button data-int-choice="${idx}" class="w-full text-right p-3.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 hover:border-sky-500/50 transition text-xs text-slate-200 leading-relaxed">
+                  ${ch.text}
+                </button>
+              `).join("")}
+            </div>
+          </div>
+        </div>
+      `;
+      root.querySelectorAll("[data-int-choice]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          playTone(620, 0.06);
+          state.interviewStep += 1;
+          render();
+        });
+      });
+    }
+
+    function renderCalendar(root) {
+      const track = TRACKS[state.activeTrack];
+      const chapters = [...new Set(track.cases.map(c => c.chapter))].sort((a, b) => a - b);
+      const q = state.calendarSearch.trim().toLowerCase();
+      const filtered = track.cases.filter(c => {
+        const chMatch = state.calendarChapterFilter === "all" || String(c.chapter) === String(state.calendarChapterFilter);
+        const qMatch = !q || c.name.toLowerCase().includes(q) || c.id.toLowerCase().includes(q) || c.sessionTitle.toLowerCase().includes(q);
+        return chMatch && qMatch;
+      });
+
+      root.innerHTML = `
+        <div class="flex-1 overflow-y-auto p-5 md:p-6 space-y-5">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h1 class="text-xl font-bold text-white">تقویم بالینی — مسیر ${track.title}</h1>
+              <p class="text-xs text-slate-400 mt-1">مطابق جریان واقعی کلینیک، ورود به اتاق درمان با مرور پرونده، ثبت ۲ اولویت و تایید با دکمه ورود (بدون تایمر) انجام می‌شود.</p>
+            </div>
+            <span class="text-xs px-3 py-1 rounded-lg bg-slate-800 text-slate-300 border border-slate-700">پذیرش (سارا احمدی): ${toFa(filtered.length)} نوبت قابل انتخاب</span>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2">
+            <input id="cal-search" type="text" value="${state.calendarSearch}" placeholder="جستجوی نام مراجع یا کد کیس (مثلاً CP-12 یا نیلوفر)..." class="flex-1 min-w-[220px] rounded-xl bg-slate-950 border border-slate-700 px-3 py-2 text-xs text-white focus:outline-none focus:border-sky-500" />
+            <select id="cal-chapter" class="rounded-xl bg-slate-950 border border-slate-700 px-3 py-2 text-xs text-slate-200 focus:outline-none focus:border-sky-500">
+              <option value="all" ${state.calendarChapterFilter === 'all' ? 'selected' : ''}>همه فصل‌ها (${toFa(chapters.length)} فصل)</option>
+              ${chapters.map(ch => `<option value="${ch}" ${String(state.calendarChapterFilter) === String(ch) ? 'selected' : ''}>فصل ${toFa(ch)}</option>`).join("")}
+            </select>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4">
+            ${filtered.map(c => {
+              const isDone = Boolean(state.completedCases[c.id]);
+              return `
+                <div class="rounded-2xl bg-slate-950 border ${isDone ? 'border-emerald-700/50' : 'border-slate-800'} p-4 flex flex-col justify-between gap-3">
+                  <div class="flex items-start gap-3">
+                    <img src="${ASSETS[c.image] || c.image}" alt="${c.name}" class="w-12 h-12 rounded-xl object-cover border border-slate-700 shrink-0" />
+                    <div class="min-w-0 flex-1">
+                      <div class="flex items-center justify-between gap-2">
+                        <span class="text-[11px] font-mono text-sky-400">${c.id}</span>
+                        <span class="text-[11px] px-2 py-0.5 rounded-full ${isDone ? 'bg-emerald-500/20 text-emerald-300' : 'bg-slate-800 text-slate-300'}">${isDone ? 'تکمیل‌شده ✓' : c.timeSlot}</span>
+                      </div>
+                      <h3 class="text-sm font-bold text-white mt-0.5 truncate">${c.name}</h3>
+                      <p class="text-[11px] text-slate-400 truncate">${c.age}</p>
+                    </div>
+                  </div>
+                  <div class="text-xs text-slate-300 leading-relaxed line-clamp-2">${curSess ? curSess.title : c.sessionTitle}</div>
+                  <button data-open-pre="${c.id}" class="w-full py-2 rounded-xl text-xs font-bold bg-sky-600 hover:bg-sky-500 text-white transition">
+                    بررسی پرونده پیش از جلسه ←
+                  </button>
+                </div>
+              `;
+            }).join("")}
+          </div>
+        </div>
+      `;
+
+      document.getElementById("cal-search").addEventListener("input", e => {
+        const pos = e.target.selectionStart;
+        state.calendarSearch = e.target.value;
+        render();
+        const inp = document.getElementById("cal-search");
+        if (inp) {
+          inp.focus();
+          try { inp.setSelectionRange(pos, pos); } catch (_) {}
+        }
+      });
+      document.getElementById("cal-chapter").addEventListener("change", e => {
+        state.calendarChapterFilter = e.target.value;
+        render();
+      });
+      root.querySelectorAll("[data-open-pre]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          playTone(540, 0.06);
+          state.activeCaseId = btn.dataset.openPre;
+          state.activeSessionIdx = 0;
+          state.preSessionReviewed = false;
+          state.view = "pre_session";
+          render();
+        });
+      });
+    }
+
+    function renderPreSession(root) {
+      const c = getCase();
+      root.innerHTML = `
+        <div class="flex-1 overflow-y-auto p-6 flex items-center justify-center">
+          <div class="max-w-2xl w-full rounded-2xl bg-slate-950 border border-slate-800 p-6 space-y-5">
+            <div class="flex items-center justify-between gap-4">
+              <div class="flex items-center gap-3">
+                <img src="${ASSETS[c.image] || c.image}" alt="${c.name}" class="w-14 h-14 rounded-2xl object-cover border border-slate-700" />
+                <div>
+                  <div class="text-xs text-sky-400 font-semibold">مرور پرونده پیش از ورود (بدون محدودیت زمانی) • ${c.id}</div>
+                  <h2 class="text-lg font-bold text-white">${c.name} — ${c.age}</h2>
+                </div>
+              </div>
+              <button id="btn-back-cal" class="px-3 py-1.5 rounded-lg text-xs bg-slate-800 text-slate-300 hover:bg-slate-700">بازگشت به تقویم</button>
+            </div>
+
+            <div class="p-4 rounded-xl bg-slate-900 border border-slate-800 space-y-2 text-xs leading-relaxed">
+              <div class="font-bold text-slate-200">خلاصه پرونده ارجاع (سارا احمدی — پذیرش):</div>
+              <p class="text-slate-300">${c.referral}</p>
+            </div>
+
+            <div class="space-y-3">
+              <div class="text-xs font-bold text-white">تعیین ۲ اولویت پیش از ورود به اتاق درمان (بدون تایمر؛ پس از آمادگی دکمه ورود را بزنید):</div>
+              <input id="prio-1" type="text" value="${c.priorities[0]}" class="w-full rounded-xl bg-slate-900 border border-slate-700 px-3 py-2 text-xs text-slate-200 focus:outline-none focus:border-sky-500" />
+              <input id="prio-2" type="text" value="${c.priorities[1]}" class="w-full rounded-xl bg-slate-900 border border-slate-700 px-3 py-2 text-xs text-slate-200 focus:outline-none focus:border-sky-500" />
+            </div>
+
+            <div class="space-y-2">
+              <div class="text-xs font-bold text-white">انتخاب جلسه (پیشنهاد کلینیک: شروع از جلسه ۱):</div>
+              <select id="pre-session-select" class="w-full rounded-xl bg-slate-900 border border-slate-700 px-3 py-2 text-xs text-slate-200">
+                ${(c.sessions || [{ sessionNumber: 1, title: c.sessionTitle }]).map((s, si) => `<option value="${si}" ${si === (state.activeSessionIdx || 0) ? 'selected' : ''}>جلسه ${toFa(s.sessionNumber || si + 1)} — ${s.title}</option>`).join("")}
+              </select>
+            </div>
+            <button id="btn-confirm-enter" class="w-full py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-sm font-bold shadow-lg transition">
+              تایید مطالعه پرونده و ورود به اتاق درمان ←
+            </button>
+          </div>
+        </div>
+      `;
+      document.getElementById("btn-back-cal").addEventListener("click", () => { state.view = "calendar"; render(); });
+      document.getElementById("pre-session-select").addEventListener("change", e => { state.activeSessionIdx = Number(e.target.value); });
+      document.getElementById("btn-confirm-enter").addEventListener("click", () => {
+        playTone(680, 0.08);
+        state.preSessionPriorities = [
+          document.getElementById("prio-1").value.trim() || c.priorities[0],
+          document.getElementById("prio-2").value.trim() || c.priorities[1]
+        ];
+        state.preSessionReviewed = true;
+        startSession();
+      });
+    }
+
+    function startSession() {
+      state.sessionTurnIdx = 0;
+      state.hiddenQuality = 0;
+      state.sessionHistory = [];
+      state.frameSet = false;
+      state.assessmentStatus = "هنوز پیشنهاد نشده";
+      state.revealedFacts = [];
+      state.quickNotes = "";
+      state.paused = false;
+      state.clockMinutes = 600;
+      state.rightTab = "notes";
+      state.view = "session";
+      render();
+    }
+
+    function renderSession(root) {
+      const c = getCase();
+      const curSess = getSession(c);
+      const curTurn = curSess.turns[state.sessionTurnIdx];
+      const finished = !curTurn;
+
+      root.innerHTML = `
+        <div class="flex-1 flex flex-col lg:flex-row overflow-hidden">
+          <!-- CENTER 3D THERAPY ROOM -->
+          <div class="flex-1 flex flex-col justify-between relative overflow-hidden bg-slate-950">
+            <img src="${ASSETS.therapyRoom}" alt="اتاق درمان سه‌بعدی" class="absolute inset-0 w-full h-full object-cover opacity-55" />
+            <div class="relative z-10 p-3 md:p-4 flex items-center justify-between bg-gradient-to-b from-slate-950/90 to-transparent">
+              <div class="flex items-center gap-3">
+                <img src="${ASSETS[c.image] || c.image}" alt="${c.name}" class="w-10 h-10 rounded-full object-cover border-2 border-sky-400/70" />
+                <div>
+                  <div class="text-xs font-bold text-white">${c.name}</div>
+                  <div class="text-[11px] text-slate-300">${curSess ? curSess.title : c.sessionTitle}</div>
+                </div>
+              </div>
+              <div class="flex items-center gap-2">
+                <button id="btn-pause" class="px-2.5 py-1 rounded-lg text-xs font-semibold ${state.paused ? 'bg-amber-500 text-slate-950' : 'bg-slate-900/90 text-slate-200 border border-slate-700'}">
+                  ${state.paused ? 'ادامه جلسه ▶' : 'وقفه ⏸'}
+                </button>
+              </div>
+            </div>
+
+            <!-- DIALOGUE & RESPONSE PANEL -->
+            <div class="relative z-10 p-4 space-y-3 bg-gradient-to-t from-slate-950 via-slate-950/95 to-transparent max-h-[68vh] overflow-y-auto">
+              ${state.paused ? `<div class="p-2.5 rounded-xl bg-amber-500/20 border border-amber-500/40 text-amber-200 text-xs text-center font-semibold">جلسه در حالت وقفه است — برای ادامه دکمه «ادامه جلسه ▶» را بزنید.</div>` : ''}
+              ${state.sessionHistory.map(h => `
+                <div class="text-[11px] text-slate-400 bg-slate-900/75 border border-slate-800 rounded-xl p-2.5">
+                  <span class="text-sky-300 font-semibold">شما:</span> ${h.choiceText}<br/>
+                  <span class="text-emerald-300 font-semibold">${c.name}:</span> ${h.reply}
+                </div>
+              `).join("")}
+
+              ${!finished ? `
+                <div class="p-4 rounded-2xl glass-panel space-y-2">
+                  <div class="flex items-center justify-between">
+                    <span class="text-xs font-bold text-sky-300">${curTurn.speaker}</span>
+                    <span class="text-[11px] text-slate-400">نوبت ${toFa(state.sessionTurnIdx + 1)} از ${toFa(curSess.turns.length)}</span>
+                  </div>
+                  <p class="text-xs md:text-sm text-white leading-relaxed">${curTurn.text}</p>
+                </div>
+
+                <div class="space-y-2">
+                  ${curTurn.options.map(opt => `
+                    <button data-choice-id="${opt.id}" ${state.paused ? 'disabled' : ''} class="w-full text-right p-3 rounded-xl bg-slate-900/95 hover:bg-slate-800 border border-slate-700 hover:border-sky-500/60 transition text-xs text-slate-100 leading-relaxed disabled:opacity-40">
+                      <span class="inline-block ml-1.5 font-bold text-sky-400">${opt.id})</span> ${opt.text}
+                    </button>
+                  `).join("")}
+                </div>
+
+                ${curTurn.allowFreeText ? `
+                  <div class="flex gap-2 pt-1">
+                    <input id="free-text-input" type="text" ${state.paused ? 'disabled' : ''} placeholder="یا پاسخ بالینی خودتان را بنویسید (Free Text)..." class="flex-1 rounded-xl bg-slate-900 border border-slate-700 px-3 py-2 text-xs text-white focus:outline-none focus:border-sky-500 disabled:opacity-40" />
+                    <button id="btn-send-free" ${state.paused ? 'disabled' : ''} class="px-4 py-2 rounded-xl bg-sky-600 hover:bg-sky-500 text-white text-xs font-bold disabled:opacity-40">ارسال پاسخ</button>
+                  </div>
+                ` : ''}
+              ` : `
+                <div class="p-4 rounded-2xl glass-panel space-y-3 text-center">
+                  <div class="text-sm font-bold text-emerald-300">نوبت‌های اصلی جلسه به پایان رسید</div>
+                  <p class="text-xs text-slate-300">می‌توانید جمع‌بندی نهایی را انجام داده و پرونده بالینی و بازخورد ۳لایه دکتر شعبانی را بررسی کنید.</p>
+                  <button id="btn-finish-session" class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold">
+                    پایان جلسه و ورود به بازخورد دکتر شعبانی ←
+                  </button>
+                </div>
+              `}
+            </div>
+          </div>
+
+          <!-- RIGHT WORKSPACE DRAWER -->
+          <aside class="w-full lg:w-88 xl:w-96 shrink-0 bg-slate-950 border-t lg:border-t-0 lg:border-r border-slate-800 flex flex-col max-h-[42vh] lg:max-h-full">
+            <div class="grid grid-cols-3 border-b border-slate-800 text-xs font-semibold">
+              <button data-rtab="notes" class="py-2.5 ${state.rightTab === 'notes' ? 'text-sky-300 border-b-2 border-sky-400 bg-slate-900/60' : 'text-slate-400'}">📝 یادداشت</button>
+              <button data-rtab="record" class="py-2.5 ${state.rightTab === 'record' ? 'text-sky-300 border-b-2 border-sky-400 bg-slate-900/60' : 'text-slate-400'}">📋 پرونده</button>
+              <button data-rtab="tools" class="py-2.5 ${state.rightTab === 'tools' ? 'text-sky-300 border-b-2 border-sky-400 bg-slate-900/60' : 'text-slate-400'}">🧭 ابزارها</button>
+            </div>
+            <div class="flex-1 overflow-y-auto p-4 space-y-3 text-xs">
+              ${renderRightTabContent(c)}
+            </div>
+          </aside>
+        </div>
+      `;
+
+      attachSessionEvents(c, curTurn);
+    }
+
+    function renderRightTabContent(c) {
+      if (state.rightTab === "notes") {
+        return `
+          <div class="space-y-3">
+            <div class="p-3 rounded-xl ${state.frameSet ? 'bg-emerald-950/40 border-emerald-700/40 text-emerald-300' : 'bg-amber-950/40 border-amber-700/40 text-amber-300'} border">
+              ${state.frameSet ? 'چارچوب محرمانگی تنظیم شده؛ ثبت یادداشت ایمن است.' : 'نکته: پس از روشن‌کردن چارچوب محرمانگی با مراجع، یادداشت بالینی خود را ثبت کنید.'}
+            </div>
+            <div>
+              <div class="font-bold text-slate-200 mb-1.5">اولویت‌های انتخاب‌شده شما:</div>
+              <ul class="list-disc pr-4 space-y-1 text-slate-400">
+                <li>${state.preSessionPriorities[0] || c.priorities[0]}</li>
+                <li>${state.preSessionPriorities[1] || c.priorities[1]}</li>
+              </ul>
+            </div>
+            <div>
+              <label class="block font-bold text-slate-200 mb-1.5">یادداشت سریع جلسه:</label>
+              <textarea id="quick-notes-box" rows="5" class="w-full rounded-xl bg-slate-900 border border-slate-700 p-2.5 text-xs text-white focus:outline-none focus:border-sky-500" placeholder="مشاهدات رفتاری، نشانه‌ها و نکات کلیدی را بنویسید...">${state.quickNotes}</textarea>
+            </div>
+          </div>
+        `;
+      }
+      if (state.rightTab === "record") {
+        return `
+          <div class="space-y-3">
+            <div class="font-bold text-white">نکات کشف‌شده در این جلسه (Client Clinical Record):</div>
+            ${state.revealedFacts.length ? `
+              <ul class="space-y-1.5">
+                ${state.revealedFacts.map(f => `<li class="p-2 rounded-lg bg-slate-900 border border-slate-800 text-emerald-300">✓ ${f}</li>`).join("")}
+              </ul>
+            ` : `<div class="text-slate-400">با گفت‌وگوی همدلانه و باز، اطلاعات پرونده مراجع در اینجا ثبت می‌شود.</div>`}
+            <div class="p-3 rounded-xl bg-slate-900 border border-slate-800">
+              <div class="font-bold text-slate-200 mb-1">ارجاع اولیه:</div>
+              <div class="text-slate-400">${c.referral}</div>
+            </div>
+          </div>
+        `;
+      }
+      const statuses = ["هنوز پیشنهاد نشده", "پیشنهاد شده با حق انتخاب مراجع", "به تعویق افتاد توسط مراجع", "تکمیل شد با رضایت"];
+      return `
+        <div class="space-y-3">
+          <div class="p-3 rounded-xl bg-slate-900 border border-slate-800 space-y-2">
+            <div class="font-bold text-white">وضعیت ابزار ارزیابی (GAD-7 / PHQ-9 / غربالگری):</div>
+            <div class="text-sky-300 font-semibold">${state.assessmentStatus}</div>
+            <div class="grid grid-cols-1 gap-1.5 pt-1">
+              ${statuses.map(st => `
+                <button data-set-assess="${st}" class="text-right px-2.5 py-1.5 rounded-lg text-[11px] border ${state.assessmentStatus === st ? 'bg-sky-500/20 border-sky-500/50 text-sky-200' : 'bg-slate-950 border-slate-800 text-slate-300 hover:bg-slate-800'}">${st}</button>
+              `).join("")}
+            </div>
+          </div>
+          <div class="p-3 rounded-xl bg-slate-900 border border-slate-800 text-slate-400 leading-relaxed">
+            قانون ضدگیمیفیکیشن: هیچ نمره خام یا هشدار قضاوتی حین جلسه نمایش داده نمی‌شود؛ بازخورد آموزشی پس از پایان جلسه در «دفترچه یادگیری» ارائه می‌گردد.
+          </div>
+        </div>
+      `;
+    }
+
+    function attachSessionEvents(c, curTurn) {
+      document.getElementById("btn-pause").addEventListener("click", () => {
+        state.paused = !state.paused;
+        render();
+      });
+
+      document.querySelectorAll("[data-rtab]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.rightTab = btn.dataset.rtab;
+          render();
+        });
+      });
+      document.querySelectorAll("[data-set-assess]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          playTone(540, 0.05);
+          state.assessmentStatus = btn.dataset.setAssess;
+          render();
+        });
+      });
+
+      const qBox = document.getElementById("quick-notes-box");
+      if (qBox) {
+        qBox.addEventListener("input", e => { state.quickNotes = e.target.value; });
+      }
+
+      document.querySelectorAll("[data-choice-id]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          playTone(580, 0.06);
+          const opt = curTurn.options.find(o => o.id === btn.dataset.choiceId);
+          if (!opt) return;
+          if (opt.effect === "frame_set") state.frameSet = true;
+          if (opt.tier === "optimal" || opt.effect === "alliance_good" || opt.effect === "frame_set") state.hiddenQuality += 1;
+          if (opt.tier === "harmful" || opt.effect === "alliance_drop") state.hiddenQuality -= 1;
+          if (opt.effect === "tool_offered") state.assessmentStatus = "پیشنهاد شده با حق انتخاب مراجع";
+          (opt.revealed || []).forEach(r => { if (!state.revealedFacts.includes(r)) state.revealedFacts.push(r); });
+          state.sessionHistory.push({
+            turn: state.sessionTurnIdx + 1,
+            choiceText: opt.text,
+            reply: opt.reply,
+            feedback: opt.feedback
+          });
+          state.clockMinutes += 12;
+          state.sessionTurnIdx += 1;
+          render();
+        });
+      });
+
+      const freeBtn = document.getElementById("btn-send-free");
+      if (freeBtn) {
+        freeBtn.addEventListener("click", () => {
+          const val = document.getElementById("free-text-input").value.trim();
+          if (!val) return;
+          playTone(610, 0.06);
+          state.sessionHistory.push({
+            turn: state.sessionTurnIdx + 1,
+            choiceText: val,
+            reply: "ممنونم که با دقت به حرف‌هایم گوش دادید و با زبان خودتان پاسخ دادید.",
+            feedback: {
+              what: "پاسخ باز و شخصی‌سازی‌شده درمانگر کارآموز (Free Text).",
+              reason: "در نسخه بالینی، بیان همدلانه و غیرکلیشه‌ای به اندازه محتوای علمی اهمیت دارد.",
+              tip: "همیشه وضوح مرز محرمانگی و اعتباربخشی هیجانی را در پاسخ آزاد حفظ کنید."
+            }
+          });
+          state.clockMinutes += 12;
+          state.sessionTurnIdx += 1;
+          render();
+        });
+      }
+
+      const finBtn = document.getElementById("btn-finish-session");
+      if (finBtn) {
+        finBtn.addEventListener("click", () => {
+          playTone(720, 0.12);
+          const lastFb = (state.sessionHistory[state.sessionHistory.length - 1] || {}).feedback || {
+            what: "تکمیل ساختار جلسه.",
+            reason: "حفظ چارچوب بدون قضاوت و شنیدن فعال.",
+            tip: "در جلسه بعدی اولویت‌ها را پیگیری کنید."
+          };
+          state.completedCases[c.id] = {
+            completedAt: new Date().toISOString(),
+            priorities: [...state.preSessionPriorities],
+            notes: state.quickNotes,
+            assessmentStatus: state.assessmentStatus,
+            lastFeedback: lastFb
+          };
+          const track = TRACKS[state.activeTrack];
+          state.learningLog.unshift({
+            caseId: c.id,
+            caseName: c.name,
+            trackTitle: track.title,
+            what: lastFb.what,
+            reason: lastFb.reason,
+            tip: lastFb.tip,
+            timestamp: new Date().toLocaleDateString("fa-IR")
+          });
+          saveState();
+          state.postStep = 1;
+          state.view = "post_session";
+          render();
+        });
+      }
+    }
+
+    function renderPostSession(root) {
+      const c = getCase();
+      const lastEntry = state.sessionHistory[state.sessionHistory.length - 1] || {};
+      const fb = lastEntry.feedback || {
+        what: "جمع‌بندی جلسه اول با حفظ چارچوب ایمن.",
+        reason: "رعایت اتحاد درمانی و پرهیز از برچسب‌زنی زودهنگام.",
+        tip: "در جلسه بعدی، اولویت‌های ثبت‌شده را پیگیری کنید."
+      };
+
+      root.innerHTML = `
+        <div class="flex-1 overflow-y-auto p-6 space-y-6">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <div class="text-xs text-emerald-400 font-semibold">پایان جلسه و ذخیره در پرونده • ${c.id}</div>
+              <h1 class="text-xl font-bold text-white">پرونده بالینی مراجع در برابر دفترچه یادگیری کارآموز</h1>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              ${(c.sessions && state.activeSessionIdx + 1 < c.sessions.length) ? `
+                <button id="btn-next-session" class="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold">
+                  ورود به جلسه بعدی (جلسه ${toFa(state.activeSessionIdx + 2)}) ←
+                </button>
+              ` : ''}
+              <button id="btn-post-cal" class="px-4 py-2 rounded-xl bg-sky-600 hover:bg-sky-500 text-white text-xs font-bold">
+                بازگشت به تقویم روزانه
+              </button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+            <div class="rounded-2xl bg-slate-950 border border-slate-800 p-5 space-y-4">
+              <div class="flex items-center justify-between">
+                <h2 class="text-base font-bold text-white">📋 پرونده بالینی مراجع (Client Clinical Record)</h2>
+                <span class="text-[11px] px-2 py-0.5 rounded bg-slate-800 text-slate-300">محرمانه کلینیک</span>
+              </div>
+              <div class="text-xs text-slate-400">این بخش فقط داده‌های بالینی و حرفه‌ای مراجع را نگه می‌دارد (بدون نمره کارآموز).</div>
+              <div class="p-3 rounded-xl bg-slate-900 border border-slate-800 text-xs space-y-1.5">
+                <div class="font-bold text-slate-200">حقایق ثبت‌شده جلسه:</div>
+                ${state.revealedFacts.length ? state.revealedFacts.map(f => `<div class="text-emerald-300">• ${f}</div>`).join("") : '<div class="text-slate-400">ثبت‌نشده</div>'}
+              </div>
+              <div class="p-3 rounded-xl bg-slate-900 border border-slate-800 text-xs space-y-1">
+                <div class="font-bold text-slate-200">یادداشت درمانگر:</div>
+                <div class="text-slate-300">${state.quickNotes || 'یادداشتی وارد نشد.'}</div>
+              </div>
+              <div class="p-3 rounded-xl bg-slate-900 border border-slate-800 text-xs">
+                <span class="font-bold text-slate-200">وضعیت ابزار ارزیابی:</span> <span class="text-sky-300">${state.assessmentStatus}</span>
+              </div>
+            </div>
+
+            <div class="rounded-2xl bg-slate-950 border border-amber-500/30 p-5 space-y-4">
+              <div class="flex items-center gap-3">
+                <img src="${ASSETS.shabani}" class="w-12 h-12 rounded-xl object-cover border border-amber-400/50" />
+                <div>
+                  <h2 class="text-base font-bold text-white">🎓 دفترچه یادگیری من (My Learning Log)</h2>
+                  <div class="text-xs text-amber-300">بازخورد ۳لایه دکتر محسن شعبانی (بدون امتیازدهی عددی)</div>
+                </div>
+              </div>
+              <div class="space-y-3 text-xs leading-relaxed max-h-[420px] overflow-y-auto">
+                ${(state.sessionHistory.length ? state.sessionHistory : [{ turn: 1, feedback: fb }]).map(item => `
+                  <div class="p-3 rounded-xl bg-slate-900 border border-slate-800 space-y-2">
+                    <div class="text-[11px] font-bold text-slate-400">نوبت ${toFa(item.turn)}</div>
+                    <div><span class="font-bold text-sky-300">لایه ۱ (مشاهده عینی):</span> <span class="text-slate-200">${item.feedback.what}</span></div>
+                    <div><span class="font-bold text-emerald-300">لایه ۲ (منطق بالینی):</span> <span class="text-slate-200">${item.feedback.reason}</span></div>
+                    <div><span class="font-bold text-amber-300">لایه ۳ (گام بعدی):</span> <span class="text-slate-200">${item.feedback.tip}</span></div>
+                  </div>
+                `).join("")}
+              </div>
+            </div>
+          </div>
+          ${(c.endings && c.endings.length && (!c.sessions || state.activeSessionIdx + 1 >= c.sessions.length)) ? (() => {
+            const eIdx = state.hiddenQuality >= 2 ? 0 : (state.hiddenQuality >= 0 ? 1 : 2);
+            const endObj = c.endings[eIdx] || c.endings[0];
+            return `
+              <div class="rounded-2xl bg-slate-950 border border-emerald-500/40 p-5 space-y-2">
+                <div class="text-xs text-emerald-400 font-bold">پایان مسیر پرونده (از میان پایان‌های سه‌گانه A/B/C)</div>
+                <div class="text-base font-bold text-white">${endObj.label}</div>
+                <p class="text-xs text-slate-300 leading-relaxed">${endObj.summary}</p>
+              </div>
+            `;
+          })() : ''}
+        </div>
+      `;
+
+      const nextBtn = document.getElementById("btn-next-session");
+      if (nextBtn) {
+        nextBtn.addEventListener("click", () => {
+          state.activeSessionIdx += 1;
+          state.view = "pre_session";
+          render();
+        });
+      }
+      document.getElementById("btn-post-cal").addEventListener("click", () => {
+        state.view = "calendar";
+        render();
+      });
+    }
+
+    function renderClients(root) {
+      const track = TRACKS[state.activeTrack];
+      root.innerHTML = `
+        <div class="flex-1 overflow-y-auto p-6 space-y-4">
+          <div class="flex items-center justify-between flex-wrap gap-2">
+            <h1 class="text-xl font-bold text-white">دفترچه پرونده مراجعان — ${track.title} (${toFa(track.cases.length)} پرونده)</h1>
+            <div class="flex gap-1.5">
+              ${Object.values(TRACKS).map(t => `
+                <button data-switch-track="${t.id}" class="px-3 py-1.5 rounded-lg text-xs font-semibold ${state.activeTrack === t.id ? 'bg-sky-600 text-white' : 'bg-slate-800 text-slate-300'}">${t.title}</button>
+              `).join("")}
+            </div>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4">
+            ${track.cases.map(c => {
+              const done = state.completedCases[c.id];
+              return `
+                <div class="p-4 rounded-2xl bg-slate-950 border ${done ? 'border-emerald-700/50' : 'border-slate-800'} space-y-2.5">
+                  <div class="flex items-center gap-3">
+                    <img src="${ASSETS[c.image] || c.image}" class="w-11 h-11 rounded-xl object-cover" />
+                    <div class="min-w-0">
+                      <div class="text-sm font-bold text-white truncate">${c.name} <span class="text-xs text-sky-400 font-mono">(${c.id})</span></div>
+                      <div class="text-[11px] text-slate-400 truncate">${c.age}</div>
+                    </div>
+                  </div>
+                  <p class="text-xs text-slate-300 leading-relaxed line-clamp-2">${c.referral}</p>
+                  <div class="flex items-center justify-between pt-1">
+                    <span class="text-[11px] ${done ? 'text-emerald-400' : 'text-slate-500'}">${done ? 'برگزار شده ✓' : 'در انتظار جلسه'}</span>
+                    <button data-open-pre-client="${c.id}" class="px-3 py-1.5 rounded-lg text-xs bg-slate-800 hover:bg-sky-600 text-white transition">ورود به پرونده</button>
+                  </div>
+                </div>
+              `;
+            }).join("")}
+          </div>
+        </div>
+      `;
+      root.querySelectorAll("[data-switch-track]").forEach(b => {
+        b.addEventListener("click", () => {
+          state.activeTrack = b.dataset.switchTrack;
+          state.activeCaseId = TRACKS[state.activeTrack].cases[0].id;
+          render();
+        });
+      });
+      root.querySelectorAll("[data-open-pre-client]").forEach(b => {
+        b.addEventListener("click", () => {
+          state.activeCaseId = b.dataset.openPreClient;
+          state.activeSessionIdx = 0;
+          state.view = "pre_session";
+          render();
+        });
+      });
+    }
+
+    function renderSupervisors(root) {
+      const topics = [
+        { q: "چرا در زوج‌درمانی با سوءاستفاده یا کنترل‌گری (NICE PH50) جلسه را دوپاره می‌کنیم؟", a: "دکتر شعبانی: وقتی نشانه کنترل یا ترس وجود دارد، گفت‌وگوی رو در رو امنیت شریک آسیب‌پذیر را به خطر می‌اندازد. باید در جلسه تکی ایمنی را ارزیابی کنیم و هرگز افشاگری قربانی را بدون طرح ایمنی به دیگری منتقل نکنیم." },
+        { q: "فرق Consent والد و Assent کودک/نوجوان چیست؟", a: "دکتر شعبانی: رضایت قانونی (Consent) از والد یا سرپرست گرفته می‌شود، اما همکاری درمانی بدون هم‌راهی و رضایت آگاهانه خود کودک یا نوجوان (Assent) شکل نمی‌گیرد و اجبار باعث گسست اتحاد می‌شود." },
+        { q: "اگر نوجوانی افکار آسیب به خود یا خودکشی (NICE NG134) مطرح کرد چه کنیم؟", a: "دکتر شعبانی: آرامش خود را حفظ کنید، ارزیابی فوری ریسک و طرح ایمنی انجام دهید و مرز محرمانگی را با شفافیت و همراهی خود نوجوان برای اطلاع‌رسانی ایمن به والدین یا اورژانس فعال کنید." },
+        { q: "چرا در بازی روان‌پلاس هنگام جلسه نمره یا رنگ قرمز و سبز نداریم؟", a: "دکتر شعبانی: نمره‌دهی لحظه‌ای ذهن درمانگر را از گوش‌دادن عمیق به سمت شکار امتیاز می‌برد. یادگیری بالینی واقعی پس از جلسه و در بازاندیشی ۳لایه اتفاق می‌افتد." }
+      ];
+      const cur = topics[state.selectedConsultTopic] || topics[0];
+      root.innerHTML = `
+        <div class="flex-1 overflow-y-auto p-6 space-y-6">
+          <div class="rounded-2xl bg-slate-950 border border-slate-800 p-5 flex flex-col md:flex-row items-center gap-5">
+            <img src="${ASSETS.shabani}" class="w-20 h-20 rounded-2xl object-cover border border-amber-400/50 shrink-0" />
+            <div class="space-y-1.5">
+              <div class="text-xs text-amber-300 font-semibold">سوپروایزر ارشد کلینیک روان‌پلاس</div>
+              <h1 class="text-xl font-bold text-white">اتاق سوپرویژن دکتر محسن شعبانی</h1>
+              <p class="text-xs text-slate-300 leading-relaxed">در این اتاق می‌توانید پرسش‌های اخلاقی و بالینی را با دکتر شعبانی مطرح کنید و آرشیو تمام بازخوردهای ۳لایه جلسات تکمیل‌شده خود را مرور نمایید.</p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+            <div class="rounded-2xl bg-slate-950 border border-slate-800 p-5 space-y-3">
+              <h2 class="text-sm font-bold text-white">مشاوره بالینی تعاملی با سوپروایزر</h2>
+              <div class="space-y-2">
+                ${topics.map((t, idx) => `
+                  <button data-consult="${idx}" class="w-full text-right p-3 rounded-xl text-xs border transition ${state.selectedConsultTopic === idx ? 'bg-amber-500/15 border-amber-500/50 text-amber-200' : 'bg-slate-900 border-slate-800 text-slate-300 hover:bg-slate-800'}">
+                    ${t.q}
+                  </button>
+                `).join("")}
+              </div>
+              <div class="p-4 rounded-xl bg-slate-900 border border-amber-500/30 text-xs text-slate-200 leading-relaxed">
+                ${cur.a}
+              </div>
+            </div>
+
+            <div class="rounded-2xl bg-slate-950 border border-slate-800 p-5 space-y-3">
+              <h2 class="text-sm font-bold text-white">آرشیو دفترچه یادگیری شما (${toFa(state.learningLog.length)} ثبت)</h2>
+              ${state.learningLog.length ? `
+                <div class="space-y-2.5 max-h-[340px] overflow-y-auto">
+                  ${state.learningLog.map(l => `
+                    <div class="p-3 rounded-xl bg-slate-900 border border-slate-800 text-xs space-y-1">
+                      <div class="flex items-center justify-between">
+                        <span class="font-bold text-sky-300">${l.caseName} (${l.caseId})</span>
+                        <span class="text-[10px] text-slate-500">${l.timestamp}</span>
+                      </div>
+                      <div class="text-slate-200"><strong>مشاهده:</strong> ${l.what}</div>
+                      <div class="text-amber-300"><strong>گام بعدی:</strong> ${l.tip}</div>
+                    </div>
+                  `).join("")}
+                </div>
+              ` : `<div class="p-4 rounded-xl bg-slate-900 border border-slate-800 text-xs text-slate-400">هنوز جلسه‌ای را به پایان نرسانده‌اید. پس از اتمام اولین جلسه، بازخورد ۳لایه دکتر شعبانی اینجا ذخیره می‌شود.</div>`}
+            </div>
+          </div>
+        </div>
+      `;
+      root.querySelectorAll("[data-consult]").forEach(b => {
+        b.addEventListener("click", () => {
+          playTone(540, 0.05);
+          state.selectedConsultTopic = Number(b.dataset.consult);
+          render();
+        });
+      });
+    }
+
+    function renderTraining(root) {
+      const modules = [
+        { title: "منشور ضدگیمیفیکیشن و اتحاد درمانی", desc: "تمرکز کامل روی تجربه انسانی مراجع بدون نمره لحظه‌ای، همراه با اعتباربخشی هیجانی و تعلیق قضاوت." },
+        { title: "فرمول‌بندی ۴P و چارچوب محرمانگی", desc: "تفکیک عوامل مستعدکننده، شتاب‌دهنده، تداوم‌بخش و محافظتی؛ بیان شفاف استثنای خطر فوری جانی." },
+        { title: "اصول زوج‌درمانی گاتمن، EFT و CBCT", desc: "پرهیز از مثلث‌سازی، شناخت چهار سوار سرنوشت، ارزیابی ایمنی NICE PH50 و مشاوره تردید (Discernment)." },
+        { title: "اصول کودک و نوجوان (NG76 / NG87 / NG134)", desc: "Consent vs Assent، غربالگری خواب و پزشکی پیش از برچسب ADHD، ممنوعیت برچسب اختلال شخصیت زیر ۱۸ سال و رضایت کتبی مدرسه." }
+      ];
+      root.innerHTML = `
+        <div class="flex-1 overflow-y-auto p-6 space-y-5">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h1 class="text-xl font-bold text-white">آکادمی آموزش تخصصی کلینیک (فصل ۱)</h1>
+              <p class="text-xs text-slate-400 mt-1">مرور منشورهای بالینی پیش از کار با پرونده‌های پیشرفته</p>
+            </div>
+            <button id="btn-toggle-ch1" class="px-4 py-2 rounded-xl text-xs font-bold ${state.chapter1Done ? 'bg-emerald-600 text-white' : 'bg-amber-500 text-slate-950'}">
+              ${state.chapter1Done ? 'آموزش فصل ۱ تکمیل شد ✓' : 'ثبت اتمام مطالعه فصل ۱'}
+            </button>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            ${modules.map((m, i) => `
+              <div class="p-4 rounded-2xl bg-slate-950 border border-slate-800 space-y-2">
+                <div class="text-xs text-sky-400 font-bold">ماژول ${toFa(i + 1)}</div>
+                <div class="text-sm font-bold text-white">${m.title}</div>
+                <p class="text-xs text-slate-300 leading-relaxed">${m.desc}</p>
+              </div>
+            `).join("")}
+          </div>
+        </div>
+      `;
+      document.getElementById("btn-toggle-ch1").addEventListener("click", () => {
+        playTone(660, 0.08);
+        state.chapter1Done = !state.chapter1Done;
+        saveState(true);
+        render();
+      });
+    }
+
+    function renderCity(root) {
+      const places = [
+        { name: "پذیرش کلینیک (سارا احمدی)", role: "مدیریت نوبت‌دهی و ارجاع اولیه", nav: "finance" },
+        { name: "اتاق مصاحبه STG-04", role: "مصاحبه ورودی با دکتر شعبانی", nav: "interview" },
+        { name: "اتاق درمان ۳بعدی", role: "برگزاری جلسات فردی، زوج و کودک", nav: "calendar" },
+        { name: "دفتر سوپرویژن دکتر شعبانی", role: "بازخورد ۳لایه و مشاوره اخلاقی", nav: "supervisors" },
+        { name: "بخش ارجاع پزشکی و روان‌پزشکی", role: "غربالگری خواب، تیروئید، شنوایی/بینایی و دارو", nav: "network" },
+        { name: "خدمات حمایت اجتماعی و قانونی", role: "پروتکل ایمنی NICE PH50 و NICE NG76", nav: "network" }
+      ];
+      root.innerHTML = `
+        <div class="flex-1 overflow-y-auto p-6 space-y-4">
+          <h1 class="text-xl font-bold text-white">نقشه کلینیک روان‌پلاس و شبکه خدمات شهر</h1>
+          <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4">
+            ${places.map(p => `
+              <div class="p-4 rounded-2xl bg-slate-950 border border-slate-800 flex flex-col justify-between gap-3">
+                <div>
+                  <div class="text-sm font-bold text-white">${p.name}</div>
+                  <div class="text-xs text-slate-400 mt-1">${p.role}</div>
+                </div>
+                <button data-city-nav="${p.nav}" class="px-3 py-2 rounded-lg text-xs font-semibold bg-slate-800 hover:bg-sky-600 text-white transition">ورود به بخش ←</button>
+              </div>
+            `).join("")}
+          </div>
+        </div>
+      `;
+      root.querySelectorAll("[data-city-nav]").forEach(b => {
+        b.addEventListener("click", () => navigate(b.dataset.cityNav));
+      });
+    }
+
+    function renderFinance(root) {
+      const allCases = [...TRACKS.adult.cases, ...TRACKS.couples.cases, ...TRACKS.child.cases];
+      const settledIds = Object.keys(state.clientPayments).filter(k => state.clientPayments[k] === "settled");
+      const totalSettled = settledIds.length * 650000;
+      const clinicShare = Math.round(totalSettled * 0.30);
+      const therapistShare = totalSettled - clinicShare;
+      const activeList = allCases.slice(0, 18);
+      root.innerHTML = `
+        <div class="flex-1 overflow-y-auto p-6 space-y-5">
+          <div class="rounded-2xl bg-slate-950 border border-slate-800 p-5 flex items-center gap-4">
+            <img src="${ASSETS.sara}" class="w-14 h-14 rounded-2xl object-cover border border-sky-400/40" />
+            <div>
+              <h1 class="text-lg font-bold text-white">بخش مالی مراجع و تسویه کلینیک — سارا احمدی</h1>
+              <p class="text-xs text-slate-400 mt-0.5">مدیریت تعرفه مصوب جلسات، وضعیت پرداخت مراجعان و سهم درمانگر/کلینیک (۶۵۰٬۰۰۰ تومان تعرفه پایه)</p>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div class="p-4 rounded-2xl bg-slate-950 border border-slate-800">
+              <div class="text-xs text-slate-400">مجموع تسویه‌شده مراجعان</div>
+              <div class="text-xl font-extrabold text-emerald-400 mt-1">${toFa(totalSettled.toLocaleString())} تومان</div>
+            </div>
+            <div class="p-4 rounded-2xl bg-slate-950 border border-slate-800">
+              <div class="text-xs text-slate-400">سهم درمانگر (۷۰٪)</div>
+              <div class="text-xl font-extrabold text-sky-400 mt-1">${toFa(therapistShare.toLocaleString())} تومان</div>
+            </div>
+            <div class="p-4 rounded-2xl bg-slate-950 border border-slate-800">
+              <div class="text-xs text-slate-400">سهم کلینیک روان‌پلاس (۳۰٪)</div>
+              <div class="text-xl font-extrabold text-amber-300 mt-1">${toFa(clinicShare.toLocaleString())} تومان</div>
+            </div>
+          </div>
+          <div class="rounded-2xl bg-slate-950 border border-slate-800 overflow-hidden">
+            <div class="p-4 border-b border-slate-800 text-sm font-bold text-white">دفتر مالی مراجعان</div>
+            <div class="divide-y divide-slate-800">
+              ${activeList.map(c => {
+                const isSettled = state.clientPayments[c.id] === "settled";
+                const isDone = Boolean(state.completedCases[c.id]);
+                return `
+                  <div class="p-3.5 flex flex-wrap items-center justify-between gap-3 text-xs">
+                    <div class="flex items-center gap-3">
+                      <img src="${ASSETS[c.image] || c.image}" class="w-9 h-9 rounded-lg object-cover" />
+                      <div>
+                        <div class="font-bold text-white">${c.name} <span class="text-[10px] text-sky-400 font-mono">(${c.id})</span></div>
+                        <div class="text-[11px] text-slate-400">${isDone ? 'جلسه برگزارشده' : 'نوبت رزروشده'} • تعرفه: ۶۵۰٬۰۰۰ تومان</div>
+                      </div>
+                    </div>
+                    <button data-pay-case="${c.id}" class="px-3 py-1.5 rounded-lg font-semibold ${isSettled ? 'bg-emerald-600/20 text-emerald-300 border border-emerald-600/40' : 'bg-sky-600 hover:bg-sky-500 text-white'}">
+                      ${isSettled ? 'تسویه ثبت شد ✓' : 'ثبت پرداخت مراجع'}
+                    </button>
+                  </div>
+                `;
+              }).join("")}
+            </div>
+          </div>
+        </div>
+      `;
+      root.querySelectorAll("[data-pay-case]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          playTone(620, 0.06);
+          const cid = btn.dataset.payCase;
+          state.clientPayments[cid] = state.clientPayments[cid] === "settled" ? "pending" : "settled";
+          saveState(true);
+          render();
+        });
+      });
+    }
+
+    function renderNetwork(root) {
+      const partners = [
+        { id: "psych", img: ASSETS.psychiatrist, name: "دکتر کامران — روان‌پزشک همکار", desc: "ارجاع دارودرمانی و افتراق دوقطبی یا افکار خودکشی حاد" },
+        { id: "ped", img: ASSETS.pediatrician, name: "دکتر رضایی — متخصص اطفال و نورولوژی", desc: "غربالگری خواب، تیروئید، بینایی و شنوایی پیش از برچسب ADHD" },
+        { id: "school", img: ASSETS.school_counselor, name: "خانم نادری — مشاور مدرسه (فقط با رضایت کتبی والدین)", desc: "هماهنگی آموزشی مطابق قانون اخلاقی کودک و نوجوان" },
+        { id: "social", img: ASSETS.social_worker, name: "خانم فرهمند — مددکار و اورژانس اجتماعی", desc: "پروتکل گزارش‌دهی اجباری NICE NG76 و حمایت خشونت خانگی PH50" }
+      ];
+      root.innerHTML = `
+        <div class="flex-1 overflow-y-auto p-6 space-y-4">
+          <h1 class="text-xl font-bold text-white">شبکه همکاران و ارجاع بین‌رشته‌ای</h1>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            ${partners.map(p => {
+              const sent = state.referralsSent.includes(p.id);
+              return `
+                <div class="p-4 rounded-2xl bg-slate-950 border border-slate-800 space-y-3">
+                  <div class="flex items-center gap-3">
+                    <img src="${p.img}" class="w-12 h-12 rounded-xl object-cover border border-slate-700" />
+                    <div class="text-sm font-bold text-white">${p.name}</div>
+                  </div>
+                  <p class="text-xs text-slate-400">${p.desc}</p>
+                  <button data-ref-id="${p.id}" class="px-3 py-1.5 rounded-lg text-xs font-semibold ${sent ? 'bg-emerald-600 text-white' : 'bg-slate-800 hover:bg-sky-600 text-white'}">
+                    ${sent ? 'نامه ارجاع آماده است ✓' : 'ثبت آمادگی ارجاع'}
+                  </button>
+                </div>
+              `;
+            }).join("")}
+          </div>
+        </div>
+      `;
+      root.querySelectorAll("[data-ref-id]").forEach(b => {
+        b.addEventListener("click", () => {
+          const id = b.dataset.refId;
+          if (!state.referralsSent.includes(id)) state.referralsSent.push(id);
+          saveState(true);
+          render();
+        });
+      });
+    }
+
+    function renderSettings(root) {
+      root.innerHTML = `
+        <div class="flex-1 overflow-y-auto p-6 space-y-5 max-w-3xl">
+          <h1 class="text-xl font-bold text-white">تنظیمات صدا، ذخیره و پشتیبان‌گیری</h1>
+
+          <div class="p-5 rounded-2xl bg-slate-950 border border-slate-800 space-y-4 text-xs">
+            <div class="flex items-center justify-between">
+              <div>
+                <div class="text-sm font-bold text-white">صداهای محیطی کلینیک (Web Audio)</div>
+                <div class="text-slate-400 mt-0.5">افکت صوتی ملایم هنگام انتخاب گزینه‌ها و شروع جلسه</div>
+              </div>
+              <button id="btn-set-sound" class="px-4 py-2 rounded-lg font-bold ${state.soundEnabled ? 'bg-emerald-600 text-white' : 'bg-slate-800 text-slate-300'}">
+                ${state.soundEnabled ? 'روشن' : 'خاموش'}
+              </button>
+            </div>
+
+            <div class="pt-3 border-t border-slate-800 flex flex-wrap gap-2">
+              <button id="btn-export-save" class="px-4 py-2 rounded-lg font-semibold bg-sky-600 hover:bg-sky-500 text-white">دانلود فایل ذخیره (JSON)</button>
+              <label class="px-4 py-2 rounded-lg font-semibold bg-slate-800 hover:bg-slate-700 text-slate-200 cursor-pointer">
+                بارگذاری فایل ذخیره
+                <input id="input-import-save" type="file" accept=".json" class="hidden" />
+              </label>
+              <button id="btn-reset-save" class="px-4 py-2 rounded-lg font-semibold bg-rose-900/60 hover:bg-rose-800 text-rose-200 border border-rose-700/50">پاک‌کردن پیشرفت</button>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-amber-950/30 border border-amber-700/40 text-xs text-amber-200 leading-relaxed">
+            <strong>وضعیت ایمنی بالینی:</strong> <code>clinical_release_allowed: false</code> — این نسخه برای آموزش و پیش‌نمایش شبیه‌سازی طراحی شده و پیش از انتشار بالینی عمومی نیازمند ممیزی تخصصی مستقل است.
+          </div>
+        </div>
+      `;
+
+      document.getElementById("btn-set-sound").addEventListener("click", () => {
+        state.soundEnabled = !state.soundEnabled;
+        if (state.soundEnabled) playTone(640, 0.08);
+        saveState();
+        render();
+      });
+
+      document.getElementById("btn-export-save").addEventListener("click", () => {
+        const dataStr = "data:text/json;charset=utf-8," + encodeURIComponent(JSON.stringify({
+          activeTrack: state.activeTrack,
+          completedCases: state.completedCases,
+          learningLog: state.learningLog,
+          chapter1Done: state.chapter1Done,
+          interviewDone: state.interviewDone
+        }, null, 2));
+        const a = document.createElement("a");
+        a.href = dataStr;
+        a.download = "ravanplus-save.json";
+        a.click();
+      });
+
+      document.getElementById("input-import-save").addEventListener("change", e => {
+        const file = e.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = ev => {
+          try {
+            const parsed = JSON.parse(ev.target.result);
+            Object.assign(state, parsed);
+            saveState(true);
+            render();
+          } catch (err) {
+            showToast("فایل ذخیره معتبر نبود.");
+          }
+        };
+        reader.readAsText(file);
+      });
+
+      document.getElementById("btn-reset-save").addEventListener("click", () => {
+        showModal("بازنشانی کامل پیشرفت", "آیا مطمئن هستید که می‌خواهید تمام جلسات تکمیل‌شده و دفترچه یادگیری را پاک کنید؟", [
+          { label: "انصراف", cls: "px-4 py-2 rounded-lg text-xs font-semibold bg-slate-700 text-white" },
+          { label: "بله، پاک شود", cls: "px-4 py-2 rounded-lg text-xs font-semibold bg-rose-600 text-white", onClick: () => {
+            Object.assign(state, JSON.parse(JSON.stringify(DEFAULT_STATE)));
+            saveState(true);
+            render();
+          }}
+        ]);
+      });
+    }
+
+
+    function renderMarketing(root) {
+      const campaigns = [
+        { id: "workshop_anxiety", title: "وبینار رایگان مدیریت اضطراب شغلی", audience: "مراجعان فردی بزرگسال", reach: "۱٬۲۴۰ بازدید اخلاقی" },
+        { id: "premarital_guide", title: "معرفی پکیج مشاوره پیش از ازدواج و گاتمن", audience: "زوج‌های جوان", reach: "۸۶۰ بازدید هدفمند" },
+        { id: "parent_sleep", title: "کمپین آگاهی‌بخشی خواب کودک و افتراق از ADHD", audience: "والدین و مدارس", reach: "۱٬۵۲۰ والد آگاه" }
+      ];
+      root.innerHTML = `
+        <div class="flex-1 overflow-y-auto p-6 space-y-5">
+          <div>
+            <h1 class="text-xl font-bold text-white">تبلیغات اخلاقی و توسعه کلینیک</h1>
+            <p class="text-xs text-slate-400 mt-1">معرفی خدمات روان‌شناسی بدون تبلیغات فریبنده، بدون وعده درمان قطعی و با حفظ شأن حرفه‌ای</p>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            ${campaigns.map(cp => {
+              const active = state.activeCampaigns.includes(cp.id);
+              return `
+                <div class="p-4 rounded-2xl bg-slate-950 border ${active ? 'border-emerald-600/50' : 'border-slate-800'} flex flex-col justify-between gap-3">
+                  <div class="space-y-1.5">
+                    <span class="text-[11px] px-2 py-0.5 rounded bg-slate-800 text-sky-300">${cp.audience}</span>
+                    <div class="text-sm font-bold text-white pt-1">${cp.title}</div>
+                    <div class="text-xs text-slate-400">بازخورد: ${cp.reach}</div>
+                  </div>
+                  <button data-camp-id="${cp.id}" class="py-2 rounded-xl text-xs font-bold ${active ? 'bg-emerald-600 text-white' : 'bg-slate-800 hover:bg-sky-600 text-slate-200'}">
+                    ${active ? 'کمپین فعال است ✓' : 'فعال‌سازی کمپین اخلاقی'}
+                  </button>
+                </div>
+              `;
+            }).join("")}
+          </div>
+        </div>
+      `;
+      root.querySelectorAll("[data-camp-id]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          playTone(580, 0.06);
+          const id = btn.dataset.campId;
+          if (state.activeCampaigns.includes(id)) {
+            state.activeCampaigns = state.activeCampaigns.filter(x => x !== id);
+          } else {
+            state.activeCampaigns.push(id);
+          }
+          saveState(true);
+          render();
+        });
+      });
+    }
+
+    function renderInvite(root) {
+      const inviteCode = "RAVANPLUS-CLINIC-2026";
+      root.innerHTML = `
+        <div class="flex-1 overflow-y-auto p-6 space-y-5 max-w-3xl">
+          <h1 class="text-xl font-bold text-white">دعوت از دوستان و همکاران روان‌شناس</h1>
+          <div class="p-5 rounded-2xl bg-slate-950 border border-slate-800 space-y-4">
+            <p class="text-xs text-slate-300 leading-relaxed">کد دعوت زیر را برای دانشجویان و همکاران بفرستید تا به شبیه‌ساز بالینی روان‌پلاس بپیوندند و مسیرهای ۸۵گانه را تمرین کنند:</p>
+            <div class="flex flex-wrap items-center gap-2">
+              <input id="invite-code-box" readonly value="${inviteCode}" class="flex-1 rounded-xl bg-slate-900 border border-slate-700 px-3 py-2 text-xs font-mono text-sky-300" />
+              <button id="btn-copy-invite" class="px-4 py-2 rounded-xl bg-sky-600 hover:bg-sky-500 text-white text-xs font-bold">کپی کد دعوت</button>
+            </div>
+            <div class="flex gap-2 pt-1">
+              <input id="friend-name-input" type="text" placeholder="نام همکار یا دوست برای ثبت دعوت..." class="flex-1 rounded-xl bg-slate-900 border border-slate-700 px-3 py-2 text-xs text-white" />
+              <button id="btn-add-friend" class="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold">ارسال دعوت‌نامه</button>
+            </div>
+          </div>
+          <div class="p-4 rounded-2xl bg-slate-950 border border-slate-800 space-y-2">
+            <div class="text-xs font-bold text-white">دوستان دعوت‌شده (${toFa(state.invitedFriends.length)} نفر):</div>
+            <ul class="space-y-1 text-xs text-emerald-300">
+              ${state.invitedFriends.map(f => `<li>• ${f}</li>`).join("")}
+            </ul>
+          </div>
+        </div>
+      `;
+      document.getElementById("btn-copy-invite").addEventListener("click", () => {
+        const box = document.getElementById("invite-code-box");
+        try {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(box.value);
+          } else {
+            box.select();
+            document.execCommand("copy");
+          }
+        } catch (e) {
+          box.select();
+          document.execCommand("copy");
+        }
+        showToast("کد دعوت کپی شد!");
+      });
+      document.getElementById("btn-add-friend").addEventListener("click", () => {
+        const val = document.getElementById("friend-name-input").value.trim();
+        if (!val) return;
+        state.invitedFriends.unshift(val);
+        saveState(true);
+        render();
+      });
+    }
+
+    function drawStoryCanvas() {
+      const cv = document.getElementById("story-canvas");
+      if (!cv) return;
+      const ctx = cv.getContext("2d");
+      const done = Object.keys(state.completedCases).length;
+      const titles = [
+        "تمرین همدلی بدون قضاوت و پرهیز از برچسب‌زنی",
+        "تکمیل تمرین بالینی با حفظ کامل محرمانگی مراجع",
+        "آموزش تخصصی در شبیه‌ساز بالینی روان‌پلاس"
+      ];
+      const msg = titles[state.storyTemplateIdx % titles.length];
+
+      const grad = ctx.createLinearGradient(0, 0, 0, 960);
+      grad.addColorStop(0, "#0b111a");
+      grad.addColorStop(0.5, "#0f172a");
+      grad.addColorStop(1, "#064e3b");
+      ctx.fillStyle = grad;
+      ctx.fillRect(0, 0, 540, 960);
+
+      ctx.strokeStyle = "rgba(56, 189, 248, 0.35)";
+      ctx.lineWidth = 3;
+      ctx.strokeRect(24, 24, 492, 912);
+
+      ctx.fillStyle = "#38bdf8";
+      ctx.font = "bold 28px Vazirmatn, sans-serif";
+      ctx.textAlign = "center";
+      ctx.fillText("RavanPlus | روان‌پلاس", 270, 110);
+
+      ctx.fillStyle = "#ffffff";
+      ctx.font = "bold 24px Vazirmatn, sans-serif";
+      ctx.fillText("گزارش دستاورد آموزشی کارآموز", 270, 320);
+
+      ctx.fillStyle = "#34d399";
+      ctx.font = "bold 54px Vazirmatn, sans-serif";
+      ctx.fillText(`${toFa(done)} / ۸۵ کیس`, 270, 430);
+
+      ctx.fillStyle = "#cbd5e1";
+      ctx.font = "20px Vazirmatn, sans-serif";
+      ctx.fillText(msg, 270, 520);
+
+      ctx.fillStyle = "#fbbf24";
+      ctx.font = "16px Vazirmatn, sans-serif";
+      ctx.fillText("بدون افشای هیچ داده محرمانه مراجع • نسخه آموزشی", 270, 860);
+    }
+
+    function renderStory(root) {
+      root.innerHTML = `
+        <div class="flex-1 overflow-y-auto p-6 flex flex-col lg:flex-row gap-6 items-start">
+          <div class="flex-1 space-y-4 max-w-xl">
+            <h1 class="text-xl font-bold text-white">ساخت کارت استوری دستاورد (اینستاگرام / تلگرام)</h1>
+            <p class="text-xs text-slate-300 leading-relaxed">برای حفظ اخلاق حرفه‌ای، در استوری خروجی هیچ نام یا اطلاعات محرمانه‌ای از مراجعان نمایش داده نمی‌شود و فقط دستاورد آموزشی شما ثبت می‌گردد.</p>
+            <div class="flex flex-wrap gap-2">
+              <button data-st-idx="0" class="px-3 py-2 rounded-xl text-xs font-semibold ${state.storyTemplateIdx === 0 ? 'bg-sky-600 text-white' : 'bg-slate-800 text-slate-300'}">قالب ۱: همدلی بدون قضاوت</button>
+              <button data-st-idx="1" class="px-3 py-2 rounded-xl text-xs font-semibold ${state.storyTemplateIdx === 1 ? 'bg-sky-600 text-white' : 'bg-slate-800 text-slate-300'}">قالب ۲: حفظ محرمانگی</button>
+              <button data-st-idx="2" class="px-3 py-2 rounded-xl text-xs font-semibold ${state.storyTemplateIdx === 2 ? 'bg-sky-600 text-white' : 'bg-slate-800 text-slate-300'}">قالب ۳: کارورزی کلینیک</button>
+            </div>
+            <button id="btn-download-story" class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold">دانلود تصویر استوری (PNG)</button>
+          </div>
+          <div class="rounded-2xl overflow-hidden border border-slate-700 shadow-2xl bg-slate-950 p-2">
+            <canvas id="story-canvas" width="540" height="960" class="w-[270px] h-[480px] rounded-xl"></canvas>
+          </div>
+        </div>
+      `;
+      drawStoryCanvas();
+      root.querySelectorAll("[data-st-idx]").forEach(b => {
+        b.addEventListener("click", () => {
+          state.storyTemplateIdx = Number(b.dataset.stIdx);
+          render();
+        });
+      });
+      document.getElementById("btn-download-story").addEventListener("click", () => {
+        const cv = document.getElementById("story-canvas");
+        const a = document.createElement("a");
+        a.href = cv.toDataURL("image/png");
+        a.download = "ravanplus-story.png";
+        a.click();
+        showToast("تصویر استوری دانلود شد!");
+      });
+    }
+
+    function render() {
+      updateChrome();
+      const root = document.getElementById("main-stage");
+      if (state.view === "home") return renderHome(root);
+      if (state.view === "interview") return renderInterview(root);
+      if (state.view === "calendar") return renderCalendar(root);
+      if (state.view === "pre_session") return renderPreSession(root);
+      if (state.view === "session") return renderSession(root);
+      if (state.view === "post_session") return renderPostSession(root);
+      if (state.view === "clients") return renderClients(root);
+      if (state.view === "supervisors") return renderSupervisors(root);
+      if (state.view === "training") return renderTraining(root);
+      if (state.view === "city") return renderCity(root);
+      if (state.view === "finance") return renderFinance(root);
+      if (state.view === "network") return renderNetwork(root);
+      if (state.view === "marketing") return renderMarketing(root);
+      if (state.view === "invite") return renderInvite(root);
+      if (state.view === "story") return renderStory(root);
+      if (state.view === "settings") return renderSettings(root);
+    }
+
+    // ============== INIT ==============
+    loadState();
+    document.querySelectorAll(".nav-btn").forEach(btn => {
+      btn.addEventListener("click", () => navigate(btn.dataset.nav));
+    });
+    document.getElementById("modal-close").addEventListener("click", () => {
+      document.getElementById("modal-overlay").classList.add("hidden");
+    });
+    document.getElementById("btn-quick-save").addEventListener("click", () => saveState(true));
+    document.getElementById("btn-sound-toggle").addEventListener("click", () => {
+      state.soundEnabled = !state.soundEnabled;
+      if (state.soundEnabled) playTone(640, 0.08);
+      saveState();
+      updateChrome();
+    });
+    document.getElementById("btn-mobile-menu").addEventListener("click", () => {
+      document.getElementById("left-rail").classList.toggle("hidden");
+    });
+    render();
+  

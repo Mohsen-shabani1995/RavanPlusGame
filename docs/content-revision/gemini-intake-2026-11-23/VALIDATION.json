@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "scope": "intake syntax, JSON and secret-pattern checks; no runtime/clinical validation",
+  "files_scanned": 263,
+  "json_errors": [],
+  "credential_pattern_files": [],
+  "runtime_changed": false,
+  "clinical_validation": false,
+  "review_coverage": {
+    "adult_cases_targeted_semantic": 25,
+    "couple_ids_structural": 32,
+    "child_ids_structural": 28,
+    "every_dialogue_semantically_reviewed": false
+  },
+  "source_text_whitespace": "26 trailing-whitespace lines in original extracted paragraphs preserved; authored diff checked separately",
+  "original_archive": "retained locally; excluded from ordinary Git; manifest hash recorded"
+}

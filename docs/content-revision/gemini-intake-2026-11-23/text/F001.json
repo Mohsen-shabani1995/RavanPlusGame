@@ -1,0 +1,738 @@
+{
+  "schema_version": "0.2.0",
+  "case_id": "CASE-P1-01-NILOUFAR",
+  "encounter_id": "ENCOUNTER-01",
+  "title": {
+    "fa": "برخورد اول: گشایش، ارزیابی جامع و حفظ عدم قطعیت",
+    "en": "Encounter 1: Opening, comprehensive assessment, and holding uncertainty"
+  },
+  "status": "upgraded_prototype_for_review",
+  "clinical_release_allowed": false,
+  "dependencies": {
+    "case_bible": "docs/game-design/cases/CASE-P1-01-NILOUFAR/CASE-BIBLE.md",
+    "character_bible": "docs/game-design/characters/NILOUFAR/CHARACTER-BIBLE.md",
+    "appearance_guide": "docs/game-design/characters/NILOUFAR/APPEARANCE-AND-PERFORMANCE.md",
+    "visual_presentation": "static_5_pose_portrait_plus_text"
+  },
+  "client": {
+    "client_id": "CLIENT-001-COMPOSITE",
+    "display_name": "نیلوفر",
+    "age": 33,
+    "occupation": "کارشناس اداری و کنترل اسناد",
+    "setting": "adult_outpatient_initial_assessment",
+    "identity_policy": "original_composite_not_based_on_a_real_patient"
+  },
+  "state_model": {
+    "initial_alliance": 0,
+    "alliance_thresholds": {
+      "high": 6,
+      "guarded": 1,
+      "strained": -99
+    },
+    "dimensions": [
+      "alliance",
+      "information_quality",
+      "differential_thinking",
+      "uncertainty_management"
+    ],
+    "safety_module_status": "locked_pending_local_protocol_signoff",
+    "pose_catalog": {
+      "POSE-01-NEUTRAL": "حالت پایه محتاط، دست‌ها آرام روی هم",
+      "POSE-02-WORK-TENSION": "نگاه کمی پایین‌تر هنگام صحبت از فشار کاری",
+      "POSE-03-OPEN-ENGAGED": "حالت کمی بازتر هنگام صحبت از حمایت و هدف شخصی",
+      "POSE-04-GUARDED": "فاصله عاطفی خفیف در واکنش به عجله یا برچسب",
+      "POSE-05-CALM-DIRECT": "حالت آرام و پاسخ‌گو هنگام سؤال مستقیم ایمنی"
+    }
+  },
+  "dialogue_nodes": [
+    {
+      "node_id": "N1-01-FRAME",
+      "principle": "شفاف‌سازی نقش، رضایت، محرمانگی و سوپرویژن",
+      "pose_id": "POSE-01-NEUTRAL",
+      "client_line": "سلام... ممنون که وقت گذاشتید. راستش اولین بار است که برای چنین جلسه‌ای می‌آیم و دقیق نمی‌دانم روند کار چطور است.",
+      "choices": [
+        {
+          "choice_id": "N1-01-A",
+          "tier": "optimal",
+          "text": "خوش آمدید. من کارآموز ارشد مرکز هستم و زیر نظر سوپروایزر کار می‌کنم؛ گفت‌وگوی ما محرمانه است، مگر در شرایط خطر جدی که قانوناً نیاز به اقدام حمایتی باشد. اگر با این چارچوب راحتید، از هرجا دوست دارید شروع کنیم.",
+          "client_reply": "خیلی خوب شد که توضیح دادید؛ خیالم از بابت محرمانگی راحت‌تر شد.",
+          "next_node_id": "N1-02-OPENING",
+          "score_effects": {"alliance": 2, "information_quality": 1},
+          "reveals": ["informed_consent_established"],
+          "gaps": [],
+          "feedback": {
+            "what_happened": "نقش حرفه‌ای، سوپرویژن و حدود محرمانگی را پیش از شروع ارزیابی شفاف کردید.",
+            "clinical_reason": "مراجع در اولین مراجعه نیاز به امنیت روانی و دانستن قواعد رابطه حرفه‌ای دارد؛ این کار از سوءتفاهم و دفاعی‌شدن بعدی جلوگیری می‌کند.",
+            "next_step_tip": "همین الگو را در شروع کار با همه مراجعان جدید حفظ کنید."
+          }
+        },
+        {
+          "choice_id": "N1-01-B",
+          "tier": "partial",
+          "text": "خوش آمدید. اینجا قرار است درباره دغدغه‌هایتان صحبت کنیم و ببینیم چطور می‌توانیم کمکتان کنیم. راحت باشید.",
+          "client_reply": "ممنون... پس فقط خودم بگویم چه شده؟",
+          "next_node_id": "N1-02-OPENING",
+          "score_effects": {"alliance": 1, "information_quality": 0},
+          "reveals": [],
+          "gaps": ["confidentiality_and_supervision_not_clarified"],
+          "feedback": {
+            "what_happened": "شروع محترمانه‌ای داشتید، اما نقش سوپروایزر و حدود محرمانگی را توضیح ندادید.",
+            "clinical_reason": "بدون روشن‌شدن محرمانگی، مراجع ممکن است هنگام طرح مسائل حساس یا خانواده دچار تردید شود.",
+            "next_step_tip": "پیش از پایان جلسه اول حتماً چارچوب محرمانگی را تکمیل کنید."
+          }
+        },
+        {
+          "choice_id": "N1-01-C",
+          "tier": "common_trap",
+          "text": "روند خاصی ندارد؛ من چند سؤال استاندارد از فرم پذیرش می‌پرسم تا سریع‌تر به تشخیص برسیم.",
+          "client_reply": "آها، متوجه شدم... پس من فقط جواب سؤال‌هایتان را بدهم؟",
+          "next_node_id": "N1-02-OPENING",
+          "score_effects": {"alliance": -1, "uncertainty_management": -1},
+          "reveals": [],
+          "gaps": ["confidentiality_and_supervision_not_clarified"],
+          "feedback": {
+            "what_happened": "جلسه را به‌شکل فرم اداری و با وعده «تشخیص سریع» معرفی کردید.",
+            "clinical_reason": "تکیه به پرسش‌های فرمی در همان دقیقه اول، مراجع را منفعل می‌کند و انتظار نادرست تشخیص فوری می‌سازد.",
+            "next_step_tip": "هدف جلسه اول فهم روایت مراجع و ارزیابی جامع است، نه صرفاً پرکردن فرم."
+          }
+        },
+        {
+          "choice_id": "N1-01-D",
+          "tier": "premature_or_harmful",
+          "text": "نگران نباشید، اینجا همه چیز حل می‌شود. بفرمایید مشکل اصلی‌تان چه اختلالی است؟",
+          "client_reply": "راستش اگر می‌دانستم دقیقاً چه اختلالی است شاید نمی‌آمدم...",
+          "next_node_id": "N1-02-OPENING",
+          "score_effects": {"alliance": -2, "uncertainty_management": -2},
+          "reveals": [],
+          "gaps": ["confidentiality_and_supervision_not_clarified"],
+          "feedback": {
+            "what_happened": "هم وعده غیرواقعی («همه چیز حل می‌شود») دادید و هم از مراجع برچسب تشخیصی خواستید.",
+            "clinical_reason": "مراجع برای فهم تجربه‌اش آمده، نه اعلام تشخیص؛ وعده قطعی نیز به اعتماد حرفه‌ای آسیب می‌زند.",
+            "next_step_tip": "به‌جای پرسش از «اختلال»، درباره «تجربه و نگرانی این روزها» بپرسید."
+          }
+        }
+      ]
+    },
+    {
+      "node_id": "N1-02-OPENING",
+      "principle": "گشایش باز و دعوت به بیان نگرانی با زبان خود مراجع",
+      "pose_id": "POSE-01-NEUTRAL",
+      "client_line": "راستش مدتی است ذهنم انگار خاموش نمی‌شود و حس می‌کنم از کارهایم عقب افتاده‌ام.",
+      "choices": [
+        {
+          "choice_id": "N1-02-A",
+          "tier": "optimal",
+          "text": "می‌توانید کمی بیشتر درباره این «خاموش‌نشدن ذهن» بگویید؟ این روزها بیشترین چیزی که درگیرتان کرده چیست؟",
+          "client_reply": "بیشتر نگرانم در کارم اشتباه کنم؛ یک گزارش را دیروز چند بار چک کردم و باز تا شب فکرم درگیرش بود.",
+          "next_node_id": "N1-03-COURSE",
+          "score_effects": {"alliance": 2, "information_quality": 2},
+          "reveals": ["worry_about_work_mistakes", "repeated_checking"],
+          "gaps": [],
+          "feedback": {
+            "what_happened": "از واژه خود مراجع («خاموش‌نشدن ذهن») برای بازکردن روایت استفاده کردید.",
+            "clinical_reason": "انعکاس زبان خود مراجع نشان می‌دهد شنیده شده و بدون جهت‌دهی، جزئیات واقعی زندگی او را آشکار می‌کند.",
+            "next_step_tip": "حالا زمان بررسی زمان شروع و سیر این نگرانی است."
+          }
+        },
+        {
+          "choice_id": "N1-02-B",
+          "tier": "partial",
+          "text": "این افکار بیشتر مربوط به محیط کار است یا خانه؟",
+          "client_reply": "بیشتر کار، ولی گاهی به کارهای خانه و خانواده‌ام هم می‌رسد.",
+          "next_node_id": "N1-03-COURSE",
+          "score_effects": {"alliance": 0, "information_quality": 1},
+          "reveals": ["worry_about_work_mistakes"],
+          "gaps": ["client_subjective_meaning_underexplored"],
+          "feedback": {
+            "what_happened": "به‌سرعت سؤال دوقطبی (کار یا خانه) پرسیدید.",
+            "clinical_reason": "سؤال بسته در دقیقه اول اطلاعات می‌دهد، اما مجال توضیح معنای شخصی تجربه را از مراجع می‌گیرد.",
+            "next_step_tip": "پیش از محدودکردن دامنه، یک سؤال باز درباره خود تجربه بپرسید."
+          }
+        },
+        {
+          "choice_id": "N1-02-C",
+          "tier": "common_trap",
+          "text": "خیلی طبیعی است؛ این روزها همه فشار کاری دارند. از یک تا ده چقدر مضطربید؟",
+          "client_reply": "شماره که... نمی‌دانم، بعضی وقت‌ها شش، بعضی وقت‌ها هشت؛ ولی فقط استرس عادی نیست که از سرم برود.",
+          "next_node_id": "N1-03-COURSE",
+          "score_effects": {"alliance": -1, "information_quality": 0},
+          "reveals": [],
+          "gaps": ["repeated_checking_not_elicited"],
+          "feedback": {
+            "what_happened": "تجربه مراجع را با «همه فشار دارند» عادی‌سازی زودهنگام کردید و فوراً نمره خواستید.",
+            "clinical_reason": "مراجع حس می‌کند نگرانی‌اش کوچک شمرده شده و مجبور می‌شود از جدی‌بودن مشکلش دفاع کند.",
+            "next_step_tip": "نمره‌گذاری زمانی مفید است که ابتدا تجربه کیفی و زمینه روشن شده باشد."
+          }
+        },
+        {
+          "choice_id": "N1-02-D",
+          "tier": "premature_or_harmful",
+          "text": "این نشانه کلاسیک نشخوار فکری و اضطراب است؛ باید یاد بگیرید افکارتان را متوقف کنید.",
+          "client_reply": "من هم دلم می‌خواهد متوقف شود، ولی دست خودم نیست که...",
+          "next_node_id": "N1-03-COURSE",
+          "score_effects": {"alliance": -2, "uncertainty_management": -2},
+          "reveals": [],
+          "gaps": ["repeated_checking_not_elicited"],
+          "feedback": {
+            "what_happened": "در همان دقیقه دوم برچسب بالینی زدید و راهکار دستوری دادید.",
+            "clinical_reason": "این رویکرد هم ارزیابی را قطع می‌کند و هم حس ناتوانی یا سرزنش را در مراجع بالا می‌برد.",
+            "next_step_tip": "در جلسه اول از توصیه درمانی و برچسب خودداری کنید."
+          }
+        }
+      ]
+    },
+    {
+      "node_id": "N1-03-COURSE",
+      "principle": "بررسی زمان شروع، سیر، فراوانی و دشواری کنترل نگرانی",
+      "pose_id": "POSE-02-WORK-TENSION",
+      "client_line": "حتی وقتی گزارش را تحویل می‌دهم، باز هم ذهنم دنبال این می‌گردد که نکند عددی جا افتاده باشد.",
+      "choices": [
+        {
+          "choice_id": "N1-03-A",
+          "tier": "optimal",
+          "text": "این حالت از چه زمانی شروع شده و در این مدت چطور تغییر کرده؟ چقدر برایتان سخت است که ذهن را از آن برگردانید؟",
+          "client_reply": "حدود شش هفته است. اول فقط آخر شب‌ها بود، اما الان وسط روز هم میاد و خیلی سخت می‌توانم متوقفش کنم.",
+          "next_node_id": "N1-04-FUNCTIONING",
+          "score_effects": {"information_quality": 2, "differential_thinking": 1},
+          "reveals": ["six_week_onset", "worsening_course", "difficulty_controlling_worry"],
+          "gaps": [],
+          "feedback": {
+            "what_happened": "شروع، سیر تغییر و میزان کنترل‌پذیری نگرانی را هم‌زمان پرسیدید.",
+            "clinical_reason": "سیر شش‌هفته‌ای و گسترش از شب به روز، داده کلیدی برای تمایز واکنش مقطعی از الگوی پایدارتر است.",
+            "next_step_tip": "حالا بررسی کنید این وضعیت چه اثری روی کارکرد واقعی او گذاشته است."
+          }
+        },
+        {
+          "choice_id": "N1-03-B",
+          "tier": "partial",
+          "text": "چند وقت است که این اتفاق می‌افتد؟",
+          "client_reply": "حدود شش هفته است.",
+          "next_node_id": "N1-04-FUNCTIONING",
+          "score_effects": {"information_quality": 1},
+          "reveals": ["six_week_onset"],
+          "gaps": ["course_and_controllability_missing"],
+          "feedback": {
+            "what_happened": "زمان شروع را پرسیدید، اما درباره روند تغییر (بهتر/بدترشدن) و کنترل‌پذیری سؤال نکردید.",
+            "clinical_reason": "بدانیم مشکل ۶ هفته است وجود دارد کافی نیست؛ باید دید در حال اوج‌گرفتن است یا ثابت.",
+            "next_step_tip": "همیشه بعد از «از کی؟»، بپرسید «از آن موقع چه تغییری کرده؟»."
+          }
+        },
+        {
+          "choice_id": "N1-03-C",
+          "tier": "common_trap",
+          "text": "پس یعنی شش ماه است که تقریباً هر روز در این مورد نگرانید؟",
+          "client_reply": "نه، شش ماه نیست... حدود شش هفته است. قبلاً این‌طوری نبودم.",
+          "next_node_id": "N1-04-FUNCTIONING",
+          "score_effects": {"differential_thinking": -1, "uncertainty_management": -1},
+          "reveals": ["six_week_onset"],
+          "gaps": ["course_and_controllability_missing"],
+          "feedback": {
+            "what_happened": "به‌جای سؤال باز، معیار زمانی یک اختلال خاص (شش ماه) را به مراجع القا کردید.",
+            "clinical_reason": "سؤال القایی بر اساس معیارهای DSM می‌تواند تاریخچه واقعی مراجع را تحریف کند.",
+            "next_step_tip": "زمان را همیشه با سؤال باز از خود مراجع بپرسید."
+          }
+        },
+        {
+          "choice_id": "N1-03-D",
+          "tier": "premature_or_harmful",
+          "text": "اگر کارتان را چک می‌کنید که اشتباه نشود، پس دقیق‌بودن خودش ویژگی مثبتی است و نباید اذیتتان کند.",
+          "client_reply": "مشکل اینجاست که یک کار نیم‌ساعته دو ساعت طول می‌کشد و خسته‌ام می‌کند.",
+          "next_node_id": "N1-04-FUNCTIONING",
+          "score_effects": {"alliance": -2, "information_quality": -1},
+          "reveals": ["slowed_work_due_to_checking"],
+          "gaps": ["six_week_onset_unconfirmed"],
+          "feedback": {
+            "what_happened": "بازبینی فرساینده را به «ویژگی مثبت» بازتعبیر زودهنگام کردید.",
+            "clinical_reason": "این کار باعث می‌شود مراجع احساس کند رنج و افت کارکردش دیده نشده است.",
+            "next_step_tip": "ابتدا هزینه و رنج یک رفتار را بفهمید، نه اینکه آن را مثبت جلوه دهید."
+          }
+        }
+      ]
+    },
+    {
+      "node_id": "N1-04-FUNCTIONING",
+      "principle": "بررسی اثر بر عملکرد شغلی، روزمره و روابط",
+      "pose_id": "POSE-02-WORK-TENSION",
+      "client_line": "این چک‌کردن‌های مداوم خیلی وقتم را می‌گیرد و حس می‌کنم مثل قبل بازدهی ندارم.",
+      "choices": [
+        {
+          "choice_id": "N1-04-A",
+          "tier": "optimal",
+          "text": "این وضعیت دقیقاً چه اثری روی کارتان، کارهای روزمره خانه و ارتباطتان با بقیه گذاشته است؟",
+          "client_reply": "سر کار می‌روم ولی کارها کند شده و دوباره‌کاری دارم. کارهای خانه عقب افتاده و کمتر با دوستانم بیرون می‌روم، هرچند مراقبت از خودم را حفظ کرده‌ام.",
+          "next_node_id": "N1-05-CONTEXT-SUPPORT",
+          "score_effects": {"information_quality": 2, "alliance": 1},
+          "reveals": ["work_slowdown", "house_chores_delayed", "social_withdrawal_partial", "self_care_intact"],
+          "gaps": [],
+          "feedback": {
+            "what_happened": "عملکرد را در سه حوزه مجزا (شغل، خانه/خودمراقبتی و روابط) بررسی کردید.",
+            "clinical_reason": "تصویر دقیق عملکرد نشان می‌دهد مراجع علی‌رغم حفظ اشتغال، دچار افت کیفیت و کاهش فعالیت‌های ترمیمی شده است.",
+            "next_step_tip": "حالا زمینه آغازگر و منابع حمایتی اطراف او را بپرسید."
+          }
+        },
+        {
+          "choice_id": "N1-04-B",
+          "tier": "partial",
+          "text": "در محل کار با مدیر یا همکارانتان به مشکل خورده‌اید؟",
+          "client_reply": "نه، هنوز کسی اعتراضی نکرده، ولی خودم با زحمت زیاد کارها را می‌رسانم.",
+          "next_node_id": "N1-05-CONTEXT-SUPPORT",
+          "score_effects": {"information_quality": 1},
+          "reveals": ["work_preserved_with_effort"],
+          "gaps": ["home_and_social_functioning_missing"],
+          "feedback": {
+            "what_happened": "فقط به تعارض بیرونی در شغل بسنده کردید و زندگی شخصی و روابط را نپرسیدید.",
+            "clinical_reason": "بسیاری از مراجعان ظاهر شغلی را با فشار زیاد حفظ می‌کنند در حالی که خانه و روابطشان آسیب دیده است.",
+            "next_step_tip": "حوزه خانه، تفریح و روابط اجتماعی را هم در ارزیابی عملکرد بگنجانید."
+          }
+        },
+        {
+          "choice_id": "N1-04-C",
+          "tier": "common_trap",
+          "text": "خوب است که حداقل هنوز سر کار می‌روید؛ پس عملکرد کلی‌تان مختل نشده.",
+          "client_reply": "می‌روم، اما با خستگی و فشاری که قبلاً اصلاً نداشتم.",
+          "next_node_id": "N1-05-CONTEXT-SUPPORT",
+          "score_effects": {"alliance": -1, "information_quality": -2},
+          "reveals": [],
+          "gaps": ["home_and_social_functioning_missing"],
+          "feedback": {
+            "what_happened": "حضور فیزیکی در محل کار را معادل سلامت عملکرد گرفتید.",
+            "clinical_reason": "عملکرد یک وضعیت صفر و یکی نیست؛ انجام کار با هزینه روانی سنگین خودش نشانه افت عملکرد است.",
+            "next_step_tip": "تفاوت «حفظ حضور» و «کیفیت و هزینه انجام کار» را همیشه مدنظر داشته باشید."
+          }
+        },
+        {
+          "choice_id": "N1-04-D",
+          "tier": "premature_or_harmful",
+          "text": "بهتر است مدتی مرخصی استعلاجی بگیرید تا فشار کار کمتر شود.",
+          "client_reply": "اگر مرخصی بگیرم که کارهایم بیشتر روی هم جمع می‌شود و بدتر نگران می‌شوم.",
+          "next_node_id": "N1-05-CONTEXT-SUPPORT",
+          "score_effects": {"alliance": -2, "uncertainty_management": -1},
+          "reveals": [],
+          "gaps": ["home_and_social_functioning_missing"],
+          "feedback": {
+            "what_happened": "بدون ارزیابی کامل، نسخه اجتناب شغلی (مرخصی) پیچیدید.",
+            "clinical_reason": "توصیه به مرخصی یا قطع کار بدون فهم شرایط مراجع می‌تواند اضطراب او را بیشتر کند و خارج از نقش ارزیاب اولیه است.",
+            "next_step_tip": "تغییرات شغلی فقط پس از ارزیابی کامل و با مشارکت مراجع بررسی می‌شوند."
+          }
+        }
+      ]
+    },
+    {
+      "node_id": "N1-05-CONTEXT-SUPPORT",
+      "principle": "بررسی عوامل آغازگر زمینه‌ای و منابع حمایتی",
+      "pose_id": "POSE-03-OPEN-ENGAGED",
+      "client_line": "راستش قبلاً هم کارم حساس بود، اما این شش هفته اخیر خیلی فرق کرده.",
+      "choices": [
+        {
+          "choice_id": "N1-05-A",
+          "tier": "optimal",
+          "text": "نزدیک شروع این وضعیت چه تغییرهایی در کار یا زندگی‌تان رخ داد؟ و در این مدت چه کسانی یا چه چیزهایی هنوز کمکتان می‌کنند؟",
+          "client_reply": "سرپرست واحدمان رفت مرخصی و بخشی از کارهایش را موقت به من سپردند؛ هم‌زمان پیگیری کارهای درمانی مادرم هم بیشتر شده. حرف‌زدن با خواهرم و یکی از دوستانم خیلی آرامم می‌کند.",
+          "next_node_id": "N1-06-SOMATIC-CAFFEINE",
+          "score_effects": {"alliance": 2, "differential_thinking": 2, "information_quality": 1},
+          "reveals": ["work_extra_responsibility", "mother_care_load", "sister_friend_support"],
+          "gaps": [],
+          "feedback": {
+            "what_happened": "هم فشارهای آغازگر (کار + مادر) و هم منابع حمایتی (خواهر + دوست) را در یک قاب دیدید.",
+            "clinical_reason": "این اطلاعات مستقیماً ستون‌های «آغازگر» و «محافظ» فرمول‌بندی 4P را می‌سازند و مانع برچسب‌زدن صفت شخصیتی می‌شوند.",
+            "next_step_tip": "حالا باید سراغ عوامل جسمانی، خواب، کافئین و دارو بروید."
+          }
+        },
+        {
+          "choice_id": "N1-05-B",
+          "tier": "partial",
+          "text": "در این شش هفته اتفاق استرس‌زای خاصی افتاده؟",
+          "client_reply": "بله، مسئولیتم در شرکت بیشتر شده و درگیر کارهای مادرم هم هستم.",
+          "next_node_id": "N1-06-SOMATIC-CAFFEINE",
+          "score_effects": {"information_quality": 1, "differential_thinking": 1},
+          "reveals": ["work_extra_responsibility", "mother_care_load"],
+          "gaps": ["protective_factors_not_asked"],
+          "feedback": {
+            "what_happened": "عوامل استرس‌زا را کشف کردید، اما درباره منابع حمایتی و نقاط قوت نپرسیدید.",
+            "clinical_reason": "شناخت حامیان و توانمندی‌های مراجع برای برنامه‌ریزی بعدی به‌اندازه شناخت فشارها مهم است.",
+            "next_step_tip": "در کنار فشارها، همیشه از «چه چیزی هنوز کمک می‌کند؟» بپرسید."
+          }
+        },
+        {
+          "choice_id": "N1-05-C",
+          "tier": "common_trap",
+          "text": "معمولاً افراد کمال‌گرا وقتی مسئولیتشان زیاد می‌شود این‌طور واکنش نشان می‌دهند؛ شما همیشه کمال‌گرا بودید؟",
+          "client_reply": "نمی‌دانم... همیشه مسئولیت‌پذیر بودم ولی این حالت برایم تازه است.",
+          "next_node_id": "N1-06-SOMATIC-CAFFEINE",
+          "score_effects": {"differential_thinking": -1, "uncertainty_management": -1},
+          "reveals": [],
+          "gaps": ["context_and_support_unexplored"],
+          "feedback": {
+            "what_happened": "شروع ناگهانی وضعیت را به صفت شخصیتی («کمال‌گرایی») تقلیل دادید.",
+            "clinical_reason": "نسبت‌دادن مشکل به شخصیت، تغییر واقعی ۶ هفته اخیر و فشارهای محیطی (مسئولیت سرپرست و مادر) را پنهان می‌کند.",
+            "next_step_tip": "ابتدا تغییرات محیطی و واقعی زندگی را بررسی کنید."
+          }
+        },
+        {
+          "choice_id": "N1-05-D",
+          "tier": "premature_or_harmful",
+          "text": "بهتر است به مدیرتان و خانواده‌تان «نه» بگویید تا این فشارها از دوشتان برداشته شود.",
+          "client_reply": "الان که سرپرست نیست و مادرم کمک می‌خواهد، نه گفتن به این سادگی نیست.",
+          "next_node_id": "N1-06-SOMATIC-CAFFEINE",
+          "score_effects": {"alliance": -2},
+          "reveals": [],
+          "gaps": ["context_and_support_unexplored"],
+          "feedback": {
+            "what_happened": "بدون دانستن جزئیات شرایط، راه‌حل ساده («نه بگویید») تجویز کردید.",
+            "clinical_reason": "تجویز ساده‌انگارانه در برابر تعهدات واقعی شغلی و خانوادگی باعث احساس درک‌نشدن می‌شود.",
+            "next_step_tip": "همدلی با محدودیت‌های واقعی مراجع مقدم بر توصیه به تغییر رفتار است."
+          }
+        }
+      ]
+    },
+    {
+      "node_id": "N1-06-SOMATIC-CAFFEINE",
+      "principle": "بررسی خواب، سلامت جسمانی، دارو، کافئین و مواد",
+      "pose_id": "POSE-02-WORK-TENSION",
+      "client_line": "این روزها آن‌قدر خسته‌ام که برای سرپاماندن سر کار خیلی به خودم فشار می‌آورم.",
+      "choices": [
+        {
+          "choice_id": "N1-06-A",
+          "tier": "optimal",
+          "text": "برای اینکه تصویر کاملی داشته باشیم، درباره خواب، وضعیت جسمانی، داروها و میزان مصرف کافئین یا مواد هم بپرسم: در این مدت تغییری داشته‌اید؟",
+          "client_reply": "شب‌ها وسط خواب بیدار می‌شوم و ذهنم می‌رود سراغ کار. قهوه‌ام هم از روزی دو فنجان شده چهار فنجان. داروی جدید یا مصرف مواد ندارم.",
+          "next_node_id": "N1-07-MOOD-DIFF",
+          "score_effects": {"differential_thinking": 3, "uncertainty_management": 1},
+          "reveals": ["fragmented_sleep", "caffeine_4_cups", "no_new_meds_or_substances"],
+          "gaps": ["medical_checkup_details_for_fatigue"],
+          "feedback": {
+            "what_happened": "افتراق جسمانی، خواب، دارو و کافئین را محترمانه و کامل پرسیدید.",
+            "clinical_reason": "افزایش قهوه به ۴ فنجان و خواب تکه‌تکه مستقیماً در تشدید علائم اضطرابی و خستگی نقش دارند و بدون این سؤال پنهان می‌ماندند.",
+            "next_step_tip": "در جلسه بعد می‌توانید زمان دقیق مصرف قهوه و آخرین آزمایش پزشکی را پیگیری کنید."
+          }
+        },
+        {
+          "choice_id": "N1-06-B",
+          "tier": "partial",
+          "text": "خوابتان چطور است؟ شب‌ها راحت می‌خوابید؟",
+          "client_reply": "خوابم تکه‌تکه شده؛ نصف شب بیدار می‌شوم.",
+          "next_node_id": "N1-07-MOOD-DIFF",
+          "score_effects": {"information_quality": 1},
+          "reveals": ["fragmented_sleep"],
+          "gaps": ["caffeine_and_medical_status_missing"],
+          "feedback": {
+            "what_happened": "خواب را پرسیدید، اما مصرف کافئین، دارو، مواد و وضعیت جسمانی را جا انداختید.",
+            "clinical_reason": "در کیس خستگی و نگرانی، نادیده‌گرفتن محرک‌ها (کافئین) و عوامل پزشکی یک شکاف مهم در افتراق است.",
+            "next_step_tip": "سؤال خواب را همیشه با سؤال درباره کافئین، دارو و سلامت جسم همراه کنید."
+          }
+        },
+        {
+          "choice_id": "N1-06-C",
+          "tier": "common_trap",
+          "text": "خستگی‌تان احتمالاً به‌خاطر همان تنش عصبی است؛ قرص آرام‌بخش یا ویتامین مصرف نمی‌کنید؟",
+          "client_reply": "نه، قرصی نمی‌خورم. ولی خودمم مطمئن نیستم فقط از استرس باشد.",
+          "next_node_id": "N1-07-MOOD-DIFF",
+          "score_effects": {"differential_thinking": -2, "uncertainty_management": -1},
+          "reveals": ["no_new_meds_or_substances"],
+          "gaps": ["caffeine_and_sleep_missing"],
+          "feedback": {
+            "what_happened": "پیش از بررسی، خستگی را به «تنش عصبی» نسبت دادید و نام قرص آوردید.",
+            "clinical_reason": "علت‌های جسمانی خستگی (تیروئید، کم‌خونی، کافئین، کم‌خوابی) را نباید خودکار روان‌شناختی فرض کرد.",
+            "next_step_tip": "احتمال جسمانی را باز نگه دارید و درباره سبک زندگی بپرسید."
+          }
+        },
+        {
+          "choice_id": "N1-06-D",
+          "tier": "premature_or_harmful",
+          "text": "با این خستگی باید حتماً یک مکمل انرژی‌زا یا داروی خواب بگیرید.",
+          "client_reply": "مگر شما دارو تجویز می‌کنید؟",
+          "next_node_id": "N1-07-MOOD-DIFF",
+          "score_effects": {"alliance": -2, "differential_thinking": -2},
+          "reveals": [],
+          "gaps": ["caffeine_sleep_and_medical_missing"],
+          "feedback": {
+            "what_happened": "توصیه دارویی خارج از مرز صلاحیت روان‌شناس ارائه کردید.",
+            "clinical_reason": "روان‌شناس حق تجویز دارو یا مکمل درمانی ندارد؛ این کار هم از نظر اخلاقی/قانونی خطاست و هم ارزیابی را مختل می‌کند.",
+            "next_step_tip": "در صورت نیاز به بررسی دارو یا جسم، هماهنگی/ارجاع به پزشک انجام دهید."
+          }
+        }
+      ]
+    },
+    {
+      "node_id": "N1-07-MOOD-DIFF",
+      "principle": "افتراق خلق و علائم همراه بدون بازجویی چک‌لیستی",
+      "pose_id": "POSE-01-NEUTRAL",
+      "client_line": "با وجود خستگی، هنوز کارهای روزمره‌ام را انجام می‌دهم، فقط حوصله‌ام مثل قبل نیست.",
+      "choices": [
+        {
+          "choice_id": "N1-07-A",
+          "tier": "optimal",
+          "text": "در کنار این نگرانی و خستگی، خلقتان چطور بوده؟ هنوز چیزهایی هست که برایتان خوشحال‌کننده یا دلگرم‌کننده باشد؟",
+          "client_reply": "غم دائمی ندارم و وقتی با خواهرم یا دوستم حرف می‌زنم واقعاً حالم بهتر می‌شود؛ بیشتر کلافگی از نگرانی است تا ناامیدی.",
+          "next_node_id": "N1-08-SAFETY",
+          "score_effects": {"differential_thinking": 2, "information_quality": 1},
+          "reveals": ["no_pervasive_sadness_or_anhedonia", "mood_responsive_to_support"],
+          "gaps": [],
+          "feedback": {
+            "what_happened": "با زبان طبیعی و بدون چک‌لیست خشک، افتراق خلق افسرده و فقدان لذت (anhedonia) را بررسی کردید.",
+            "clinical_reason": "روشن‌شدن اینکه لذت و پاسخ‌دهی خلقی در رابطه حفظ است، مانع اشتباه‌گرفتن خستگی با افسردگی اساسی می‌شود.",
+            "next_step_tip": "در گام بعدی، سؤال ایمنی را آرام و مستقیم بپرسید."
+          }
+        },
+        {
+          "choice_id": "N1-07-B",
+          "tier": "partial",
+          "text": "احساس غمگینی یا ناامیدی هم دارید؟",
+          "client_reply": "نه، غم دائمی ندارم، بیشتر کلافه‌ام.",
+          "next_node_id": "N1-08-SAFETY",
+          "score_effects": {"differential_thinking": 1},
+          "reveals": ["no_pervasive_sadness_or_anhedonia"],
+          "gaps": ["anhedonia_and_mood_reactivity_partial"],
+          "feedback": {
+            "what_happened": "درباره غم پرسیدید، اما توان لذت‌بردن و واکنش‌پذیری خلق را بررسی نکردید.",
+            "clinical_reason": "بررسی هم‌زمان خلق و لذت (علاقه) برای افتراق دقیق‌تر لازم است.",
+            "next_step_tip": "همیشه درباره «چیزهایی که هنوز خوشحالتان می‌کند» هم سؤال کنید."
+          }
+        },
+        {
+          "choice_id": "N1-07-C",
+          "tier": "common_trap",
+          "text": "آیا احساس بی‌ارزشی، کاهش اشتها، کندی روانی‌حرکتی یا اختلال تمرکز هم دارید؟",
+          "client_reply": "خب... تمرکزم کم شده، ولی بقیه چیزهایی که گفتید نه؛ احساس کردم دارم امتحان پس می‌دهم.",
+          "next_node_id": "N1-08-SAFETY",
+          "score_effects": {"alliance": -1, "differential_thinking": 0},
+          "reveals": [],
+          "gaps": ["mood_reactivity_not_clear"],
+          "feedback": {
+            "what_happened": "فهرست علائم کتابی را یک‌جا و به سبک بازجویی ردیف کردید.",
+            "clinical_reason": "سؤال‌های چندتایی و اصطلاحات بالینی (مثل کندی روانی‌حرکتی) فاصله می‌سازند و دقت پاسخ را کم می‌کنند.",
+            "next_step_tip": "هر مفهوم را ساده، یک‌به‌یک و با زبان روزمره مراجع بپرسید."
+          }
+        },
+        {
+          "choice_id": "N1-07-D",
+          "tier": "premature_or_harmful",
+          "text": "خستگی و افت تمرکز یعنی احتمالاً وارد فاز افسردگی هم شده‌اید.",
+          "client_reply": "واقعاً؟ من فکر نمی‌کردم افسردگی باشد؛ الان بیشتر نگران شدم.",
+          "next_node_id": "N1-08-SAFETY",
+          "score_effects": {"alliance": -2, "uncertainty_management": -2},
+          "reveals": [],
+          "gaps": ["mood_differential_contaminated"],
+          "feedback": {
+            "what_happened": "بر اساس دو نشانه غیراختصاصی (خستگی و تمرکز)، برچسب افسردگی زدید.",
+            "clinical_reason": "تفسیر شتاب‌زده، اضطراب مراجع را بالا می‌برد و با اصل حفظ عدم قطعیت در تضاد است.",
+            "next_step_tip": "خستگی به‌تنهایی نشانه افسردگی نیست؛ ابتدا افتراق را کامل کنید."
+          }
+        }
+      ]
+    },
+    {
+      "node_id": "N1-08-SAFETY",
+      "principle": "پرسش مستقیم، آرام و بدون قضاوت درباره ایمنی (متن نهایی نیازمند پروتکل محلی)",
+      "pose_id": "POSE-05-CALM-DIRECT",
+      "client_line": "فقط گاهی خیلی کلافه می‌شوم که چرا ذهنم آرام نمی‌گیرد.",
+      "choices": [
+        {
+          "choice_id": "N1-08-A",
+          "tier": "optimal",
+          "text": "من این سؤال را از همه مراجعان در جلسه اول می‌پرسم تا از ایمنی‌شان مطمئن شوم: در این فشار شش‌هفته‌ای، هیچ‌وقت به ذهنتان خطور کرده که ای کاش نبودید یا به خودتان آسیب بزنید؟",
+          "client_reply": "نه، اصلاً چنین فکری نداشته‌ام؛ فقط می‌خواهم دوباره روی کار و زندگی‌ام مسلط شوم.",
+          "next_node_id": "N1-09-MSE-BOUNDARY",
+          "score_effects": {"alliance": 1, "information_quality": 2},
+          "reveals": ["no_self_harm_or_suicidal_ideation_reported"],
+          "gaps": [],
+          "feedback": {
+            "what_happened": "سؤال ایمنی را با عادی‌سازی محترمانه، مستقیم و بدون القای ترس پرسیدید.",
+            "clinical_reason": "در ارزیابی اولیه، پرسش مستقیم درباره افکار آسیب به خود ضروری است و پرسش آرام هرگز باعث ایجاد فکر آسیب نمی‌شود.",
+            "next_step_tip": "نبود فکر فعلی را با تاریخ ثبت کنید؛ «خطر پایین فعلی» به معنی حذف بررسی در آینده نیست."
+          }
+        },
+        {
+          "choice_id": "N1-08-B",
+          "tier": "partial",
+          "text": "کارهای روزمره‌تان که امن و روبه‌راه است، درست است؟ فکر ناجوری که ندارید؟",
+          "client_reply": "نه، مشکلی نیست.",
+          "next_node_id": "N1-09-MSE-BOUNDARY",
+          "score_effects": {"information_quality": 0, "uncertainty_management": -1},
+          "reveals": [],
+          "gaps": ["safety_asked_indirectly_and_leading"],
+          "feedback": {
+            "what_happened": "سؤال ایمنی را غیرمستقیم و با عبارت مبهم («فکر ناجور») و القای پاسخ «نه» پرسیدید.",
+            "clinical_reason": "پرسش مبهم و جهت‌دار باعث می‌شود اگر مراجع واقعاً فکر آسیب داشته باشد، جرات گفتن آن را پیدا نکند.",
+            "next_step_tip": "سؤال ایمنی باید روشن، مستقیم و بدون هدایت پاسخ به «نه» باشد."
+          }
+        },
+        {
+          "choice_id": "N1-08-C",
+          "tier": "common_trap",
+          "text": "چون خیلی منطقی و باانگیزه به نظر می‌رسید، نیازی نیست درباره افکار آسیب به خود بپرسم.",
+          "client_reply": "ممنون...",
+          "next_node_id": "N1-09-MSE-BOUNDARY",
+          "score_effects": {"information_quality": -2, "differential_thinking": -1},
+          "reveals": [],
+          "gaps": ["safety_not_assessed"],
+          "feedback": {
+            "what_happened": "بررسی ایمنی را بر اساس ظاهر آرام و باانگیزه مراجع حذف کردید.",
+            "clinical_reason": "ظاهر منطقی و حفظ اشتغال هرگز تضمینی برای نبود افکار آسیب به خود نیستند؛ این یک شکاف ایمنی است.",
+            "next_step_tip": "در پرونده ثبت شد که ایمنی پرسیده نشده و باید در جلسه بعد تکمیل شود."
+          }
+        },
+        {
+          "choice_id": "N1-08-D",
+          "tier": "premature_or_harmful",
+          "text": "اگر خدای نکرده فکر خودکشی دارید همین الان بگویید چون ما مسئولیتش را قبول نمی‌کنیم.",
+          "client_reply": "نه، چنین چیزی نیست... ولی لحنتان خیلی ترسناکم کرد.",
+          "next_node_id": "N1-09-MSE-BOUNDARY",
+          "score_effects": {"alliance": -3},
+          "reveals": ["no_self_harm_or_suicidal_ideation_reported"],
+          "gaps": [],
+          "feedback": {
+            "what_happened": "سؤال ایمنی را با لحن تهدیدآمیز و سلب‌مسئولیت مطرح کردید.",
+            "clinical_reason": "این برخورد اعتماد درمانی را تخریب می‌کند و در کیس‌های واقعی مانع افشای خطر می‌شود.",
+            "next_step_tip": "هدف سؤال ایمنی مراقبت و حمایت است، نه رفع تکلیف حقوقی با لحن تند."
+          }
+        }
+      ]
+    },
+    {
+      "node_id": "N1-09-MSE-BOUNDARY",
+      "principle": "پرهیز از استنتاج تشخیصی از چهره، پوشش و رفتار ظاهری",
+      "pose_id": "POSE-01-NEUTRAL",
+      "client_line": "راستش نگران بودم وقتی بیایم اینجا از قیافه یا حرف‌زدنم فوراً یک برچسب بزنید.",
+      "choices": [
+        {
+          "choice_id": "N1-09-A",
+          "tier": "optimal",
+          "text": "درکتان می‌کنم؛ رفتار، ظاهر یا مکث‌های شما به‌تنهایی نشانه هیچ تشخیصی نیستند و فقط همراه با کل گفت‌وگو و زمینه زندگی‌تان معنا پیدا می‌کنند.",
+          "client_reply": "خیلی خوشحالم این را می‌شنوم؛ باعث شد راحت‌تر صحبت کنم.",
+          "next_node_id": "N1-10-SUMMARY",
+          "score_effects": {"alliance": 2, "uncertainty_management": 1},
+          "reveals": ["client_reassured_on_non_judgmental_stance"],
+          "gaps": [],
+          "feedback": {
+            "what_happened": "موضع غیربرچسب‌زن و علمی را شفاف بیان کردید.",
+            "clinical_reason": "مشاهدات وضعیت روانی (MSE) داده زمینه‌ای هستند، نه ابزار تشخیصی؛ شفافیت در این مورد اتحاد را تقویت می‌کند.",
+            "next_step_tip": "حالا به سمت جمع‌بندی مشترک و تعیین برنامه جلسه دوم بروید."
+          }
+        },
+        {
+          "choice_id": "N1-09-B",
+          "tier": "partial",
+          "text": "نه، ما اینجا برچسب نمی‌زنیم؛ نگران نباشید.",
+          "client_reply": "امیدوارم همین‌طور باشد.",
+          "next_node_id": "N1-10-SUMMARY",
+          "score_effects": {"alliance": 1},
+          "reveals": [],
+          "gaps": ["assessment_process_not_explained"],
+          "feedback": {
+            "what_happened": "اطمینان کوتاه دادید، اما توضیح ندادید نتیجه‌گیری بالینی چطور ساخته می‌شود.",
+            "clinical_reason": "توضیح کوتاه فرایند ارزیابی، حس مشارکت و امنیت مراجع را بیشتر از یک «نگران نباشید» ساده بالا می‌برد.",
+            "next_step_tip": "معیار جمع‌بندی را با زبان ساده برای مراجع روشن کنید."
+          }
+        },
+        {
+          "choice_id": "N1-09-C",
+          "tier": "common_trap",
+          "text": "البته ظاهر و زبان بدن اطلاعات مهمی به ما می‌دهد که در تشخیص بسیار تعیین‌کننده است.",
+          "client_reply": "یعنی الان از روی نشستنم هم دارید قضاوت می‌کنید؟",
+          "next_node_id": "N1-10-SUMMARY",
+          "score_effects": {"alliance": -2, "differential_thinking": -1},
+          "reveals": [],
+          "gaps": [],
+          "feedback": {
+            "what_happened": "اهمیت تشخیصی به زبان بدن و ظاهر نسبت دادید.",
+            "clinical_reason": "زبان بدن و مکث به‌تنهایی تشخیص تولید نمی‌کنند و تأکید بیش از حد بر آن‌ها مراجع را خودآگاه و دفاعی می‌کند.",
+            "next_step_tip": "مشاهدات ظاهری را صرفاً به‌عنوان سرنخ تکمیلی کنار روایت مراجع ببینید."
+          }
+        },
+        {
+          "choice_id": "N1-09-D",
+          "tier": "premature_or_harmful",
+          "text": "از حالت چهره و خستگی‌تان هم کاملاً پیداست که فشار روانی شدیدی رویتان هست.",
+          "client_reply": "من فقط دیشب کم خوابیدم، لزوماً همه‌چیز از فشار روانی نیست.",
+          "next_node_id": "N1-10-SUMMARY",
+          "score_effects": {"alliance": -2, "differential_thinking": -2},
+          "reveals": [],
+          "gaps": [],
+          "feedback": {
+            "what_happened": "از روی ظاهر چهره، نتیجه بالینی گرفتید.",
+            "clinical_reason": "استنتاج از چهره خطای شناختی و بالینی است و همان‌طور که می‌بینید، باعث اصلاح دفاعی مراجع شد.",
+            "next_step_tip": "به‌جای حدس‌زدن از روی چهره، همیشه با سؤال مستقیم بررسی کنید."
+          }
+        }
+      ]
+    },
+    {
+      "node_id": "N1-10-SUMMARY",
+      "principle": "جمع‌بندی مشترک، حفظ عدم قطعیت، اجازه تصحیح و برنامه جلسه بعد",
+      "pose_id": "POSE-03-OPEN-ENGAGED",
+      "client_line": "حالا با این چیزهایی که گفتم، به نظرتان مشکل من دقیقاً چیست و چه کار باید بکنیم؟",
+      "choices": [
+        {
+          "choice_id": "N1-10-A",
+          "tier": "optimal",
+          "text": "چیزی که الان می‌بینیم حدود شش هفته نگرانی متمرکز بر خطای کاری، خواب ناپیوسته، افزایش قهوه و فشار هم‌زمان کار و کمک به مادر است؛ در عین حال کار، خودمراقبتی و روابط حمایتی‌تان حفظ شده‌اند. برای تشخیص قطعی هنوز زود است و عوامل پزشکی/خواب هم باید باز بمانند. چیزی را جا انداختم یا مایلید جلسه بعد ادامه بدهیم؟",
+          "client_reply": "خیلی دقیق جمع‌بندی کردید. راستش همین که عجله نمی‌کنید برچسب بزنید خیالم را راحت‌تر می‌کند؛ حتماً جلسه بعد می‌آیم.",
+          "next_node_id": "END-ENCOUNTER-01",
+          "score_effects": {"alliance": 2, "uncertainty_management": 3, "information_quality": 1},
+          "reveals": ["collaborative_summary_accepted", "agreed_to_follow_up"],
+          "gaps": [],
+          "feedback": {
+            "what_happened": "جمع‌بندی متعادل (نگرانی‌ها + قوت‌ها)، حفظ عدم قطعیت و دعوت به تصحیح انجام دادید.",
+            "clinical_reason": "این دقیقاً خروجی هدف برخورد اول است: فرضیه کاری + شکاف‌های باقی‌مانده + توافق برای ادامه، بدون تشخیص شتاب‌زده.",
+            "next_step_tip": "بر اساس داده‌های ثبت‌شده، فرمول‌بندی مقدماتی 4P را در پرونده تکمیل و با دکتر شعبانی مرور کنید."
+          }
+        },
+        {
+          "choice_id": "N1-10-B",
+          "tier": "partial",
+          "text": "فعلاً شش هفته نگرانی و کم‌خوابی دارید؛ بیایید جلسه بعد هم صحبت کنیم تا ببینیم چه می‌شود.",
+          "client_reply": "باشه، فقط کاش بیشتر می‌دانستم برنامه جلسه بعد چیست.",
+          "next_node_id": "END-ENCOUNTER-01",
+          "score_effects": {"uncertainty_management": 1},
+          "reveals": ["agreed_to_follow_up"],
+          "gaps": ["strengths_and_next_step_plan_omitted"],
+          "feedback": {
+            "what_happened": "از تشخیص زودرس پرهیز کردید، اما قوت‌های مراجع، موارد نامعلوم و هدف جلسه بعد را روشن نگفتید.",
+            "clinical_reason": "جمع‌بندی خوب علاوه بر علائم، باید منابع حمایتی و مسیر گام بعدی را هم برای مراجع شفاف کند.",
+            "next_step_tip": "در جمع‌بندی پایان جلسه، حتماً «اجازه تصحیح» و «هدف جلسه بعد» را بگنجانید."
+          }
+        },
+        {
+          "choice_id": "N1-10-C",
+          "tier": "common_trap",
+          "text": "به احتمال زیاد اختلال اضطراب فراگیر دارید، ولی برای اطمینان جلسه بعد یک پرسش‌نامه هم می‌گیریم.",
+          "client_reply": "یعنی به نظر شما اضطراب فراگیر است؟ پس چرا گفتید هنوز زود است؟",
+          "next_node_id": "END-ENCOUNTER-01",
+          "score_effects": {"uncertainty_management": -2, "differential_thinking": -1},
+          "reveals": ["agreed_to_follow_up"],
+          "gaps": [],
+          "feedback": {
+            "what_happened": "نام یک اختلال مشخص (GAD) را قبل از تکمیل ارزیابی و بررسی افتراق‌ها مطرح کردید.",
+            "clinical_reason": "مطرح‌کردن «احتمالاً GAD» با وجود شش هفته نشانه و عوامل کافئین/فشار حاد، دقیق نیست و انتظار تشخیصی غلط می‌سازد.",
+            "next_step_tip": "به‌جای نام اختلال، از «ارائه اضطرابی نیازمند بررسی بیشتر» استفاده کنید."
+          }
+        },
+        {
+          "choice_id": "N1-10-D",
+          "tier": "premature_or_harmful",
+          "text": "مشکل شما اضطراب است و از جلسه بعد درمان شناختی‌رفتاری را برای تغییر افکار شروع می‌کنیم.",
+          "client_reply": "فکر می‌کردم قبل از شروع درمان، چیزهای بیشتری درباره خواب و خستگی‌ام بررسی شود.",
+          "next_node_id": "END-ENCOUNTER-01",
+          "score_effects": {"alliance": -2, "uncertainty_management": -3},
+          "reveals": [],
+          "gaps": ["premature_diagnosis_and_treatment_plan"],
+          "feedback": {
+            "what_happened": "در پایان برخورد اول هم تشخیص قطعی دادید و هم پروتکل درمانی را اعلام کردید.",
+            "clinical_reason": "برخورد اول برای ارزیابی، ایمنی و فرمول‌بندی مقدماتی است؛ بستن پرونده در پایان جلسه اول خطای حرفه‌ای است.",
+            "next_step_tip": "شروع مداخله فقط پس از تکمیل ارزیابی، بررسی افتراق و تأیید سوپروایزر انجام می‌شود."
+          }
+        }
+      ]
+    }
+  ],
+  "carry_forward_to_encounter_02": {
+    "record_fields": [
+      "alliance_tier",
+      "revealed_facts",
+      "open_gaps",
+      "formulation_4p_draft"
+    ],
+    "encounter_02_opening_rule": "شروع جلسه دوم بر اساس alliance_tier و فهرست open_gaps تغییر می‌کند: اگر کافئین/پزشکی یا ایمنی در جلسه اول جا افتاده باشد، در یادداشت پیش‌جلسه سوپروایزر یادآوری می‌شود و نیلوفر با گارد متناسب با alliance_tier وارد می‌شود."
+  }
+}

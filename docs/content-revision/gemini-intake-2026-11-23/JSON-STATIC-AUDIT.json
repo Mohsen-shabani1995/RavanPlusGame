@@ -1,0 +1,353 @@
+{
+  "scope": "All 25 JSON case files in nested F049; static structure and exact-text counts only, not clinical or runtime validation.",
+  "cases": 25,
+  "sessions": 277,
+  "dialogue_nodes": 831,
+  "choices": 3324,
+  "nodes_per_session": {
+    "3": 277
+  },
+  "unique_choice_texts": 12,
+  "unique_client_replies": 12,
+  "unique_core_client_lines": 1,
+  "unique_session_goals": 1,
+  "unique_4p_formulations": 1,
+  "top_choice_texts": [
+    [
+      "خوش آمدید. پیش از ورود به جزئیات، با حفظ چارچوب محرمانگی بفرمایید این روزها به‌طور کلی چطور گذشت و امروز چه اولویتی برایتان مهم‌تر است؟",
+      277
+    ],
+    [
+      "خوش آمدید. سریع برویم سراغ موضوع اصلی تا وقت جلسه از دست نرود.",
+      277
+    ],
+    [
+      "طبیعی است، خیلی‌ها همین مشکل را دارند؛ از ۱ تا ۱۰ الان چقدر حالتان بد است؟",
+      277
+    ],
+    [
+      "به نظر می‌رسد مشکل شما کاملاً مشخص است و باید سریع‌تر دستورات جلسه را اجرا کنید.",
+      277
+    ],
+    [
+      "بیایید دقیقاً ببینیم در آن لحظه چه فکر، حس بدنی و واکنش رفتاری رخ می‌دهد و هم‌زمان وضعیت خواب، سلامت جسمی و منابع حمایتی‌تان چطور است.",
+      277
+    ],
+    [
+      "فقط درباره افکارتان بگویید؛ علائم بدنی و پزشکی را بعداً بررسی می‌کنیم.",
+      277
+    ]
+  ],
+  "optimal_first_nodes": 831,
+  "same_next_for_all_choices_nodes": 831,
+  "inventory": [
+    {
+      "case_id": "CASE-P1-01-NILOUFAR",
+      "name": "نیلوفر",
+      "sessions": 7,
+      "duration": 45
+    },
+    {
+      "case_id": "CASE-P1-02-ARASH",
+      "name": "آرش کریمی",
+      "sessions": 10,
+      "duration": 45
+    },
+    {
+      "case_id": "CASE-P1-03-RAHA",
+      "name": "رها زمانی",
+      "sessions": 14,
+      "duration": 45
+    },
+    {
+      "case_id": "CASE-P1-04-KIAN",
+      "name": "کیان",
+      "sessions": 8,
+      "duration": 45
+    },
+    {
+      "case_id": "CASE-P1-05-MAHTAB",
+      "name": "مهتاب",
+      "sessions": 3,
+      "duration": 45
+    },
+    {
+      "case_id": "CASE-P2-01-ROZHAN",
+      "name": "روژان امینی",
+      "sessions": 12,
+      "duration": 45
+    },
+    {
+      "case_id": "CASE-P2-02-FARHAD",
+      "name": "فرهاد توکلی",
+      "sessions": 14,
+      "duration": 45
+    },
+    {
+      "case_id": "CASE-P2-03-SHIVA",
+      "name": "شیوا محمودی",
+      "sessions": 13,
+      "duration": 45
+    },
+    {
+      "case_id": "CASE-P2-04-KAMRAN",
+      "name": "کامران یزدی",
+      "sessions": 2,
+      "duration": 45
+    },
+    {
+      "case_id": "CASE-P2-05-MAHIN",
+      "name": "مهین رحیمی",
+      "sessions": 12,
+      "duration": 45
+    },
+    {
+      "case_id": "CASE-P3-REF-01-NIMA",
+      "name": "نیما",
+      "sessions": 14,
+      "duration": 45
+    },
+    {
+      "case_id": "CASE-P3-REF-02-PARISA",
+      "name": "پریسا",
+      "sessions": 12,
+      "duration": 45
+    },
+    {
+      "case_id": "CASE-P3-NEW-01-SAMAN",
+      "name": "سامان",
+      "sessions": 12,
+      "duration": 45
+    },
+    {
+      "case_id": "CASE-P3-NEW-02-NEGAR",
+      "name": "نگار",
+      "sessions": 12,
+      "duration": 45
+    },
+    {
+      "case_id": "CASE-P4-NEW-01-HAMID",
+      "name": "حمید",
+      "sessions": 12,
+      "duration": 45
+    },
+    {
+      "case_id": "CASE-P4-NEW-02-MARYAM",
+      "name": "مریم",
+      "sessions": 12,
+      "duration": 45
+    },
+    {
+      "case_id": "CASE-P5-NEW-01-KIARASH",
+      "name": "کیارش",
+      "sessions": 12,
+      "duration": 45
+    },
+    {
+      "case_id": "CASE-P5-NEW-02-LALEH",
+      "name": "لاله",
+      "sessions": 12,
+      "duration": 45
+    },
+    {
+      "case_id": "CASE-P6-NEW-01-NAZANIN",
+      "name": "نازنین",
+      "sessions": 12,
+      "duration": 45
+    },
+    {
+      "case_id": "CASE-P6-NEW-02-BAHRAM",
+      "name": "بهرام",
+      "sessions": 12,
+      "duration": 45
+    },
+    {
+      "case_id": "CASE-P7-NEW-01-SOROUSH",
+      "name": "سروش",
+      "sessions": 12,
+      "duration": 45
+    },
+    {
+      "case_id": "CASE-P8-NEW-01-MAHSA",
+      "name": "مهسا",
+      "sessions": 12,
+      "duration": 45
+    },
+    {
+      "case_id": "CASE-P9-NEW-01-AMIRREZA",
+      "name": "امیررضا",
+      "sessions": 12,
+      "duration": 45
+    },
+    {
+      "case_id": "CASE-P10-NEW-01-POUYAN",
+      "name": "پویان",
+      "sessions": 12,
+      "duration": 45
+    },
+    {
+      "case_id": "CASE-P11-NEW-01-ELHAM",
+      "name": "الهام",
+      "sessions": 12,
+      "duration": 45
+    }
+  ],
+  "builds_static_metadata": [
+    {
+      "source_id": "F082",
+      "name": "ravanplus-web-electron/ravanplus-full-game.html",
+      "sha256": "15b06b256d1e4f4ebea363dacb4f13e0529aab1e6f9072b06e99f68e09425d4f",
+      "characters": 2566067,
+      "embedded_base64_images": 97,
+      "script_srcs": [
+        "https://cdn.tailwindcss.com/3.4.17"
+      ],
+      "contains_generic_core": false,
+      "tracks": {
+        "adult": {
+          "cases": 25,
+          "sessions": 0,
+          "turns": 0,
+          "turns_per_session": {},
+          "unique_option_texts": 0
+        },
+        "couples": {
+          "cases": 32,
+          "sessions": 0,
+          "turns": 0,
+          "turns_per_session": {},
+          "unique_option_texts": 0
+        },
+        "child": {
+          "cases": 28,
+          "sessions": 0,
+          "turns": 0,
+          "turns_per_session": {},
+          "unique_option_texts": 0
+        }
+      }
+    },
+    {
+      "source_id": "F119",
+      "name": "ravanplus-web-electron/ravanplus-full-game.html",
+      "sha256": "b573005946aabbfeadce50b36e27258db81faeae04ded0172771c6782f998bd0",
+      "characters": 8614819,
+      "embedded_base64_images": 9,
+      "script_srcs": [
+        "https://cdn.tailwindcss.com/3.4.17"
+      ],
+      "contains_generic_core": false,
+      "tracks": {
+        "adult": {
+          "cases": 25,
+          "sessions": 0,
+          "turns": 0,
+          "turns_per_session": {},
+          "unique_option_texts": 0
+        },
+        "couples": {
+          "cases": 32,
+          "sessions": 0,
+          "turns": 0,
+          "turns_per_session": {},
+          "unique_option_texts": 0
+        },
+        "child": {
+          "cases": 28,
+          "sessions": 0,
+          "turns": 0,
+          "turns_per_session": {},
+          "unique_option_texts": 0
+        }
+      }
+    },
+    {
+      "source_id": "F120",
+      "name": "ravanplus-web-electron/ravanplus-full-game.html",
+      "sha256": "c81f12988d5c8501c29c9a007c8080757192f129504a2a1325f530cd1074c840",
+      "characters": 8616252,
+      "embedded_base64_images": 9,
+      "script_srcs": [
+        "https://cdn.tailwindcss.com/3.4.17"
+      ],
+      "contains_generic_core": false,
+      "tracks": {
+        "adult": {
+          "cases": 25,
+          "sessions": 0,
+          "turns": 0,
+          "turns_per_session": {},
+          "unique_option_texts": 0
+        },
+        "couples": {
+          "cases": 32,
+          "sessions": 0,
+          "turns": 0,
+          "turns_per_session": {},
+          "unique_option_texts": 0
+        },
+        "child": {
+          "cases": 28,
+          "sessions": 0,
+          "turns": 0,
+          "turns_per_session": {},
+          "unique_option_texts": 0
+        }
+      }
+    },
+    {
+      "source_id": "F231",
+      "name": "ravanplus-final-simulator.html",
+      "sha256": "c9bee4d06e28ffc3db47ff89c05aa3ae363e177cc0085ceeb2dc51968e6d4f9e",
+      "characters": 9183847,
+      "embedded_base64_images": 10,
+      "script_srcs": [
+        "https://cdn.tailwindcss.com/3.4.17"
+      ],
+      "contains_generic_core": false,
+      "tracks_parse": "not a plain JSON literal; not executed"
+    },
+    {
+      "source_id": "F254",
+      "name": "ravanplus-web-electron/ravanplus-full-game.html",
+      "sha256": "9bf0015a1786c9a818987799c5b84c6d8afc6f127b309e4a355b2cb981aa91cc",
+      "characters": 5235356,
+      "embedded_base64_images": 97,
+      "script_srcs": [
+        "https://cdn.tailwindcss.com/3.4.17"
+      ],
+      "contains_generic_core": true,
+      "tracks": {
+        "adult": {
+          "cases": 25,
+          "sessions": 277,
+          "turns": 831,
+          "turns_per_session": {
+            "3": 277
+          },
+          "unique_option_texts": 12
+        },
+        "couples": {
+          "cases": 32,
+          "sessions": 96,
+          "turns": 285,
+          "turns_per_session": {
+            "2": 3,
+            "3": 93
+          },
+          "unique_option_texts": 9
+        },
+        "child": {
+          "cases": 28,
+          "sessions": 84,
+          "turns": 249,
+          "turns_per_session": {
+            "3": 81,
+            "2": 3
+          },
+          "unique_option_texts": 9
+        }
+      }
+    }
+  ]
+}

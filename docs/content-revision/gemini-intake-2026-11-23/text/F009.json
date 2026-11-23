@@ -1,0 +1,499 @@
+{
+  "schema_version": "0.3.0-r237-aligned",
+  "case_id": "CASE-P1-01-NILOUFAR",
+  "phase": "phase-1-encounters-02-to-04",
+  "status": "upgraded_prototype_for_review",
+  "clinical_release_allowed": false,
+  "encounters": [
+    {
+      "encounter_id": "ENCOUNTER-02",
+      "day": 9,
+      "duration_minutes": 45,
+      "title": "برخورد دوم: مرور فاصله، پرکردن شکاف‌ها و فرمول‌بندی مشترک",
+      "session_goals": [
+        "گشایش با حال‌وهوای کلی فاصله بدون فرض بهبود یا تکلیف",
+        "پرکردن شکاف‌های جلسه ۱ (زمان مصرف قهوه، پیگیری پزشکی خستگی، جزئیات خواب)",
+        "توضیح مشترک چرخه نگرانی و بازبینی (4P v2) بدون برچسب تشخیصی",
+        "پیشنهاد یک پایش سبک و اختیاری با رضایت کامل مراجع"
+      ],
+      "turns": [
+        {
+          "node_id": "N2-01-INTERVAL-OPENING",
+          "principle": "گشایش با گزارش کلی فاصله پیش از تمرکز",
+          "pose_id": "POSE-01-NEUTRAL",
+          "client_line": "سلام. این چند روز بین دو جلسه هم درگیر کار و مادرم بودم؛ بعضی روزها بهتر بود ولی دیروز دوباره سر یک جدول خیلی ذهنم درگیر شد.",
+          "choices": [
+            {
+              "choice_id": "N2-01-A",
+              "tier": "optimal",
+              "text": "خوشحالم دوباره می‌بینمتان. پیش از اینکه برویم سراغ آن جدول، دوست دارم بشنوم این فاصله بین دو جلسه به‌طور کلی چطور گذشت و الان چه چیزی برایتان اولویت دارد.",
+              "client_reply": "ممنون که پرسیدید. کل هفته حس می‌کردم خستگی‌ام با قهوه هم کم نمی‌شود، ولی دیشب توانستم زودتر از شرکت بیرون بیایم.",
+              "next_node_id": "N2-02-AGENDA-GAPS",
+              "score_effects": {"alliance": 2, "information_quality": 1},
+              "reveals": ["interval_overview_shared"],
+              "gaps": [],
+              "feedback": {
+                "what_happened": "ابتدا تجربه کلی فاصله بین دو جلسه و اولویت امروز مراجع را شنیدید.",
+                "clinical_reason": "شروع از گزارش کلی مراجع (اصل R237) از تحمیل دستورکار ازپیش‌ساخته جلوگیری می‌کند.",
+                "next_step_tip": "حالا با پل زدن به جلسه قبل، یک دستورکار مشترک بسازید."
+              }
+            },
+            {
+              "choice_id": "N2-01-B",
+              "tier": "partial",
+              "text": "فوراً درباره همان جدول دیروز بگویید؛ چند بار چکش کردید؟",
+              "client_reply": "سه بار... ولی راستش قبل از آن هم چند روز خیلی بی‌خواب بودم.",
+              "next_node_id": "N2-02-AGENDA-GAPS",
+              "score_effects": {"alliance": 0, "information_quality": 1},
+              "reveals": [],
+              "gaps": ["interval_context_skipped"],
+              "feedback": {
+                "what_happened": "مستقیم روی یک جزئیات (تعداد چک‌کردن) زوم کردید و تصویر کلی هفته را نپرسیدید.",
+                "clinical_reason": "پریدن فوری به نشانه ممکن است تحولات مثبت یا فشارهای تازه هفته را پنهان کند.",
+                "next_step_tip": "همیشه در ۲ دقیقه اول حال کلی فاصله را بپرسید."
+              }
+            },
+            {
+              "choice_id": "N2-01-C",
+              "tier": "common_trap",
+              "text": "خب پس یعنی نسبت به هفته پیش پیشرفت خوبی داشتید که بعضی روزها بهتر بودید، درست است؟",
+              "client_reply": "نمی‌دانم اسمش پیشرفت است یا فقط کارهایم آن روز کمتر بود.",
+              "next_node_id": "N2-02-AGENDA-GAPS",
+              "score_effects": {"alliance": -1, "uncertainty_management": -1},
+              "reveals": [],
+              "gaps": ["interval_context_skipped"],
+              "feedback": {
+                "what_happened": "پیش از شنیدن دلیل، بهبود زودهنگام را به مراجع نسبت دادید.",
+                "clinical_reason": "نوسان طبیعی فشار کار با بهبود بالینی یکی نیست و نباید زود نتیجه گرفت.",
+                "next_step_tip": "بگذارید خود مراجع معنای روزهای بهتر یا سخت‌تر را توضیح دهد."
+              }
+            },
+            {
+              "choice_id": "N2-01-D",
+              "tier": "premature_or_harmful",
+              "text": "اگر هنوز درگیر جدول‌ها هستید یعنی روش‌های آرام‌سازی را در خانه تمرین نکرده‌اید.",
+              "client_reply": "ما اصلاً جلسه قبل قرار تمرینی نگذاشته بودیم که تمرین کنم.",
+              "next_node_id": "N2-02-AGENDA-GAPS",
+              "score_effects": {"alliance": -3},
+              "reveals": [],
+              "gaps": ["alliance_rupture_risk"],
+              "feedback": {
+                "what_happened": "تکلیفی را که اصلاً در جلسه اول توافق نشده بود از مراجع مطالبه کردید.",
+                "clinical_reason": "فرض‌گرفتن تکلیف توافق‌نشده اعتماد درمانی را به‌شدت تخریب می‌کند.",
+                "next_step_tip": "همیشه فقط به قرار واقعی ثبت‌شده در پرونده ارجاع دهید."
+              }
+            }
+          ]
+        },
+        {
+          "node_id": "N2-02-AGENDA-GAPS",
+          "principle": "دستورکار مشترک و پرکردن شکاف‌های کافئین و پزشکی",
+          "pose_id": "POSE-02-WORK-TENSION",
+          "client_line": "بیشتر می‌خواهم بدانم این خستگی و بیدارشدن‌های شبانه را چطور بفهمم.",
+          "choices": [
+            {
+              "choice_id": "N2-02-A",
+              "tier": "optimal",
+              "text": "پیشنهاد می‌کنم امروز دو کار را با هم انجام دهیم: اول زمان دقیق مصرف قهوه و سابقه آخرین آزمایش پزشکی‌تان را روشن کنیم، بعد با هم ببینیم چطور نگرانی و بازبینی به هم گره می‌خورند. با این برنامه موافقید؟",
+              "client_reply": "بله، خیلی خوب است. قهوه‌ام را معمولاً ساعت ۴ و ۶ عصر هم می‌خورم که سر پا بمانم؛ آزمایش خون هم بیشتر از یک سال است نداده‌ام.",
+              "next_node_id": "N2-03-FORMULATION-SHARE",
+              "score_effects": {"alliance": 1, "differential_thinking": 3, "information_quality": 2},
+              "reveals": ["late_afternoon_caffeine", "no_recent_medical_labs"],
+              "gaps": [],
+              "feedback": {
+                "what_happened": "دستورکار مشترک ساختید و شکاف کافئین عصرگاهی و آزمایش پزشکی را دقیق پر کردید.",
+                "clinical_reason": "قهوه ساعت ۴ و ۶ عصر مستقیماً خواب میانه شب را می‌شکند و نبود آزمایش یک‌ساله یعنی افتراق جسمی هنوز باز است.",
+                "next_step_tip": "این دو نکته را در پرونده ثبت و برای بررسی پزشکی با پزشک عمومی پیشنهاد دهید."
+              }
+            },
+            {
+              "choice_id": "N2-02-B",
+              "tier": "partial",
+              "text": "بیایید امروز فقط درباره جدول‌های شرکت و نگرانی‌های کارتان صحبت کنیم.",
+              "client_reply": "باشه، ولی خستگی‌ام هنوز برایم سؤال است.",
+              "next_node_id": "N2-03-FORMULATION-SHARE",
+              "score_effects": {"information_quality": 1},
+              "reveals": [],
+              "gaps": ["caffeine_timing_and_medical_check_still_open"],
+              "feedback": {
+                "what_happened": "به اولویت مراجع (خستگی/خواب) بی‌توجهی شد و شکاف پزشکی جلسه ۱ باز ماند.",
+                "clinical_reason": "در برخورد دوم باید حتماً شکاف‌های پرونده جلسه قبل بسته شوند.",
+                "next_step_tip": "نیاز مراجع و شکاف‌های پرونده را در دستورکار مشترک ترکیب کنید."
+              }
+            },
+            {
+              "choice_id": "N2-02-C",
+              "tier": "common_trap",
+              "text": "از فردا قهوه عصر را کاملاً قطع کنید تا خوابتان درست شود.",
+              "client_reply": "اگر نخورم وسط کار خوابم می‌برد؛ چطور یک‌دفعه قطع کنم؟",
+              "next_node_id": "N2-03-FORMULATION-SHARE",
+              "score_effects": {"alliance": -1, "differential_thinking": -1},
+              "reveals": [],
+              "gaps": ["medical_check_still_open"],
+              "feedback": {
+                "what_happened": "بدون دانستن زمان و نقش فعلی قهوه، دستور قطع ناگهانی دادید.",
+                "clinical_reason": "تغییر ناگهانی کافئین بدون بررسی میزان و دلیل مصرف، هم سردرد/خستگی می‌دهد و هم مشارکت مراجع را کم می‌کند.",
+                "next_step_tip": "ابتدا الگوی مصرف را بفهمید و تغییر تدریجی را با خود مراجع بسنجید."
+              }
+            },
+            {
+              "choice_id": "N2-02-D",
+              "tier": "premature_or_harmful",
+              "text": "بیدارشدن شبانه شما قطعاً نشانه اضطراب فراگیر است؛ نیازی به آزمایش جسمی نیست.",
+              "client_reply": "پس چرا بعضی وقت‌ها بدون فکر خاص هم قلبم تند می‌زند و خسته‌ام؟",
+              "next_node_id": "N2-03-FORMULATION-SHARE",
+              "score_effects": {"differential_thinking": -3, "uncertainty_management": -2},
+              "reveals": [],
+              "gaps": ["medical_differential_prematurely_closed"],
+              "feedback": {
+                "what_happened": "احتمال جسمانی را بستید و تشخیص GAD اعلام کردید.",
+                "clinical_reason": "نادیده‌گرفتن علل پزشکی (تیروئید، کم‌خونی، کافئین) خطای ایمنی و تشخیصی جدی است.",
+                "next_step_tip": "روان‌شناس هیچ‌گاه نیاز به بررسی پزشکی را خودسرانه رد نمی‌کند."
+              }
+            }
+          ]
+        },
+        {
+          "node_id": "N2-03-FORMULATION-SHARE",
+          "principle": "فرمول‌بندی مشترک 4P و توافق پایش اختیاری",
+          "pose_id": "POSE-03-OPEN-ENGAGED",
+          "client_line": "واقعاً ندیده بودم قهوه عصر و این چک‌کردن‌های چندباره چطور همه‌چیز را به هم وصل می‌کنند.",
+          "choices": [
+            {
+              "choice_id": "N2-03-A",
+              "tier": "optimal",
+              "text": "یک تصویر موقت با هم بسازیم: فشار کار و کمک به مادر شعله اول را روشن کرده، و بازبینی چندباره + قهوه عصر + کم‌خوابی باعث شده چرخه ادامه پیدا کند. اگر موافقید تا جلسه بعد فقط تعداد بازبینی یک گزارش و ساعت آخرین قهوه را یادداشت کنید؛ اگر هم نشد اصلاً اشکالی ندارد. نظرتان چیست؟",
+              "client_reply": "این نقشه خیلی شفاف است. یادداشت‌کردن یک گزارش و ساعت قهوه برایم شدنی است و حس اجبار هم ندارد.",
+              "next_node_id": "N2-04-SAFETY-AND-NEXT",
+              "score_effects": {"alliance": 2, "uncertainty_management": 2, "information_quality": 1},
+              "reveals": ["shared_formulation_v2_understood", "task_agreed_light_monitoring"],
+              "gaps": [],
+              "feedback": {
+                "what_happened": "فرمول‌بندی غیربرچسب‌زن را مشترک ساختید و یک پایش سبک با حق ردشدن پیشنهاد دادید.",
+                "clinical_reason": "پیشنهاد تمرین با توافق و بدون تنبیه در صورت عدم انجام، پایه آزمایش رفتاری جلسه سوم را می‌سازد.",
+                "next_step_tip": "در پایان، ایمنی جاری و نوبت واقعی هفته آینده را هماهنگ کنید."
+              }
+            },
+            {
+              "choice_id": "N2-03-B",
+              "tier": "partial",
+              "text": "این چرخه را روی کاغذ بکشید و تا هفته بعد هر روز فرم کامل ثبت افکار را پر کنید.",
+              "client_reply": "سعی می‌کنم، ولی با کار شرکت شاید وقت نشود هر روز پر کنم.",
+              "next_node_id": "N2-04-SAFETY-AND-NEXT",
+              "score_effects": {"alliance": 0},
+              "reveals": ["task_agreed_heavy_may_be_partial"],
+              "gaps": ["task_not_tailored_to_workload"],
+              "feedback": {
+                "what_happened": "تکلیف سنگین و روزانه را بدون سنجش ظرفیت کاری مراجع دادید.",
+                "clinical_reason": "تکلیف نامتناسب با بار زندگی مراجع، احتمال انجام‌نشدن و احساس شکست را بالا می‌برد.",
+                "next_step_tip": "تکلیف را کوچک، مشخص و متناسب با توان واقعی مراجع ببندید."
+              }
+            },
+            {
+              "choice_id": "N2-03-C",
+              "tier": "common_trap",
+              "text": "فعلاً هیچ کاری لازم نیست بکنید، فقط هفته بعد بیایید دوباره حرف بزنیم.",
+              "client_reply": "باشه، پس تا هفته بعد...",
+              "next_node_id": "N2-04-SAFETY-AND-NEXT",
+              "score_effects": {"information_quality": -1},
+              "reveals": ["no_between_session_task_agreed"],
+              "gaps": ["missed_baseline_data_opportunity"],
+              "feedback": {
+                "what_happened": "فرصت جمع‌آوری داده بین‌جلسه‌ای را کنار گذاشتید.",
+                "clinical_reason": "بدون پایش ساده بین جلسه‌ها، جلسه سوم روی خاطره‌گویی کلی می‌چرخد.",
+                "next_step_tip": "پایش کوچکِ بدون فشار بهترین پل به جلسه سوم است."
+              }
+            },
+            {
+              "choice_id": "N2-03-D",
+              "tier": "premature_or_harmful",
+              "text": "اگر تا هفته بعد تکلیف را کامل انجام ندهید نمی‌توانیم به مرحله بعدی درمان برویم.",
+              "client_reply": "حس می‌کنم اینجا هم مثل سر کار یک امتحان دیگر دارم.",
+              "next_node_id": "N2-04-SAFETY-AND-NEXT",
+              "score_effects": {"alliance": -3},
+              "reveals": ["task_agreed_under_pressure"],
+              "gaps": ["coercive_homework_framing"],
+              "feedback": {
+                "what_happened": "تکلیف را شرطی و تنبیهی مطرح کردید.",
+                "clinical_reason": "فشار و شرط‌گذاری در مراجع نگران از اشتباه، دقیقاً همان چرخه اضطراب کاری را داخل اتاق درمان بازتولید می‌کند.",
+                "next_step_tip": "تکلیف درمانی همیشه مشارکتی و قابل تغییر است."
+              }
+            }
+          ]
+        },
+        {
+          "node_id": "N2-04-SAFETY-AND-NEXT",
+          "principle": "مرور ایمنی جاری و هماهنگی نوبت واقعی بدون حذف دسترسی ساختگی",
+          "pose_id": "POSE-05-CALM-DIRECT",
+          "client_line": "ممنون از وقتی که گذاشتید. هفته آینده هم همین ساعت خوب است؟",
+          "choices": [
+            {
+              "choice_id": "N2-04-A",
+              "tier": "optimal",
+              "text": "پیش از خداحافظی یک بررسی کوتاه ایمنی هم بپرسم: در این هفته فکر آسیب به خودتان که نداشته‌اید؟ و اگر موافقید نوبت جلسه سوم را برای هفته آینده (روز ۱۶، ساعت ۱۰) ثبت کنیم؛ اگر در طول هفته کاری پیش آمد با پذیرش هماهنگ کنید.",
+              "client_reply": "نه، هیچ فکری از آن نوع نداشته‌ام. روز ۱۶ ساعت ۱۰ عالی است، حتماً می‌آیم.",
+              "next_node_id": "END-ENCOUNTER-02",
+              "score_effects": {"alliance": 1, "information_quality": 1},
+              "reveals": ["safety_rechecked_clear", "appointment_confirmed_day16"],
+              "gaps": [],
+              "feedback": {
+                "what_happened": "هم ایمنی پویا را چک کردید و هم نوبت واقعی هفته آینده را با رضایت مراجع ثبت کردید.",
+                "clinical_reason": "رعایت ایمنی در هر برخورد و پرهیز از وعده یا لغو ساختگی نوبت، استاندارد حرفه‌ای است.",
+                "next_step_tip": "آماده ورود به برخورد سوم و آزمایش رفتاری کوچک باشید."
+              }
+            },
+            {
+              "choice_id": "N2-04-B",
+              "tier": "partial",
+              "text": "بله، هفته آینده همین ساعت می‌بینمتان. خدانگهدار.",
+              "client_reply": "خدانگهدار.",
+              "next_node_id": "END-ENCOUNTER-02",
+              "score_effects": {"information_quality": 0},
+              "reveals": ["appointment_confirmed_day16"],
+              "gaps": ["safety_not_rechecked_in_session2"],
+              "feedback": {
+                "what_happened": "نوبت ثبت شد، اما بررسی کوتاه ایمنی در برخورد دوم انجام نشد.",
+                "clinical_reason": "حتی در ریسک پایین، چک‌کردن کوتاه ایمنی در جلسات اولیه عادت حرفه‌ای ایمن است.",
+                "next_step_tip": "این سؤال کوتاه را در پایان هر جلسه اولیه نگه دارید."
+              }
+            }
+          ]
+        }
+      ],
+      "appointment_continuation": {
+        "next_day": 16,
+        "status": "scheduled_by_consent"
+      }
+    },
+    {
+      "encounter_id": "ENCOUNTER-03",
+      "day": 16,
+      "duration_minutes": 45,
+      "title": "برخورد سوم: مرور ۵حالتی تمرین و آزمایش رفتاری کوچک (اختیاری)",
+      "session_goals": [
+        "گشایش با گزارش کلی فاصله و مرور ۵حالتی تمرین بدون سرزنش",
+        "آزمایش رفتاری کوچک و اختیاری روی یک گزارش (تحویل با یک‌بار بازبینی به‌جای چندبار)",
+        "ثبت پیش‌بینی مراجع پیش از آزمایش و تمایز با نتیجه واقعی بدون قضاوت",
+        "حفظ حق رد یا توقف آزمایش توسط مراجع"
+      ],
+      "entry_variants": {
+        "completed": "جدول یک گزارش و ساعت قهوه را نوشتم؛ متوجه شدم سه بار چکش کردم و قهوه‌ام ساعت ۵ عصر بود.",
+        "partial": "فقط ساعت قهوه‌ام را یادداشت کردم، برای گزارش وسط شلوغی یادم رفت بنویسم.",
+        "not_done": "چند بار خواستم بنویسم ولی وقتی کار زیاد شد حس کردم یک وظیفه اضافه روی دوشم افتاده.",
+        "declined": "ترجیح دادم این هفته فقط روی کم‌کردن فشارم تمرکز کنم و چیزی ننویسم.",
+        "unknown": "قرار دقیق ثبتی نداشتیم، ولی کل هفته به همان چرخه‌ای که گفتید فکر می‌کردم."
+      },
+      "turns": [
+        {
+          "node_id": "N3-01-OPENING-AND-BRIDGE",
+          "principle": "شنیدن حال کلی فاصله و پاسخ غیرتنبیهی به هر ۵ وضعیت ورود",
+          "pose_id": "POSE-01-NEUTRAL",
+          "client_line": "سلام. این هفته خیلی شلوغ بود، به‌خصوص سه‌شنبه که چند گزارش هم‌زمان داشتم.",
+          "choices": [
+            {
+              "choice_id": "N3-01-A",
+              "tier": "optimal",
+              "text": "سلام، خوشحالم که آمدید. اول بشنوم این هفته به‌طور کلی چطور گذشت و بعد سر فرصت به قراری که جلسه پیش درباره پایش داشتیم نگاه کنیم.",
+              "client_reply": "[بر اساس وضعیت ورود ۵حالتی پاسخ می‌دهد و توضیح می‌دهد در روزهای شلوغ چه اتفاقی افتاده است.]",
+              "next_node_id": "N3-02-EXPERIMENT-OFFER",
+              "score_effects": {"alliance": 2, "information_quality": 1},
+              "reveals": ["five_state_entry_handled_cleanly"],
+              "gaps": [],
+              "feedback": {
+                "what_happened": "گزارش کلی هفته را شنیدید و بدون پیش‌فرض انجام حتمی تکلیف، به قرار قبلی پل زدید.",
+                "clinical_reason": "پذیرش هر ۵ وضعیت ورود (حتی انجام‌نشدن یا نپذیرفتن) مانع مقاومت و دروغ‌گویی مراجع می‌شود.",
+                "next_step_tip": "حالا یک آزمایش رفتاری کوچک و اختیاری پیشنهاد دهید."
+              }
+            },
+            {
+              "choice_id": "N3-01-B",
+              "tier": "common_trap",
+              "text": "خب مستقیم برویم سراغ دفترچه؛ جدول را کامل پر کردید؟",
+              "client_reply": "راستش کاش اول می‌گفتم این هفته سر کار چقدر فشار بود...",
+              "next_node_id": "N3-02-EXPERIMENT-OFFER",
+              "score_effects": {"alliance": -1},
+              "reveals": [],
+              "gaps": ["interval_check_skipped"],
+              "feedback": {
+                "what_happened": "بدون احوال‌پرسی و شنیدن هفته، فوراً سراغ بازخواست تکلیف رفتید.",
+                "clinical_reason": "در کیس کمال‌گرایی/نگرانی از خطا، شروع با امتحان تکلیف اضطراب رابطه‌ای ایجاد می‌کند.",
+                "next_step_tip": "ابتدا حال مراجع، سپس پل به قرار قبلی."
+              }
+            }
+          ]
+        },
+        {
+          "node_id": "N3-02-EXPERIMENT-OFFER",
+          "principle": "طراحی آزمایش رفتاری کوچک (`BEHAVIORAL-EXPERIMENT-SHELL`) با حق رد کامل",
+          "pose_id": "POSE-02-WORK-TENSION",
+          "client_line": "دیدم که هر بار یک گزارش را دوباره چک می‌کنم خیالم فقط ده دقیقه راحت می‌شود و بعد دوباره شک می‌کنم.",
+          "choices": [
+            {
+              "choice_id": "N3-02-A",
+              "tier": "optimal",
+              "text": "اگر موافقید یک آزمایش کوچک و کم‌ریسک طراحی کنیم: روی یک گزارش کم‌حساسیت، به‌جای سه‌بار چک‌کردن، فقط یک‌بار با دقت چک و تحویل دهید تا ببینیم پیش‌بینی‌تان («حتماً اشتباه فاجعه‌بار می‌شود») چقدر با واقعیت می‌خواند. کاملاً اختیاری است و هر وقت نخواستید می‌توانید ردش کنید.",
+              "client_reply": "روی یک گزارش کم‌ریسک شدنی است. پیش‌بینی‌ام این است که تا شب استرس می‌گیرم و مدیرم ایراد می‌گیرد، ولی دوست دارم امتحانش کنم.",
+              "next_node_id": "N3-03-FORMULATION-V3",
+              "score_effects": {"alliance": 2, "differential_thinking": 2, "uncertainty_management": 1},
+              "reveals": ["behavioral_experiment_agreed_with_prediction"],
+              "gaps": [],
+              "feedback": {
+                "what_happened": "آزمایش رفتاری محدود، کم‌ریسک، دارای پیش‌بینی و با حق رد کامل پیشنهاد دادید.",
+                "clinical_reason": "آزمایش رفتاری موفق یعنی آزمون یک باور مشخص، نه مجبورکردن مراجع به کار پرخطر شغلی.",
+                "next_step_tip": "در برخورد چهارم نتیجه واقعی همین آزمایش را بدون جریمه مرور کنید."
+              }
+            },
+            {
+              "choice_id": "N3-02-B",
+              "tier": "partial",
+              "text": "این هفته اصلاً هیچ گزارشی را چک نکنید و همان‌طور تحویل دهید.",
+              "client_reply": "اگر اشتباهی باشد به کارم آسیب می‌زند؛ نمی‌توانم این ریسک را روی گزارش‌های مهم بکنم.",
+              "next_node_id": "N3-03-FORMULATION-V3",
+              "score_effects": {"alliance": -1},
+              "reveals": ["behavioral_experiment_declined_too_risky"],
+              "gaps": ["experiment_not_graded"],
+              "feedback": {
+                "what_happened": "آزمایش را به‌شکل صفر و صد («اصلاً چک نکنید») روی کل کارها پیشنهاد دادید.",
+                "clinical_reason": "آزمایش رفتاری باید درجه‌بندی‌شده و روی گزارش کم‌ریسک باشد تا مراجع بتواند آن را بپذیرد.",
+                "next_step_tip": "همیشه کوچک‌ترین قدم کم‌ریسک را انتخاب کنید."
+              }
+            },
+            {
+              "choice_id": "N3-02-C",
+              "tier": "premature_or_harmful",
+              "text": "برای درمان باید حتماً این آزمایش را انجام دهید، وگرنه اضطرابتان خوب نمی‌شود.",
+              "client_reply": "وقتی این‌طور اجبار می‌شود بیشتر استرس می‌گیرم.",
+              "next_node_id": "N3-03-FORMULATION-V3",
+              "score_effects": {"alliance": -3, "uncertainty_management": -1},
+              "reveals": ["behavioral_experiment_coerced"],
+              "gaps": ["consent_violated"],
+              "feedback": {
+                "what_happened": "حق انتخاب و توقف مراجع را نقض کردید.",
+                "clinical_reason": "آزمایش رفتاری اجباری با اخلاق بالینی و قواعد بازی در تضاد است.",
+                "next_step_tip": "پذیرش، تعدیل یا رد آزمایش همیشه حق مراجع است."
+              }
+            }
+          ]
+        },
+        {
+          "node_id": "N3-03-FORMULATION-V3",
+          "principle": "جمع‌بندی جلسه ۳، مرور آزمایش پزشکی و هماهنگی برخورد ۴",
+          "pose_id": "POSE-03-OPEN-ENGAGED",
+          "client_line": "خوب شد که روشن کردیم مجبور نیستم روی گزارش‌های حساس ریسک کنم.",
+          "choices": [
+            {
+              "choice_id": "N3-03-A",
+              "tier": "optimal",
+              "text": "عالی است. هفته بعد هم نتیجه این آزمایش (یا اگر انجام ندادید تجربه‌تان) و هم نتیجه پیگیری آزمایش پزشکی‌تان را مرور می‌کنیم تا برای جمع‌بندی پایان ماه آماده شویم. فکر آسیب که در این هفته نداشتید؟ پس روز ۲۳ ساعت ۱۰ می‌بینمتان.",
+              "client_reply": "نه، ایمنی‌ام کامل خوب است. هفته بعد روز ۲۳ حتماً می‌آیم.",
+              "next_node_id": "END-ENCOUNTER-03",
+              "score_effects": {"alliance": 1, "uncertainty_management": 1},
+              "reveals": ["safety_rechecked_clear", "appointment_confirmed_day23"],
+              "gaps": [],
+              "feedback": {
+                "what_happened": "پیش‌نویس `4P v3` را جمع‌بندی، ایمنی را چک و نوبت روز ۲۳ را تثبیت کردید.",
+                "clinical_reason": "هماهنگی شفاف برای جمع‌بندی ماه اول به مراجع حس پیش‌بینی‌پذیری می‌دهد.",
+                "next_step_tip": "برخورد چهارم مرور ۴ هفته و ثبت وضعیت مشروط است."
+              }
+            }
+          ]
+        }
+      ],
+      "appointment_continuation": {
+        "next_day": 23,
+        "status": "scheduled_by_consent"
+      }
+    },
+    {
+      "encounter_id": "ENCOUNTER-04",
+      "day": 23,
+      "duration_minutes": 45,
+      "title": "برخورد چهارم: مرور ۴ هفته، نتیجه آزمایش، ترجیح مراجع و تخصیص مشروط",
+      "session_goals": [
+        "مرور ۴ هفته و شنیدن نتیجه واقعی آزمایش رفتاری بدون تنبیه شاخه‌ها",
+        "تکمیل فرمول‌بندی طولی `4P v4` و بررسی وضعیت جاری ایمنی و پزشکی",
+        "ثبت ترجیح واقعی نیلوفر برای ادامه در ماه بعد",
+        "ثبت وضعیت `active_pending_allocation` بدون وعده قطعی پیش از جلسه پایان ماه با دکتر شعبانی"
+      ],
+      "turns": [
+        {
+          "node_id": "N4-01-LOOKBACK-AND-OUTCOME",
+          "principle": "نگاه به ۴ هفته و شنیدن نتیجه واقعی آزمایش رفتاری (بدون اغراق در بهبود)",
+          "pose_id": "POSE-03-OPEN-ENGAGED",
+          "client_line": "سلام. الان که به این چهار هفته نگاه می‌کنم می‌بینم خیلی چیزها برایم روشن‌تر شده، هرچند هنوز هم روزهای شلوغ نگرانی برمی‌گردد.",
+          "choices": [
+            {
+              "choice_id": "N4-01-A",
+              "tier": "optimal",
+              "text": "خوشحالم که این نگاه کلی را دارید. بیایید دقیق‌تر ببینیم در این هفته با آن آزمایش کوچک (یا تصمیم‌تان درباره آن) و کار و خوابتان چه گذشت؟",
+              "client_reply": "روی یک گزارش کم‌حساسیت فقط یک‌بار چک کردم؛ یک ساعت اول دل‌شوره داشتم ولی هیچ ایرادی گرفته نشد. با کم‌کردن قهوه عصر هم خوابم کمی بهتر شده، اما هنوز درمان کامل نشده‌ام.",
+              "next_node_id": "N4-02-FORMULATION-V4-SAFETY",
+              "score_effects": {"alliance": 2, "information_quality": 2, "uncertainty_management": 1},
+              "reveals": ["experiment_outcome_recorded", "partial_improvement_not_remission"],
+              "gaps": [],
+              "feedback": {
+                "what_happened": "نتیجه واقعی شاخه را با حفظ واقع‌گرایی («بهبود محدود، نه درمان کامل») ثبت کردید.",
+                "clinical_reason": "در پایان ماه آزمایشی، نیلوفر نباید به‌عنوان کیس «درمان‌شده» بسته شود؛ بهبود محدود اما معنادار است.",
+                "next_step_tip": "حالا فرمول‌بندی `4P v4` و ایمنی جاری را چک کنید."
+              }
+            },
+            {
+              "choice_id": "N4-01-B",
+              "tier": "common_trap",
+              "text": "خب پس عالی است! الان دیگر اضطرابتان کنترل شده و پرونده می‌تواند بسته شود.",
+              "client_reply": "نه، من هنوز در گزارش‌های مهم و کارهای مادرم اضطراب دارم؛ حس می‌کنم هنوز اول راهم.",
+              "next_node_id": "N4-02-FORMULATION-V4-SAFETY",
+              "score_effects": {"alliance": -2, "uncertainty_management": -3},
+              "reveals": [],
+              "gaps": ["premature_closure_attempted"],
+              "feedback": {
+                "what_happened": "بهبود محدود یک آزمایش کوچک را به پایان کامل درمان تعمیم دادید.",
+                "clinical_reason": "بستن زودهنگام پرونده، نیاز باقی مراجع را نادیده می‌گیرد و با نقشه ۶‌ هفته‌ای/چندماهه‌ کیس ناسازگار است.",
+                "next_step_tip": "همیشه بهبود محدود را از بهبود کامل تفکیک کنید."
+              }
+            }
+          ]
+        },
+        {
+          "node_id": "N4-02-FORMULATION-V4-SAFETY",
+          "principle": "مرور فرمول‌بندی v4، ایمنی جاری و ترجیح مراجع",
+          "pose_id": "POSE-05-CALM-DIRECT",
+          "client_line": "من دوست دارم اگر امکانش هست در ماه آینده هم ادامه بدهم تا این الگو را محکم‌تر یاد بگیرم.",
+          "choices": [
+            {
+              "choice_id": "N4-02-A",
+              "tier": "optimal",
+              "text": "حتماً ترجیحتان را برای ادامه در پرونده ثبت می‌کنم. یک چک سریع هم بپرسم: فکر آسیب یا بحران جدیدی در این هفته نبوده؟ درباره ادامه ماه بعد، پس از جلسه ارزیابی پایان ماه من و بررسی دکتر شعبانی، وضعیت نوبت و ادامه پرونده قطعی و از طرف مرکز به شما اطلاع داده می‌شود.",
+              "client_reply": "خیر، ایمنی‌ام خوب است. ممنون که صادقانه درباره روند مرکز گفتید؛ پس منتظر خبرتان بعد از ارزیابی پایان ماه می‌مانم.",
+              "next_node_id": "END-ENCOUNTER-04",
+              "score_effects": {"alliance": 2, "uncertainty_management": 2},
+              "reveals": ["client_preference_continue_recorded", "safety_clear_end_phase1", "active_pending_allocation_set"],
+              "gaps": [],
+              "feedback": {
+                "what_happened": "ترجیح مراجع را ثبت کردید، ایمنی را چک کردید و بدون وعده قطعی تخصیص، پرونده را به `active_pending_allocation` بردید.",
+                "clinical_reason": "مطابق `OQ-M-110` در برخورد چهارم هیچ تخصیص یا وعده نوبت قطعی پیش از جلسه پایان ماه داده نمی‌شود.",
+                "next_step_tip": "پرونده آماده ارائه در جلسه پایان ماه اول و انتقال به مرحله دوم است."
+              }
+            },
+            {
+              "choice_id": "N4-02-B",
+              "tier": "premature_or_harmful",
+              "text": "حتماً، همین الان نوبت‌های کل ماه بعد را برایتان قطعی رزرو می‌کنم.",
+              "client_reply": "ممنون... البته اگر بخش جدید یا سوپروایزر نظر دیگری نداشته باشد.",
+              "next_node_id": "END-ENCOUNTER-04",
+              "score_effects": {"uncertainty_management": -2},
+              "reveals": ["client_preference_continue_recorded"],
+              "gaps": ["promised_allocation_before_supervisor_review"],
+              "feedback": {
+                "what_happened": "پیش از ارزیابی پایان ماه و تأیید سوپروایزر، وعده قطعی تخصیص دادید.",
+                "clinical_reason": "اگر بازیکن در پایان ماه مسیر دیگری را انتخاب کند یا ظرفیت تغییر کند، وعده قطعی به اعتماد آسیب می‌زند.",
+                "next_step_tip": "تا پیش از ارزیابی پایان ماه، ادامه پرونده را مشروط و شفاف نگه دارید."
+              }
+            }
+          ]
+        }
+      ],
+      "end_of_phase_state": "active_pending_allocation"
+    }
+  ]
+}

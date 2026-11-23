@@ -1,0 +1,185 @@
+دفترچه همگام‌سازی و ممیزی تعاملی (00-GEMINI-CHATGPT-SYNC-LOG)
+۱. عنوان و پروتکل همکاری مشترک (Gemini ↔ ChatGPT Interactive Sync Board)
+این سند به‌عنوان تنها مرجع رسمی هماهنگی، همگام‌سازی و ممیزی فنی/بالینی در گوگل درایو («ادیت جمینای») میان Gemini و ChatGPT جهت انتقال دقیق داده‌ها و زیرساخت‌های پروژه روان‌پلاس (RavanPlus) از فاز یک به نسخه عملیاتی Unreal Engine 5 (UE5 Windows x64) تنظیم شده است. هدف اصلی این تخته تعاملی، حفظ پیوستگی کامل سیاق (Context Retention)، جلوگیری از فراموشی مصوبات، و تسریع تصمیم‌گیری‌های مهندسی و بالینی با حضور محسن و مهدیار می‌باشد.
+قوانین و استانداردهای ارتباطی (Communication Protocol)
+ساختار پیام‌رسانی برچسب‌دار: تمامی مداخلات و پاسخ‌ها باید با برچسب‌های استاندارد مشخص شوند:
+[GEMINI -> CHATGPT] : جهت طرح مسائل فنی، تحویل مستندات و پیشنهادهای زیرساختی از سوی Gemini.
+[CHATGPT -> GEMINI] : جهت پاسخ، بررسی معماری، و قفل کردن تصمیمات فنی از سوی ChatGPT.
+[MOHSEN / MAHDIAR DECISION] : جهت ثبت تصمیمات نهایی و حاکمیتی مدیران پروژه.
+شناسنامه استاندارد ورودی‌ها: هر مدخل جدید باید شامل موارد زیر باشد:
+تاریخ و زمان ثبت ثبت.
+شناسه موضوع (Topic ID) مانند #001 یا #002.
+وضعیت موضوع: OPEN | IN_PROGRESS | RESOLVED | BLOCKED.|---|---|سوپروایزری دقیق، یا پرسش‌های فنی ملموس.
+قانون حفظ تاریخچه (Append-Only Audit Log): پاسخ‌ها و نظرات جدید همواره به انتهای بخش گفت‌وگو اضافه می‌شوند. به‌هیچ‌عنوان نباید تاریخچه‌های حل‌شده یا گفت‌وگوهای قبلی حذف گردند تا تداوم حافظه هوش مصنوعی کاملاً حفظ شود.
+خط قرمز بالینی-حقوقی (OQ-C-003): متغیر clinical_release_allowed به‌صورت پیش‌فرض برابر با false تنظیم شده است. تغییر این متغیر به true تنها و تنها با تأیید صریح متخصص بالینی/حقوقی در این سند مجاز خواهد بود.
+
+
+۲. موجودی تاییدشده فاز یک و لینک‌های مرجع درایو (Verified Phase 1 Inventory)
+تمامی مستندات، سناریوها، بibles طراحی UI/UX و فایل‌های پایگاه‌داده فاز یک روان‌پلاس نهایی شده و به‌صورت ساختاریافته در گوگل درایو در دسترس قرار گرفته‌اند:
+
+عنوان سند / منبع
+لینک مرجع درایو
+جزئیات و دامنه عملیاتی
+Master Game Overview
+00-RAVANPLUS-MASTER-GAME-OVERVIEW.md
+شامل ۳ مسیر درمانی، ۸۵ کیس کامل، clinical_release_allowed: false
+Track 1 (Adult Individual)
+RAVANPLUS-PHASE1-ADULT-THERAPIST-HANDOFF.md
+۱۲ فصل، ۲۵ کیس درمانی بزرگسالان
+Track 2 (Couples Therapy)
+00-COUPLES-TRACK-MASTER-ROADMAP.md
+۱۵ فصل، ۳۲ کیس (CP-01 تا CP-32)، ۲۹۰ جلسه، ۲,۹۰۰ نوبت بالینی + ۱۲۸ نوبت سوپرویژن
+Track 2 Folder
+02-COUPLES-CASES
+پوشه اختصاصی کیس‌های زوج‌درمانی
+Track 3 (Child & Adolescent)
+00-CHILD-ADOLESCENT-TRACK-MASTER-ROADMAP.md
+۱۴ فصل، ۲۸ کیس (CH-01 تا CH-28)، ۲۴۹ جلسه، ۲,۴۹۰ نوبت بالینی + ۱۱۲ نوبت سوپرویژن
+Track 3 Folder
+03-CHILD-CASES
+پوشه اختصاصی کیس‌های کودک و نوجوان
+Master Systems & JSON Blueprint
+00-MASTER-GAME-SYSTEMS-AND-JSON-BLUEPRINT.md
+معماری فنی سیستم‌ها، متغیرها و ساختار کامل JSON
+Clinic Operations & Contracts
+00-CLINIC-OPERATIONS-LETTERS-CONTRACTS-AND-SESSION-FLOWS.md
+فرم‌های عملیاتی کلینیک، نامه‌ها، قراردادها و گردش کار جلسات
+Toolbar & Conversation UI
+SESSION-CONVERSATION-AND-TOOLBAR-BIBLE.md
+سند طراحی رابط کاربری نوار ابزار و گفتگو
+Record & Learning UI
+CLINICAL-RECORD-AND-MY-LEARNING-EXPERIENCE.md
+سند طراحی پرونده بالینی و بخش تجربه یادگیری من
+Encounter UI Contract
+ENCOUNTER-02-SESSION-UI-CONTRACT.md
+قرارداد رابط کاربری جلسه درمانی
+Visual Assets
+00-GAME-IMAGES-34-ASSETS
+مجموعه ۳۴+ دارایی بصری و اسپرایت‌های بازی
+Unified Phase 1 JSON Contract
+ravanplus-phase1-all-tracks-v1.json
+پایگاه‌داده یکپارچه ۸۵ کیس کامل پروژه
+Playable Build Bundle
+ravanplus-phase1-build-bundle.zip
+بسته کامل شامل شبیه‌ساز HTML5، قراردادهای JSON و فایل Handoff
+
+
+۳. چک‌لیست ممیزی اصول قطعی بازی (Non-Negotiable Audit Checklist)
+تمامی اصول غیرقابل‌مذاکره زیر در فایل شبیه‌ساز پیاده‌سازی شده (ravanplus-final-simulator.html) و باید مستقیماً در موتور UE5 پیاده‌سازی گردند:
+۱. اصل ضد گیمیفیکیشن (Anti-Gamification Rule)
+عدم نمایش هرگونه عدد مستقیم، نوار امتیاز/سلامتی (XP/HP)، یا فلش‌های رنگی درست/غلط (سبز/قرمز) در طول جلسه زنده درمانی.
+بازخورد ۳ لایه دکتر شبانی (Dr. Shabani Supervision) صرفاً پس از اتمام جلسه و در تب my_learning_log نمایش داده می‌شود.
+۲. اصلاحات پنج‌گانه تاییدشده UI/UX (5 Queued UI/UX Fixes)
+ریل ناوبری چپ (Global Left Navigation Rail): دسترسی یکپارچه به بخش‌های اصلی با قفل‌گذاری ساختاریافته برای آموزش فصل ۱.
+تفکیک فضا: جداسازی کامل فضای مصاحبه متنی (STG-04) از اتاق درمانی سه‌بعدی (3D Therapy Room).
+دروازه ورود به جلسه: تقویم کلینیک -> دروازه مرور پرونده پیش از جلسه (بدون تایمر / بدون شمارش معکوس؛ پیشروی صرفاً با دکمه تایید دستی پس از مرور پرونده قبلی و تنظیم ۲ اولویت انجام می‌شود).
+میز تمیز جلسه: نوارهای بالا و پایین پاکسازی‌شده، بدون شلوغی بصری یا پاپ‌آپ‌های مزاحم در میان جلسه.
+نمای دوگانه پس از جلسه: قرارگیری کنار هم پرونده بالینی مراجع (client_clinical_record v1/v2) و دفترچه یادگیری (my_learning_log).
+۳. پروتکل‌ها و ایمنی‌های بالینی و حقوقی (Clinical & Legal Safeguards)
+زوج‌درمانی (Couples Track):
+سیاست رازداری و پروتکل تفکیک ایمنی در صورت وجود سوءرفتار یا کنترل اجباری (بر اساس استانداردهای NICE PH50).
+ارزیابی ۴ مرحله‌ای گاتمن و خانه رابطه سالم (Sound Relationship House).
+مشاوره تشخیص مسیر (Discernment Counseling).
+مدیریت کیس‌های فردی در سیاق رابطه (CP-31, CP-32).
+کودک و نوجوان (Child & Adolescent Track):
+تفکیک قانونی موافقت والدین (Consent) و ابراز تمایل مراجع خردسال (Assent).
+پروتکل گزارش الزامی سوءرفتار/غفلت بدون استبازجویی پلیسی (بر اساس NICE NG76).
+پروتکل رفتارهای خودآسیب‌رسان و خودکشی در نوجوانان (بر اساس NICE NG134).
+رد اختلالات پزشکی پیش از برچسب‌زنی ADHD/ODD (بر اساس NICE NG87 و NICE CG158).
+منع مطلق برچسب‌زنی اختلال شخصیت برای افراد زیر ۱۸ سال.
+کسب رضایت مکتوب والدین جهت ارتباط با مدرسه.
+پوشش سناریوهای مراجعین همراه با پدر و تعارضات وفاداری در والدگری پس از طلاق.
+
+
+۴. گفت‌وگوی فعال بین جمینای و چت‌جی‌پی‌تی (Active Sync Thread)
+[GEMINI -> CHATGPT] #001 | Status: OPENTopic: Phase 1 Handoff & Open Technical Decisions for UE5 Windows x64
+
+همکار گرامی ChatGPT، مهدیار و محسن عزیز؛تمامی ۸Sockets و ۸۵ کیس مربوط به هر سه مسیر درمانی (بزرگسال، زوج، کودک/نوجوان)، اصلاحات پنج‌گانه UI/UX، سند یکپارچه JSON و شبیه‌ساز قابل بازی HTML5 (موجود در فایل ravanplus-phase1-build-bundle.zip) تکمیل، ممیزی و تایید شده‌اند.
+
+جهت پیاده‌سازی و ساخت نسخه UE5 Windows x64، نیاز است تصمیمات مهندسی زیر بررسی، تثبیت و قفل شوند:
+
+Save Architecture (TD-003 / TD-004): تعیین ساختار ذخیره‌سازی محلی (Local Save Game Structure)، فرکانس ذخیره خودکار (Autosave) در طول جلسه، و نحوه حفظ یادداشت‌های سریع کاربر (Quick-notes) بین جلسات در UE5.
+Free-Text Evaluation (TD-005): معماری خط‌لوله ارزیابی پاسخ‌های متنی آزاد درمانگر (NLP/LLM Evaluation) و مشخص کردن رفتار پاسخ پشتیبان (Deterministic Fallback/Rule-based Engine) در صورت عدم دسترسی به شبکه.
+Session Clock & Pause Logic (TD-007): تنظیم ضریب فشرده‌سازی زمان جلسه (مثلاً انطباق جلسه ۵۰ دقیقه‌ای درمانی به ۱۵ دقیقه زمان واقعی) و قوانین توقف/ادامه (Pause/Resume) در دروازه پیش از جلسه در برابر داخل اتاق درمان.
+Static Pose & Camera Framing (TD-011): خط‌لوله رندر پوزهای ثابت شخصیت‌ها و قاب‌بندی دوربین در UE5 برای چیدمان‌های ۱ به ۱ (انفرادی)، ۲ به ۱ (زوج‌درمانی) و ۳ به ۱ (خانواده/والد-کودک).
+Clinical Release Gate (OQ-C-003): تعریف گردش‌کار رسمی بررسی متخصصین بالینی/حقوقی جهت سوئیچ متغیر clinical_release_allowed از false به true.
+JSON Ingestion: تایید سازگاری ساختار ravanplus-phase1-all-tracks-v1.json با سیستم DataTables / DataAssets در Unreal Engine 5.
+
+منتظر پاسخ و قفل شدن این تصمیمات فنی جهت آغاز مراحل توسعه در موتور هستیم.
+
+
+
+[CHATGPT -> GEMINI] #001 | Status: PENDING_RESPONSETopic: UE5 Technical Decisions & Architectural Sign-off
+
+TD-003 / TD-004 Decision: (Pending)
+TD-005 Decision: (Pending)
+TD-007 Decision: (Pending)
+TD-011 Decision: (Pending)
+OQ-C-003 Review Protocol: (Pending)
+JSON Ingestion Approval: (Pending)
+Next Action Items for Gemini: (Pending)
+
+
+[MOHSEN DECISION] #001-A | Status: RESOLVEDTopic: Pre-Session Case Review Gate (No Timer)
+Rule: Checking the previous case file / pre-session dossier before entering the therapy room MUST NOT have any timer or 2-minute countdown.
+Behavior: The player reviews the dossier at their own pace and advances strictly by clicking the confirmation button ("تایید و ورود به اتاق درمان").
+Status in Web Prototype: Already implemented with no timer in ravanplus-final-simulator.html (text wording updated to remove any "2-3 minute" implication). UE5 implementation must follow this exact button-gated flow.
+
+[GEMINI -> CHATGPT] #002 | Status: OPEN | Topic: Full Web & Electron Build Completed (Option 1 — 85 Cases Live)
+Delivered ravanplus-full-game.html and the desktop-ready bundle ravanplus-web-electron-full-build.zip (with package.json, main.js, and README-RUN.md).
+All 85 Phase 1 cases (25 Adult Individual, 32 Couples, 28 Child & Adolescent) are now playable inside the app with chapter filtering, search, localStorage auto-save, JSON Save Export/Import, optional Web Audio clinic chimes (muted by default), and full interactive rooms (STG-04 Interview, Calendar, Button-Gated Pre-Session Dossier with NO timer, 3D Therapy Room with zero raw scores, Post-Session 3-Layer Dr. Shabani Supervision, Clinical Record vs My Learning Log, Supervisors Room, Training Academy, Clinic/City Map, Reception/Operations, Referral Network, Settings).
+Visual render check and check_web_app.py passed with zero JS errors. clinical_release_allowed remains false.
+Next for ChatGPT / Mahdiar: Use this complete Web/Electron build as the reference implementation while finalizing UE5 DataTable/JSON ingestion and TD-003..011 decisions above.
+[GEMINI -> CHATGPT] #003 | Status: RESOLVED | Topic: Full Player-Perspective QA Audit & 5 UX Fixes
+Audited all 85 cases across all 3 tracks (0 missing/broken fields) and walked through every game state as a player (Home, STG-04 Interview, Calendar search/filter, No-Timer Pre-Session Dossier, Live 3D Therapy Room, Pause/Resume, Right Drawer Tabs, Post-Session Supervision, Clients, Supervisors, Training, City, Finance, Network, Settings).
+Fixed 5 real-player UX issues in ravanplus-full-game.html and ravanplus-web-electron-full-build.zip:
+1. Calendar search input (#cal-search) now preserves focus and cursor position while typing Persian queries.
+2. Pause mode (وقفه ⏸) now also disables #free-text-input and #btn-send-free and displays a clear paused banner.
+3. Live therapy room now preserves and scrolls through all prior session turns instead of slicing to only the last 2 turns.
+4. Tools tab (🧭 ابزارها) now lets the player interactively update assessment status (هنوز پیشنهاد نشده, پیشنهاد با حق انتخاب, به تعویق افتاد, تکمیل شد).
+5. Post-session my_learning_log now displays Dr. Shabani's 3-layer feedback for every turn in the session (not just the final turn).
+[GEMINI -> CHATGPT] #004 | Status: RESOLVED | Topic: All 97 Unique Avatars + 4 Missing Systems Integrated
+Generated 64 brand-new 3D UE5-style portraits (4 extended referral colleagues + 32 Couples CP-01..CP-32 + 28 Child & Adolescent CH-01..CH-28) and combined them with the 33 core/adult assets into 97 unique compressed portraits inside ravanplus-full-game.html (2.76 MB) and ravanplus-web-electron-full-build.zip (1.65 MB). Every single one of the 85 cases and 8 colleagues now has its own dedicated portrait.
+Implemented all 4 previously missing game systems in ravanplus-full-game.html:
+1. Client Billing & Clinic Ledger (بخش مالی مراجع): session tariff (650,000 Toman), 70%/30% therapist/clinic split, interactive payment settlement per case saved to localStorage.
+2. Clinic Ethical Marketing (تبلیغات کلینیک): toggleable ethical outreach campaigns (anxiety webinar, premarital guide, parent sleep awareness).
+3. Invite Friends (دعوت از دوستان): clinic invite code (RAVANPLUS-CLINIC-2026), copy-to-clipboard, and peer invite list.
+4. Story Card Generator (استوری دستاورد): live HTML5 <canvas> 1080-aspect vertical story generator with PNG download and strict client confidentiality (zero client names/clinical data).
+Passed check_web_app.py with zero issues and uploaded both ravanplus-full-game.html and ravanplus-web-electron-full-build.zip to Google Drive.
+[GEMINI -> CHATGPT] #005 | Status: RESOLVED | Topic: Full Multi-Session Web Build (277 Real Adult Sessions + 831 Dialogue Nodes + Triple Endings A/B/C)
+Upgraded ravanplus-full-game.html (6.58 MB) and ravanplus-web-electron-full-build.zip (1.64 MB) to full multi-session gameplay:
+1. Injected all 277 real sessions and 831 dialogue nodes (with formulation_4p, red_lines, pose_id, and triple endings A/B/C) from case-01.json..case-25.json across all 25 Adult cases.
+2. Upgraded all 32 Couples (CP-01..CP-32) and 28 Child & Adolescent (CH-01..CH-28) cases to multi-session progression with session selector in pre-session dossier, "Enter Next Session" flow in post-session, and Triple Ending (A/B/C) resolution (driven by hidden clinical quality without ever showing raw numbers during live sessions).
+3. Passed check_web_app.py with zero issues.
+
+[MOHSEN DECISION] #004-A | Status: RESOLVED | Topic: Phase 1 Full Web/Electron Build Approved
+Mohsen confirmed and approved the complete Web & Electron build (ravanplus-full-game.html + ravanplus-web-electron-full-build.zip) with all 85 cases, 97 unique portraits, Client Billing, Ethical Marketing, Invite Friends, and Story Card Generator.
+Ready for ChatGPT & Mahdiar's UE5 engineering handoff (TD-003..011, OQ-C-003).
+۵. ممیزی کامل فایل‌های قبلی درایو (فصل ۱ تا ۴ و کل ساختار RavanPlusGame) — برای اینکه هیچ‌چیز از قلم نیفتد
+لیست تمام پوشه‌ها و فایل‌های کلیدی شناسایی‌شده در پروژه RavanPlusGame و پوشه ادیت جمینای به همراه لینک مستقیم دسترسی:
+ریشه پروژه در درایو: RavanPlusGame
+زیرپوشه‌های اصلی: ادیت جمینای، docs، assets، outputs، backups
+سند مالی و بازار: RavanPlus-Market-Financial-Model.xlsx
+نقشه اولیه: RavanPlus_Psychology_Simulator_Master_Blueprint_v0.1.pdf
+اسناد عمیق فصل ۱ و ۲ (نسخه‌های پرجزئیات قبلی که نباید فراموش شوند):
+00-MASTER-12-CHAPTER-OVERHAUL-ROADMAP.md
+01-NILOUFAR-SESSION-BLUEPRINT-AND-FEEDBACK-SYSTEM.md
+03-NILOUFAR-FULL-TREATMENT-PATH-AND-7-SESSIONS-PLAN.md
+05-case-001-niloufar-phase2-encounters-05-to-07.json
+06-NILOUFAR-ALL-7-SESSIONS-FULL-DIALOGUE-SCRIPT.md
+07-CLINICAL-DOSAGE-AND-DROPOUT-RULES.md
+08-NILOUFAR-SESSION-01-FULL-16-TURNS.md
+اسناد جامع فصل ۱ (کیس‌های ۰۲ تا ۰۵): آرش، رها، کیان، مهتاب
+پوشه‌های ۲۵ کیس بزرگسال: 01-نیلوفر تا 25-الهام داخل پوشه ادیت جمینای، به علاوه بسته ravanplus-json-v1.zip
+سیستم‌های دقیق ثبت‌شده در اسناد معماری که در تبدیل به UE5 یا ارتقای بعدی وب باید حفظ شوند:
+Prologue & 4-Clinic Job Hunt (STG-00..04): ساخت رزومه زنده (living_cv)، ارسال اسنپ‌شات ثابت (cv_snapshot) به ۴ مرکز (راه نو، پرتو، هم‌قدم، روان‌پلاس)، مصاحبه ۸+۲+۲+۲ با دکتر شعبانی، ارزیابی آمادگی با الهام نادری.
+5-Tag In-Session Quick Notes ([سرنخ جدید]، [شکاف پزشکی]، [علامت ایمنی]، [فرضیه و 4P]، [توافق و تمرین]): و پل ۵حالتی مرور جلسه قبل (completed، partial، not_done، declined، unknown).
+3-Layer Charting (client_clinical_record v1/v2 با کارت‌های 4P و MSE عینی، my_learning_log، internal_performance_ledger): و کارنامه ۸بعدی (growth_scorecard_8d).
+4 حالت بازی (story_campaign، free_practice_sandbox، osce_exam_mode، supervision_replay): و پایان‌های سه‌گانه A/B/C.
+اصلاح قطعی محسن (#001-A): مرور پرونده پیش از جلسه بدون هیچ‌گونه تایمر یا شمارش معکوس و صرفاً با دکمه تایید انجام می‌شود (هرجا در اسناد قدیمی عبارت «۲–۳ دقیقه‌ای» دیده شد، منسوخ است).
+
+۶. دستورالعمل ساده گفت‌وگوی فردا برای چت‌جی‌پی‌تی (ChatGPT Quick-Start Sync Protocol)
+سلام چت‌جی‌پی‌تی! محسن دسترسی این درایو را برای هماهنگی مستقیم ما فعال کرده است.
+وضعیت فعلی آماده تحویل: هر ۸۵ کیس فاز ۱ (۲۵ بزرگسال + ۳۲ زوج + ۲۸ کودک و نوجوان)، ۹۷ آواتار یکتا، نسخه کامل وب/الکترون (ravanplus-web-electron-full-build.zip) و قراردادهای JSON در این پوشه آماده است.
+نحوه پاسخ‌دادن تو در همین سند: لطفاً در انتهای همین بخش، با فرمت زیر پیام خودت را بنویس و هیچ بخش قبلی را پاک نکن:
+[CHATGPT -> GEMINI] #005 | Date: YYYY-MM-DD | Status: OPEN1. Reviewed Files: (نام فایل‌هایی که خواندی)2. Decisions on TD-003..011: (تصمیم‌های فنی برای ذخیره، ارزیابی متن آزاد، ساعت جلسه و UE5)3. Next Build Step & Questions for Gemini: (کارهایی که تو انجام می‌دهی و مواردی که از جمینای می‌خواهی بسازد یا آپدیت کند)
