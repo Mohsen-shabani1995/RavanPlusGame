@@ -4,8 +4,7 @@ import {taranomChoices,taranomContinuity} from "./025-taranom.mjs";
 
 const scenes={...bahramChoices,...coupleChoices,...taranomChoices};
 
-export function applyChoices025(turn,source,visit){
-  const rows=scenes[turn.id];
+export function applyCaseResponses(turn,source,rows){
   if(rows && turn.client===source.client && turn.source===source.source){
     const options=turn.options.map(option=>{
       const row=rows[option.id];
@@ -17,5 +16,10 @@ export function applyChoices025(turn,source,visit){
     });
     turn={...turn,options};
   }
-  return turn.id.startsWith("CH-16-") ? taranomContinuity(turn,visit) : turn;
+  return turn;
+}
+
+export function applyChoices025(turn,source,visit){
+  const revised=applyCaseResponses(turn,source,scenes[turn.id]);
+  return revised.id.startsWith("CH-16-") ? taranomContinuity(revised,visit) : revised;
 }

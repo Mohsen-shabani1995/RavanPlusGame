@@ -7,12 +7,17 @@ const web=new URL("../../prototypes/phase-01-foundation/public/",import.meta.url
 const root=new URL("../../docs/content-revision/",import.meta.url);
 const json=async url=>JSON.parse((await readFile(url,"utf8")).replace(/^\uFEFF/,""));
 const fromWeb=path=>json(new URL(path,web));
-const previous=await json(new URL("round-245/REMAINING-CHOICES.json",root));
-const request=await json(new URL("round-245/025-GEMINI-CHOICE-REVIEW.json",root));
-const submission=await json(new URL("round-246/025-GEMINI-40-CHOICES-RESPONSE.json",root));
+const round=process.argv.includes("--round=247")?247:246;
+const batch=round===247
+  ? {received:"026",next:"027",size:30,first:8,last:Infinity}
+  : {received:"025",next:"026",size:40,first:5,last:7};
+const previous=await json(new URL(`round-${round-1}/REMAINING-CHOICES.json`,root));
+const request=await json(new URL(`round-${round-1}/${batch.received}-GEMINI-CHOICE-REVIEW.json`,root));
+const submission=await json(new URL(`round-${round}/${batch.received}-GEMINI-${batch.size}-CHOICES-RESPONSE.json`,root));
 const selected=new Map(request.scenes.flatMap(s=>s.options.map(o=>[s.turn+"/"+o.id,o.therapist])));
 assert.equal(submission.clinical_release_allowed,false);
-assert.equal(submission.items.length,40);
+assert.equal(selected.size,batch.size);
+assert.equal(submission.items.length,batch.size);
 assert.equal(new Set(submission.items.map(r=>r.turn_id+"/"+r.choice_id)).size,selected.size);
 for(const r of submission.items)assert.equal(selected.get(r.turn_id+"/"+r.choice_id),r.therapist_text);
 
@@ -28,7 +33,7 @@ for(const entry of index.cases){
   totals.cases++;
   const remaining=[];
   for(const rawSession of data.sessions){
-    const visit={...makeVisit(null,4),reviewVersion:246};
+    const visit={...makeVisit(null,4),reviewVersion:round};
     const session=sessionForVisit(rawSession,visit);
     totals.sessions++;
     if(!session.turns.length)totals.emptySessions++;
@@ -52,7 +57,7 @@ for(const entry of index.cases){
         remaining.push([turn.id,missing.map(o=>o.id)]);
         totals.missingReplies+=missing.length;
         const turnNo=Number(turn.id.split("-T").at(-1));
-        if(nextSessions.has(session.id) && turnNo>=5 && turnNo<=7)
+        if(nextSessions.has(session.id) && turnNo>=batch.first && turnNo<=batch.last)
           scenes.push({case:data.title,turn:turn.id,source:source.source,priorOpening:preceding,client:turn.client,options:missing});
       }
       preceding=turn.client;
@@ -62,16 +67,20 @@ for(const entry of index.cases){
   cases.push({id:entry.id,case:data.title,track:entry.trackId,missingReplies:before.size,turns:remaining});
 }
 assert.deepEqual(applied.sort(),[...selected.keys()].sort());
-const summary={round:246,method:previous.method,counts,applied,cases};
-const next={request:"026",clinicalReleaseAllowed:false,
+const summary={round,method:previous.method,counts,applied,cases};
+const next={request:batch.next,clinicalReleaseAllowed:false,
   instructions:[
     "فقط شناسه‌های باقی‌مانده در این پیوست را بررسی کنید. متنِ شروع نوبت قبلی برای پیوستگی است. انتخاب درمانگر در آن نوبت و واکنش بعد از آن معلوم نیست.",
     "برای هر گزینه اول به منبع همان نوبت برگردید. شماره خط، گوینده، شرط نمایش، واکنش مراجع و یک یادداشت کوتاه قابل ثبت را بنویسید. واکنش تألیفی و گفتار صریح منبع را جدا مشخص کنید.",
     "بازخورد شعبانی باید به همان انتخاب مربوط باشد و یک جملهٔ طبیعی برای ادامه پیشنهاد کند. تشخیص، درجهٔ ایمنی، توافق بر تمرین، انجام ارجاع یا بهبود را از سکوت یا جواب شاخهٔ دیگری استنباط نکنید.",
     "دربارهٔ تغییر دارو توصیهٔ تازه ندهید. اگر ایمنی هنوز بررسی نشده، همین را روشن بنویسید. اگر ارزیابی لازم در ساختار جلسه قابل انجام نیست، آن را مشخص کنید تا متخصص درباره‌اش نظر دهد. روش، مدت، ترتیب و نقش آموزشی گزینه‌ها طبق منبع بماند."
   ],requestedChoices:scenes.reduce((n,s)=>n+s.options.length,0),scenes};
-for(const [file,record] of [["REMAINING-CHOICES.json",summary],["026-GEMINI-CHOICE-REVIEW.json",next]]){
-  const url=new URL("round-246/"+file,root), text=JSON.stringify(record,null,2)+"\n";
+if(round===247)next.instructions.push(
+  "برای پایان هر دیدار بنویسید کدام موضوع واقعاً پیگیری و کدام باز مانده است. در پروندهٔ بهرام اگر بر سر ثبت خواب توافقی صورت نگرفت یا دفترچه کامل نشد، برای شروع جلسهٔ دوم یک گفت‌وگوی کوتاهِ جدا پیشنهاد کنید که داده و محاسبهٔ ساختگی نداشته باشد.",
+  "در پروندهٔ ترنم منشأ ترس از مدرسه را از پیش معلوم ندانید. در پروندهٔ زوج، ابراز دلتنگی یا ادامهٔ گفت‌وگو دلیل قطعی بخشش، تعهد یا تماس بدنی نیست."
+);
+for(const [file,record] of [["REMAINING-CHOICES.json",summary],[batch.next+"-GEMINI-CHOICE-REVIEW.json",next]]){
+  const url=new URL("round-"+round+"/"+file,root), text=JSON.stringify(record,null,2)+"\n";
   if(process.argv.includes("--check"))assert.equal(await readFile(url,"utf8"),text,file);
   else await writeFile(url,text);
 }

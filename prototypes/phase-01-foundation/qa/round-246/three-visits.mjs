@@ -3,6 +3,9 @@ import {browser} from "../round-234/cdp.mjs";
 import {bahramChoices} from "../../public/campaign/025-bahram.mjs";
 import {coupleChoices} from "../../public/campaign/025-hossein-mona.mjs";
 import {taranomChoices} from "../../public/campaign/025-taranom.mjs";
+import {bahramChoices026} from "../../public/campaign/026-bahram.mjs";
+import {coupleChoices026} from "../../public/campaign/026-hossein-mona.mjs";
+import {taranomChoices026} from "../../public/campaign/026-taranom.mjs";
 
 const b=await browser(new URL("./",import.meta.url));
 const origin=process.env.REVIEW_ORIGIN || "http://127.0.0.1:5174";
@@ -10,9 +13,9 @@ const labels=()=>b.evaluate("[...document.querySelectorAll('button')].filter(e=>
 const speech=()=>b.evaluate("[...document.querySelectorAll('.scene-speech p')].map(p=>p.textContent).join('\\n')");
 try{
   for(const [track,id,num,choices,first] of [
-    ["adult","AD-20",1,bahramChoices,["B","C","B","A"]],
-    ["couples","CP-14",7,coupleChoices,["B","C","B","C"]],
-    ["child","CH-16",1,taranomChoices,["B","A","D","D"]]
+    ["adult","AD-20",1,{...bahramChoices,...bahramChoices026},["B","C","B","A","D","C","A"]],
+    ["couples","CP-14",7,{...coupleChoices,...coupleChoices026},["B","C","B","C","D","A","C"]],
+    ["child","CH-16",1,{...taranomChoices,...taranomChoices026},["B","A","D","D","D","B","D"]]
   ]){
     await b.call("Page.navigate",{url:origin+"/campaign/index.html?track="+track+"&preview=1&case="+id+"&session="+num});
     await b.waitFor("document.querySelectorAll('.checks input').length>=2");
@@ -34,7 +37,7 @@ try{
         assert.ok(!(await b.evaluate("document.querySelector('.dialogue').textContent")).includes(row.feedback));
         expected.push({row,therapist});
       }
-      if(i===0){
+      if(i===0 || i===5){
         await b.call("Page.reload");
         await b.waitFor("!!document.querySelector('.scene-speech p')");
         assert.equal(await speech(),row.reply);
@@ -42,7 +45,7 @@ try{
       if((await labels()).includes("رفتن به جمع‌بندی جلسه")){await b.click("رفتن به جمع‌بندی جلسه");break;}
       await b.click("خواندم، سؤال بعدی");
     }
-    assert.equal(expected.length,4);
+    assert.equal(expected.length,7);
     await b.input(".dialogue textarea","یادداشت بازبینی همین دیدار");
     await b.click("ثبت جلسه و بازگشت به تقویم");
     await b.waitFor("!!document.querySelector('.week-supervision')");
@@ -60,7 +63,7 @@ try{
       const next=actions.includes("انتخاب بعدی")?"انتخاب بعدی":"برنامه و یادداشت پرونده";
       await b.click(next);
     }
-    assert.equal(seen.size,4,"All reviewed choices should be available in supervision");
+    assert.equal(seen.size,7,"All reviewed choices should be available in supervision");
     await b.input(".supervisor-review > label textarea","یادداشت سوپرویژن برای همین پرونده");
     await b.click("ثبت مرور و بازگشت به تقویم");
     await b.waitFor("!!document.querySelector('.therapist-office')");
@@ -70,5 +73,5 @@ try{
     for(const {row} of expected) assert.ok(archived.clinicalEntries.includes(row.chartEntry));
   }
   assert.deepEqual(b.errors,[]);
-  console.log("Three real appointments: 12 selected responses, reload, alternatives in weekly supervision and saved chart entries passed.");
+  console.log("Three appointments: 21 selected responses, reload, alternatives in weekly supervision and saved chart entries passed.");
 }finally{await b.close();}
