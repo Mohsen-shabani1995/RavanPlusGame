@@ -1,0 +1,32 @@
+body:has(.therapist-office),body:has(.admission-summary){background:#0b1825;color:#eef3f6}
+body:has(.therapist-office) .top,body:has(.admission-summary) .top{background:#101f2f;border-bottom-color:#34495d}
+body:has(.therapist-office) .top a,body:has(.admission-summary) .top a{color:#e2e8ee}
+body:has(.therapist-office) .top [aria-current],body:has(.admission-summary) .top [aria-current]{background:#34485b}
+.therapist-office,.stack:has(.admission-summary){--paper:#132638;--muted:#b1c0d0;--pine:#c1d8eb;--mint:#213a50;--border:#3b5267;--warm:#293845}
+.therapist-office .hero{grid-template-columns:1fr 1fr;background:#182c40;border:1px solid #465868}
+.therapist-office .hero .kicker,.therapist-office .side>.kicker,.admission-summary>.kicker{color:#edca87}
+.therapist-office .hero img{min-height:190px;max-height:230px}
+.admission-summary img,.admission-summary .arash-scene{width:100%;max-height:210px;object-fit:cover;object-position:center 38%;border-radius:9px}
+.chapter-review .arrival-notice{border:1px solid #947a51;border-radius:12px;padding:15px}
+.therapist-office .meta span{color:#e0ebf3;border-color:#48637a;background:#22394d}
+.therapist-office .hero .meta span{color:#dce7ef;border-color:#658195}
+.therapist-office .side{position:sticky;top:12px;gap:12px;background:#182c3e}
+.therapist-office .tabs{gap:7px;margin:0}
+.therapist-office .tabs button{background:#152a3c;color:#dce7f0;border-color:#3b5267}
+.therapist-office .tabs button[aria-pressed=true]{background:#30465a;color:#ffe3b0;border-color:#d0ad70}
+.therapist-office .tabs .has-unread,.therapist-office .arrival-notice{border-color:#f2c678}
+.therapist-office .has-unread::before{content:"";display:inline-block;width:7px;height:7px;margin-left:7px;border-radius:50%;background:#f2c678}
+.therapist-office .arrival-notice,.therapist-office .letter,.therapist-office .booking-row{border:1px solid var(--border);border-radius:12px;padding:13px}
+.therapist-office .arrival-notice{display:grid;gap:8px;background:#263541}
+.therapist-office .booking-row .case-row{padding:0;border:0}
+.therapist-office .booking-row details{margin-top:8px}
+.therapist-office select,.therapist-office input,.stack:has(.admission-summary) textarea{background:#0e1e2e;color:#eef3f6;border:1px solid #4d6276;border-radius:7px;padding:7px}
+.therapist-office .primary,.stack:has(.admission-summary) .primary{background:#e6c386;border-color:#e6c386;color:#1b2935}
+.therapist-office .primary:enabled:hover,.stack:has(.admission-summary) .primary:enabled:hover{background:#f0d7a5}
+.therapist-office .event,.therapist-office .hint,.stack:has(.admission-summary) .hint,.stack:has(.admission-summary) .quote{background:#1d3347;color:#deebf5}
+.therapist-office .muted,.therapist-office small,.stack:has(.admission-summary) .muted,.stack:has(.admission-summary) small{color:#c3cdd7}
+.therapist-office .expense-form{display:flex;align-items:end;gap:10px;flex-wrap:wrap}
+.expense-form label{display:grid;gap:2px}
+.expense-form input{max-width:100%;width:12em}
+.therapist-office .letter{border-inline-start:4px solid #cba66c;margin-block:8px}
+@media(max-width:720px){.therapist-office .hero{grid-template-columns:1fr}.therapist-office .hero img{min-height:0;height:112px}.therapist-office .side{position:static}.therapist-office .tabs{gap:4px}.therapist-office .tabs button{font-size:.83rem;padding:5px 9px}}

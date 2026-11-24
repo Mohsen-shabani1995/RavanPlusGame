@@ -160,6 +160,11 @@ const campaignTitles: Record<CampaignTrack, string> = {
   child: "درمانگر کودک و نوجوان"
 };
 const campaignTracks = Object.keys(campaignTitles) as CampaignTrack[];
+const trackFocus: Record<CampaignTrack, string> = {
+  adult: "با خود مراجع روشن می‌کنی چه مسئله‌ای او را به مرکز آورده و دوست دارد چه چیزی تغییر کند.",
+  couples: "به هر دو نفر فرصت حرف‌زدن می‌دهی، خواستهٔ هر کدام را می‌شنوی و با هم روشن می‌کنید از جلسه چه می‌خواهند.",
+  child: "نگرانی خانواده را می‌شنوی، کودک را به زبان خودش وارد گفت‌وگو می‌کنی و در پرونده روشن می‌نویسی هر مشاهده یا گفته از چه کسی است."
+};
 
 function CampaignTrackPicker({ selected, onChange }: { selected: CampaignTrack; onChange: (track: CampaignTrack) => void }) {
   return <fieldset className="campaign-track-picker">
@@ -171,18 +176,22 @@ function CampaignTrackPicker({ selected, onChange }: { selected: CampaignTrack; 
   </fieldset>;
 }
 
-function openCampaign(track: CampaignTrack) {
+function openCampaign(track: CampaignTrack, panel?: string) {
   const profileId = useGameStore.getState().campaignProfileId || crypto.randomUUID();
   useGameStore.setState({ campaignTrack: track, campaignProfileId: profileId });
   if (storageProblem) throw new Error(storageProblem);
   const destination = new URL("./campaign/index.html", window.location.href);
   destination.searchParams.set("track", track);
+  if (panel) destination.searchParams.set("panel", panel);
   window.location.assign(destination.href);
 }
 
 function WelcomeScreen() {
   const [saved] = useState(() => readSave());
-  const [selectedTrack, setSelectedTrack] = useState<CampaignTrack>("adult");
+  const [selectedTrack, setSelectedTrack] = useState<CampaignTrack>(() => {
+    const track = new URL(location.href).searchParams.get("track");
+    return campaignTracks.find(value => value === track) ?? saved?.state.campaignTrack ?? "adult";
+  });
   const [saveError, setSaveError] = useState("");
   const startNew = () => {
     try {
@@ -362,7 +371,8 @@ function LanguageScreen() {
 
 function StoryIntroScreen() {
   const setStep = useGameStore(s => s.setStep);
-  return <Suspense fallback={<p>در حال آماده‌سازی داستان…</p>}><StoryJourney chapters={careerChapters} onStart={() => setStep("character")} /></Suspense>;
+  const track = useGameStore(s => s.campaignTrack) ?? "adult";
+  return <Suspense fallback={<p>در حال آماده‌سازی داستان…</p>}><StoryJourney track={track} chapters={careerChapters} onStart={() => setStep("character")} /></Suspense>;
 }
 
 function CharacterCreatorScreen() {
@@ -384,6 +394,7 @@ const educationOptions: { value: ResumeDraft["education"]; label: string }[] = [
 ];
 
 function ResumeScreen() {
+  const track = useGameStore(s => s.campaignTrack) ?? "adult";
   const resume = useGameStore((state) => state.resumeDraft);
   const avatar = useGameStore((state) => state.avatarDraft);
   const updateResume = useGameStore((state) => state.updateResume);
@@ -408,7 +419,7 @@ function ResumeScreen() {
         <div className="resume-editor">
           <div className="eyebrow">رزومه حرفه‌ای</div>
           <h1>اطلاعات کاری‌ات را کامل کن</h1>
-          <p>عکس رسمی از آواتار ثبت‌شده ساخته می‌شود. این رزومه نسخه ثابت و قابل ارسال به همه مراکز است.</p>
+          <p>برای موقعیت «{campaignTitles[track]}» خودت را معرفی کن. همین رزومه با عکس آواتارت برای مرکزهایی که انتخاب می‌کنی فرستاده می‌شود.</p>
 
           <label>
             <span>نام و نام خانوادگی</span>
@@ -573,6 +584,7 @@ const clinics = [
 ];
 
 function ApplicationsScreen() {
+  const track = useGameStore(s => s.campaignTrack) ?? "adult";
   const sent = useGameStore((state) => state.applicationsSent);
   const submittedClinicIds = useGameStore((state) => state.submittedClinicIds);
   const status = useGameStore((state) => state.applicationStatus);
@@ -700,6 +712,7 @@ function ApplicationsScreen() {
           <div className="game-modal clinic-detail-modal">
             <div className="clinic-detail-heading"><span>Ψ</span><div><div className="eyebrow">{selectedClinic.area}</div><h2>{selectedClinic.name}</h2><small>{selectedClinic.specialty}</small></div></div>
             <p>{selectedClinic.intro}</p>
+            {selectedClinic.id === "ravanplus" && <p><strong>جایگاه پیشنهادی برای تو · {campaignTitles[track]}</strong><br />{trackFocus[track]}</p>}
             <div className="clinic-detail-columns">
               <div><strong>شرح وظایف</strong><ul>{selectedClinic.duties.map((item) => <li key={item}>{item}</li>)}</ul></div>
               <div><strong>شرایط موقعیت</strong><ul>{selectedClinic.requirements.map((item) => <li key={item}>{item}</li>)}</ul></div>
@@ -806,6 +819,7 @@ const interviewQuestions = [
 ];
 
 function InterviewScreen() {
+  const track = useGameStore(s => s.campaignTrack) ?? "adult";
   const setStep = useGameStore((state) => state.setStep);
   const avatarGender = useGameStore((state) => state.avatarDraft.gender);
   const interviewAnswers = useGameStore((state) => state.interviewAnswers);
@@ -814,7 +828,13 @@ function InterviewScreen() {
   const [interviewOrders] = useState(() => { const base = shuffledIndices(3); return interviewQuestions.map((_, i) => [...base.slice(i), ...base.slice(0, i)]); });
   const questionIndex = interviewAnswers.length;
   const finished = questionIndex >= interviewQuestions.length;
-  const question = interviewQuestions[Math.min(questionIndex, interviewQuestions.length - 1)];
+  const baseQuestion = interviewQuestions[Math.min(questionIndex, interviewQuestions.length - 1)];
+  const question = questionIndex === 1 && track !== "adult" ? {
+    ...baseQuestion,
+    prompt: track === "couples"
+      ? "وقتی دو نفر تعریف متفاوتی از مسئله دارند، چه تجربه‌ای در شنیدن هر دو دیدگاه دارید؟ اگر بار اولتان است، از من چه کمکی می‌خواهید؟"
+      : "در کار با کودک، گاهی نگرانی والد با چیزی که خود کودک می‌گوید فرق دارد. از درسی یا تجربه‌ای بگویید که برای شنیدن هر دو به شما کمک می‌کند."
+  } : baseQuestion;
 
   const chooseAnswer = (index: number) => {
     if (selectedChoice !== null) return;
@@ -840,7 +860,7 @@ function InterviewScreen() {
         <span className="interview-stage-icon">▣</span>
         <div>
           <strong>مصاحبه شغلی</strong>
-          <small>موقعیت: روان‌شناس بالینی</small>
+          <small>موقعیت · {campaignTitles[track]}</small>
         </div>
       </div>
 
@@ -899,6 +919,7 @@ function InterviewScreen() {
 }
 
 function OfferScreen() {
+  const track = useGameStore(s => s.campaignTrack) ?? "adult";
   const setStep = useGameStore((state) => state.setStep);
   const fullName = useGameStore((state) => state.resumeDraft.fullName) || "همکار آینده روان پلاس";
   const avatarGender = useGameStore((state) => state.avatarDraft.gender);
@@ -929,7 +950,7 @@ function OfferScreen() {
           دکتر محسن شعبانی سوپروایزر مستقیم شما خواهد بود. روزهای نخست به آشنایی با مرکز، شیوه ثبت پرونده و بررسی آمادگی اختصاص دارد و مسئولیت بالینی به‌تدریج واگذار می‌شود.
         </p>
         <p className="offer-signature">با احترام<br/>دکتر محسن شعبانی<br/><small>مرکز روان پلاس · ارزیاب و سوپروایزر</small></p><div className="offer-facts">
-          <span><small>نقش</small>روان‌شناس</span>
+          <span><small>نقش</small>{campaignTitles[track]}</span>
           <span><small>دوره نخست</small>یک ماه آزمایشی</span>
           <span><small>سوپروایزر</small>دکتر محسن شعبانی</span>
         </div>
@@ -1035,6 +1056,7 @@ function OrientationScreen() {
           <>
             <h1>{current.title}</h1>
             <p>{current.text}</p>
+            {current.id === "rooms" && campaignTrack && <p>{trackFocus[campaignTrack]}</p>}
             {current.id === "team" && (
               <div className="orientation-team-roster">
                 {orientationTeamProfiles.map((member, index) => (
@@ -1522,7 +1544,29 @@ const emptyEncounterRecord: ClinicalNoteDraft = {
   nextPlan: ""
 };
 
+function CareerDesk({ track, onLegacy }: {track: CampaignTrack; onLegacy: () => void}) {
+  const resume = useGameStore(s => s.resumeDraft);
+  const avatar = useGameStore(s => s.avatarDraft);
+  const updateResume = useGameStore(s => s.updateResume);
+  const [section, setSection] = useState("today");
+  const [error,setError] = useState("");
+  const open = (panel?: string) => {
+    try { openCampaign(track, panel); } catch (e) { setError((e as Error).message); }
+  };
+  return <main className="probation-month-screen career-desk">
+    <header className="probation-month-header"><BrandLockup/><strong>میز درمانگر</strong><div className="therapist-identity"><span style={avatarPresetStyle(avatar)}/><div><strong>{resume.fullName}</strong><small>{campaignTitles[track]}</small></div></div></header>
+    <nav className="therapist-desk-nav" aria-label="دفتر کار من">{[["today","میز کار"],["profile","پروفایل و رزومه"],["team","مرکز و همکاران"],["save","ذخیره و بازیابی"]].map(([id,title]) => <button key={id} aria-current={section === id ? "page" : undefined} className={section === id ? "active" : ""} onClick={() => setSection(id)}>{title}</button>)}</nav>
+    {error && <p role="alert">{error}</p>}
+    {section === "today" && <section className="campaign-desk-entry career-desk-entry"><img src="./visuals/orientation-player-room-v1.png" alt="اتاق کار درمانگر در مرکز روان‌پلاس"/><div><small>{campaignTitles[track]} · مرکز روان‌پلاس</small><h1>برنامهٔ کاری من</h1><p>نامهٔ پذیرش و پرونده را پیش از دیدار بخوان. از تقویم می‌توانی جلسه را آغاز کنی یا به دیدار نیمه‌تمام برگردی.</p><button className="primary-button" onClick={() => open("calendar")}>ورود به پرونده‌های {campaignTitles[track]}</button><div className="career-desk-links">{[["messages","نامه‌ها و ارجاع‌ها"],["files","پرونده‌ها و یادداشت‌ها"],["learn","سوپرویژن"],["money","حساب مالی"],["chapters","مسیر یادگیری"]].map(([id,title]) => <button key={id} className="secondary-button" onClick={() => open(id)}>{title}</button>)}</div></div></section>}
+    {section === "profile" && <section className="therapist-desk-detail"><h1>{resume.fullName}</h1><p>{campaignTitles[track]} · {educationOptions.find(e => e.value === resume.education)?.label} · {resume.specialization}</p><label>معرفی حرفه‌ای من<textarea value={resume.introduction} maxLength={800} onChange={e => updateResume({introduction:e.target.value})}/></label>{resume.experiences?.map((e,i) => <p key={i}>{e.role} · {e.organization} · {e.from} — {e.until}</p>)}<p>{resume.workExperience}</p></section>}
+    {section === "team" && <section className="therapist-desk-detail"><h1>همکاران من در روان‌پلاس</h1><p>سارا احمدی وقت‌ها و نامه‌های پذیرش را هماهنگ می‌کند. دکتر محسن شعبانی پرونده‌ها را در سوپرویژن با تو مرور می‌کند.</p><div className="orientation-team-roster">{orientationTeamProfiles.map((member,i) => <article key={member.name}><div className={`colleague-portrait colleague-${i}`} role="img" aria-label={member.name}/><strong>{member.name}</strong><small>{member.role}</small><p>{member.line}</p></article>)}</div></section>}
+    {section === "save" && <SavePanel/>}
+    {track === "adult" && <details className="legacy-story"><summary>مرور روایت قبلی مرکز</summary><button className="secondary-button" onClick={onLegacy}>باز کردن میز فصل اول فردی</button></details>}
+  </main>;
+}
+
 function ProbationMonthScreen() {
+  const [legacyDesk, setLegacyDesk] = useState(false);
   const campaignTrack = useGameStore(state => state.campaignTrack);
   const readinessCompleted = useGameStore(state => state.readinessCompleted);
   const [deskTrack, setDeskTrack] = useState<CampaignTrack>(campaignTrack || "adult");
@@ -1669,6 +1713,9 @@ function ProbationMonthScreen() {
     setView("calendar");
   };
 
+  if (view === "calendar" && campaignTrack && readinessCompleted && !legacyDesk) {
+    return <CareerDesk track={campaignTrack} onLegacy={() => setLegacyDesk(true)} />;
+  }
   if (view === "calendar") {
     return (
       <main className="probation-month-screen">

@@ -1,47 +1,59 @@
-"""Export the attributed static portraits from the reviewed Gemini handoff."""
+"""Index our clinical scenes by fictional case and people attending the visit.
+
+The room art lives in the repository. The November 24 import remains available
+as a historical reference; its portraits are not used as clinical scene art.
+"""
 import argparse
-import base64
-import hashlib
 import json
-import re
-import zipfile
 from pathlib import Path
 
 
-HANDOFF_SHA = "fe41e6a52a42cf4c231c57cfe9121873a36f3694f5c4699f97e6ce2dc8b47a6c"
-ROOT = Path(__file__).resolve().parents[2]
-PUBLIC = ROOT / "prototypes/phase-01-foundation/public"
+PUBLIC = Path(__file__).resolve().parents[2] / "prototypes/phase-01-foundation/public"
+
+
+def scene(name):
+    image = PUBLIC / "campaign-art/rooms" / (name + ".jpg")
+    if not image.is_file():
+        raise FileNotFoundError(image)
+    return "../" + image.relative_to(PUBLIC).as_posix()
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("handoff", type=Path)
+    parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
-    if hashlib.sha256(args.handoff.read_bytes()).hexdigest() != HANDOFF_SHA:
-        parser.error("Expected the reviewed November 24 archive")
-    with zipfile.ZipFile(args.handoff) as archive:
-        html = archive.read("ravanplus-web-electron/ravanplus-full-game.html").decode("utf-8")
-    start = re.search(r"const ASSETS\s*=\s*", html)
-    images, _ = json.JSONDecoder().raw_decode(html[start.end():])
-    folder = PUBLIC / "campaign-art"
-    folder.mkdir(exist_ok=True)
     cases = {"AD-02": "../visuals/phase1-arash-session-states-v1.png"}
-    # The runner selects the original personalized scenes for the first 16 adult cases.
-    for prefix, numbers in (("AD", range(17, 26)), ("CP", range(1, 33)), ("CH", range(1, 29))):
-        for number in numbers:
-            key = f"{prefix}-{number:02}"
-            mime, encoded = images[key].split(",", 1)
-            data = base64.b64decode(encoded, validate=True)
-            if mime != "data:image/jpeg;base64" or not data.startswith(b"\xff\xd8\xff"):
-                raise ValueError(f"Invalid portrait: {key}")
-            (folder / f"{key}.jpg").write_bytes(data)
-            cases[key] = f"../campaign-art/{key}.jpg"
+    for number in range(1, 7):
+        key = f"CP-{number:02}"
+        cases[key] = scene(key)
+    # F204, F202 and the corresponding detailed case files identify the two partners.
+    # In CP-04 and CP-05, visits two and three are individual interviews.
+    # F107 (CH-01) and F182 (CH-02) distinguish intake with parents, observation
+    # of the child, and a joint review. A case's art may change with attendance.
+    overrides = {
+        "CP-04": {2: "CP-04-farhad", 3: "CP-04-bahareh"},
+        "CP-05": {2: "CP-05-mehrdad", 3: "CP-05-elham"},
+        "CH-01": {1: "CH-01-parent", 2: "CH-01-child", 3: "CH-01-parent", 4: "CH-01-joint"},
+        "CH-02": {1: "CH-02-parents", 2: "CH-02-parents", 3: "CH-02-child", 4: "CH-02-parents", 5: "CH-02-joint"},
+        "CH-03": {1: "CH-03-parents", 2: "CH-03-parents", 3: "CH-03-joint", 4: "CH-03-joint", 5: "CH-03-joint"},
+        "CH-04": {1: "CH-04-parent", 2: "CH-04-child", 3: "CH-04-parent", 4: "CH-04-child", 5: "CH-04-joint", 6: "CH-04-joint"},
+    }
     manifest = {
-        "room": "../visuals/orientation-player-room-v1.png",
+        "room": scene("empty"),
         "supervisor": "../visuals/dr-mohsen-shabani-canonical.png",
         "cases": cases,
+        "sessions": {
+            case: {str(visit): scene(image) for visit, image in visits.items()}
+            for case, visits in overrides.items()
+        },
     }
-    (folder / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8", newline="\n")
+    content = json.dumps(manifest, indent=2) + "\n"
+    output = PUBLIC / "campaign-art/manifest.json"
+    if args.check:
+        if output.read_bytes() != content.encode():
+            raise SystemExit("Scene manifest differs from its source mapping")
+    else:
+        output.write_text(content, encoding="utf-8", newline="\n")
 
 
 if __name__ == "__main__":

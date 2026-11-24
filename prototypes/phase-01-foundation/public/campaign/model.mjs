@@ -1,6 +1,12 @@
 export const PREFIX = "ravanplus-campaign-review-v1";
 export const fa = value => Number(value).toLocaleString("fa-IR");
 export const emptyFile = () => ({visits:{}, journal:""});
+export const trackLengths = {adult:12, couples:14, child:14};
+export function clinicalChapter(track, sourceChapter) {
+  return Math.min(trackLengths[track],sourceChapter);
+}
+export const workDays = ["شنبه","یکشنبه","دوشنبه","سه‌شنبه","چهارشنبه","پنجشنبه"];
+export const appointmentTimes = ["۰۹:۰۰","۱۰:۰۰","۱۱:۰۰","۱۳:۰۰","۱۴:۰۰","۱۵:۰۰"];
 export function currentVisit(file) {
   let n = 0;
   while (file.visits[n]?.complete) n++;
@@ -13,11 +19,33 @@ export function calendar(cases) {
     const chapter = c.chapter || 1;
     const slot = inChapter.get(chapter) || 0;
     inChapter.set(chapter,slot+1);
-    const start = (chapter-1)*4 + Math.min(slot,3) + 1;
+    const start = (chapter-1)*4 + (c.arrivalWeekInChapter || Math.min(slot,3)+1);
     for (let v=0; v<c.sessionCount; v++)
       slots.push({caseId:c.id, v, week:start+v, chapter:Math.floor((start+v-1)/4)+1});
   }
-  return slots.sort((a,b)=>a.week-b.week || a.caseId.localeCompare(b.caseId));
+  slots.sort((a,b)=>a.week-b.week || a.caseId.localeCompare(b.caseId));
+  let week = 0, position = 0;
+  for (const slot of slots) {
+    if (week !== slot.week) { week = slot.week; position = 0; }
+    slot.day = position % workDays.length;
+    slot.time = Math.floor(position / workDays.length);
+    slot.chapter = clinicalChapter(cases[0].trackId,slot.chapter);
+    position++;
+  }
+  return slots;
+}
+export function booking(slot, files) {
+  const change = files[slot.caseId]?.appointments?.[slot.v];
+  if (change && Number.isInteger(change.day) && workDays[change.day] &&
+      Number.isInteger(change.time) && appointmentTimes[change.time]) return change;
+  return {day:slot.day,time:slot.time};
+}
+export function timeAvailable(slot, choice, slots, files) {
+  return !slots.some(other => {
+    if (other.week !== slot.week || (other.caseId === slot.caseId && other.v === slot.v)) return false;
+    const occupied = booking(other, files);
+    return occupied.day === choice.day && occupied.time === choice.time;
+  });
 }
 export function weekNow(slots, files) {
   return slots.find(s=>!files[s.caseId]?.visits[s.v]?.complete)?.week ?? null;

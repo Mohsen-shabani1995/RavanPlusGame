@@ -2263,3 +2263,10 @@ h1, h2, p { margin-top: 0; }
 .p2-referral-announcement {max-width:1450px;margin:0 auto 18px;}
 .p2-referral-grid article>div:last-child {grid-column:2;margin:0 0 14px 16px;}
 @media(max-width:650px){.p2-referral-grid article>div:last-child{grid-column:1/-1;margin:12px;}}
+.career-desk .career-desk-entry {display:grid;grid-template-columns:minmax(0,1fr) minmax(18rem,1fr);padding:0;overflow:hidden;align-items:stretch;}
+.career-desk-entry>img {width:100%;height:100%;min-height:22rem;object-fit:cover;}
+.career-desk-entry>div {padding:clamp(1rem,3vw,3.2rem);align-self:center;}
+.career-desk-links {display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem;}
+.career-desk .legacy-story {margin:1rem;max-width:35rem;}
+.career-desk .therapist-desk-detail textarea {width:100%;min-height:6rem;}
+@media(max-width:800px){.career-desk .career-desk-entry{grid-template-columns:1fr}.career-desk-entry>img{height:12rem;min-height:0}}

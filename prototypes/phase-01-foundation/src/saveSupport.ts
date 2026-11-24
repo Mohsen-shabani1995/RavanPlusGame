@@ -48,7 +48,7 @@ const campaignRanges = {adult: ['AD', 25], couples: ['CP', 32], child: ['CH', 28
 function allowedCampaignKey(key: string) {
   const [track, id, ...extra] = key.split(':');
   if (extra.length || !Object.hasOwn(campaignRanges, track)) return false;
-  if (id === 'view') return true;
+  if (id === 'view' || id === 'office') return true;
   const [prefix, max] = campaignRanges[track as keyof typeof campaignRanges];
   return new RegExp('^' + prefix + '-[0-9]{2}$').test(id) && Number(id.slice(3)) >= 1 && Number(id.slice(3)) <= max;
 }
@@ -72,6 +72,15 @@ export function validateCampaignBackup(entries: unknown): asserts entries is Rec
   if (!recordValue(entries)) throw invalid();
   for (const [key, value] of Object.entries(entries)) {
     if (!allowedCampaignKey(key) || !recordValue(value)) throw invalid();
+    if (key.endsWith(':office')) {
+      if (!Array.isArray(value.expenses) || !value.expenses.every(e => recordValue(e) &&
+          typeof e.label === 'string' && e.label.trim() && e.label.length <= 100 &&
+          Number.isSafeInteger(e.amount) && Number(e.amount) > 0 &&
+          Number.isSafeInteger(e.week) && Number(e.week) > 0)) throw invalid();
+      if (value.growth !== undefined && (!recordValue(value.growth) ||
+          !Object.entries(value.growth).every(([chapter,note]) => /^(?:[1-9]|1[0-4])$/.test(chapter) && typeof note === 'string'))) throw invalid();
+      continue;
+    }
     if (key.endsWith(':view')) {
       if (!['desk','room','learn','file','dossier'].includes(String(value.screen))) throw invalid();
       continue;
