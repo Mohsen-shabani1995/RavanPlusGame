@@ -5,6 +5,13 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#103f36">
   <title>میز درمانگر | روان‌پلاس</title>
+  <script>
+    if (location.protocol === "file:") {
+      const script = document.createElement("script");
+      script.src = "./open-local.js";
+      document.head.append(script);
+    }
+  </script>
   <link rel="stylesheet" href="./campaign.css">
   <link rel="stylesheet" href="./desk.css">
   <link rel="stylesheet" href="./entry.css">
