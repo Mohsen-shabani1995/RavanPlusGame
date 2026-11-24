@@ -20,7 +20,7 @@ for(const [track,last] of Object.entries(trackLengths)){
       for(const slot of slots.filter(s=>s.caseId===c.id)){
         const visit=makeVisit(file.visits[slot.v-1],10);
         const session=data.sessions[slot.v];
-        visit.complete=true;visit.started=true;
+        visit.complete=true;visit.started=true;visit.supervisionReviewed=true;
         for(const raw of session.turns){
           const turn=playableTurn(raw,visit);
           const pick=turn.options.find(o=>o.quality==="harmful" || o.quality==="pitfall") || turn.options[0];

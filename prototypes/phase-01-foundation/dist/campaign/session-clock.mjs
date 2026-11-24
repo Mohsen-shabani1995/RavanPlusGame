@@ -1,3 +1,5 @@
+import {applyTrackDialogue} from "./room-dialogue.mjs";
+
 // These phrases describe this clinic's appointment clock. Durations of source
 // protocols, deliberate distractors and the number of visits stay in the authored record.
 const clockPhrases = new Map([
@@ -26,5 +28,5 @@ export function applySceneCopy(data){
       }
     }
   }
-  return data;
+  return applyTrackDialogue(data);
 }

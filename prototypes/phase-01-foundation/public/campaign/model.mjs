@@ -1,3 +1,5 @@
+import {closingHomework} from "./session-endings.mjs";
+
 export const PREFIX = "ravanplus-campaign-review-v1";
 export const fa = value => Number(value).toLocaleString("fa-IR");
 export const emptyFile = () => ({visits:{}, journal:""});
@@ -48,7 +50,13 @@ export function timeAvailable(slot, choice, slots, files) {
   });
 }
 export function weekNow(slots, files) {
-  return slots.find(s=>!files[s.caseId]?.visits[s.v]?.complete)?.week ?? null;
+  return slots.find(s=>{
+    const visit=files[s.caseId]?.visits[s.v];
+    return !visit?.complete || !visit.supervisionReviewed;
+  })?.week ?? null;
+}
+export function supervisionReady(weekSlots, files) {
+  return weekSlots.length>0 && weekSlots.every(s=>files[s.caseId]?.visits[s.v]?.complete);
 }
 export function available(slot,week,files) {
   return !!slot && slot.week===week && currentVisit(files[slot.caseId] || emptyFile())===slot.v;
@@ -128,6 +136,7 @@ export function prepareCase(data){
       const claimedOutcome=/موفقیت (?:کامل|صد)|بازگشت کامل|بهبودی کامل|کاملاً (?:خوب|درمان)|زندگی مشترکمون دوباره|مدال قهرمانی|دیگر هیچ علامت|خروجی [ABC] (?:به پایان|ثبت)|clinical_release_allowed\s*:\s*true/i.test(voice);
       const farewell=/خداحافظی|بدرقه|اختتام|خاتمه|پایان درمان|تغییرات یک ماه اخیر|قدردانی.*درمان|جشن.*پایان/.test(title);
       if(claimedOutcome || (session===last && farewell))turn.closeReview=true;
+      if(turn===session.turns.at(-1) && turn.kind==="homeworkReview")turn.closingHomework=true;
     }
   }
   return data;
@@ -157,11 +166,19 @@ function niloufarFollowup(turn,visit) {
   return null;
 }
 export function playableTurn(turn,visit) {
+  const earlierCopy=Object.hasOwn(visit.picks || {},turn.id) && !visit.copy243?.[turn.id];
+  if(turn.preEdit243 && earlierCopy)turn=turn.preEdit243;
   if(Object.hasOwn(visit,"priorEvidence") && turn.id.startsWith("AD-01-S03-")){
     const followup=niloufarFollowup(turn,visit);
     if(followup)return followup;
   }
   if(turn.kind==="homeworkReview"){
+    if(turn.closingHomework && !earlierCopy){
+      const closing=closingHomework(turn);
+      if(closing)return closing;
+      const review=bridge(turn,"پیش از رفتن دوست دارم روشن کنیم چه چیزی از گفت‌وگوی امروز با خودم می‌برم.",closingChoices);
+      review.title="جمع‌بندی مشترک";return review;
+    }
     const status=visit.interval || "unknown";
     const report=status==="declined" && visit.priorEvidence ? "این فاصله تصمیم گرفتم تمرین توافق‌شده رو انجام ندم." : followups[status];
     return bridge(turn,report,followChoices[status] || followChoices.none);

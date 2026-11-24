@@ -8,9 +8,18 @@ const b=await browser(out);
 const text=label=>`[...document.querySelectorAll("button")].find(x=>x.textContent===${JSON.stringify(label)})`;
 const storePrefix="ravanplus-campaign-review-v1:standalone-preview:couples:";
 async function photo(name){
+  if(process.env.REVIEW_SKIP_CAPTURES==="1")return;
   await b.evaluate("document.fonts.ready");
   const r=await b.call("Page.captureScreenshot",{format:"jpeg",quality:79,captureBeyondViewport:false});
   await fs.writeFile(new URL(name+".jpg",out),Buffer.from(r.data,"base64"));
+}
+async function reachPlan(){
+  for(let i=0;i<30;i++){
+    if(await b.evaluate("!!document.querySelector('.supervisor-review textarea')"))return;
+    const label=await b.evaluate(`(${text("رفتن به برنامهٔ این پرونده")} || ${text("برنامه و یادداشت پرونده")} || ${text("انتخاب بعدی")})?.textContent`);
+    assert.ok(label);await b.click(label);
+  }
+  assert.fail("Supervision plan was unreachable");
 }
 try {
   await b.call("Page.navigate",{url:route});
@@ -31,7 +40,7 @@ try {
     await b.waitFor("document.querySelector('.choice-list button')");
     await b.evaluate("document.querySelector('.choice-list button').click()");
     await b.waitFor("!document.querySelector('.choice-list') && !!document.querySelector('.scene-speech')");
-    const next=await b.evaluate(`(${text("نوبت بعد")} || ${text("رفتن به جمع‌بندی جلسه")})?.textContent`);
+    const next=await b.evaluate(`(${text("خواندم، سؤال بعدی")} || ${text("رفتن به جمع‌بندی جلسه")})?.textContent`);
     assert.ok(next);
     await b.click(next);
   }
@@ -44,7 +53,7 @@ try {
   assert.match(await b.evaluate("document.querySelector('.session-frame img').src"),/interview-dr-shabani-player/);
   assert.equal(await b.evaluate("document.querySelectorAll('.review-evidence').length"),1);
   await photo("supervision");
-  await b.click("رفتن به برنامهٔ این پرونده");
+  await reachPlan();
   await b.waitFor("document.querySelectorAll('.supervisor-review textarea').length>=3");
   await b.input(".supervisor-review > label textarea","راهنماییِ این پرونده در سوپرویژن");
   await b.click("ثبت مرور و بازگشت به تقویم");
@@ -75,11 +84,11 @@ try {
     location.reload();
   })()`);
   await b.waitFor("document.querySelector('.supervisor-review')");
-  await b.click("رفتن به برنامهٔ این پرونده");
+  await reachPlan();
   assert.ok((await b.evaluate("document.querySelector('.supervisor-review').textContent")).includes("پرسش اختصاصی درمانگر"));
   await b.evaluate("[...document.querySelectorAll('.supervisor-review button')].find(b=>b.textContent.startsWith('ثبت مرور و رفتن به ')).click()");
   await b.waitFor("document.querySelector('.clinic-caption')?.textContent.includes('پرونده ۲ از ۲')");
-  await b.click("رفتن به برنامهٔ این پرونده");
+  await reachPlan();
   await b.click("ثبت مرور و بازگشت به تقویم");
   await b.waitFor("!document.querySelector('.clinic-screen')");
   assert.deepEqual(b.errors,[]);
