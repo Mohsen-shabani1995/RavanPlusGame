@@ -5,6 +5,7 @@ import {prepareCampaignCase} from "./case-loader.mjs";
 import {sepehrVisitContext} from "./sepehr.mjs";
 import {reviewedInterval} from "./review-dialogue.mjs";
 import {coupleHomework} from "./cp17-ending.mjs";
+import {chartAgreement027,openingContext027} from "./choices-027.mjs";
 const app=document.querySelector("#app");
 const params=new URL(location.href).searchParams;
 const requested=params.get("track");
@@ -425,6 +426,7 @@ function dossier(){
     if(f.visits[v])return;
     const previous=f.visits[v-1];
     const visit=makeVisit(previous,randomSeed());
+    Object.assign(visit,openingContext027(id,v,previous,visit));
     if(id==="CH-28")Object.assign(visit,sepehrVisitContext(previous));
     f.visits[v]=visit;
   });
@@ -440,7 +442,10 @@ function dossier(){
   const checklist=box("checks"),start=button(visit.started?"ادامه جلسه":"ورود به اتاق جلسه",()=>{
     if(!canOpen(id,v) || files[id].visits[v].priorities.length!==2)return;
     editVisit(stored=>{
-      if(!stored.started && !stored.cursor && !Object.keys(stored.picks || {}).length)stored.reviewVersion=currentReviewVersion;
+      if(!stored.started && !stored.cursor && !Object.keys(stored.picks || {}).length){
+        stored.reviewVersion=currentReviewVersion;
+        Object.assign(stored,openingContext027(id,v,files[id].visits[v-1],stored));
+      }
       stored.started=true;
     });go("room",{id,v});
   },"primary",visit.priorities.length!==2);
@@ -528,7 +533,8 @@ function inRoom(){
   // These scenes already let the family or client give the report during play.
   const scriptedOpening=visit.reviewVersion>=244 &&
     ((id==="CH-28" && v<7) || (id==="AD-06" && reviewedInterval(session.id,visit)) ||
-      (visit.reviewVersion>=245 && ((id==="CP-17" && v>=11) || (id==="CP-03" && (v===2 || v===3)))));
+      (visit.reviewVersion>=245 && ((id==="CP-17" && v>=11) || (id==="CP-03" && (v===2 || v===3)))) ||
+      (visit.reviewVersion>=248 && ((id==="CP-14" && v===7) || ((id==="CH-16" || id==="AD-20") && v===1))));
   const hasInterval=v>0 && !scriptedOpening;
   const shell=box("clinic-screen",clinicHeader("اتاق درمان · "+labels[track],active.title,shortSession(session)+" · "+weekLabel(slotFor(id,v).week),"مکث و بازگشت به میز",desk));
   const cursor=Math.min(visit.cursor,n), minute=n?Math.round(45*cursor/n):0;
@@ -628,18 +634,20 @@ function wrapFields(session,visit){
   const taskLabel=el("label","","block");taskLabel.append(el("strong","کار مشخص برای فاصله دو دیدار"),task);
   const statusLabel=el("label","","block");statusLabel.append(el("strong","قرار بین دو دیدار"),status);
   const evidence=box("stack");
-  const spokenAgreement=coupleHomework(session,visit);
+  const spokenAgreement=chartAgreement027(session,visit) || coupleHomework(session,visit);
   if(spokenAgreement){
     status.value=spokenAgreement.status;status.disabled=true;
     reference.value=spokenAgreement.ref;reference.disabled=true;
     task.value=spokenAgreement.text;task.readOnly=true;
-    result.push(p("قرار این دیدار از پاسخ خود زوج ثبت می‌شود. برداشتت را در یادداشت بالینی بنویس.","hint"));
+    result.push(p(spokenAgreement.status==="none"
+      ?"در این دیدار توافق روشنی برای تمرین ثبت نشد. پیشنهاد یا موضوع باز را می‌توانی در یادداشتت بنویسی."
+      :"قرار این دیدار از گفت‌وگوی ثبت‌شده می‌آید. برداشتت را در یادداشت بالینی بنویس.","hint"));
   }
   const finish=button("ثبت جلسه و بازگشت به تقویم",()=>{
     if(finish.disabled || !canOpen(id,v))return;
     editVisit(st=>{
       if(st.complete || st.cursor!==session.turns.length || selections(session,st).length!==session.turns.length || (recorded.length && !st.note?.trim()))return;
-      const agreement=coupleHomework(session,st);
+      const agreement=chartAgreement027(session,st) || coupleHomework(session,st);
       if(agreement)st.homework=agreement;
       st.clinicalEntries=clinicalEntries(session,st);
       st.complete=true;

@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import {readFile} from "node:fs/promises";
 import {prepareCampaignCase} from "../../public/campaign/case-loader.mjs";
 import {makeVisit,playableTurn,clinicalEntries} from "../../public/campaign/model.mjs";
+import {chartAgreement027,openingContext027} from "../../public/campaign/choices-027.mjs";
 
 const publicRoot=new URL("../../public/",import.meta.url);
 const read=async path=>JSON.parse((await readFile(path,"utf8")).replace(/^\uFEFF/,""));
@@ -23,7 +24,7 @@ async function verify(round,id,count){
     const original=scene.options.find(o=>o.id===r.choice_id);
     assert.equal(original.text,r.therapist_text);
     for(const lastAnswer of ["A","B","C","D"]){
-      const visit=makeVisit(null,1);
+      const visit={...makeVisit(null,1),reviewVersion:round};
       const index=session.turns.indexOf(scene);
       for(const earlier of session.turns.slice(0,index))visit.picks[earlier.id]=lastAnswer;
       const last=playableTurn(scene,{...visit,reviewVersion:round-1}).options.find(o=>o.id===r.choice_id);
@@ -42,6 +43,7 @@ async function verify(round,id,count){
 }
 await verify(246,"025",40);
 await verify(247,"026",30);
+await verify(248,"027",45);
 const taranom=cases.get("CH-16");
 const visit=makeVisit(null,2);
 const third=taranom.sessions[0].turns[2], eighth=taranom.sessions[0].turns[7];
@@ -80,4 +82,55 @@ assert.doesNotMatch(explanation("D"),/فشار مالی/);
 const workplace=playableTurn(sleep[6],visit).options.find(o=>o.id==="B");
 assert.match(workplace.text,/خواب‌آلود/);
 assert.doesNotMatch(workplace.text,/[\d۰-۹]/);
-console.log("Both deliveries: 70 exact choices × 4 preceding-choice histories, old sessions, grades, clinical notes and supervision verified.");
+const coupleCase=cases.get("CP-14");
+const seventh=coupleCase.sessions[6],nextOpening=coupleCase.sessions[7].turns[0];
+const letters=["A","B","C","D"];
+const endings=new Set();
+for(const eighth of letters)for(const ninth of letters)for(const tenth of letters){
+  const done={...makeVisit(null,1),reviewVersion:248,complete:true,picks:{
+    "CP-14-S07-T08":eighth,"CP-14-S07-T09":ninth,"CP-14-S07-T10":tenth
+  }};
+  assert.equal(playableTurn(seventh.turns[8],done).client.includes("قبل از اینکه بریم"),eighth==="D");
+  const close=playableTurn(seventh.turns[9],done);
+  assert.match(close.client,/همین الان که ازم عذر خواستی/);
+  const selected=close.options.find(o=>o.id===tenth);
+  assert.doesNotMatch(selected.reply+selected.reviewAlternative,/[؟?]/);
+  done.homework=chartAgreement027(seventh,done);
+  assert.equal(done.homework.status,"none");
+  const follow=makeVisit(done,2);
+  Object.assign(follow,openingContext027("CP-14",7,done,follow));
+  const next=playableTurn(nextOpening,follow);
+  assert.match(next.client,/دستش رو گرفتم/);
+  assert.match(next.client,/شک داشتم/);
+  assert.equal(next.client.includes("تمرین‌های کتاب"),tenth==="B");
+  assert.equal(next.client.includes("هنوزم می‌خوام"),tenth==="D");
+  endings.add(next.client);
+}
+assert.equal(endings.size,4);
+const oldClosing={complete:true,reviewVersion:247,picks:{"CP-14-S07-T10":"D"}};
+const noCarry=makeVisit(oldClosing,0);
+assert.deepEqual(openingContext027("CP-14",7,oldClosing,noCarry),{});
+assert.doesNotMatch(playableTurn(nextOpening,noCarry).client,/هنوزم می‌خوام|تمرین‌های کتاب/);
+
+const bahram=cases.get("AD-20");
+const second=bahram.sessions[1];
+for(const [choice,status,seed,state] of [
+  ["A","declined",0,"declined"],["B","none",0,"none"],["C","agreed",0,"unknown"],
+  ["C","agreed",1,"barrier"],["C","agreed",2,"partial"],["C","agreed",3,"complete"],["C","agreed",4,"changedMind"]
+]){
+  const done={...makeVisit(null,2),reviewVersion:248,complete:true,picks:{"AD-20-S01-T12":choice}};
+  done.homework=chartAgreement027(bahram.sessions[0],done);
+  assert.equal(done.homework.status,status);
+  const next=makeVisit(done,seed);
+  Object.assign(next,openingContext027("AD-20",1,done,next));
+  assert.equal(next.diaryReport248,state);
+  const report=playableTurn(second.turns[0],next);
+  assert.equal(report.client.includes("۹٫۳"),state==="complete");
+  for(const id of ["B","C","D"]){
+    const response=report.options.find(o=>o.id===id);
+    assert.ok(response.reply && response.chartEntry && response.feedback && response.reviewAlternative);
+  }
+}
+const appointment=playableTurn(second.turns.at(-1),makeVisit(null,2)).options.find(o=>o.id==="A");
+assert.match(appointment.chartEntry,/زمان پیشنهادی دیدار بعد/);
+console.log("115 exact requested choices × four preceding-choice histories, preserved grades, notes and supervision. Verified 64 couple endings, diary evidence and the four additional authored rows.");

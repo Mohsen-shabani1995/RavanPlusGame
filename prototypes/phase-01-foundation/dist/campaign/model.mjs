@@ -9,9 +9,10 @@ import {cleanSpokenCopy} from "./spoken-copy.mjs";
 import {useSourceSupervision} from "./source-supervision.mjs";
 import {applyChoices025} from "./choices-025.mjs";
 import {applyChoices026} from "./choices-026.mjs";
+import {applyChoices027} from "./choices-027.mjs";
 
 export const PREFIX = "ravanplus-campaign-review-v1";
-export const currentReviewVersion=247;
+export const currentReviewVersion=248;
 export const fa = value => Number(value).toLocaleString("fa-IR");
 export const emptyFile = () => ({visits:{}, journal:""});
 export const trackLengths = {adult:12, couples:14, child:14};
@@ -233,7 +234,8 @@ export function playableTurn(source,visit){
   const repaired=applyReactionRepairs(couple,visit,source) || couple;
   const explained=useSourceSupervision(repaired,source);
   const prior=visit.reviewVersion>=246 ? applyChoices025(explained,source,visit) : explained;
-  return cleanSpokenCopy(visit.reviewVersion>=247 ? applyChoices026(prior,source,visit) : prior);
+  const reviewed=visit.reviewVersion>=247 ? applyChoices026(prior,source,visit) : prior;
+  return cleanSpokenCopy(visit.reviewVersion>=248 ? applyChoices027(reviewed,source,visit) : reviewed);
 }
 export function selections(session,visit) {
   if(!visit) return [];
