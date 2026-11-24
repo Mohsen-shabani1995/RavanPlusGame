@@ -1,5 +1,5 @@
 import {PREFIX,fa,emptyFile,currentVisit,calendar,weekNow,available,ordered,makeVisit,playableTurn,selections,outcome,followups,matchesNiloufarPractice} from "./model.mjs";
-import {trackLengths,clinicalChapter,workDays,appointmentTimes,booking,timeAvailable,supervisionReady,sessionForVisit,clinicalEntries} from "./model.mjs";
+import {trackLengths,clinicalChapter,workDays,appointmentTimes,booking,timeAvailable,supervisionReady,sessionForVisit,clinicalEntries,currentReviewVersion} from "./model.mjs";
 
 import {prepareCampaignCase} from "./case-loader.mjs";
 import {sepehrVisitContext} from "./sepehr.mjs";
@@ -440,7 +440,7 @@ function dossier(){
   const checklist=box("checks"),start=button(visit.started?"ادامه جلسه":"ورود به اتاق جلسه",()=>{
     if(!canOpen(id,v) || files[id].visits[v].priorities.length!==2)return;
     editVisit(stored=>{
-      if(!stored.started && !stored.cursor && !Object.keys(stored.picks || {}).length)stored.reviewVersion=245;
+      if(!stored.started && !stored.cursor && !Object.keys(stored.picks || {}).length)stored.reviewVersion=currentReviewVersion;
       stored.started=true;
     });go("room",{id,v});
   },"primary",visit.priorities.length!==2);
@@ -671,12 +671,13 @@ function feedbackRow(turn,picked,i){
   items.push(...historyOfTurn(turn,picked));
   if(quality[picked.quality])items.push(p("ارزیابی این انتخاب در سناریو: "+quality[picked.quality],"subtle"));
   if(picked.feedback)items.push(box("block",heading("دلیل بازخورد این انتخاب",3),p(picked.feedback)));
-  if(best && picked.id!==best.id)items.push(quote("یک پاسخ جایگزین برای مقایسه",best.text));
-  if(!best){
+  if(picked.reviewAlternative)items.push(quote("یک راه دیگر برای ادامهٔ گفت‌وگو",picked.reviewAlternative));
+  else if(best && picked.id!==best.id)items.push(quote("یک پاسخ جایگزین برای مقایسه",best.text));
+  else if(!best){
     const other=turn.options.find(o=>o.id!==picked.id);
     if(other)items.push(details("مقایسه با یک تصمیم دیگر در همین موقعیت",p(other.text),other.reply?p(other.reply,"quote response"):p("واکنشی برای این گزینه ثبت نشده است.")));
   }
-  if(turn.feedback)items.push(details("استدلال و گام اصلاحیِ نمونه نویسنده",p(turn.feedback,"quote")));
+  if(turn.feedback && !picked.reviewAlternative)items.push(details("استدلال و گام اصلاحیِ نمونه نویسنده",p(turn.feedback,"quote")));
   if(!picked.feedback && !turn.feedback)items.push(p("برای دلیل اختصاصی این انتخاب توضیح جداگانه‌ای ثبت نشده است.","subtle muted"));
   if(turn.source)items.push(el("small",(turn.adapted?"اقتباس برای پیگیری مشروط · ":"ارجاع متن · ")+turn.source,"muted"));
   return box("review-evidence",badge("تصمیم "+fa(i+1)),...items);

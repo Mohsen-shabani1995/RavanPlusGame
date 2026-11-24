@@ -33,7 +33,7 @@ for(const row of index.cases){
         if(["partial","pitfall","harmful"].includes(opt.quality) && !hasText(opt.feedback) && !hasText(turn.feedback))old.weakChoicesWithoutRationale++;
       }
     }
-    const visit=makeVisit(null,4), session=sessionForVisit(source,visit);
+    const visit={...makeVisit(null,4),reviewVersion:245}, session=sessionForVisit(source,visit);
     stats.sessions++;
     if(!session.turns.length)stats.emptySessions++;
     for(const rawTurn of session.turns){

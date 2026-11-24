@@ -7,8 +7,10 @@ import {applyReactionRepairs} from "./reaction-repairs.mjs";
 import {applySupervisionRepairs} from "./supervision-repairs.mjs";
 import {cleanSpokenCopy} from "./spoken-copy.mjs";
 import {useSourceSupervision} from "./source-supervision.mjs";
+import {applyChoices025} from "./choices-025.mjs";
 
 export const PREFIX = "ravanplus-campaign-review-v1";
+export const currentReviewVersion=246;
 export const fa = value => Number(value).toLocaleString("fa-IR");
 export const emptyFile = () => ({visits:{}, journal:""});
 export const trackLengths = {adult:12, couples:14, child:14};
@@ -94,7 +96,7 @@ export function makeVisit(previous,seed) {
   const outcomes=["unknown","barrier","partial","done","declined"];
   const interval=hadAgreement ? outcomes[seed%outcomes.length] : "none";
   const priorEvidence=hadAgreement ? {turn:previous.homework.ref, pick:previous.picks?.[previous.homework.ref]} : null;
-  return {seed, reviewVersion:245, priorities:[], started:false, cursor:0, picks:{}, note:"", homework:{}, interval, priorEvidence, complete:false};
+  return {seed, reviewVersion:currentReviewVersion, priorities:[], started:false, cursor:0, picks:{}, note:"", homework:{}, interval, priorEvidence, complete:false};
 }
 export function matchesNiloufarPractice(visit){
   return visit.priorEvidence?.turn==="AD-01-S02-T07" && visit.priorEvidence.pick==="A";
@@ -228,7 +230,8 @@ export function playableTurn(source,visit){
   const guided=applySupervisionRepairs(base,visit,source) || base;
   const couple=cp06Reply(guided,visit,source) || guided;
   const repaired=applyReactionRepairs(couple,visit,source) || couple;
-  return cleanSpokenCopy(useSourceSupervision(repaired,source));
+  const explained=useSourceSupervision(repaired,source);
+  return cleanSpokenCopy(visit.reviewVersion>=246 ? applyChoices025(explained,source,visit) : explained);
 }
 export function selections(session,visit) {
   if(!visit) return [];
