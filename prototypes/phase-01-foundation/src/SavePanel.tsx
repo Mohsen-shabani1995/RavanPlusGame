@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { useGameStore } from './state/useGameStore';
-import { archiveCurrentStory, previousStories, downloadSave, readSave, storageProblem } from './saveSupport';
+import { archiveCurrentStory, previousStories, downloadSave, readSave, restoreCampaignBackup, SAVE_KEY, storageProblem, validateCampaignBackup } from './saveSupport';
 import { freshDesk, recordService } from './deskModel';
 import { probationEncounters } from './phaseOneData';
 import { legacyClinicalOrder } from './legacyClinicalOrder';
@@ -40,12 +40,18 @@ const deskCheck = object({
   webinar: object({ prepared: bool, answers: array(choice), completed: bool, corrections: array(text) }), remediation: record(text)
 });
 export function snapshot() {
+  if (useGameStore.getState().step === 'welcome') {
+    const previous = readSave();
+    if (previous) return previous.state;
+  }
   return useGameStore.persist.getOptions().partialize!(useGameStore.getState());
 }
 export function validatedSave(raw: unknown) {
-  if (!object({ format: oneOf('ravanplus-review'), version: oneOf(2), state: v => !!v && typeof v === 'object' })(raw)) throw Error('این فایل، نسخه پشتیبان سازگار روان پلاس نیست.');
+  if (!object({ format: oneOf('ravanplus-review'), version: oneOf(2, 3), state: v => !!v && typeof v === 'object' })(raw)) throw Error('این فایل، نسخه پشتیبان سازگار روان پلاس نیست.');
   const s = (raw as { state: Record<string, unknown> }).state;
   const schema: Record<string, Check> = {
+    campaignTrack: oneOf(undefined, null, 'adult', 'couples', 'child'),
+    campaignProfileId: v => v === undefined || v === '' || typeof v === 'string' && /^[a-z0-9-]{1,80}$/i.test(v),
     step: oneOf('welcome', 'data-notice', 'online-gate', 'language', 'story-intro', 'character', 'resume', 'applications', 'interview-prep', 'interview', 'offer', 'contract', 'orientation', 'readiness', 'first-case', 'case-review', 'clinical-session', 'case-note', 'supervision', 'probation-month', 'month-review', 'phase-one-complete', 'home', 'phase-two-opening', 'phase-two-workspace'),
     consentAccepted: bool, language: oneOf('fa'),
     avatarDraft: object({ gender: oneOf('man', 'woman'), face: v => integer(v) && (v as number) >= 0 && (v as number) < 12, skin: integer, hair: integer, hairColor: integer, body: integer, outfit: integer, outfitColor: integer, accessory: integer }),
@@ -84,7 +90,9 @@ export function validatedSave(raw: unknown) {
     const expected=phaseOneContextAtEntry(base,attempts,s.clinicalChoices as ClinicalChoiceAttempt[]);
     if(!validPhaseOneContext(base,d.phaseOneContext)||(d.phaseOneContext&&!samePrior(d.phaseOneContext,expected)))throw Error('زمینه پیش‌نویس با توافق ثبت‌شده جلسه پیشین سازگار نیست.');
   }
-  return { ...Object.fromEntries(Object.keys(schema).map(key => [key, s[key]])), ...readPhaseTwoSave(s) };
+  return { ...Object.fromEntries(Object.keys(schema).map(key => [key, s[key]])), ...readPhaseTwoSave(s),
+    campaignTrack: (s.campaignTrack ?? null) as import('./types').CampaignTrack | null,
+    campaignProfileId: (s.campaignProfileId ?? '') as string };
 }
 function restoreSavedStory(saved: ReturnType<typeof readSave>, archive = false) {
   if (!saved) throw Error('ذخیره قابل خواندن پیدا نشد.');
@@ -107,5 +115,50 @@ function PreviousStories() {
 export function SavePanel({ compact = false }: { compact?: boolean }) {
   const [status, setStatus] = useState(''); const [warning, setWarning] = useState(storageProblem);
   useEffect(() => { const update = () => setWarning(storageProblem); window.addEventListener('ravan-save', update); return () => window.removeEventListener('ravan-save', update); }, []);
-  return <section className="save-panel"><h2>ادامه مسیرت محفوظ بماند</h2><p>ذخیره در همین مرورگر انجام می‌شود. برای انتقال به دستگاه دیگر یا نگهداری پیش از به‌روزرسانی، فایل پشتیبان بگیر. پاک‌کردن اطلاعات مرورگر می‌تواند ذخیره محلی را حذف کند.</p><div className="desk-actions"><button className="primary-button" onClick={() => { downloadSave(snapshot()); setStatus('فایل پشتیبان شامل پرونده‌ها، یادداشت‌ها، تصمیم‌ها، رزومه و حساب مالی آماده شد.'); }}>دریافت فایل پیشرفت</button>{!compact && <label className="secondary-button save-upload">بازیابی از فایل<input type="file" accept=".json,application/json" onChange={async e => { const file = e.target.files?.[0]; e.target.value = ''; if (!file) return; try { if (file.size > 10000000) throw Error('حجم فایل بیش از حد مجاز است.'); const state = validatedSave(JSON.parse(await file.text())); if (!window.confirm('اطلاعات همین اجرا با نسخه فایل جایگزین شود؟ پیش از ادامه، فایل وضعیت فعلی را نیز دریافت می‌کنی.')) return; downloadSave(snapshot(), 'ravanplus-before-restore.json'); useGameStore.setState(state); setStatus('نسخه پشتیبان بازیابی شد.'); } catch (error) { setStatus((error as Error).message); } }} /></label>}</div><PreviousStories /><p role="status">{status}</p>{warning && <p role="alert">{warning}</p>}</section>;
+  function exportFile() {
+    try {
+      downloadSave(snapshot());
+      setStatus('فایل پیشرفت و یادداشت‌های مسیرهای این داستان آماده شد.');
+    } catch (error) { setStatus((error as Error).message); }
+  }
+  async function importFile(file?: File) {
+    if (!file) return;
+    try {
+      if (file.size > 32 * 1024 * 1024) throw Error('حجم فایل بیش از حد مجاز است.');
+      const raw = JSON.parse(await file.text());
+      const state = validatedSave(raw);
+      if (raw.version === 3) validateCampaignBackup(raw.campaign);
+      if (!window.confirm('این داستان از فایل بازیابی شود؟ فایل وضعیت فعلی را هم دریافت می‌کنی.')) return;
+      downloadSave(snapshot(), 'ravanplus-before-restore.json');
+      const previous = useGameStore.getState();
+      const previousRaw = localStorage.getItem(SAVE_KEY);
+      function apply(profileId: string) {
+        useGameStore.setState({ ...state, campaignProfileId: profileId });
+        if (storageProblem) {
+          const reason = storageProblem;
+          useGameStore.setState(previous);
+          throw Error(reason);
+        }
+      }
+      try {
+        if (raw.version === 3) restoreCampaignBackup(raw.campaign, apply);
+        else apply(state.campaignProfileId);
+      } catch (error) {
+        if (localStorage.getItem(SAVE_KEY) !== previousRaw) {
+          if (previousRaw === null) localStorage.removeItem(SAVE_KEY);
+          else localStorage.setItem(SAVE_KEY, previousRaw);
+        }
+        throw error;
+      }
+      setStatus('نسخه پشتیبان بازیابی شد.');
+    } catch (error) { setStatus((error as Error).message); }
+  }
+  return <section className="save-panel"><h2>ادامه مسیرت محفوظ بماند</h2>
+    <p>فایل پیشرفت، داستان فعال و پرونده‌های سه مسیر آن را برای انتقال به مرورگر یا دستگاه دیگر نگه می‌دارد.</p>
+    <div className="desk-actions">
+      <button className="primary-button" onClick={exportFile}>دریافت فایل پیشرفت</button>
+      {!compact && <label className="secondary-button save-upload">بازیابی از فایل<input type="file" accept=".json,application/json" onChange={e => {
+        const file = e.target.files?.[0]; e.target.value = ''; void importFile(file);
+      }} /></label>}
+    </div><PreviousStories /><p role="status">{status}</p>{warning && <p role="alert">{warning}</p>}</section>;
 }

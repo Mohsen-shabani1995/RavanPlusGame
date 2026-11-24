@@ -4,6 +4,7 @@ import { freshDesk, recordService, addMessage, message, type DeskState } from ".
 import { safeStorage } from "../saveSupport";
 import type {
   AvatarConfig,
+  CampaignTrack,
   ConnectionState,
   ExperienceStep,
   PreviewMode,
@@ -84,6 +85,8 @@ export interface GameState {
   desk: DeskState;
   changeDesk: (change: (desk: DeskState) => DeskState) => void;
   step: ExperienceStep;
+  campaignTrack: CampaignTrack | null;
+  campaignProfileId: string;
   consentAccepted: boolean;
   connection: ConnectionState;
   language: "fa";
@@ -183,6 +186,8 @@ export const useGameStore = create<GameState>()(
       desk: freshDesk(),
       changeDesk: (change) => set(state => ({ desk: change(state.desk) })),
       step: "welcome",
+      campaignTrack: null,
+      campaignProfileId: "",
       consentAccepted: false,
       connection: "idle",
       language: "fa",
@@ -384,6 +389,8 @@ export const useGameStore = create<GameState>()(
         set({
           desk: freshDesk(),
           step: "welcome",
+          campaignTrack: null,
+          campaignProfileId: "",
           consentAccepted: false,
           connection: "idle",
           language: "fa",
@@ -449,6 +456,8 @@ export const useGameStore = create<GameState>()(
       partialize: (state) => ({
         desk: state.desk,
         step: state.step,
+        campaignTrack: state.campaignTrack,
+        campaignProfileId: state.campaignProfileId,
         consentAccepted: state.consentAccepted,
         language: state.language,
         avatarDraft: state.avatarDraft,

@@ -4,7 +4,7 @@ import {createPhaseOneSupervisionContext,phaseOneSupervisionForAnswers} from './
 import { recordedSessionEvidence, alignSessionDraft } from "./clinicalRuntime";
 import { lazy, Suspense, useEffect, useState } from "react";
 import { useGameStore } from "./state/useGameStore";
-import type { AvatarConfig, ClinicalNoteDraft, ConnectionState, ExperienceStep, ResumeDraft } from "./types";
+import type { AvatarConfig, CampaignTrack, ClinicalNoteDraft, ConnectionState, ExperienceStep, ResumeDraft } from "./types";
 import { phaseOneWeeklySupervisions, probationEncounters } from "./phaseOneData";
 import { clientAttempts, draftFromConversation, sessionEvidence, shuffledIndices } from "./clinicalRuntime";
 import { buildPerformanceReport } from "./performanceReport";
@@ -154,17 +154,44 @@ function ProgressRail({ current }: { current: ExperienceStep }) {
   );
 }
 
+const campaignTitles: Record<CampaignTrack, string> = {
+  adult: "درمانگر فردی بزرگسال",
+  couples: "زوج‌درمانگر",
+  child: "درمانگر کودک و نوجوان"
+};
+const campaignTracks = Object.keys(campaignTitles) as CampaignTrack[];
+
+function CampaignTrackPicker({ selected, onChange }: { selected: CampaignTrack; onChange: (track: CampaignTrack) => void }) {
+  return <fieldset className="campaign-track-picker">
+    <legend>مسیر درمانگری‌ات را انتخاب کن</legend>
+    <div>{campaignTracks.map(track => <label key={track}>
+      <input type="radio" name="campaign-track" value={track} checked={selected === track} onChange={() => onChange(track)} />
+      <span>{campaignTitles[track]}</span>
+    </label>)}</div>
+  </fieldset>;
+}
+
+function openCampaign(track: CampaignTrack) {
+  const profileId = useGameStore.getState().campaignProfileId || crypto.randomUUID();
+  useGameStore.setState({ campaignTrack: track, campaignProfileId: profileId });
+  if (storageProblem) throw new Error(storageProblem);
+  const destination = new URL("./campaign/index.html", window.location.href);
+  destination.searchParams.set("track", track);
+  window.location.assign(destination.href);
+}
+
 function WelcomeScreen() {
   const [saved] = useState(() => readSave());
+  const [selectedTrack, setSelectedTrack] = useState<CampaignTrack>("adult");
   const [saveError, setSaveError] = useState("");
   const startNew = () => {
     try {
+      const campaignProfileId = crypto.randomUUID();
       archiveCurrentStory();
       useGameStore.getState().resetPrototype();
-      useGameStore.getState().setStep("data-notice");
+      useGameStore.setState({ step: "data-notice", campaignTrack: selectedTrack, campaignProfileId });
     } catch (error) { setSaveError((error as Error).message); }
   };
-  const setStep = useGameStore((state) => state.setStep);
   const [slide, setSlide] = useState(0);
   const [playing, setPlaying] = useState(() => !window.matchMedia("(prefers-reduced-motion: reduce)").matches);
   const scenes = [
@@ -182,18 +209,20 @@ function WelcomeScreen() {
     <div className="welcome-scene-shade" />
     <header className="welcome-top"><BrandLockup /><span>فصل اول · اولین قدم حرفه‌ای</span></header>
     <section className="welcome-story">
-      <div className="document-kicker">یک تصمیم، یک گفت‌وگو، یک قدم رو به جلو</div>
       <h1>روان‌شناسِ مسیر<br /><em>خودت باش.</em></h1>
-      <p>دانشگاه تمام شده؛ حالا نوبت تجربه است. با شخصیت خودت وارد مرکز روان پلاس شو و در نقش یک روان‌شناس، نخستین ماه کاری‌ات را زیر نظر دکتر شعبانی بگذران.</p>
-      <p className="welcome-story-secondary">از ساخت رزومه و پیدا کردن کار تا شناخت مراجع، ثبت پرونده و سوپرویژن؛ اینجا انتخاب‌هایت بخشی از داستان می‌شوند.</p>
+      <p>شخصیت و رزومه‌ات را بساز، در مصاحبه شرکت کن و بعد از آشنایی با مرکز و دکتر شعبانی، اولین پروندهٔ مسیرت را باز کن.</p>
+      <CampaignTrackPicker selected={selectedTrack} onChange={setSelectedTrack} />
       <button className="primary-button large" onClick={startNew}>شروع داستان من <span aria-hidden="true">←</span></button>
+      {saved?.state.readinessCompleted && campaignTracks.includes(saved.state.campaignTrack) && <button className="secondary-button welcome-campaign-resume" onClick={() => {
+        try { restoreBrowserSave(); openCampaign(saved.state.campaignTrack); }
+        catch (error) { setSaveError((error as Error).message); }
+      }}>ادامه پرونده‌های {campaignTitles[saved.state.campaignTrack as CampaignTrack]}</button>}
       {saved && saved.state.step !== "welcome" && <button className="secondary-button" onClick={() => { try { restoreBrowserSave(); } catch (error) { setSaveError((error as Error).message); } }}>ادامه بازی ذخیره‌شده</button>}
       {saved && saved.state.step !== "welcome" && <small className="welcome-save-hint">شروع تازه، داستان قبلی‌ات را در «پیشرفت و داستان‌های قبلی» نگه می‌دارد.</small>}
       <p role="alert">{saveError}</p><details className="welcome-save"><summary>پیشرفت و داستان‌های قبلی</summary><SavePanel /></details>
-      <div className="welcome-facts"><span>۵ مراجع، ۵ داستان متفاوت</span><span>۱۲ برخورد در ماه اول</span><span>انتخاب‌های تو، فرصت‌های یادگیری</span></div>
     </section>
     <section className="welcome-scene-caption"><small>نگاهی به دنیای بازی</small><h2>{scenes[slide].title}</h2><p>{scenes[slide].text}</p></section>
-    <footer className="welcome-bottom"><div className="welcome-scene-picker" aria-label="تصاویر فضای بازی">{scenes.map((scene, index) => <button key={scene.title} aria-label={scene.title} aria-pressed={slide === index} className={slide === index ? "active" : ""} onClick={() => { setSlide(index); setPlaying(false); }}><img src={scene.image} alt="" /><span>{scene.title}</span></button>)}</div><div className="welcome-review-notice"><button onClick={() => setPlaying(value => !value)}>{playing ? "توقف جابه‌جایی تصاویر" : "پخش تصاویر"}</button><small>نسخه بازبینی فصل اول · شروع تازه یا ادامه ذخیره قبلی.<br />داستان کامل در ۱۲ فصل طراحی شده؛ این نسخه فصل اول را نمایش می‌دهد.</small></div></footer>
+    <footer className="welcome-bottom"><div className="welcome-scene-picker" aria-label="تصاویر فضای بازی">{scenes.map((scene, index) => <button key={scene.title} aria-label={scene.title} aria-pressed={slide === index} className={slide === index ? "active" : ""} onClick={() => { setSlide(index); setPlaying(false); }}><img src={scene.image} alt="" /><span>{scene.title}</span></button>)}</div><div className="welcome-review-notice"><button onClick={() => setPlaying(value => !value)}>{playing ? "توقف جابه‌جایی تصاویر" : "پخش تصاویر"}</button></div></footer>
   </main>;
 }
 
@@ -536,7 +565,7 @@ const clinics = [
     name: "مرکز روان پلاس",
     area: "دانشگاه",
     specialty: "رشد درمانگر تحت سوپرویژن",
-    intro: "اینجا مسیر اصلی داستان تو آغاز می‌شود: همکاری یک‌ماهه تحت نظارت دکتر محسن شعبانی، آشنایی با تیم، پرونده‌نویسی و پذیرش تدریجی مراجعان بزرگسال. هر هفته تجربه‌هایت را با سوپروایزر مرور می‌کنی. برای ورود به این مسیر، ارسال رزومه به روان پلاس ضروری است.",
+    intro: "با پذیرش در مرکز روان پلاس، یک ماه زیر نظر دکتر محسن شعبانی کار می‌کنی. بعد از آشنایی با تیم و تمرین پرونده‌نویسی، پرونده‌های مسیر درمانگری‌ات را می‌بینی. برای مصاحبه در این مرکز، رزومه‌ات را به روان پلاس بفرست.",
     duties: ["گفت‌وگو و ارزیابی مراجع فقط در محدوده واگذارشده", "ثبت هر جلسه و مرور پرونده پیش از جلسه بعد", "حضور در جلسه هفتگی با دکتر شعبانی و اجرای اصلاحات توافق‌شده"],
     requirements: ["دانشجوی ارشد یا بالاتر", "آمادگی برای شنیدن بازخورد و اصلاح کار", "حفظ محرمانگی و کمک‌خواستن وقتی موضوع خارج از دانش یا اختیار توست"],
     result: "دعوت به مصاحبه"
@@ -972,11 +1001,12 @@ const orientationStops = [
 
 const orientationTeamProfiles = [
   { name: "الهام نادری", role: "روان‌شناس بزرگسال", line: "اگر درباره جریان روزمره کار سؤال داشتی، تجربه‌ام را با تو در میان می‌گذارم." },
-  { name: "مریم فرهمند", role: "روان‌شناس کودک و نوجوان", line: "فعلاً مسیرت بزرگسال فردی است؛ مسیرهای تخصصی را بعدتر می‌بینی." },
+  { name: "مریم فرهمند", role: "روان‌شناس کودک و نوجوان", line: "من با کودکان، نوجوانان و خانواده‌هایشان کار می‌کنم. خوش آمدی به تیم." },
   { name: "سامان یوسفی", role: "مسئول پرونده‌ها و امور اجرایی", line: "پرونده آموزشی امروز کاملاً ساختگی است و فقط مسیر ثبت امن را تمرین می‌کنیم." }
 ];
 
 function OrientationScreen() {
+  const campaignTrack = useGameStore(state => state.campaignTrack);
   const completed = useGameStore((state) => state.orientationStops);
   const completeStop = useGameStore((state) => state.completeOrientationStop);
   const setStep = useGameStore((state) => state.setStep);
@@ -1012,7 +1042,7 @@ function OrientationScreen() {
                 ))}
               </div>
             )}
-            {current.id === "calendar" && <div className="orientation-week-preview"><h2>اولین هفته در روان پلاس</h2><p>شنبه · ۰۹:۰۰ — آشنایی با مرکز و بررسی آمادگی</p><p>یکشنبه · ۱۰:۰۰ — نخستین جلسه نیلوفر، پس از مرور پرونده</p><p>مرور هفتگی با دکتر شعبانی — زمان در تقویم کاری</p><small>تاریخ دقیق جلسات در تقویم کاری بعد از تأیید آمادگی نمایش داده می‌شود.</small></div>}
+            {current.id === "calendar" && <div className="orientation-week-preview"><h2>اولین هفته در روان پلاس</h2><p>شنبه · ۰۹:۰۰ — آشنایی با مرکز و بررسی آمادگی</p><p>{campaignTrack ? `پس از بررسی آمادگی، دفتر پرونده‌های مسیر «${campaignTitles[campaignTrack]}» را باز می‌کنی.` : "یکشنبه · ۱۰:۰۰ — نخستین جلسه نیلوفر، پس از مرور پرونده"}</p><p>مرور هفتگی با دکتر شعبانی — زمان در تقویم کاری</p></div>}
             <div className="orientation-stop-list">
               {orientationStops.map((stop) => <span key={stop.id} className={completed.includes(stop.id) ? "done" : stop.id === current.id ? "active" : ""}>{stop.title}</span>)}
             </div>
@@ -1071,6 +1101,7 @@ const readinessQuestions = [
 ];
 
 function ReadinessScreen() {
+  const campaignTrack = useGameStore(state => state.campaignTrack);
   const attempts = useGameStore((state) => state.readinessAttempts);
   const recordAttempt = useGameStore((state) => state.recordReadinessAttempt);
   const completeReadiness = useGameStore((state) => state.completeReadiness);
@@ -1121,7 +1152,12 @@ function ReadinessScreen() {
             <div className="eyebrow">چارچوب شروع کار را با هم تمرین کردیم</div>
             <h1>مسیر اولین مسئولیت باز شد</h1>
             <p>قوت‌ها: معرفی شفاف نقش و کمک‌خواستن به‌موقع. اولویت رشد: ثبت کوتاه و شواهدمحور بعد از هر جلسه.</p>
-            <button className="primary-button full" onClick={completeReadiness}>ورود به میز کار و تقویم من</button>
+            {campaignTrack && <button className="primary-button full" onClick={() => {
+              completeReadiness();
+              try { openCampaign(campaignTrack); }
+              catch (error) { window.alert((error as Error).message); }
+            }}>ورود به پرونده‌های {campaignTitles[campaignTrack]}</button>}
+            <button className={campaignTrack ? "secondary-button" : "primary-button full"} onClick={completeReadiness}>ورود به میز کار و تقویم من</button>
           </>
         )}
       </section>
@@ -1487,6 +1523,10 @@ const emptyEncounterRecord: ClinicalNoteDraft = {
 };
 
 function ProbationMonthScreen() {
+  const campaignTrack = useGameStore(state => state.campaignTrack);
+  const readinessCompleted = useGameStore(state => state.readinessCompleted);
+  const [deskTrack, setDeskTrack] = useState<CampaignTrack>(campaignTrack || "adult");
+  const [campaignError, setCampaignError] = useState("");
   const desk = useGameStore(s => s.desk);
   const changeDesk = useGameStore(s => s.changeDesk);
   const resume = useGameStore(state => state.resumeDraft);
@@ -1643,6 +1683,14 @@ function ProbationMonthScreen() {
           <button className={deskTab === "supervision" ? "active" : ""} onClick={() => setDeskTab("supervision")}>سوپرویژن و هدف‌های رشد</button>
           <button className={deskTab === "profile" ? "active" : ""} onClick={() => setDeskTab("profile")}>پروفایل و رزومه من</button>
         </nav>
+        {readinessCompleted && <section className="campaign-desk-entry">
+          <CampaignTrackPicker selected={deskTrack} onChange={setDeskTrack} />
+          <button className="primary-button" onClick={() => {
+            try { openCampaign(deskTrack); }
+            catch (error) { setCampaignError((error as Error).message); }
+          }}>ورود به پرونده‌های {campaignTitles[deskTrack]}</button>
+          {campaignError && <p role="alert">{campaignError}</p>}
+        </section>}
         <Suspense fallback={<p>در حال آماده‌سازی دفتر…</p>}><DeskLauncher /></Suspense>
         {sessionWarning && <p className="desk-notice" role="alert">{sessionWarning}</p>}
         {deskTab === "profile" && <section className="therapist-desk-detail"><h1>پرونده حرفه‌ای من</h1><p>{resume.introduction || "معرفی کوتاه هنوز ثبت نشده است."}</p><dl><dt>نام</dt><dd>{resume.fullName || "ثبت نشده"}</dd><dt>رشته</dt><dd>{resume.field === "psychology" ? "روان‌شناسی" : "مشاوره"}</dd><dt>گرایش</dt><dd>{resume.specialization || "ثبت نشده"}</dd><dt>سابقه کار</dt><dd>{resume.workExperience || ""}{resume.experiences?.map((e,i) => <p key={i}>{e.role} · {e.organization} · {e.from} تا {e.until}</p>)}{!resume.workExperience && !resume.experiences?.length && "ثبت نشده"}</dd><dt>دوره‌ها و کارگاه‌ها</dt><dd>{resume.workshops || "ثبت نشده"}</dd><dt>شماره تماس</dt><dd>{resume.phone || "ثبت نشده"}</dd><dt>ایمیل</dt><dd>{resume.email || "ثبت نشده"}</dd></dl><p>این همان رزومه ثبت‌شده آغاز بازی است. مهارت‌های کسب‌شده در مرور پایان ماه به نسخه دوم اضافه می‌شوند.</p><ResumeEditor /></section>}
@@ -1990,6 +2038,16 @@ function PhaseOneCompleteScreen() {
 
 export default function App() {
   const step = useGameStore((state) => state.step);
+  const [returnError, setReturnError] = useState("");
+  useEffect(() => {
+    const url = new URL(window.location.href);
+    if (url.searchParams.get("desk") !== "1" || url.searchParams.has("review") || url.searchParams.has("chapter")) return;
+    url.searchParams.delete("desk");
+    window.history.replaceState({}, "", url.href);
+    if (!readSave()?.state.readinessCompleted) return;
+    try { restoreBrowserSave(); }
+    catch (error) { setReturnError((error as Error).message); }
+  }, []);
   useEffect(() => {
     if (!import.meta.env.DEV) return;
     const params = new URLSearchParams(window.location.search);
@@ -2091,6 +2149,7 @@ export default function App() {
 
   return (
     <div className="app" dir="rtl">
+      {returnError && <p className="desk-notice" role="alert">{returnError}</p>}
       <ProgressRail current={visibleStep} />
       {visibleStep === "welcome" && <WelcomeScreen />}
       {visibleStep === "data-notice" && <DataNoticeScreen />}

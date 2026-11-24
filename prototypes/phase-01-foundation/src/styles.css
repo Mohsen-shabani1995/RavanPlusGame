@@ -1759,6 +1759,15 @@ h1, h2, p { margin-top: 0; }
 .welcome-story h1 em { font-style: normal; color: #edca81; }
 .welcome-story p { max-width: 580px; font-size: 1rem; line-height: 2.05; color: #d7e1e9; }
 .welcome-story p.welcome-story-secondary { color: #acbac8; font-size: .9rem; }
+.campaign-track-picker { min-width: 0; padding: 0; margin: 1rem 0 .25rem; border: 0; }
+.campaign-track-picker legend { margin-bottom: .6rem; color: #f3e4c2; font-weight: 700; }
+.campaign-track-picker > div { display: flex; flex-wrap: wrap; gap: .5rem; }
+.campaign-track-picker label { display: inline-flex; align-items: center; gap: .45rem; min-height: 44px; padding: .5rem .8rem; border: 1px solid #71869a; border-radius: .7rem; background: #101f30; color: #e4edf4; cursor: pointer; }
+.campaign-track-picker label:has(input:checked) { color: #ffe4ac; border-color: #edca81; background: #373022; }
+.campaign-track-picker label:focus-within { outline: 2px solid #fff; outline-offset: 2px; }
+.campaign-track-picker input { width: 1rem; height: 1rem; margin: 0; accent-color: #edca81; }
+.campaign-desk-entry { display: flex; align-items: flex-end; flex-wrap: wrap; gap: 1rem; padding: 1rem; margin: 1rem auto; border-radius: .9rem; background: #102030; }
+.campaign-desk-entry .campaign-track-picker { margin: 0; }
 .welcome-story .primary-button { min-width: 270px; margin: 15px 0 20px; display: flex; justify-content: space-between; gap: 30px; }
 .welcome-facts { display: flex; flex-wrap: wrap; gap: 9px 20px; font-size: .72rem; color: #c1ced9; }
 .welcome-facts span::before { content: '◆'; margin-left: 8px; color: #d7b26c; font-size: .5rem; }

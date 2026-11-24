@@ -43,8 +43,69 @@ export function readSave() {
     return value;
   } catch { return null; }
 }
+const campaignPrefix = 'ravanplus-campaign-review-v1:';
+const campaignRanges = {adult: ['AD', 25], couples: ['CP', 32], child: ['CH', 28]} as const;
+function allowedCampaignKey(key: string) {
+  const [track, id, ...extra] = key.split(':');
+  if (extra.length || !Object.hasOwn(campaignRanges, track)) return false;
+  if (id === 'view') return true;
+  const [prefix, max] = campaignRanges[track as keyof typeof campaignRanges];
+  return new RegExp('^' + prefix + '-[0-9]{2}$').test(id) && Number(id.slice(3)) >= 1 && Number(id.slice(3)) <= max;
+}
+function recordValue(value: unknown): value is Record<string, unknown> {
+  return !!value && typeof value === 'object' && !Array.isArray(value);
+}
+export function campaignBackup(profileId: unknown) {
+  const rows: Record<string, unknown> = {};
+  if (!profileId || profileId === 'standalone-preview') return rows;
+  const prefix = campaignPrefix + profileId + ':';
+  for (let i = 0; i < localStorage.length; i++) {
+    const key = localStorage.key(i);
+    if (key?.startsWith(prefix) && allowedCampaignKey(key.slice(prefix.length))) {
+      rows[key.slice(prefix.length)] = JSON.parse(localStorage.getItem(key)!);
+    }
+  }
+  return rows;
+}
+export function validateCampaignBackup(entries: unknown): asserts entries is Record<string, unknown> {
+  const invalid = () => new Error('ساختار پرونده‌های مسیر درمانگری در فایل پشتیبان سازگار نیست.');
+  if (!recordValue(entries)) throw invalid();
+  for (const [key, value] of Object.entries(entries)) {
+    if (!allowedCampaignKey(key) || !recordValue(value)) throw invalid();
+    if (key.endsWith(':view')) {
+      if (!['desk','room','learn','file','dossier'].includes(String(value.screen))) throw invalid();
+      continue;
+    }
+    if (!recordValue(value.visits) || typeof value.journal !== 'string') throw invalid();
+    for (const [number, v] of Object.entries(value.visits)) {
+      if (!/^(0|[1-9][0-9]?)$/.test(number) || !recordValue(v) || !Array.isArray(v.priorities) ||
+          !v.priorities.every(p => typeof p === 'string') || typeof v.started !== 'boolean' ||
+          typeof v.complete !== 'boolean' || !Number.isSafeInteger(v.cursor) || Number(v.cursor) < 0 ||
+          !recordValue(v.picks) || !recordValue(v.homework) || typeof v.note !== 'string' ||
+          (v.supervisionNote !== undefined && typeof v.supervisionNote !== 'string') ||
+          (v.revisions !== undefined && (!Array.isArray(v.revisions) ||
+             !v.revisions.every(r => recordValue(r) && typeof r.text === 'string')))) throw invalid();
+    }
+  }
+}
+export function restoreCampaignBackup(entries: Record<string, unknown>, apply: (id: string) => void) {
+  const id = crypto.randomUUID();
+  const written: string[] = [];
+  try {
+    for (const [key, value] of Object.entries(entries)) {
+      const target = campaignPrefix + id + ':' + key;
+      localStorage.setItem(target, JSON.stringify(value));
+      written.push(target);
+    }
+    apply(id);
+  } catch (error) {
+    for (const key of written) localStorage.removeItem(key);
+    throw error;
+  }
+}
 export function downloadSave(state: unknown, filename = 'ravanplus-progress.json') {
-  const blob = new Blob([JSON.stringify({ format: 'ravanplus-review', version: 2, contentRevision: 'phase-two-round217', savedAt: new Date().toISOString(), state }, null, 2)], { type: 'application/json' });
+  const campaign = campaignBackup(recordValue(state) ? state.campaignProfileId : null);
+  const blob = new Blob([JSON.stringify({ format: 'ravanplus-review', version: 3, contentRevision: 'three-track-review', savedAt: new Date().toISOString(), state, campaign })], { type: 'application/json' });
   const url = URL.createObjectURL(blob); const a = document.createElement('a'); a.href = url; a.download = filename; a.click(); setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 

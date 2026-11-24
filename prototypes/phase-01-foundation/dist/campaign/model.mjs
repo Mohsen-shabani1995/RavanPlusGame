@@ -1,0 +1,170 @@
+export const PREFIX = "ravanplus-campaign-review-v1";
+export const fa = value => Number(value).toLocaleString("fa-IR");
+export const emptyFile = () => ({visits:{}, journal:""});
+export function currentVisit(file) {
+  let n = 0;
+  while (file.visits[n]?.complete) n++;
+  return n;
+}
+export function calendar(cases) {
+  const slots = [];
+  const inChapter = new Map();
+  for (const c of cases) {
+    const chapter = c.chapter || 1;
+    const slot = inChapter.get(chapter) || 0;
+    inChapter.set(chapter,slot+1);
+    const start = (chapter-1)*4 + Math.min(slot,3) + 1;
+    for (let v=0; v<c.sessionCount; v++)
+      slots.push({caseId:c.id, v, week:start+v, chapter:Math.floor((start+v-1)/4)+1});
+  }
+  return slots.sort((a,b)=>a.week-b.week || a.caseId.localeCompare(b.caseId));
+}
+export function weekNow(slots, files) {
+  return slots.find(s=>!files[s.caseId]?.visits[s.v]?.complete)?.week ?? null;
+}
+export function available(slot,week,files) {
+  return !!slot && slot.week===week && currentVisit(files[slot.caseId] || emptyFile())===slot.v;
+}
+export function ordered(options, seed, turnId) {
+  let h=2166136261;
+  for (const char of String(seed)+turnId) h=Math.imul(h^char.charCodeAt(0),16777619);
+  const items=[...options];
+  for (let i=items.length-1;i>0;i--){
+    h=(Math.imul(h,1664525)+1013904223)>>>0;
+    const j=h%(i+1);
+    [items[i],items[j]]=[items[j],items[i]];
+  }
+  return items;
+}
+export const followups = {
+  none:"جلسه قبل تمرینی برای فاصله دو دیدار در پرونده ثبت نکردیم.",
+  declined:"برای تمرین بین دو جلسه توافق نکردیم؛ ترجیح می‌دم از چیزی که برای خودم مهمه شروع کنیم.",
+  unknown:"الان نمی‌تونم با اطمینان بگم بین دو جلسه چقدر پیش رفتم.",
+  partial:"بخشی از چیزی رو که قرار گذاشتیم امتحان کردم. دوست دارم درباره همون بخش حرف بزنم.",
+  barrier:"فرصت نشد قرارمون رو انجام بدم. می‌تونیم درباره چیزی که مانع شد حرف بزنیم؟",
+  done:"کاری رو که قرار گذاشته بودیم امتحان کردم. درباره تجربه‌اش می‌خوام حرف بزنم."
+};
+export function makeVisit(previous,seed) {
+  const lastAgreement=previous?.homework?.text?.trim();
+  const hadAgreement=!!lastAgreement && previous?.homework?.status==="agreed";
+  const outcomes=["unknown","barrier","partial","done","declined"];
+  const interval=hadAgreement ? outcomes[seed%outcomes.length] : "none";
+  const priorEvidence=hadAgreement ? {turn:previous.homework.ref, pick:previous.picks?.[previous.homework.ref]} : null;
+  return {seed, priorities:[], started:false, cursor:0, picks:{}, note:"", homework:{}, interval, priorEvidence, complete:false};
+}
+export function matchesNiloufarPractice(visit){
+  return visit.priorEvidence?.turn==="AD-01-S02-T07" && visit.priorEvidence.pick==="A";
+}
+const followChoices = {
+  none:[
+    ["اگر موافقید، خودتون بگید این فاصله چه چیزی براتون مهم بود.","می‌خوام از چیزی بگم که این هفته بیشتر ذهنم رو مشغول کرد.","optimal"],
+    ["پس امروز از موضوعی شروع کنیم که برای من مهم‌تره.","باشه، فقط هنوز چیزی رو که تو ذهنمه نگفتم.","partial"]
+  ],
+  unknown:[
+    ["لازم نیست حدس بزنیم. چیزی هست که الان به یاد بیارید و بخواهید درباره‌اش حرف بزنید؟","می‌تونم از چیزی که یادمه شروع کنم و بقیه رو فعلاً باز بذارم.","optimal"],
+    ["خب، این قسمت رو رد کنیم و به برنامه امروز برسیم.","باشه؛ هنوز روشن نیست بین دو جلسه چی شد.","partial"]
+  ],
+  partial:[
+    ["کدوم بخش رو امتحان کردید و در عمل چه اتفاقی افتاد؟","می‌تونم همون بخشی رو که انجام دادم توضیح بدم.","optimal"],
+    ["پس برای باقی کار هم همون برنامه قبلی رو نگه داریم؟","شاید بهتر باشه اول بگم چرا همه‌اش پیش نرفت.","partial"]
+  ],
+  barrier:[
+    ["چی سر راهتون قرار گرفت؟ می‌تونیم ببینیم چه تغییری کار رو شدنی‌تر می‌کنه.","خوبه؛ می‌تونیم اول درباره مانعی که بود حرف بزنیم.","optimal"],
+    ["همون قرار رو برای هفته بعد دوباره بنویسیم؟","هنوز درباره دلیل انجام نشدنش حرف نزدیم.","partial"]
+  ],
+  declined:[
+    ["چه چیزی باعث شد تصمیم بگیرید تمرین رو کنار بذارید؟","می‌خوام اول درباره بخشی که برام مناسب نبود حرف بزنم.","optimal"],
+    ["همون قرار رو برای هفته بعد تکرار کنیم؟","دوست دارم قبلش بگم چرا ادامه ندادم.","partial"]
+  ],
+  done:[
+    ["با مثال خودتون می‌گید وقتی امتحانش کردید چه تجربه‌ای داشتید؟","بله، می‌تونم از همون موقعیتی که امتحان کردم شروع کنم.","optimal"],
+    ["خوبه. بریم سراغ موضوع بعدی؟","باشه؛ فکر می‌کردم درباره تجربه‌ام هم صحبت می‌کنیم.","partial"]
+  ]
+};
+const neutralChoices=[
+  ["اگر این بخش رو با کلمات خودتون مرور کنید، چه چیزی روشنه و چه چیزی هنوز نامعلومه؟","ترجیح می‌دم چیزهایی رو که هنوز روشن نیست جدا نگه داریم.","optimal"],
+  ["جلسه رو با جمع‌بندی خودم ادامه بدم؟","می‌خوام فرصت داشته باشم برداشت خودم رو هم بگم.","partial"]
+];
+const closingChoices=[
+  ["پیش از پایان، چه چیزی هنوز نیاز به گفتگو یا پیگیری داره؟","می‌خوام فرصت داشته باشم درباره بخش‌هایی که هنوز روشن نشده حرف بزنم.","optimal"],
+  ["اجازه می‌دید چیزهایی رو که گفتیم مرور کنم و اگر برداشتم فرق داشت اصلاحم کنید؟","بله، مایلم جمع‌بندی رو بشنوم و دیدگاهم رو هم بگم.","optimal"],
+  ["وقت امروز تموم شد. نکته دیگه رو بذاریم برای بعد؟","باشه. هنوز درباره قدم بعدی چیزی روشن نکردیم.","partial"]
+];
+export function prepareCase(data){
+  const last=data.sessions.at(-1);
+  for(const session of data.sessions){
+    for(const turn of session.turns){
+      const title=turn.title || "";
+      const voice=turn.client || "";
+      // A scripted congratulation or clearance is a possible ending, never a result of attendance.
+      const claimedOutcome=/موفقیت (?:کامل|صد)|بازگشت کامل|بهبودی کامل|کاملاً (?:خوب|درمان)|زندگی مشترکمون دوباره|مدال قهرمانی|دیگر هیچ علامت|خروجی [ABC] (?:به پایان|ثبت)|clinical_release_allowed\s*:\s*true/i.test(voice);
+      const farewell=/خداحافظی|بدرقه|اختتام|خاتمه|پایان درمان|تغییرات یک ماه اخیر|قدردانی.*درمان|جشن.*پایان/.test(title);
+      if(claimedOutcome || (session===last && farewell))turn.closeReview=true;
+    }
+  }
+  return data;
+}
+function bridge(turn,client,choices) {
+  return {...turn,title:"مرور تجربه این پرونده",client,direction:"",feedback:"",adapted:true,
+    options:choices.map(([text,reply,quality],i)=>({id:"review-"+i,text,reply,quality,feedback:quality==="optimal" ?
+      "دامنه گزارش را روشن کردید و فرصت توضیح با کلمات خود مراجع باقی ماند." :
+      "رفتن به قدم بعد، فرصت بررسی تجربه را کوتاه کرد."}))};
+}
+function niloufarFollowup(turn,visit) {
+  const triedCoffee=matchesNiloufarPractice(visit) && ["done","partial"].includes(visit.interval);
+  if(turn.id==="AD-01-S03-T03" && triedCoffee)return turn;
+  if(turn.id==="AD-01-S03-T04" && matchesNiloufarPractice(visit) && visit.interval==="done")return turn;
+  if(turn.id==="AD-01-S03-T03"){
+    return bridge(turn,"شب‌هایی که گزارش عقب می‌افته، حتی وقتی می‌رم توی تخت هم بهش فکر می‌کنم.",[
+      ["از یکی از همین شب‌ها بگید. از وقتی گزارش رو کنار گذاشتید تا وقتی خوابیدید چه گذشت؟","توی تخت مدام جمله آخر گزارش رو مرور می‌کردم. از خواب که می‌پریدم اولین فکرم همون بود.","optimal"],
+      ["پس مشکل خوابتون فقط از کاره؟","نمی‌دونم فقط از کار باشه. شب‌های دیگه هم گاهی بیدار می‌شم.","partial"]
+    ]);
+  }
+  if(turn.id==="AD-01-S03-T04"){
+    return bridge(turn,"گزارش‌های مهم رو که نمی‌تونم همین‌طوری تحویل بدم. هنوز نگرانم یه عدد جا مونده باشه.",[
+      ["حق دارید دقت براتون مهم باشه. کدوم گزارش اگر اشتباه کوچکی داشته باشه می‌شه راحت اصلاحش کرد؟","خلاصه داخلی خودمونه. شاید بتونم اول درباره همون امتحان کنم؛ دوست دارم ببینم دقیقاً قراره چکار کنم.","optimal"],
+      ["اگه گزارش مهمه بهتره هرقدر نگرانی دارید دوباره بررسی کنید؟","خب همین الان هم همین کار رو می‌کنم و تا شب درگیرش می‌مونم.","partial"]
+    ]);
+  }
+  return null;
+}
+export function playableTurn(turn,visit) {
+  if(Object.hasOwn(visit,"priorEvidence") && turn.id.startsWith("AD-01-S03-")){
+    const followup=niloufarFollowup(turn,visit);
+    if(followup)return followup;
+  }
+  if(turn.kind==="homeworkReview"){
+    const status=visit.interval || "unknown";
+    const report=status==="declined" && visit.priorEvidence ? "این فاصله تصمیم گرفتم تمرین توافق‌شده رو انجام ندم." : followups[status];
+    return bridge(turn,report,followChoices[status] || followChoices.none);
+  }
+  if(turn.closeReview){
+    const review=bridge(turn,"پیش از پایان این دیدار، دوست دارم جمع‌بندی هر دو طرف روشن باشه.",closingChoices);
+    review.title="جمع‌بندی مشترک";return review;
+  }
+  if(turn.conditional) return bridge(turn,"دوست دارم درباره چیزی که تا اینجا از جلسه‌ها برداشت کردیم حرف بزنیم.",neutralChoices);
+  return turn;
+}
+export function selections(session,visit) {
+  if(!visit) return [];
+  return session.turns.flatMap(source=>{
+    const turn=playableTurn(source,visit);
+    const picked=turn.options.find(option=>option.id===visit.picks[turn.id]);
+    return picked ? [{turn,picked}] : [];
+  });
+}
+export function outcome(data,file) {
+  const rows=data.sessions.flatMap((s,i)=>selections(s,file.visits[i]));
+  const risky=rows.filter(r=>r.picked.quality==="harmful");
+  const repair=rows.filter(r=>r.picked.quality==="pitfall" || r.picked.quality==="partial");
+  const supported=rows.filter(r=>r.picked.quality==="optimal" && r.picked.reply);
+  const incomplete=currentVisit(file)!==data.sessions.length || data.sessions.length!==data.plannedSessions;
+  const missing=data.gaps?.length>0 || data.sessions.some(s=>!s.turns.length || s.gaps?.length>0);
+  if(incomplete || missing || !rows.length || rows.some(r=>!r.picked.quality || !r.picked.reply))
+    return {key:"unknown",title:"نتیجه درمان نامعلوم است",text:"بخشی از گفت‌وگو، واکنش یا مسیر دوره برای داوری کامل در دست نیست.",rows:risky.length?risky.slice(-2):rows.slice(-2)};
+  if(risky.length)
+    return {key:"supervision",title:"ادامه با بررسی سوپروایزر",text:"در پرونده انتخاب‌هایی ثبت شده که در صحنه به‌عنوان آسیب‌زا مشخص شده‌اند. اثر واقعی درمان همچنان نامعلوم است.",rows:risky.slice(-2)};
+  if(repair.length)
+    return {key:"followup",title:"پیگیری و مرور دوباره",text:"چند انتخاب جای پیگیری دارند. گفتگوهای زیر نشان می‌دهند کجا فرصت بیشتری برای شنیدن یا روشن‌کردن موضوع وجود داشت.",rows:repair.slice(-2)};
+  return {key:"reviewed",title:"پایان مرور دوره",text:"تصمیم‌های دارای شاهد در جلسه‌ها ثبت شدند. پیامد درمان در زندگی مراجع به پیگیری جداگانه نیاز دارد.",rows:supported.slice(-2)};
+}

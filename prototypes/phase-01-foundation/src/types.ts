@@ -27,6 +27,7 @@ export type ExperienceStep =
 
 export type ConnectionState = "idle" | "checking" | "ready" | "offline" | "service-error";
 export type PreviewMode = "full" | "face" | "side";
+export type CampaignTrack = "adult" | "couples" | "child";
 export type GenderPresentation = "woman" | "man";
 
 export interface AvatarConfig {

@@ -69,3 +69,7 @@ __pycache__/
 # and archive/member hashes are tracked. See gemini-intake-2026-11-23/README.md.
 /ادیت جمینای-20261123T070022Z-1-001.zip
 /tmp/gemini-intake-static/
+# Generated distribution duplicates the tracked static build. Rebuild with
+# scripts/content-revision/package-web-review.py (source maps stay in dist).
+/deliverables/RavanPlus-Web-Review.zip
+/deliverables/RavanPlus-Web-Review.partial
