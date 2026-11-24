@@ -1,9 +1,10 @@
-import {PREFIX,fa,emptyFile,currentVisit,calendar,weekNow,available,ordered,makeVisit,prepareCase,playableTurn,selections,outcome,followups,matchesNiloufarPractice} from "./model.mjs";
+import {PREFIX,fa,emptyFile,currentVisit,calendar,weekNow,available,ordered,makeVisit,playableTurn,selections,outcome,followups,matchesNiloufarPractice} from "./model.mjs";
 import {trackLengths,clinicalChapter,workDays,appointmentTimes,booking,timeAvailable,supervisionReady,sessionForVisit,clinicalEntries} from "./model.mjs";
 
-import {applySceneCopy} from "./session-clock.mjs";
-import {applySepehrContent,sepehrVisitContext} from "./sepehr.mjs";
+import {prepareCampaignCase} from "./case-loader.mjs";
+import {sepehrVisitContext} from "./sepehr.mjs";
 import {reviewedInterval} from "./review-dialogue.mjs";
+import {coupleHomework} from "./cp17-ending.mjs";
 const app=document.querySelector("#app");
 const params=new URL(location.href).searchParams;
 const requested=params.get("track");
@@ -86,16 +87,7 @@ async function load(c){
   if(!cache.has(c.id)){
     const promise=fetchJson(new URL(c.path,base)).then(async data=>{
       if(data.id!==c.id || data.trackId!==track || !Array.isArray(data.sessions))throw new Error("case");
-      if(c.id==="CH-28"){
-        const additions=await fetchJson(new URL("./sepehr-content.json",import.meta.url));
-        const original=prepareCase(applySceneCopy(structuredClone(data)));
-        const expanded=prepareCase(applySceneCopy(applySepehrContent(data,additions)));
-        for(const session of expanded.sessions){
-          session.previousScript=original.sessions.find(s=>s.id===session.id);
-        }
-        return expanded;
-      }
-      return prepareCase(applySceneCopy(data));
+      return prepareCampaignCase(data,name=>fetchJson(new URL(name,import.meta.url)));
     }).catch(err=>{cache.delete(c.id);throw err;});
     cache.set(c.id,promise);
   }
@@ -447,7 +439,10 @@ function dossier(){
   }
   const checklist=box("checks"),start=button(visit.started?"ادامه جلسه":"ورود به اتاق جلسه",()=>{
     if(!canOpen(id,v) || files[id].visits[v].priorities.length!==2)return;
-    editVisit(stored=>{stored.started=true;});go("room",{id,v});
+    editVisit(stored=>{
+      if(!stored.started && !stored.cursor && !Object.keys(stored.picks || {}).length)stored.reviewVersion=245;
+      stored.started=true;
+    });go("room",{id,v});
   },"primary",visit.priorities.length!==2);
   function syncChecks(){
     const chosen=files[id].visits[v].priorities;
@@ -532,7 +527,8 @@ function inRoom(){
   const {id,v}=page,visit=files[id].visits[v],session=sessionForVisit(active.sessions[v],visit),n=session.turns.length;
   // These scenes already let the family or client give the report during play.
   const scriptedOpening=visit.reviewVersion>=244 &&
-    ((id==="CH-28" && v<7) || (id==="AD-06" && reviewedInterval(session.id,visit)));
+    ((id==="CH-28" && v<7) || (id==="AD-06" && reviewedInterval(session.id,visit)) ||
+      (visit.reviewVersion>=245 && ((id==="CP-17" && v>=11) || (id==="CP-03" && (v===2 || v===3)))));
   const hasInterval=v>0 && !scriptedOpening;
   const shell=box("clinic-screen",clinicHeader("اتاق درمان · "+labels[track],active.title,shortSession(session)+" · "+weekLabel(slotFor(id,v).week),"مکث و بازگشت به میز",desk));
   const cursor=Math.min(visit.cursor,n), minute=n?Math.round(45*cursor/n):0;
@@ -632,10 +628,19 @@ function wrapFields(session,visit){
   const taskLabel=el("label","","block");taskLabel.append(el("strong","کار مشخص برای فاصله دو دیدار"),task);
   const statusLabel=el("label","","block");statusLabel.append(el("strong","قرار بین دو دیدار"),status);
   const evidence=box("stack");
+  const spokenAgreement=coupleHomework(session,visit);
+  if(spokenAgreement){
+    status.value=spokenAgreement.status;status.disabled=true;
+    reference.value=spokenAgreement.ref;reference.disabled=true;
+    task.value=spokenAgreement.text;task.readOnly=true;
+    result.push(p("قرار این دیدار از پاسخ خود زوج ثبت می‌شود. برداشتت را در یادداشت بالینی بنویس.","hint"));
+  }
   const finish=button("ثبت جلسه و بازگشت به تقویم",()=>{
     if(finish.disabled || !canOpen(id,v))return;
     editVisit(st=>{
       if(st.complete || st.cursor!==session.turns.length || selections(session,st).length!==session.turns.length || (recorded.length && !st.note?.trim()))return;
+      const agreement=coupleHomework(session,st);
+      if(agreement)st.homework=agreement;
       st.clinicalEntries=clinicalEntries(session,st);
       st.complete=true;
     });
@@ -767,7 +772,16 @@ async function render(focus=false){
         if(!supervisionOpen(slotFor(c.id,v))){go("desk",{tab:"learn"});return;}
         output=learn();
       }
-      else if(page.screen==="room" && visit?.started && !visit.complete && canOpen(c.id,v))output=inRoom();
+      else if(page.screen==="room" && visit?.started && !visit.complete && canOpen(c.id,v)){
+        // A player may already have opened one of the three previously empty
+        // sessions. Resume its new dialogue if no choices were ever recorded.
+        if(data.id==="CP-17" && data.sessions[v].previousScript?.turns.length===0 && !(visit.reviewVersion>=245)){
+          editVisit(saved=>{
+            if(!saved.complete && !saved.cursor && !Object.keys(saved.picks || {}).length)saved.reviewVersion=245;
+          });
+        }
+        output=inRoom();
+      }
       else if(page.screen==="dossier" || page.screen==="file")output=dossier();
       else{go("desk");return;}
     }

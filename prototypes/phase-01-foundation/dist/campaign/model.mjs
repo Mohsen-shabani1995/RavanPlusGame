@@ -1,6 +1,12 @@
 import {closingHomework} from "./session-endings.mjs";
 import {reviewedTurn} from "./review-dialogue.mjs";
 import {sepehrTurn,sepehrSession,sepehrChart} from "./sepehr.mjs";
+import {coupleCompletionTurn} from "./cp17-ending.mjs";
+import {cp06Reply} from "./cp06-replies.mjs";
+import {applyReactionRepairs} from "./reaction-repairs.mjs";
+import {applySupervisionRepairs} from "./supervision-repairs.mjs";
+import {cleanSpokenCopy} from "./spoken-copy.mjs";
+import {useSourceSupervision} from "./source-supervision.mjs";
 
 export const PREFIX = "ravanplus-campaign-review-v1";
 export const fa = value => Number(value).toLocaleString("fa-IR");
@@ -88,7 +94,7 @@ export function makeVisit(previous,seed) {
   const outcomes=["unknown","barrier","partial","done","declined"];
   const interval=hadAgreement ? outcomes[seed%outcomes.length] : "none";
   const priorEvidence=hadAgreement ? {turn:previous.homework.ref, pick:previous.picks?.[previous.homework.ref]} : null;
-  return {seed, reviewVersion:244, priorities:[], started:false, cursor:0, picks:{}, note:"", homework:{}, interval, priorEvidence, complete:false};
+  return {seed, reviewVersion:245, priorities:[], started:false, cursor:0, picks:{}, note:"", homework:{}, interval, priorEvidence, complete:false};
 }
 export function matchesNiloufarPractice(visit){
   return visit.priorEvidence?.turn==="AD-01-S02-T07" && visit.priorEvidence.pick==="A";
@@ -173,11 +179,13 @@ function historicalSepehr(visit){
   return !!visit && !visit.reviewVersion && (visit.complete || visit.cursor>0 || Object.keys(visit.picks || {}).length>0);
 }
 export function sessionForVisit(session,visit){
+  if(session.previousScript && session.id.startsWith("CP-") && visit && !(visit.reviewVersion>=245) &&
+    (visit.started || visit.complete || visit.cursor>0 || Object.keys(visit.picks || {}).length))return session.previousScript;
   if(!session.id.startsWith("CH-28-"))return session;
   if(session.previousScript && historicalSepehr(visit))return session.previousScript;
   return visit ? sepehrSession(session,visit) : session;
 }
-export function playableTurn(turn,visit) {
+function previousPlayableTurn(turn,visit) {
   const hasPick=Object.hasOwn(visit.picks || {},turn.id);
   const earlierCopy=hasPick && !visit.copy243?.[turn.id];
   const useReviewed=!(turn.preEdit243 && earlierCopy) && (visit.reviewVersion>=244 || !hasPick || visit.reviewedPicks?.[turn.id]);
@@ -209,6 +217,18 @@ export function playableTurn(turn,visit) {
   }
   if(turn.conditional) return bridge(turn,"دوست دارم درباره چیزی که تا اینجا از جلسه‌ها برداشت کردیم حرف بزنیم.",neutralChoices);
   return turn;
+}
+export function playableTurn(source,visit){
+  if(!(visit.reviewVersion>=245))return previousPlayableTurn(source,visit);
+  const authored=source.completion245 && coupleCompletionTurn(source,visit);
+  const base=authored || previousPlayableTurn(source,visit);
+  // Historical picks can also be present in an imported visit. Preserve their
+  // spoken lines if the old copy was recorded before the first language update.
+  if(source.preEdit243 && Object.hasOwn(visit.picks || {},source.id) && !visit.copy243?.[source.id])return base;
+  const guided=applySupervisionRepairs(base,visit,source) || base;
+  const couple=cp06Reply(guided,visit,source) || guided;
+  const repaired=applyReactionRepairs(couple,visit,source) || couple;
+  return cleanSpokenCopy(useSourceSupervision(repaired,source));
 }
 export function selections(session,visit) {
   if(!visit) return [];
