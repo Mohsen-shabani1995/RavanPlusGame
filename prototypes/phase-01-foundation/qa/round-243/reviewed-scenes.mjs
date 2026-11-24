@@ -5,7 +5,7 @@ import {browser} from "../round-234/cdp.mjs";
 const origin = process.env.REVIEW_ORIGIN || "http://127.0.0.1:5174";
 const examples = [
   {track:"child", id:"CH-03", visit:3, question:9, current:"باران", reply:"صدام رفت بالا"},
-  {track:"child", id:"CH-04", visit:2, question:4, current:"", reply:"صبر کردن", option:"امشب می‌تونید"},
+  {track:"child", id:"CH-04", visit:2, question:4, current:"", reply:"اگه جوابش غلط بود، بابت همون تلاشش", option:"امشب می‌تونید"},
   {track:"adult", id:"AD-03", visit:6, question:6, current:"دارو", reply:"بیشتر از وابستگی", option:"می‌گید هم"},
   {track:"couples", id:"CP-15", visit:5, question:7, current:"پارسا", reply:"هستی:", option:"پارسا، گفتی"}
 ];
@@ -53,7 +53,8 @@ try {
     assert.ok(!clicked.includes("NICE"),clicked);
     await client.click(clicked);
     const visible = () => client.evaluate("document.querySelector('.scene-speech')?.textContent");
-    assert.ok((await visible()).includes(example.reply),id);
+    const response=await visible();
+    assert.ok(response.includes(example.reply),id+" · "+response);
     await client.call("Page.reload");
     await client.waitFor("!!document.querySelector('.scene-speech')");
     assert.ok((await visible()).includes(example.reply),"Response changed on reload: "+id);

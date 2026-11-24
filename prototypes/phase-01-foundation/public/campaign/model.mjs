@@ -1,4 +1,6 @@
 import {closingHomework} from "./session-endings.mjs";
+import {reviewedTurn} from "./review-dialogue.mjs";
+import {sepehrTurn,sepehrSession,sepehrChart} from "./sepehr.mjs";
 
 export const PREFIX = "ravanplus-campaign-review-v1";
 export const fa = value => Number(value).toLocaleString("fa-IR");
@@ -86,7 +88,7 @@ export function makeVisit(previous,seed) {
   const outcomes=["unknown","barrier","partial","done","declined"];
   const interval=hadAgreement ? outcomes[seed%outcomes.length] : "none";
   const priorEvidence=hadAgreement ? {turn:previous.homework.ref, pick:previous.picks?.[previous.homework.ref]} : null;
-  return {seed, priorities:[], started:false, cursor:0, picks:{}, note:"", homework:{}, interval, priorEvidence, complete:false};
+  return {seed, reviewVersion:244, priorities:[], started:false, cursor:0, picks:{}, note:"", homework:{}, interval, priorEvidence, complete:false};
 }
 export function matchesNiloufarPractice(visit){
   return visit.priorEvidence?.turn==="AD-01-S02-T07" && visit.priorEvidence.pick==="A";
@@ -165,8 +167,26 @@ function niloufarFollowup(turn,visit) {
   }
   return null;
 }
+// Old Sepehr visits stored a cursor against a shorter script. Keep that script for
+// visits already played, including completed visits which originally had no choices.
+function historicalSepehr(visit){
+  return !!visit && !visit.reviewVersion && (visit.complete || visit.cursor>0 || Object.keys(visit.picks || {}).length>0);
+}
+export function sessionForVisit(session,visit){
+  if(!session.id.startsWith("CH-28-"))return session;
+  if(session.previousScript && historicalSepehr(visit))return session.previousScript;
+  return visit ? sepehrSession(session,visit) : session;
+}
 export function playableTurn(turn,visit) {
-  const earlierCopy=Object.hasOwn(visit.picks || {},turn.id) && !visit.copy243?.[turn.id];
+  const hasPick=Object.hasOwn(visit.picks || {},turn.id);
+  const earlierCopy=hasPick && !visit.copy243?.[turn.id];
+  const useReviewed=!(turn.preEdit243 && earlierCopy) && (visit.reviewVersion>=244 || !hasPick || visit.reviewedPicks?.[turn.id]);
+  if(useReviewed){
+    const revised=turn.id.startsWith("CH-28-")
+      ? (!historicalSepehr(visit) && sepehrTurn(turn,visit))
+      : reviewedTurn(turn,visit);
+    if(revised)return revised;
+  }
   if(turn.preEdit243 && earlierCopy)turn=turn.preEdit243;
   if(Object.hasOwn(visit,"priorEvidence") && turn.id.startsWith("AD-01-S03-")){
     const followup=niloufarFollowup(turn,visit);
@@ -198,13 +218,22 @@ export function selections(session,visit) {
     return picked ? [{turn,picked}] : [];
   });
 }
+export function clinicalEntries(session,visit){
+  if(!visit || visit.simulated)return [];
+  if(Array.isArray(visit.clinicalEntries))return visit.clinicalEntries;
+  const entries=session.id.startsWith("CH-28-") && !historicalSepehr(visit)
+    ? sepehrChart(session,visit)
+    : selections(session,visit).map(({picked})=>picked.chartEntry).filter(Boolean);
+  return [...new Set(entries)];
+}
 export function outcome(data,file) {
-  const rows=data.sessions.flatMap((s,i)=>selections(s,file.visits[i]));
+  const sessions=data.sessions.map((session,i)=>sessionForVisit(session,file.visits[i]));
+  const rows=sessions.flatMap((s,i)=>selections(s,file.visits[i]));
   const risky=rows.filter(r=>r.picked.quality==="harmful");
   const repair=rows.filter(r=>r.picked.quality==="pitfall" || r.picked.quality==="partial");
   const supported=rows.filter(r=>r.picked.quality==="optimal" && r.picked.reply);
   const incomplete=currentVisit(file)!==data.sessions.length || data.sessions.length!==data.plannedSessions;
-  const missing=data.gaps?.length>0 || data.sessions.some(s=>!s.turns.length || s.gaps?.length>0);
+  const missing=data.gaps?.length>0 || sessions.some((s,i)=>!s.turns.length || s.gaps?.length>0 || selections(s,file.visits[i]).length!==s.turns.length);
   if(incomplete || missing || !rows.length || rows.some(r=>!r.picked.quality || !r.picked.reply))
     return {key:"unknown",title:"نتیجه درمان نامعلوم است",text:"بخشی از گفت‌وگو، واکنش یا مسیر دوره برای داوری کامل در دست نیست.",rows:risky.length?risky.slice(-2):rows.slice(-2)};
   if(risky.length)
