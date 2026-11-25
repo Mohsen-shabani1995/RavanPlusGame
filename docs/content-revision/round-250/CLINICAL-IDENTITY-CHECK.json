@@ -1,0 +1,1761 @@
+{
+  "clinicalReleaseAllowed": false,
+  "manual": {
+    "baselineRows": 15,
+    "received": 15,
+    "dispositions": {
+      "needs_specialist": 8,
+      "proposed_edit": 5,
+      "runtime_fix": 2
+    },
+    "malformedSupervisorKeys": [
+      1
+    ],
+    "proposedEditUsedAsSourceStatus": [
+      5,
+      6,
+      8,
+      11,
+      13,
+      14
+    ]
+  },
+  "identity": {
+    "orderedProvenanceKeysExact": true,
+    "missing": [],
+    "extra": [],
+    "statuses": {
+      "aligned": 14,
+      "aligned_with_calendar_divergence": 1,
+      "aligned_with_diagnostic_boundary": 1,
+      "aligned_with_handoff_gap": 1,
+      "divergent_identity": 8
+    }
+  },
+  "candidates": {
+    "expected": 184,
+    "received": 184,
+    "unique": 184,
+    "orderedSevenKeyMatch": true,
+    "missing": [],
+    "extra": [],
+    "submittedDispositions": {
+      "client_report_only": 2,
+      "intentional_pitfall_with_sufficient_feedback": 35,
+      "needs_dialogue_edit": 104,
+      "needs_specialist_or_local_decision": 6,
+      "pitfall_with_insufficient_feedback": 37
+    },
+    "localRoutingFields": [
+      "submittedIndex",
+      "turn",
+      "choice",
+      "field",
+      "editorialRoute"
+    ],
+    "localRouting": [
+      [
+        1,
+        "AD-01-S01-T12",
+        "A",
+        "therapist",
+        "retain_qualification_warning_or_negation"
+      ],
+      [
+        2,
+        "AD-04-S07-T04",
+        null,
+        "client",
+        "attribute_report_and_keep_its_scope"
+      ],
+      [
+        3,
+        "AD-05-S01-T01",
+        null,
+        "sharedFeedback",
+        "retain_qualification_warning_or_negation"
+      ],
+      [
+        4,
+        "AD-05-S01-T01",
+        "B",
+        "therapist",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        5,
+        "AD-06-S01-T03",
+        null,
+        "sharedFeedback",
+        "retain_qualification_warning_or_negation"
+      ],
+      [
+        6,
+        "AD-06-S01-T04",
+        null,
+        "sharedFeedback",
+        "retain_qualification_warning_or_negation"
+      ],
+      [
+        7,
+        "AD-06-S01-T04",
+        "C",
+        "therapist",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        8,
+        "AD-06-S01-T04",
+        "C",
+        "response",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        9,
+        "AD-06-S01-T12",
+        "D",
+        "therapist",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        10,
+        "AD-06-S02-T08",
+        "C",
+        "response",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        11,
+        "AD-06-S03-T01",
+        "C",
+        "response",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        12,
+        "AD-06-S08-T01",
+        null,
+        "sharedFeedback",
+        "retain_qualification_warning_or_negation"
+      ],
+      [
+        13,
+        "AD-06-S10-T10",
+        "D",
+        "therapist",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        14,
+        "AD-07-S01-T03",
+        "B",
+        "response",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        15,
+        "AD-07-S01-T13",
+        null,
+        "sharedFeedback",
+        "check_history_or_differential_in_context"
+      ],
+      [
+        16,
+        "AD-07-S01-T13",
+        "C",
+        "response",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        17,
+        "AD-07-S12-T11",
+        "D",
+        "therapist",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        18,
+        "AD-08-S01-T03",
+        "B",
+        "response",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        19,
+        "AD-08-S01-T04",
+        "D",
+        "therapist",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        20,
+        "AD-08-S01-T06",
+        "D",
+        "therapist",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        21,
+        "AD-08-S01-T13",
+        "A",
+        "therapist",
+        "retain_qualification_warning_or_negation"
+      ],
+      [
+        22,
+        "AD-08-S01-T13",
+        "C",
+        "response",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        23,
+        "AD-08-S05-T09",
+        "D",
+        "therapist",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        24,
+        "AD-08-S05-T10",
+        "D",
+        "therapist",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        25,
+        "AD-08-S06-T10",
+        "D",
+        "therapist",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        26,
+        "AD-08-S07-T10",
+        "D",
+        "therapist",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        27,
+        "AD-08-S08-T10",
+        "D",
+        "therapist",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        28,
+        "AD-08-S09-T10",
+        "D",
+        "therapist",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        29,
+        "AD-08-S10-T10",
+        "D",
+        "therapist",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        30,
+        "AD-08-S12-T10",
+        "D",
+        "therapist",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        31,
+        "AD-09-S01-T03",
+        "B",
+        "response",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        32,
+        "AD-09-S01-T14",
+        "D",
+        "response",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        33,
+        "AD-09-S02-T11",
+        "C",
+        "therapist",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        34,
+        "AD-10-S01-T03",
+        null,
+        "sharedFeedback",
+        "second_read_before_wording_or_grade_change"
+      ],
+      [
+        35,
+        "AD-10-S01-T03",
+        "B",
+        "response",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        36,
+        "AD-10-S01-T14",
+        "B",
+        "response",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        37,
+        "AD-10-S08-T06",
+        "A",
+        "therapist",
+        "second_read_before_wording_or_grade_change"
+      ],
+      [
+        38,
+        "AD-10-S08-T10",
+        "D",
+        "therapist",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        39,
+        "AD-10-S11-T11",
+        "C",
+        "therapist",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        40,
+        "AD-10-S12-T01",
+        null,
+        "sharedFeedback",
+        "retain_qualification_warning_or_negation"
+      ],
+      [
+        41,
+        "AD-11-S08-T09",
+        "D",
+        "response",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        42,
+        "AD-12-S01-T06",
+        "D",
+        "therapist",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        43,
+        "AD-12-S04-T05",
+        "A",
+        "response",
+        "attribute_report_and_keep_its_scope"
+      ],
+      [
+        44,
+        "AD-13-S01-T02",
+        null,
+        "sharedFeedback",
+        "check_history_or_differential_in_context"
+      ],
+      [
+        45,
+        "AD-13-S01-T02",
+        "C",
+        "response",
+        "check_history_or_differential_in_context"
+      ],
+      [
+        46,
+        "AD-13-S01-T09",
+        "A",
+        "therapist",
+        "check_history_or_differential_in_context"
+      ],
+      [
+        47,
+        "AD-13-S08-T05",
+        "D",
+        "therapist",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        48,
+        "AD-17-S10-T01",
+        null,
+        "sharedFeedback",
+        "specialist_or_local_review_with_exact_branch"
+      ],
+      [
+        49,
+        "AD-19-S07-T01",
+        null,
+        "sharedFeedback",
+        "specialist_or_local_review_with_exact_branch"
+      ],
+      [
+        50,
+        "AD-19-S11-T01",
+        "C",
+        "response",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        51,
+        "AD-20-S01-T03",
+        "A",
+        "choiceFeedback",
+        "retain_qualification_warning_or_negation"
+      ],
+      [
+        52,
+        "AD-20-S02-T02",
+        "C",
+        "therapist",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        53,
+        "AD-20-S02-T06",
+        "A",
+        "choiceFeedback",
+        "retain_qualification_warning_or_negation"
+      ],
+      [
+        54,
+        "AD-20-S02-T06",
+        "B",
+        "therapist",
+        "second_read_before_wording_or_grade_change"
+      ],
+      [
+        55,
+        "AD-20-S02-T09",
+        "C",
+        "therapist",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        56,
+        "AD-20-S05-T06",
+        "B",
+        "therapist",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        57,
+        "AD-20-S07-T06",
+        "B",
+        "therapist",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        58,
+        "AD-20-S07-T07",
+        "B",
+        "therapist",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        59,
+        "AD-20-S09-T03",
+        "D",
+        "therapist",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        60,
+        "AD-21-S10-T09",
+        null,
+        "sharedFeedback",
+        "second_read_before_wording_or_grade_change"
+      ],
+      [
+        61,
+        "AD-22-S01-T01",
+        "B",
+        "therapist",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        62,
+        "AD-22-S02-T01",
+        null,
+        "sharedFeedback",
+        "second_read_before_wording_or_grade_change"
+      ],
+      [
+        63,
+        "AD-22-S09-T06",
+        null,
+        "sharedFeedback",
+        "second_read_before_wording_or_grade_change"
+      ],
+      [
+        64,
+        "AD-22-S10-T06",
+        null,
+        "sharedFeedback",
+        "second_read_before_wording_or_grade_change"
+      ],
+      [
+        65,
+        "AD-24-S03-T09",
+        "B",
+        "therapist",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        66,
+        "AD-24-S05-T05",
+        "C",
+        "therapist",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        67,
+        "AD-24-S08-T03",
+        "C",
+        "therapist",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        68,
+        "AD-24-S08-T04",
+        "D",
+        "therapist",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        69,
+        "AD-24-S08-T10",
+        "D",
+        "therapist",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        70,
+        "AD-24-S09-T01",
+        "D",
+        "therapist",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        71,
+        "AD-24-S09-T01",
+        "D",
+        "therapist",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        72,
+        "AD-24-S09-T03",
+        "D",
+        "therapist",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        73,
+        "AD-24-S10-T09",
+        "A",
+        "therapist",
+        "retain_qualification_warning_or_negation"
+      ],
+      [
+        74,
+        "AD-24-S12-T03",
+        "D",
+        "therapist",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        75,
+        "AD-25-S01-T03",
+        "D",
+        "therapist",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        76,
+        "AD-25-S09-T01",
+        "D",
+        "therapist",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        77,
+        "AD-25-S10-T06",
+        "A",
+        "therapist",
+        "specialist_or_local_review_with_exact_branch"
+      ],
+      [
+        78,
+        "AD-25-S11-T06",
+        "A",
+        "therapist",
+        "specialist_or_local_review_with_exact_branch"
+      ],
+      [
+        79,
+        "AD-25-S12-T03",
+        "D",
+        "therapist",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        80,
+        "AD-25-S12-T04",
+        "A",
+        "therapist",
+        "specialist_or_local_review_with_exact_branch"
+      ],
+      [
+        81,
+        "CP-01-S03-T02",
+        "C",
+        "therapist",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        82,
+        "CP-04-S01-T02",
+        "B",
+        "therapist",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        83,
+        "CP-04-S03-T01",
+        "B",
+        "therapist",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        84,
+        "CP-05-S08-T07",
+        "C",
+        "therapist",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        85,
+        "CP-06-S07-T10",
+        "C",
+        "therapist",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        86,
+        "CP-14-S06-T08",
+        "A",
+        "response",
+        "second_read_before_wording_or_grade_change"
+      ],
+      [
+        87,
+        "CP-14-S12-T05",
+        "B",
+        "therapist",
+        "second_read_before_wording_or_grade_change"
+      ],
+      [
+        88,
+        "CP-14-S12-T08",
+        "A",
+        "therapist",
+        "specialist_or_local_review_with_exact_branch"
+      ],
+      [
+        89,
+        "CP-16-S04-T10",
+        null,
+        "sharedFeedback",
+        "rewrite_player_visible_metadata_only"
+      ],
+      [
+        90,
+        "CP-17-S11-T04",
+        null,
+        "sharedFeedback",
+        "second_read_before_wording_or_grade_change"
+      ],
+      [
+        91,
+        "CP-18-S11-T10",
+        "B",
+        "therapist",
+        "second_read_before_wording_or_grade_change"
+      ],
+      [
+        92,
+        "CP-19-S08-T10",
+        "D",
+        "therapist",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        93,
+        "CP-19-S09-T09",
+        "C",
+        "therapist",
+        "specialist_or_local_review_with_exact_branch"
+      ],
+      [
+        94,
+        "CP-20-S10-T07",
+        "A",
+        "therapist",
+        "specialist_or_local_review_with_exact_branch"
+      ],
+      [
+        95,
+        "CP-21-S03-T03",
+        "C",
+        "response",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        96,
+        "CP-21-S03-T05",
+        "A",
+        "therapist",
+        "specialist_or_local_review_with_exact_branch"
+      ],
+      [
+        97,
+        "CP-21-S08-T04",
+        null,
+        "sharedFeedback",
+        "specialist_or_local_review_with_exact_branch"
+      ],
+      [
+        98,
+        "CP-21-S08-T04",
+        "B",
+        "therapist",
+        "specialist_or_local_review_with_exact_branch"
+      ],
+      [
+        99,
+        "CP-21-S13-T01",
+        "B",
+        "therapist",
+        "second_read_before_wording_or_grade_change"
+      ],
+      [
+        100,
+        "CP-21-S13-T05",
+        "B",
+        "therapist",
+        "second_read_before_wording_or_grade_change"
+      ],
+      [
+        101,
+        "CP-23-S07-T06",
+        null,
+        "sharedFeedback",
+        "specialist_or_local_review_with_exact_branch"
+      ],
+      [
+        102,
+        "CP-23-S08-T08",
+        "B",
+        "response",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        103,
+        "CP-23-S10-T02",
+        null,
+        "sharedFeedback",
+        "second_read_before_wording_or_grade_change"
+      ],
+      [
+        104,
+        "CP-23-S12-T08",
+        "B",
+        "therapist",
+        "lexical_false_match"
+      ],
+      [
+        105,
+        "CP-23-S13-T06",
+        null,
+        "sharedFeedback",
+        "second_read_before_wording_or_grade_change"
+      ],
+      [
+        106,
+        "CP-23-S15-T01",
+        "B",
+        "therapist",
+        "specialist_or_local_review_with_exact_branch"
+      ],
+      [
+        107,
+        "CP-23-S15-T05",
+        "B",
+        "therapist",
+        "second_read_before_wording_or_grade_change"
+      ],
+      [
+        108,
+        "CP-25-S02-T05",
+        "B",
+        "therapist",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        109,
+        "CP-28-S04-T01",
+        "B",
+        "therapist",
+        "second_read_before_wording_or_grade_change"
+      ],
+      [
+        110,
+        "CP-29-S06-T10",
+        "A",
+        "therapist",
+        "second_read_before_wording_or_grade_change"
+      ],
+      [
+        111,
+        "CP-30-S08-T10",
+        "A",
+        "therapist",
+        "second_read_before_wording_or_grade_change"
+      ],
+      [
+        112,
+        "CP-30-S12-T08",
+        null,
+        "sharedFeedback",
+        "rewrite_player_visible_metadata_only"
+      ],
+      [
+        113,
+        "CH-02-S03-T10",
+        null,
+        "sharedFeedback",
+        "rewrite_player_visible_metadata_only"
+      ],
+      [
+        114,
+        "CH-03-S02-T10",
+        "C",
+        "therapist",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        115,
+        "CH-03-S05-T03",
+        "A",
+        "therapist",
+        "second_read_before_wording_or_grade_change"
+      ],
+      [
+        116,
+        "CH-04-S01-T10",
+        null,
+        "sharedFeedback",
+        "retain_qualification_warning_or_negation"
+      ],
+      [
+        117,
+        "CH-04-S01-T10",
+        "C",
+        "response",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        118,
+        "CH-05-S01-T02",
+        null,
+        "client",
+        "attribute_report_and_keep_its_scope"
+      ],
+      [
+        119,
+        "CH-07-S04-T07",
+        null,
+        "sharedFeedback",
+        "second_read_before_wording_or_grade_change"
+      ],
+      [
+        120,
+        "CH-07-S05-T05",
+        "C",
+        "therapist",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        121,
+        "CH-07-S05-T06",
+        "B",
+        "therapist",
+        "second_read_before_wording_or_grade_change"
+      ],
+      [
+        122,
+        "CH-07-S10-T05",
+        "D",
+        "therapist",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        123,
+        "CH-07-S10-T07",
+        null,
+        "sharedFeedback",
+        "rewrite_player_visible_metadata_only"
+      ],
+      [
+        124,
+        "CH-07-S10-T10",
+        null,
+        "sharedFeedback",
+        "rewrite_player_visible_metadata_only"
+      ],
+      [
+        125,
+        "CH-08-S08-T04",
+        null,
+        "sharedFeedback",
+        "rewrite_player_visible_metadata_only"
+      ],
+      [
+        126,
+        "CH-10-S02-T02",
+        "A",
+        "chart",
+        "retain_qualification_warning_or_negation"
+      ],
+      [
+        127,
+        "CH-10-S04-T10",
+        null,
+        "sharedFeedback",
+        "rewrite_player_visible_metadata_only"
+      ],
+      [
+        128,
+        "CH-10-S07-T03",
+        "A",
+        "therapist",
+        "second_read_before_wording_or_grade_change"
+      ],
+      [
+        129,
+        "CH-10-S08-T07",
+        null,
+        "sharedFeedback",
+        "rewrite_player_visible_metadata_only"
+      ],
+      [
+        130,
+        "CH-11-S04-T10",
+        null,
+        "sharedFeedback",
+        "rewrite_player_visible_metadata_only"
+      ],
+      [
+        131,
+        "CH-11-S07-T01",
+        null,
+        "sharedFeedback",
+        "rewrite_player_visible_metadata_only"
+      ],
+      [
+        132,
+        "CH-11-S07-T08",
+        null,
+        "sharedFeedback",
+        "rewrite_player_visible_metadata_only"
+      ],
+      [
+        133,
+        "CH-12-S01-T10",
+        "A",
+        "therapist",
+        "second_read_before_wording_or_grade_change"
+      ],
+      [
+        134,
+        "CH-12-S04-T10",
+        null,
+        "sharedFeedback",
+        "rewrite_player_visible_metadata_only"
+      ],
+      [
+        135,
+        "CH-12-S07-T10",
+        null,
+        "sharedFeedback",
+        "rewrite_player_visible_metadata_only"
+      ],
+      [
+        136,
+        "CH-12-S10-T09",
+        null,
+        "sharedFeedback",
+        "rewrite_player_visible_metadata_only"
+      ],
+      [
+        137,
+        "CH-12-S10-T09",
+        "B",
+        "therapist",
+        "rewrite_player_visible_metadata_only"
+      ],
+      [
+        138,
+        "CH-14-S02-T02",
+        null,
+        "sharedFeedback",
+        "retain_qualification_warning_or_negation"
+      ],
+      [
+        139,
+        "CH-14-S10-T01",
+        null,
+        "sharedFeedback",
+        "second_read_before_wording_or_grade_change"
+      ],
+      [
+        140,
+        "CH-15-S09-T05",
+        "A",
+        "therapist",
+        "second_read_before_wording_or_grade_change"
+      ],
+      [
+        141,
+        "CH-15-S12-T10",
+        null,
+        "sharedFeedback",
+        "rewrite_player_visible_metadata_only"
+      ],
+      [
+        142,
+        "CH-16-S01-T10",
+        "A",
+        "chart",
+        "retain_chart_evidence_of_actual_choice"
+      ],
+      [
+        143,
+        "CH-16-S04-T06",
+        "A",
+        "therapist",
+        "specialist_or_local_review_with_exact_branch"
+      ],
+      [
+        144,
+        "CH-16-S05-T01",
+        "A",
+        "therapist",
+        "specialist_or_local_review_with_exact_branch"
+      ],
+      [
+        145,
+        "CH-16-S05-T01",
+        "B",
+        "therapist",
+        "specialist_or_local_review_with_exact_branch"
+      ],
+      [
+        146,
+        "CH-17-S01-T10",
+        null,
+        "sharedFeedback",
+        "rewrite_player_visible_metadata_only"
+      ],
+      [
+        147,
+        "CH-17-S02-T01",
+        "B",
+        "therapist",
+        "specialist_or_local_review_with_exact_branch"
+      ],
+      [
+        148,
+        "CH-17-S03-T10",
+        null,
+        "sharedFeedback",
+        "rewrite_player_visible_metadata_only"
+      ],
+      [
+        149,
+        "CH-17-S05-T10",
+        null,
+        "sharedFeedback",
+        "rewrite_player_visible_metadata_only"
+      ],
+      [
+        150,
+        "CH-17-S06-T05",
+        "A",
+        "therapist",
+        "specialist_or_local_review_with_exact_branch"
+      ],
+      [
+        151,
+        "CH-17-S10-T07",
+        null,
+        "sharedFeedback",
+        "rewrite_player_visible_metadata_only"
+      ],
+      [
+        152,
+        "CH-17-S10-T10",
+        null,
+        "sharedFeedback",
+        "rewrite_player_visible_metadata_only"
+      ],
+      [
+        153,
+        "CH-18-S02-T10",
+        null,
+        "sharedFeedback",
+        "rewrite_player_visible_metadata_only"
+      ],
+      [
+        154,
+        "CH-18-S03-T10",
+        null,
+        "sharedFeedback",
+        "rewrite_player_visible_metadata_only"
+      ],
+      [
+        155,
+        "CH-20-S10-T10",
+        "A",
+        "therapist",
+        "second_read_before_wording_or_grade_change"
+      ],
+      [
+        156,
+        "CH-23-S01-T02",
+        null,
+        "sharedFeedback",
+        "retain_qualification_warning_or_negation"
+      ],
+      [
+        157,
+        "CH-23-S05-T08",
+        null,
+        "sharedFeedback",
+        "rewrite_player_visible_metadata_only"
+      ],
+      [
+        158,
+        "CH-23-S05-T10",
+        null,
+        "sharedFeedback",
+        "rewrite_player_visible_metadata_only"
+      ],
+      [
+        159,
+        "CH-24-S06-T07",
+        null,
+        "sharedFeedback",
+        "rewrite_player_visible_metadata_only"
+      ],
+      [
+        160,
+        "CH-25-S02-T06",
+        null,
+        "sharedFeedback",
+        "retain_qualification_warning_or_negation"
+      ],
+      [
+        161,
+        "CH-25-S05-T10",
+        null,
+        "sharedFeedback",
+        "rewrite_player_visible_metadata_only"
+      ],
+      [
+        162,
+        "CH-25-S06-T03",
+        null,
+        "sharedFeedback",
+        "rewrite_player_visible_metadata_only"
+      ],
+      [
+        163,
+        "CH-25-S06-T10",
+        null,
+        "sharedFeedback",
+        "rewrite_player_visible_metadata_only"
+      ],
+      [
+        164,
+        "CH-25-S07-T10",
+        null,
+        "sharedFeedback",
+        "rewrite_player_visible_metadata_only"
+      ],
+      [
+        165,
+        "CH-25-S08-T10",
+        null,
+        "sharedFeedback",
+        "rewrite_player_visible_metadata_only"
+      ],
+      [
+        166,
+        "CH-25-S09-T10",
+        null,
+        "sharedFeedback",
+        "rewrite_player_visible_metadata_only"
+      ],
+      [
+        167,
+        "CH-25-S11-T10",
+        null,
+        "sharedFeedback",
+        "rewrite_player_visible_metadata_only"
+      ],
+      [
+        168,
+        "CH-25-S12-T05",
+        null,
+        "sharedFeedback",
+        "rewrite_player_visible_metadata_only"
+      ],
+      [
+        169,
+        "CH-25-S12-T09",
+        null,
+        "sharedFeedback",
+        "rewrite_player_visible_metadata_only"
+      ],
+      [
+        170,
+        "CH-25-S12-T10",
+        null,
+        "sharedFeedback",
+        "rewrite_player_visible_metadata_only"
+      ],
+      [
+        171,
+        "CH-26-S02-T07",
+        null,
+        "sharedFeedback",
+        "retain_qualification_warning_or_negation"
+      ],
+      [
+        172,
+        "CH-26-S03-T10",
+        null,
+        "sharedFeedback",
+        "rewrite_player_visible_metadata_only"
+      ],
+      [
+        173,
+        "CH-26-S04-T07",
+        null,
+        "sharedFeedback",
+        "rewrite_player_visible_metadata_only"
+      ],
+      [
+        174,
+        "CH-26-S04-T10",
+        null,
+        "sharedFeedback",
+        "rewrite_player_visible_metadata_only"
+      ],
+      [
+        175,
+        "CH-26-S05-T10",
+        null,
+        "sharedFeedback",
+        "rewrite_player_visible_metadata_only"
+      ],
+      [
+        176,
+        "CH-26-S05-T10",
+        "D",
+        "therapist",
+        "rewrite_player_visible_metadata_only"
+      ],
+      [
+        177,
+        "CH-26-S06-T08",
+        null,
+        "sharedFeedback",
+        "rewrite_player_visible_metadata_only"
+      ],
+      [
+        178,
+        "CH-26-S06-T08",
+        "B",
+        "therapist",
+        "rewrite_player_visible_metadata_only"
+      ],
+      [
+        179,
+        "CH-26-S06-T10",
+        null,
+        "sharedFeedback",
+        "rewrite_player_visible_metadata_only"
+      ],
+      [
+        180,
+        "CH-26-S06-T10",
+        "C",
+        "therapist",
+        "rewrite_player_visible_metadata_only"
+      ],
+      [
+        181,
+        "CH-28-S02-T08",
+        "B",
+        "choiceFeedback",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        182,
+        "CH-28-S06-T05",
+        "C",
+        "therapist",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        183,
+        "CH-28-S12-T01",
+        "C",
+        "therapist",
+        "check_exact_choice_response_and_feedback_together"
+      ],
+      [
+        184,
+        "CH-28-S12-T02",
+        "C",
+        "therapist",
+        "check_exact_choice_response_and_feedback_together"
+      ]
+    ]
+  },
+  "soroush": {
+    "sceneKeyMismatch": [],
+    "missingTurns": [],
+    "choiceKeyOrWordingMismatch": [],
+    "missingProposedFields": [],
+    "sourceClaims": {
+      "explicit_same_choice": 33,
+      "proposed_new_dialogue": 99
+    },
+    "aReplyDoesNotContainClaimedText": [],
+    "nearestTextIsFrom": {
+      "next": 30,
+      "same": 3
+    },
+    "canonicalOwnUnlabelledMatches": 3,
+    "quoteLocations": [
+      {
+        "turn": "AD-21-S02-T02",
+        "claimedLine": 386,
+        "ownRange": "F064:323-337",
+        "ownUnassignedQuoteExactNormalized": false,
+        "nearestTurn": "AD-21-S02-T03",
+        "nearestF064Lines": [
+          344
+        ],
+        "similarity": 1.0,
+        "nearestLocation": "next"
+      },
+      {
+        "turn": "AD-21-S02-T03",
+        "claimedLine": 401,
+        "ownRange": "F064:338-352",
+        "ownUnassignedQuoteExactNormalized": false,
+        "nearestTurn": "AD-21-S02-T04",
+        "nearestF064Lines": [
+          359
+        ],
+        "similarity": 1.0,
+        "nearestLocation": "next"
+      },
+      {
+        "turn": "AD-21-S02-T04",
+        "claimedLine": 416,
+        "ownRange": "F064:353-367",
+        "ownUnassignedQuoteExactNormalized": false,
+        "nearestTurn": "AD-21-S02-T05",
+        "nearestF064Lines": [
+          374
+        ],
+        "similarity": 1.0,
+        "nearestLocation": "next"
+      },
+      {
+        "turn": "AD-21-S02-T05",
+        "claimedLine": 431,
+        "ownRange": "F064:368-382",
+        "ownUnassignedQuoteExactNormalized": false,
+        "nearestTurn": "AD-21-S02-T06",
+        "nearestF064Lines": [
+          389
+        ],
+        "similarity": 1.0,
+        "nearestLocation": "next"
+      },
+      {
+        "turn": "AD-21-S02-T06",
+        "claimedLine": 446,
+        "ownRange": "F064:383-397",
+        "ownUnassignedQuoteExactNormalized": false,
+        "nearestTurn": "AD-21-S02-T07",
+        "nearestF064Lines": [
+          404
+        ],
+        "similarity": 1.0,
+        "nearestLocation": "next"
+      },
+      {
+        "turn": "AD-21-S02-T07",
+        "claimedLine": 461,
+        "ownRange": "F064:398-412",
+        "ownUnassignedQuoteExactNormalized": false,
+        "nearestTurn": "AD-21-S02-T08",
+        "nearestF064Lines": [
+          419
+        ],
+        "similarity": 1.0,
+        "nearestLocation": "next"
+      },
+      {
+        "turn": "AD-21-S02-T08",
+        "claimedLine": 476,
+        "ownRange": "F064:413-427",
+        "ownUnassignedQuoteExactNormalized": false,
+        "nearestTurn": "AD-21-S02-T09",
+        "nearestF064Lines": [
+          434
+        ],
+        "similarity": 1.0,
+        "nearestLocation": "next"
+      },
+      {
+        "turn": "AD-21-S02-T09",
+        "claimedLine": 491,
+        "ownRange": "F064:428-442",
+        "ownUnassignedQuoteExactNormalized": false,
+        "nearestTurn": "AD-21-S02-T10",
+        "nearestF064Lines": [
+          449
+        ],
+        "similarity": 1.0,
+        "nearestLocation": "next"
+      },
+      {
+        "turn": "AD-21-S02-T10",
+        "claimedLine": 506,
+        "ownRange": "F064:443-457",
+        "ownUnassignedQuoteExactNormalized": false,
+        "nearestTurn": "AD-21-S02-T11",
+        "nearestF064Lines": [
+          464
+        ],
+        "similarity": 1.0,
+        "nearestLocation": "next"
+      },
+      {
+        "turn": "AD-21-S02-T11",
+        "claimedLine": 521,
+        "ownRange": "F064:458-472",
+        "ownUnassignedQuoteExactNormalized": false,
+        "nearestTurn": "AD-21-S02-T12",
+        "nearestF064Lines": [
+          479
+        ],
+        "similarity": 1.0,
+        "nearestLocation": "next"
+      },
+      {
+        "turn": "AD-21-S02-T12",
+        "claimedLine": 521,
+        "ownRange": "F064:473-488",
+        "ownUnassignedQuoteExactNormalized": true,
+        "nearestTurn": "AD-21-S02-T12",
+        "nearestF064Lines": [
+          479
+        ],
+        "similarity": 1.0,
+        "nearestLocation": "same"
+      },
+      {
+        "turn": "AD-21-S03-T02",
+        "claimedLine": 570,
+        "ownRange": "F064:506-520",
+        "ownUnassignedQuoteExactNormalized": false,
+        "nearestTurn": "AD-21-S03-T03",
+        "nearestF064Lines": [
+          527
+        ],
+        "similarity": 1.0,
+        "nearestLocation": "next"
+      },
+      {
+        "turn": "AD-21-S03-T03",
+        "claimedLine": 585,
+        "ownRange": "F064:521-535",
+        "ownUnassignedQuoteExactNormalized": false,
+        "nearestTurn": "AD-21-S03-T04",
+        "nearestF064Lines": [
+          542
+        ],
+        "similarity": 1.0,
+        "nearestLocation": "next"
+      },
+      {
+        "turn": "AD-21-S03-T04",
+        "claimedLine": 600,
+        "ownRange": "F064:536-550",
+        "ownUnassignedQuoteExactNormalized": false,
+        "nearestTurn": "AD-21-S03-T05",
+        "nearestF064Lines": [
+          557
+        ],
+        "similarity": 1.0,
+        "nearestLocation": "next"
+      },
+      {
+        "turn": "AD-21-S03-T05",
+        "claimedLine": 615,
+        "ownRange": "F064:551-565",
+        "ownUnassignedQuoteExactNormalized": false,
+        "nearestTurn": "AD-21-S03-T06",
+        "nearestF064Lines": [
+          572
+        ],
+        "similarity": 1.0,
+        "nearestLocation": "next"
+      },
+      {
+        "turn": "AD-21-S03-T06",
+        "claimedLine": 630,
+        "ownRange": "F064:566-580",
+        "ownUnassignedQuoteExactNormalized": false,
+        "nearestTurn": "AD-21-S03-T07",
+        "nearestF064Lines": [
+          587
+        ],
+        "similarity": 1.0,
+        "nearestLocation": "next"
+      },
+      {
+        "turn": "AD-21-S03-T07",
+        "claimedLine": 645,
+        "ownRange": "F064:581-595",
+        "ownUnassignedQuoteExactNormalized": false,
+        "nearestTurn": "AD-21-S03-T08",
+        "nearestF064Lines": [
+          602
+        ],
+        "similarity": 1.0,
+        "nearestLocation": "next"
+      },
+      {
+        "turn": "AD-21-S03-T08",
+        "claimedLine": 660,
+        "ownRange": "F064:596-610",
+        "ownUnassignedQuoteExactNormalized": false,
+        "nearestTurn": "AD-21-S03-T09",
+        "nearestF064Lines": [
+          617
+        ],
+        "similarity": 1.0,
+        "nearestLocation": "next"
+      },
+      {
+        "turn": "AD-21-S03-T09",
+        "claimedLine": 675,
+        "ownRange": "F064:611-625",
+        "ownUnassignedQuoteExactNormalized": false,
+        "nearestTurn": "AD-21-S03-T10",
+        "nearestF064Lines": [
+          632
+        ],
+        "similarity": 1.0,
+        "nearestLocation": "next"
+      },
+      {
+        "turn": "AD-21-S03-T10",
+        "claimedLine": 690,
+        "ownRange": "F064:626-640",
+        "ownUnassignedQuoteExactNormalized": false,
+        "nearestTurn": "AD-21-S03-T11",
+        "nearestF064Lines": [
+          647
+        ],
+        "similarity": 1.0,
+        "nearestLocation": "next"
+      },
+      {
+        "turn": "AD-21-S03-T11",
+        "claimedLine": 705,
+        "ownRange": "F064:641-655",
+        "ownUnassignedQuoteExactNormalized": false,
+        "nearestTurn": "AD-21-S03-T12",
+        "nearestF064Lines": [
+          662
+        ],
+        "similarity": 1.0,
+        "nearestLocation": "next"
+      },
+      {
+        "turn": "AD-21-S03-T12",
+        "claimedLine": 705,
+        "ownRange": "F064:656-670",
+        "ownUnassignedQuoteExactNormalized": true,
+        "nearestTurn": "AD-21-S03-T12",
+        "nearestF064Lines": [
+          662
+        ],
+        "similarity": 1.0,
+        "nearestLocation": "same"
+      },
+      {
+        "turn": "AD-21-S04-T02",
+        "claimedLine": 752,
+        "ownRange": "F064:688-702",
+        "ownUnassignedQuoteExactNormalized": false,
+        "nearestTurn": "AD-21-S04-T03",
+        "nearestF064Lines": [
+          709
+        ],
+        "similarity": 1.0,
+        "nearestLocation": "next"
+      },
+      {
+        "turn": "AD-21-S04-T03",
+        "claimedLine": 767,
+        "ownRange": "F064:703-717",
+        "ownUnassignedQuoteExactNormalized": false,
+        "nearestTurn": "AD-21-S04-T04",
+        "nearestF064Lines": [
+          724
+        ],
+        "similarity": 1.0,
+        "nearestLocation": "next"
+      },
+      {
+        "turn": "AD-21-S04-T04",
+        "claimedLine": 782,
+        "ownRange": "F064:718-732",
+        "ownUnassignedQuoteExactNormalized": false,
+        "nearestTurn": "AD-21-S04-T05",
+        "nearestF064Lines": [
+          739
+        ],
+        "similarity": 1.0,
+        "nearestLocation": "next"
+      },
+      {
+        "turn": "AD-21-S04-T05",
+        "claimedLine": 797,
+        "ownRange": "F064:733-747",
+        "ownUnassignedQuoteExactNormalized": false,
+        "nearestTurn": "AD-21-S04-T06",
+        "nearestF064Lines": [
+          754
+        ],
+        "similarity": 1.0,
+        "nearestLocation": "next"
+      },
+      {
+        "turn": "AD-21-S04-T06",
+        "claimedLine": 812,
+        "ownRange": "F064:748-762",
+        "ownUnassignedQuoteExactNormalized": false,
+        "nearestTurn": "AD-21-S04-T07",
+        "nearestF064Lines": [
+          769
+        ],
+        "similarity": 1.0,
+        "nearestLocation": "next"
+      },
+      {
+        "turn": "AD-21-S04-T07",
+        "claimedLine": 827,
+        "ownRange": "F064:763-777",
+        "ownUnassignedQuoteExactNormalized": false,
+        "nearestTurn": "AD-21-S04-T08",
+        "nearestF064Lines": [
+          784
+        ],
+        "similarity": 1.0,
+        "nearestLocation": "next"
+      },
+      {
+        "turn": "AD-21-S04-T08",
+        "claimedLine": 842,
+        "ownRange": "F064:778-792",
+        "ownUnassignedQuoteExactNormalized": false,
+        "nearestTurn": "AD-21-S04-T09",
+        "nearestF064Lines": [
+          799
+        ],
+        "similarity": 1.0,
+        "nearestLocation": "next"
+      },
+      {
+        "turn": "AD-21-S04-T09",
+        "claimedLine": 857,
+        "ownRange": "F064:793-807",
+        "ownUnassignedQuoteExactNormalized": false,
+        "nearestTurn": "AD-21-S04-T10",
+        "nearestF064Lines": [
+          814
+        ],
+        "similarity": 1.0,
+        "nearestLocation": "next"
+      },
+      {
+        "turn": "AD-21-S04-T10",
+        "claimedLine": 872,
+        "ownRange": "F064:808-822",
+        "ownUnassignedQuoteExactNormalized": false,
+        "nearestTurn": "AD-21-S04-T11",
+        "nearestF064Lines": [
+          829
+        ],
+        "similarity": 1.0,
+        "nearestLocation": "next"
+      },
+      {
+        "turn": "AD-21-S04-T11",
+        "claimedLine": 887,
+        "ownRange": "F064:823-837",
+        "ownUnassignedQuoteExactNormalized": false,
+        "nearestTurn": "AD-21-S04-T12",
+        "nearestF064Lines": [
+          844
+        ],
+        "similarity": 1.0,
+        "nearestLocation": "next"
+      },
+      {
+        "turn": "AD-21-S04-T12",
+        "claimedLine": 887,
+        "ownRange": "F064:838-852",
+        "ownUnassignedQuoteExactNormalized": true,
+        "nearestTurn": "AD-21-S04-T12",
+        "nearestF064Lines": [
+          844
+        ],
+        "similarity": 1.0,
+        "nearestLocation": "same"
+      }
+    ]
+  }
+}

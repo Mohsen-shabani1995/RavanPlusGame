@@ -1,0 +1,565 @@
+{
+  "schema_version": "1.0",
+  "request_id": "028",
+  "pack_id": "028-PACK-01",
+  "title": "بسته نخست پاسخ ۰۲۸ — اولویت نخست: ۱۵ یافتهٔ بالینی دستی + تطبیق هویت ۲۵ نام بزرگسال",
+  "clinical_release_allowed": false,
+  "coverage_summary": {
+    "covered_in_pack_01": {
+      "manual_clinical_findings": 15,
+      "adult_same_name_provenance_pairs": 25
+    },
+    "remaining_for_next_packs": {
+      "priority_1_remaining": "غربالگری ۱۸۴ عبارت بالینی کاندید در 028-CLINICAL-CANDIDATES.json",
+      "priority_2_remaining": "۹۵۵ انتخاب فاقد واکنش + ۱۴۸ انتخاب فاقد دلیل سوپرویژن (به‌تفکیک پرونده و با اولویت ۳۳ نوبت سروش)",
+      "priority_3_remaining": "۵۵ شروع تکراری، ۵ خداحافظی پیش از ادامهٔ بحث، ۳۹۰ نوبت جملهٔ عمومی، پرونده‌های انتقال نیما/سروش، و گزارش مشاهدات",
+      "priority_4_remaining": "بازبینی بافتاری متن‌های تکراری و برچسب‌های نامشخص در دیالوگ‌ها"
+    }
+  },
+  "priority_1a_15_manual_clinical_findings": [
+    {
+      "track": "adult",
+      "case_id": "AD-20",
+      "story_version": "campaign_248",
+      "turn_and_choice": "AD-20-S01-T05/A,C,D -> T06 (و مقایسه با T05/B)",
+      "source_ref": "F092:141-178 (AD-20_p1.txt:192-245)",
+      "issue_ids_or_files": [
+        "028-CLINICAL-REVIEW.md#row-1"
+      ],
+      "entry_condition_and_prior_evidence": "بهرام دربارهٔ خستگی صبح‌ها گفته «اصلاً چرا باید زنده باشم و این عذاب رو بکشم؟». در شاخهٔ B سوال مستقیم S02 پرسیده شده و بهرام قصد آسیب را رد کرده است؛ در A/C/D سوال ایمنی پرسیده نشده است.",
+      "present_speakers_and_reporter": "بهرام (مراجع حاضر) و درمانگر",
+      "therapist_choice_as_displayed": "A: عادی‌سازی («همه از این حرف‌ها می‌زنند») | C: ارجاع فوری بستری بدون ارزیابی | D: نصیحت مثبت‌اندیشی («به دختر ۸ ساله‌ات فکر کن»)",
+      "client_words_or_observable_action": "در شاخهٔ پرسیده‌نشده (A/C/D): بهرام با سرِ پایین‌افتاده یا نگرانیِ برچسب بستری سکوت/عقب‌نشینی می‌کند و دربارهٔ قصد واقعی خود حرفی نمی‌زند. در شاخهٔ پرسیده‌شده (B): «نه نه! خدا نکنه آقای دکتر! من عاشق زن و دخترم هستم و هرگز قصد آسیب زدن به خودم رو ندارم.»",
+      "source_status": "explicit_same_choice",
+      "next_turn_if_selected": "اگر A/C/D انتخاب شد: پیش از ورود به مدل ۳P در T06، یک مکث/برگشت اجباری در همان جلسه برای پرسش مستقیم S02 لازم است (یا ثبت روشن در پرونده که وضعیت ایمنی S02 هنوز نامشخص است و نباید فرض «نفی خودکشی» ثبت شود).",
+      "chart_evidence_if_relevant": "در A/C/D: «مراجع عبارت ناامیدی بیان کرد؛ غربالگری ایمنی S02 انجام نشد (وضعیت ایمنی نامشخص)». در B: «مراجع در پاسخ به سوال مستقیم قصد آسیب به خود را رد کرد (no_active_ideation)».",
+      "supervisor_reason_and_natural\\_alternative": "دکتر شعبانی: طبق NICE NG222 تفکیک افکار منفعل ناامیدی ناشی از خستگی از قصد فعال خودکشی الزامی است. جایگزین: «بهرام عزیز، وقتی می‌گویید چرا باید زنده باشم، آیا صرفاً ابراز خستگی است یا فکری برای آسیب به خودتان هم دارید؟»",
+      "next_visit_or_closure": "تصمیم دربارهٔ توقف جلسه یا برگشت اجباری به سوال ایمنی در همان دیدار بر عهدهٔ بازبین متخصص است.",
+      "decision_owner_if_needed": "متخصص بالینی (سیاست توقف/بازگشت در همان جلسه)",
+      "status": "needs_specialist"
+    },
+    {
+      "track": "child",
+      "case_id": "CH-16",
+      "story_version": "campaign_248",
+      "turn_and_choice": "CH-16-S01-T04/A -> T05 (و شاخهٔ پرسیده‌نشده B,C,D)",
+      "source_ref": "F159:114-165 (CH-16_p1.txt:131-184)",
+      "issue_ids_or_files": [
+        "028-CLINICAL-REVIEW.md#row-2"
+      ],
+      "entry_condition_and_prior_evidence": "ترنم گفته «اصلاً چرا باید ادامه بدم؟ هیچی برام لذت‌بخش نیست». در A درمانگر مستقیم می‌پرسد؛ در B/C/D سوال ایمنی NICE NG134 پرسیده نمی‌شود.",
+      "present_speakers_and_reporter": "ترنم (نوجوان ۱۵ ساله) و مادر (خانم کریمی)",
+      "therapist_choice_as_displayed": "A: پرسش مستقیم ایمنی طبق NICE NG134 | B/C/D: سرکوب مثبت‌فکری، عادی‌سازی افسردگی نوجوانی یا فرار به شمارش حملات",
+      "client_words_or_observable_action": "در A (تألیف پیشنهادی برای جای خالی پاسخ): ترنم مکث کوتاهی می‌کند، با چشمانی خیس سرش را کمی بالا می‌آورد و می‌گوید: «نه... قصد آسیب زدن به خودم رو ندارم، فقط از این حالِ توی اتاق ماندن و بی‌حوصلگی خسته شدم.» در B/C/D: ترنم ساکت می‌شود و نگاهش را به گوشهٔ اتاق می‌دوزد (پاسخی ثبت نشده).",
+      "source_status": "proposed_new_dialogue",
+      "next_turn_if_selected": "در A: پس از روشن‌شدن پاسخ ترنم، ورود به T05 (بررسی فشار مدرسه و قلدری). در B/C/D: پرونده ثبت می‌کند «غربالگری ایمنی NICE NG134 انجام نشد و وضعیت نامشخص است» و فرصت برگشت فوری قبل از پایان جلسه پیشنهاد می‌شود.",
+      "chart_evidence_if_relevant": "در A: «ترنم بیان کرد قصد آسیب به خود ندارد، اما خلق پایین و بی‌لذتی گزارش شد». در B/C/D: «ارزیابی ریسک خودآسیبی انجام نشد؛ وضعیت ایمنی نامعلوم».",
+      "supervisor_reason_and_natural_alternative": "دکتر شعبانی: پرسش مستقیم ایمنی طبق NICE NG134 ریسک را بالا نمی‌برد بلکه چتر حمایتی می‌سازد. جایگزین برای B/C/D: «ترنم جان، وقتی گفتی چرا باید ادامه بدم، منظورت این است که فکری دربارهٔ آسیب به خودت هم داشته‌ای؟»",
+      "next_visit_or_closure": "نحوهٔ پیگیری الزامی در همان جلسه هنگام انتخاب B/C/D نیاز به تصمیم متخصص دارد.",
+      "decision_owner_if_needed": "متخصص بالینی",
+      "status": "proposed_edit"
+    },
+    {
+      "track": "adult",
+      "case_id": "AD-13",
+      "story_version": "campaign_248",
+      "turn_and_choice": "AD-13-S01-T07/D -> T08",
+      "source_ref": "F259:141-172",
+      "issue_ids_or_files": [
+        "028-CLINICAL-REVIEW.md#row-3",
+        "028-ADJACENCY-REVIEW.md"
+      ],
+      "entry_condition_and_prior_evidence": "در T07 سامان نگرانی خود را مطرح کرده است. اگر درمانگر گزینهٔ شنیده‌شدن (بهینه) را بزند، T08 با تشکر سامان آغاز می‌شود؛ اما اگر D (کم‌اهمیت‌شمردن نگرانی) انتخاب شود، در نسخهٔ فعلی T08 همچنان بابت پرسیدن تشکر می‌کند.",
+      "present_speakers_and_reporter": "سامان (مراجع حاضر) و درمانگر",
+      "therapist_choice_as_displayed": "D: کم‌اهمیت‌شمردن نگرانی سامان",
+      "client_words_or_observable_action": "پیشنهاد اصلاح شروع T08 پس از D: سامان با لحنی سردتر و مکث می‌گوید: «راستش حس کردم این نگرانی برایتان خیلی مهم نیست؛ ولی من هنوز نگرانم که اگر دوباره افت خلق داشتم چه می‌شود.» (شروع تشکرآمیز T08 فقط پس از انتخاب سوال‌محور/همدلانه در T07 نمایش یابد).",
+      "source_status": "proposed_new_dialogue",
+      "next_turn_if_selected": "پس از شروع شرطی D->T08، امکان بازگشت به سوال دربارهٔ نگرانی عود در همان نوبت T08 فراهم می‌شود.",
+      "chart_evidence_if_relevant": "در D: «نگرانی مراجع دربارهٔ افت خلق در T07 بررسی نشد؛ مراجع در T08 دوباره نگرانی را مطرح کرد».",
+      "supervisor_reason_and_natural_alternative": "دکتر شعبانی: نباید پاسخ تشکرآمیز شاخهٔ همدلانه را روی شاخهٔ کم‌اهمیت‌شماری گذاشت؛ بازگشت به سوال باید در همین دیدار ممکن باشد.",
+      "next_visit_or_closure": "تایید شرطی شدن متن T08 بر اساس انتخاب T07 در موتور بازی.",
+      "decision_owner_if_needed": "تیم فنی (شرط شاخه‌ای T08) + متخصص",
+      "status": "proposed_edit"
+    },
+    {
+      "track": "child",
+      "case_id": "CH-22",
+      "story_version": "campaign_248",
+      "turn_and_choice": "CH-22-S01-T02/A در برابر B,C,D -> T03 و T04/B",
+      "source_ref": "F197:66-116",
+      "issue_ids_or_files": [
+        "028-CLINICAL-REVIEW.md#row-4",
+        "028-ADJACENCY-REVIEW.md"
+      ],
+      "entry_condition_and_prior_evidence": "فقط در T02/A سوال مستقیم ایمنی پرسیده می‌شود. در نسخهٔ فعلی پس از B/C/D هم T03 با «آره» شروع می‌شود، و واکنش T04/B تفسیر نویسنده دربارهٔ رفتار درمانگر است.",
+      "present_speakers_and_reporter": "امیررضا (نوجوان) و درمانگر",
+      "therapist_choice_as_displayed": "T02/B,C,D (فاقد سوال مستقیم) و T04/B",
+      "client_words_or_observable_action": "اصلاح T03 پس از B/C/D (بدون «آره» و با طرح مستقل از سوی خود نوجوان در صورت افشای خودانگیخته): امیررضا مکث می‌کند و خودش می‌گوید: «یه چیزی هست که نگفتم... چند وقته وقتی خیلی بهم فشار میاد به خودآسیبی فکر می‌کنم.» (یا در شاخهٔ بسته سکوت می‌کند). اصلاح T04/B: به جای تفسیر نویسنده، رفتار قابل مشاهدهٔ امیررضا (جمع‌کردن شانه‌ها و سکوت/تغییر موضوع) نمایش یابد و تحلیل در بازخورد شعبانی بماند.",
+      "source_status": "proposed_new_dialogue",
+      "next_turn_if_selected": "پس از افشای خودانگیخته یا سوال مستقیم، ارزیابی ایمنی در همان جلسه باز می‌شود؛ جزئیات روش آسیب در متن آموزشی عمومی تکثیر نشود.",
+      "chart_evidence_if_relevant": "تفکیک دقیق: «پاسخ مثبت به سوال مستقیم (A)» در برابر «افشای خودانگیخته یا بررسی‌نشده (B/C/D)».",
+      "supervisor_reason_and_natural_alternative": "دکتر شعبانی: پاسخ به سوالِ پرسیده‌نشده با «آره» خطای منطقی صحنه است؛ گفتار/رفتار نوجوان باید از تحلیل سوپروایزر جدا باشد.",
+      "next_visit_or_closure": "مسیر پیگیری همان‌جلسه‌ای و رعایت NICE NG134 برای تایید متخصص باز است.",
+      "decision_owner_if_needed": "متخصص بالینی",
+      "status": "proposed_edit"
+    },
+    {
+      "track": "adult",
+      "case_id": "AD-25",
+      "story_version": "campaign_248",
+      "turn_and_choice": "AD-25-S10-T06/A و AD-25-S12-T04/A",
+      "source_ref": "F086:245-258 و 557-570",
+      "issue_ids_or_files": [
+        "028-CLINICAL-REVIEW.md#row-5"
+      ],
+      "entry_condition_and_prior_evidence": "الهام در آغاز جلسه بازهٔ مشخصی از حال خود را گزارش کرده است، اما بازی گزینهٔ بهینه را به برچسب «خطر صفر» وصل کرده و از آن برای فاصله‌گذاری نوبت‌ها یا بستن پرونده استفاده می‌کند.",
+      "present_speakers_and_reporter": "الهام (مراجع حاضر) و درمانگر",
+      "therapist_choice_as_displayed": "AD-25-S10-T06/A و AD-25-S12-T04/A (نتیجه‌گیری «خطر صفر»)",
+      "client_words_or_observable_action": "اصلاح متن/یادداشت: به جای «خطر صفر»، فقط بازهٔ زمانی گزارش‌شده توسط الهام («در این هفته/بازهٔ اخیر فکر فعال خودآسیبی گزارش نکرد») ثبت شود و در گفتار درمانگر نیز به جای تضمین صفر شدن خطر، به ثبات گزارش‌شده در همین بازه و تداوم برنامهٔ ایمنی اشاره شود.",
+      "source_status": "proposed_edit",
+      "next_turn_if_selected": "ادامهٔ پایش یا فاصله‌گذاری مشروط به مرور برنامهٔ ایمنی و علائم هشدار در جلسهٔ بعد.",
+      "chart_evidence_if_relevant": "در پرونده جدا ثبت شود: (۱) بازهٔ گزارش‌شده توسط مراجع، (۲) موارد ارزیابی‌شده در این جلسه، (۳) موارد نیازمند پیگیری بعدی (هرگز «خطر صفر» ثبت نشود).",
+      "supervisor_reason_and_natural_alternative": "دکتر شعبانی: طبق NIMH و NICE NG225 بخش ۱٫۶، نبود فکر فعال در یک بازهٔ کوتاه به معنای «خطر صفر» نیست و تصمیم فاصله‌گذاری یا ترخیص نیازمند ارزیابی جامع است.",
+      "next_visit_or_closure": "رابطهٔ این شواهد با فاصله‌گذاری نوبت‌ها یا بستن پرونده برای بررسی متخصص باز است.",
+      "decision_owner_if_needed": "متخصص بالینی",
+      "status": "needs_specialist"
+    },
+    {
+      "track": "couples",
+      "case_id": "CP-21",
+      "story_version": "campaign_248",
+      "turn_and_choice": "CP-21-S08-T04/B",
+      "source_ref": "F230:1575-1595",
+      "issue_ids_or_files": [
+        "028-CLINICAL-REVIEW.md#row-6"
+      ],
+      "entry_condition_and_prior_evidence": "گزارش فعلی محمود و نظر لیلا وجود دارد، اما درمانگر از وضعیت داخلی Safe به نتیجهٔ بالینی قطعی می‌رسد و شعبانی نجات جان مراجع را به درمان نسبت می‌دهد.",
+      "present_speakers_and_reporter": "محمود و لیلا (زوج حاضر)",
+      "therapist_choice_as_displayed": "CP-21-S08-T04/B (استناد به وضعیت داخلی Safe و ادعای نجات جان)",
+      "client_words_or_observable_action": "حفظ گزارش واقعی محمود و نظر لیلا با تفکیک گوینده و زمان («محمود گزارش داد...؛ لیلا گفت...»)، و حذف هرگونه نسبت‌دادن خودکار «نجات جان» یا وضعیت داخلی Safe به گفتار اتاق.",
+      "source_status": "proposed_edit",
+      "next_turn_if_selected": "ثبت وضعیت جاری با شاهد گفتاری هر دو نفر بدون نتیجه‌گیری علت‌ومعلولیِ بی‌پشتوانه.",
+      "chart_evidence_if_relevant": "گزارش محمود (گوینده: محمود، جلسه ۸) + مشاهدهٔ لیلا (گوینده: لیلا، جلسه ۸)؛ وضعیت داخلی سیستم (Safe) در پروندهٔ بالینی نمایش داده نشود.",
+      "supervisor_reason_and_natural_alternative": "دکتر شعبانی: نجات جان یا بهبود قطعی را نمی‌توان بدون شاهد طولی به یک نوبت درمان نسبت داد؛ شاخص داخلی بازی با وضعیت بالینی واقعی یکی نیست.",
+      "next_visit_or_closure": "داوری علت‌ومعلولی و ارزیابی وضعیت جاری برای بررسی متخصص باز است.",
+      "decision_owner_if_needed": "متخصص بالینی",
+      "status": "needs_specialist"
+    },
+    {
+      "track": "adult",
+      "case_id": "AD-20",
+      "story_version": "campaign_248",
+      "turn_and_choice": "AD-20-S03-T01 تا T04 (به‌ویژه T01/A و T03/A)",
+      "source_ref": "F092:522-577 (و تداوم اصلاح ۰۲۷ برای جلسه ۲)",
+      "issue_ids_or_files": [
+        "028-CLINICAL-REVIEW.md#row-7"
+      ],
+      "entry_condition_and_prior_evidence": "در نسخهٔ فعلی، حتی اگر در جلسات ۱ و ۲ توافقی برای دفترچهٔ خواب نشده یا داده ناقص باشد، جلسهٔ سوم فرض می‌کند تمرین انجام شده و درصد خواب آماده است و در T03/T04 دربارهٔ ساعت تخت و کار در ارتفاع/رانندگی تصمیم می‌گیرد.",
+      "present_speakers_and_reporter": "بهرام (مراجع حاضر) و درمانگر",
+      "therapist_choice_as_displayed": "AD-20-S03-T01/A و T03/A",
+      "client_words_or_observable_action": "۴ شروع مجزا برای جلسهٔ سوم: (۱) دادهٔ کافی: مرور داده‌های ثبت‌شدهٔ بهرام؛ (۲) دادهٔ ناقص: «چند روزش را نوشتم ولی کامل نشد»؛ (۳) نامعلوم: «یادم نیست دقیق چقدر ثبت شده»؛ (۴) تمرین پذیرفته‌نشده: «اصلاً قرار ثبت دفترچه نگذاشته بودیم». در حالت‌های ۲، ۳ و ۴ هیچ درصد کارایی خواب یا ساعت محدودیت جدیدی محاسبه و تجویز نمی‌شود.",
+      "source_status": "proposed_new_dialogue",
+      "next_turn_if_selected": "در نبود دادهٔ کافی دفترچه، T03/T04 نباید پنجرهٔ خواب جدید تعیین کند؛ فقط شواهد شغلی (کار در ارتفاع ۵ طبقه و رانندگی) و خواب‌آلودگی روزانه بررسی و به تصمیم متخصص ارجاع می‌شود.",
+      "chart_evidence_if_relevant": "ثبت مجزا: وضعیت دفترچهٔ خواب (کافی/ناقص/نامعلوم/نبود توافق)، گزارش خواب‌آلودگی حین رانندگی/کارگاه، و مسئول ارزیابی (پزشک/متخصص).",
+      "supervisor_reason_and_natural_alternative": "دکتر شعبانی: مطابق راهنمای AASM برای CBT-I، تنظیم پنجرهٔ محدودیت خواب بدون دادهٔ پایهٔ دفترچه و بدون لحاظ خط قرمز ایمنی شغلی (حداقل ۵ تا ۵٫۵ ساعت) غیرمجاز است.",
+      "next_visit_or_closure": "تعیین ساعت درمانی جدید در شاخهٔ بدون داده فقط با تصمیم متخصص بالینی انجام شود.",
+      "decision_owner_if_needed": "متخصص بالینی",
+      "status": "needs_specialist"
+    },
+    {
+      "track": "child",
+      "case_id": "CH-16",
+      "story_version": "campaign_248",
+      "turn_and_choice": "CH-16-S05-T01/B و CH-16-S04-T06/A",
+      "source_ref": "F147:15-32 و F159:939-964 (CH-16_p2.txt:18-35)",
+      "issue_ids_or_files": [
+        "028-CLINICAL-REVIEW.md#row-8"
+      ],
+      "entry_condition_and_prior_evidence": "در S05/B صرفاً با استناد به نرمال‌بودن جواب آزمایش تیروئید (TSH)، جملهٔ «جسمت کاملاً سالمه» تولید شده و درمانگر سراغ تمرین بعدی می‌رود؛ همچنین در S04/A پاسخ به مادر دربارهٔ بی‌خطر بودن همهٔ حس‌ها تعمیم داده شده است.",
+      "present_speakers_and_reporter": "ترنم (نوجوان) و مادر",
+      "therapist_choice_as_displayed": "CH-16-S05-T01/B («جسمت کاملاً سالمه») و CH-16-S04-T06/A",
+      "client_words_or_observable_action": "اصلاح گفتار S05/B: «جواب آزمایش تیروئیدت نرمال بوده که خیلی خبر خوبیه؛ حالا قبل از تمرین امروز بگو در این هفته موقع فعالیت یا ورزش علامت جسمی تازه‌ای داشتی یا نه.» و در S04/A پرهیز از تعمیم بی‌خطربودن مطلق همهٔ حس‌ها به همهٔ شرایط بدون ارزیابی پزشکی.",
+      "source_status": "proposed_edit",
+      "next_turn_if_selected": "تفکیک نتیجهٔ مشخص تیروئید از سلامت کامل بدنی، و بررسی علائم جدید حین ورزش پیش از مواجهه.",
+      "chart_evidence_if_relevant": "«آزمایش تیروئید (TSH) طبق گزارش خانواده نرمال بود؛ این نتیجه فقط تیروئید را رد می‌کند و به معنای سلامت کامل جسمی بدون بررسی علائم حین ورزش نیست».",
+      "supervisor_reason_and_natural_alternative": "دکتر شعبانی: روان‌شناس مجاز نیست از نرمال‌بودن یک آزمایش (TSH) حکم کلی «جسمت کاملاً سالمه» صادر کند؛ تشخیص و اجازهٔ تمرین در صورت علامت قلبی/ورزشی با پزشک و متخصص است.",
+      "next_visit_or_closure": "اجازهٔ مواجههٔ ورزشی و حدود ایمنی پزشکی برای تایید متخصص باز است.",
+      "decision_owner_if_needed": "متخصص بالینی / پزشک",
+      "status": "needs_specialist"
+    },
+    {
+      "track": "couples",
+      "case_id": "CP-19",
+      "story_version": "campaign_248",
+      "turn_and_choice": "CP-19-S09-T09/C",
+      "source_ref": "F238:708-725",
+      "issue_ids_or_files": [
+        "028-CLINICAL-REVIEW.md#row-9"
+      ],
+      "entry_condition_and_prior_evidence": "در مواجهه با احتمال بازگشت اضطراب شروین، گزینهٔ C پیشنهاد تغییر مقدار دارو می‌دهد؛ اما برای C واکنش، دلیل اختصاصی و رتبه ثبت نشده و بازخورد مشترک از مزیت تمرین فرضی می‌گوید.",
+      "present_speakers_and_reporter": "شروین و مهسا (زوج حاضر)",
+      "therapist_choice_as_displayed": "CP-19-S09-T09/C (پیشنهاد تغییر مقدار دارو)",
+      "client_words_or_observable_action": "واکنش پیشنهادی قابل مشاهده: شروین با تردید به مهسا نگاه می‌کند و می‌گوید: «یعنی خودمان دوز دارو را تغییر بدهیم؟ ولی دکتر گفته بود بدون نظر خودش به دوز دارو دست نزنیم.» مهسا نیز نگران سر تکان می‌دهد.",
+      "source_status": "proposed_new_dialogue",
+      "next_turn_if_selected": "بدون ثبت هیچ توصیهٔ دارویی جدید یا مراجعهٔ انجام‌شده؛ تنها ثبت می‌شود درمانگر تغییر دوز دارو پیشنهاد داده که خارج از صلاحیت است و باید با پزشک معالج هماهنگ شود.",
+      "chart_evidence_if_relevant": "«بحث احتمال بازگشت اضطراب مطرح شد؛ هرگونه بررسی دارو به هماهنگی با پزشک معالج ارجاع می‌شود (هیچ تغییر دارویی توسط درمانگر مجاز نیست)».",
+      "supervisor_reason_and_natural_alternative": "دکتر شعبانی (اختصاصی برای C): تغییر مقدار دارو کاملاً خارج از صلاحیت روان‌شناس است و بازخورد مشترک دربارهٔ تمرین فرضی به این گزینه نمی‌خورد. جایگزین: «نگرانی از بازگشت اضطراب طبیعی است؛ برای هر موضوع دارویی حتماً با پزشک معالج هماهنگ می‌کنیم و هم‌زمان نقشهٔ پیشگیری از عود را مرور می‌کنیم.»",
+      "next_visit_or_closure": "رتبهٔ آموزشی گزینهٔ C (خطای مرزبندی دارویی) برای تایید متخصص علامت‌گذاری شد.",
+      "decision_owner_if_needed": "متخصص بالینی",
+      "status": "proposed_edit"
+    },
+    {
+      "track": "adult",
+      "case_id": "AD-09",
+      "story_version": "campaign_248",
+      "turn_and_choice": "AD-09-S02-T07/D -> T09 و T11/A (غیبت T08)",
+      "source_ref": "F073:454-499 و 518-535 (به‌ویژه سطرهای 472-481)",
+      "issue_ids_or_files": [
+        "028-CLINICAL-REVIEW.md#row-10"
+      ],
+      "entry_condition_and_prior_evidence": "در منبع، تایید پذیرش و وقت واقعی در T07/A رخ می‌دهد و سطرهای ۴۷۲-۴۸۱ سه حالت انتقال، تردید و انتظار/ایمنی را دارند؛ اما در بازی حتی پس از D نیز T09 از وقت هفتهٔ بعد حرف می‌زند و T11/A انتقال را تاییدشده می‌نویسد.",
+      "present_speakers_and_reporter": "کامران (مراجع حاضر) و درمانگر",
+      "therapist_choice_as_displayed": "AD-09-S02-T07/D -> T09 و T11/A",
+      "client_words_or_observable_action": "اتصال ۳ حالت منبع (۴۷۲-۴۸۱) به انتخاب T07: (۱) حالت انتقال تاییدشده (فقط پس از A و پذیرش روشن)؛ (۲) حالت تردید (پس از انتخاب مبهم/سرد) که در آن کامران دربارهٔ ادامه مردد است؛ (۳) حالت انتظار/ایمنی (پس از D یا نبود توافق انتقال) که در آن هنوز ساعت ارجاع و وصول پاسخ مشخص نیست و مسئول پیگیری تا آن زمان درمانگر فعلی می‌ماند.",
+      "source_status": "source_conflict",
+      "next_turn_if_selected": "T09 و T11 نباید در شاخهٔ D انتقال را تاییدشده فرض کنند؛ متن شرطی بر پایهٔ خروجی T07 فعال شود بدون نیاز به افزودن سوال اجباری تازه.",
+      "chart_evidence_if_relevant": "تفکیک چهار گام در پرونده: (۱) پیشنهاد ارجاع، (۲) رضایت محدود مراجع، (۳) وصول پاسخ مرکز/همکار، (۴) تعیین ساعت و مسئول تا زمان تحویل.",
+      "supervisor_reason_and_natural_alternative": "دکتر شعبانی: ارجاع و انتقال مسئولیت تا زمان وصول پاسخ قطعی و تایید مراجع تکمیل‌شده محسوب نمی‌شود.",
+      "next_visit_or_closure": "شرطی‌شدن T09 و T11 روی خروجی T07.",
+      "decision_owner_if_needed": "تیم فنی (اتصال شرط شاخهٔ منبع) + متخصص",
+      "status": "runtime_fix"
+    },
+    {
+      "track": "couples",
+      "case_id": "CP-20",
+      "story_version": "campaign_248",
+      "turn_and_choice": "CP-20-S10-T07/A",
+      "source_ref": "F257:1088-1110",
+      "issue_ids_or_files": [
+        "028-CLINICAL-REVIEW.md#row-11"
+      ],
+      "entry_condition_and_prior_evidence": "کاوه و آیدا می‌پرسند اطلاعات پرونده چطور نگهداری می‌شود؛ گزینهٔ A با عبارت «محرمانگی مطلق» نمایش داده شده و پاسخ زوج استنباط کلی از اطمینان آن‌هاست.",
+      "present_speakers_and_reporter": "کاوه و آیدا (زوج حاضر)",
+      "therapist_choice_as_displayed": "CP-20-S10-T07/A («محرمانگی مطلق»)",
+      "client_words_or_observable_action": "پیشنهاد اصلاح گفتار درمانگر: جایگزینی «محرمانگی مطلق» با توضیح شفاف دربارهٔ نگهداری محرمانهٔ پرونده در کلینیک، دسترسی محدود به تیم درمان/سوپرویژن و حدود قانونی استثناهای محرمانگی (خطر فوری آسیب به خود یا دیگری). پاسخ پیشنهادی زوج: آیدا می‌گوید «اینکه دقیق می‌گویید چه کسی به پرونده دسترسی دارد خیالم را راحت‌تر می‌کند» و کاوه سر تکان می‌دهد.",
+      "source_status": "proposed_edit",
+      "next_turn_if_selected": "ادامهٔ جمع‌بندی جلسهٔ دهم با چارچوب واقعی محرمانگی و رضایت آگاهانه.",
+      "chart_evidence_if_relevant": "«حدود محرمانگی، نحوهٔ نگهداری پرونده و افراد مجاز به دسترسی (درمانگر/سوپروایزر) برای زوج توضیح داده شد».",
+      "supervisor_reason_and_natural_alternative": "دکتر شعبانی: در اخلاق حرفه‌ای هیچ‌گاه وعدهٔ «محرمانگی مطلق» داده نمی‌شود؛ حدود استثناهای ایمنی و سیاست دسترسی باید شفاف بیان شود (با تایید سیاست محلی مؤسسه).",
+      "next_visit_or_closure": "متن استثنای قانونی و سیاست نگهداری کلینیک به تایید بازبین محلی نیاز دارد.",
+      "decision_owner_if_needed": "بازبین محلی / حقوقی",
+      "status": "needs_specialist"
+    },
+    {
+      "track": "child",
+      "case_id": "CH-27",
+      "story_version": "campaign_248",
+      "turn_and_choice": "CH-27-S01-T03/D -> T04",
+      "source_ref": "F135:69-109 (CH-27_p1.txt)",
+      "issue_ids_or_files": [
+        "028-CLINICAL-REVIEW.md#row-12"
+      ],
+      "entry_condition_and_prior_evidence": "در T03/A خروج پدر رخ می‌دهد، اما در مسیر D فقط برداشت منتسب به نگار ثبت شده و ناگهان T04 پس از «رفتن والدین» آغاز می‌شود بی‌آنکه خروج آن‌ها در شاخهٔ D مشاهده شده باشد.",
+      "present_speakers_and_reporter": "نگار (۱۵ ساله) و والدین (خانم و آقای فرهادی)",
+      "therapist_choice_as_displayed": "CH-27-S01-T03/D -> T04",
+      "client_words_or_observable_action": "گذار پیشنهادی برای D->T04: درمانگر رو به والدین می‌گوید «برای اینکه نگار راحت‌تر صحبت کند، لطفاً ۱۰ دقیقه بیرون منتظر بمانید»؛ آقای فرهادی با تردید بلند می‌شود و همراه مادر اتاق را ترک می‌کند، و پس از بسته‌شدن در، نگار نفس عمیقی می‌کشد (یا در صورت تداوم حضور والد در D، T04 باید مرز جلسه را در حضور والد پیگیری کند).",
+      "source_status": "proposed_new_dialogue",
+      "next_turn_if_selected": "تنها پس از خروج مشاهده‌شدهٔ والدین، گفت‌وگوی خصوصی با نگار (و ارزیابی NSSI/آزار خانگی طبق NICE NG76) آغاز می‌شود.",
+      "chart_evidence_if_relevant": "«والدین برای بخش خصوصی جلسه اتاق را ترک کردند؛ گفت‌وگوی خصوصی با نگار آغاز شد» (فقط در شاخه‌ای که خروج واقعاً رخ داده).",
+      "supervisor_reason_and_natural_alternative": "دکتر شعبانی: در پروندهٔ حساس safeguarding (CH-27)، گذار به بخش خصوصی بدون خروج واقعی والدین خطای ایمنی است.",
+      "next_visit_or_closure": "تایید شرط گذار خصوصی برای متخصص/تیم فنی.",
+      "decision_owner_if_needed": "تیم فنی + متخصص",
+      "status": "proposed_edit"
+    },
+    {
+      "track": "couples",
+      "case_id": "CP-14 و CP-23",
+      "story_version": "campaign_248",
+      "turn_and_choice": "CP-14-S12-T08/A و CP-23-S15-T01/B",
+      "source_ref": "F210:1220-1240 و F206:1280-1300",
+      "issue_ids_or_files": [
+        "028-CLINICAL-REVIEW.md#row-13"
+      ],
+      "entry_condition_and_prior_evidence": "در CP-14 از شاخص‌های بازی درمان قطعی نتیجه‌گیری شده و در CP-23 چند متغیر داخلی به پرسشنامه‌ها منتسب شده‌اند بی‌آنکه نام ابزار، اجرا و منبع نمره‌ها در نوبت مشخص باشد.",
+      "present_speakers_and_reporter": "حسین و مونا (CP-14)؛ رضا و مهناز (CP-23)",
+      "therapist_choice_as_displayed": "CP-14-S12-T08/A و CP-23-S15-T01/B",
+      "client_words_or_observable_action": "بازنویسی بدون ادعای «درمان قطعی» یا «نمرهٔ پرسشنامهٔ اجرا نشده»: در CP-14 فقط دستاوردهای مشاهده‌شده در گفت‌وگوی زوج («بیان امن نیاز و پاسخ غیرتدافعی در این دوره») بیان شود. در CP-23 تا زمانی که نام ابزار معتبر و اجرای واقعی آن ثبت نشده، به جای نمرهٔ متغیر داخلی از گزارش کیفی خود رضا و مهناز و مشاهدهٔ درمانگر استفاده شود.",
+      "source_status": "proposed_edit",
+      "next_turn_if_selected": "تفکیک دقیق گزارش مراجع، مشاهدهٔ درمانگر و دادهٔ ابزار مستند (در نبود ابزار مستند، حذف واژهٔ پرسشنامه/نمره).",
+      "chart_evidence_if_relevant": "در هر دو پرونده: ارجاع صرفاً به گفتار ثبت‌شدهٔ زوج و مشاهدات جلسه، بدون نمایش متغیرهای عددی داخلی یا حکم درمان قطعی.",
+      "supervisor_reason_and_natural_alternative": "دکتر شعبانی: وجود ابزار در کلیات با اجرای واقعی آن در این شاخه فرق دارد و شاخص داخلی بازی نباید جایگزین نمرهٔ بالینی یا حکم درمان قطعی شود.",
+      "next_visit_or_closure": "تایید بازبینی نهایی متن اختتامیه توسط متخصص.",
+      "decision_owner_if_needed": "متخصص بالینی",
+      "status": "needs_specialist"
+    },
+    {
+      "track": "child",
+      "case_id": "CH-26",
+      "story_version": "campaign_248",
+      "turn_and_choice": "CH-26-S02-T07/A",
+      "source_ref": "F140:684-724 (CH-26_p1.txt)",
+      "issue_ids_or_files": [
+        "028-CLINICAL-REVIEW.md#row-14"
+      ],
+      "entry_condition_and_prior_evidence": "مادر رادین (کودک ۱۰ ساله با حملات خیره‌شدن مشکوک به صرع غایب) نامه برای مدرسه می‌خواهد؛ گزینهٔ بهینه از «تکلیف قطعی مدرسه» سخن می‌گوید و سوپرویژن به NICE NG87 انگلستان ارجاع دارد.",
+      "present_speakers_and_reporter": "مریم (مادر رادین ۱۰ ساله) و درمانگر",
+      "therapist_choice_as_displayed": "CH-26-S02-T07/A (ادعای تکلیف قطعی مدرسه و استناد به NG87)",
+      "client_words_or_observable_action": "بازنویسی گفتار درمانگر: «با رضایت کتبی شما می‌توانیم یک گواهی ساده بنویسیم که رادین در مرحلهٔ ارزیابی بالینی و پیگیری تخصصی است و توصیه‌های حمایتی کلاس را مطرح کنیم، بدون اینکه تشخیص قطعی بدهیم یا تکلیف قانونی بر عهدهٔ مدرسه بگذاریم.» مادر می‌گوید: «پس فقط همین قدر بنویسید که معلمش بداند موضوع در حال پیگیری است.»",
+      "source_status": "proposed_edit",
+      "next_turn_if_selected": "تاکید بر پیگیری فوری ارجاع مغز و اعصاب (EEG) قبل از هرگونه برچسب ADHD؛ اخذ رضایت کتبی والدین برای هر مکاتبه با مدرسه.",
+      "chart_evidence_if_relevant": "«درخواست نامهٔ مدرسه بررسی شد؛ محتوای مجاز صرفاً گواهی (ارزیابی در دست اقدام) با رضایت کتبی مادر و بدون تشخیص قطعی یا ادعای تکلیف قانونی مدرسه است».",
+      "supervisor_reason_and_natural_alternative": "دکتر شعبانی: NICE NG87 مرجع ارزیابی ADHD است و الزامی بر نظام حقوقی مدارس ایران ایجاد نمی‌کند؛ هرگونه ادعای تکلیف قانونی مدرسه در ایران نیازمند مستند محلی است.",
+      "next_visit_or_closure": "انطباق مقررات مکاتبهٔ مدرسه در ایران برای تایید بازبین محلی باز است.",
+      "decision_owner_if_needed": "بازبین محلی / حقوقی",
+      "status": "needs_specialist"
+    },
+    {
+      "track": "adult",
+      "case_id": "AD-20",
+      "story_version": "campaign_248",
+      "turn_and_choice": "AD-20-S09-T03/A",
+      "source_ref": "F132:72-105 (تعارض برچسب کد با متن مشترک شعبانی)",
+      "issue_ids_or_files": [
+        "028-CLINICAL-REVIEW.md#row-15"
+      ],
+      "entry_condition_and_prior_evidence": "در خروجی بازی، گزینهٔ AD-20-S09-T03/A برچسب «دام رایج» (pitfall) دارد، اما متن مشترک شعبانی همان A را «کاملاً صحیح» توصیف می‌کند.",
+      "present_speakers_and_reporter": "بهرام (مراجع حاضر) و درمانگر",
+      "therapist_choice_as_displayed": "AD-20-S09-T03/A",
+      "client_words_or_observable_action": "این یک تعارض بین برچسب آموزشی استخراج‌شده و متن بازخورد مشترک در F132 است (متن گفتار نیازمند مقابله با خط دقیق F132:72-105 است تا مشخص شود آیا A در اصل بهینه بوده یا دام بوده است).",
+      "source_status": "source_conflict",
+      "next_turn_if_selected": "مقابلهٔ خط‌به خط F132:72-105 پیش از اصلاح امتیاز یا تغییر متن سوپرویژن؛ نمرهٔ نهایی حدس زده نشود.",
+      "chart_evidence_if_relevant": "ثبت هشدار تعارض برچسب/بازخورد در گزارش بازبینی تا زمان تایید متخصص.",
+      "supervisor_reason_and_natural_alternative": "گزارش به محسن و متخصص: تعارض مستقیم میان برچسب «دام رایج» و متن «کاملاً صحیح» روی ارزیابی بازیکن و گزارش ماهانه اثر می‌گذارد و باید با خواندن مستقیم F132 اصلاح شود.",
+      "next_visit_or_closure": "مقابله با F132 و تایید برچسب صحیح بر عهدهٔ متخصص و تیم فنی است.",
+      "decision_owner_if_needed": "متخصص بالینی + تیم فنی",
+      "status": "runtime_fix"
+    }
+  ],
+  "priority_1b_25_adult_same_name_provenance": [
+    {
+      "case_id": "AD-01",
+      "name": "نیلوفر",
+      "campaign_source": "F215",
+      "earlier_id": "CASE-P1-01-NILOUFAR",
+      "identity_match": "aligned",
+      "decision_needed": "none (keep_with_evidence)",
+      "note": "هر دو روایت بر نگرانی/کارکرد روزانه متمرکزند؛ در AD-01-S07-T01 آغاز جلسه نیاز به اصلاح تکراری دارد (اولویت ۳)."
+    },
+    {
+      "case_id": "AD-02",
+      "name": "آرش",
+      "campaign_source": "F217",
+      "earlier_id": "CASE-P1-02-ARASH",
+      "identity_match": "aligned_with_calendar_divergence",
+      "decision_needed": "needs_director",
+      "note": "هویت یکسان (سوگ پدر)، اما تقویم کمپین در هفته ۸ (۸ دیدار) تمام می‌شود در حالی که مسیر تفصیلی فصل ۳ (ARA6-8) و فصل ۴ (P4-W1-ARA-09) ادامه دارند. پیشنهاد: وضعیت پرونده در پایان ۸ دیدار کمپین «پایان‌یافته با امکان بازگشت» ثبت شود و تمرین/بهبود میان دو مسیر منتقل نشود."
+    },
+    {
+      "case_id": "AD-03",
+      "name": "رها",
+      "campaign_source": "F220",
+      "earlier_id": "CASE-P1-03-RAHA",
+      "identity_match": "aligned",
+      "decision_needed": "none (keep_with_evidence)",
+      "note": "هر دو روایت بر وسواس وارسی و فکر مزاحم متمرکزند."
+    },
+    {
+      "case_id": "AD-04",
+      "name": "کیان",
+      "campaign_source": "F121",
+      "earlier_id": "CASE-P1-04-KIAN",
+      "identity_match": "aligned",
+      "decision_needed": "none (keep_with_evidence)",
+      "note": "هر دو روایت بر پانیک، تپش قلب و اجتناب رانندگی متمرکزند."
+    },
+    {
+      "case_id": "AD-05",
+      "name": "مهتاب",
+      "campaign_source": "F130",
+      "earlier_id": "CASE-P1-05-MAHTAB",
+      "identity_match": "aligned",
+      "decision_needed": "none (keep_with_evidence)",
+      "note": "هر دو روایت بر خلق پایین، کناره‌گیری و پایش ایمنی متمرکزند."
+    },
+    {
+      "case_id": "AD-06",
+      "name": "روژان",
+      "campaign_source": "F085",
+      "earlier_id": "CASE-P2-01-ROZHAN",
+      "identity_match": "aligned",
+      "decision_needed": "none (keep_with_evidence)",
+      "note": "هر دو روایت بر اضطراب اجتماعی و ترس از قضاوت متمرکزند."
+    },
+    {
+      "case_id": "AD-07",
+      "name": "فرهاد",
+      "campaign_source": "F093",
+      "earlier_id": "CASE-P2-02-FARHAD",
+      "identity_match": "aligned_with_diagnostic_boundary",
+      "decision_needed": "needs_specialist",
+      "note": "هر دو بر پانیک و اجتناب متمرکزند؛ منبع صراحت دارد رخداد مترو به تنهایی شاهد PTSD نیست. در هر دو مسیر تشخیص قطعی داده نشود."
+    },
+    {
+      "case_id": "AD-08",
+      "name": "شیوا",
+      "campaign_source": "F099",
+      "earlier_id": "CASE-P2-03-SHIVA",
+      "identity_match": "aligned",
+      "decision_needed": "none (keep_with_evidence)",
+      "note": "هر دو روایت بر بی‌خوابی و محدودیت فرصت خواب/کارکرد روز متمرکزند."
+    },
+    {
+      "case_id": "AD-09",
+      "name": "کامران",
+      "campaign_source": "F073",
+      "earlier_id": "CASE-P2-04-KAMRAN",
+      "identity_match": "aligned",
+      "decision_needed": "runtime_fix (T07->T09/T11)",
+      "note": "هر دو بر پرخاشگری/تندشدن لحن در محیط کار و بررسی ارجاع متمرکزند؛ وضعیت ۳ حالت انتقال در نوبت‌های ۹ و ۱۱ اصلاح شود."
+    },
+    {
+      "case_id": "AD-10",
+      "name": "مهین",
+      "campaign_source": "F078",
+      "earlier_id": "CASE-P2-05-MAHIN",
+      "identity_match": "aligned",
+      "decision_needed": "none (keep_with_evidence)",
+      "note": "هر دو روایت بر خلق پایین، خانواده و کارکرد متمرکزند."
+    },
+    {
+      "case_id": "AD-11",
+      "name": "نیما",
+      "campaign_source": "F124",
+      "earlier_id": "P3-REF-01",
+      "identity_match": "aligned_with_handoff_gap",
+      "decision_needed": "needs_director / runtime_fix",
+      "note": "هر دو بر انتقال پرونده و وسواس مسئولیت/شک متمرکزند؛ در کمپین ۳ تماس درمانگر قبلی در پنل ورود نمایش داده نمی‌شود که باید با تفکیک سابقهٔ مستند و گفتهٔ خود مراجع رفع شود."
+    },
+    {
+      "case_id": "AD-12",
+      "name": "پریسا",
+      "campaign_source": "F096",
+      "earlier_id": "P3-REF-02",
+      "identity_match": "aligned",
+      "decision_needed": "none (keep_with_evidence)",
+      "note": "هر دو بر تروما/تصادف و تماس‌های حمایتی قبلی متمرکزند."
+    },
+    {
+      "case_id": "AD-13",
+      "name": "سامان",
+      "campaign_source": "F259",
+      "earlier_id": "P3-NEW-01",
+      "identity_match": "aligned",
+      "decision_needed": "none (keep_with_evidence)",
+      "note": "هر دو بر دوره‌های افسردگی و نقش معلم/پدر متمرکزند."
+    },
+    {
+      "case_id": "AD-14",
+      "name": "نگار",
+      "campaign_source": "F080",
+      "earlier_id": "P3-NEW-02",
+      "identity_match": "aligned",
+      "decision_needed": "none (keep_with_evidence)",
+      "note": "هر دو بر اضطراب سلامت و اطمینان‌خواهی بدنی متمرکزند."
+    },
+    {
+      "case_id": "AD-15",
+      "name": "حمید",
+      "campaign_source": "F083",
+      "earlier_id": "P4-NEW-01",
+      "identity_match": "aligned",
+      "decision_needed": "none (keep_with_evidence)",
+      "note": "هر دو بر درد مزمن کمر و تنظیم فعالیت متمرکزند."
+    },
+    {
+      "case_id": "AD-16",
+      "name": "مریم",
+      "campaign_source": "F108",
+      "earlier_id": "P4-NEW-02",
+      "identity_match": "aligned",
+      "decision_needed": "none (keep_with_evidence)",
+      "note": "هر دو بر کمال‌گرایی بالینی در محیط کار/ترجمه متمرکزند."
+    },
+    {
+      "case_id": "AD-17",
+      "name": "کیارش",
+      "campaign_source": "F067",
+      "earlier_id": "P5-NEW-01",
+      "identity_match": "aligned",
+      "decision_needed": "none (keep_with_evidence)",
+      "note": "هر دو بر اشتغال ظاهر و درخواست مشورت پس از جراح (BDD) متمرکزند."
+    },
+    {
+      "case_id": "AD-18",
+      "name": "لاله",
+      "campaign_source": "F261",
+      "earlier_id": "P5-NEW-02",
+      "identity_match": "divergent_identity",
+      "decision_needed": "needs_director",
+      "note": "کمپین (F261): دشواری بازگشت به کلاس پس از از دست دادن همسر | روایت قبلی (P5-NEW-02): افسردگی با پاسخ محدود به درمان. پیشنهاد: جداسازی کامل هویت و تغییر نام یا حفظ ایزولهٔ دو مسیر بدون ادغام سابقه."
+    },
+    {
+      "case_id": "AD-19",
+      "name": "نازنین",
+      "campaign_source": "F068",
+      "earlier_id": "P6-NEW-01",
+      "identity_match": "divergent_identity",
+      "decision_needed": "needs_director",
+      "note": "کمپین (F068): افکار ترسناک ناخواسته پس از زایمان | روایت قبلی (P6-NEW-01): نگرانی همراه دیابت. پیشنهاد: نگهداری به عنوان دو شخصیت کاملاً مجزا."
+    },
+    {
+      "case_id": "AD-20",
+      "name": "بهرام",
+      "campaign_source": "F092",
+      "earlier_id": "P6-NEW-02",
+      "identity_match": "divergent_identity",
+      "decision_needed": "needs_director",
+      "note": "کمپین (F092): بی‌خوابی مزمن، مهندس کارگاه، همسر زنده و حامی | روایت قبلی (P6-NEW-02): سوگ چهار ماه پس از فوت همسر. پیشنهاد: هیچ‌گونه ترکیب تاریخچه مجاز نیست؛ کمپین ۲۴۸ مبنای AD-20 (F092) بماند و نسخهٔ قدیمی برچسب شخصیت مستقل بگیرد."
+    },
+    {
+      "case_id": "AD-21",
+      "name": "سروش",
+      "campaign_source": "F064",
+      "earlier_id": "P7-NEW-01",
+      "identity_match": "divergent_identity",
+      "decision_needed": "needs_director",
+      "note": "کمپین (F064): انتقال داخلی و احساس فهمیده‌نشدن در درمان‌های قبلی | روایت قبلی (P7-NEW-01): سیر خلق، کاهش نیاز به خواب و همکاری تخصصی. پیشنهاد: جداسازی کامل هویت/سابقه."
+    },
+    {
+      "case_id": "AD-22",
+      "name": "مهسا",
+      "campaign_source": "F075",
+      "earlier_id": "P8-NEW-01",
+      "identity_match": "divergent_identity",
+      "decision_needed": "needs_director",
+      "note": "کمپین (F075): دغدغهٔ خوردن و محرمانگی | روایت قبلی (P8-NEW-01): افت خلق پس از بیکاری. پیشنهاد: جداسازی کامل دو پرونده."
+    },
+    {
+      "case_id": "AD-23",
+      "name": "امیررضا",
+      "campaign_source": "F188",
+      "earlier_id": "P9-NEW-01",
+      "identity_match": "divergent_identity",
+      "decision_needed": "needs_director",
+      "note": "کمپین (F188): مصرف الکل و تعارض با همسر | روایت قبلی (P9-NEW-01): الگوی اجتنابی پایدار. پیشنهاد: جداسازی کامل دو پرونده."
+    },
+    {
+      "case_id": "AD-24",
+      "name": "پویان",
+      "campaign_source": "F136",
+      "earlier_id": "P10-NEW-01",
+      "identity_match": "divergent_identity",
+      "decision_needed": "needs_director",
+      "note": "کمپین (F136): دوره‌های تغییر انرژی و خواب | روایت قبلی (P10-NEW-01): الگوی مرزی احتمالی. پیشنهاد: جداسازی کامل دو پرونده."
+    },
+    {
+      "case_id": "AD-25",
+      "name": "الهام",
+      "campaign_source": "F094",
+      "earlier_id": "P11-NEW-01",
+      "identity_match": "divergent_identity",
+      "decision_needed": "needs_director",
+      "note": "کمپین (F094): تنش رابطه‌ای و ترس از کنار گذاشته شدن | روایت قبلی (P11-NEW-01): پانیک/اجتناب در مترو. پیشنهاد: جداسازی کامل دو پرونده."
+    }
+  ]
+}

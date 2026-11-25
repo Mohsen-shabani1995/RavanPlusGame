@@ -1,0 +1,115 @@
+{
+  "baseline": "248",
+  "request": "028",
+  "packs": [
+    3,
+    4,
+    5
+  ],
+  "noRuntimeChange": true,
+  "method": "Counts describe submitted drafts. Baseline match is not content approval. Reply patterns are exact texts after masking only a quotation matching the therapist option; distinct spans may still be paraphrases of a template.",
+  "replyAlignment": {
+    "rows": 823,
+    "distinct": 823,
+    "mismatches": []
+  },
+  "supervisionAlignment": {
+    "rows": 148,
+    "distinct": 148,
+    "mismatches": []
+  },
+  "previousUngradedReplyRows": 621,
+  "alteredPreviouslyExplicitGrades": [],
+  "hasSeparateSpokenAlternative": 0,
+  "patternClusters": [
+    {
+      "caseId": "AD-20",
+      "choices": 104,
+      "distinctReplyPatterns": 5,
+      "mostFrequentReplyCount": 82,
+      "exampleIds": [
+        "AD-20-S02-T02/D",
+        "AD-20-S02-T03/C",
+        "AD-20-S02-T04/B",
+        "AD-20-S02-T04/C"
+      ]
+    },
+    {
+      "caseId": "CP-31",
+      "choices": 90,
+      "distinctReplyPatterns": 2,
+      "mostFrequentReplyCount": 58,
+      "exampleIds": [
+        "CP-31-S02-T01/B",
+        "CP-31-S02-T01/C",
+        "CP-31-S02-T02/B",
+        "CP-31-S02-T02/C"
+      ]
+    },
+    {
+      "caseId": "CH-16",
+      "choices": 84,
+      "distinctReplyPatterns": 3,
+      "mostFrequentReplyCount": 77,
+      "exampleIds": [
+        "CH-16-S02-T01/B",
+        "CH-16-S02-T03/A",
+        "CH-16-S02-T03/C",
+        "CH-16-S02-T03/D"
+      ]
+    },
+    {
+      "caseId": "AD-23",
+      "choices": 132,
+      "distinctReplyPatterns": 3,
+      "mostFrequentReplyCount": 44,
+      "exampleIds": [
+        "AD-23-S05-T02/B",
+        "AD-23-S05-T03/B",
+        "AD-23-S05-T04/B",
+        "AD-23-S05-T05/B"
+      ]
+    },
+    {
+      "caseId": "CP-14",
+      "choices": 192,
+      "distinctReplyPatterns": 7,
+      "mostFrequentReplyCount": 151,
+      "exampleIds": [
+        "CP-14-S08-T01/C",
+        "CP-14-S08-T01/D",
+        "CP-14-S08-T02/B",
+        "CP-14-S08-T03/A"
+      ]
+    },
+    {
+      "caseId": "CP-19",
+      "choices": 138,
+      "distinctReplyPatterns": 3,
+      "mostFrequentReplyCount": 131,
+      "exampleIds": [
+        "CP-19-S06-T01/D",
+        "CP-19-S06-T02/A",
+        "CP-19-S06-T02/C",
+        "CP-19-S06-T03/A"
+      ]
+    }
+  ],
+  "mahshid": {
+    "rows": 90,
+    "referToSaraInPatientResponse": 90,
+    "referToSaeedInPatientResponse": 90,
+    "visits": [
+      "CP-31-S02",
+      "CP-31-S03",
+      "CP-31-S04"
+    ]
+  },
+  "mahan": {
+    "reasonRows": 141,
+    "chartCopiesExistingReplyOrNarration": 141,
+    "commonSupervisorEnding": 141,
+    "replyRows": 47,
+    "chartSaysAuthored": 47
+  }
+}
