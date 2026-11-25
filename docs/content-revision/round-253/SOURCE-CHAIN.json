@@ -1,0 +1,81 @@
+{
+  "edition": 248,
+  "inputs": "Campaign case files before runtime overlays; imported document SHA-256 and paragraph equality checked against the actual archive. The gap distribution concerns only the 955 missing responses on the R249 fresh-visit route.",
+  "uniqueWordSourcesVerified": 204,
+  "tracks": {
+    "adult": {
+      "missingReplyChoicesWithEvidenceInOriginalTable": 0,
+      "cases": 25,
+      "sessionsInCaseFiles": 274,
+      "preferredDocuments": 68,
+      "documentsWithTables": 27,
+      "documentsWithEmbeddedBreaks": 18,
+      "turns": 2979,
+      "unassignedSourceLines": 51,
+      "choices": 11915,
+      "labelledSpeech": 4776,
+      "labelledObservation": 6605,
+      "blankOrDashReplies": 538,
+      "alternateDocuments": 3,
+      "noExplicitGrade": 912,
+      "directFeedback": 192
+    },
+    "couples": {
+      "missingReplyChoicesWithEvidenceInOriginalTable": 0,
+      "cases": 32,
+      "sessionsInCaseFiles": 290,
+      "preferredDocuments": 64,
+      "documentsWithTables": 67,
+      "documentsWithEmbeddedBreaks": 44,
+      "alternateDocuments": 13,
+      "turns": 2869,
+      "unassignedSourceLines": 0,
+      "choices": 11471,
+      "labelledSpeech": 837,
+      "labelledObservation": 10100,
+      "blankOrDashReplies": 534,
+      "noExplicitGrade": 8021
+    },
+    "child": {
+      "missingReplyChoicesWithEvidenceInOriginalTable": 0,
+      "cases": 28,
+      "sessionsInCaseFiles": 249,
+      "preferredDocuments": 56,
+      "documentsWithTables": 51,
+      "documentsWithEmbeddedBreaks": 26,
+      "turns": 2437,
+      "unassignedSourceLines": 0,
+      "choices": 9748,
+      "labelledSpeech": 1401,
+      "labelledObservation": 8134,
+      "blankOrDashReplies": 213,
+      "noExplicitGrade": 8427,
+      "directFeedback": 50
+    }
+  },
+  "sourcePatternsForRuntimeGaps": {
+    "adult": {
+      "explicit-placeholder": 4,
+      "other-choice-only": 122,
+      "missing-label": 4,
+      "unassigned-client-line": 132,
+      "option-outcome-prose": 132
+    },
+    "couples": {
+      "missing-label": 8,
+      "state-evidence": 283,
+      "option-outcome-prose": 1,
+      "other-choice-only": 138
+    },
+    "child": {
+      "supervisor-block": 47,
+      "state-evidence": 84
+    }
+  },
+  "wordLayout": {
+    "paragraphs": 208378,
+    "tables": 484,
+    "embeddedBreaks": 2770,
+    "embeddedTabs": 0
+  }
+}
