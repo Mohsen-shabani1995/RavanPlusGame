@@ -1,0 +1,98 @@
+{
+  "response_to": "CHATGPT #030-CONSOLIDATED (Director Sign-Off on 8 Divergent Adult Identity Pairs & Continuity Decisions)",
+  "pack_id": "030-PACK-05",
+  "gameEdition": 248,
+  "director_approved_by": "Mohsen Shabani",
+  "director_approval_date": "2026-11-25",
+  "clinicalReleaseAllowed": false,
+  "summary": {
+    "divergent_identity_pairs_resolved": 8,
+    "continuity_decisions_resolved": 2,
+    "rule": "صرف هم‌نامی بین کمپین ۲۴۸ و فصل‌های تفصیلی قبلی هرگز مجوز انتقال یا ترکیب سابقه نیست. در هر ۸ جفت متعارض، روایت کمپین ۲۴۸ مبناست و شخصیت‌های روایت قبلی به‌عنوان پروندهٔ کاملاً مجزا ایزوله می‌شوند.",
+    "clinical_gate_status": "ممنوعیت انتشار بالینی (clinicalReleaseAllowed: false) تا تکمیل اصلاحات کد توسط تیم کدکس/چت‌جی‌پی‌تی و تأیید نهایی تیم بالینی و حقوقی پابرجاست."
+  },
+  "identity_decisions": [
+    {
+      "case_id": "AD-18",
+      "name": "لاله",
+      "campaign_source": "F261 (بازگشت به کلاس پس از از دست دادن همسر)",
+      "earlier_id": "P5-NEW-02 (افسردگی با پاسخ محدود به درمان)",
+      "director_decision": "separate_identities_strictly",
+      "implementation_rule": "جداسازی کامل هویت و عدم انتقال سابقه بین F261 و P5-NEW-02؛ کمپین ۲۴۸ مبنا است."
+    },
+    {
+      "case_id": "AD-19",
+      "name": "نازنین",
+      "campaign_source": "F068 (افکار ترسناک ناخواسته پس از زایمان)",
+      "earlier_id": "P6-NEW-01 (نگرانی همراه دیابت)",
+      "director_decision": "separate_identities_strictly",
+      "implementation_rule": "نگهداری به‌عنوان دو شخصیت کاملاً مجزا بدون ترکیب تاریخچه."
+    },
+    {
+      "case_id": "AD-20",
+      "name": "بهرام",
+      "campaign_source": "F092 (مهندس ناظر ساختمان، بی‌خوابی مزمن، همسر زنده و حامی)",
+      "earlier_id": "P6-NEW-02 (سوگ ۴ ماه پس از فوت همسر)",
+      "director_decision": "separate_identities_strictly",
+      "implementation_rule": "ممنوعیت کامل ترکیب تاریخچه؛ روایت کمپین ۲۴۸ (همسر زنده، مهندس ناظر) مبنای قطعی است."
+    },
+    {
+      "case_id": "AD-21",
+      "name": "سروش",
+      "campaign_source": "F064 (انتقال داخلی و احساس فهمیده‌نشدن در درمان‌های قبلی)",
+      "earlier_id": "P7-NEW-01 (سیر خلق، کاهش نیاز به خواب و همکاری تخصصی)",
+      "director_decision": "separate_identities_strictly",
+      "implementation_rule": "جداسازی کامل هویت و سابقه؛ نوبت‌های بازی بر اساس F064 است."
+    },
+    {
+      "case_id": "AD-22",
+      "name": "مهسا",
+      "campaign_source": "F075 (دغدغهٔ خوردن و محرمانگی)",
+      "earlier_id": "P8-NEW-01 (افت خلق پس از بیکاری)",
+      "director_decision": "separate_identities_strictly",
+      "implementation_rule": "جداسازی کامل دو پرونده بدون اشتراک سابقه."
+    },
+    {
+      "case_id": "AD-23",
+      "name": "امیررضا",
+      "campaign_source": "F188 (مصرف الکل و تعارض با همسر)",
+      "earlier_id": "P9-NEW-01 (الگوی اجتنابی پایدار)",
+      "director_decision": "separate_identities_strictly",
+      "implementation_rule": "جداسازی کامل دو پرونده؛ مصرف الکل و خانواده در F188 مبناست."
+    },
+    {
+      "case_id": "AD-24",
+      "name": "پویان",
+      "campaign_source": "F136 (دوره‌های تغییر انرژی و خواب)",
+      "earlier_id": "P10-NEW-01 (الگوی مرزی احتمالی)",
+      "director_decision": "separate_identities_strictly",
+      "implementation_rule": "جداسازی کامل دو پرونده بدون ادغام تشخیص یا سابقه."
+    },
+    {
+      "case_id": "AD-25",
+      "name": "الهام",
+      "campaign_source": "F094 (تنش رابطه‌ای و ترس از کنار گذاشته شدن)",
+      "earlier_id": "P11-NEW-01 (پانیک/اجتناب در مترو)",
+      "director_decision": "separate_identities_strictly",
+      "implementation_rule": "جداسازی کامل دو پرونده."
+    }
+  ],
+  "continuity_decisions": [
+    {
+      "case_id": "AD-02",
+      "name": "آرش",
+      "campaign_source": "F217 (پایان کمپین در هفته ۸)",
+      "earlier_id": "CASE-P1-02-ARASH (دیدارهای ۹ به بعد در فصل ۳ و ۴)",
+      "director_decision": "mark_post_week8_as_separate_followup",
+      "implementation_rule": "کمپین اصلی در هفته ۸ بسته شود و دیدارهای ۹ به بعد در فصل‌های تفصیلی به‌عنوان پیگیری جداگانه علامت‌گذاری شوند."
+    },
+    {
+      "case_id": "AD-11",
+      "name": "نیما",
+      "campaign_source": "F124",
+      "earlier_id": "P3-REF-01",
+      "director_decision": "show_documented_referral_with_id_and_date",
+      "implementation_rule": "تماس/نامهٔ ارجاع درمانگر قبلی با شناسه و تاریخ مشخص در پنل ورود نمایش داده شود و سابقهٔ مستند از گفتهٔ خود مراجع تفکیک گردد."
+    }
+  ]
+}

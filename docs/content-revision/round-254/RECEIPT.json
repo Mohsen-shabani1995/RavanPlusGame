@@ -1,0 +1,54 @@
+{
+  "edition": 248,
+  "files": [
+    {
+      "name": "030-PACK-01-COUNTER-CLEANUP-CP31-AD21.json",
+      "bytes": 335088,
+      "sha256": "208d4f638522c2988ca62bef01917469c6fac85f687d2f37d17aa5756940b04c"
+    },
+    {
+      "name": "030-PACK-02-CP14-AND-CP19-STANDARDIZED.json",
+      "bytes": 674703,
+      "sha256": "353e35bde81f36486db4c793dcac29534f3d7aa45cd23be1a97f282fbac0c777"
+    },
+    {
+      "name": "030-PACK-03-AD23-CH09-AD20-CH16.json",
+      "bytes": 878269,
+      "sha256": "4a926efe9f0eb7e6bef909aa93cc3a781c8e4e6b97d04ca7489bf789e648a70f"
+    },
+    {
+      "name": "030-PACK-04-REMAINING-14-CASES-AND-AD05.json",
+      "bytes": 74737,
+      "sha256": "051821338cf3624616fea232119f5b21553b94c5155ec1f431017e5ce4a16087"
+    },
+    {
+      "name": "030-PACK-05-DIRECTOR-IDENTITY-DECISIONS.json",
+      "bytes": 5612,
+      "sha256": "7e2efb0fb4bda168b53fe5e46e772864cb890f23c308ecab7ac909582c843867"
+    }
+  ],
+  "uniqueReplyIdsSourceAndChoiceExact": 955,
+  "uniqueSupervisionIdsSourceAndChoiceExact": 148,
+  "counterLocationsExact": 284,
+  "identitySourceAndEarlierIdsExact": 8,
+  "numberOfContinuityDirectives": 2,
+  "soroushClaimedLineOutsideCitedTurn": 33,
+  "largestReplyPatternAfterMaskingParenthesizedOptionQuote": {
+    "CP-31": {
+      "rows": 90,
+      "distinct": 3,
+      "largest": 33
+    },
+    "CP-14": {
+      "rows": 192,
+      "distinct": 4,
+      "largest": 158
+    },
+    "CP-19": {
+      "rows": 138,
+      "distinct": 4,
+      "largest": 131
+    }
+  },
+  "clinicalReleaseAllowed": false
+}
