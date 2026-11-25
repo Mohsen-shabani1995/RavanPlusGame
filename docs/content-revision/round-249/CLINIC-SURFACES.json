@@ -1,0 +1,2624 @@
+{
+  "reviewVersion": 248,
+  "scope": "The two avatar variants and every scheduled visit in all three campaign tracks. Empty-room art is a deliberate fallback. An existing file does not verify a character likeness or the presence of every speaker. Intake key counts describe structured fields, not the complete narrative history or a medical requirement.",
+  "counts": {
+    "adult": {
+      "chapters": 12,
+      "cases": 25,
+      "sessions": 274,
+      "emptyRoomSessions": 108,
+      "onlyEmptyRoomCases": 9,
+      "noProfileLine": 0,
+      "genericIntake": 0,
+      "explicitSourceDates": 30,
+      "calendarDifferences": 19,
+      "admissionKeys": {
+        "age": 25,
+        "brief": 25,
+        "occupation": 25,
+        "source": 25,
+        "via": 25,
+        "arrivalWeekInChapter": 6
+      }
+    },
+    "couples": {
+      "chapters": 14,
+      "cases": 32,
+      "sessions": 290,
+      "emptyRoomSessions": 256,
+      "onlyEmptyRoomCases": 26,
+      "noProfileLine": 5,
+      "genericIntake": 31,
+      "explicitSourceDates": 0,
+      "calendarDifferences": 0,
+      "admissionKeys": {
+        "brief": 32,
+        "profile": 27,
+        "source": 32,
+        "via": 1
+      }
+    },
+    "child": {
+      "chapters": 14,
+      "cases": 28,
+      "sessions": 249,
+      "emptyRoomSessions": 229,
+      "onlyEmptyRoomCases": 24,
+      "noProfileLine": 0,
+      "genericIntake": 25,
+      "explicitSourceDates": 0,
+      "calendarDifferences": 0,
+      "admissionKeys": {
+        "age": 28,
+        "brief": 28,
+        "profile": 1,
+        "source": 28,
+        "via": 3
+      }
+    }
+  },
+  "distinctAssetPaths": 41,
+  "cases": [
+    {
+      "id": "AD-01",
+      "title": "نیلوفر",
+      "admissionKeys": [
+        "age",
+        "brief",
+        "occupation",
+        "source",
+        "via"
+      ],
+      "noProfileLine": false,
+      "source": "F215",
+      "via": "self_referral",
+      "roomByVisit": {
+        "../visuals/clinical-session-clean-player-woman-v1.png": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "../visuals/clinical-session-clean-player-man-v1.png": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "explicitDates": [
+        {
+          "session": "AD-01-S01",
+          "sourceChapter": 1,
+          "sourceWeekInChapter": 1,
+          "calendarWeek": 1,
+          "sourceWeek": 1
+        },
+        {
+          "session": "AD-01-S02",
+          "sourceChapter": 1,
+          "sourceWeekInChapter": 2,
+          "calendarWeek": 2,
+          "sourceWeek": 2
+        },
+        {
+          "session": "AD-01-S03",
+          "sourceChapter": 1,
+          "sourceWeekInChapter": 3,
+          "calendarWeek": 3,
+          "sourceWeek": 3
+        },
+        {
+          "session": "AD-01-S04",
+          "sourceChapter": 1,
+          "sourceWeekInChapter": 4,
+          "calendarWeek": 4,
+          "sourceWeek": 4
+        },
+        {
+          "session": "AD-01-S05",
+          "sourceChapter": 2,
+          "sourceWeekInChapter": 1,
+          "calendarWeek": 5,
+          "sourceWeek": 5
+        },
+        {
+          "session": "AD-01-S06",
+          "sourceChapter": 2,
+          "sourceWeekInChapter": 2,
+          "calendarWeek": 6,
+          "sourceWeek": 6
+        },
+        {
+          "session": "AD-01-S07",
+          "sourceChapter": 2,
+          "sourceWeekInChapter": 3,
+          "calendarWeek": 7,
+          "sourceWeek": 7
+        }
+      ]
+    },
+    {
+      "id": "AD-02",
+      "title": "آرش",
+      "admissionKeys": [
+        "age",
+        "brief",
+        "occupation",
+        "source",
+        "via"
+      ],
+      "noProfileLine": false,
+      "source": "F217",
+      "via": "family_encouraged",
+      "roomByVisit": {
+        "../visuals/phase1-arash-session-states-v1.png": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "explicitDates": [
+        {
+          "session": "AD-02-S02",
+          "sourceChapter": 1,
+          "sourceWeekInChapter": 2,
+          "calendarWeek": 3,
+          "sourceWeek": 2
+        },
+        {
+          "session": "AD-02-S03",
+          "sourceChapter": 2,
+          "sourceWeekInChapter": 1,
+          "calendarWeek": 4,
+          "sourceWeek": 5
+        },
+        {
+          "session": "AD-02-S04",
+          "sourceChapter": 2,
+          "sourceWeekInChapter": 2,
+          "calendarWeek": 5,
+          "sourceWeek": 6
+        },
+        {
+          "session": "AD-02-S05",
+          "sourceChapter": 3,
+          "sourceWeekInChapter": 1,
+          "calendarWeek": 6,
+          "sourceWeek": 9
+        },
+        {
+          "session": "AD-02-S06",
+          "sourceChapter": 3,
+          "sourceWeekInChapter": 2,
+          "calendarWeek": 7,
+          "sourceWeek": 10
+        },
+        {
+          "session": "AD-02-S07",
+          "sourceChapter": 4,
+          "sourceWeekInChapter": 1,
+          "calendarWeek": 8,
+          "sourceWeek": 13
+        },
+        {
+          "session": "AD-02-S08",
+          "sourceChapter": 4,
+          "sourceWeekInChapter": 2,
+          "calendarWeek": 9,
+          "sourceWeek": 14
+        }
+      ]
+    },
+    {
+      "id": "AD-03",
+      "title": "رها",
+      "admissionKeys": [
+        "age",
+        "brief",
+        "occupation",
+        "source",
+        "via"
+      ],
+      "noProfileLine": false,
+      "source": "F220",
+      "via": "self_referral",
+      "roomByVisit": {
+        "../visuals/phase1-raha-therapy-room-v1.png": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "explicitDates": [
+        {
+          "session": "AD-03-S02",
+          "sourceChapter": 1,
+          "sourceWeekInChapter": 2,
+          "calendarWeek": 4,
+          "sourceWeek": 2
+        },
+        {
+          "session": "AD-03-S03",
+          "sourceChapter": 2,
+          "sourceWeekInChapter": 1,
+          "calendarWeek": 5,
+          "sourceWeek": 5
+        },
+        {
+          "session": "AD-03-S04",
+          "sourceChapter": 2,
+          "sourceWeekInChapter": 2,
+          "calendarWeek": 6,
+          "sourceWeek": 6
+        },
+        {
+          "session": "AD-03-S05",
+          "sourceChapter": 3,
+          "sourceWeekInChapter": 1,
+          "calendarWeek": 7,
+          "sourceWeek": 9
+        },
+        {
+          "session": "AD-03-S06",
+          "sourceChapter": 3,
+          "sourceWeekInChapter": 2,
+          "calendarWeek": 8,
+          "sourceWeek": 10
+        },
+        {
+          "session": "AD-03-S07",
+          "sourceChapter": 4,
+          "sourceWeekInChapter": 1,
+          "calendarWeek": 9,
+          "sourceWeek": 13
+        },
+        {
+          "session": "AD-03-S08",
+          "sourceChapter": 4,
+          "sourceWeekInChapter": 2,
+          "calendarWeek": 10,
+          "sourceWeek": 14
+        }
+      ]
+    },
+    {
+      "id": "AD-04",
+      "title": "کیان",
+      "admissionKeys": [
+        "age",
+        "brief",
+        "occupation",
+        "source",
+        "via"
+      ],
+      "noProfileLine": false,
+      "source": "F121",
+      "via": "medical_referral",
+      "roomByVisit": {
+        "../visuals/phase1-kian-therapy-room-v1.png": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "explicitDates": [
+        {
+          "session": "AD-04-S02",
+          "sourceChapter": 1,
+          "sourceWeekInChapter": 2,
+          "calendarWeek": 5,
+          "sourceWeek": 2
+        },
+        {
+          "session": "AD-04-S03",
+          "sourceChapter": 2,
+          "sourceWeekInChapter": 1,
+          "calendarWeek": 6,
+          "sourceWeek": 5
+        },
+        {
+          "session": "AD-04-S04",
+          "sourceChapter": 2,
+          "sourceWeekInChapter": 2,
+          "calendarWeek": 7,
+          "sourceWeek": 6
+        },
+        {
+          "session": "AD-04-S05",
+          "sourceChapter": 3,
+          "sourceWeekInChapter": 1,
+          "calendarWeek": 8,
+          "sourceWeek": 9
+        },
+        {
+          "session": "AD-04-S06",
+          "sourceChapter": 3,
+          "sourceWeekInChapter": 2,
+          "calendarWeek": 9,
+          "sourceWeek": 10
+        },
+        {
+          "session": "AD-04-S07",
+          "sourceChapter": 4,
+          "sourceWeekInChapter": 1,
+          "calendarWeek": 10,
+          "sourceWeek": 13
+        }
+      ]
+    },
+    {
+      "id": "AD-05",
+      "title": "مهتاب",
+      "admissionKeys": [
+        "age",
+        "brief",
+        "occupation",
+        "source",
+        "via"
+      ],
+      "noProfileLine": false,
+      "source": "F130",
+      "via": "self_referral",
+      "roomByVisit": {
+        "../visuals/phase1-mahtab-therapy-room-v1.png": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "explicitDates": [
+        {
+          "session": "AD-05-S02",
+          "sourceChapter": 1,
+          "sourceWeekInChapter": 2,
+          "calendarWeek": 5,
+          "sourceWeek": 2
+        }
+      ]
+    },
+    {
+      "id": "AD-06",
+      "title": "روژان",
+      "admissionKeys": [
+        "age",
+        "arrivalWeekInChapter",
+        "brief",
+        "occupation",
+        "source",
+        "via"
+      ],
+      "noProfileLine": false,
+      "source": "F085",
+      "via": "self_referral",
+      "roomByVisit": {
+        "../visuals/phase2-rozhan-therapy-room-v1.png": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "AD-07",
+      "title": "فرهاد",
+      "admissionKeys": [
+        "age",
+        "arrivalWeekInChapter",
+        "brief",
+        "occupation",
+        "source",
+        "via"
+      ],
+      "noProfileLine": false,
+      "source": "F093",
+      "via": "self_referral",
+      "roomByVisit": {
+        "../visuals/phase2-farhad-therapy-room-v3.png": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "AD-08",
+      "title": "شیوا",
+      "admissionKeys": [
+        "age",
+        "arrivalWeekInChapter",
+        "brief",
+        "occupation",
+        "source",
+        "via"
+      ],
+      "noProfileLine": false,
+      "source": "F099",
+      "via": "self_referral",
+      "roomByVisit": {
+        "../visuals/phase2-shiva-therapy-room-v3.png": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "AD-09",
+      "title": "کامران",
+      "admissionKeys": [
+        "age",
+        "arrivalWeekInChapter",
+        "brief",
+        "occupation",
+        "source",
+        "via"
+      ],
+      "noProfileLine": false,
+      "source": "F073",
+      "via": "self_referral",
+      "roomByVisit": {
+        "../visuals/phase2-kamran-therapy-room-v3.png": [
+          1,
+          2
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "AD-10",
+      "title": "مهین",
+      "admissionKeys": [
+        "age",
+        "arrivalWeekInChapter",
+        "brief",
+        "occupation",
+        "source",
+        "via"
+      ],
+      "noProfileLine": false,
+      "source": "F078",
+      "via": "family_encouraged",
+      "roomByVisit": {
+        "../visuals/phase2-mahin-therapy-room-v1.png": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "AD-11",
+      "title": "نیما",
+      "admissionKeys": [
+        "age",
+        "arrivalWeekInChapter",
+        "brief",
+        "occupation",
+        "source",
+        "via"
+      ],
+      "noProfileLine": false,
+      "source": "F124",
+      "via": "internal_transfer",
+      "roomByVisit": {
+        "../visuals/phase3-nima-therapy-room-v1.png": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "explicitDates": [
+        {
+          "session": "AD-11-S02",
+          "sourceChapter": 3,
+          "sourceWeekInChapter": 3,
+          "calendarWeek": 11,
+          "sourceWeek": 11
+        },
+        {
+          "session": "AD-11-S03",
+          "sourceChapter": 3,
+          "sourceWeekInChapter": 4,
+          "calendarWeek": 12,
+          "sourceWeek": 12
+        }
+      ]
+    },
+    {
+      "id": "AD-12",
+      "title": "پریسا",
+      "admissionKeys": [
+        "age",
+        "brief",
+        "occupation",
+        "source",
+        "via"
+      ],
+      "noProfileLine": false,
+      "source": "F096",
+      "via": "medical_referral",
+      "roomByVisit": {
+        "../visuals/phase3-parisa-therapy-room-v2.png": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "AD-13",
+      "title": "سامان",
+      "admissionKeys": [
+        "age",
+        "brief",
+        "occupation",
+        "source",
+        "via"
+      ],
+      "noProfileLine": false,
+      "source": "F259",
+      "via": "self_referral",
+      "roomByVisit": {
+        "../visuals/phase3-saman-therapy-room-v1.png": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "AD-14",
+      "title": "نگار",
+      "admissionKeys": [
+        "age",
+        "brief",
+        "occupation",
+        "source",
+        "via"
+      ],
+      "noProfileLine": false,
+      "source": "F080",
+      "via": "medical_referral",
+      "roomByVisit": {
+        "../visuals/phase3-negar-therapy-room-v2.png": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "AD-15",
+      "title": "حمید",
+      "admissionKeys": [
+        "age",
+        "brief",
+        "occupation",
+        "source",
+        "via"
+      ],
+      "noProfileLine": false,
+      "source": "F083",
+      "via": "medical_referral",
+      "roomByVisit": {
+        "../visuals/phase4-hamid-therapy-room-v1.png": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "AD-16",
+      "title": "مریم",
+      "admissionKeys": [
+        "age",
+        "brief",
+        "occupation",
+        "source",
+        "via"
+      ],
+      "noProfileLine": false,
+      "source": "F108",
+      "via": "self_referral",
+      "roomByVisit": {
+        "../visuals/phase4-maryam-therapy-room-v1.png": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "AD-17",
+      "title": "کیارش",
+      "admissionKeys": [
+        "age",
+        "brief",
+        "occupation",
+        "source",
+        "via"
+      ],
+      "noProfileLine": false,
+      "source": "F067",
+      "via": "medical_referral",
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "AD-18",
+      "title": "لاله",
+      "admissionKeys": [
+        "age",
+        "brief",
+        "occupation",
+        "source",
+        "via"
+      ],
+      "noProfileLine": false,
+      "source": "F261",
+      "via": "family_encouraged",
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "AD-19",
+      "title": "نازنین",
+      "admissionKeys": [
+        "age",
+        "brief",
+        "occupation",
+        "source",
+        "via"
+      ],
+      "noProfileLine": false,
+      "source": "F068",
+      "via": "self_referral",
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "AD-20",
+      "title": "بهرام",
+      "admissionKeys": [
+        "age",
+        "brief",
+        "occupation",
+        "source",
+        "via"
+      ],
+      "noProfileLine": false,
+      "source": "F092",
+      "via": "medical_referral",
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "AD-21",
+      "title": "سروش",
+      "admissionKeys": [
+        "age",
+        "brief",
+        "occupation",
+        "source",
+        "via"
+      ],
+      "noProfileLine": false,
+      "source": "F064",
+      "via": "internal_transfer",
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "AD-22",
+      "title": "مهسا",
+      "admissionKeys": [
+        "age",
+        "brief",
+        "occupation",
+        "source",
+        "via"
+      ],
+      "noProfileLine": false,
+      "source": "F075",
+      "via": "self_referral",
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "AD-23",
+      "title": "امیررضا",
+      "admissionKeys": [
+        "age",
+        "brief",
+        "occupation",
+        "source",
+        "via"
+      ],
+      "noProfileLine": false,
+      "source": "F188",
+      "via": "family_encouraged",
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "AD-24",
+      "title": "پویان",
+      "admissionKeys": [
+        "age",
+        "brief",
+        "occupation",
+        "source",
+        "via"
+      ],
+      "noProfileLine": false,
+      "source": "F136",
+      "via": "medical_referral",
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "AD-25",
+      "title": "الهام",
+      "admissionKeys": [
+        "age",
+        "brief",
+        "occupation",
+        "source",
+        "via"
+      ],
+      "noProfileLine": false,
+      "source": "F094",
+      "via": "self_referral",
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CP-01",
+      "title": "آرش و نگار",
+      "admissionKeys": [
+        "brief",
+        "profile",
+        "source",
+        "via"
+      ],
+      "noProfileLine": false,
+      "source": "F204",
+      "via": "self_referral",
+      "roomByVisit": {
+        "../campaign-art/rooms/CP-01.jpg": [
+          1,
+          2,
+          3
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CP-02",
+      "title": "سارا و کیان",
+      "admissionKeys": [
+        "brief",
+        "source"
+      ],
+      "noProfileLine": true,
+      "source": "F202",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/CP-02.jpg": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CP-03",
+      "title": "امیرحسین و نگین",
+      "admissionKeys": [
+        "brief",
+        "source"
+      ],
+      "noProfileLine": true,
+      "source": "F227",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/CP-03.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CP-04",
+      "title": "فرهاد و بهاره",
+      "admissionKeys": [
+        "brief",
+        "source"
+      ],
+      "noProfileLine": true,
+      "source": "F221",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/CP-04.jpg": [
+          1,
+          4,
+          5,
+          6
+        ],
+        "../campaign-art/rooms/CP-04-farhad.jpg": [
+          2
+        ],
+        "../campaign-art/rooms/CP-04-bahareh.jpg": [
+          3
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CP-05",
+      "title": "مهرداد و الهام",
+      "admissionKeys": [
+        "brief",
+        "profile",
+        "source"
+      ],
+      "noProfileLine": false,
+      "source": "F203",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/CP-05.jpg": [
+          1,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "../campaign-art/rooms/CP-05-mehrdad.jpg": [
+          2
+        ],
+        "../campaign-art/rooms/CP-05-elham.jpg": [
+          3
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CP-06",
+      "title": "شهاب و غزل",
+      "admissionKeys": [
+        "brief",
+        "profile",
+        "source"
+      ],
+      "noProfileLine": false,
+      "source": "F229",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/CP-06.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CP-07",
+      "title": "پدرام و سپیده",
+      "admissionKeys": [
+        "brief",
+        "profile",
+        "source"
+      ],
+      "noProfileLine": false,
+      "source": "F235",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CP-08",
+      "title": "نیما و پریا",
+      "admissionKeys": [
+        "brief",
+        "profile",
+        "source"
+      ],
+      "noProfileLine": false,
+      "source": "F246",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CP-09",
+      "title": "کامران و لاله",
+      "admissionKeys": [
+        "brief",
+        "profile",
+        "source"
+      ],
+      "noProfileLine": false,
+      "source": "F249",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CP-10",
+      "title": "سهیل و مریم",
+      "admissionKeys": [
+        "brief",
+        "profile",
+        "source"
+      ],
+      "noProfileLine": false,
+      "source": "F196",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CP-11",
+      "title": "امیر و شیوا",
+      "admissionKeys": [
+        "brief",
+        "profile",
+        "source"
+      ],
+      "noProfileLine": false,
+      "source": "F224",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CP-12",
+      "title": "فرشاد و سحر",
+      "admissionKeys": [
+        "brief",
+        "profile",
+        "source"
+      ],
+      "noProfileLine": false,
+      "source": "F183",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CP-13",
+      "title": "آرمان و دنیا",
+      "admissionKeys": [
+        "brief",
+        "profile",
+        "source"
+      ],
+      "noProfileLine": false,
+      "source": "F168",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CP-14",
+      "title": "حسین و مونا",
+      "admissionKeys": [
+        "brief",
+        "profile",
+        "source"
+      ],
+      "noProfileLine": false,
+      "source": "F250",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CP-15",
+      "title": "پارسا و هستی",
+      "admissionKeys": [
+        "brief",
+        "profile",
+        "source"
+      ],
+      "noProfileLine": false,
+      "source": "F211",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CP-16",
+      "title": "مهران و آزاده",
+      "admissionKeys": [
+        "brief",
+        "profile",
+        "source"
+      ],
+      "noProfileLine": false,
+      "source": "F232",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CP-17",
+      "title": "سینا و پگاه",
+      "admissionKeys": [
+        "brief",
+        "profile",
+        "source"
+      ],
+      "noProfileLine": false,
+      "source": "F239",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CP-18",
+      "title": "احسان و ترانه",
+      "admissionKeys": [
+        "brief",
+        "profile",
+        "source"
+      ],
+      "noProfileLine": false,
+      "source": "F255",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CP-19",
+      "title": "شروین و مهسا",
+      "admissionKeys": [
+        "brief",
+        "profile",
+        "source"
+      ],
+      "noProfileLine": false,
+      "source": "F218",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CP-20",
+      "title": "کاوه و آیدا",
+      "admissionKeys": [
+        "brief",
+        "profile",
+        "source"
+      ],
+      "noProfileLine": false,
+      "source": "F223",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CP-21",
+      "title": "محمود و لیلا",
+      "admissionKeys": [
+        "brief",
+        "profile",
+        "source"
+      ],
+      "noProfileLine": false,
+      "source": "F230",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CP-22",
+      "title": "دانیال و هستی",
+      "admissionKeys": [
+        "brief",
+        "profile",
+        "source"
+      ],
+      "noProfileLine": false,
+      "source": "F190",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CP-23",
+      "title": "رضا و مهناز",
+      "admissionKeys": [
+        "brief",
+        "profile",
+        "source"
+      ],
+      "noProfileLine": false,
+      "source": "F237",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CP-24",
+      "title": "سیاوش و نرگس",
+      "admissionKeys": [
+        "brief",
+        "source"
+      ],
+      "noProfileLine": true,
+      "source": "F178",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CP-25",
+      "title": "بهنام و سپیده",
+      "admissionKeys": [
+        "brief",
+        "profile",
+        "source"
+      ],
+      "noProfileLine": false,
+      "source": "F139",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CP-26",
+      "title": "رامین",
+      "admissionKeys": [
+        "brief",
+        "profile",
+        "source"
+      ],
+      "noProfileLine": false,
+      "source": "F173",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CP-27",
+      "title": "سمیرا",
+      "admissionKeys": [
+        "brief",
+        "source"
+      ],
+      "noProfileLine": true,
+      "source": "F184",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CP-28",
+      "title": "فرشید و یاسمن",
+      "admissionKeys": [
+        "brief",
+        "profile",
+        "source"
+      ],
+      "noProfileLine": false,
+      "source": "F153",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CP-29",
+      "title": "فرید و نازنین",
+      "admissionKeys": [
+        "brief",
+        "profile",
+        "source"
+      ],
+      "noProfileLine": false,
+      "source": "F134",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CP-30",
+      "title": "سامان و گلناز",
+      "admissionKeys": [
+        "brief",
+        "profile",
+        "source"
+      ],
+      "noProfileLine": false,
+      "source": "F214",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CP-31",
+      "title": "مهشید",
+      "admissionKeys": [
+        "brief",
+        "profile",
+        "source"
+      ],
+      "noProfileLine": false,
+      "source": "F129",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CP-32",
+      "title": "پیام",
+      "admissionKeys": [
+        "brief",
+        "profile",
+        "source"
+      ],
+      "noProfileLine": false,
+      "source": "F160",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CH-01",
+      "title": "رایان",
+      "admissionKeys": [
+        "age",
+        "brief",
+        "profile",
+        "source"
+      ],
+      "noProfileLine": false,
+      "source": "F107",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/CH-01-parent.jpg": [
+          1,
+          3
+        ],
+        "../campaign-art/rooms/CH-01-child.jpg": [
+          2
+        ],
+        "../campaign-art/rooms/CH-01-joint.jpg": [
+          4
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CH-02",
+      "title": "آرتین",
+      "admissionKeys": [
+        "age",
+        "brief",
+        "source"
+      ],
+      "noProfileLine": false,
+      "source": "F182",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/CH-02-parents.jpg": [
+          1,
+          2,
+          4
+        ],
+        "../campaign-art/rooms/CH-02-child.jpg": [
+          3
+        ],
+        "../campaign-art/rooms/CH-02-joint.jpg": [
+          5
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CH-03",
+      "title": "باران",
+      "admissionKeys": [
+        "age",
+        "brief",
+        "source"
+      ],
+      "noProfileLine": false,
+      "source": "F142",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/CH-03-parents.jpg": [
+          1,
+          2
+        ],
+        "../campaign-art/rooms/CH-03-joint.jpg": [
+          3,
+          4,
+          5
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CH-04",
+      "title": "کیان",
+      "admissionKeys": [
+        "age",
+        "brief",
+        "source"
+      ],
+      "noProfileLine": false,
+      "source": "F122",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/CH-04-parent.jpg": [
+          1,
+          3
+        ],
+        "../campaign-art/rooms/CH-04-child.jpg": [
+          2,
+          4
+        ],
+        "../campaign-art/rooms/CH-04-joint.jpg": [
+          5,
+          6
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CH-05",
+      "title": "هلیا",
+      "admissionKeys": [
+        "age",
+        "brief",
+        "source"
+      ],
+      "noProfileLine": false,
+      "source": "F162",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CH-06",
+      "title": "طاها",
+      "admissionKeys": [
+        "age",
+        "brief",
+        "source"
+      ],
+      "noProfileLine": false,
+      "source": "F149",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CH-07",
+      "title": "بردیا",
+      "admissionKeys": [
+        "age",
+        "brief",
+        "source"
+      ],
+      "noProfileLine": false,
+      "source": "F176",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CH-08",
+      "title": "آوا",
+      "admissionKeys": [
+        "age",
+        "brief",
+        "source"
+      ],
+      "noProfileLine": false,
+      "source": "F115",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CH-09",
+      "title": "ماهان",
+      "admissionKeys": [
+        "age",
+        "brief",
+        "source"
+      ],
+      "noProfileLine": false,
+      "source": "F110",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CH-10",
+      "title": "پارسا",
+      "admissionKeys": [
+        "age",
+        "brief",
+        "source"
+      ],
+      "noProfileLine": false,
+      "source": "F161",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CH-11",
+      "title": "دانیال",
+      "admissionKeys": [
+        "age",
+        "brief",
+        "source"
+      ],
+      "noProfileLine": false,
+      "source": "F154",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CH-12",
+      "title": "یاسمن",
+      "admissionKeys": [
+        "age",
+        "brief",
+        "source"
+      ],
+      "noProfileLine": false,
+      "source": "F177",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CH-13",
+      "title": "سروش",
+      "admissionKeys": [
+        "age",
+        "brief",
+        "source"
+      ],
+      "noProfileLine": false,
+      "source": "F170",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CH-14",
+      "title": "امیرعلی",
+      "admissionKeys": [
+        "age",
+        "brief",
+        "source"
+      ],
+      "noProfileLine": false,
+      "source": "F150",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CH-15",
+      "title": "پویا",
+      "admissionKeys": [
+        "age",
+        "brief",
+        "source"
+      ],
+      "noProfileLine": false,
+      "source": "F163",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CH-16",
+      "title": "ترنم",
+      "admissionKeys": [
+        "age",
+        "brief",
+        "source"
+      ],
+      "noProfileLine": false,
+      "source": "F159",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CH-17",
+      "title": "سوگند",
+      "admissionKeys": [
+        "age",
+        "brief",
+        "source",
+        "via"
+      ],
+      "noProfileLine": false,
+      "source": "F181",
+      "via": "medical_referral",
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CH-18",
+      "title": "مانی",
+      "admissionKeys": [
+        "age",
+        "brief",
+        "source"
+      ],
+      "noProfileLine": false,
+      "source": "F192",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CH-19",
+      "title": "آرشام",
+      "admissionKeys": [
+        "age",
+        "brief",
+        "source"
+      ],
+      "noProfileLine": false,
+      "source": "F144",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CH-20",
+      "title": "مهتاب",
+      "admissionKeys": [
+        "age",
+        "brief",
+        "source"
+      ],
+      "noProfileLine": false,
+      "source": "F185",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CH-21",
+      "title": "کیانا",
+      "admissionKeys": [
+        "age",
+        "brief",
+        "source"
+      ],
+      "noProfileLine": false,
+      "source": "F169",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CH-22",
+      "title": "امیررضا",
+      "admissionKeys": [
+        "age",
+        "brief",
+        "source"
+      ],
+      "noProfileLine": false,
+      "source": "F197",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CH-23",
+      "title": "سینا",
+      "admissionKeys": [
+        "age",
+        "brief",
+        "source",
+        "via"
+      ],
+      "noProfileLine": false,
+      "source": "F151",
+      "via": "school_referral",
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CH-24",
+      "title": "ستایش",
+      "admissionKeys": [
+        "age",
+        "brief",
+        "source",
+        "via"
+      ],
+      "noProfileLine": false,
+      "source": "F097",
+      "via": "school_referral",
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CH-25",
+      "title": "شاهین",
+      "admissionKeys": [
+        "age",
+        "brief",
+        "source"
+      ],
+      "noProfileLine": false,
+      "source": "F179",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CH-26",
+      "title": "رادین",
+      "admissionKeys": [
+        "age",
+        "brief",
+        "source"
+      ],
+      "noProfileLine": false,
+      "source": "F140",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CH-27",
+      "title": "نگار",
+      "admissionKeys": [
+        "age",
+        "brief",
+        "source"
+      ],
+      "noProfileLine": false,
+      "source": "F135",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "explicitDates": []
+    },
+    {
+      "id": "CH-28",
+      "title": "سپهر",
+      "admissionKeys": [
+        "age",
+        "brief",
+        "source"
+      ],
+      "noProfileLine": false,
+      "source": "F072",
+      "via": null,
+      "roomByVisit": {
+        "../campaign-art/rooms/empty.jpg": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "explicitDates": []
+    }
+  ]
+}

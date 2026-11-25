@@ -1,0 +1,3793 @@
+{
+  "version": 248,
+  "total": 955,
+  "originalSources": "Assigned canonical F-number/paragraph ranges. Interpreter outputs, file layout, another branch or similar text in an alternate version do not establish the response selected here.",
+  "definitions": {
+    "explicit-placeholder": "The source prints a dash. Preserve deliberate silence or seek author approval for an observable pause.",
+    "unassigned-client-line": "The source has a spoken line after the choice list without a branch label. Preserve it once per turn; a human must decide which choice it can follow. Distinct labeled outcome rows also exist.",
+    "option-outcome-prose": "The source labels explanatory outcomes by option. Read these as evidence for writing an appropriate response. A summary of a feeling is not a direct quote.",
+    "state-evidence": "The corresponding row records internal variables, sometimes with an editorial summary. A number or state change does not tell us what a person said.",
+    "supervisor-block": "A block for the selected option explains a supervisor assessment. Other choices have a separate reaction section.",
+    "other-choice-only": "An explicit reaction section refers to another choice. Its line is cited to prevent cross-branch borrowing.",
+    "missing-label": "The expected label is absent from the response list, or an existing label is repeated. Cite the entire assigned span before considering a new draft."
+  },
+  "counts": {
+    "explicit-placeholder": 4,
+    "other-choice-only": 260,
+    "missing-label": 12,
+    "unassigned-client-line": 132,
+    "option-outcome-prose": 133,
+    "state-evidence": 367,
+    "supervisor-block": 47
+  },
+  "confirmedDirectRecoveries": 0,
+  "cases": [
+    {
+      "id": "AD-01",
+      "missing": 4,
+      "items": [
+        {
+          "turn": "AD-01-S03-T07",
+          "source": "F215:753-773",
+          "choices": "C",
+          "classification": "explicit-placeholder",
+          "evidenceLines": [
+            763
+          ]
+        },
+        {
+          "turn": "AD-01-S05-T03",
+          "source": "F215:983-1003",
+          "choices": "C",
+          "classification": "explicit-placeholder",
+          "evidenceLines": [
+            993
+          ]
+        },
+        {
+          "turn": "AD-01-S06-T06",
+          "source": "F215:1199-1219",
+          "choices": "C",
+          "classification": "explicit-placeholder",
+          "evidenceLines": [
+            1209
+          ]
+        },
+        {
+          "turn": "AD-01-S07-T07",
+          "source": "F215:1383-1403",
+          "choices": "D",
+          "classification": "explicit-placeholder",
+          "evidenceLines": [
+            1396
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AD-05",
+      "missing": 18,
+      "items": [
+        {
+          "turn": "AD-05-S05-T03",
+          "source": "F125:320-341",
+          "choices": "BCD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            327
+          ]
+        },
+        {
+          "turn": "AD-05-S05-T05",
+          "source": "F125:364-385",
+          "choices": "BCD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            371
+          ]
+        },
+        {
+          "turn": "AD-05-S05-T06",
+          "source": "F125:386-407",
+          "choices": "BCD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            393
+          ]
+        },
+        {
+          "turn": "AD-05-S05-T08",
+          "source": "F125:430-451",
+          "choices": "BCD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            437
+          ]
+        },
+        {
+          "turn": "AD-05-S05-T09",
+          "source": "F125:452-473",
+          "choices": "BCD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            459
+          ]
+        },
+        {
+          "turn": "AD-05-S05-T12",
+          "source": "F125:518-547",
+          "choices": "BCD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            525
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AD-08",
+      "missing": 1,
+      "items": [
+        {
+          "turn": "AD-08-S02-T12",
+          "source": "F099:484-500",
+          "choices": "D",
+          "classification": "missing-label",
+          "evidenceLines": [
+            491
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AD-20",
+      "missing": 104,
+      "items": [
+        {
+          "turn": "AD-20-S02-T02",
+          "source": "F092:366-379",
+          "choices": "BCD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            373
+          ]
+        },
+        {
+          "turn": "AD-20-S02-T03",
+          "source": "F092:380-393",
+          "choices": "BCD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            387
+          ]
+        },
+        {
+          "turn": "AD-20-S02-T04",
+          "source": "F092:394-407",
+          "choices": "BCD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            401
+          ]
+        },
+        {
+          "turn": "AD-20-S02-T05",
+          "source": "F092:408-421",
+          "choices": "BCD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            415
+          ]
+        },
+        {
+          "turn": "AD-20-S02-T06",
+          "source": "F092:422-435",
+          "choices": "BCD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            429
+          ]
+        },
+        {
+          "turn": "AD-20-S02-T07",
+          "source": "F092:436-449",
+          "choices": "BCD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            443
+          ]
+        },
+        {
+          "turn": "AD-20-S02-T08",
+          "source": "F092:450-463",
+          "choices": "BCD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            457
+          ]
+        },
+        {
+          "turn": "AD-20-S02-T09",
+          "source": "F092:464-477",
+          "choices": "BCD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            471
+          ]
+        },
+        {
+          "turn": "AD-20-S02-T10",
+          "source": "F092:478-491",
+          "choices": "BCD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            485
+          ]
+        },
+        {
+          "turn": "AD-20-S02-T11",
+          "source": "F092:492-505",
+          "choices": "BCD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            499
+          ]
+        },
+        {
+          "turn": "AD-20-S02-T12",
+          "source": "F092:506-518",
+          "choices": "CD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            513
+          ]
+        },
+        {
+          "turn": "AD-20-S03-T01",
+          "source": "F092:522-535",
+          "choices": "BCD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            529
+          ]
+        },
+        {
+          "turn": "AD-20-S03-T02",
+          "source": "F092:536-549",
+          "choices": "BCD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            543
+          ]
+        },
+        {
+          "turn": "AD-20-S03-T03",
+          "source": "F092:550-563",
+          "choices": "BCD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            557
+          ]
+        },
+        {
+          "turn": "AD-20-S03-T04",
+          "source": "F092:564-577",
+          "choices": "BCD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            571
+          ]
+        },
+        {
+          "turn": "AD-20-S03-T05",
+          "source": "F092:578-591",
+          "choices": "BCD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            585
+          ]
+        },
+        {
+          "turn": "AD-20-S03-T06",
+          "source": "F092:592-605",
+          "choices": "BCD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            599
+          ]
+        },
+        {
+          "turn": "AD-20-S03-T07",
+          "source": "F092:606-619",
+          "choices": "BCD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            613
+          ]
+        },
+        {
+          "turn": "AD-20-S03-T08",
+          "source": "F092:620-633",
+          "choices": "BCD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            627
+          ]
+        },
+        {
+          "turn": "AD-20-S03-T09",
+          "source": "F092:634-647",
+          "choices": "BCD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            641
+          ]
+        },
+        {
+          "turn": "AD-20-S03-T10",
+          "source": "F092:648-661",
+          "choices": "BCD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            655
+          ]
+        },
+        {
+          "turn": "AD-20-S03-T11",
+          "source": "F092:662-675",
+          "choices": "BCD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            669
+          ]
+        },
+        {
+          "turn": "AD-20-S03-T12",
+          "source": "F092:676-688",
+          "choices": "BCD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            683
+          ]
+        },
+        {
+          "turn": "AD-20-S04-T01",
+          "source": "F092:692-705",
+          "choices": "BCD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            699
+          ]
+        },
+        {
+          "turn": "AD-20-S04-T02",
+          "source": "F092:706-719",
+          "choices": "BCD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            713
+          ]
+        },
+        {
+          "turn": "AD-20-S04-T03",
+          "source": "F092:720-733",
+          "choices": "BCD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            727
+          ]
+        },
+        {
+          "turn": "AD-20-S04-T04",
+          "source": "F092:734-747",
+          "choices": "BCD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            741
+          ]
+        },
+        {
+          "turn": "AD-20-S04-T05",
+          "source": "F092:748-761",
+          "choices": "BCD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            755
+          ]
+        },
+        {
+          "turn": "AD-20-S04-T06",
+          "source": "F092:762-775",
+          "choices": "BCD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            769
+          ]
+        },
+        {
+          "turn": "AD-20-S04-T07",
+          "source": "F092:776-789",
+          "choices": "BCD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            783
+          ]
+        },
+        {
+          "turn": "AD-20-S04-T08",
+          "source": "F092:790-803",
+          "choices": "BCD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            797
+          ]
+        },
+        {
+          "turn": "AD-20-S04-T09",
+          "source": "F092:804-817",
+          "choices": "BCD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            811
+          ]
+        },
+        {
+          "turn": "AD-20-S04-T10",
+          "source": "F092:818-831",
+          "choices": "BCD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            825
+          ]
+        },
+        {
+          "turn": "AD-20-S04-T11",
+          "source": "F092:832-845",
+          "choices": "BCD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            839
+          ]
+        },
+        {
+          "turn": "AD-20-S04-T12",
+          "source": "F092:846-858",
+          "choices": "BCD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            853
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AD-21",
+      "missing": 132,
+      "items": [
+        {
+          "turn": "AD-21-S02-T02",
+          "source": "F064:323-337",
+          "choices": "ABCD",
+          "classification": "unassigned-client-line",
+          "evidenceLines": [
+            329
+          ]
+        },
+        {
+          "turn": "AD-21-S02-T03",
+          "source": "F064:338-352",
+          "choices": "ABCD",
+          "classification": "unassigned-client-line",
+          "evidenceLines": [
+            344
+          ]
+        },
+        {
+          "turn": "AD-21-S02-T04",
+          "source": "F064:353-367",
+          "choices": "ABCD",
+          "classification": "unassigned-client-line",
+          "evidenceLines": [
+            359
+          ]
+        },
+        {
+          "turn": "AD-21-S02-T05",
+          "source": "F064:368-382",
+          "choices": "ABCD",
+          "classification": "unassigned-client-line",
+          "evidenceLines": [
+            374
+          ]
+        },
+        {
+          "turn": "AD-21-S02-T06",
+          "source": "F064:383-397",
+          "choices": "ABCD",
+          "classification": "unassigned-client-line",
+          "evidenceLines": [
+            389
+          ]
+        },
+        {
+          "turn": "AD-21-S02-T07",
+          "source": "F064:398-412",
+          "choices": "ABCD",
+          "classification": "unassigned-client-line",
+          "evidenceLines": [
+            404
+          ]
+        },
+        {
+          "turn": "AD-21-S02-T08",
+          "source": "F064:413-427",
+          "choices": "ABCD",
+          "classification": "unassigned-client-line",
+          "evidenceLines": [
+            419
+          ]
+        },
+        {
+          "turn": "AD-21-S02-T09",
+          "source": "F064:428-442",
+          "choices": "ABCD",
+          "classification": "unassigned-client-line",
+          "evidenceLines": [
+            434
+          ]
+        },
+        {
+          "turn": "AD-21-S02-T10",
+          "source": "F064:443-457",
+          "choices": "ABCD",
+          "classification": "unassigned-client-line",
+          "evidenceLines": [
+            449
+          ]
+        },
+        {
+          "turn": "AD-21-S02-T11",
+          "source": "F064:458-472",
+          "choices": "ABCD",
+          "classification": "unassigned-client-line",
+          "evidenceLines": [
+            464
+          ]
+        },
+        {
+          "turn": "AD-21-S02-T12",
+          "source": "F064:473-488",
+          "choices": "ABCD",
+          "classification": "unassigned-client-line",
+          "evidenceLines": [
+            479
+          ]
+        },
+        {
+          "turn": "AD-21-S03-T02",
+          "source": "F064:506-520",
+          "choices": "ABCD",
+          "classification": "unassigned-client-line",
+          "evidenceLines": [
+            512
+          ]
+        },
+        {
+          "turn": "AD-21-S03-T03",
+          "source": "F064:521-535",
+          "choices": "ABCD",
+          "classification": "unassigned-client-line",
+          "evidenceLines": [
+            527
+          ]
+        },
+        {
+          "turn": "AD-21-S03-T04",
+          "source": "F064:536-550",
+          "choices": "ABCD",
+          "classification": "unassigned-client-line",
+          "evidenceLines": [
+            542
+          ]
+        },
+        {
+          "turn": "AD-21-S03-T05",
+          "source": "F064:551-565",
+          "choices": "ABCD",
+          "classification": "unassigned-client-line",
+          "evidenceLines": [
+            557
+          ]
+        },
+        {
+          "turn": "AD-21-S03-T06",
+          "source": "F064:566-580",
+          "choices": "ABCD",
+          "classification": "unassigned-client-line",
+          "evidenceLines": [
+            572
+          ]
+        },
+        {
+          "turn": "AD-21-S03-T07",
+          "source": "F064:581-595",
+          "choices": "ABCD",
+          "classification": "unassigned-client-line",
+          "evidenceLines": [
+            587
+          ]
+        },
+        {
+          "turn": "AD-21-S03-T08",
+          "source": "F064:596-610",
+          "choices": "ABCD",
+          "classification": "unassigned-client-line",
+          "evidenceLines": [
+            602
+          ]
+        },
+        {
+          "turn": "AD-21-S03-T09",
+          "source": "F064:611-625",
+          "choices": "ABCD",
+          "classification": "unassigned-client-line",
+          "evidenceLines": [
+            617
+          ]
+        },
+        {
+          "turn": "AD-21-S03-T10",
+          "source": "F064:626-640",
+          "choices": "ABCD",
+          "classification": "unassigned-client-line",
+          "evidenceLines": [
+            632
+          ]
+        },
+        {
+          "turn": "AD-21-S03-T11",
+          "source": "F064:641-655",
+          "choices": "ABCD",
+          "classification": "unassigned-client-line",
+          "evidenceLines": [
+            647
+          ]
+        },
+        {
+          "turn": "AD-21-S03-T12",
+          "source": "F064:656-670",
+          "choices": "ABCD",
+          "classification": "unassigned-client-line",
+          "evidenceLines": [
+            662
+          ]
+        },
+        {
+          "turn": "AD-21-S04-T02",
+          "source": "F064:688-702",
+          "choices": "ABCD",
+          "classification": "unassigned-client-line",
+          "evidenceLines": [
+            694
+          ]
+        },
+        {
+          "turn": "AD-21-S04-T03",
+          "source": "F064:703-717",
+          "choices": "ABCD",
+          "classification": "unassigned-client-line",
+          "evidenceLines": [
+            709
+          ]
+        },
+        {
+          "turn": "AD-21-S04-T04",
+          "source": "F064:718-732",
+          "choices": "ABCD",
+          "classification": "unassigned-client-line",
+          "evidenceLines": [
+            724
+          ]
+        },
+        {
+          "turn": "AD-21-S04-T05",
+          "source": "F064:733-747",
+          "choices": "ABCD",
+          "classification": "unassigned-client-line",
+          "evidenceLines": [
+            739
+          ]
+        },
+        {
+          "turn": "AD-21-S04-T06",
+          "source": "F064:748-762",
+          "choices": "ABCD",
+          "classification": "unassigned-client-line",
+          "evidenceLines": [
+            754
+          ]
+        },
+        {
+          "turn": "AD-21-S04-T07",
+          "source": "F064:763-777",
+          "choices": "ABCD",
+          "classification": "unassigned-client-line",
+          "evidenceLines": [
+            769
+          ]
+        },
+        {
+          "turn": "AD-21-S04-T08",
+          "source": "F064:778-792",
+          "choices": "ABCD",
+          "classification": "unassigned-client-line",
+          "evidenceLines": [
+            784
+          ]
+        },
+        {
+          "turn": "AD-21-S04-T09",
+          "source": "F064:793-807",
+          "choices": "ABCD",
+          "classification": "unassigned-client-line",
+          "evidenceLines": [
+            799
+          ]
+        },
+        {
+          "turn": "AD-21-S04-T10",
+          "source": "F064:808-822",
+          "choices": "ABCD",
+          "classification": "unassigned-client-line",
+          "evidenceLines": [
+            814
+          ]
+        },
+        {
+          "turn": "AD-21-S04-T11",
+          "source": "F064:823-837",
+          "choices": "ABCD",
+          "classification": "unassigned-client-line",
+          "evidenceLines": [
+            829
+          ]
+        },
+        {
+          "turn": "AD-21-S04-T12",
+          "source": "F064:838-852",
+          "choices": "ABCD",
+          "classification": "unassigned-client-line",
+          "evidenceLines": [
+            844
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AD-22",
+      "missing": 3,
+      "items": [
+        {
+          "turn": "AD-22-S01-T15",
+          "source": "F075:341-357",
+          "choices": "B",
+          "classification": "missing-label",
+          "evidenceLines": [
+            348
+          ]
+        },
+        {
+          "turn": "AD-22-S02-T12",
+          "source": "F075:558-573",
+          "choices": "B",
+          "classification": "missing-label",
+          "evidenceLines": [
+            565
+          ]
+        },
+        {
+          "turn": "AD-22-S03-T12",
+          "source": "F075:763-778",
+          "choices": "B",
+          "classification": "missing-label",
+          "evidenceLines": [
+            770
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AD-23",
+      "missing": 132,
+      "items": [
+        {
+          "turn": "AD-23-S05-T02",
+          "source": "F059:16-27",
+          "choices": "BCD",
+          "classification": "option-outcome-prose",
+          "evidenceLines": [
+            23
+          ]
+        },
+        {
+          "turn": "AD-23-S05-T03",
+          "source": "F059:28-39",
+          "choices": "BCD",
+          "classification": "option-outcome-prose",
+          "evidenceLines": [
+            35
+          ]
+        },
+        {
+          "turn": "AD-23-S05-T04",
+          "source": "F059:40-51",
+          "choices": "BCD",
+          "classification": "option-outcome-prose",
+          "evidenceLines": [
+            47
+          ]
+        },
+        {
+          "turn": "AD-23-S05-T05",
+          "source": "F059:52-63",
+          "choices": "BCD",
+          "classification": "option-outcome-prose",
+          "evidenceLines": [
+            59
+          ]
+        },
+        {
+          "turn": "AD-23-S05-T06",
+          "source": "F059:64-75",
+          "choices": "BCD",
+          "classification": "option-outcome-prose",
+          "evidenceLines": [
+            71
+          ]
+        },
+        {
+          "turn": "AD-23-S05-T07",
+          "source": "F059:76-87",
+          "choices": "BCD",
+          "classification": "option-outcome-prose",
+          "evidenceLines": [
+            83
+          ]
+        },
+        {
+          "turn": "AD-23-S05-T08",
+          "source": "F059:88-99",
+          "choices": "BCD",
+          "classification": "option-outcome-prose",
+          "evidenceLines": [
+            95
+          ]
+        },
+        {
+          "turn": "AD-23-S05-T09",
+          "source": "F059:100-111",
+          "choices": "BCD",
+          "classification": "option-outcome-prose",
+          "evidenceLines": [
+            107
+          ]
+        },
+        {
+          "turn": "AD-23-S05-T10",
+          "source": "F059:112-123",
+          "choices": "BCD",
+          "classification": "option-outcome-prose",
+          "evidenceLines": [
+            119
+          ]
+        },
+        {
+          "turn": "AD-23-S05-T11",
+          "source": "F059:124-135",
+          "choices": "BCD",
+          "classification": "option-outcome-prose",
+          "evidenceLines": [
+            131
+          ]
+        },
+        {
+          "turn": "AD-23-S05-T12",
+          "source": "F059:136-148",
+          "choices": "BCD",
+          "classification": "option-outcome-prose",
+          "evidenceLines": [
+            143
+          ]
+        },
+        {
+          "turn": "AD-23-S06-T01",
+          "source": "F059:151-162",
+          "choices": "BCD",
+          "classification": "option-outcome-prose",
+          "evidenceLines": [
+            158
+          ]
+        },
+        {
+          "turn": "AD-23-S06-T02",
+          "source": "F059:163-174",
+          "choices": "BCD",
+          "classification": "option-outcome-prose",
+          "evidenceLines": [
+            170
+          ]
+        },
+        {
+          "turn": "AD-23-S06-T04",
+          "source": "F059:187-198",
+          "choices": "BCD",
+          "classification": "option-outcome-prose",
+          "evidenceLines": [
+            194
+          ]
+        },
+        {
+          "turn": "AD-23-S06-T05",
+          "source": "F059:199-210",
+          "choices": "BCD",
+          "classification": "option-outcome-prose",
+          "evidenceLines": [
+            206
+          ]
+        },
+        {
+          "turn": "AD-23-S06-T06",
+          "source": "F059:211-222",
+          "choices": "BCD",
+          "classification": "option-outcome-prose",
+          "evidenceLines": [
+            218
+          ]
+        },
+        {
+          "turn": "AD-23-S06-T07",
+          "source": "F059:223-234",
+          "choices": "BCD",
+          "classification": "option-outcome-prose",
+          "evidenceLines": [
+            230
+          ]
+        },
+        {
+          "turn": "AD-23-S06-T08",
+          "source": "F059:235-246",
+          "choices": "BCD",
+          "classification": "option-outcome-prose",
+          "evidenceLines": [
+            242
+          ]
+        },
+        {
+          "turn": "AD-23-S06-T09",
+          "source": "F059:247-258",
+          "choices": "BCD",
+          "classification": "option-outcome-prose",
+          "evidenceLines": [
+            254
+          ]
+        },
+        {
+          "turn": "AD-23-S06-T10",
+          "source": "F059:259-270",
+          "choices": "BCD",
+          "classification": "option-outcome-prose",
+          "evidenceLines": [
+            266
+          ]
+        },
+        {
+          "turn": "AD-23-S06-T11",
+          "source": "F059:271-282",
+          "choices": "BCD",
+          "classification": "option-outcome-prose",
+          "evidenceLines": [
+            278
+          ]
+        },
+        {
+          "turn": "AD-23-S06-T12",
+          "source": "F059:283-295",
+          "choices": "BCD",
+          "classification": "option-outcome-prose",
+          "evidenceLines": [
+            290
+          ]
+        },
+        {
+          "turn": "AD-23-S07-T02",
+          "source": "F059:310-321",
+          "choices": "BCD",
+          "classification": "option-outcome-prose",
+          "evidenceLines": [
+            317
+          ]
+        },
+        {
+          "turn": "AD-23-S07-T03",
+          "source": "F059:322-333",
+          "choices": "BCD",
+          "classification": "option-outcome-prose",
+          "evidenceLines": [
+            329
+          ]
+        },
+        {
+          "turn": "AD-23-S07-T04",
+          "source": "F059:334-345",
+          "choices": "BCD",
+          "classification": "option-outcome-prose",
+          "evidenceLines": [
+            341
+          ]
+        },
+        {
+          "turn": "AD-23-S07-T05",
+          "source": "F059:346-357",
+          "choices": "BCD",
+          "classification": "option-outcome-prose",
+          "evidenceLines": [
+            353
+          ]
+        },
+        {
+          "turn": "AD-23-S07-T06",
+          "source": "F059:358-369",
+          "choices": "BCD",
+          "classification": "option-outcome-prose",
+          "evidenceLines": [
+            365
+          ]
+        },
+        {
+          "turn": "AD-23-S07-T07",
+          "source": "F059:370-381",
+          "choices": "BCD",
+          "classification": "option-outcome-prose",
+          "evidenceLines": [
+            377
+          ]
+        },
+        {
+          "turn": "AD-23-S07-T08",
+          "source": "F059:382-393",
+          "choices": "BCD",
+          "classification": "option-outcome-prose",
+          "evidenceLines": [
+            389
+          ]
+        },
+        {
+          "turn": "AD-23-S07-T09",
+          "source": "F059:394-405",
+          "choices": "BCD",
+          "classification": "option-outcome-prose",
+          "evidenceLines": [
+            401
+          ]
+        },
+        {
+          "turn": "AD-23-S07-T10",
+          "source": "F059:406-417",
+          "choices": "BCD",
+          "classification": "option-outcome-prose",
+          "evidenceLines": [
+            413
+          ]
+        },
+        {
+          "turn": "AD-23-S07-T11",
+          "source": "F059:418-429",
+          "choices": "BCD",
+          "classification": "option-outcome-prose",
+          "evidenceLines": [
+            425
+          ]
+        },
+        {
+          "turn": "AD-23-S07-T12",
+          "source": "F059:430-441",
+          "choices": "BCD",
+          "classification": "option-outcome-prose",
+          "evidenceLines": [
+            437
+          ]
+        },
+        {
+          "turn": "AD-23-S08-T02",
+          "source": "F059:456-467",
+          "choices": "BCD",
+          "classification": "option-outcome-prose",
+          "evidenceLines": [
+            463
+          ]
+        },
+        {
+          "turn": "AD-23-S08-T03",
+          "source": "F059:468-479",
+          "choices": "BCD",
+          "classification": "option-outcome-prose",
+          "evidenceLines": [
+            475
+          ]
+        },
+        {
+          "turn": "AD-23-S08-T04",
+          "source": "F059:480-491",
+          "choices": "BCD",
+          "classification": "option-outcome-prose",
+          "evidenceLines": [
+            487
+          ]
+        },
+        {
+          "turn": "AD-23-S08-T05",
+          "source": "F059:492-503",
+          "choices": "BCD",
+          "classification": "option-outcome-prose",
+          "evidenceLines": [
+            499
+          ]
+        },
+        {
+          "turn": "AD-23-S08-T06",
+          "source": "F059:504-515",
+          "choices": "BCD",
+          "classification": "option-outcome-prose",
+          "evidenceLines": [
+            511
+          ]
+        },
+        {
+          "turn": "AD-23-S08-T07",
+          "source": "F059:516-527",
+          "choices": "BCD",
+          "classification": "option-outcome-prose",
+          "evidenceLines": [
+            523
+          ]
+        },
+        {
+          "turn": "AD-23-S08-T08",
+          "source": "F059:528-539",
+          "choices": "BCD",
+          "classification": "option-outcome-prose",
+          "evidenceLines": [
+            535
+          ]
+        },
+        {
+          "turn": "AD-23-S08-T09",
+          "source": "F059:540-551",
+          "choices": "BCD",
+          "classification": "option-outcome-prose",
+          "evidenceLines": [
+            547
+          ]
+        },
+        {
+          "turn": "AD-23-S08-T10",
+          "source": "F059:552-563",
+          "choices": "BCD",
+          "classification": "option-outcome-prose",
+          "evidenceLines": [
+            559
+          ]
+        },
+        {
+          "turn": "AD-23-S08-T11",
+          "source": "F059:564-575",
+          "choices": "BCD",
+          "classification": "option-outcome-prose",
+          "evidenceLines": [
+            571
+          ]
+        },
+        {
+          "turn": "AD-23-S08-T12",
+          "source": "F059:576-587",
+          "choices": "BCD",
+          "classification": "option-outcome-prose",
+          "evidenceLines": [
+            583
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CP-03",
+      "missing": 1,
+      "items": [
+        {
+          "turn": "CP-03-S01-T01",
+          "source": "F227:75-98",
+          "choices": "B",
+          "classification": "missing-label",
+          "evidenceLines": [
+            85
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CP-11",
+      "missing": 1,
+      "items": [
+        {
+          "turn": "CP-11-S07-T01",
+          "source": "F234:9-26",
+          "choices": "B",
+          "classification": "missing-label",
+          "evidenceLines": [
+            19
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CP-13",
+      "missing": 1,
+      "items": [
+        {
+          "turn": "CP-13-S06-T10",
+          "source": "F168:1193-1219",
+          "choices": "A",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            1204
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CP-14",
+      "missing": 192,
+      "items": [
+        {
+          "turn": "CP-14-S08-T01",
+          "source": "F210:229-249",
+          "choices": "ABCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            240,
+            241,
+            242,
+            243
+          ]
+        },
+        {
+          "turn": "CP-14-S08-T02",
+          "source": "F210:250-270",
+          "choices": "ABCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            261,
+            262,
+            263,
+            264
+          ]
+        },
+        {
+          "turn": "CP-14-S08-T03",
+          "source": "F210:271-291",
+          "choices": "ABCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            282,
+            283,
+            284,
+            285
+          ]
+        },
+        {
+          "turn": "CP-14-S08-T04",
+          "source": "F210:292-312",
+          "choices": "ABCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            303,
+            304,
+            305,
+            306
+          ]
+        },
+        {
+          "turn": "CP-14-S08-T05",
+          "source": "F210:313-333",
+          "choices": "ABCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            324,
+            325,
+            326,
+            327
+          ]
+        },
+        {
+          "turn": "CP-14-S08-T06",
+          "source": "F210:334-354",
+          "choices": "ABCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            345,
+            346,
+            347,
+            348
+          ]
+        },
+        {
+          "turn": "CP-14-S08-T07",
+          "source": "F210:355-375",
+          "choices": "ABCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            366,
+            367,
+            368,
+            369
+          ]
+        },
+        {
+          "turn": "CP-14-S08-T08",
+          "source": "F210:376-396",
+          "choices": "ABCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            387,
+            388,
+            389,
+            390
+          ]
+        },
+        {
+          "turn": "CP-14-S08-T09",
+          "source": "F210:397-417",
+          "choices": "ABCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            408,
+            409,
+            410,
+            411
+          ]
+        },
+        {
+          "turn": "CP-14-S08-T10",
+          "source": "F210:418-438",
+          "choices": "ABCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            429,
+            430,
+            431,
+            432
+          ]
+        },
+        {
+          "turn": "CP-14-S09-T02",
+          "source": "F210:461-481",
+          "choices": "ABCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            472,
+            473,
+            474,
+            475
+          ]
+        },
+        {
+          "turn": "CP-14-S09-T03",
+          "source": "F210:482-502",
+          "choices": "ABCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            493,
+            494,
+            495,
+            496
+          ]
+        },
+        {
+          "turn": "CP-14-S09-T04",
+          "source": "F210:503-523",
+          "choices": "ABCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            514,
+            515,
+            516,
+            517
+          ]
+        },
+        {
+          "turn": "CP-14-S09-T05",
+          "source": "F210:524-544",
+          "choices": "ABCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            535,
+            536,
+            537,
+            538
+          ]
+        },
+        {
+          "turn": "CP-14-S09-T06",
+          "source": "F210:545-565",
+          "choices": "ABCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            556,
+            557,
+            558,
+            559
+          ]
+        },
+        {
+          "turn": "CP-14-S09-T07",
+          "source": "F210:566-586",
+          "choices": "ABCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            577,
+            578,
+            579,
+            580
+          ]
+        },
+        {
+          "turn": "CP-14-S09-T08",
+          "source": "F210:587-607",
+          "choices": "ABCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            598,
+            599,
+            600,
+            601
+          ]
+        },
+        {
+          "turn": "CP-14-S09-T09",
+          "source": "F210:608-628",
+          "choices": "ABCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            619,
+            620,
+            621,
+            622
+          ]
+        },
+        {
+          "turn": "CP-14-S09-T10",
+          "source": "F210:629-649",
+          "choices": "ABCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            640,
+            641,
+            642,
+            643
+          ]
+        },
+        {
+          "turn": "CP-14-S10-T01",
+          "source": "F210:651-671",
+          "choices": "ABCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            662,
+            663,
+            664,
+            665
+          ]
+        },
+        {
+          "turn": "CP-14-S10-T02",
+          "source": "F210:672-692",
+          "choices": "ABCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            683,
+            684,
+            685,
+            686
+          ]
+        },
+        {
+          "turn": "CP-14-S10-T03",
+          "source": "F210:693-713",
+          "choices": "ABCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            704,
+            705,
+            706,
+            707
+          ]
+        },
+        {
+          "turn": "CP-14-S10-T04",
+          "source": "F210:714-734",
+          "choices": "ABCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            725,
+            726,
+            727,
+            728
+          ]
+        },
+        {
+          "turn": "CP-14-S10-T05",
+          "source": "F210:735-755",
+          "choices": "ABCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            746,
+            747,
+            748,
+            749
+          ]
+        },
+        {
+          "turn": "CP-14-S10-T06",
+          "source": "F210:756-776",
+          "choices": "ABCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            767,
+            768,
+            769,
+            770
+          ]
+        },
+        {
+          "turn": "CP-14-S10-T07",
+          "source": "F210:777-797",
+          "choices": "ABCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            788,
+            789,
+            790,
+            791
+          ]
+        },
+        {
+          "turn": "CP-14-S10-T08",
+          "source": "F210:798-818",
+          "choices": "ABCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            809,
+            810,
+            811,
+            812
+          ]
+        },
+        {
+          "turn": "CP-14-S10-T09",
+          "source": "F210:819-839",
+          "choices": "ABCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            830,
+            831,
+            832,
+            833
+          ]
+        },
+        {
+          "turn": "CP-14-S10-T10",
+          "source": "F210:840-860",
+          "choices": "ABCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            851,
+            852,
+            853,
+            854
+          ]
+        },
+        {
+          "turn": "CP-14-S11-T01",
+          "source": "F210:862-882",
+          "choices": "ABCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            873,
+            874,
+            875,
+            876
+          ]
+        },
+        {
+          "turn": "CP-14-S11-T02",
+          "source": "F210:883-903",
+          "choices": "ABCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            894,
+            895,
+            896,
+            897
+          ]
+        },
+        {
+          "turn": "CP-14-S11-T03",
+          "source": "F210:904-924",
+          "choices": "ABCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            915,
+            916,
+            917,
+            918
+          ]
+        },
+        {
+          "turn": "CP-14-S11-T04",
+          "source": "F210:925-945",
+          "choices": "ABCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            936,
+            937,
+            938,
+            939
+          ]
+        },
+        {
+          "turn": "CP-14-S11-T05",
+          "source": "F210:946-966",
+          "choices": "ABCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            957,
+            958,
+            959,
+            960
+          ]
+        },
+        {
+          "turn": "CP-14-S11-T06",
+          "source": "F210:967-987",
+          "choices": "ABCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            978,
+            979,
+            980,
+            981
+          ]
+        },
+        {
+          "turn": "CP-14-S11-T07",
+          "source": "F210:988-1008",
+          "choices": "ABCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            999,
+            1000,
+            1001,
+            1002
+          ]
+        },
+        {
+          "turn": "CP-14-S11-T09",
+          "source": "F210:1030-1050",
+          "choices": "ABCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            1041,
+            1042,
+            1043,
+            1044
+          ]
+        },
+        {
+          "turn": "CP-14-S11-T10",
+          "source": "F210:1051-1071",
+          "choices": "ABCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            1062,
+            1063,
+            1064,
+            1065
+          ]
+        },
+        {
+          "turn": "CP-14-S12-T01",
+          "source": "F210:1073-1093",
+          "choices": "ABCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            1084,
+            1085,
+            1086,
+            1087
+          ]
+        },
+        {
+          "turn": "CP-14-S12-T02",
+          "source": "F210:1094-1114",
+          "choices": "ABCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            1105,
+            1106,
+            1107,
+            1108
+          ]
+        },
+        {
+          "turn": "CP-14-S12-T03",
+          "source": "F210:1115-1135",
+          "choices": "ABCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            1126,
+            1127,
+            1128,
+            1129
+          ]
+        },
+        {
+          "turn": "CP-14-S12-T04",
+          "source": "F210:1136-1156",
+          "choices": "ABCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            1147,
+            1148,
+            1149,
+            1150
+          ]
+        },
+        {
+          "turn": "CP-14-S12-T05",
+          "source": "F210:1157-1177",
+          "choices": "ABCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            1168,
+            1169,
+            1170,
+            1171
+          ]
+        },
+        {
+          "turn": "CP-14-S12-T06",
+          "source": "F210:1178-1198",
+          "choices": "ABCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            1189,
+            1190,
+            1191,
+            1192
+          ]
+        },
+        {
+          "turn": "CP-14-S12-T07",
+          "source": "F210:1199-1219",
+          "choices": "ABCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            1210,
+            1211,
+            1212,
+            1213
+          ]
+        },
+        {
+          "turn": "CP-14-S12-T08",
+          "source": "F210:1220-1240",
+          "choices": "ABCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            1231,
+            1232,
+            1233,
+            1234
+          ]
+        },
+        {
+          "turn": "CP-14-S12-T09",
+          "source": "F210:1241-1261",
+          "choices": "ABCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            1252,
+            1253,
+            1254,
+            1255
+          ]
+        },
+        {
+          "turn": "CP-14-S12-T10",
+          "source": "F210:1262-1282",
+          "choices": "ABCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            1273,
+            1274,
+            1275,
+            1276
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CP-15",
+      "missing": 1,
+      "items": [
+        {
+          "turn": "CP-15-S03-T03",
+          "source": "F211:441-459",
+          "choices": "A",
+          "classification": "option-outcome-prose",
+          "evidenceLines": [
+            452
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CP-19",
+      "missing": 138,
+      "items": [
+        {
+          "turn": "CP-19-S06-T01",
+          "source": "F238:15-32",
+          "choices": "ACD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            26
+          ]
+        },
+        {
+          "turn": "CP-19-S06-T02",
+          "source": "F238:33-50",
+          "choices": "ACD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            44
+          ]
+        },
+        {
+          "turn": "CP-19-S06-T03",
+          "source": "F238:51-68",
+          "choices": "ACD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            62
+          ]
+        },
+        {
+          "turn": "CP-19-S06-T04",
+          "source": "F238:69-86",
+          "choices": "ACD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            80
+          ]
+        },
+        {
+          "turn": "CP-19-S06-T05",
+          "source": "F238:87-104",
+          "choices": "ACD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            98
+          ]
+        },
+        {
+          "turn": "CP-19-S06-T06",
+          "source": "F238:105-122",
+          "choices": "ACD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            116
+          ]
+        },
+        {
+          "turn": "CP-19-S06-T08",
+          "source": "F238:141-158",
+          "choices": "ACD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            152
+          ]
+        },
+        {
+          "turn": "CP-19-S06-T10",
+          "source": "F238:177-196",
+          "choices": "ACD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            188
+          ]
+        },
+        {
+          "turn": "CP-19-S07-T01",
+          "source": "F238:198-215",
+          "choices": "ACD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            209
+          ]
+        },
+        {
+          "turn": "CP-19-S07-T02",
+          "source": "F238:216-233",
+          "choices": "ACD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            227
+          ]
+        },
+        {
+          "turn": "CP-19-S07-T03",
+          "source": "F238:234-251",
+          "choices": "ACD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            245
+          ]
+        },
+        {
+          "turn": "CP-19-S07-T04",
+          "source": "F238:252-269",
+          "choices": "ACD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            263
+          ]
+        },
+        {
+          "turn": "CP-19-S07-T05",
+          "source": "F238:270-287",
+          "choices": "ACD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            281
+          ]
+        },
+        {
+          "turn": "CP-19-S07-T06",
+          "source": "F238:288-305",
+          "choices": "ACD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            299
+          ]
+        },
+        {
+          "turn": "CP-19-S07-T07",
+          "source": "F238:306-323",
+          "choices": "ACD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            317
+          ]
+        },
+        {
+          "turn": "CP-19-S07-T09",
+          "source": "F238:342-359",
+          "choices": "ACD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            353
+          ]
+        },
+        {
+          "turn": "CP-19-S07-T10",
+          "source": "F238:360-379",
+          "choices": "ACD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            371
+          ]
+        },
+        {
+          "turn": "CP-19-S08-T01",
+          "source": "F238:381-398",
+          "choices": "ACD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            392
+          ]
+        },
+        {
+          "turn": "CP-19-S08-T02",
+          "source": "F238:399-416",
+          "choices": "ACD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            410
+          ]
+        },
+        {
+          "turn": "CP-19-S08-T03",
+          "source": "F238:417-434",
+          "choices": "ACD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            428
+          ]
+        },
+        {
+          "turn": "CP-19-S08-T04",
+          "source": "F238:435-452",
+          "choices": "ACD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            446
+          ]
+        },
+        {
+          "turn": "CP-19-S08-T05",
+          "source": "F238:453-470",
+          "choices": "ACD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            464
+          ]
+        },
+        {
+          "turn": "CP-19-S08-T06",
+          "source": "F238:471-488",
+          "choices": "ACD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            482
+          ]
+        },
+        {
+          "turn": "CP-19-S08-T07",
+          "source": "F238:489-506",
+          "choices": "ACD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            500
+          ]
+        },
+        {
+          "turn": "CP-19-S08-T08",
+          "source": "F238:507-524",
+          "choices": "ACD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            518
+          ]
+        },
+        {
+          "turn": "CP-19-S08-T09",
+          "source": "F238:525-542",
+          "choices": "ACD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            536
+          ]
+        },
+        {
+          "turn": "CP-19-S08-T10",
+          "source": "F238:543-562",
+          "choices": "ACD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            554
+          ]
+        },
+        {
+          "turn": "CP-19-S09-T01",
+          "source": "F238:564-581",
+          "choices": "ACD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            575
+          ]
+        },
+        {
+          "turn": "CP-19-S09-T02",
+          "source": "F238:582-599",
+          "choices": "ACD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            593
+          ]
+        },
+        {
+          "turn": "CP-19-S09-T03",
+          "source": "F238:600-617",
+          "choices": "ACD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            611
+          ]
+        },
+        {
+          "turn": "CP-19-S09-T04",
+          "source": "F238:618-635",
+          "choices": "ACD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            629
+          ]
+        },
+        {
+          "turn": "CP-19-S09-T05",
+          "source": "F238:636-653",
+          "choices": "ACD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            647
+          ]
+        },
+        {
+          "turn": "CP-19-S09-T06",
+          "source": "F238:654-671",
+          "choices": "ACD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            665
+          ]
+        },
+        {
+          "turn": "CP-19-S09-T07",
+          "source": "F238:672-689",
+          "choices": "ACD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            683
+          ]
+        },
+        {
+          "turn": "CP-19-S09-T09",
+          "source": "F238:708-725",
+          "choices": "ACD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            719
+          ]
+        },
+        {
+          "turn": "CP-19-S09-T10",
+          "source": "F238:726-745",
+          "choices": "ACD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            737
+          ]
+        },
+        {
+          "turn": "CP-19-S10-T01",
+          "source": "F238:747-764",
+          "choices": "ACD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            758
+          ]
+        },
+        {
+          "turn": "CP-19-S10-T02",
+          "source": "F238:765-782",
+          "choices": "ACD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            776
+          ]
+        },
+        {
+          "turn": "CP-19-S10-T03",
+          "source": "F238:783-800",
+          "choices": "ACD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            794
+          ]
+        },
+        {
+          "turn": "CP-19-S10-T04",
+          "source": "F238:801-818",
+          "choices": "ACD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            812
+          ]
+        },
+        {
+          "turn": "CP-19-S10-T05",
+          "source": "F238:819-836",
+          "choices": "ACD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            830
+          ]
+        },
+        {
+          "turn": "CP-19-S10-T06",
+          "source": "F238:837-854",
+          "choices": "ACD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            848
+          ]
+        },
+        {
+          "turn": "CP-19-S10-T07",
+          "source": "F238:855-872",
+          "choices": "ACD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            866
+          ]
+        },
+        {
+          "turn": "CP-19-S10-T08",
+          "source": "F238:873-890",
+          "choices": "ACD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            884
+          ]
+        },
+        {
+          "turn": "CP-19-S10-T09",
+          "source": "F238:891-908",
+          "choices": "ACD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            902
+          ]
+        },
+        {
+          "turn": "CP-19-S10-T10",
+          "source": "F238:909-928",
+          "choices": "ACD",
+          "classification": "other-choice-only",
+          "evidenceLines": [
+            920
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CP-21",
+      "missing": 1,
+      "items": [
+        {
+          "turn": "CP-21-S09-T01",
+          "source": "F226:8-35",
+          "choices": "B",
+          "classification": "missing-label",
+          "evidenceLines": [
+            23
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CP-22",
+      "missing": 1,
+      "items": [
+        {
+          "turn": "CP-22-S07-T01",
+          "source": "F180:8-27",
+          "choices": "B",
+          "classification": "missing-label",
+          "evidenceLines": [
+            18
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CP-23",
+      "missing": 1,
+      "items": [
+        {
+          "turn": "CP-23-S09-T01",
+          "source": "F206:15-34",
+          "choices": "B",
+          "classification": "missing-label",
+          "evidenceLines": [
+            25
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CP-25",
+      "missing": 1,
+      "items": [
+        {
+          "turn": "CP-25-S01-T01",
+          "source": "F139:26-45",
+          "choices": "B",
+          "classification": "missing-label",
+          "evidenceLines": [
+            36
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CP-28",
+      "missing": 1,
+      "items": [
+        {
+          "turn": "CP-28-S03-T01",
+          "source": "F145:11-31",
+          "choices": "B",
+          "classification": "missing-label",
+          "evidenceLines": [
+            19
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CP-29",
+      "missing": 1,
+      "items": [
+        {
+          "turn": "CP-29-S04-T01",
+          "source": "F171:7-29",
+          "choices": "B",
+          "classification": "missing-label",
+          "evidenceLines": [
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CP-31",
+      "missing": 90,
+      "items": [
+        {
+          "turn": "CP-31-S02-T01",
+          "source": "F129:238-255",
+          "choices": "BCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            249,
+            250,
+            251
+          ]
+        },
+        {
+          "turn": "CP-31-S02-T02",
+          "source": "F129:256-273",
+          "choices": "BCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            267,
+            268,
+            269
+          ]
+        },
+        {
+          "turn": "CP-31-S02-T03",
+          "source": "F129:274-291",
+          "choices": "BCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            285,
+            286,
+            287
+          ]
+        },
+        {
+          "turn": "CP-31-S02-T04",
+          "source": "F129:292-309",
+          "choices": "BCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            303,
+            304,
+            305
+          ]
+        },
+        {
+          "turn": "CP-31-S02-T05",
+          "source": "F129:310-327",
+          "choices": "BCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            321,
+            322,
+            323
+          ]
+        },
+        {
+          "turn": "CP-31-S02-T06",
+          "source": "F129:328-345",
+          "choices": "BCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            339,
+            340,
+            341
+          ]
+        },
+        {
+          "turn": "CP-31-S02-T07",
+          "source": "F129:346-363",
+          "choices": "BCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            357,
+            358,
+            359
+          ]
+        },
+        {
+          "turn": "CP-31-S02-T08",
+          "source": "F129:364-381",
+          "choices": "BCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            375,
+            376,
+            377
+          ]
+        },
+        {
+          "turn": "CP-31-S02-T09",
+          "source": "F129:382-399",
+          "choices": "BCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            393,
+            394,
+            395
+          ]
+        },
+        {
+          "turn": "CP-31-S02-T10",
+          "source": "F129:400-419",
+          "choices": "BCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            411,
+            412,
+            413
+          ]
+        },
+        {
+          "turn": "CP-31-S03-T01",
+          "source": "F129:421-438",
+          "choices": "BCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            432,
+            433,
+            434
+          ]
+        },
+        {
+          "turn": "CP-31-S03-T02",
+          "source": "F129:439-456",
+          "choices": "BCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            450,
+            451,
+            452
+          ]
+        },
+        {
+          "turn": "CP-31-S03-T03",
+          "source": "F129:457-474",
+          "choices": "BCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            468,
+            469,
+            470
+          ]
+        },
+        {
+          "turn": "CP-31-S03-T04",
+          "source": "F129:475-492",
+          "choices": "BCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            486,
+            487,
+            488
+          ]
+        },
+        {
+          "turn": "CP-31-S03-T05",
+          "source": "F129:493-510",
+          "choices": "BCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            504,
+            505,
+            506
+          ]
+        },
+        {
+          "turn": "CP-31-S03-T06",
+          "source": "F129:511-528",
+          "choices": "BCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            522,
+            523,
+            524
+          ]
+        },
+        {
+          "turn": "CP-31-S03-T07",
+          "source": "F129:529-546",
+          "choices": "BCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            540,
+            541,
+            542
+          ]
+        },
+        {
+          "turn": "CP-31-S03-T08",
+          "source": "F129:547-564",
+          "choices": "BCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            558,
+            559,
+            560
+          ]
+        },
+        {
+          "turn": "CP-31-S03-T09",
+          "source": "F129:565-582",
+          "choices": "BCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            576,
+            577,
+            578
+          ]
+        },
+        {
+          "turn": "CP-31-S03-T10",
+          "source": "F129:583-602",
+          "choices": "BCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            594,
+            595,
+            596
+          ]
+        },
+        {
+          "turn": "CP-31-S04-T01",
+          "source": "F129:604-621",
+          "choices": "BCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            615,
+            616,
+            617
+          ]
+        },
+        {
+          "turn": "CP-31-S04-T02",
+          "source": "F129:622-639",
+          "choices": "BCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            633,
+            634,
+            635
+          ]
+        },
+        {
+          "turn": "CP-31-S04-T03",
+          "source": "F129:640-657",
+          "choices": "BCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            651,
+            652,
+            653
+          ]
+        },
+        {
+          "turn": "CP-31-S04-T04",
+          "source": "F129:658-675",
+          "choices": "BCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            669,
+            670,
+            671
+          ]
+        },
+        {
+          "turn": "CP-31-S04-T05",
+          "source": "F129:676-693",
+          "choices": "BCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            687,
+            688,
+            689
+          ]
+        },
+        {
+          "turn": "CP-31-S04-T06",
+          "source": "F129:694-711",
+          "choices": "BCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            705,
+            706,
+            707
+          ]
+        },
+        {
+          "turn": "CP-31-S04-T07",
+          "source": "F129:712-729",
+          "choices": "BCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            723,
+            724,
+            725
+          ]
+        },
+        {
+          "turn": "CP-31-S04-T08",
+          "source": "F129:730-747",
+          "choices": "BCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            741,
+            742,
+            743
+          ]
+        },
+        {
+          "turn": "CP-31-S04-T09",
+          "source": "F129:748-765",
+          "choices": "BCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            759,
+            760,
+            761
+          ]
+        },
+        {
+          "turn": "CP-31-S04-T10",
+          "source": "F129:766-828",
+          "choices": "BCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            777,
+            778,
+            779
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CH-09",
+      "missing": 47,
+      "items": [
+        {
+          "turn": "CH-09-S01-T01",
+          "source": "F110:94-116",
+          "choices": "B",
+          "classification": "supervisor-block",
+          "evidenceLines": [
+            105
+          ]
+        },
+        {
+          "turn": "CH-09-S01-T02",
+          "source": "F110:117-139",
+          "choices": "A",
+          "classification": "supervisor-block",
+          "evidenceLines": [
+            128
+          ]
+        },
+        {
+          "turn": "CH-09-S01-T03",
+          "source": "F110:140-162",
+          "choices": "B",
+          "classification": "supervisor-block",
+          "evidenceLines": [
+            151
+          ]
+        },
+        {
+          "turn": "CH-09-S01-T04",
+          "source": "F110:163-185",
+          "choices": "A",
+          "classification": "supervisor-block",
+          "evidenceLines": [
+            174
+          ]
+        },
+        {
+          "turn": "CH-09-S01-T05",
+          "source": "F110:186-208",
+          "choices": "A",
+          "classification": "supervisor-block",
+          "evidenceLines": [
+            197
+          ]
+        },
+        {
+          "turn": "CH-09-S01-T06",
+          "source": "F110:209-231",
+          "choices": "B",
+          "classification": "supervisor-block",
+          "evidenceLines": [
+            220
+          ]
+        },
+        {
+          "turn": "CH-09-S01-T07",
+          "source": "F110:232-254",
+          "choices": "A",
+          "classification": "supervisor-block",
+          "evidenceLines": [
+            243
+          ]
+        },
+        {
+          "turn": "CH-09-S01-T08",
+          "source": "F110:255-277",
+          "choices": "B",
+          "classification": "supervisor-block",
+          "evidenceLines": [
+            266
+          ]
+        },
+        {
+          "turn": "CH-09-S01-T09",
+          "source": "F110:278-300",
+          "choices": "A",
+          "classification": "supervisor-block",
+          "evidenceLines": [
+            289
+          ]
+        },
+        {
+          "turn": "CH-09-S01-T10",
+          "source": "F110:301-323",
+          "choices": "A",
+          "classification": "supervisor-block",
+          "evidenceLines": [
+            312
+          ]
+        },
+        {
+          "turn": "CH-09-S02-T02",
+          "source": "F110:351-373",
+          "choices": "B",
+          "classification": "supervisor-block",
+          "evidenceLines": [
+            362
+          ]
+        },
+        {
+          "turn": "CH-09-S02-T03",
+          "source": "F110:374-396",
+          "choices": "A",
+          "classification": "supervisor-block",
+          "evidenceLines": [
+            385
+          ]
+        },
+        {
+          "turn": "CH-09-S02-T04",
+          "source": "F110:397-419",
+          "choices": "A",
+          "classification": "supervisor-block",
+          "evidenceLines": [
+            408
+          ]
+        },
+        {
+          "turn": "CH-09-S02-T05",
+          "source": "F110:420-442",
+          "choices": "A",
+          "classification": "supervisor-block",
+          "evidenceLines": [
+            431
+          ]
+        },
+        {
+          "turn": "CH-09-S02-T06",
+          "source": "F110:443-465",
+          "choices": "A",
+          "classification": "supervisor-block",
+          "evidenceLines": [
+            454
+          ]
+        },
+        {
+          "turn": "CH-09-S02-T07",
+          "source": "F110:466-488",
+          "choices": "A",
+          "classification": "supervisor-block",
+          "evidenceLines": [
+            477
+          ]
+        },
+        {
+          "turn": "CH-09-S02-T08",
+          "source": "F110:489-511",
+          "choices": "B",
+          "classification": "supervisor-block",
+          "evidenceLines": [
+            500
+          ]
+        },
+        {
+          "turn": "CH-09-S02-T09",
+          "source": "F110:512-534",
+          "choices": "A",
+          "classification": "supervisor-block",
+          "evidenceLines": [
+            523
+          ]
+        },
+        {
+          "turn": "CH-09-S02-T10",
+          "source": "F110:535-557",
+          "choices": "A",
+          "classification": "supervisor-block",
+          "evidenceLines": [
+            546
+          ]
+        },
+        {
+          "turn": "CH-09-S03-T01",
+          "source": "F110:562-585",
+          "choices": "A",
+          "classification": "supervisor-block",
+          "evidenceLines": [
+            574
+          ]
+        },
+        {
+          "turn": "CH-09-S03-T02",
+          "source": "F110:586-608",
+          "choices": "A",
+          "classification": "supervisor-block",
+          "evidenceLines": [
+            597
+          ]
+        },
+        {
+          "turn": "CH-09-S03-T03",
+          "source": "F110:609-631",
+          "choices": "A",
+          "classification": "supervisor-block",
+          "evidenceLines": [
+            620
+          ]
+        },
+        {
+          "turn": "CH-09-S03-T04",
+          "source": "F110:632-654",
+          "choices": "A",
+          "classification": "supervisor-block",
+          "evidenceLines": [
+            643
+          ]
+        },
+        {
+          "turn": "CH-09-S03-T05",
+          "source": "F110:655-677",
+          "choices": "A",
+          "classification": "supervisor-block",
+          "evidenceLines": [
+            666
+          ]
+        },
+        {
+          "turn": "CH-09-S03-T06",
+          "source": "F110:678-700",
+          "choices": "A",
+          "classification": "supervisor-block",
+          "evidenceLines": [
+            689
+          ]
+        },
+        {
+          "turn": "CH-09-S03-T07",
+          "source": "F110:701-723",
+          "choices": "A",
+          "classification": "supervisor-block",
+          "evidenceLines": [
+            712
+          ]
+        },
+        {
+          "turn": "CH-09-S03-T08",
+          "source": "F110:724-746",
+          "choices": "A",
+          "classification": "supervisor-block",
+          "evidenceLines": [
+            735
+          ]
+        },
+        {
+          "turn": "CH-09-S03-T09",
+          "source": "F110:747-770",
+          "choices": "A",
+          "classification": "supervisor-block",
+          "evidenceLines": [
+            759
+          ]
+        },
+        {
+          "turn": "CH-09-S03-T10",
+          "source": "F110:771-793",
+          "choices": "A",
+          "classification": "supervisor-block",
+          "evidenceLines": [
+            782
+          ]
+        },
+        {
+          "turn": "CH-09-S04-T02",
+          "source": "F110:821-843",
+          "choices": "A",
+          "classification": "supervisor-block",
+          "evidenceLines": [
+            832
+          ]
+        },
+        {
+          "turn": "CH-09-S04-T03",
+          "source": "F110:844-866",
+          "choices": "A",
+          "classification": "supervisor-block",
+          "evidenceLines": [
+            855
+          ]
+        },
+        {
+          "turn": "CH-09-S04-T04",
+          "source": "F110:867-889",
+          "choices": "A",
+          "classification": "supervisor-block",
+          "evidenceLines": [
+            878
+          ]
+        },
+        {
+          "turn": "CH-09-S04-T05",
+          "source": "F110:890-912",
+          "choices": "A",
+          "classification": "supervisor-block",
+          "evidenceLines": [
+            901
+          ]
+        },
+        {
+          "turn": "CH-09-S04-T06",
+          "source": "F110:913-935",
+          "choices": "A",
+          "classification": "supervisor-block",
+          "evidenceLines": [
+            924
+          ]
+        },
+        {
+          "turn": "CH-09-S04-T07",
+          "source": "F110:936-958",
+          "choices": "A",
+          "classification": "supervisor-block",
+          "evidenceLines": [
+            947
+          ]
+        },
+        {
+          "turn": "CH-09-S04-T08",
+          "source": "F110:959-981",
+          "choices": "A",
+          "classification": "supervisor-block",
+          "evidenceLines": [
+            970
+          ]
+        },
+        {
+          "turn": "CH-09-S04-T09",
+          "source": "F110:982-1004",
+          "choices": "A",
+          "classification": "supervisor-block",
+          "evidenceLines": [
+            993
+          ]
+        },
+        {
+          "turn": "CH-09-S04-T10",
+          "source": "F110:1005-1027",
+          "choices": "A",
+          "classification": "supervisor-block",
+          "evidenceLines": [
+            1016
+          ]
+        },
+        {
+          "turn": "CH-09-S05-T01",
+          "source": "F110:1032-1054",
+          "choices": "A",
+          "classification": "supervisor-block",
+          "evidenceLines": [
+            1043
+          ]
+        },
+        {
+          "turn": "CH-09-S05-T02",
+          "source": "F110:1055-1077",
+          "choices": "A",
+          "classification": "supervisor-block",
+          "evidenceLines": [
+            1066
+          ]
+        },
+        {
+          "turn": "CH-09-S05-T03",
+          "source": "F110:1078-1100",
+          "choices": "A",
+          "classification": "supervisor-block",
+          "evidenceLines": [
+            1089
+          ]
+        },
+        {
+          "turn": "CH-09-S05-T04",
+          "source": "F110:1101-1123",
+          "choices": "A",
+          "classification": "supervisor-block",
+          "evidenceLines": [
+            1112
+          ]
+        },
+        {
+          "turn": "CH-09-S05-T05",
+          "source": "F110:1124-1146",
+          "choices": "A",
+          "classification": "supervisor-block",
+          "evidenceLines": [
+            1135
+          ]
+        },
+        {
+          "turn": "CH-09-S05-T06",
+          "source": "F110:1147-1169",
+          "choices": "A",
+          "classification": "supervisor-block",
+          "evidenceLines": [
+            1158
+          ]
+        },
+        {
+          "turn": "CH-09-S05-T07",
+          "source": "F110:1170-1192",
+          "choices": "A",
+          "classification": "supervisor-block",
+          "evidenceLines": [
+            1181
+          ]
+        },
+        {
+          "turn": "CH-09-S05-T08",
+          "source": "F110:1193-1215",
+          "choices": "A",
+          "classification": "supervisor-block",
+          "evidenceLines": [
+            1204
+          ]
+        },
+        {
+          "turn": "CH-09-S05-T09",
+          "source": "F110:1216-1238",
+          "choices": "A",
+          "classification": "supervisor-block",
+          "evidenceLines": [
+            1227
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CH-16",
+      "missing": 84,
+      "items": [
+        {
+          "turn": "CH-16-S02-T01",
+          "source": "F159:297-322",
+          "choices": "BCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            311,
+            313,
+            315
+          ]
+        },
+        {
+          "turn": "CH-16-S02-T02",
+          "source": "F159:323-348",
+          "choices": "ACD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            337,
+            339,
+            341
+          ]
+        },
+        {
+          "turn": "CH-16-S02-T03",
+          "source": "F159:349-374",
+          "choices": "ACD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            363,
+            365,
+            367
+          ]
+        },
+        {
+          "turn": "CH-16-S02-T04",
+          "source": "F159:375-400",
+          "choices": "BCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            389,
+            391,
+            393
+          ]
+        },
+        {
+          "turn": "CH-16-S02-T05",
+          "source": "F159:401-426",
+          "choices": "ABD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            415,
+            417,
+            419
+          ]
+        },
+        {
+          "turn": "CH-16-S02-T06",
+          "source": "F159:427-452",
+          "choices": "ACD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            441,
+            443,
+            445
+          ]
+        },
+        {
+          "turn": "CH-16-S02-T07",
+          "source": "F159:453-478",
+          "choices": "ACD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            467,
+            469,
+            471
+          ]
+        },
+        {
+          "turn": "CH-16-S02-T08",
+          "source": "F159:479-504",
+          "choices": "ACD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            493,
+            495,
+            497
+          ]
+        },
+        {
+          "turn": "CH-16-S02-T09",
+          "source": "F159:505-530",
+          "choices": "ACD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            519,
+            521,
+            523
+          ]
+        },
+        {
+          "turn": "CH-16-S02-T10",
+          "source": "F159:531-556",
+          "choices": "BCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            545,
+            547,
+            549
+          ]
+        },
+        {
+          "turn": "CH-16-S03-T02",
+          "source": "F159:584-608",
+          "choices": "ACD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            597,
+            599,
+            601
+          ]
+        },
+        {
+          "turn": "CH-16-S03-T03",
+          "source": "F159:609-633",
+          "choices": "ACD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            622,
+            624,
+            626
+          ]
+        },
+        {
+          "turn": "CH-16-S03-T04",
+          "source": "F159:634-658",
+          "choices": "ACD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            647,
+            649,
+            651
+          ]
+        },
+        {
+          "turn": "CH-16-S03-T05",
+          "source": "F159:659-683",
+          "choices": "ACD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            672,
+            674,
+            676
+          ]
+        },
+        {
+          "turn": "CH-16-S03-T06",
+          "source": "F159:684-708",
+          "choices": "ACD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            697,
+            699,
+            701
+          ]
+        },
+        {
+          "turn": "CH-16-S03-T07",
+          "source": "F159:709-734",
+          "choices": "ACD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            723,
+            725,
+            727
+          ]
+        },
+        {
+          "turn": "CH-16-S03-T08",
+          "source": "F159:735-759",
+          "choices": "ACD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            748,
+            750,
+            752
+          ]
+        },
+        {
+          "turn": "CH-16-S03-T09",
+          "source": "F159:760-785",
+          "choices": "ACD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            774,
+            776,
+            778
+          ]
+        },
+        {
+          "turn": "CH-16-S03-T10",
+          "source": "F159:786-811",
+          "choices": "BCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            800,
+            802,
+            804
+          ]
+        },
+        {
+          "turn": "CH-16-S04-T01",
+          "source": "F159:813-838",
+          "choices": "BCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            827,
+            829,
+            831
+          ]
+        },
+        {
+          "turn": "CH-16-S04-T02",
+          "source": "F159:839-863",
+          "choices": "ACD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            852,
+            854,
+            856
+          ]
+        },
+        {
+          "turn": "CH-16-S04-T03",
+          "source": "F159:864-888",
+          "choices": "BCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            877,
+            879,
+            881
+          ]
+        },
+        {
+          "turn": "CH-16-S04-T04",
+          "source": "F159:889-913",
+          "choices": "ACD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            902,
+            904,
+            906
+          ]
+        },
+        {
+          "turn": "CH-16-S04-T05",
+          "source": "F159:914-938",
+          "choices": "ACD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            927,
+            929,
+            931
+          ]
+        },
+        {
+          "turn": "CH-16-S04-T06",
+          "source": "F159:939-964",
+          "choices": "BCD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            953,
+            955,
+            957
+          ]
+        },
+        {
+          "turn": "CH-16-S04-T07",
+          "source": "F159:965-989",
+          "choices": "ACD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            978,
+            980,
+            982
+          ]
+        },
+        {
+          "turn": "CH-16-S04-T08",
+          "source": "F159:990-1014",
+          "choices": "ACD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            1003,
+            1005,
+            1007
+          ]
+        },
+        {
+          "turn": "CH-16-S04-T09",
+          "source": "F159:1015-1039",
+          "choices": "ACD",
+          "classification": "state-evidence",
+          "evidenceLines": [
+            1028,
+            1030,
+            1032
+          ]
+        }
+      ]
+    }
+  ],
+  "alternateChecks": [
+    {
+      "turn": "CP-11-S07-T01",
+      "alternate": "F236",
+      "matchingTherapistChoices": []
+    },
+    {
+      "turn": "CP-11-S07-T01",
+      "alternate": "F247",
+      "matchingTherapistChoices": []
+    },
+    {
+      "turn": "CP-11-S07-T01",
+      "alternate": "F172",
+      "matchingTherapistChoices": []
+    },
+    {
+      "turn": "CP-11-S07-T01",
+      "alternate": "F164",
+      "matchingTherapistChoices": []
+    },
+    {
+      "turn": "CP-13-S06-T10",
+      "alternate": "F244",
+      "matchingTherapistChoices": []
+    },
+    {
+      "turn": "CP-13-S06-T10",
+      "alternate": "F241",
+      "matchingTherapistChoices": []
+    }
+  ],
+  "archivedFragments": [
+    {
+      "case": "CP-07",
+      "source": "F253:1122-2275",
+      "reason": "alternateSequence",
+      "missingReferenceChoices": 0
+    },
+    {
+      "case": "CP-08",
+      "source": "F248:1113-2195",
+      "reason": "alternateSequence",
+      "missingReferenceChoices": 0
+    },
+    {
+      "case": "CP-17",
+      "source": "F245:940-1164",
+      "reason": "missingSessionHeader",
+      "missingReferenceChoices": 0
+    }
+  ],
+  "unassignedSourceReactions": [
+    {
+      "turn": "AD-21-S01-T01",
+      "source": "F064:38-55",
+      "paragraphs": 1,
+      "missingReferenceChoices": ""
+    },
+    {
+      "turn": "AD-21-S01-T02",
+      "source": "F064:56-73",
+      "paragraphs": 1,
+      "missingReferenceChoices": ""
+    },
+    {
+      "turn": "AD-21-S01-T03",
+      "source": "F064:74-91",
+      "paragraphs": 1,
+      "missingReferenceChoices": ""
+    },
+    {
+      "turn": "AD-21-S01-T04",
+      "source": "F064:92-109",
+      "paragraphs": 1,
+      "missingReferenceChoices": ""
+    },
+    {
+      "turn": "AD-21-S01-T05",
+      "source": "F064:110-127",
+      "paragraphs": 1,
+      "missingReferenceChoices": ""
+    },
+    {
+      "turn": "AD-21-S01-T06",
+      "source": "F064:128-145",
+      "paragraphs": 1,
+      "missingReferenceChoices": ""
+    },
+    {
+      "turn": "AD-21-S01-T07",
+      "source": "F064:146-163",
+      "paragraphs": 1,
+      "missingReferenceChoices": ""
+    },
+    {
+      "turn": "AD-21-S01-T08",
+      "source": "F064:164-181",
+      "paragraphs": 1,
+      "missingReferenceChoices": ""
+    },
+    {
+      "turn": "AD-21-S01-T09",
+      "source": "F064:182-199",
+      "paragraphs": 1,
+      "missingReferenceChoices": ""
+    },
+    {
+      "turn": "AD-21-S01-T10",
+      "source": "F064:200-217",
+      "paragraphs": 1,
+      "missingReferenceChoices": ""
+    },
+    {
+      "turn": "AD-21-S01-T11",
+      "source": "F064:218-235",
+      "paragraphs": 1,
+      "missingReferenceChoices": ""
+    },
+    {
+      "turn": "AD-21-S01-T12",
+      "source": "F064:236-253",
+      "paragraphs": 1,
+      "missingReferenceChoices": ""
+    },
+    {
+      "turn": "AD-21-S01-T13",
+      "source": "F064:254-271",
+      "paragraphs": 1,
+      "missingReferenceChoices": ""
+    },
+    {
+      "turn": "AD-21-S01-T14",
+      "source": "F064:272-289",
+      "paragraphs": 1,
+      "missingReferenceChoices": ""
+    },
+    {
+      "turn": "AD-21-S01-T15",
+      "source": "F064:290-305",
+      "paragraphs": 1,
+      "missingReferenceChoices": ""
+    },
+    {
+      "turn": "AD-21-S02-T01",
+      "source": "F064:308-322",
+      "paragraphs": 1,
+      "missingReferenceChoices": ""
+    },
+    {
+      "turn": "AD-21-S02-T02",
+      "source": "F064:323-337",
+      "paragraphs": 1,
+      "missingReferenceChoices": "ABCD"
+    },
+    {
+      "turn": "AD-21-S02-T03",
+      "source": "F064:338-352",
+      "paragraphs": 1,
+      "missingReferenceChoices": "ABCD"
+    },
+    {
+      "turn": "AD-21-S02-T04",
+      "source": "F064:353-367",
+      "paragraphs": 1,
+      "missingReferenceChoices": "ABCD"
+    },
+    {
+      "turn": "AD-21-S02-T05",
+      "source": "F064:368-382",
+      "paragraphs": 1,
+      "missingReferenceChoices": "ABCD"
+    },
+    {
+      "turn": "AD-21-S02-T06",
+      "source": "F064:383-397",
+      "paragraphs": 1,
+      "missingReferenceChoices": "ABCD"
+    },
+    {
+      "turn": "AD-21-S02-T07",
+      "source": "F064:398-412",
+      "paragraphs": 1,
+      "missingReferenceChoices": "ABCD"
+    },
+    {
+      "turn": "AD-21-S02-T08",
+      "source": "F064:413-427",
+      "paragraphs": 1,
+      "missingReferenceChoices": "ABCD"
+    },
+    {
+      "turn": "AD-21-S02-T09",
+      "source": "F064:428-442",
+      "paragraphs": 1,
+      "missingReferenceChoices": "ABCD"
+    },
+    {
+      "turn": "AD-21-S02-T10",
+      "source": "F064:443-457",
+      "paragraphs": 1,
+      "missingReferenceChoices": "ABCD"
+    },
+    {
+      "turn": "AD-21-S02-T11",
+      "source": "F064:458-472",
+      "paragraphs": 1,
+      "missingReferenceChoices": "ABCD"
+    },
+    {
+      "turn": "AD-21-S02-T12",
+      "source": "F064:473-488",
+      "paragraphs": 1,
+      "missingReferenceChoices": "ABCD"
+    },
+    {
+      "turn": "AD-21-S03-T01",
+      "source": "F064:491-505",
+      "paragraphs": 1,
+      "missingReferenceChoices": ""
+    },
+    {
+      "turn": "AD-21-S03-T02",
+      "source": "F064:506-520",
+      "paragraphs": 1,
+      "missingReferenceChoices": "ABCD"
+    },
+    {
+      "turn": "AD-21-S03-T03",
+      "source": "F064:521-535",
+      "paragraphs": 1,
+      "missingReferenceChoices": "ABCD"
+    },
+    {
+      "turn": "AD-21-S03-T04",
+      "source": "F064:536-550",
+      "paragraphs": 1,
+      "missingReferenceChoices": "ABCD"
+    },
+    {
+      "turn": "AD-21-S03-T05",
+      "source": "F064:551-565",
+      "paragraphs": 1,
+      "missingReferenceChoices": "ABCD"
+    },
+    {
+      "turn": "AD-21-S03-T06",
+      "source": "F064:566-580",
+      "paragraphs": 1,
+      "missingReferenceChoices": "ABCD"
+    },
+    {
+      "turn": "AD-21-S03-T07",
+      "source": "F064:581-595",
+      "paragraphs": 1,
+      "missingReferenceChoices": "ABCD"
+    },
+    {
+      "turn": "AD-21-S03-T08",
+      "source": "F064:596-610",
+      "paragraphs": 1,
+      "missingReferenceChoices": "ABCD"
+    },
+    {
+      "turn": "AD-21-S03-T09",
+      "source": "F064:611-625",
+      "paragraphs": 1,
+      "missingReferenceChoices": "ABCD"
+    },
+    {
+      "turn": "AD-21-S03-T10",
+      "source": "F064:626-640",
+      "paragraphs": 1,
+      "missingReferenceChoices": "ABCD"
+    },
+    {
+      "turn": "AD-21-S03-T11",
+      "source": "F064:641-655",
+      "paragraphs": 1,
+      "missingReferenceChoices": "ABCD"
+    },
+    {
+      "turn": "AD-21-S03-T12",
+      "source": "F064:656-670",
+      "paragraphs": 1,
+      "missingReferenceChoices": "ABCD"
+    },
+    {
+      "turn": "AD-21-S04-T01",
+      "source": "F064:673-687",
+      "paragraphs": 1,
+      "missingReferenceChoices": ""
+    },
+    {
+      "turn": "AD-21-S04-T02",
+      "source": "F064:688-702",
+      "paragraphs": 1,
+      "missingReferenceChoices": "ABCD"
+    },
+    {
+      "turn": "AD-21-S04-T03",
+      "source": "F064:703-717",
+      "paragraphs": 1,
+      "missingReferenceChoices": "ABCD"
+    },
+    {
+      "turn": "AD-21-S04-T04",
+      "source": "F064:718-732",
+      "paragraphs": 1,
+      "missingReferenceChoices": "ABCD"
+    },
+    {
+      "turn": "AD-21-S04-T05",
+      "source": "F064:733-747",
+      "paragraphs": 1,
+      "missingReferenceChoices": "ABCD"
+    },
+    {
+      "turn": "AD-21-S04-T06",
+      "source": "F064:748-762",
+      "paragraphs": 1,
+      "missingReferenceChoices": "ABCD"
+    },
+    {
+      "turn": "AD-21-S04-T07",
+      "source": "F064:763-777",
+      "paragraphs": 1,
+      "missingReferenceChoices": "ABCD"
+    },
+    {
+      "turn": "AD-21-S04-T08",
+      "source": "F064:778-792",
+      "paragraphs": 1,
+      "missingReferenceChoices": "ABCD"
+    },
+    {
+      "turn": "AD-21-S04-T09",
+      "source": "F064:793-807",
+      "paragraphs": 1,
+      "missingReferenceChoices": "ABCD"
+    },
+    {
+      "turn": "AD-21-S04-T10",
+      "source": "F064:808-822",
+      "paragraphs": 1,
+      "missingReferenceChoices": "ABCD"
+    },
+    {
+      "turn": "AD-21-S04-T11",
+      "source": "F064:823-837",
+      "paragraphs": 1,
+      "missingReferenceChoices": "ABCD"
+    },
+    {
+      "turn": "AD-21-S04-T12",
+      "source": "F064:838-852",
+      "paragraphs": 1,
+      "missingReferenceChoices": "ABCD"
+    }
+  ]
+}
