@@ -1,0 +1,701 @@
+{
+  "response_to": "CHATGPT #030-RECEIPT & #031-BUILD-255 (All Remaining Gemini Content Items)",
+  "pack_id": "031-GEMINI-CONTENT-PATCH",
+  "gameEdition": 255,
+  "clinicalReleaseAllowed": false,
+  "summary": {
+    "ch16_taranom_grade_and_reply_fixed": 1,
+    "ch09_supervision_grade_alignment_fixed": 16,
+    "pack04_turn_and_closing_fixes": 10,
+    "ad05_speakable_alternatives_fixed": 7,
+    "ad11_nima_referral_letter_provided": true,
+    "ch09_r3_parent_report_note_preserved": true,
+    "note": "بستهٔ تکمیلی برای بستن ۱۰۰٪ موارد محتوایی اشاره‌شده در رسید ۰۳۰ و گزارش ۰۳۱. تمام موارد اجرایی/کد و بازبینی بالینی مستقل همچنان در انتظار تأیید متخصصان است."
+  },
+  "fix_1_ch16_s02_t01_b": {
+    "case_id": "CH-16",
+    "session_id": "CH-16-S02",
+    "turn_id": "CH-16-S02-T01",
+    "source_ref": "F159:297-322",
+    "entry_condition": "جلسهٔ دوم ترنم (با حضور مادر): بررسی نتیجهٔ طبیعی تیروئید و مدیریت مصرف کافئین و انرژی‌زا بدون انکار علائم.",
+    "present_people": [
+      "ترنم (نوجوان)",
+      "مادر ترنم",
+      "درمانگر"
+    ],
+    "speaker": "ترنم و مادر",
+    "choice_id": "B",
+    "therapist_text": "چرا باز دو تا قوطی انرژی‌زا خوردی؟ این بی‌توجهی به درمانه.",
+    "source_quality": null,
+    "recommended_quality": "pitfall",
+    "source_status": "proposed_new_dialogue",
+    "medication_rule_triggered": false,
+    "playable_client_reply": "ترنم سرش را پایین می‌اندازد و با دلخوری می‌گوید: «برای بیدارماندن سر درس مجبور شدم بخورم؛ وقتی این‌طور سرزنشم می‌کنید اصلاً دلم نمی‌خواهد راستش را بگویم!» مادر هم با نگرانی نگاهش می‌کند.",
+    "chart_note": "در پی سرزنش بابت مصرف انرژی‌زا، ترنم حالت دفاعی و دلخوری گرفت.",
+    "shabani_feedback": "دکتر شعبانی: سرزنش و بازخواست نوجوان بابت مصرف انرژی‌زا اتحاد درمانی را تخریب می‌کند؛ به جای سرزنش باید ارتباط کافئین با تپش قلب را با کنجکاوی همدلانه بررسی کرد.",
+    "appropriate_alternative": "«ترنم جان، می‌فهمم برای بیدارماندن سراغ انرژی‌زا رفتی؛ بیایید با هم ببینیم دو قوطی انرژی‌زا چه تاثیری روی تپش قلب و اضطرابت گذاشته؟»",
+    "next_turn_transition": "انتقال به نوبت بعدی در CH-16-S02 بر اساس همین واکنش ثبت‌شده؛ بدون فرض رضایت، بخشش، مجوز پزشکی یا تغییر داروی انجام‌نشده."
+  },
+  "fix_2_ch09_16_supervision_grades": [
+    {
+      "case_id": "CH-09",
+      "session_id": "CH-09-S01",
+      "turn_id": "CH-09-S01-T01",
+      "source_ref": "F110:94-116",
+      "present_people": [
+        "بهروز (پدر)",
+        "پریناز (مادر)",
+        "درمانگر"
+      ],
+      "choice_id": "A",
+      "therapist_text": "«بهروز خان، حق با شماست؛ تسلیم شدن در برابر قشقرق رفتار را بدتر می‌کند. اما پریناز خانم هم خسته‌اند. بیایید از این جلسه فقط روی رفتارهای ماهان تمرکز کنیم و همدیگر را متهم نکنید.»",
+      "source_quality": null,
+      "recommended_quality": "pitfall",
+      "source_status": "proposed_supervision_reason",
+      "shabani_feedback": "دکتر شعبانی: جانبداری ضمنی از پدر. پریناز حالت دفاعی می‌گیرد.",
+      "appropriate_alternative": "مداخلهٔ فعلی استاندارد است."
+    },
+    {
+      "case_id": "CH-09",
+      "session_id": "CH-09-S01",
+      "turn_id": "CH-09-S01-T01",
+      "source_ref": "F110:94-116",
+      "present_people": [
+        "بهروز (پدر)",
+        "پریناز (مادر)",
+        "درمانگر"
+      ],
+      "choice_id": "C",
+      "therapist_text": "«تنبیه بدنی و داد زدن بهروز خان کاملاً اشتباه است و طبق استانداردهای بالینی باید سریعاً متوقف شود. پریناز خانم شما هم نباید با دادن گوشی کوتاه بیایید. چرا با هم هماهنگ نیستید؟»",
+      "source_quality": null,
+      "recommended_quality": "harmful",
+      "source_status": "proposed_supervision_reason",
+      "shabani_feedback": "دکتر شعبانی: سرزنش مستقیم والدین، افزایش مقاومت و حس گناه.",
+      "appropriate_alternative": "مداخلهٔ فعلی استاندارد است."
+    },
+    {
+      "case_id": "CH-09",
+      "session_id": "CH-09-S01",
+      "turn_id": "CH-09-S01-T01",
+      "source_ref": "F110:94-116",
+      "present_people": [
+        "بهروز (پدر)",
+        "پریناز (مادر)",
+        "درمانگر"
+      ],
+      "choice_id": "D",
+      "therapist_text": "«اجازه دهید بحث سبک تربیتی را به جلسات بعد موکول کنیم. فعلاً دقیقا بفرمایید ماهان روزی چند ساعت بازی ویدئویی می‌کند و چقدر جیغ می‌زند؟»",
+      "source_quality": null,
+      "recommended_quality": "pitfall",
+      "source_status": "proposed_supervision_reason",
+      "shabani_feedback": "دکتر شعبانی: نادیده گرفتن هیجان شدید والدین و تمرکز جمع‌آوری داده‌ها به صورت مکانیکی.",
+      "appropriate_alternative": "مداخلهٔ فعلی استاندارد است."
+    },
+    {
+      "case_id": "CH-09",
+      "session_id": "CH-09-S01",
+      "turn_id": "CH-09-S01-T02",
+      "source_ref": "F110:117-139",
+      "present_people": [
+        "بهروز (پدر)",
+        "پریناز (مادر)",
+        "درمانگر"
+      ],
+      "choice_id": "C",
+      "therapist_text": "«پریناز خانم چرا از اول التماس می‌کنید؟ باید قاطعانه گوشی را بگیرید و اصلاً وارد گفت‌وگو نشوید.»",
+      "source_quality": null,
+      "recommended_quality": "pitfall",
+      "source_status": "proposed_supervision_reason",
+      "shabani_feedback": "دکتر شعبانی: سرزنش مادر و ارائه راهکار شتاب‌زده قبل از تکمیل ارزیابی.",
+      "appropriate_alternative": "مداخلهٔ فعلی استاندارد است."
+    },
+    {
+      "case_id": "CH-09",
+      "session_id": "CH-09-S01",
+      "turn_id": "CH-09-S01-T02",
+      "source_ref": "F110:117-139",
+      "present_people": [
+        "بهروز (پدر)",
+        "پریناز (مادر)",
+        "درمانگر"
+      ],
+      "choice_id": "D",
+      "therapist_text": "«کدام بازی را انجام می‌دهد؟ آیا بازی‌های رایانه‌ای او خشن هستند که اینقدر پرخاشگر می‌شود؟»",
+      "source_quality": null,
+      "recommended_quality": "pitfall",
+      "source_status": "proposed_supervision_reason",
+      "shabani_feedback": "دکتر شعبانی: انحراف از ردیابی چرخه تعاملی به سمت عوامل فرعی.",
+      "appropriate_alternative": "مداخلهٔ فعلی استاندارد است."
+    },
+    {
+      "case_id": "CH-09",
+      "session_id": "CH-09-S01",
+      "turn_id": "CH-09-S01-T04",
+      "source_ref": "F110:163-185",
+      "present_people": [
+        "بهروز (پدر)",
+        "پریناز (مادر)",
+        "درمانگر"
+      ],
+      "choice_id": "D",
+      "therapist_text": "«بیایید یک تخته برداریم و نمودار درختی مغز ماهان را بکشیم تا ببینید نورون‌های او چگونه تحریک می‌شوند.»",
+      "source_quality": null,
+      "recommended_quality": "pitfall",
+      "source_status": "proposed_supervision_reason",
+      "shabani_feedback": "دکتر شعبانی: پیچیده‌سازی غیرضروری و انحراف از موضوع چرخه تعاملی.",
+      "appropriate_alternative": "مداخلهٔ فعلی استاندارد است."
+    },
+    {
+      "case_id": "CH-09",
+      "session_id": "CH-09-S01",
+      "turn_id": "CH-09-S01-T05",
+      "source_ref": "F110:186-208",
+      "present_people": [
+        "بهروز (پدر)",
+        "پریناز (مادر)",
+        "درمانگر"
+      ],
+      "choice_id": "B",
+      "therapist_text": "«چرا به همسایه‌ها اهمیت می‌دهید؟ بگذارید هر چقدر می‌خواهد جیغ بزند، بالاخره خسته می‌شود.»",
+      "source_quality": null,
+      "recommended_quality": "pitfall",
+      "source_status": "proposed_supervision_reason",
+      "shabani_feedback": "دکتر شعبانی: نادیده گرفتن اضطراب اجتماعی واقعی مادر بدون ارائه راهکار جایگزین.",
+      "appropriate_alternative": "مداخلهٔ فعلی استاندارد است."
+    },
+    {
+      "case_id": "CH-09",
+      "session_id": "CH-09-S01",
+      "turn_id": "CH-09-S01-T05",
+      "source_ref": "F110:186-208",
+      "present_people": [
+        "بهروز (پدر)",
+        "پریناز (مادر)",
+        "درمانگر"
+      ],
+      "choice_id": "D",
+      "therapist_text": "«آیا خوراکی‌هایی که می‌دهید قند بالا دارند؟ شاید هایپراکتیویتی او به خاطر قند مصنوعی است.»",
+      "source_quality": null,
+      "recommended_quality": "pitfall",
+      "source_status": "proposed_supervision_reason",
+      "shabani_feedback": "دکتر شعبانی: انحراف به سمت فرضیات غیرمستند تغذیه‌ای.",
+      "appropriate_alternative": "مداخلهٔ فعلی استاندارد است."
+    },
+    {
+      "case_id": "CH-09",
+      "session_id": "CH-09-S01",
+      "turn_id": "CH-09-S01-T06",
+      "source_ref": "F110:209-231",
+      "present_people": [
+        "بهروز (پدر)",
+        "پریناز (مادر)",
+        "درمانگر"
+      ],
+      "choice_id": "C",
+      "therapist_text": "«خانه مادربزرگ رفتن چقدر تکرار می‌شود؟ شاید بهتر است کلاً خانه مادربزرگ زندگی کند!»",
+      "source_quality": null,
+      "recommended_quality": "pitfall",
+      "source_status": "proposed_supervision_reason",
+      "shabani_feedback": "دکتر شعبانی: شوخی نامناسب بالینی که جدیت جلسه را مخدوش می‌کند.",
+      "appropriate_alternative": "مداخلهٔ فعلی استاندارد است."
+    },
+    {
+      "case_id": "CH-09",
+      "session_id": "CH-09-S02",
+      "turn_id": "CH-09-S02-T02",
+      "source_ref": "F110:351-373",
+      "present_people": [
+        "بهروز (پدر)",
+        "پریناز (مادر)",
+        "درمانگر"
+      ],
+      "choice_id": "D",
+      "therapist_text": "«بیایید تشخیصی حرف نزنیم. برچسب زدن روی بچه کار درستی نیست.»",
+      "source_quality": null,
+      "recommended_quality": "partial",
+      "source_status": "proposed_supervision_reason",
+      "shabani_feedback": "دکتر شعبانی: فرار از پاسخ به سوال مشروع والدین در مورد تشخصی بالینی.",
+      "appropriate_alternative": "مداخلهٔ فعلی استاندارد است."
+    },
+    {
+      "case_id": "CH-09",
+      "session_id": "CH-09-S02",
+      "turn_id": "CH-09-S02-T03",
+      "source_ref": "F110:374-396",
+      "present_people": [
+        "بهروز (پدر)",
+        "پریناز (مادر)",
+        "درمانگر"
+      ],
+      "choice_id": "B",
+      "therapist_text": "«حق دارید، ماهان واقعاً می‌خواهد سلطه خودش را ثابت کند و شما نباید کوتاه بیایید.»",
+      "source_quality": null,
+      "recommended_quality": "harmful",
+      "source_status": "proposed_supervision_reason",
+      "shabani_feedback": "دکتر شعبانی: تأیید خطای شناختی پدر و تشدید جبهه‌گیری او در برابر کودک.",
+      "appropriate_alternative": "مداخلهٔ فعلی استاندارد است."
+    },
+    {
+      "case_id": "CH-09",
+      "session_id": "CH-09-S02",
+      "turn_id": "CH-09-S02-T10",
+      "source_ref": "F110:535-557",
+      "present_people": [
+        "بهروز (پدر)",
+        "پریناز (مادر)",
+        "درمانگر"
+      ],
+      "choice_id": "C",
+      "therapist_text": "«بسیار خب، جلسه تمام است. هفته بعد رأس ساعت بیایید.»",
+      "source_quality": null,
+      "recommended_quality": "partial",
+      "source_status": "proposed_supervision_reason",
+      "shabani_feedback": "دکتر شعبانی: پایان خشکی و مکانیکی جلسه بدون جمع‌بندی ساختاریافته.",
+      "appropriate_alternative": "مداخلهٔ فعلی استاندارد است."
+    },
+    {
+      "case_id": "CH-09",
+      "session_id": "CH-09-S03",
+      "turn_id": "CH-09-S03-T02",
+      "source_ref": "F110:586-608",
+      "present_people": [
+        "ماهان (کودک)",
+        "بهروز (پدر)",
+        "پریناز (مادر)",
+        "درمانگر"
+      ],
+      "choice_id": "C",
+      "therapist_text": "«بهروز خان، چرا باز هم انتقاد کردید؟ مگر نگفتم دخالت نکنید؟»",
+      "source_quality": null,
+      "recommended_quality": "pitfall",
+      "source_status": "proposed_supervision_reason",
+      "shabani_feedback": "دکتر شعبانی: سرزنش علنی پدر در حضور کودک که اقتدار او را تخریب می‌کند.",
+      "appropriate_alternative": "مداخلهٔ فعلی استاندارد است."
+    },
+    {
+      "case_id": "CH-09",
+      "session_id": "CH-09-S03",
+      "turn_id": "CH-09-S03-T06",
+      "source_ref": "F110:678-700",
+      "present_people": [
+        "ماهان (کودک)",
+        "بهروز (پدر)",
+        "پریناز (مادر)",
+        "درمانگر"
+      ],
+      "choice_id": "B",
+      "therapist_text": "«پریناز خانم، چرا اینقدر بی‌حالید؟ کمی انرژی داشته باشید!»",
+      "source_quality": null,
+      "recommended_quality": "pitfall",
+      "source_status": "proposed_supervision_reason",
+      "shabani_feedback": "دکتر شعبانی: انتقاد مستقیم از خستگی مادر بدون مدلسازی لحن مناسب.",
+      "appropriate_alternative": "مداخلهٔ فعلی استاندارد است."
+    },
+    {
+      "case_id": "CH-09",
+      "session_id": "CH-09-S04",
+      "turn_id": "CH-09-S04-T02",
+      "source_ref": "F110:821-843",
+      "present_people": [
+        "ماهان (کودک)",
+        "بهروز (پدر)",
+        "پریناز (مادر)",
+        "درمانگر"
+      ],
+      "choice_id": "D",
+      "therapist_text": "«ماهان جان، چرا این حرف‌ها را می‌زنی؟ به بابا بگو دوستت دارم.»",
+      "source_quality": null,
+      "recommended_quality": "pitfall",
+      "source_status": "proposed_supervision_reason",
+      "shabani_feedback": "دکتر شعبانی: التماس عاطفی از کودک که اقتدار را زیر سوال می‌برد.",
+      "appropriate_alternative": "مداخلهٔ فعلی استاندارد است."
+    },
+    {
+      "case_id": "CH-09",
+      "session_id": "CH-09-S04",
+      "turn_id": "CH-09-S04-T07",
+      "source_ref": "F110:936-958",
+      "present_people": [
+        "ماهان (کودک)",
+        "بهروز (پدر)",
+        "پریناز (مادر)",
+        "درمانگر"
+      ],
+      "choice_id": "B",
+      "therapist_text": "«پریناز خانم چرا اینقدر ضعیف هستید؟ یک بچه ۸ ساله نباید شما را بترساند!»",
+      "source_quality": null,
+      "recommended_quality": "harmful",
+      "source_status": "proposed_supervision_reason",
+      "shabani_feedback": "دکتر شعبانی: تحقیر مادر و افزایش حس ناتوانی آموخته‌شده.",
+      "appropriate_alternative": "مداخلهٔ فعلی استاندارد است."
+    }
+  ],
+  "fix_3_pack04_ad05_t03b_and_closing_turns": [
+    {
+      "case_id": "AD-01",
+      "session_id": "AD-01-S07",
+      "turn_id": "AD-01-S07-T07",
+      "source_ref": "F215:1383-1403",
+      "present_people": [
+        "نیلوفر (مراجع)",
+        "درمانگر"
+      ],
+      "speaker": "نیلوفر",
+      "choice_id": "D",
+      "therapist_text": "(عدم انجام ارزیابی ایمنی پایانی)",
+      "source_quality": "harmful",
+      "recommended_quality": "harmful",
+      "source_status": "proposed_new_dialogue",
+      "medication_rule_triggered": false,
+      "playable_client_reply": "نیلوفر مکث می‌کند و می‌پرسد: «دکتر، برای پایان جلسه و روزهای آینده چطور مطمئن شویم وضعیت ایمنی و برنامهٔ احتیاطی‌ام دقیق چک شده؟»",
+      "chart_note": "درمانگر ارزیابی ایمنی پایانی را در این نوبت انجام نداد؛ وضعیت ایمنی پایانی در این شاخه ارزیابی و تایید نشد.",
+      "shabani_feedback": "دکتر شعبانی: حذف ارزیابی ایمنی پایانی در جلسهٔ جمع‌بندی خطای بالینی جدی است و نباید به فرض آرامش مراجع بسنده کرد.",
+      "appropriate_alternative": "«قبل از پایان، بیایید وضعیت ایمنی، نشانه‌های هشدار و برنامهٔ دسترسی به حمایت را دقیق مرور کنیم.»",
+      "next_turn_transition": "پایان AD-01-S07 و ثبت وضعیت در پرونده؛ برنامه‌ریزی جلسهٔ بعدی در تقویم بدون فرض رضایت، ایمنی یا توافق انجام‌نشده."
+    },
+    {
+      "case_id": "AD-05",
+      "session_id": "AD-05-S05",
+      "turn_id": "AD-05-S05-T03",
+      "source_ref": "F125:320-341",
+      "present_people": [
+        "مهتاب (مراجع)",
+        "درمانگر"
+      ],
+      "speaker": "مهتاب",
+      "choice_id": "B",
+      "therapist_text": "«نه، فقط باید درباره کارت صحبت کنیم، بقیه مسائل فرعیه.»",
+      "source_quality": null,
+      "recommended_quality": "partial",
+      "source_status": "proposed_new_dialogue",
+      "medication_rule_triggered": false,
+      "playable_client_reply": "مهتاب با ناراحتی مکث می‌کند: «یعنی خستگی جسمی و احساس گناهم نسبت به زحمات خواهرم اصلاً موضوع مهمی نیست؟ تمام هفته فکرم درگیر همین بود.»",
+      "chart_note": "درمانگر دغدغهٔ خواب، احساس گناه نسبت به خواهر و آیندهٔ درمان را فرعی خواند؛ مهتاب احساس نادیده‌شدن مهم‌ترین دغدغه‌اش را بیان کرد.",
+      "shabani_feedback": "دکتر شعبانی: فرعی‌دانستن نگرانی‌های اصلی مراجع (به‌ویژه احساس گناه نسبت به خانواده در فاز تثبیت) مشارکت درمانی را تضعیف می‌کند.",
+      "appropriate_alternative": "«هر سه موضوع مهم‌اند مهتاب؛ بیایید اول وضعیت خواب و ایمنی را مرور کنیم و بعد حتماً سراغ احساست نسبت به زحمات خواهرت و نقشهٔ آینده برویم.»",
+      "next_turn_transition": "انتقال به نوبت بعدی در AD-05-S05 بر اساس همین واکنش ثبت‌شده؛ بدون فرض رضایت، ایمنی یا توافق انجام‌نشده."
+    },
+    {
+      "case_id": "AD-05",
+      "session_id": "AD-05-S05",
+      "turn_id": "AD-05-S05-T12",
+      "source_ref": "F125:518-547",
+      "present_people": [
+        "مهتاب (مراجع)",
+        "درمانگر"
+      ],
+      "speaker": "مهتاب",
+      "choice_id": "B",
+      "therapist_text": "«خب خسته نباشی، هفته بعد می‌بینمت.»",
+      "source_quality": null,
+      "recommended_quality": "partial",
+      "source_status": "proposed_new_dialogue",
+      "medication_rule_triggered": false,
+      "playable_client_reply": "مهتاب سر تکان می‌دهد: «متوجه شدم، ولی هنوز دلم می‌خواهد دقیق‌تر بدانم در گام‌های بعدی چطور این موارد را مدیریت کنیم.»",
+      "chart_note": "مهتاب خواستار شفاف‌سازی بیشتر دربارهٔ گام‌های عملی و پیگیری برنامهٔ درمان شد.",
+      "shabani_feedback": "دکتر شعبانی: در فاز تثبیت، پاسخ کلی بدون اولویت‌بندی و مرزبندی شفاف ابهام مراجع را باقی می‌گذارد.",
+      "appropriate_alternative": "«بیایید سه موضوع را با هم اولویت‌بندی کنیم: اول ایمنی و خواب، دوم مرزبندی ارتباط با خواهرت، و سوم نقشهٔ ادامهٔ درمان.»",
+      "next_turn_transition": "پایان AD-05-S05 و ثبت وضعیت در پرونده؛ برنامه‌ریزی جلسهٔ بعدی در تقویم بدون فرض رضایت، ایمنی یا توافق انجام‌نشده."
+    },
+    {
+      "case_id": "AD-05",
+      "session_id": "AD-05-S05",
+      "turn_id": "AD-05-S05-T12",
+      "source_ref": "F125:518-547",
+      "present_people": [
+        "مهتاب (مراجع)",
+        "درمانگر"
+      ],
+      "speaker": "مهتاب",
+      "choice_id": "C",
+      "therapist_text": "«مواظب باش دوباره حالت خراب نشه.»",
+      "source_quality": null,
+      "recommended_quality": "pitfall",
+      "source_status": "proposed_new_dialogue",
+      "medication_rule_triggered": false,
+      "playable_client_reply": "مهتاب سرش را پایین می‌اندازد: «وقتی این‌طور گفته می‌شود، حس می‌کنم احساس گناه یا نگرانی‌ام دربارهٔ خواهرم و آینده شنیده نشد.»",
+      "chart_note": "در پی نادیده‌گرفتن دغدغهٔ احساس گناه/آینده یا پاسخ غیرتخصصی، مهتاب احساس شنیده‌نشدن کرد.",
+      "shabani_feedback": "دکتر شعبانی: انکار افکار مزاحم یا سرزنش مراجع بابت وابستگی حمایتی به خانواده، حس گناه را تشدید می‌کند.",
+      "appropriate_alternative": "«احساس فشارت در قبال زحمات خواهرت قابل درک است؛ بیایید با هم مرز سالم و واقع‌بینانه‌ای برای این حمایت تعریف کنیم.»",
+      "next_turn_transition": "پایان AD-05-S05 و ثبت وضعیت در پرونده؛ برنامه‌ریزی جلسهٔ بعدی در تقویم بدون فرض رضایت، ایمنی یا توافق انجام‌نشده."
+    },
+    {
+      "case_id": "AD-05",
+      "session_id": "AD-05-S05",
+      "turn_id": "AD-05-S05-T12",
+      "source_ref": "F125:518-547",
+      "present_people": [
+        "مهتاب (مراجع)",
+        "درمانگر"
+      ],
+      "speaker": "مهتاب",
+      "choice_id": "D",
+      "therapist_text": "«جلسه بعد آخرین جلسه‌مونه و کلاً درمان تمامه.»",
+      "source_quality": null,
+      "recommended_quality": "partial",
+      "source_status": "proposed_new_dialogue",
+      "medication_rule_triggered": false,
+      "playable_client_reply": "مهتاب سر تکان می‌دهد: «متوجه شدم، ولی هنوز دلم می‌خواهد دقیق‌تر بدانم در گام‌های بعدی چطور این موارد را مدیریت کنیم.»",
+      "chart_note": "مهتاب خواستار شفاف‌سازی بیشتر دربارهٔ گام‌های عملی و پیگیری برنامهٔ درمان شد.",
+      "shabani_feedback": "دکتر شعبانی: در فاز تثبیت، پاسخ کلی بدون اولویت‌بندی و مرزبندی شفاف ابهام مراجع را باقی می‌گذارد.",
+      "appropriate_alternative": "«بیایید سه موضوع را با هم اولویت‌بندی کنیم: اول ایمنی و خواب، دوم مرزبندی ارتباط با خواهرت، و سوم نقشهٔ ادامهٔ درمان.»",
+      "next_turn_transition": "پایان AD-05-S05 و ثبت وضعیت در پرونده؛ برنامه‌ریزی جلسهٔ بعدی در تقویم بدون فرض رضایت، ایمنی یا توافق انجام‌نشده."
+    },
+    {
+      "case_id": "AD-08",
+      "session_id": "AD-08-S02",
+      "turn_id": "AD-08-S02-T12",
+      "source_ref": "F099:484-500",
+      "present_people": [
+        "شیوا (مراجع)",
+        "درمانگر"
+      ],
+      "speaker": "شیوا",
+      "choice_id": "D",
+      "therapist_text": "«هفته بعد حتماً محدودسازی خواب ۵ ساعته را شروع می‌کنیم.»",
+      "source_quality": "harmful",
+      "recommended_quality": "harmful",
+      "source_status": "proposed_new_dialogue",
+      "medication_rule_triggered": false,
+      "playable_client_reply": "شیوا با نگرانی می‌پرسد: «شروع ناگهانی محدودسازی ۵ ساعته از هفتهٔ بعد خیلی سخت نیست؟ الان بدنم اصلاً طاقتش را دارد؟»",
+      "chart_note": "درمانگر شروع قطعی محدودسازی خواب ۵ ساعته برای هفتهٔ بعد را اعلام کرد؛ شیوا نگرانی خود را از آمادگی بدنی بیان کرد.",
+      "shabani_feedback": "دکتر شعبانی: تحمیل پنجرهٔ ۵ ساعته بدون محاسبهٔ دفترچهٔ خواب و آمادگی مراجع، خطای پروتکل CBT-I است.",
+      "appropriate_alternative": "«هفتهٔ آینده بر اساس داده‌های دقیق دفترچهٔ خواب همین هفته، با هم دربارهٔ پنجرهٔ خواب ایمن و واقع‌بینانه تصمیم می‌گیریم.»",
+      "next_turn_transition": "پایان AD-08-S02 و ثبت وضعیت در پرونده؛ برنامه‌ریزی جلسهٔ بعدی در تقویم بدون فرض رضایت، ایمنی یا توافق انجام‌نشده."
+    },
+    {
+      "case_id": "AD-22",
+      "session_id": "AD-22-S01",
+      "turn_id": "AD-22-S01-T15",
+      "source_ref": "F075:341-357",
+      "present_people": [
+        "مهسا (مراجع)",
+        "درمانگر"
+      ],
+      "speaker": "مهسا",
+      "choice_id": "B",
+      "therapist_text": "خواهش می‌کنم مهسا خانم. ممنون از شما. شنبه هفته آینده ساعت ۴ می‌بینمتان. تکالیفتان را حتماً انجام دهید. خداحافظ.",
+      "source_quality": "partial",
+      "recommended_quality": "partial",
+      "source_status": "proposed_new_dialogue",
+      "medication_rule_triggered": false,
+      "playable_client_reply": "مهسا لبخند می‌زند: «ممنونم دکتر، شنبه هفتهٔ آینده حتماً می‌آیم و سعی می‌کنم تمرین‌ها را هم یادداشت کنم.»",
+      "chart_note": "قرار جلسهٔ بعدی (شنبه ساعت ۱۶:۰۰) ثبت شد؛ مهسا آمادگی خود را برای پیگیری تمرین‌ها اعلام کرد (انجام تکالیف در جلسهٔ بعد بررسی می‌شود).",
+      "shabani_feedback": "دکتر شعبانی: خداحافظی محترمانه است، اما در پایان جلسه باید یک جمع‌بندی کوتاه از مهارت و بررسی موانع احتمالی تکلیف هم گنجانده شود.",
+      "appropriate_alternative": "«خواهش می‌کنم مهسا خانم. اگر حین تمرین مانعی پیش آمد یادداشتش کنید تا شنبه ساعت ۴ با هم بررسی کنیم.»",
+      "next_turn_transition": "پایان AD-22-S01 و ثبت وضعیت در پرونده؛ برنامه‌ریزی جلسهٔ بعدی در تقویم بدون فرض رضایت، ایمنی یا توافق انجام‌نشده."
+    },
+    {
+      "case_id": "AD-22",
+      "session_id": "AD-22-S02",
+      "turn_id": "AD-22-S02-T12",
+      "source_ref": "F075:558-573",
+      "present_people": [
+        "مهسا (مراجع)",
+        "درمانگر"
+      ],
+      "speaker": "مهسا",
+      "choice_id": "B",
+      "therapist_text": "خواهش می‌کنم مهسا خانم. شنبه ساعت ۴ می‌بینمتان. تکالیفتان را حتما انجام دهید. خداحافظ.",
+      "source_quality": "partial",
+      "recommended_quality": "partial",
+      "source_status": "proposed_new_dialogue",
+      "medication_rule_triggered": false,
+      "playable_client_reply": "مهسا لبخند می‌زند: «ممنونم دکتر، شنبه هفتهٔ آینده حتماً می‌آیم و سعی می‌کنم تمرین‌ها را هم یادداشت کنم.»",
+      "chart_note": "قرار جلسهٔ بعدی (شنبه ساعت ۱۶:۰۰) ثبت شد؛ مهسا آمادگی خود را برای پیگیری تمرین‌ها اعلام کرد (انجام تکالیف در جلسهٔ بعد بررسی می‌شود).",
+      "shabani_feedback": "دکتر شعبانی: خداحافظی محترمانه است، اما در پایان جلسه باید یک جمع‌بندی کوتاه از مهارت و بررسی موانع احتمالی تکلیف هم گنجانده شود.",
+      "appropriate_alternative": "«خواهش می‌کنم مهسا خانم. اگر حین تمرین مانعی پیش آمد یادداشتش کنید تا شنبه ساعت ۴ با هم بررسی کنیم.»",
+      "next_turn_transition": "پایان AD-22-S02 و ثبت وضعیت در پرونده؛ برنامه‌ریزی جلسهٔ بعدی در تقویم بدون فرض رضایت، ایمنی یا توافق انجام‌نشده."
+    },
+    {
+      "case_id": "AD-22",
+      "session_id": "AD-22-S03",
+      "turn_id": "AD-22-S03-T12",
+      "source_ref": "F075:763-778",
+      "present_people": [
+        "مهسا (مراجع)",
+        "درمانگر"
+      ],
+      "speaker": "مهسا",
+      "choice_id": "B",
+      "therapist_text": "خواهش می‌کنم مهسا خانم. شنبه می‌بینمتان. خداحافظ.",
+      "source_quality": "partial",
+      "recommended_quality": "partial",
+      "source_status": "proposed_new_dialogue",
+      "medication_rule_triggered": false,
+      "playable_client_reply": "مهسا لبخند می‌زند: «ممنونم دکتر، شنبه هفتهٔ آینده حتماً می‌آیم و سعی می‌کنم تمرین‌ها را هم یادداشت کنم.»",
+      "chart_note": "قرار جلسهٔ بعدی (شنبه ساعت ۱۶:۰۰) ثبت شد؛ مهسا آمادگی خود را برای پیگیری تمرین‌ها اعلام کرد (انجام تکالیف در جلسهٔ بعد بررسی می‌شود).",
+      "shabani_feedback": "دکتر شعبانی: خداحافظی محترمانه است، اما در پایان جلسه باید یک جمع‌بندی کوتاه از مهارت و بررسی موانع احتمالی تکلیف هم گنجانده شود.",
+      "appropriate_alternative": "«خواهش می‌کنم مهسا خانم. اگر حین تمرین مانعی پیش آمد یادداشتش کنید تا شنبه ساعت ۴ با هم بررسی کنیم.»",
+      "next_turn_transition": "پایان AD-22-S03 و ثبت وضعیت در پرونده؛ برنامه‌ریزی جلسهٔ بعدی در تقویم بدون فرض رضایت، ایمنی یا توافق انجام‌نشده."
+    },
+    {
+      "case_id": "CP-13",
+      "session_id": "CP-13-S06",
+      "turn_id": "CP-13-S06-T10",
+      "source_ref": "F168:1193-1219",
+      "present_people": [
+        "آرمان (همسر)",
+        "دنیا (همسر)",
+        "درمانگر"
+      ],
+      "speaker": "آرمان و دنیا",
+      "choice_id": "A",
+      "therapist_text": "«افتخار من بود که شاهد شجاعت، صراحت و عشق بازیافته شما باشم. شما دو نفر قهرمان‌های این تغییر هستید. تا اینجا تنش‌ها فروکش کرده، آرمان درگیر شده و دنیا نرم شده. از جلسه هفتم، این پیوند ایمن رو در برابر تمام طوفان‌های آینده زندگی مجهزتر می‌کنیم.»",
+      "source_quality": "optimal",
+      "recommended_quality": "optimal",
+      "source_status": "proposed_new_dialogue",
+      "medication_rule_triggered": false,
+      "playable_client_reply": "آرمان دست دنیا را می‌گیرد و می‌گوید: «هنوز گاهی می‌ترسیم ولی الان بلدیم قبل از سکوت با هم حرف بزنیم.» دنیا هم سر تکان می‌دهد.",
+      "chart_note": "آرمان و دنیا بر تداوم مهارت گفت‌وگوی هیجانی تاکید کردند (جمع‌بندی بدون ادعای حذف کامل چالش‌های آینده).",
+      "shabani_feedback": "دکتر شعبانی: بازتاب مثبت تغییر زوج با حفظ نگاه واقع‌بینانه نسبت به نگهداری دستاوردها.",
+      "appropriate_alternative": "مداخلهٔ فعلی استاندارد است.",
+      "next_turn_transition": "پایان CP-13-S06 و ثبت وضعیت در پرونده؛ برنامه‌ریزی جلسهٔ بعدی در تقویم بدون فرض رضایت، ایمنی یا توافق انجام‌نشده."
+    }
+  ],
+  "fix_4_ad05_7_speakable_alternatives": [
+    {
+      "case_id": "AD-05",
+      "session_id": "AD-05-S04",
+      "turn_id": "AD-05-S04-T01",
+      "source_ref": "F125:8-29",
+      "present_people": [
+        "مهتاب (مراجع)",
+        "درمانگر"
+      ],
+      "choice_id": "A",
+      "therapist_text": "«سلام مهتاب عزیز. اصلاً نیازی به نگرانی نیست. شما هیچ اوضاعی رو بهم نریختید. جلسه قبل نشان‌دهنده شجاعت شما بود که خشم و دردت را بیرون ریختی و ما فقط ایمنی شما را اولویت قرار دادیم. خوشحالم که امروز اینجا هستی.»",
+      "previous_mismatched_reason_field": "«واقعاً ممنونم... شنیدن این حرف از زبان شما خیلی آرومم کرد. تمام این چند روز فکر می‌کردم که نکنه از دستم عصبانی باشید یا من رو به چشم یک مراجع ضعیف و دردسرساز ببینید.»",
+      "source_quality": null,
+      "recommended_quality": "optimal",
+      "source_status": "proposed_supervision_reason",
+      "shabani_feedback": "دکتر شعبانی: عادی‌سازی اضطراب پس از افشای جلسهٔ قبل و حفظ اتحاد درمانی، گام دقیقی برای بازگرداندن احساس امنیت مهتاب است.",
+      "appropriate_alternative": "«سلام مهتاب عزیز. اصلاً نیازی به نگرانی نیست؛ گفت‌وگوی جلسهٔ قبل نشانهٔ شجاعت و اعتماد تو بود و ما کنار هم با آرامش ادامه می‌دهیم.»"
+    },
+    {
+      "case_id": "AD-05",
+      "session_id": "AD-05-S04",
+      "turn_id": "AD-05-S04-T04",
+      "source_ref": "F125:74-95",
+      "present_people": [
+        "مهتاب (مراجع)",
+        "درمانگر"
+      ],
+      "choice_id": "A",
+      "therapist_text": "«تجربه بسیار پرفشاری بوده مهتاب. خیلی طبیعیه که اولش احساس ترس و شکستن داشته باشی. اما نحوه مواجهه خواهرت و پشتیبانی تیم درمان نشان داد که افشای درد، نشانه ضعف نیست بلکه آغاز ترمیم رابطه و دریافت حمایتیه که شایسته‌اش هستی.»",
+      "previous_mismatched_reason_field": "«درسته... من سال‌ها فکر می‌کردم اگر بقیه بفهمن من چقدر داغونم، منو رها می‌کنن. اما وقتی خواهرم دستم رو گرفت، فهمیدم چقدر خودم را تنها کرده بودم.»",
+      "source_quality": null,
+      "recommended_quality": "optimal",
+      "source_status": "proposed_supervision_reason",
+      "shabani_feedback": "دکتر شعبانی: اعتبارسنجی ترس از طردشدن و بازتاب حمایت واقعی خواهر، تنهایی شناختی مراجع را کاهش می‌دهد.",
+      "appropriate_alternative": "«طبیعی است اولش احساس ترس و آسیب‌پذیری داشته باشی، اما وقتی خواهرت کنارت ماند دیدی که گفتن حقیقت به معنای طردشدن نیست.»"
+    },
+    {
+      "case_id": "AD-05",
+      "session_id": "AD-05-S04",
+      "turn_id": "AD-05-S04-T07",
+      "source_ref": "F125:140-161",
+      "present_people": [
+        "مهتاب (مراجع)",
+        "درمانگر"
+      ],
+      "choice_id": "A",
+      "therapist_text": "«کاملاً درک می‌کنم. نگرانی خواهرت ناشی از عشقیه که به تو داره و البته ترسی که تجربه کرده. در عین حال، حق داری که به فضای تنفس شخصی هم نیاز داشته باشی. چطوره با هم بررسی کنیم چطور می‌تونی با مهربانی و وضوح، این مرز کوچک رو برای آرامش هردوتون تنظیم کنی؟»",
+      "previous_mismatched_reason_field": "«بله، دوست دارم این کار رو بکنم. نمی‌خوام دلش رو بشکنم ولی می‌خوام بدونه وقتی توی اتاقم کتاب می‌خونم حالم خوبه و نیازی نیست هر لحظه چک بشم.»",
+      "source_quality": null,
+      "recommended_quality": "optimal",
+      "source_status": "proposed_supervision_reason",
+      "shabani_feedback": "دکتر شعبانی: کمک به تنظیم مرز محترمانه میان مراقبت خواهر و حریم شخصی مهتاب، از تنش خانگی پیشگیری می‌کند.",
+      "appropriate_alternative": "«نگرانی خواهرت از سر علاقه است؛ بیایید با هم یک جملهٔ محترمانه تمرین کنیم که هم دلش نشکند و هم حریم استراحت تو حفظ شود.»"
+    },
+    {
+      "case_id": "AD-05",
+      "session_id": "AD-05-S04",
+      "turn_id": "AD-05-S04-T10",
+      "source_ref": "F125:206-227",
+      "present_people": [
+        "مهتاب (مراجع)",
+        "درمانگر"
+      ],
+      "choice_id": "A",
+      "therapist_text": "«یک گام بسیار کوچک و غیرفشارآور چطوره؟ مثلاً روزی ۱۰ دقیقه پیاده‌روی کوتاه در فضای باز همراه با خواهرت، یا یک گفتگوی ۱۵ دقیقه‌ای با دوستت سارا بدون صحبت درباره مسائل کاری. نظرت چیه؟»",
+      "previous_mismatched_reason_field": "«پیاده‌روی عصرانه با خواهرم خیلی عالیه. هوا هم خوبه و احساس می‌کنم به خارج شدن از محیط خونه نیاز دارم.»",
+      "source_quality": null,
+      "recommended_quality": "optimal",
+      "source_status": "proposed_supervision_reason",
+      "shabani_feedback": "دکتر شعبانی: تعریف گام رفتاری خرد (۱۰ دقیقه پیاده‌روی بدون فشار) با سطح انرژی فعلی مهتاب متناسب است.",
+      "appropriate_alternative": "«یک گام کوچک مثل روزی ۱۰ دقیقه پیاده‌روی عصرانه همراه خواهرت در فضای باز چطوره؟ بدون فشار و فقط برای تغییر حال‌وهوا.»"
+    },
+    {
+      "case_id": "AD-05",
+      "session_id": "AD-05-S05",
+      "turn_id": "AD-05-S05-T04",
+      "source_ref": "F125:342-363",
+      "present_people": [
+        "مهتاب (مراجع)",
+        "درمانگر"
+      ],
+      "choice_id": "A",
+      "therapist_text": "«این نشانه‌های زیستی (بهبود خواب، اشتها و سطح انرژی) نشان‌دهنده پاسخ مثبت بدنت به ترکیب درمان دارویی و حمایت‌های محیطیه. اینکه انرژی‌ات به ۶ رسیده یک جهش خیلی خوب در فاز نقاهت محسوب میشه.»",
+      "previous_mismatched_reason_field": "«شنیدنش برام مسرت‌بخشه. خودم هم حس می‌کنم اون خستگی سنگین و مفرطی که توی تنم بود داره کمتر میشه.»",
+      "source_quality": null,
+      "recommended_quality": "optimal",
+      "source_status": "proposed_supervision_reason",
+      "shabani_feedback": "دکتر شعبانی: بازتاب تغییرات زیستی مثبت بدون وعدهٔ درمان کامل مناسب است (با تاکید بر اینکه ارزیابی و تصمیم دارویی منحصراً با روان‌پزشک/پزشک معالج است).",
+      "appropriate_alternative": "«بهبود خواب و اشتها نشانه‌های امیدبخشی از پاسخ بدنت است؛ دربارهٔ بخش دارویی و روند مصرف هم طبق روال با روان‌پزشک معالجت هماهنگ می‌مانیم.»"
+    },
+    {
+      "case_id": "AD-05",
+      "session_id": "AD-05-S05",
+      "turn_id": "AD-05-S05-T07",
+      "source_ref": "F125:408-429",
+      "present_people": [
+        "مهتاب (مراجع)",
+        "درمانگر"
+      ],
+      "choice_id": "A",
+      "therapist_text": "«این تمایل نشان‌دهنده رشد انرژی حیاتی توست. گام‌های خرد و بدون فشار مثل یک ملاقات корот ۳۰ دقیقه‌ای با سارا یا پختن یک غذای ساده، کارهای بسیار مناسبی هستند. مهم اینه که گام‌ها رو خیلی کوچک برداری تا دچار خستگی نشی. موافقی این هفته این دو کار رو امتحان کنی؟»",
+      "previous_mismatched_reason_field": "«برنامه‌ریزی برای ۳۰ دقیقه چای خوردن با سارا خیلی برام جذابه. حتماً انجامش میدم.»",
+      "source_quality": null,
+      "recommended_quality": "optimal",
+      "source_status": "proposed_supervision_reason",
+      "shabani_feedback": "دکتر شعبانی: تقویت انگیزهٔ ارتباط اجتماعی با گام کوتاه و کنترل‌شده (ملاقات ۳۰ دقیقه‌ای با سارا) از خستگی مجدد جلوگیری می‌کند.",
+      "appropriate_alternative": "«یک دیدار کوتاه ۳۰ دقیقه‌ای با سارا، مثل چای خوردن در کافهٔ خلوت، گام خوبی است؛ بیایید ساعت و حریم خستگی‌ات را هم مشخص کنیم.»"
+    },
+    {
+      "case_id": "AD-05",
+      "session_id": "AD-05-S05",
+      "turn_id": "AD-05-S05-T10",
+      "source_ref": "F125:474-495",
+      "present_people": [
+        "مهتاب (مراجع)",
+        "درمانگر"
+      ],
+      "choice_id": "A",
+      "therapist_text": "«برای هفته آینده، دو گام مشخص داریم: ۱. تداوم پیاده‌روی‌های ۱۰-۱۵ دقیقه‌ای و دیدار کوتاه با سارا، ۲. تمرین شناختی ملایم: هر زمان فکر \"من سربار هستم\" به سراغت اومد، اون جمله جایگزین که صحبت کردیم (ابراز عشق خواهر) رو یادآوری کن. موافقی؟»",
+      "previous_mismatched_reason_field": "«بله، حتماً. یادآوری اون جمله جایگزین واقعاً به آروم شدنم کمک می‌کنه.»",
+      "source_quality": null,
+      "recommended_quality": "optimal",
+      "source_status": "proposed_supervision_reason",
+      "shabani_feedback": "دکتر شعبانی: جمع‌بندی روشن و مشخص دو گام عملی برای هفتهٔ آینده، پیوستگی درمان را تقویت می‌کند.",
+      "appropriate_alternative": "«برای هفتهٔ آینده دو گام مشخص داریم: ادامهٔ پیاده‌روی‌های کوتاه و دیدار سارا، و مرور همان جملهٔ جایگزین؛ موفق باشی مهتاب.»"
+    }
+  ],
+  "fix_5_ad11_nima_referral_letter": {
+    "case_id": "AD-11",
+    "name": "نیما",
+    "source_ref": "F124 (انتقال پرونده و وسواس مسئولیت/شک)",
+    "source_status": "proposed_fictional_asset_for_director_and_clinical_approval",
+    "referral_id": "REF-1405-0812-AD11",
+    "referral_date": "۱۴۰۵/۰۸/۱۲",
+    "referring_clinician": "دکتر سارا نادری (درمانگر قبلی کلینیک — ارجاع داخلی)",
+    "documented_intake_summary": "ارجاع داخلی به دلیل تشدید نشخوارهای وسواسی دربارهٔ مسئولیت و شک و نیاز به پیگیری منظم CBT در برنامهٔ هفتگی درمانگر جدید. خلاصهٔ جلسات قبلی پیوست پرونده نیست و جزییات سابقه باید مستقیم از خود نیما بررسی شود.",
+    "separation_rule": "این متن صرفاً سابقهٔ مستند ارجاع در پنل ورود است و از گفته‌های خود نیما در اتاق درمان تفکیک می‌شود؛ از روایت تفصیلی قدیمی P3-REF-01 هیچ متنی به صورت خودکار کپی نشود."
+  },
+  "fix_6_ch09_r3_parent_report_preservation": {
+    "case_id": "CH-09",
+    "session_id": "CH-09-S01",
+    "source_ref": "029-R3 preservation note",
+    "chart_note_entry": "پریناز (مادر) گزارش داد که در خانه تنش به دادزدن و کتک‌زدن کشیده شده است (گوینده: پریناز، نه ماهان و نه درمانگر؛ این مورد فقط در سابقهٔ گفتار پریناز ثبت شود و به شاخه‌های دیگر یا ماهان نسبت داده نشود)."
+  }
+}
