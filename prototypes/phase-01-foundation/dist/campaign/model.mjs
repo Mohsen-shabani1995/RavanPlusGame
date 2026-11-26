@@ -10,9 +10,12 @@ import {useSourceSupervision} from "./source-supervision.mjs";
 import {applyChoices025} from "./choices-025.mjs";
 import {applyChoices026} from "./choices-026.mjs";
 import {applyChoices027} from "./choices-027.mjs";
+import {applyAdultFinal} from "./adult-final-review.mjs";
+import {applyChildFinal} from "./child-final-review.mjs";
+import {applyCouplesFinal} from "./couples-final-review.mjs";
 
 export const PREFIX = "ravanplus-campaign-review-v1";
-export const currentReviewVersion=248;
+export const currentReviewVersion=255;
 export const fa = value => Number(value).toLocaleString("fa-IR");
 export const emptyFile = () => ({visits:{}, journal:""});
 export const trackLengths = {adult:12, couples:14, child:14};
@@ -26,7 +29,7 @@ export function currentVisit(file) {
   while (file.visits[n]?.complete) n++;
   return n;
 }
-export function calendar(cases) {
+export function calendar(cases, edition=currentReviewVersion) {
   const slots = [];
   const inChapter = new Map();
   for (const c of cases) {
@@ -34,8 +37,11 @@ export function calendar(cases) {
     const slot = inChapter.get(chapter) || 0;
     inChapter.set(chapter,slot+1);
     const start = (chapter-1)*4 + (c.arrivalWeekInChapter || Math.min(slot,3)+1);
-    for (let v=0; v<c.sessionCount; v++)
-      slots.push({caseId:c.id, v, week:start+v, chapter:Math.floor((start+v-1)/4)+1});
+    for (let v=0; v<c.sessionCount; v++) {
+      // Arash's eighth visit is a second appointment in the closing week.
+      const week=edition>=255 && c.id==="AD-02" && v===7 && start===2 ? 8 : start+v;
+      slots.push({caseId:c.id, v, week, chapter:Math.floor((week-1)/4)+1});
+    }
   }
   slots.sort((a,b)=>a.week-b.week || a.caseId.localeCompare(b.caseId));
   let week = 0, position = 0;
@@ -70,6 +76,10 @@ export function weekNow(slots, files) {
 export function supervisionReady(weekSlots, files) {
   return weekSlots.length>0 && weekSlots.every(s=>files[s.caseId]?.visits[s.v]?.complete);
 }
+export function continuingAtChapterEnd(slots,chapter){
+  const later=new Set(slots.filter(slot=>slot.chapter>chapter).map(slot=>slot.caseId));
+  return [...new Set(slots.filter(slot=>slot.chapter===chapter && later.has(slot.caseId)).map(slot=>slot.caseId))];
+}
 export function available(slot,week,files) {
   return !!slot && slot.week===week && currentVisit(files[slot.caseId] || emptyFile())===slot.v;
 }
@@ -95,8 +105,7 @@ export const followups = {
 export function makeVisit(previous,seed) {
   const lastAgreement=previous?.homework?.text?.trim();
   const hadAgreement=!!lastAgreement && previous?.homework?.status==="agreed";
-  const outcomes=["unknown","barrier","partial","done","declined"];
-  const interval=hadAgreement ? outcomes[seed%outcomes.length] : "none";
+  const interval=hadAgreement ? "unknown" : previous?.homework?.status==="declined" ? "declined" : "none";
   const priorEvidence=hadAgreement ? {turn:previous.homework.ref, pick:previous.picks?.[previous.homework.ref]} : null;
   return {seed, reviewVersion:currentReviewVersion, priorities:[], started:false, cursor:0, picks:{}, note:"", homework:{}, interval, priorEvidence, complete:false};
 }
@@ -235,7 +244,13 @@ export function playableTurn(source,visit){
   const explained=useSourceSupervision(repaired,source);
   const prior=visit.reviewVersion>=246 ? applyChoices025(explained,source,visit) : explained;
   const reviewed=visit.reviewVersion>=247 ? applyChoices026(prior,source,visit) : prior;
-  return cleanSpokenCopy(visit.reviewVersion>=248 ? applyChoices027(reviewed,source,visit) : reviewed);
+  const priorEdition=visit.reviewVersion>=248 ? applyChoices027(reviewed,source,visit) : reviewed;
+  if(!(visit.reviewVersion>=255))return cleanSpokenCopy(priorEdition);
+  const adapt=source.id.startsWith("AD-") ? applyAdultFinal : source.id.startsWith("CH-") ? applyChildFinal : applyCouplesFinal;
+  return cleanSpokenCopy(adapt(priorEdition,source,visit) || priorEdition);
+}
+export function needsReview({picked}){
+  return ["harmful","pitfall","partial"].includes(picked.quality) || picked.needsReview===true || !!picked.repairLine;
 }
 export function selections(session,visit) {
   if(!visit) return [];
@@ -248,17 +263,31 @@ export function selections(session,visit) {
 export function clinicalEntries(session,visit){
   if(!visit || visit.simulated)return [];
   if(Array.isArray(visit.clinicalEntries))return visit.clinicalEntries;
+  const rows=selections(session,visit);
   const entries=session.id.startsWith("CH-28-") && !historicalSepehr(visit)
     ? sepehrChart(session,visit)
-    : selections(session,visit).map(({picked})=>picked.chartEntry).filter(Boolean);
-  return [...new Set(entries)];
+    : rows.map(({picked})=>picked.chartEntry).filter(Boolean);
+  const heard=rows.flatMap(({turn,picked})=>
+    visit.repairs?.[turn.id]===picked.id && picked.repairChart ? [picked.repairChart] : []);
+  return [...new Set([...entries,...heard])];
+}
+export function noteDraft(session,visit){
+  const evidence=clinicalEntries(session,visit);
+  if(evidence.length || visit.simulated || !(visit.reviewVersion>=255))return evidence;
+  // A selected quotation can help the therapist write a note. Clinical observations
+  // are stored separately and are never inferred by interpreting a quotation.
+  const spoken=selections(session,visit).filter(({picked})=>picked.reply && picked.replyKind!=="observation");
+  const samples=[spoken[0],spoken[Math.floor(spoken.length/2)]].filter(Boolean);
+  return [...new Set(samples.map(({picked})=>"از گفت‌وگوی جلسه: "+picked.reply))];
 }
 export function outcome(data,file) {
   const sessions=data.sessions.map((session,i)=>sessionForVisit(session,file.visits[i]));
   const rows=sessions.flatMap((s,i)=>selections(s,file.visits[i]));
   const risky=rows.filter(r=>r.picked.quality==="harmful");
   const repair=rows.filter(r=>r.picked.quality==="pitfall" || r.picked.quality==="partial");
-  const supported=rows.filter(r=>r.picked.quality==="optimal" && r.picked.reply);
+  const supported=rows.filter(r=>r.picked.quality==="optimal" && !r.picked.pendingClinicalReview && r.picked.reply);
+  if(rows.some(r=>r.picked.pendingClinicalReview))
+    return {key:"supervision",title:"نیاز به بررسی بالینی این تصمیم",text:"یکی از موقعیت‌های این پرونده به بازبینی بالینی نیاز دارد. ارزیابی نهایی این بخش باز است.",rows:rows.filter(r=>r.picked.pendingClinicalReview).slice(-2)};
   const incomplete=currentVisit(file)!==data.sessions.length || data.sessions.length!==data.plannedSessions;
   const missing=data.gaps?.length>0 || sessions.some((s,i)=>!s.turns.length || s.gaps?.length>0 || selections(s,file.visits[i]).length!==s.turns.length);
   if(incomplete || missing || !rows.length || rows.some(r=>!r.picked.quality || !r.picked.reply))

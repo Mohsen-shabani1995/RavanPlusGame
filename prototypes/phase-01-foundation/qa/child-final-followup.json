@@ -1,0 +1,32 @@
+{
+  "edition": 255,
+  "inventoryScope": "گزینه‌هایی که بازی پس از اعمال اصلاحات هنوز آن‌ها را مشاهدهٔ صحنه می‌شمارد. ممکن است مشاهدهٔ عینی درست یا تفسیر قدیمی نویسنده باشند. این شمارش به‌تنهایی خطای بالینی یا نبود پاسخ نیست.",
+  "layer": "prepareCampaignCase > sessionForVisit > playableTurn, reviewVersion=255, unsimulated new visit",
+  "field": "replyKind=observation",
+  "remainingObservationsByVisit": {
+    "CH-09": [0, 0, 0, 0, 0, 38, 40, 40, 36, 32],
+    "CH-22": [32, 39, 38, 39, 40, 39, 40, 40, 31, 36, 36, 35]
+  },
+  "clinicalReview": "در بازبینی انسانی، واکنش قابل‌مشاهده را می‌توان نگه داشت. تفسیر درونی مراجع یا قضاوت دربارهٔ کار درمانگر باید در سوپرویژن باشد. پوشش فهرست ۰۳۰ نشان‌دهندهٔ بررسی مستقلِ این مشاهده‌ها نیست.",
+  "childSafety": {
+    "visit": "CH-22-S01",
+    "source": "F197:66–99",
+    "disclosure": "گزارش نوجوان دربارهٔ فکر، در نظر گرفتن زمان و دسترسی در خانه از آغاز نوبت سوم آمده است. ثبت پس از انتخاب سؤال مستقیم یا اصلاح شنیده‌شده انجام می‌شود. تماس، تحویل و رفع خطر در این دو نوبت مستند نشده است.",
+    "professionalReference": "https://www.nimh.nih.gov/research/research-conducted-at-nimh/asq-toolkit-materials/youth-outpatient/youth-outpatient-brief-suicide-safety-assessment-guide"
+  },
+  "coupleProfiles": {
+    "CP-02": "F202:11–17",
+    "CP-03": "F227:9–14",
+    "CP-04": "F221:16–20. اطلاعات خصوصی دیدارهای تکی در پذیرش نمی‌آید.",
+    "CP-24": "F178:9–14",
+    "CP-27": "F184:11–23. سن خود سمیرا مشخص نشده است. شغل از مدرک دانشگاهی او استنباط نمی‌شود."
+  },
+  "transferEvidence": {
+    "case": "AD-11",
+    "sourcesConsulted": ["F124", "F148", "F091", "030-PACK-05-DIRECTOR-IDENTITY-DECISIONS"],
+    "caseSource": "F124:4–9 کد پرونده P3-REF-01 و سه تماس اولیه را شرح می‌دهد؛ تماس‌ها دوز درمان بازیکن نیستند.",
+    "letterId": null,
+    "letterDate": null,
+    "finding": "شناسه و تاریخ نامهٔ ارسالیِ خود درمانگر قبلی در این منابع پروندهٔ کمپین نیامده است؛ شماره پرونده، هفتهٔ تقویم و خودگزارش مراجع جای سند ارجاع نیستند."
+  }
+}

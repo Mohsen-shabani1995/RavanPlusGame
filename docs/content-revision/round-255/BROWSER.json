@@ -1,0 +1,100 @@
+{
+  "edition": 255,
+  "browser": "Isolated Chromium context; CDP 9234",
+  "origin": "http://127.0.0.1:5174",
+  "viewport": [
+    1600,
+    1000
+  ],
+  "tested": "Three complete targeted visits entered, chosen, saved and reviewed through the visible controls. Preview earlier visits were simulated.",
+  "runtimeExceptions": [],
+  "results": [
+    {
+      "track": "adult",
+      "case": "AD-21",
+      "session": 2,
+      "turnsPlayed": 12,
+      "decisionsReviewed": 12,
+      "correctionsHeard": 0,
+      "testedSelection": "A",
+      "focusTurn": 11,
+      "agreement": "none",
+      "chartNote": true,
+      "supervisionNote": true,
+      "growthNote": true,
+      "reloadKeptAnswer": true,
+      "previousQuestionReadOnly": true,
+      "nextVisitOpenedFromSamePreview": true,
+      "mainSaveUnmodified": true,
+      "screen": {
+        "scene": {
+          "w": 339,
+          "h": 143
+        },
+        "panel": {
+          "w": 587,
+          "h": 917
+        },
+        "frameSha256": "7ea5f8675a2326271d26d86c1fef82855791d00c6219c1314b7c5056f9ee4af3"
+      }
+    },
+    {
+      "track": "couples",
+      "case": "CP-19",
+      "session": 6,
+      "turnsPlayed": 10,
+      "decisionsReviewed": 10,
+      "correctionsHeard": 1,
+      "testedSelection": "C",
+      "focusTurn": 8,
+      "agreement": "none",
+      "chartNote": true,
+      "supervisionNote": true,
+      "growthNote": true,
+      "reloadKeptAnswer": true,
+      "previousQuestionReadOnly": true,
+      "nextVisitOpenedFromSamePreview": true,
+      "mainSaveUnmodified": true,
+      "screen": {
+        "scene": {
+          "w": 339,
+          "h": 306
+        },
+        "panel": {
+          "w": 587,
+          "h": 917
+        },
+        "frameSha256": "3bf6725ba30a0d1e000b16828dba02f76af27fbbb8de06dee93758864b627a91"
+      }
+    },
+    {
+      "track": "child",
+      "case": "CH-16",
+      "session": 1,
+      "turnsPlayed": 10,
+      "decisionsReviewed": 10,
+      "correctionsHeard": 0,
+      "testedSelection": "D",
+      "focusTurn": 10,
+      "agreement": "none",
+      "chartNote": true,
+      "supervisionNote": true,
+      "growthNote": true,
+      "reloadKeptAnswer": true,
+      "previousQuestionReadOnly": true,
+      "nextVisitOpenedFromSamePreview": true,
+      "mainSaveUnmodified": true,
+      "screen": {
+        "scene": {
+          "w": 339,
+          "h": 306
+        },
+        "panel": {
+          "w": 587,
+          "h": 917
+        },
+        "frameSha256": "74f44f44beeb9320782a15580975b0a80f69a6629e7ead73b68cd6728cf2d540"
+      }
+    }
+  ]
+}
