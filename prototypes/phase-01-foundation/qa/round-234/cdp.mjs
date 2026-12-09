@@ -18,6 +18,6 @@ export async function browser(out) {
   const waitFor=async expr=>{for(let i=0;i<80;i++){if(await evaluate(expr))return;await delay(100);}throw Error('Timeout '+expr);};
   const shot=async name=>{await evaluate('document.fonts.ready');await delay(250);const r=await c.call('Page.captureScreenshot',{format:'png'});await fs.writeFile(new URL(name+'.png',out),Buffer.from(r.data,'base64'));};
   await c.call('Page.enable');await c.call('Runtime.enable');await c.call('Emulation.setDeviceMetricsOverride',{width:1600,height:1000,deviceScaleFactor:1,mobile:false});
-  await c.call('Page.navigate',{url:'http://127.0.0.1:5174/'}); await waitFor("Boolean(document.querySelector('.cinematic-welcome'))");
+  await c.call('Page.navigate',{url:(process.env.REVIEW_ORIGIN || 'http://127.0.0.1:5174')+'/'}); await waitFor("Boolean(document.querySelector('.cinematic-welcome'))");
   return {...c,evaluate,click,input,waitFor,shot,close:async()=>{c.ws.close();await root.call('Target.disposeBrowserContext',{browserContextId});root.ws.close();}};
 }

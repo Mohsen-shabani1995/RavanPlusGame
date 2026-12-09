@@ -2,7 +2,8 @@ import assert from 'node:assert/strict';
 import { browser, delay } from '../round-234/cdp.mjs';
 
 const origin = process.env.REVIEW_ORIGIN || 'http://127.0.0.1:5174';
-for (const track of ['couples','child']) {
+const fromStart = process.argv.includes('--game-from-start');
+for (const track of (fromStart ? ['adult','couples','child'] : ['couples','child'])) {
   const b = await browser(new URL('./',import.meta.url));
   const click = async (selector,index=0) => {
     const target = `document.querySelectorAll(${JSON.stringify(selector)})[${index}]`;
@@ -11,15 +12,21 @@ for (const track of ['couples','child']) {
     await b.evaluate(target+'.click()'); await delay(90);
   };
   try {
-    await b.call('Page.navigate',{url:origin+'/campaign/index.html?track='+track});
-    await click('.arrival-start');
+    if (fromStart) {
+      await b.call('Page.navigate',{url:origin+'/'});
+      await click('input[name="campaign-track"][value="'+track+'"]');
+    } else {
+      await b.call('Page.navigate',{url:origin+'/campaign/index.html?track='+track});
+      await click('.arrival-start');
+    }
     await b.waitFor(`document.querySelector('input[value="${track}"]')?.checked`);
     await click('.welcome-story .primary-button');
     await click('.consent-row input'); await click('.notice-card .primary-button');
     await click('.connection-orb.ready ~ .button-row .primary-button, .compact-card .primary-button');
     await click('.language-card .primary-button');
-    await b.waitFor('document.querySelectorAll(".journey-chapters button").length===14');
-    await click('.journey-chapters button',13);
+    const chapters = track==='adult' ? 12 : 14;
+    await b.waitFor('document.querySelectorAll(".journey-chapters button").length==='+chapters);
+    await click('.journey-chapters button',chapters-1);
     await b.waitFor('document.querySelector(".journey-feature h2")?.textContent.length>1');
     await click('.journey-footer button'); await click('.portrait-pick');
     await b.waitFor('!!document.querySelector(".resume-image-screen")');
@@ -46,11 +53,15 @@ for (const track of ['couples','child']) {
       const choice=await b.evaluate(`[...document.querySelectorAll('.readiness-options button')].findIndex(e=>e.textContent.includes(${JSON.stringify(term)}))`);
       assert.ok(choice>=0);await click('.readiness-options button',choice);await click('.readiness-feedback button');
     }
-    await b.click('ورود به میز کار و تقویم من');
-    await b.waitFor('!!document.querySelector(".career-desk-entry")');
-    await b.click('مرکز و همکاران'); await b.waitFor('document.querySelectorAll(".colleague-portrait").length===3');
-    await b.click('پروفایل و رزومه'); await b.waitFor('document.querySelector(".therapist-desk-detail h1")?.textContent==="آزاده آزمون"');
-    await b.click('میز کار'); await click('.career-desk-entry .primary-button');
+    if (fromStart) {
+      await click('.readiness-panel .primary-button');
+    } else {
+      await b.click('ورود به میز کار و تقویم من');
+      await b.waitFor('!!document.querySelector(".career-desk-entry")');
+      await b.click('مرکز و همکاران'); await b.waitFor('document.querySelectorAll(".colleague-portrait").length===3');
+      await b.click('پروفایل و رزومه'); await b.waitFor('document.querySelector(".therapist-desk-detail h1")?.textContent==="آزاده آزمون"');
+      await b.click('میز کار'); await click('.career-desk-entry .primary-button');
+    }
     await b.waitFor('location.pathname.endsWith("campaign/index.html") && document.querySelectorAll("#app button").length>0');
     assert.equal(new URL(await b.evaluate('location.href')).searchParams.get('track'),track);
     assert.deepEqual(b.errors,[]);
