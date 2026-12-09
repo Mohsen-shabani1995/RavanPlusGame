@@ -7,6 +7,11 @@ body:has(.therapist-office) .top [aria-current],body:has(.admission-summary) .to
 .therapist-office .hero .kicker,.therapist-office .side>.kicker,.admission-summary>.kicker{color:#edca87}
 .therapist-office .hero img{min-height:190px;max-height:230px}
 .admission-summary img,.admission-summary .arash-scene{width:100%;max-height:210px;object-fit:cover;object-position:center 38%;border-radius:9px}
+.client-photo{width:100%;display:grid;place-items:center;overflow:hidden;background:#182734}
+.client-photo svg{display:block;width:100%;height:auto}
+.admission-summary .client-photo,.therapist-office .hero .client-photo{border-radius:9px}
+.admission-summary .client-photo svg,.therapist-office .hero .client-photo svg{max-height:230px}
+.session-frame>.client-photo svg{max-height:calc(100dvh - 96px)}
 .chapter-review .arrival-notice{border:1px solid #947a51;border-radius:12px;padding:15px}
 .therapist-office .meta span{color:#e0ebf3;border-color:#48637a;background:#22394d}
 .therapist-office .hero .meta span{color:#dce7ef;border-color:#658195}
@@ -36,4 +41,5 @@ body:has(.therapist-office) .top [aria-current],body:has(.admission-summary) .to
 .week-supervision h3,.week-supervision p{margin:0}
 .week-supervision button{justify-self:start;margin-block-start:4px}
 .therapist-office .visit-status{color:#a4dac3}
+#app > .hint{color:#453b2c}
 @media(max-width:720px){.therapist-office .hero{grid-template-columns:1fr}.therapist-office .hero img{min-height:0;height:112px}.therapist-office .side{position:static}.therapist-office .tabs{gap:4px}.therapist-office .tabs button{font-size:.83rem;padding:5px 9px}}

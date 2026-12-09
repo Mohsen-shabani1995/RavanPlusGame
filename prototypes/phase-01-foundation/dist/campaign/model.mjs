@@ -13,9 +13,14 @@ import {applyChoices027} from "./choices-027.mjs";
 import {applyAdultFinal} from "./adult-final-review.mjs";
 import {applyChildFinal} from "./child-final-review.mjs";
 import {applyCouplesFinal} from "./couples-final-review.mjs";
+import {arash258Turn} from "./arash-258.mjs";
+import {niloufarSession258, niloufarTurn258, niloufarOutcome258} from "./niloufar-258.mjs";
+import {continuityTurn258} from "./continuity-258.mjs";
+import {spokenRoom258} from "./spoken-room-258.mjs";
+import {childDialogue258} from "./child-dialogue-258.mjs";
 
 export const PREFIX = "ravanplus-campaign-review-v1";
-export const currentReviewVersion=255;
+export const currentReviewVersion=258;
 export const fa = value => Number(value).toLocaleString("fa-IR");
 export const emptyFile = () => ({visits:{}, journal:""});
 export const trackLengths = {adult:12, couples:14, child:14};
@@ -103,11 +108,13 @@ export const followups = {
   done:"کاری رو که قرار گذاشته بودیم امتحان کردم. درباره تجربه‌اش می‌خوام حرف بزنم."
 };
 export function makeVisit(previous,seed) {
-  const lastAgreement=previous?.homework?.text?.trim();
-  const hadAgreement=!!lastAgreement && previous?.homework?.status==="agreed";
-  const interval=hadAgreement ? "unknown" : previous?.homework?.status==="declined" ? "declined" : "none";
-  const priorEvidence=hadAgreement ? {turn:previous.homework.ref, pick:previous.picks?.[previous.homework.ref]} : null;
-  return {seed, reviewVersion:currentReviewVersion, priorities:[], started:false, cursor:0, picks:{}, note:"", homework:{}, interval, priorEvidence, complete:false};
+  const last=previous?.complete && !previous.simulated ? previous : null;
+  const plan=last?.homework;
+  const priorAgreement=plan?.status==="agreed" && typeof plan.text==="string" ? plan.text.trim() : "";
+  const interval=priorAgreement ? "unknown" : plan?.status==="declined" ? "declined" : "none";
+  const priorEvidence=priorAgreement ? {turn:plan.ref, pick:last.picks?.[plan.ref], text:priorAgreement} : null;
+  const priorChart=Array.isArray(last?.clinicalEntries) ? last.clinicalEntries.filter(item=>typeof item==="string" && item.trim()).slice(-2) : [];
+  return {seed, reviewVersion:currentReviewVersion, priorities:[], started:false, cursor:0, picks:{}, note:"", homework:{}, interval, priorEvidence, priorAgreement, priorChart, complete:false};
 }
 export function matchesNiloufarPractice(visit){
   return visit.priorEvidence?.turn==="AD-01-S02-T07" && visit.priorEvidence.pick==="A";
@@ -147,10 +154,12 @@ const closingChoices=[
   ["اجازه می‌دید چیزهایی رو که گفتیم مرور کنم و اگر برداشتم فرق داشت اصلاحم کنید؟","بله، مایلم جمع‌بندی رو بشنوم و دیدگاهم رو هم بگم.","optimal"],
   ["وقت امروز تموم شد. نکته دیگه رو بذاریم برای بعد؟","باشه. هنوز درباره قدم بعدی چیزی روشن نکردیم.","partial"]
 ];
+const ownerSession=new WeakMap();
 export function prepareCase(data){
   const last=data.sessions.at(-1);
   for(const session of data.sessions){
     for(const turn of session.turns){
+      ownerSession.set(turn,session);
       const title=turn.title || "";
       const voice=turn.client || "";
       // A scripted congratulation or clearance is a possible ending, never a result of attendance.
@@ -192,6 +201,7 @@ function historicalSepehr(visit){
   return !!visit && !visit.reviewVersion && (visit.complete || visit.cursor>0 || Object.keys(visit.picks || {}).length>0);
 }
 export function sessionForVisit(session,visit){
+  if(visit?.reviewVersion>=258 && session.id.startsWith("AD-01-"))return niloufarSession258(session,visit);
   if(session.previousScript && session.id.startsWith("CP-") && visit && !(visit.reviewVersion>=245) &&
     (visit.started || visit.complete || visit.cursor>0 || Object.keys(visit.picks || {}).length))return session.previousScript;
   if(!session.id.startsWith("CH-28-"))return session;
@@ -232,6 +242,10 @@ function previousPlayableTurn(turn,visit) {
   return turn;
 }
 export function playableTurn(source,visit){
+  if(visit.reviewVersion>=258 && source.id.startsWith("AD-01-")){
+    const line=niloufarTurn258(source,visit);
+    if(line)return line;
+  }
   if(!(visit.reviewVersion>=245))return previousPlayableTurn(source,visit);
   const authored=source.completion245 && coupleCompletionTurn(source,visit);
   const base=authored || previousPlayableTurn(source,visit);
@@ -247,7 +261,20 @@ export function playableTurn(source,visit){
   const priorEdition=visit.reviewVersion>=248 ? applyChoices027(reviewed,source,visit) : reviewed;
   if(!(visit.reviewVersion>=255))return cleanSpokenCopy(priorEdition);
   const adapt=source.id.startsWith("AD-") ? applyAdultFinal : source.id.startsWith("CH-") ? applyChildFinal : applyCouplesFinal;
-  return cleanSpokenCopy(adapt(priorEdition,source,visit) || priorEdition);
+  const played=cleanSpokenCopy(adapt(priorEdition,source,visit) || priorEdition);
+  if(!(visit.reviewVersion>=258))return played;
+  if(source.id.startsWith("AD-02-"))return arash258Turn(played,visit);
+  if(source.id==="AD-05-S05-T03")return {
+    ...played,
+    client:"خوابم هنوز به‌هم‌ریخته. دلم هم پیش خواهرمه؛ حس می‌کنم خیلی به زحمت افتاده. نمی‌دونم بعدِ این چند جلسه چی می‌شه.",
+    options:played.options.map(option=>{
+      if(option.id==="A")return {...option,text:"سه چیز فکرتون رو مشغول کرده. دوست دارید امروز از کدوم شروع کنیم؟ آخر جلسه هم برای صحبت دربارهٔ ادامهٔ کار وقت می‌ذاریم.",reply:"از خواهرم. هر بار که میاد دنبالم، فکر می‌کنم باز به خاطر من کارش رو عقب انداخته."};
+      if(option.id==="B")return {...option,feedback:"وقتی گفتی «فقط باید دربارهٔ کارت صحبت کنیم»، نگرانی مهتاب دربارهٔ خواهرش بی‌پاسخ ماند. خودش هم دوباره به آن برگشت. از او بپرس کدام موضوع امروز فشار بیشتری به او می‌آورد."};
+      return option;
+    })
+  };
+  const continuous=continuityTurn258(source,played,visit,ownerSession.get(source),earlier=>playableTurn(earlier,visit));
+  return spokenRoom258(childDialogue258(source,continuous,visit));
 }
 export function needsReview({picked}){
   return ["harmful","pitfall","partial"].includes(picked.quality) || picked.needsReview===true || !!picked.repairLine;
@@ -281,6 +308,8 @@ export function noteDraft(session,visit){
   return [...new Set(samples.map(({picked})=>"از گفت‌وگوی جلسه: "+picked.reply))];
 }
 export function outcome(data,file) {
+  const niloufar=niloufarOutcome258(data,file);
+  if(niloufar)return niloufar;
   const sessions=data.sessions.map((session,i)=>sessionForVisit(session,file.visits[i]));
   const rows=sessions.flatMap((s,i)=>selections(s,file.visits[i]));
   const risky=rows.filter(r=>r.picked.quality==="harmful");

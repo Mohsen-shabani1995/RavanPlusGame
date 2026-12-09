@@ -203,9 +203,10 @@ function WelcomeScreen() {
   };
   const [slide, setSlide] = useState(0);
   const [playing, setPlaying] = useState(() => !window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+  const welcomeGender = saved?.state.avatarDraft?.gender;
   const scenes = [
-    { image: "./visuals/interview-dr-shabani-player-man-v1.png", title: "اولین فرصت حرفه‌ای", text: "رزومه بساز، برای مراکز درخواست بفرست و در مصاحبه روان پلاس خودت را معرفی کن." },
-    { image: "./visuals/clinical-session-clean-player-woman-v1.png", title: "پشت هر پرونده، یک داستان", text: "با دقت گوش کن، سؤال مناسب بپرس و مسیر هر مراجع را از یک جلسه به جلسه بعد دنبال کن." },
+    { image: `./visuals/interview-dr-shabani-player-${welcomeGender ?? "man"}-v1.png`, title: "اولین فرصت حرفه‌ای", text: "رزومه بساز، برای مراکز درخواست بفرست و در مصاحبه روان پلاس خودت را معرفی کن." },
+    { image: `./visuals/clinical-session-clean-player-${welcomeGender ?? "woman"}-v1.png`, title: "پشت هر پرونده، یک داستان", text: "با دقت گوش کن، سؤال مناسب بپرس و مسیر هر مراجع را از یک جلسه به جلسه بعد دنبال کن." },
     { image: "./visuals/orientation-player-room-v1.png", title: "میز کار تو، آغاز یک مسیر", text: "تقویم، پرونده‌ها و بازخوردهای سوپروایزر را کنار هم بگذار و قدم‌به‌قدم رشد کن." }
   ];
   useEffect(() => {
@@ -219,7 +220,7 @@ function WelcomeScreen() {
     <header className="welcome-top"><BrandLockup /><span>فصل اول · اولین قدم حرفه‌ای</span></header>
     <section className="welcome-story">
       <h1>روان‌شناسِ مسیر<br /><em>خودت باش.</em></h1>
-      <p>شخصیت و رزومه‌ات را بساز، در مصاحبه شرکت کن و بعد از آشنایی با مرکز و دکتر شعبانی، اولین پروندهٔ مسیرت را باز کن.</p>
+      <p>شخصیت و رزومه‌ات را بساز و برای کار در مرکز درخواست بده. در ماه اول، بعد از هر دیدار انتخاب‌هایت را با دکتر شعبانی مرور می‌کنی. از ماه دوم، پرونده‌های همان هفته را با هم در سوپرویژن بررسی می‌کنید.</p>
       <CampaignTrackPicker selected={selectedTrack} onChange={setSelectedTrack} />
       <button className="primary-button large" onClick={startNew}>شروع داستان من <span aria-hidden="true">←</span></button>
       {saved?.state.readinessCompleted && campaignTracks.includes(saved.state.campaignTrack) && <button className="secondary-button welcome-campaign-resume" onClick={() => {

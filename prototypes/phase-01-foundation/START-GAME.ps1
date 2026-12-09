@@ -27,7 +27,9 @@ if (-not (Test-GameReady)) {
   $launched = Invoke-CimMethod -ClassName Win32_Process -MethodName Create -Arguments @{ CommandLine = $commandLine; CurrentDirectory = $projectRoot; ProcessStartupInformation = $startup }
   if ($launched.ReturnValue -ne 0) { throw "Could not start game (Windows code $($launched.ReturnValue))." }
   $ready = $false
-  for ($attempt = 0; $attempt -lt 20; $attempt++) {
+  # First launch on a busy Windows laptop can outlast the previous ten-second window.
+  $deadline = [DateTime]::UtcNow.AddSeconds(60)
+  while ([DateTime]::UtcNow -lt $deadline) {
     Start-Sleep -Milliseconds 500
     if (Test-GameReady) { $ready = $true; break }
   }
