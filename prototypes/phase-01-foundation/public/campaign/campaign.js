@@ -2,6 +2,9 @@ import {PREFIX,fa,emptyFile,currentVisit,calendar,weekNow,available,ordered,make
 import {trackLengths,clinicalChapter,workDays,appointmentTimes,booking,timeAvailable,supervisionReady,sessionForVisit,clinicalEntries,currentReviewVersion,needsReview,noteDraft} from "./model.mjs";
 
 import {prepareCampaignCase} from "./case-loader.mjs";
+import {supervisionGoals264,recordedFocus264,agreementCaption,chartAnchor264,speechLines264} from "./learning-focus-264.mjs";
+import {farhadOpeningContext264} from "./review-content-264.mjs";
+import {rayanDisposition264} from "./chart-paths-264.mjs";
 import {childSafetyPending,pendingMessage,resumeSafety261,scheduledAfterSafety} from "./cp25-safety-261.mjs";
 import {credits, sessionReceipt, suggestedSessionCost, monthFinance259} from "./finance-259.mjs";
 import {authoredPlans,preparationGoals259,refreshDraftGoals,excerptGoal} from "./preparation-259.mjs";
@@ -23,7 +26,7 @@ const track=["adult","couples","child"].includes(requested)?requested:"adult";
 const reviewCase=params.get("preview")==="1" && params.get("case");
 const reviewNumber=Number(params.get("session") || 1);
 const casePreview=reviewCase && /^[A-Z]{2}-\d{2}$/.test(reviewCase) && Number.isSafeInteger(reviewNumber) && reviewNumber>0;
-const previewEdition=params.get("preview")==="1" && ["255","258","259","261"].includes(params.get("edition")) ? Number(params.get("edition")) : null;
+const previewEdition=params.get("preview")==="1" && ["255","258","259","261","264"].includes(params.get("edition")) ? Number(params.get("edition")) : null;
 const editionPreview=Boolean(previewEdition);
 const newVisitEdition=previewEdition || currentReviewVersion;
 const previewStorage=!!casePreview || editionPreview;
@@ -269,6 +272,16 @@ async function chapterReport(chapter){
   const gaps=records.filter(r=>r.session.gaps?.length || !r.session.turns.length || r.session.turns.length!==r.decisions.length);
   const panel=box("chapter-review stack",badge(chapter===mainChapters?"پایان مسیر "+labels[track]:"مرور فصل "+fa(chapter)),heading(curriculum[track][chapter-1].title,1),
     meta(fa(records.length)+" نوبت مرورشده",fa(examples.length)+" انتخاب ثبت‌شده",fa(records.filter(r=>r.visit.supervisionReviewed).length)+" مرور سوپرویژن"));
+  if(records.some(({visit})=>visit.reviewVersion>=264)){
+    panel.append(p(curriculum[track][chapter-1].goal));
+    const goalsByCase=new Map();
+    for(const {slot,visit} of records){
+      const focus=recordedFocus264(visit);
+      if(focus)goalsByCase.set(slot.caseId,{slot,focus});
+    }
+    if(goalsByCase.size)panel.append(details("آخرین تمرین من برای هر پرونده",
+      ...Array.from(goalsByCase.values(),({slot,focus})=>quote(caseSummary(slot.caseId).title+" · جلسهٔ "+fa(slot.v+1),focus.goal))));
+  }
   const practised=records.flatMap(({slot,session,visit,decisions})=>
     (visit.priorityLinks || []).filter(link=>decisions.some(({turn})=>turn.id===link.turnId))
       .map(link=>caseSummary(slot.caseId).title+" · جلسهٔ "+fa(slot.v+1)+" · "+planLabel(session,visit,link.label)));
@@ -588,7 +601,7 @@ function previousVersions(visit){
   const versions=visit.revisions || [];
   if(!versions.length)return null;
   return details("نسخه‌های پیشین یادداشت‌ها",...versions.slice().reverse().map(item=>
-    box("event",badge(item.field==="supervisionNote"?"یادداشت سوپرویژن":item.field==="growthNote"?"یادداشت رشد درمانگر":"یادداشت جلسه"),p(item.text))));
+    box("event",badge(item.field==="supervisionNote"?"یادداشت سوپرویژن":item.field==="growthNote"?"یادداشت رشد درمانگر":item.field==="openQuestion264"?"پرسش باز پرونده":"یادداشت جلسه"),p(item.text))));
 }
 function chartEvidence(entries){
   const list=el("ul");
@@ -611,8 +624,10 @@ function sessionNotes(initial){
     const entries=clinicalEntries(sessionForVisit(active.sessions[v],visit),visit);
     panel.replaceChildren(
       visitNote(id,v,"note","یادداشت بالینی جلسه"),
-      visitNote(id,v,"supervisionNote","یادداشت سوپرویژن"),
-      visitNote(id,v,"growthNote","یادداشت رشد من"),
+      ...(visit.reviewVersion>=264?[visitNote(id,v,"openQuestion264","چه چیزی هنوز دربارهٔ این پرونده روشن نیست؟")]:[]),
+      visitNote(id,v,"supervisionNote","یادداشت سوپرویژن برای این پرونده"),
+      details("دفتر یادگیری درمانگر",visitNote(id,v,"growthNote","یادداشت رشد من"),
+        ...(recordedFocus264(visit)?[quote("تمرین انتخاب‌شده با دکتر شعبانی",recordedFocus264(visit).goal)]:[])),
       p("قرار بین دو جلسه: "+(visit.homework?.text || (visit.homework?.status==="declined"?"پیشنهاد پذیرفته نشد.":"ثبت نشده"))));
     if(entries.length)panel.prepend(chartEvidence(entries));
     if(visit.supervisionConsultation)panel.append(quote("موضوع مشورت در این سوپرویژن",visit.supervisionConsultation));
@@ -657,6 +672,7 @@ function dossier(){
       visit.priorAgreement=previous.homework.text || "";
     }
     visit.reviewVersion=newVisitEdition;
+    if(newVisitEdition>=264)Object.assign(visit,farhadOpeningContext264(id,v,previous));
     Object.assign(visit,openingContext027(id,v,previous,visit),adultFinalOpeningContext(id,v,previous,visit),niloufarOpeningContext258(id,v,previous,visit),adultOpeningContext259(id,v,previous,visit));
     if(id==="CH-28")Object.assign(visit,sepehrVisitContext(previous));
     if(exists && newVisitEdition>=259)Object.assign(visit,refreshDraftGoals(visit,plansFor(sessionForVisit(s,visit),visit)));
@@ -672,9 +688,18 @@ function dossier(){
     p(required===2?"دو موضوعی را که می‌خواهی در گفت‌وگوی امروز پیگیری کنی انتخاب کن.":required===1?"موضوع گفت‌وگوی امروز را انتخاب کن.":"برای این دیدار موضوع انتخابی ثبت نشده است."));
   if(v>0){
     const prev=files[id].visits[v-1];
+    const focus=recordedFocus264(prev);
+    const previousSession=sessionForVisit(active.sessions[v-1],prev);
+    const priorEntries=clinicalEntries(previousSession,prev);
+    const anchor=chartAnchor264(selections(previousSession,prev),prev);
     lead.append(box("quote",badge("از جلسه قبل"),p(prev.note || "یادداشتی نوشته نشده است."),
+      priorEntries.length>0 && details("شواهد ثبت‌شده در جلسهٔ "+fa(v),chartEvidence(priorEntries)),
       prev.supervisionNote?.trim() && quote("یادداشت سوپرویژن",prev.supervisionNote),
-      p("قرار قبلی: "+(prev.homework?.text || "تمرینی ثبت نشده است."))));
+      p("قرار قبلی: "+agreementCaption(prev.homework))));
+    if(visit.reviewVersion>=264 && anchor)lead.append(details("یک شاهد از دیدار قبل",p(anchor.entry),meta("محل ثبت در گفت‌وگو · "+anchor.turnId)));
+    if(prev.openQuestion264?.trim())lead.append(quote("پرسشی که از جلسهٔ قبل باز گذاشتی",prev.openQuestion264));
+    if(focus)lead.append(box("event",badge("از سوپرویژن جلسهٔ "+fa(v)),heading("تمرین من برای این دیدار",3),p(focus.goal),
+      details("این تمرین از کدام تصمیم آمد؟",quote("انتخاب من در دیدار قبل",focus.choice))));
   }
   const checklist=box("checks"),start=button(visit.started?"ادامه جلسه":"ورود به اتاق جلسه",()=>{
     if(!canOpen(id,v) || files[id].visits[v].priorities.length!==required)return;
@@ -757,10 +782,11 @@ function roomFigure(spoken,supervisor=false){
     const speech=el("figcaption","","scene-speech"+(spoken.observed?" observed":""));
     speech.setAttribute("aria-live","polite");
     speech.tabIndex=0;
-    speech.append(badge(spoken.label));
-    // Keep distinct speakers readable when the source prints multiple voices on one line.
-    const paragraphs=spoken.text.replace(/([.!؟»])(?=[\u0600-\u06FF]{2,12}\s*[:：])/gu,"$1\n").split(/\s*\|\s*|\n+/u);
-    paragraphs.filter(Boolean).forEach(line=>speech.append(p(line)));
+    let lastLabel;
+    for(const line of speechLines264(spoken.text,spoken.label)){
+      if(line.label!==lastLabel)speech.append(badge(line.label));
+      speech.append(p(line.text));lastLabel=line.label;
+    }
     frame.append(speech);
   }
   fig.append(frame);return fig;
@@ -781,7 +807,10 @@ function sceneSpeaker(text){
 }
 function historyOfTurn(turn,picked,visit){
   const parts=[quote(picked.choiceKind==="action"?"اقدام انتخابی شما":"انتخاب شما",picked.text)];
-  if(picked.reply)parts.push(quote(picked.replyKind==="observation"?"واکنش یا پیامد مشاهده‌شده":"پاسخ مراجع",picked.reply,"response"));
+  if(picked.reply){
+    const label=picked.replyKind==="observation"?"واکنش یا پیامد مشاهده‌شده":"پاسخ مراجع";
+    for(const line of speechLines264(picked.reply,label))parts.push(quote(line.label,line.text,"response"));
+  }
   else parts.push(p("پاسخ مشخصی برای این انتخاب در متن ثبت نشده است.","hint"));
   if(picked.repairLine && visit?.repairs?.[turn.id]===picked.id){
     parts.push(quote("ادامهٔ صحبت شما",picked.repairLine));
@@ -812,7 +841,8 @@ function inRoom(){
       (visit.reviewVersion>=248 && ((id==="CP-14" && v===7) || ((id==="CH-16" || id==="AD-20") && v===1))));
   const integratedOpening=(visit.reviewVersion>=255 && ["AD-20","AD-21"].includes(id) && (v===2 || v===3)) ||
     (visit.reviewVersion>=258 && ["AD-01","AD-02"].includes(id)) ||
-    (visit.reviewVersion>=259 && ["AD-03","AD-04"].includes(id));
+    (visit.reviewVersion>=259 && ["AD-03","AD-04"].includes(id)) ||
+    (visit.reviewVersion>=264 && ["AD-05-S05","CH-05-S06","CP-01-S03","AD-07-S02"].includes(session.id));
   const hasInterval=v>0 && !scriptedOpening && !integratedOpening && (visit.reviewVersion<255 || !visit.reviewVersion ||
     (n>0 && visit.interval!=="none" && visit.interval!=="unknown" && intervalReport(session,visit).client!==playableTurn(session.turns[0],visit).client));
   const shell=box("clinic-screen",clinicHeader("اتاق درمان · "+labels[track],active.title,shortSession(session)+" · "+weekLabel(slotFor(id,v).week),"مکث و بازگشت به میز",desk));
@@ -831,7 +861,7 @@ function inRoom(){
   let spoken;
   if(historyAt!==null){
     const turn=playableTurn(session.turns[historyAt],visit),picked=turn.options.find(o=>o.id===visit.picks[turn.id]);
-    spoken={label:turn.cueLabel || sceneSpeaker(turn.client),text:turn.client,observed:!!turn.cueLabel};
+    spoken={label:turn.cueLabel || sceneSpeaker(turn.client),text:turn.client,observed:/مشاهده|تصمیم|یادداشت/u.test(turn.cueLabel || "")};
     dialogue.append(heading("مرور سؤال قبلی"),...(picked?historyOfTurn(turn,picked,visit):[p("پاسخ این بخش در ذخیرهٔ قبلی مشخص نشده است.","muted")]));
     const actions=box("stage-actions");
     if(historyAt>0)actions.append(button("سؤال قبلی",()=>showQuestion(historyAt-1)));
@@ -851,7 +881,7 @@ function inRoom(){
   }else if(cursor<n){
     const source=session.turns[cursor],turn=playableTurn(source,visit);
     const picked=turn.options.find(o=>o.id===visit.picks[turn.id]);
-    spoken={label:turn.cueLabel || sceneSpeaker(turn.client),text:turn.client,observed:!!turn.cueLabel};
+    spoken={label:turn.cueLabel || sceneSpeaker(turn.client),text:turn.client,observed:/مشاهده|تصمیم|یادداشت/u.test(turn.cueLabel || "")};
     if(turn.direction)dialogue.append(p(turn.direction,"subtle muted"));
     if(picked){
       if(picked.reply)spoken={label:picked.replyKind==="observation"?"آنچه در اتاق مشاهده می‌کنی":sceneSpeaker(picked.reply),text:picked.reply,observed:picked.replyKind==="observation"};
@@ -896,6 +926,10 @@ function inRoom(){
   }
   if(historyAt===null && cursor>0)dialogue.append(button("سؤال قبلی",()=>showQuestion(cursor-1),"quiet"));
   if(historyAt===null && cursor<n && (visit.intervalSeen || !hasInterval))dialogue.append(details("یادداشت این جلسه",visitNote(id,v,"note","مشاهده یا پرسش شخصی")));
+  if(visit.reviewVersion>=264){
+    const intake=arrival(caseSummary(id));
+    dialogue.append(details("مشخصات و دلیل مراجعه",heading(active.title,3),p(intake.profile),p(intake.brief),p(intake.kind,"muted")));
+  }
   if(v>0)dialogue.append(details("یادداشت‌های جلسات گذشته",sessionNotes(v-1)));
   shell.append(box("clinical-layout",roomFigure(spoken),dialogue));return shell;
 }
@@ -905,6 +939,7 @@ function wrapFields(session,visit){
   noteInput.required=recorded.length>0;
   noteInput.placeholder="از گفته یا رفتار مراجع چه چیزی را برای پیگیری در پرونده ثبت می‌کنی؟";
   const result=[heading("ثبت جلسه"),note];
+  if(visit.reviewVersion>=264)result.push(visitNote(id,v,"openQuestion264","چه چیزی برای پیگیری در پرونده باز مانده؟ (اختیاری)"));
   const entries=clinicalEntries(session,visit);
   const draftLines=entries.length?entries:noteDraft(session,visit);
   if(draftLines.length){
@@ -996,6 +1031,8 @@ function wrapFields(session,visit){
 }
 function outcomeCard(){
   const out=outcome(active,files[active.id]),panel=box("card",badge("جمع‌بندی همه جلسه‌های ثبت‌شده"),heading(out.title),p(out.text));
+  const disposition=rayanDisposition264(active,files[active.id]);
+  if(disposition)panel.append(quote("تصمیم مریم و رایان دربارهٔ ادامه",disposition));
   const last=active.sessions.length-1, final=files[active.id].visits[last];
   if(final?.complete && active.id==="AD-02"){
     const ending=arash258Ending(active.sessions[last],final);
@@ -1017,6 +1054,7 @@ function feedbackRow(turn,picked,i,visit){
   else if(quality[picked.quality])items.push(p("ارزیابی این انتخاب در سناریو: "+quality[picked.quality],"subtle"));
   else items.push(p("برای انتخاب تو در این بخش نمرهٔ بالینی تعیین نشده است. پاسخ مراجع را کنار راه‌های دیگر ادامهٔ گفت‌وگو بخوان.","muted"));
   if(picked.feedback)items.push(box("block",heading("دلیل بازخورد این انتخاب",3),p(picked.feedback)));
+  if(picked.nextGoal)items.push(quote("در پیگیری بعد چه کاری می‌توانی بکنی؟",picked.nextGoal));
   if(picked.reviewAlternative)items.push(quote("یک راه دیگر برای ادامهٔ گفت‌وگو",picked.reviewAlternative));
   else if(best && picked.id!==best.id)items.push(quote("یک پاسخ جایگزین برای مقایسه",best.text));
   else if(!best){
@@ -1108,6 +1146,26 @@ function learn(){
       if(report.source && s.homeworkReview?.feedback)parts.push(p(s.homeworkReview.feedback));
       review.append(details("پیگیری قرار جلسهٔ قبلی",...parts));
     }
+    const goals=supervisionGoals264(chronological,visit);
+    const suggested=goals.find(g=>chronological.some(row=>row.turn.id===g.turnId && needsReview(row))) || goals[0];
+    const focusToShow=Object.hasOwn(visit,"supervisionFocus264")?visit.supervisionFocus264:suggested;
+    if(goals.length){
+      const label=el("label","","block"), select=el("select");
+      label.append(el("strong","کدام تصمیم را در دیدار بعد پیگیری می‌کنی؟"),select);
+      const blank=el("option","خودم در یادداشت سوپرویژن می‌نویسم");blank.value="";select.append(blank);
+      for(const goal of goals){
+        const option=el("option",goal.goal);option.value=goal.turnId;
+        if(focusToShow?.turnId===goal.turnId && focusToShow.choiceId===goal.choiceId)option.selected=true;
+        select.append(option);
+      }
+      const chosen=box("block");
+      function showFocus(){
+        const focus=goals.find(g=>g.turnId===select.value);
+        chosen.replaceChildren(...(focus?[quote("انتخاب ثبت‌شدهٔ تو",focus.choice),p(focus.goal)]:[]));
+      }
+      select.onchange=()=>{editVisit(st=>{st.supervisionFocus264=goals.find(g=>g.turnId===select.value) || null;});showFocus();};
+      showFocus();review.append(label,chosen);
+    }
     review.append(details("یادداشت بالینی این جلسه",visitNote(id,v,"note","یادداشت جلسه")),
       visitNote(id,v,"supervisionNote","راهنمایی دکتر شعبانی برای این پرونده"),
       visitNote(id,v,"growthNote","در گفت‌وگوی بعدی چه تغییری در کارم می‌دهم؟"));
@@ -1122,6 +1180,7 @@ function learn(){
       if(unreadRequired(files[id].visits[v]).length){navigate("decisions");return;}
       editVisit(st=>{
         if(!st.supervisionReviewed)st.supervisionConsultation=files[id].consultation?.text || "";
+        if(suggested && !Object.hasOwn(st,"supervisionFocus264"))st.supervisionFocus264=suggested;
         st.supervisionReviewed=true;
       });
       if(next)go("learn",{id:next.caseId,v:next.v,weekReview:true});

@@ -1,0 +1,93 @@
+{
+  "edition": 264,
+  "fixtures": "Isolated fictional completed histories; monthly reviews, navigation and report edits through the UI.",
+  "runs": [
+    {
+      "track": "adult",
+      "mode": "month-one",
+      "chapter": 1,
+      "month": 1,
+      "weeklyHistorySeeded": 11,
+      "reviewEvidenceCase": "AD-05",
+      "reviewEvidenceSession": 1,
+      "monthlyStepsThroughUI": 4,
+      "signoffSurvivedReload": true,
+      "nextAppointment": "AD-01",
+      "nextSession": 5,
+      "nextWeek": 5
+    },
+    {
+      "track": "adult",
+      "mode": "final",
+      "chapter": 12,
+      "month": 13,
+      "weeklyHistorySeeded": 274,
+      "reviewEvidenceCase": "AD-25",
+      "reviewEvidenceSession": 12,
+      "monthlyStepsThroughUI": 4,
+      "signoffSurvivedReload": true,
+      "reportOpenedFromSignoff": true,
+      "reportReopenedFromCalendar": true,
+      "growthNotePersisted": true,
+      "noFurtherAppointment": true
+    },
+    {
+      "track": "child",
+      "mode": "month-one",
+      "chapter": 1,
+      "month": 1,
+      "weeklyHistorySeeded": 7,
+      "reviewEvidenceCase": "CH-02",
+      "reviewEvidenceSession": 3,
+      "monthlyStepsThroughUI": 4,
+      "signoffSurvivedReload": true,
+      "nextAppointment": "CH-02",
+      "nextSession": 4,
+      "nextWeek": 5
+    },
+    {
+      "track": "child",
+      "mode": "final",
+      "chapter": 14,
+      "month": 17,
+      "weeklyHistorySeeded": 249,
+      "reviewEvidenceCase": "CH-28",
+      "reviewEvidenceSession": 12,
+      "monthlyStepsThroughUI": 4,
+      "signoffSurvivedReload": true,
+      "reportOpenedFromSignoff": true,
+      "reportReopenedFromCalendar": true,
+      "growthNotePersisted": true,
+      "noFurtherAppointment": true
+    },
+    {
+      "track": "couples",
+      "mode": "month-one",
+      "chapter": 1,
+      "month": 1,
+      "weeklyHistorySeeded": 6,
+      "reviewEvidenceCase": "CP-02",
+      "reviewEvidenceSession": 3,
+      "monthlyStepsThroughUI": 4,
+      "signoffSurvivedReload": true,
+      "nextAppointment": "CP-02",
+      "nextSession": 4,
+      "nextWeek": 5
+    },
+    {
+      "track": "couples",
+      "mode": "final",
+      "chapter": 14,
+      "month": 17,
+      "weeklyHistorySeeded": 286,
+      "reviewEvidenceCase": "CP-30",
+      "reviewEvidenceSession": 12,
+      "monthlyStepsThroughUI": 4,
+      "signoffSurvivedReload": true,
+      "reportOpenedFromSignoff": true,
+      "reportReopenedFromCalendar": true,
+      "growthNotePersisted": true,
+      "noFurtherAppointment": true
+    }
+  ]
+}

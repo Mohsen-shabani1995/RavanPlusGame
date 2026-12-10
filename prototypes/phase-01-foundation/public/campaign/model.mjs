@@ -22,9 +22,12 @@ import {restoreChoices259} from "./choices-259.mjs";
 import {adultDialogue259,adultSession259} from "./adult-dialogue-259.mjs";
 import {childDisclosure,safetySession261} from "./cp25-safety-261.mjs";
 import {visitDialogue261} from "./visit-dialogue-261.mjs";
+import {pilotSpoken264} from "./pilot-spoken-264.mjs";
+import {reviewedContent264} from "./review-content-264.mjs";
+import {chartPaths264} from "./chart-paths-264.mjs";
 
 export const PREFIX = "ravanplus-campaign-review-v1";
-export const currentReviewVersion=261;
+export const currentReviewVersion=264;
 export const fa = value => Number(value).toLocaleString("fa-IR");
 export const emptyFile = () => ({visits:{}, journal:""});
 export const trackLengths = {adult:12, couples:14, child:14};
@@ -290,7 +293,7 @@ const rahaSpeech = text => typeof text==="string"
 function archive255(source,visit){
   return playedThrough258(source,{...visit,reviewVersion:255,picks:{},reviewedPicks:{},copy243:{}});
 }
-export function playableTurn(source,visit){
+function playableThrough261(source,visit){
   if(source.id==="CP-25-S01-SAFETY" || source.id==="CP-25-S01-HANDOFF")return source;
   const played=playedThrough258(source,visit);
   if(source.id===childDisclosure && (visit.reviewVersion>=261 || visit.safetyHandoff261)){
@@ -304,6 +307,12 @@ export function playableTurn(source,visit){
   const turn=visitDialogue261(source,adultDialogue259(source,played,visit),visit);
   if(!source.id.startsWith("AD-03-"))return turn;
   return {...turn,client:rahaSpeech(turn.client),options:turn.options.map(o=>({...o,reply:rahaSpeech(o.reply),repairReply:rahaSpeech(o.repairReply)}))};
+}
+export function playableTurn(source,visit){
+  const played=playableThrough261(source,visit);
+  if(!(visit.reviewVersion>=264) || [childDisclosure,"CP-25-S01-SAFETY","CP-25-S01-HANDOFF"].includes(source.id))return played;
+  const reviewed=reviewedContent264(played,visit);
+  return chartPaths264(source,pilotSpoken264(source,reviewed,visit),visit);
 }
 export function needsReview({picked}){
   return ["harmful","pitfall","partial"].includes(picked.quality) || picked.needsReview===true || !!picked.repairLine;
@@ -330,6 +339,14 @@ export function clinicalEntries(session,visit){
 export function noteDraft(session,visit){
   const evidence=clinicalEntries(session,visit);
   if(evidence.length || visit.simulated || !(visit.reviewVersion>=255))return evidence;
+  if(visit.reviewVersion>=264){
+    // Free-form supervision, stage directions and a multi-speaker transcript
+    // are not clinical observations. Only offer a short explicitly spoken line.
+    const row=selections(session,visit).find(({picked})=>picked.replyKind==="speech" &&
+      picked.choiceKind!=="action" && !picked.pendingClinicalReview && picked.reply?.length<=240 &&
+      !/[\n|]/u.test(picked.reply) && !/طبق پرونده|گزینهٔ|انتخاب کردی|باید ثبت|ثبت شد|اطلاعات کافی نیست/u.test(picked.reply));
+    return row?["گفتهٔ ثبت‌شده در جلسه: "+row.picked.reply]:[];
+  }
   // A selected quotation can help the therapist write a note. Clinical observations
   // are stored separately and are never inferred by interpreting a quotation.
   const spoken=selections(session,visit).filter(({picked})=>picked.reply && picked.replyKind!=="observation");
