@@ -20,9 +20,11 @@ import {spokenRoom258} from "./spoken-room-258.mjs";
 import {childDialogue258} from "./child-dialogue-258.mjs";
 import {restoreChoices259} from "./choices-259.mjs";
 import {adultDialogue259,adultSession259} from "./adult-dialogue-259.mjs";
+import {childDisclosure,safetySession261} from "./cp25-safety-261.mjs";
+import {visitDialogue261} from "./visit-dialogue-261.mjs";
 
 export const PREFIX = "ravanplus-campaign-review-v1";
-export const currentReviewVersion=259;
+export const currentReviewVersion=261;
 export const fa = value => Number(value).toLocaleString("fa-IR");
 export const emptyFile = () => ({visits:{}, journal:""});
 export const trackLengths = {adult:12, couples:14, child:14};
@@ -203,6 +205,7 @@ function historicalSepehr(visit){
   return !!visit && !visit.reviewVersion && (visit.complete || visit.cursor>0 || Object.keys(visit.picks || {}).length>0);
 }
 export function sessionForVisit(session,visit){
+  if(session.id==="CP-25-S01")return safetySession261(session,visit);
   if(visit?.reviewVersion>=259 && /^AD-0[34]-/.test(session.id))return adultSession259(session,visit);
   if(visit?.reviewVersion>=258 && session.id.startsWith("AD-01-"))return niloufarSession258(session,visit);
   if(session.previousScript && session.id.startsWith("CP-") && visit && !(visit.reviewVersion>=245) &&
@@ -288,10 +291,17 @@ function archive255(source,visit){
   return playedThrough258(source,{...visit,reviewVersion:255,picks:{},reviewedPicks:{},copy243:{}});
 }
 export function playableTurn(source,visit){
+  if(source.id==="CP-25-S01-SAFETY" || source.id==="CP-25-S01-HANDOFF")return source;
   const played=playedThrough258(source,visit);
+  if(source.id===childDisclosure && (visit.reviewVersion>=261 || visit.safetyHandoff261)){
+    // Retain the actually chosen historical text. In an upgraded old save the
+    // prospective safety review uses the same four decision-specific reasons.
+    const safety=applyCouplesFinal(played,source,visit);
+    return {...safety,options:safety.options.map(o=>({...o,quality:null,pendingClinicalReview:true}))};
+  }
   if(!(visit.reviewVersion>=259))return played;
   if(/^AD-0[12]-/.test(source.id))return restoreChoices259(source,played,visit,ownerSession.get(source),archive255);
-  const turn=adultDialogue259(source,played,visit);
+  const turn=visitDialogue261(source,adultDialogue259(source,played,visit),visit);
   if(!source.id.startsWith("AD-03-"))return turn;
   return {...turn,client:rahaSpeech(turn.client),options:turn.options.map(o=>({...o,reply:rahaSpeech(o.reply),repairReply:rahaSpeech(o.repairReply)}))};
 }

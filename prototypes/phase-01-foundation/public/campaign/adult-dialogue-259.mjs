@@ -1,5 +1,6 @@
 // Edition 259. Keep archived visit history and its option IDs. Raw imported
 // roleplay is source material; an observation is not an agreement or outcome.
+import {adultPilotDialogue261} from "./adult-pilot-261.mjs";
 const data=new Map();
 const cases=/^AD-0[34]-S/;
 const live=visit=>visit?.reviewVersion>=259;
@@ -52,7 +53,7 @@ export function adultDialogue259(source,played,visit){
   }
   if(entry)result=spoken(result,entry,visit);
   else result=laterDialogue(source,result,visit);
-  return result;
+  return visit.reviewVersion>=261 ? adultPilotDialogue261(result,visit) : result;
 }
 const intakes=new Map();
 const extraTurn=(id,after,title,client,why,...pairs)=>{
@@ -82,7 +83,13 @@ export function adultOpeningContext259(id,index,previous,visit){
   const documented=previous?.complete&&!previous.simulated&&previous.reviewVersion>=259;
   const spokenPlan=documented?adultAgreement259({id:id+"-S"+point(index)},previous):null;
   const actual=spokenPlan?.status==="agreed"&&spokenPlan.ref===previous?.homework?.ref&&previous?.homework?.status==="agreed";
-  return {prior259Confirmed:!!actual};
+  const context={prior259Confirmed:!!actual};
+  if(visit.reviewVersion>=261 && id==="AD-04" && index===1 && documented){
+    // These two first-session replies explicitly mention an open medical follow-up.
+    context.kianFollowupDiscussed=previous.picks?.["AD-04-S01-T09"]==="A" ||
+      previous.picks?.["AD-04-S01-T10"]==="A";
+  }
+  return context;
 }
 function plan(s,n,...choices){
   plans.set(s,{n,choices:Object.fromEntries(choices.map(([k,v])=>[k,v]))});

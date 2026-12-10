@@ -43,7 +43,10 @@ export function sessionPriorities(session, custom, playable) {
   return choices;
 }
 
-export const immediateSupervision = (slot,visit) => Boolean(slot && slot.week<=4 && visit?.reviewVersion>=258 && !visit.simulated);
+export const immediateSupervision = (slot,visit) => Boolean(slot && visit && !visit.simulated && (
+  (slot.week<=4 && visit.reviewVersion>=258) ||
+  (slot.caseId==="CP-25" && slot.v===0 && (visit.reviewVersion>=261 || visit.safetyHandoff261))
+));
 
 export function waitingForSupervisor(slots,files,week) {
   return slots.find(slot => {

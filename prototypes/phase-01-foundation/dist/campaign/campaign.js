@@ -2,6 +2,7 @@ import {PREFIX,fa,emptyFile,currentVisit,calendar,weekNow,available,ordered,make
 import {trackLengths,clinicalChapter,workDays,appointmentTimes,booking,timeAvailable,supervisionReady,sessionForVisit,clinicalEntries,currentReviewVersion,needsReview,noteDraft} from "./model.mjs";
 
 import {prepareCampaignCase} from "./case-loader.mjs";
+import {childSafetyPending,pendingMessage,resumeSafety261,scheduledAfterSafety} from "./cp25-safety-261.mjs";
 import {credits, sessionReceipt, suggestedSessionCost, monthFinance259} from "./finance-259.mjs";
 import {authoredPlans,preparationGoals259,refreshDraftGoals,excerptGoal} from "./preparation-259.mjs";
 import {adultAgreement259,adultOpeningContext259} from "./adult-dialogue-259.mjs";
@@ -22,7 +23,7 @@ const track=["adult","couples","child"].includes(requested)?requested:"adult";
 const reviewCase=params.get("preview")==="1" && params.get("case");
 const reviewNumber=Number(params.get("session") || 1);
 const casePreview=reviewCase && /^[A-Z]{2}-\d{2}$/.test(reviewCase) && Number.isSafeInteger(reviewNumber) && reviewNumber>0;
-const previewEdition=params.get("preview")==="1" && ["255","258","259"].includes(params.get("edition")) ? Number(params.get("edition")) : null;
+const previewEdition=params.get("preview")==="1" && ["255","258","259","261"].includes(params.get("edition")) ? Number(params.get("edition")) : null;
 const editionPreview=Boolean(previewEdition);
 const newVisitEdition=previewEdition || currentReviewVersion;
 const previewStorage=!!casePreview || editionPreview;
@@ -39,7 +40,7 @@ const scope=casePreview?"case-preview:"+reviewCase+":"+reviewNumber+(editionPrev
 const key=PREFIX+":"+scope+":"+track+":";
 const first=profile?.readinessCompleted ? profile.resumeDraft?.fullName?.trim().split(/\s+/)[0]:"";
 const files={}, memory=new Map(), cache=new Map();
-let index,cases,slots,art={},curriculum,admissions,page,active,revision=0;
+let index,cases,slots,scheduledSlots,art={},curriculum,admissions,page,active,revision=0;
 function warn(){const alert=document.querySelector("#save-alert");alert.hidden=false;alert.textContent="ذخیره در مرورگر ممکن نشد. این تغییرها فقط تا وقتی این صفحه باز است نگه داشته می‌شوند.";}
 function read(id,fallback){
   if(memory.has(id)) return memory.get(id);
@@ -173,7 +174,7 @@ function supervisionCard(rows){
   const awaiting=waitingForSupervisor(rows,files,week);
   if(awaiting){
     const title=caseSummary(awaiting.caseId).title;
-    return box("week-supervision",badge("ماه اول · پس از دیدار"),heading("مرور جلسهٔ "+title+" با دکتر شعبانی",3),
+    return box("week-supervision",badge(awaiting.caseId==="CP-25"?"پیگیری ایمنی · پس از دیدار":"ماه اول · پس از دیدار"),heading("مرور جلسهٔ "+title+" با دکتر شعبانی",3),
       p("پیش از دیدار بعد، انتخاب‌ها و یادداشت این جلسه را با دکتر شعبانی مرور کن."),
       button("ورود به سوپرویژن "+title,()=>go("learn",{id:awaiting.caseId,v:awaiting.v}),"primary"));
   }
@@ -296,6 +297,7 @@ async function chapterReport(chapter){
     box("event",badge(caseSummary(slot.caseId).title+" · جلسه "+fa(slot.v+1)),p(visit.supervisionNote)))));
   const open=continuingAtChapterEnd(slots,chapter);
   panel.append(p(open.length?"در پایان این فصل، برای این پرونده‌ها نوبت دیگری در تقویم بود: "+open.map(id=>caseSummary(id).title).join("، "):"در پایان این فصل برای این پرونده‌ها نوبت دیگری در تقویم نبود. جمع‌بندی هر پرونده در همان پرونده قابل مرور است."));
+  if(ids.includes("CP-25") && newVisitEdition>=261 && childSafetyPending(files["CP-25"]))panel.append(p(pendingMessage,"hint"));
   const office=read("office",{expenses:[]});
   panel.append(editor("یادداشت رشد من در این فصل",office.growth?.[chapter],value=>{
     const latest=read("office",{expenses:[]});(latest.growth??={})[chapter]=value;write("office",latest);
@@ -447,6 +449,9 @@ function dashboard(){
   for(const [t,label] of deskTabs){const b=button(label+(t==="messages"&&unread?" ("+fa(unread)+")":""),()=>go("desk",{tab:t}));
     b.setAttribute("aria-pressed",String(view===t));if(t==="messages" && unread)b.classList.add("has-unread");tabs.append(b);}
   const section=box("card");
+  if(["calendar","tasks"].includes(view) && newVisitEdition>=261 && childSafetyPending(files["CP-25"])){
+    section.append(details("پیگیری پروندهٔ بهنام و سپیده",p(pendingMessage),button("مشاهدهٔ پرونده",()=>go("file",{id:"CP-25",v:0}))));
+  }
   const monthly=pendingMonth(), office=officeState();
   if(monthly)section.append(box("week-supervision monthly-gate",badge("جلسه با دکتر شعبانی"),heading("مرور پایان ماه "+fa(monthly.month),3),
     p(monthly.month===1?"جلسه‌های ماه آزمایشی را مرور کردی. حالا با دکتر شعبانی نمونه‌ای از کارت را می‌بینی، نتیجهٔ دوره را می‌شنوی و برای قدم بعد برنامه می‌نویسی.":"دیدارها و سوپرویژن این ماه ثبت شدند. حالا با دکتر شعبانی تصمیم‌ها و برنامهٔ ماه را جمع‌بندی کن."),
@@ -548,6 +553,7 @@ function planLabel(session,visit,label){
   return preparationGoals259({id:"",turns:[turn]},null,t=>playableTurn(t,visit))[0]?.label || "موضوع انتخاب‌شده در برنامهٔ قبلی";
 }
 function recordedAgreement(session,visit){
+  if(session.safetyHandoff261)return {status:"none",ref:"",text:""};
   if(visit.reviewVersion>=259){
     const agreement=adultAgreement259(session,visit);
     if(agreement)return agreement;
@@ -627,6 +633,7 @@ function dossier(){
     ...(arrivalInfo.profile?[p(arrivalInfo.profile)]:[]),p(arrivalInfo.brief),p(arrivalInfo.kind,"muted"));
   if(id==="AD-11")profileCard.append(p("در مدارک پذیرش نیما، اصل نامهٔ تاریخ‌دار درمانگر قبلی موجود نیست. گفته‌های نیما را با ذکر گوینده در یادداشتت ثبت کن.","hint"));
   const past=box("card",heading("یادداشت‌های جلسات "+c.title),sessionNotes(exists?.complete?v:v-1),caseJournal());
+  if(id==="CP-25" && newVisitEdition>=261 && childSafetyPending(file))profileCard.append(p(pendingMessage,"hint"));
   if(currentVisit(file)>0){
     const request=editor("موضوع و دلیل مشورت با دکتر شعبانی",file.consultation?.text,
       value=>change(id,f=>{f.consultation={text:value};}),"کدام مشاهده یا تصمیم نیاز به مشورت دارد؟");
@@ -860,7 +867,8 @@ function inRoom(){
           dialogue.append(quote("ادامهٔ صحبت تو",picked.repairLine));
           if(picked.repairReply)spoken={label:"پاسخ بعدی در اتاق",text:picked.repairReply};
         }
-        dialogue.append(button(cursor+1===n?"رفتن به جمع‌بندی جلسه":"خواندم، سؤال بعدی",()=>{
+        const nextLabel=session.safetyHandoff261 && turn.id==="CP-25-S01-T03"?"توقف بحث زوجی و پیگیری ایمنی کودکان":cursor+1===n?"رفتن به جمع‌بندی جلسه":"خواندم، سؤال بعدی";
+        dialogue.append(button(nextLabel,()=>{
           editVisit(st=>{if(st.cursor===cursor && st.picks[turn.id]===picked.id && (!picked.repairLine || st.repairs?.[turn.id]===picked.id))st.cursor++;});render(true);
         },"primary"));
       }
@@ -1078,6 +1086,7 @@ function learn(){
     guidance=visit.homework?.text?"برای دیدار بعد، ببینیم قرار «"+visit.homework.text+"» برای مراجع چطور پیش رفته. کدام بخشِ تجربه‌اش را می‌خواهی اول بشنوی؟":
       "در این دیدار چه چیزی از تجربهٔ مراجع روشن شد؟ یک پرسش یا یک نکته بنویس که می‌خواهی در پیگیری این پرونده به آن برگردی.";
     const finalVisit=v===active.sessions.length-1;
+    if(s.safetyHandoff261)guidance="گفتهٔ سپیده دربارهٔ سارا و پارسا را جدا مرور کنیم. از هر کودک چه می‌دانیم، کدام اطلاعات هنوز به ما نرسیده و چه کسی پیگیری فوری را تحویل گرفته است؟";
     if(finalVisit)guidance="از شواهد همین پرونده بگو. کدام تغییر را خود مراجع گزارش کرد، چه موضوعی باز ماند و دربارهٔ ادامه یا بازگشت چه قراری ثبت شد؟";
     review.append(heading((finalVisit?"جمع‌بندی پروندهٔ ":"برنامهٔ پیگیری ")+active.title));
     const priorMonth=monthlyEnabled() && officeState().monthlyReviews?.[monthOfWeek(week)-1];
@@ -1128,6 +1137,13 @@ function learn(){
 }
 async function render(focus=false){
   const token=++revision;
+  if(newVisitEdition>=261 && scheduledSlots){
+    const first=files["CP-25"]?.visits?.[0];
+    if(first && !first.complete && !first.simulated && !(first.reviewVersion>=261) && !first.safetyHandoff261){
+      change("CP-25",file=>resumeSafety261(file.visits[0]));
+    }
+    slots=scheduledAfterSafety(scheduledSlots,files["CP-25"]);
+  }
   app.setAttribute("aria-busy","true");
   try{
     let output;
@@ -1192,6 +1208,12 @@ async function init(){
         app.replaceChildren(box("card",heading("این پرونده یا شمارهٔ جلسه در این مسیر پیدا نشد."),back));
         app.setAttribute("aria-busy","false");return;
       }
+      if(newVisitEdition>=261 && target.id==="CP-25" && reviewNumber>1 && !read(target.id,null)?.visits?.[reviewNumber-1]?.complete){
+        const first=new URL(location.href);first.searchParams.set("session","1");
+        const link=el("a","باز کردن دیدار نخست بهنام و سپیده","button");link.href=first.href;
+        app.replaceChildren(box("card",heading("پیگیری ایمنی پیش از ادامهٔ دیدار مشترک"),p("برای این پیش‌نمایش مدرکی از نتیجهٔ بررسی ایمنی کودکان ثبت نشده است. می‌توانی دیدار نخست و تحویل گزارش به دکتر شعبانی را مرور کنی."),link));
+        app.setAttribute("aria-busy","false");return;
+      }
       cases=[target];slots=slots.filter(slot=>slot.caseId===target.id);
       if(!read(target.id,null)){
         change(target.id,file=>{
@@ -1204,6 +1226,8 @@ async function init(){
       }
     }
     for(const c of cases)files[c.id]=read(c.id,emptyFile());
+    scheduledSlots=slots;
+    if(newVisitEdition>=261)slots=scheduledAfterSafety(scheduledSlots,files["CP-25"]);
     if(monthlyEnabled()){
       const office=officeState();
       if(!Number.isInteger(office.monthlyStart)){office.monthlyStart=firstMonthlyReview(slots,files);write("office",office);}

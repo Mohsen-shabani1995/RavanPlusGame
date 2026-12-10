@@ -37,6 +37,13 @@ export const excerptGoal = label => /^پیگیری این گفته در بخش/u
 
 const arashPlanTurns=[[1,4,14],[2,6,10],[2,4,9],[1,3,9],[2,4,9],[1,6,8],[3,6,8],[3,6,8]];
 export function authoredPlans(session,visit){
+  if(visit?.reviewVersion>=261 && session.id==="CH-01-S02"){
+    return [
+      {turnId:"CH-01-S02-T02",label:"ببین رایان از مادر چه می‌پرسد و مادر چطور به او پاسخ می‌دهد"},
+      {turnId:"CH-01-S02-T04",label:"از زبان خود رایان بشنو در قصهٔ شیر و خرگوش چه می‌گذرد"},
+      {turnId:"CH-01-S02-T09",label:"مشاهدهٔ مادر از بازی را جدا از گفتهٔ رایان ثبت کن"}
+    ];
+  }
   if(session.id.startsWith("AD-01-"))return niloufarGoals258(session,visit);
   if(session.id.startsWith("AD-02-")){
     const goals=arash258Priorities(session.id), numbers=arashPlanTurns[session.number-1];
