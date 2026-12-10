@@ -18,9 +18,11 @@ import {niloufarSession258, niloufarTurn258, niloufarOutcome258} from "./niloufa
 import {continuityTurn258} from "./continuity-258.mjs";
 import {spokenRoom258} from "./spoken-room-258.mjs";
 import {childDialogue258} from "./child-dialogue-258.mjs";
+import {restoreChoices259} from "./choices-259.mjs";
+import {adultDialogue259,adultSession259} from "./adult-dialogue-259.mjs";
 
 export const PREFIX = "ravanplus-campaign-review-v1";
-export const currentReviewVersion=258;
+export const currentReviewVersion=259;
 export const fa = value => Number(value).toLocaleString("fa-IR");
 export const emptyFile = () => ({visits:{}, journal:""});
 export const trackLengths = {adult:12, couples:14, child:14};
@@ -201,6 +203,7 @@ function historicalSepehr(visit){
   return !!visit && !visit.reviewVersion && (visit.complete || visit.cursor>0 || Object.keys(visit.picks || {}).length>0);
 }
 export function sessionForVisit(session,visit){
+  if(visit?.reviewVersion>=259 && /^AD-0[34]-/.test(session.id))return adultSession259(session,visit);
   if(visit?.reviewVersion>=258 && session.id.startsWith("AD-01-"))return niloufarSession258(session,visit);
   if(session.previousScript && session.id.startsWith("CP-") && visit && !(visit.reviewVersion>=245) &&
     (visit.started || visit.complete || visit.cursor>0 || Object.keys(visit.picks || {}).length))return session.previousScript;
@@ -241,7 +244,7 @@ function previousPlayableTurn(turn,visit) {
   if(turn.conditional) return bridge(turn,"دوست دارم درباره چیزی که تا اینجا از جلسه‌ها برداشت کردیم حرف بزنیم.",neutralChoices);
   return turn;
 }
-export function playableTurn(source,visit){
+function playedThrough258(source,visit){
   if(visit.reviewVersion>=258 && source.id.startsWith("AD-01-")){
     const line=niloufarTurn258(source,visit);
     if(line)return line;
@@ -275,6 +278,22 @@ export function playableTurn(source,visit){
   };
   const continuous=continuityTurn258(source,played,visit,ownerSession.get(source),earlier=>playableTurn(earlier,visit));
   return spokenRoom258(childDialogue258(source,continuous,visit));
+}
+// Speaker names are displayed in the room header. Only strip a redundant
+// attribution at the start of Raha's speech, never an attribution to a relative.
+const rahaSpeech = text => typeof text==="string"
+  ? text.replace(/^\s*[«“"]?\s*رها(?:\s+زمانی)?(?:\s+(?:می.گوید|گفت))?\s*[:：]\s*/u,"").replace(/^«([^»]*)»$/u,"$1")
+  : text;
+function archive255(source,visit){
+  return playedThrough258(source,{...visit,reviewVersion:255,picks:{},reviewedPicks:{},copy243:{}});
+}
+export function playableTurn(source,visit){
+  const played=playedThrough258(source,visit);
+  if(!(visit.reviewVersion>=259))return played;
+  if(/^AD-0[12]-/.test(source.id))return restoreChoices259(source,played,visit,ownerSession.get(source),archive255);
+  const turn=adultDialogue259(source,played,visit);
+  if(!source.id.startsWith("AD-03-"))return turn;
+  return {...turn,client:rahaSpeech(turn.client),options:turn.options.map(o=>({...o,reply:rahaSpeech(o.reply),repairReply:rahaSpeech(o.repairReply)}))};
 }
 export function needsReview({picked}){
   return ["harmful","pitfall","partial"].includes(picked.quality) || picked.needsReview===true || !!picked.repairLine;

@@ -186,6 +186,7 @@ const courses=new Set(["closing","continued","health"]);
 function course(visit) {
   if(courses.has(visit?.niloufarCourse258))return visit.niloufarCourse258;
   const disclosed=visit?.picks?.["AD-01-S06-T05"];
+  if(visit?.reviewVersion>=259 && disclosed==="added259-0")return "continued";
   return disclosed==="B"?"continued":disclosed==="C"?"health":"closing";
 }
 export function niloufarOpeningContext258(caseId,index,previous,visit) {
@@ -206,7 +207,14 @@ export function niloufarOpeningContext258(caseId,index,previous,visit) {
   return next;
 }
 function entered(visit,suffix,keys=["A"]) {
-  return keys.includes(visit?.picks?.["AD-01-S07-T"+suffix]);
+  const pick=visit?.picks?.["AD-01-S07-T"+suffix];
+  if(keys.includes(pick))return true;
+  // Only these new spoken responses explicitly establish the same evidence.
+  // Choices about reading a future transfer summary do not signify consent.
+  if(!(visit?.reviewVersion>=259) || pick!=="added259-0")return false;
+  const path=course(visit);
+  return path==="closing" && ["02b","04b","08"].includes(suffix)
+    || path==="continued" && suffix==="08";
 }
 export function niloufarOutcome258(data,file) {
   const last=file?.visits?.[6];

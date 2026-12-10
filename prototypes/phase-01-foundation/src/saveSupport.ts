@@ -48,12 +48,24 @@ const campaignRanges = {adult: ['AD', 25], couples: ['CP', 32], child: ['CH', 28
 function allowedCampaignKey(key: string) {
   const [track, id, ...extra] = key.split(':');
   if (extra.length || !Object.hasOwn(campaignRanges, track)) return false;
-  if (id === 'view' || id === 'office') return true;
+  if (id === 'view' || id === 'office' || id === 'scheduleEdition') return true;
   const [prefix, max] = campaignRanges[track as keyof typeof campaignRanges];
   return new RegExp('^' + prefix + '-[0-9]{2}$').test(id) && Number(id.slice(3)) >= 1 && Number(id.slice(3)) <= max;
 }
 function recordValue(value: unknown): value is Record<string, unknown> {
   return !!value && typeof value === 'object' && !Array.isArray(value);
+}
+const nonnegativeInteger = (n: unknown) => Number.isSafeInteger(n) && Number(n) >= 0;
+function validMonthlyReview(value: unknown) {
+  if (!recordValue(value)) return false;
+  if (value.step !== undefined && (!nonnegativeInteger(value.step) || Number(value.step) > 3)) return false;
+  if (['reflection','priority','plan','when'].some(k => value[k] !== undefined && typeof value[k] !== 'string')) return false;
+  if (value.completed !== undefined && typeof value.completed !== 'boolean') return false;
+  if (!value.completed) return true;
+  const bill=value.bill;
+  return recordValue(bill) && ['gross','center','share','expenses'].every(k => nonnegativeInteger(bill[k])) &&
+    bill.gross === Number(bill.center) + Number(bill.share) && bill.net === Number(bill.share) - Number(bill.expenses) &&
+    ['reflection','priority','plan','when'].every(k => typeof value[k] === 'string' && String(value[k]).trim());
 }
 export function campaignBackup(profileId: unknown) {
   const rows: Record<string, unknown> = {};
@@ -71,7 +83,12 @@ export function validateCampaignBackup(entries: unknown): asserts entries is Rec
   const invalid = () => new Error('ساختار پرونده‌های مسیر درمانگری در فایل پشتیبان سازگار نیست.');
   if (!recordValue(entries)) throw invalid();
   for (const [key, value] of Object.entries(entries)) {
-    if (!allowedCampaignKey(key) || !recordValue(value)) throw invalid();
+    if (!allowedCampaignKey(key)) throw invalid();
+    if (key.endsWith(':scheduleEdition')) {
+      if (!Number.isSafeInteger(value) || Number(value) < 1) throw invalid();
+      continue;
+    }
+    if (!recordValue(value)) throw invalid();
     if (key.endsWith(':office')) {
       if (!Array.isArray(value.expenses) || !value.expenses.every(e => recordValue(e) &&
           typeof e.label === 'string' && e.label.trim() && e.label.length <= 100 &&
@@ -79,6 +96,9 @@ export function validateCampaignBackup(entries: unknown): asserts entries is Rec
           Number.isSafeInteger(e.week) && Number(e.week) > 0)) throw invalid();
       if (value.growth !== undefined && (!recordValue(value.growth) ||
           !Object.entries(value.growth).every(([chapter,note]) => /^(?:[1-9]|1[0-4])$/.test(chapter) && typeof note === 'string'))) throw invalid();
+      if (value.monthlyStart !== undefined && (!nonnegativeInteger(value.monthlyStart) || !value.monthlyStart)) throw invalid();
+      if (value.monthlyReviews !== undefined && (!recordValue(value.monthlyReviews) ||
+          !Object.entries(value.monthlyReviews).every(([month, entry]) => /^[1-9]\d*$/.test(month) && validMonthlyReview(entry)))) throw invalid();
       continue;
     }
     if (key.endsWith(':view')) {
@@ -94,6 +114,10 @@ export function validateCampaignBackup(entries: unknown): asserts entries is Rec
           (v.supervisionNote !== undefined && typeof v.supervisionNote !== 'string') ||
           (v.revisions !== undefined && (!Array.isArray(v.revisions) ||
              !v.revisions.every(r => recordValue(r) && typeof r.text === 'string')))) throw invalid();
+      const receipt = v.finance;
+      if (receipt !== undefined && (!v.complete || !recordValue(receipt) ||
+          !['gross','center','share','cost'].every(k => nonnegativeInteger(receipt[k])) ||
+          receipt.gross !== Number(receipt.center) + Number(receipt.share))) throw invalid();
     }
   }
 }

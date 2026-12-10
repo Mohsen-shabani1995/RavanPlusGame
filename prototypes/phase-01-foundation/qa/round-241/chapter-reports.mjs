@@ -31,6 +31,13 @@ for(const [track,last] of Object.entries(trackLengths)){
       }
       storage[prefix+c.id]=JSON.stringify(file);
     }
+    // This fixture starts after the individual, weekly and monthly reviews.
+    // The actual mandatory week-four transition is exercised in round-259.
+    const months=[...new Set(slots.map(slot=>Math.ceil(slot.week/4)))];
+    storage[prefix+"office"]=JSON.stringify({expenses:[],monthlyStart:1,monthlyReviews:Object.fromEntries(months.map(month=>[month,{
+      completed:true,step:3,at:"2026-12-10T00:00:00Z",reflection:"خودارزیابی نمونه",priority:"interview",plan:"مرور یک نمونه",when:"در سوپرویژن بعد",
+      result:month===1?"supported":null,graded:0,aligned:0
+    }]))});
     await b.evaluate(`Object.entries(${JSON.stringify(storage)}).forEach(([k,v])=>localStorage.setItem(k,v))`);
     for(const chapter of [1,last]){
       await b.evaluate(`localStorage.setItem('${prefix}view',JSON.stringify({screen:'desk',tab:'chapters',report:${chapter}}))`);

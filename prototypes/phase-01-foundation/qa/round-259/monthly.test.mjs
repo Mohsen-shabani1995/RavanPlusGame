@@ -1,0 +1,50 @@
+import assert from "node:assert/strict";
+import {readFile} from "node:fs/promises";
+import {calendar,makeVisit,needsReview} from "../../public/campaign/model.mjs";
+import {sessionReceipt,monthFinance259} from "../../public/campaign/finance-259.mjs";
+import {monthsIn,monthOfWeek,firstMonthlyReview,dueMonthlyReview,canBackfillMonthly,monthlyEvidence,trainingScene} from "../../public/campaign/monthly-259.mjs";
+const index=JSON.parse(await readFile(new URL("../../public/campaign-data/index.json",import.meta.url)));
+const admissions=JSON.parse(await readFile(new URL("../../public/campaign/admissions.json",import.meta.url)));
+let checked=0;
+for(const track of ["adult","child","couples"]){
+  const cases=index.cases.filter(c=>c.trackId===track).map(c=>({...c,arrivalWeekInChapter:admissions[c.id].arrivalWeekInChapter}));
+  const slots=calendar(cases,259),files=Object.fromEntries(cases.map(c=>[c.id,{visits:{}}]));
+  const office={expenses:[],monthlyStart:1,monthlyReviews:{}};
+  for(const month of monthsIn(slots)){
+    const events=slots.filter(s=>monthOfWeek(s.week)===month);
+    assert.equal(dueMonthlyReview(slots,files,office),null);
+    for(const slot of events)files[slot.caseId].visits[slot.v]={...makeVisit(null,1),reviewVersion:259,complete:true,supervisionReviewed:true,picks:{x:"A"},finance:sessionReceipt(4)};
+    const last=events.at(-1),v=files[last.caseId].visits[last.v];
+    v.supervisionReviewed=false;
+    assert.equal(dueMonthlyReview(slots,files,office),null,"cannot open monthly before last visit's supervision");
+    v.supervisionReviewed=true;
+    assert.deepEqual(dueMonthlyReview(slots,files,office),{month,lastWeek:last.week});
+    assert.equal(monthFinance259(slots,files,office,month).net,46*events.length);
+    office.monthlyReviews[month]={completed:true};
+    assert.equal(dueMonthlyReview(slots,files,office),null);
+    checked++;
+  }
+  const f={};for(const c of cases)f[c.id]={visits:{}};
+  const slot5=slots.find(s=>s.week>=5);
+  for(const s of slots.filter(s=>s.week<=4))f[s.caseId].visits[s.v]={reviewVersion:258,complete:true,supervisionReviewed:true,picks:{past:"A"}};
+  assert.equal(firstMonthlyReview(slots,f),1);
+  assert.equal(dueMonthlyReview(slots,f,{monthlyStart:1}).month,1,"old save which has only seen the week-five calendar");
+  f[slot5.caseId].visits[slot5.v]={reviewVersion:258,started:true,picks:{}};
+  assert.equal(firstMonthlyReview(slots,f),monthOfWeek(slot5.week));
+  assert.equal(dueMonthlyReview(slots,f,{monthlyStart:2}).month,1,"week-five appointment already started; late probation meeting is still due");
+  assert.equal(f[slot5.caseId].visits[slot5.v].started,true);
+  assert.ok(canBackfillMonthly(slots,f,{monthlyStart:3},1));
+  assert.equal(dueMonthlyReview(slots,f,{monthlyStart:2,monthlyReviews:{1:{completed:true}}}),null);
+  f[slot5.caseId].visits[slot5.v].simulated=true;
+  assert.equal(firstMonthlyReview(slots,f),1);
+}
+const row=(quality,title="بازتاب تجربه",extra={})=>({turn:{id:title,title},picked:{quality,...extra}});
+const report=decisions=>monthlyEvidence([{slot:{caseId:"AD-01",v:0},session:{},visit:{},decisions}],needsReview);
+assert.equal(report([row("optimal")]).result,"usual");
+assert.equal(report([row("optimal"),row("partial")]).result,"supported");
+assert.equal(report([row("partial")]).result,"extend");
+assert.equal(report([row("harmful","مرور ایمنی")]).result,"safety");
+assert.equal(report([row("harmful","مرور ایمنی",{pendingClinicalReview:true})]).result,"unrated");
+assert.equal(report([]).result,"unrated");
+assert.ok(trainingScene(report([row("harmful","محرمانگی")])).prompt.includes("بستگان"));
+console.log(JSON.stringify({tracks:3,checkedMonthBoundaries:checked,includesFinalPartialMonths:true,migration:true,probationRoutes:4}));
