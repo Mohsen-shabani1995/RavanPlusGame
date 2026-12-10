@@ -1,0 +1,191 @@
+{
+  "format": "ravanplus-gemini-033-receipt-v1",
+  "baseline_edition": 261,
+  "baseline_commit": "7712de2",
+  "clinical_release_allowed": false,
+  "counts": {
+    "total_matched_slots": 557,
+    "dialogue_slots": 354,
+    "dialogue_choices_authored": 1412,
+    "chart_slots": 159,
+    "protected_spoken_kept": 42,
+    "corrected_charts_kept": 2,
+    "blocked_cp25_safety_slots": 3,
+    "cases_total": 85,
+    "sessions_total": 813,
+    "chapters_total": 40
+  },
+  "batches": [
+    {
+      "batch": "adult-01",
+      "track": "adult",
+      "dialogue_rows": 20,
+      "chart_rows": 6,
+      "blocked": 0
+    },
+    {
+      "batch": "adult-02",
+      "track": "adult",
+      "dialogue_rows": 23,
+      "chart_rows": 3,
+      "blocked": 0
+    },
+    {
+      "batch": "adult-03",
+      "track": "adult",
+      "dialogue_rows": 23,
+      "chart_rows": 3,
+      "blocked": 0
+    },
+    {
+      "batch": "adult-04",
+      "track": "adult",
+      "dialogue_rows": 22,
+      "chart_rows": 4,
+      "blocked": 0
+    },
+    {
+      "batch": "adult-05",
+      "track": "adult",
+      "dialogue_rows": 17,
+      "chart_rows": 9,
+      "blocked": 0
+    },
+    {
+      "batch": "adult-06",
+      "track": "adult",
+      "dialogue_rows": 25,
+      "chart_rows": 1,
+      "blocked": 0
+    },
+    {
+      "batch": "adult-07",
+      "track": "adult",
+      "dialogue_rows": 26,
+      "chart_rows": 0,
+      "blocked": 0
+    },
+    {
+      "batch": "adult-08",
+      "track": "adult",
+      "dialogue_rows": 22,
+      "chart_rows": 4,
+      "blocked": 0
+    },
+    {
+      "batch": "adult-09",
+      "track": "adult",
+      "dialogue_rows": 21,
+      "chart_rows": 5,
+      "blocked": 0
+    },
+    {
+      "batch": "adult-10",
+      "track": "adult",
+      "dialogue_rows": 17,
+      "chart_rows": 9,
+      "blocked": 0
+    },
+    {
+      "batch": "adult-11",
+      "track": "adult",
+      "dialogue_rows": 24,
+      "chart_rows": 2,
+      "blocked": 0
+    },
+    {
+      "batch": "adult-12",
+      "track": "adult",
+      "dialogue_rows": 0,
+      "chart_rows": 2,
+      "blocked": 0
+    },
+    {
+      "batch": "child-01",
+      "track": "child",
+      "dialogue_rows": 13,
+      "chart_rows": 13,
+      "blocked": 0
+    },
+    {
+      "batch": "child-02",
+      "track": "child",
+      "dialogue_rows": 11,
+      "chart_rows": 15,
+      "blocked": 0
+    },
+    {
+      "batch": "child-03",
+      "track": "child",
+      "dialogue_rows": 6,
+      "chart_rows": 20,
+      "blocked": 0
+    },
+    {
+      "batch": "child-04",
+      "track": "child",
+      "dialogue_rows": 6,
+      "chart_rows": 7,
+      "blocked": 0
+    },
+    {
+      "batch": "couples-01",
+      "track": "couples",
+      "dialogue_rows": 20,
+      "chart_rows": 6,
+      "blocked": 0
+    },
+    {
+      "batch": "couples-02",
+      "track": "couples",
+      "dialogue_rows": 20,
+      "chart_rows": 6,
+      "blocked": 0
+    },
+    {
+      "batch": "couples-03",
+      "track": "couples",
+      "dialogue_rows": 7,
+      "chart_rows": 19,
+      "blocked": 0
+    },
+    {
+      "batch": "couples-04",
+      "track": "couples",
+      "dialogue_rows": 16,
+      "chart_rows": 10,
+      "blocked": 0
+    },
+    {
+      "batch": "couples-05",
+      "track": "couples",
+      "dialogue_rows": 14,
+      "chart_rows": 12,
+      "blocked": 3
+    },
+    {
+      "batch": "couples-06",
+      "track": "couples",
+      "dialogue_rows": 1,
+      "chart_rows": 3,
+      "blocked": 0
+    }
+  ],
+  "files_delivered": [
+    "dialogue/*.jsonl (21 batches with dialogue slots)",
+    "chart/*.jsonl (21 batches with chart slots)",
+    "protected-and-corrected.jsonl (44 rows)",
+    "case-paths.jsonl (85 rows)",
+    "sessions.jsonl (813 rows)",
+    "chapters.jsonl (40 rows)",
+    "supervision.jsonl (7 rows)",
+    "experience.jsonl (7 rows)",
+    "issues-and-decisions.jsonl (10 rows)",
+    "receipt.json"
+  ],
+  "uncovered_or_pending_human_review": [
+    "تأیید علمی مستقل تمام ۵۵۷ شناسه و ۸۵ پرونده توسط متخصصان منتخب محسن",
+    "تصمیم مدیر پروژه دربارهٔ تقویم ماه دوم رها/کیان/مهتاب و نامهٔ AD-11 (REF-1405-0812-AD11)",
+    "تصمیم متخصص دربارهٔ بازگشایی یا ادامهٔ توقف دیدار مشترک بهنام و سپیده (CP-25)"
+  ]
+}

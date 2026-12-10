@@ -1,0 +1,68 @@
+{
+  "base": "review-261",
+  "matched_unique": 557,
+  "counts": {
+    "chart_proposed": 157,
+    "chart_triggers_equal_all_current_options": 157,
+    "chart_multiple_triggers": 157,
+    "chart_clinical_review": 2,
+    "dialogue_proposed": 353,
+    "dialogue_options": 1412,
+    "runtime_keys_differ": 353,
+    "therapist_text_equal_to_sent_source_option": 1408,
+    "first_reaction_equal_to_sent_source_reply": 1379,
+    "therapist_text_ends_in_ellipsis": 117,
+    "all_choices_same_next": 353,
+    "dialogue_clinical_review": 1,
+    "protected_reviewed_keep": 44
+  },
+  "normalized_supervision_reasons": {
+    "انتخاب {option} در موقعیت {slot} با شواهد قابل‌دسترس همین نوبت هم‌خوان است، از فرضیهٔ تأییدنشده پرهیز می‌کند و فضای امن و قابل‌ادامه برای مراجع می‌سازد.": 353,
+    "در انتخاب {option} برای {slot}، یا پیش از شنیدن مستقیم مراجع نتیجه‌گیری شده یا لحن و جهت مداخله فشار/سرزنش/پرش زودرس ایجاد می‌کند؛ بهتر است اول به تجربهٔ واقعی همین لحظه برگردید.": 1059
+  },
+  "structure": {
+    "cases": 85,
+    "sessions": 813,
+    "chapters": 40,
+    "distinct_session_open_questions": 1,
+    "distinct_session_homework_rules": 1,
+    "distinct_case_differential_statements": 1,
+    "distinct_chapter_decisions": 1,
+    "distinct_chapter_end_reports": 1,
+    "chapter_list_differences": {
+      "ADULT-CH-04": {
+        "missing": [
+          "AD-16-S03"
+        ],
+        "unexpected": []
+      },
+      "COUPLES-CH-14": {
+        "missing": [
+          "CP-30-S08",
+          "CP-30-S09",
+          "CP-30-S10",
+          "CP-30-S11",
+          "CP-30-S12",
+          "CP-31-S01",
+          "CP-31-S02",
+          "CP-31-S03",
+          "CP-31-S04",
+          "CP-31-S05",
+          "CP-31-S06",
+          "CP-31-S07",
+          "CP-31-S08",
+          "CP-32-S01",
+          "CP-32-S02",
+          "CP-32-S03",
+          "CP-32-S04",
+          "CP-32-S05",
+          "CP-32-S06"
+        ],
+        "unexpected": []
+      }
+    },
+    "supervision_rows": 7,
+    "experience_rows": 7,
+    "issues_rows": 10
+  }
+}
