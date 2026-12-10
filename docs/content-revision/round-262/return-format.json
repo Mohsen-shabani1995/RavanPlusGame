@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RavanPlus 033 · one dialogue or chart return row for review-261",
+  "description": "One JSON object per line. Retain the exact slot ID and option IDs in authoring/manifest.json and its batches. Source and runtime keys can differ; cross-reference both where applicable. Supplemental tables and the overall receipt are described in README.md.",
+  "type": "object",
+  "required": ["slot_id", "kind", "status", "evidence", "entry", "if_unknown", "reason"],
+  "properties": {
+    "slot_id": {"type": "string", "minLength": 1},
+    "kind": {"enum": ["dialogue", "chart", "protected"]},
+    "status": {"enum": ["proposed", "reviewed_keep", "source_missing", "director_decision", "clinical_review", "implementation_issue"]},
+    "evidence": {"type": "array", "items": {"type": "string", "minLength": 1}},
+    "entry": {"type": "string", "minLength": 1, "description": "Who is present, what was actually disclosed, and what triggers this moment."},
+    "if_unknown": {"type": "string", "minLength": 1},
+    "reason": {"type": "string", "minLength": 1},
+    "cue": {"type": "string", "minLength": 1},
+    "speaker": {"type": "string", "minLength": 1},
+    "choices": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/choice"}},
+    "chart": {"$ref": "#/$defs/chart"},
+    "needed_from": {"type": "string", "minLength": 1},
+    "missing_or_disputed": {"type": "string", "minLength": 1}
+  },
+  "allOf": [
+    {"if": {"properties": {"status": {"const": "proposed"}, "kind": {"const": "dialogue"}}}, "then": {"required": ["speaker", "cue", "choices"]}},
+    {"if": {"properties": {"status": {"const": "proposed"}, "kind": {"const": "chart"}}}, "then": {"required": ["chart"]}},
+    {"if": {"properties": {"status": {"enum": ["source_missing", "director_decision", "clinical_review", "implementation_issue"]}}}, "then": {"required": ["needed_from", "missing_or_disputed"]}},
+    {"if": {"properties": {"status": {"enum": ["reviewed_keep", "proposed"]}}}, "then": {"properties": {"evidence": {"minItems": 1}}}},
+    {"if": {"properties": {"kind": {"const": "protected"}}}, "then": {"properties": {"status": {"enum": ["reviewed_keep", "source_missing", "director_decision", "clinical_review", "implementation_issue"]}}}}
+  ],
+  "$defs": {
+    "choice": {
+      "type": "object",
+      "required": ["id", "therapist", "reaction", "next", "supervision", "chart_effect", "grade_change"],
+      "properties": {
+        "id": {"type": "string", "minLength": 1},
+        "therapist": {"type": "string", "minLength": 1},
+        "reaction": {"type": "array", "minItems": 1, "items": {
+          "type": "object", "required": ["who", "mode", "text"],
+          "properties": {"who": {"type": "string", "minLength": 1}, "mode": {"enum": ["said", "observed", "action"]}, "text": {"type": "string", "minLength": 1}}
+        }},
+        "next": {"type": "string", "minLength": 1, "description": "Next ID or existing exit, condition and transition. Do not send a held case back to the standard appointment stream."},
+        "supervision": {"type": "object", "required": ["why", "alternative"], "properties": {
+          "why": {"type": "string", "minLength": 1},
+          "alternative": {"type": ["string", "null"], "description": "An actual line where repair is appropriate. Null is allowed if the selected response is to be reinforced."}
+        }},
+        "chart_effect": {"type": ["string", "null"], "description": "Event/evidence specific to this choice, or null if it adds nothing to the chart."},
+        "grade_change": {"const": null, "description": "No new numerical or clinical grade in this handoff."}
+      }
+    },
+    "chart": {
+      "type": "object",
+      "required": ["place", "trigger_ids", "informant", "documentable", "carry_forward", "blocked_inference"],
+      "properties": {
+        "place": {"enum": ["pre_visit_chart", "post_visit_note", "supervision", "handoff", "month_end", "form"]},
+        "trigger_ids": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+        "informant": {"type": "string", "minLength": 1},
+        "documentable": {"type": "string", "minLength": 1},
+        "carry_forward": {"type": "string", "minLength": 1},
+        "blocked_inference": {"type": "string", "minLength": 1}
+      }
+    }
+  }
+}

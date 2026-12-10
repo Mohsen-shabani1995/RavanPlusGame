@@ -1,0 +1,665 @@
+{
+  "format": "ravanplus-gemini-262.1",
+  "edition": 261,
+  "sourceCommit": "7712de2",
+  "ledger": "docs/content-revision/round-260/slot-review.tsv",
+  "scope": {
+    "ledgerSlots": 557,
+    "casesInLedger": 72,
+    "targetCases": 70,
+    "dialogue": 354,
+    "chart": 159,
+    "sourceOnly": 3,
+    "flagsInDialogue": 14,
+    "flagsInChart": 10,
+    "rawChoices": 2052,
+    "referenceChoices": 1085,
+    "protectedSpoken": 42,
+    "alreadyCorrected": 2
+  },
+  "instructionsFa": [
+    "هر بار یک فایلِ مسیر را باز کن. slots همان نوبت‌های کارند. برای هر id فقط همان نوع خروجی را تحویل بده. شناسه، مرجع، نسخه و کلید شاخه‌ها را حفظ کن.",
+    "source متن داستانی اولیهٔ بازی است. ترتیب هر گزینهٔ آن [کلید منبع، گفته درمانگر، واکنش منبع، نوع واکنش، درجهٔ تاریخی] است. سه‌نقطهٔ پایانی یعنی برش متن. درجه، نتیجه و سابقهٔ منبع به‌تنهایی شاهد بالینی یا اجازهٔ افزودن آن به بازی نیست.",
+    "reference آن چیزی است که مدل بازی در یک مسیر نمونهٔ نسخهٔ ۲۶۱ برمی‌گرداند. متن و کلید هر گزینه در options همین فایل است. برای بازکردن فهرست، reference.optionIndexes را به ترتیب بخوان و هر شماره را به options[شماره] وصل کن. شماره از صفر شروع می‌شود؛ کلید پایدار مقدار key است. review-0 با A هم‌معنی فرض نشود.",
+    "مسیر نمونه با بذر ۸، بدون تمرین پذیرفته یا نتیجهٔ فرضی، در هر نوبت اولین انتخاب نیازمند مرور یا در نبود آن اولین انتخاب را برمی‌دارد. پیشینهٔ ذخیره‌های دیگر می‌تواند گفت‌وگو را عوض کند. before و after نوبت‌های مجاور همان جلسه‌اند؛ after در زمان انتخاب هنوز رخ نداده است. متن قبلی فقط در شاخه‌ای که همان انتخاب ثبت شده شنیده شده است.",
+    "previousSessionOnReferenceRoute فقط شواهدی را نشان می‌دهد که در آغاز دیدار در این مسیر به مدل می‌رسد. رشتهٔ خالی، آرایهٔ خالی یا null یعنی در این ورودی شاهدی نداریم. جزئیات فایل اولیه، گزارش والد، رفتار قابل مشاهده، نقل فرد دیگر و گفتهٔ مستقیم را از هم تفکیک کن.",
+    "در blocked_CP25_joint_appointment ورود به نوبت مشترک بسته است. متن منبع و همسایه‌ها صرفاً سابقهٔ نگارش‌اند. بدون سند تازه و تأیید متخصص، شرط ایمنی، برنامهٔ نوبت یا دسترسی بازیکن تغییر نکند.",
+    "فهرست protectedSpoken و correctedCharts فقط شناسهٔ محافظت‌شده و کلیدهای فعلی است؛ برای آن‌ها متن جایگزین تولید نکن. flags برچسب‌های تاریخی جمینای‌اند. نبود برچسب به معنی تأیید متخصص نیست. دربارهٔ شواهد متعارض، متنِ کوتاه یا اطلاعات ناکافی، سؤال دقیق و source_ref بده."
+  ],
+  "protectedSpoken": [
+    {
+      "id": "AD-03-S02-T03",
+      "ref": "F220:568-591",
+      "flags": [],
+      "currentKeys": [
+        "review-0",
+        "review-1",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "AD-03-S04-T01",
+      "ref": "F220:1099-1122",
+      "flags": [],
+      "currentKeys": [
+        "review-0",
+        "review-1"
+      ]
+    },
+    {
+      "id": "AD-03-S04-T02",
+      "ref": "F220:1123-1146",
+      "flags": [],
+      "currentKeys": [
+        "review-0",
+        "review-1"
+      ]
+    },
+    {
+      "id": "AD-03-S04-T11",
+      "ref": "F220:1339-1362",
+      "flags": [],
+      "currentKeys": [
+        "review-0",
+        "review-1"
+      ]
+    },
+    {
+      "id": "AD-03-S04-T12",
+      "ref": "F220:1363-1386",
+      "flags": [],
+      "currentKeys": [
+        "review-0",
+        "review-1"
+      ]
+    },
+    {
+      "id": "AD-03-S05-T02",
+      "ref": "F194:34-61",
+      "flags": [],
+      "currentKeys": [
+        "review-0",
+        "review-1"
+      ]
+    },
+    {
+      "id": "AD-03-S05-T09",
+      "ref": "F194:230-257",
+      "flags": [],
+      "currentKeys": [
+        "review-0",
+        "review-1"
+      ]
+    },
+    {
+      "id": "AD-03-S05-T11",
+      "ref": "F194:286-313",
+      "flags": [],
+      "currentKeys": [
+        "review-0",
+        "review-1"
+      ]
+    },
+    {
+      "id": "AD-03-S06-T02",
+      "ref": "F194:369-396",
+      "flags": [],
+      "currentKeys": [
+        "review-0",
+        "review-1"
+      ]
+    },
+    {
+      "id": "AD-03-S07-T02",
+      "ref": "F194:708-735",
+      "flags": [],
+      "currentKeys": [
+        "review-0",
+        "review-1"
+      ]
+    },
+    {
+      "id": "AD-03-S07-T10",
+      "ref": "F194:932-959",
+      "flags": [],
+      "currentKeys": [
+        "review-0",
+        "review-1"
+      ]
+    },
+    {
+      "id": "AD-03-S08-T02",
+      "ref": "F194:1048-1075",
+      "flags": [],
+      "currentKeys": [
+        "review-0",
+        "review-1"
+      ]
+    },
+    {
+      "id": "AD-03-S08-T08",
+      "ref": "F194:1216-1243",
+      "flags": [],
+      "currentKeys": [
+        "review-0",
+        "review-1"
+      ]
+    },
+    {
+      "id": "AD-03-S09-T01",
+      "ref": "F167:10-33",
+      "flags": [],
+      "currentKeys": [
+        "review-0",
+        "review-1"
+      ]
+    },
+    {
+      "id": "AD-03-S09-T02",
+      "ref": "F167:34-57",
+      "flags": [],
+      "currentKeys": [
+        "review-0",
+        "review-1"
+      ]
+    },
+    {
+      "id": "AD-03-S10-T01",
+      "ref": "F167:304-327",
+      "flags": [],
+      "currentKeys": [
+        "review-0",
+        "review-1"
+      ]
+    },
+    {
+      "id": "AD-03-S10-T02",
+      "ref": "F167:328-351",
+      "flags": [],
+      "currentKeys": [
+        "review-0",
+        "review-1"
+      ]
+    },
+    {
+      "id": "AD-03-S11-T01",
+      "ref": "F167:621-644",
+      "flags": [],
+      "currentKeys": [
+        "review-0",
+        "review-1"
+      ]
+    },
+    {
+      "id": "AD-03-S11-T02",
+      "ref": "F167:645-668",
+      "flags": [],
+      "currentKeys": [
+        "review-0",
+        "review-1"
+      ]
+    },
+    {
+      "id": "AD-03-S12-T01",
+      "ref": "F167:915-938",
+      "flags": [],
+      "currentKeys": [
+        "review-0",
+        "review-1",
+        "review-2"
+      ]
+    },
+    {
+      "id": "AD-03-S12-T03",
+      "ref": "F167:963-986",
+      "flags": [],
+      "currentKeys": [
+        "review-0",
+        "review-1",
+        "review-2"
+      ]
+    },
+    {
+      "id": "AD-03-S12-T12",
+      "ref": "F167:1179-1252",
+      "flags": [
+        "noSupervision",
+        "noRating"
+      ],
+      "currentKeys": [
+        "review-0",
+        "review-1",
+        "review-2"
+      ]
+    },
+    {
+      "id": "AD-04-S02-T01",
+      "ref": "F121:471-491",
+      "flags": [],
+      "currentKeys": [
+        "review-0",
+        "review-1"
+      ]
+    },
+    {
+      "id": "AD-04-S02-T11",
+      "ref": "F121:682-702",
+      "flags": [],
+      "currentKeys": [
+        "review-0",
+        "review-1"
+      ]
+    },
+    {
+      "id": "AD-04-S03-T01",
+      "ref": "F121:727-747",
+      "flags": [],
+      "currentKeys": [
+        "review-0",
+        "review-1"
+      ]
+    },
+    {
+      "id": "AD-04-S03-T02",
+      "ref": "F121:748-768",
+      "flags": [],
+      "currentKeys": [
+        "review-0",
+        "review-1"
+      ]
+    },
+    {
+      "id": "AD-04-S03-T09",
+      "ref": "F121:895-915",
+      "flags": [],
+      "currentKeys": [
+        "review-0",
+        "review-1"
+      ]
+    },
+    {
+      "id": "AD-04-S04-T01",
+      "ref": "F121:982-1002",
+      "flags": [],
+      "currentKeys": [
+        "review-0",
+        "review-1"
+      ]
+    },
+    {
+      "id": "AD-04-S05-T02",
+      "ref": "F143:32-55",
+      "flags": [],
+      "currentKeys": [
+        "review-0",
+        "review-1"
+      ]
+    },
+    {
+      "id": "AD-04-S05-T09",
+      "ref": "F143:200-223",
+      "flags": [],
+      "currentKeys": [
+        "review-0",
+        "review-1"
+      ]
+    },
+    {
+      "id": "AD-04-S06-T01",
+      "ref": "F143:302-325",
+      "flags": [],
+      "currentKeys": [
+        "review-0",
+        "review-1"
+      ]
+    },
+    {
+      "id": "AD-04-S06-T02",
+      "ref": "F143:326-349",
+      "flags": [],
+      "currentKeys": [
+        "review-0",
+        "review-1"
+      ]
+    },
+    {
+      "id": "AD-04-S06-T03",
+      "ref": "F143:350-373",
+      "flags": [],
+      "currentKeys": [
+        "review-0",
+        "review-1"
+      ]
+    },
+    {
+      "id": "AD-04-S06-T07",
+      "ref": "F143:446-469",
+      "flags": [],
+      "currentKeys": [
+        "review-0",
+        "review-1"
+      ]
+    },
+    {
+      "id": "AD-04-S06-T12",
+      "ref": "F143:566-612",
+      "flags": [],
+      "currentKeys": [
+        "review-0",
+        "review-1"
+      ]
+    },
+    {
+      "id": "AD-04-S07-T01",
+      "ref": "F143:617-639",
+      "flags": [],
+      "currentKeys": [
+        "review-0",
+        "review-1"
+      ]
+    },
+    {
+      "id": "AD-04-S07-T02",
+      "ref": "F143:640-662",
+      "flags": [],
+      "currentKeys": [
+        "review-0",
+        "review-1"
+      ]
+    },
+    {
+      "id": "AD-04-S07-T05",
+      "ref": "F143:709-731",
+      "flags": [],
+      "currentKeys": [
+        "review-0",
+        "review-1"
+      ]
+    },
+    {
+      "id": "AD-04-S08-T01",
+      "ref": "F143:900-922",
+      "flags": [],
+      "currentKeys": [
+        "review-0",
+        "review-1",
+        "review-2"
+      ]
+    },
+    {
+      "id": "AD-04-S08-T02",
+      "ref": "F143:923-945",
+      "flags": [],
+      "currentKeys": [
+        "review-0",
+        "review-1"
+      ]
+    },
+    {
+      "id": "AD-04-S08-T03",
+      "ref": "F143:946-968",
+      "flags": [],
+      "currentKeys": [
+        "review-0",
+        "review-1",
+        "review-2"
+      ]
+    },
+    {
+      "id": "AD-04-S08-T12",
+      "ref": "F143:1151-1238",
+      "flags": [],
+      "currentKeys": [
+        "review-0",
+        "review-1",
+        "review-2"
+      ]
+    }
+  ],
+  "correctedCharts": [
+    {
+      "id": "CP-14-S11-T08",
+      "ref": "F210:1009-1029",
+      "flags": [
+        "noReply",
+        "noRating"
+      ],
+      "currentKeys": [
+        "review-0",
+        "review-1"
+      ]
+    },
+    {
+      "id": "CH-22-S12-T09",
+      "ref": "F189:1132-1151",
+      "flags": [],
+      "currentKeys": [
+        "review-0",
+        "review-1"
+      ]
+    }
+  ],
+  "batches": [
+    {
+      "file": "adult-01.json",
+      "track": "adult",
+      "dialogue": 20,
+      "chart": 6,
+      "blocked": 0,
+      "first": "AD-05-S04-T06",
+      "last": "AD-08-S06-T05",
+      "sha256": "1e1a49fd2e2c685b42c758c1296db1a966381a71f4c4a63570758e65ee764fde"
+    },
+    {
+      "file": "adult-02.json",
+      "track": "adult",
+      "dialogue": 23,
+      "chart": 3,
+      "blocked": 0,
+      "first": "AD-08-S06-T07",
+      "last": "AD-10-S12-T12",
+      "sha256": "093cd8e695f7266ed9815c3a417c62681481c21980ab2ecfa43a2b0df35a3b78"
+    },
+    {
+      "file": "adult-03.json",
+      "track": "adult",
+      "dialogue": 23,
+      "chart": 3,
+      "blocked": 0,
+      "first": "AD-11-S02-T03",
+      "last": "AD-12-S11-T03",
+      "sha256": "1688ce6bd16864adf78433ab0d33018c55f99003e133a736a20b87791f582185"
+    },
+    {
+      "file": "adult-04.json",
+      "track": "adult",
+      "dialogue": 22,
+      "chart": 4,
+      "blocked": 0,
+      "first": "AD-12-S12-T03",
+      "last": "AD-14-S04-T07",
+      "sha256": "dff7750a11764f2f5e15ad2e8d045b225b421c3ce9c5846fc33bc006753edd4e"
+    },
+    {
+      "file": "adult-05.json",
+      "track": "adult",
+      "dialogue": 17,
+      "chart": 9,
+      "blocked": 0,
+      "first": "AD-14-S04-T10",
+      "last": "AD-15-S06-T10",
+      "sha256": "21b5187d88de3012dfe1b245540576de27be15d580158aa8e090bc4fa4ece391"
+    },
+    {
+      "file": "adult-06.json",
+      "track": "adult",
+      "dialogue": 25,
+      "chart": 1,
+      "blocked": 0,
+      "first": "AD-15-S07-T02",
+      "last": "AD-17-S03-T01",
+      "sha256": "b3c759ed3d002449625ce3e69da0b4321dbbd3e2b059932fbb15ef36e02ade81"
+    },
+    {
+      "file": "adult-07.json",
+      "track": "adult",
+      "dialogue": 26,
+      "chart": 0,
+      "blocked": 0,
+      "first": "AD-17-S03-T02",
+      "last": "AD-19-S07-T02",
+      "sha256": "9067a69615c8c88d0cd8cb1b99ce0011e0100ae86902ccc2a96902fb6f469102"
+    },
+    {
+      "file": "adult-08.json",
+      "track": "adult",
+      "dialogue": 22,
+      "chart": 4,
+      "blocked": 0,
+      "first": "AD-19-S09-T02",
+      "last": "AD-21-S08-T01",
+      "sha256": "910fd689ad7ed5607aa0550b30a62acf3b996eb890d11d802778172407c17d15"
+    },
+    {
+      "file": "adult-09.json",
+      "track": "adult",
+      "dialogue": 21,
+      "chart": 5,
+      "blocked": 0,
+      "first": "AD-21-S08-T02",
+      "last": "AD-22-S12-T08",
+      "sha256": "57ab6b65921049ea8ee32b4c779bc04ef42852f4a92d27c1c14d7429e01a61df"
+    },
+    {
+      "file": "adult-10.json",
+      "track": "adult",
+      "dialogue": 17,
+      "chart": 9,
+      "blocked": 0,
+      "first": "AD-22-S12-T11",
+      "last": "AD-24-S08-T01",
+      "sha256": "42b169902130cef8866c68afe48bd46b478d8e450c9671fe338ac80d1c91a75d"
+    },
+    {
+      "file": "adult-11.json",
+      "track": "adult",
+      "dialogue": 24,
+      "chart": 2,
+      "blocked": 0,
+      "first": "AD-24-S09-T02",
+      "last": "AD-25-S12-T08",
+      "sha256": "ebacdc018e2066d792b3251846985e968a1cc2edd1958116d408863227cfdd8a"
+    },
+    {
+      "file": "adult-12.json",
+      "track": "adult",
+      "dialogue": 0,
+      "chart": 2,
+      "blocked": 0,
+      "first": "AD-25-S12-T11",
+      "last": "AD-25-S12-T12",
+      "sha256": "9c6cf2ca165c36a6b643721b99720764a99957a103affc5abb49cc15668c9503"
+    },
+    {
+      "file": "child-01.json",
+      "track": "child",
+      "dialogue": 13,
+      "chart": 13,
+      "blocked": 0,
+      "first": "CH-01-S04-T10",
+      "last": "CH-12-S05-T10",
+      "sha256": "c56fe93dd30cc0250ffb0e06ea8eb4a95944b7d0068cbf23cb8b94029058296b"
+    },
+    {
+      "file": "child-02.json",
+      "track": "child",
+      "dialogue": 11,
+      "chart": 15,
+      "blocked": 0,
+      "first": "CH-12-S06-T01",
+      "last": "CH-16-S08-T02",
+      "sha256": "053ece38fc3d838ed6593e598de9c0f304a5dc9987e90edc3acbcaaaf8ccc251"
+    },
+    {
+      "file": "child-03.json",
+      "track": "child",
+      "dialogue": 6,
+      "chart": 20,
+      "blocked": 0,
+      "first": "CH-17-S04-T10",
+      "last": "CH-20-S08-T04",
+      "sha256": "654807184a195bab7e5bff29cdceb24f4891c28e66fbd1694c1a4c21cc17f276"
+    },
+    {
+      "file": "child-04.json",
+      "track": "child",
+      "dialogue": 6,
+      "chart": 7,
+      "blocked": 0,
+      "first": "CH-20-S10-T07",
+      "last": "CH-26-S06-T02",
+      "sha256": "8397ceb6b13ed841c279bd904b7018e7cefb4473faa857ed50b85d774a02d375"
+    },
+    {
+      "file": "couples-01.json",
+      "track": "couples",
+      "dialogue": 20,
+      "chart": 6,
+      "blocked": 0,
+      "first": "CP-01-S03-T01",
+      "last": "CP-08-S04-T07",
+      "sha256": "a7c2ab52a0cbc5d5fb5c285222e16cf3b7b9ca15430dcd384c8089f025594dc9"
+    },
+    {
+      "file": "couples-02.json",
+      "track": "couples",
+      "dialogue": 20,
+      "chart": 6,
+      "blocked": 0,
+      "first": "CP-08-S08-T01",
+      "last": "CP-12-S09-T09",
+      "sha256": "0e3ba7a7d56a768d5779d8697d7c5009cab0c2ed09c4f2882ec9697088bcb159"
+    },
+    {
+      "file": "couples-03.json",
+      "track": "couples",
+      "dialogue": 7,
+      "chart": 19,
+      "blocked": 0,
+      "first": "CP-13-S08-T10",
+      "last": "CP-19-S04-T05",
+      "sha256": "e2950f729e94044990ea1d586ef4bc2e4ba41b8bff51c3a119666a5baeb205c8"
+    },
+    {
+      "file": "couples-04.json",
+      "track": "couples",
+      "dialogue": 16,
+      "chart": 10,
+      "blocked": 0,
+      "first": "CP-19-S05-T01",
+      "last": "CP-22-S07-T07",
+      "sha256": "ceb167de19e1a5284b77f4ab576a1cac512e4292a3a246cafe97e08a330afb95"
+    },
+    {
+      "file": "couples-05.json",
+      "track": "couples",
+      "dialogue": 14,
+      "chart": 12,
+      "blocked": 3,
+      "first": "CP-22-S08-T01",
+      "last": "CP-28-S04-T10",
+      "sha256": "b8113c2e604e2331d010eaacad5f839ab046227e7a339badea8b912abb5ac5e3"
+    },
+    {
+      "file": "couples-06.json",
+      "track": "couples",
+      "dialogue": 1,
+      "chart": 3,
+      "blocked": 0,
+      "first": "CP-30-S05-T09",
+      "last": "CP-30-S11-T04",
+      "sha256": "51f14a926f4c2a79bbd1736e17e694cb7486a57a870b6f2a1fc55a3497d2c7f9"
+    }
+  ]
+}
