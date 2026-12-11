@@ -1,0 +1,99 @@
+name: Deploy game to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "prototypes/phase-01-foundation/**"
+      - ".github/workflows/deploy-pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            prototypes/phase-01-foundation
+          lfs: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: prototypes/phase-01-foundation/package-lock.json
+      - name: Build
+        working-directory: prototypes/phase-01-foundation
+        run: |
+          npm ci --no-audit --no-fund
+          npm run build
+      - name: Add password gate (2311)
+        working-directory: prototypes/phase-01-foundation
+        run: |
+          find dist -name '*.map' -delete
+          printf 'User-agent: *\nDisallow: /\n' > dist/robots.txt
+          touch dist/.nojekyll
+          cat > /tmp/gate.py <<'PY'
+          import re, sys, pathlib
+          p = pathlib.Path(sys.argv[1]) / "index.html"
+          h = p.read_text()
+          mod = re.search(r'<script type="module" crossorigin src="([^"]+)"></script>', h).group(1)
+          css = re.search(r'<link rel="stylesheet" crossorigin href="([^"]+)">', h).group(1)
+          h = re.sub(r'\s*<script type="module"[^\n]*</script>', '', h)
+          h = re.sub(r'\s*<link rel="stylesheet" crossorigin[^\n]*>', '', h)
+          title = re.search(r'<title>(.*?)</title>', h).group(1)
+          h = h.replace(f'<title>{title}</title>', '<title>&#8203;</title>\n    <meta name="robots" content="noindex,nofollow" />')
+          gate = f'''
+              <style id="gate-style">html,body{{margin:0;background:#fff}}#gate{{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:#fff;z-index:99999}}#gate input{{font-size:18px;padding:8px 12px;border:1px solid #ddd;border-radius:6px;outline:none;text-align:center;width:140px;direction:ltr}}#gate input.bad{{border-color:#e33}}</style>
+              <script>
+                (function(){{
+                  var KEY="rp_gate_ok";
+                  function load(){{
+                    var g=document.getElementById("gate"); if(g) g.remove();
+                    var s=document.getElementById("gate-style"); if(s) s.remove();
+                    document.title={title!r};
+                    var l=document.createElement("link"); l.rel="stylesheet"; l.crossOrigin=""; l.href={css!r}; document.head.append(l);
+                    var m=document.createElement("script"); m.type="module"; m.crossOrigin=""; m.src={mod!r}; document.head.append(m);
+                  }}
+                  function norm(v){{return v.replace(/[۰-۹]/g,function(c){{return String(c.charCodeAt(0)-0x06F0)}}).replace(/[٠-٩]/g,function(c){{return String(c.charCodeAt(0)-0x0660)}}).trim();}}
+                  var ok=false; try{{ok=localStorage.getItem(KEY)==="1"}}catch(e){{}}
+                  window.addEventListener("DOMContentLoaded",function(){{
+                    if(ok){{load();return;}}
+                    var g=document.createElement("div"); g.id="gate";
+                    g.innerHTML='<form><input type="password" inputmode="numeric" autocomplete="off" autofocus></form>';
+                    document.body.append(g);
+                    var f=g.querySelector("form"), i=g.querySelector("input"); i.focus();
+                    f.addEventListener("submit",function(e){{e.preventDefault();
+                      if(norm(i.value)==="2311"){{try{{localStorage.setItem(KEY,"1")}}catch(e){{}} load();}}
+                      else{{i.value="";i.classList.add("bad");setTimeout(function(){{i.classList.remove("bad")}},800);}}
+                    }});
+                  }});
+                }})();
+              </script>
+            </head>'''
+          h = h.replace('\n  </head>', gate, 1)
+          p.write_text(h)
+          PY
+          python3 /tmp/gate.py dist
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: prototypes/phase-01-foundation/dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
