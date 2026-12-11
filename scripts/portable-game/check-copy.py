@@ -51,13 +51,29 @@ with tempfile.TemporaryDirectory(prefix="آزمون انتقال ", dir=scratch)
         repeated = subprocess.run(cmd, cwd=destination, env=env, capture_output=True, timeout=60, creationflags=subprocess.CREATE_NO_WINDOW)
         assert repeated.returncode == 0 and (origin+"/index.html").encode() in repeated.stdout, repeated.stderr
         subprocess.run(["node",str(project/"scripts/portable-game/verify.mjs"),str(game/"web")], cwd=destination, check=True)
+        entry_rendered = False
+        if "--entry-browser" in sys.argv:
+            # Exercise the extracted application's real JS/CSS entry with a new profile.
+            # Do not open, clear or close a normal browser or the shared QA instance.
+            installed = [Path(os.environ[key])/relative for key in ("ProgramFiles","ProgramFiles(x86)")
+                         for relative in ("Google/Chrome/Application/chrome.exe","Microsoft/Edge/Application/msedge.exe")]
+            browser = next(path for path in installed if path.is_file())
+            render = subprocess.run([str(browser),"--headless","--no-first-run","--disable-background-networking",
+                "--disable-extensions","--disable-sync","--disable-gpu","--user-data-dir="+str(destination/"entry-profile"),
+                "--virtual-time-budget=8000","--dump-dom",origin+"/index.html"], cwd=destination,
+                capture_output=True, timeout=90, creationflags=subprocess.CREATE_NO_WINDOW)
+            html = render.stdout.decode("utf-8",errors="replace")
+            assert render.returncode==0 and '<button' in html and ('شروع' in html or 'داستان' in html), \
+                f"Start screen unavailable (exit {render.returncode}, {len(html)} rendered characters): "+render.stderr.decode(errors="replace")[-600:]
+            entry_rendered = True
         if "--browser" in sys.argv:
             qa = project / "prototypes/phase-01-foundation/qa/round-241"
             for test in ([str(qa/"onboarding.mjs"), "--game-from-start"], [str(qa/"chapter-reports.mjs")]):
                 subprocess.run(["node", *test], cwd=destination, env=dict(os.environ, REVIEW_ORIGIN=origin), check=True)
         with archive.open("rb") as binary:
             digest = hashlib.file_digest(binary,"sha256").hexdigest()
-        print(json.dumps({"zipBytes":archive.stat().st_size,"sha256":digest,"verifiedHttpFiles":len(files),"relaunch":"same address"}))
+        print(json.dumps({"zipBytes":archive.stat().st_size,"sha256":digest,"verifiedHttpFiles":len(files),
+                          "relaunch":"same address","startScreenRendered":entry_rendered}))
     finally:
         proc.terminate()
         proc.communicate(timeout=20)

@@ -207,3 +207,19 @@ main:has(.clinic-screen) {
   .clinic-heading h1 { font-size: 1.1rem; }
   .clinic-screen .choice { font-size: .91rem; }
 }
+.choice-list.choice-previews .choice {
+  display: grid;
+  grid-template-rows: 1.65em auto;
+  gap: .2rem;
+  align-content: center;
+  text-align: start;
+}
+.choice-previews .choice-excerpt {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.choice-previews .choice-read { font-size: .76em; opacity: .8; }
+.choice-previews [aria-pressed="true"] { outline: 2px solid currentColor; }
+.choice-reading:empty { display: none; }
+.choice-reading:not(:empty) { padding: .8rem 1rem; border-inline-start: 3px solid #75b8aa; }

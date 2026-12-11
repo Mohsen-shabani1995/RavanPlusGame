@@ -27,7 +27,12 @@ import {reviewedContent264} from "./review-content-264.mjs";
 import {chartPaths264} from "./chart-paths-264.mjs";
 
 export const PREFIX = "ravanplus-campaign-review-v1";
-export const currentReviewVersion=264;
+import {niloufarDialogue265} from "./niloufar-265.mjs";
+import {arashRaha265} from "./arash-raha-265.mjs";
+import {alignDialogue265} from "./dialogue-alignment-265.mjs";
+import {intakeDialogue265} from "./intake-dialogue-265.mjs";
+import {childWording265} from "./child-first-month-words-265.mjs";
+export const currentReviewVersion=265;
 export const fa = value => Number(value).toLocaleString("fa-IR");
 export const emptyFile = () => ({visits:{}, journal:""});
 export const trackLengths = {adult:12, couples:14, child:14};
@@ -312,7 +317,13 @@ export function playableTurn(source,visit){
   const played=playableThrough261(source,visit);
   if(!(visit.reviewVersion>=264) || [childDisclosure,"CP-25-S01-SAFETY","CP-25-S01-HANDOFF"].includes(source.id))return played;
   const reviewed=reviewedContent264(played,visit);
-  return chartPaths264(source,pilotSpoken264(source,reviewed,visit),visit);
+  const previous=chartPaths264(source,pilotSpoken264(source,reviewed,visit),visit);
+  if(visit.reviewVersion<265)return previous;
+  const aligned=alignDialogue265(source,previous,visit);
+  if(source.id.startsWith("AD-01-"))return niloufarDialogue265(aligned,visit);
+  if(/^AD-0[23]-/.test(source.id))return arashRaha265(source,aligned,visit);
+  if(/^CH-0[12]-/.test(source.id))return childWording265(aligned);
+  return intakeDialogue265(aligned);
 }
 export function needsReview({picked}){
   return ["harmful","pitfall","partial"].includes(picked.quality) || picked.needsReview===true || !!picked.repairLine;

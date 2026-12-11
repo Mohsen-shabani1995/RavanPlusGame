@@ -64,6 +64,10 @@ for (const track of (fromStart ? ['adult','couples','child'] : ['couples','child
     }
     await b.waitFor('location.pathname.endsWith("campaign/index.html") && document.querySelectorAll("#app button").length>0');
     assert.equal(new URL(await b.evaluate('location.href')).searchParams.get('track'),track);
+    if(process.argv.includes('--first-appointment')){
+      const {checkFirstAppointment}=await import('../round-265/onboarding-room.mjs');
+      await checkFirstAppointment(b,track,click);
+    }
     assert.deepEqual(b.errors,[]);
     console.log('full onboarding and clinical desk:',track);
   } finally {await b.close();}

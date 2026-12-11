@@ -103,6 +103,7 @@ for(const [path,expected] of [["A","reviewed"],["B","followup"],["C","supervisio
   const record={visits:{}};
   for(const [index,raw] of liveFile.sessions.entries()){
     const prev=record.visits[index-1],visit=makeVisit(prev,index);
+    visit.reviewVersion=258;
     Object.assign(visit,niloufarOpeningContext258(liveFile.id,index,prev,visit));
     const s=sessionForVisit(raw,visit);
     assert.equal(s.turns.length,index===0?16:11);

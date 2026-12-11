@@ -8,6 +8,9 @@ import {rayanDisposition264} from "./chart-paths-264.mjs";
 import {childSafetyPending,pendingMessage,resumeSafety261,scheduledAfterSafety} from "./cp25-safety-261.mjs";
 import {credits, sessionReceipt, suggestedSessionCost, monthFinance259} from "./finance-259.mjs";
 import {authoredPlans,preparationGoals259,refreshDraftGoals,excerptGoal} from "./preparation-259.mjs";
+import {prospectivePlans265,choicePreview265} from "./preparation-265.mjs";
+import {niloufarOpeningContext265} from "./niloufar-265.mjs";
+import {roomLines265} from "./dialogue-alignment-265.mjs";
 import {adultAgreement259,adultOpeningContext259} from "./adult-dialogue-259.mjs";
 import {sepehrVisitContext} from "./sepehr.mjs";
 import {reviewedInterval} from "./review-dialogue.mjs";
@@ -26,7 +29,7 @@ const track=["adult","couples","child"].includes(requested)?requested:"adult";
 const reviewCase=params.get("preview")==="1" && params.get("case");
 const reviewNumber=Number(params.get("session") || 1);
 const casePreview=reviewCase && /^[A-Z]{2}-\d{2}$/.test(reviewCase) && Number.isSafeInteger(reviewNumber) && reviewNumber>0;
-const previewEdition=params.get("preview")==="1" && ["255","258","259","261","264"].includes(params.get("edition")) ? Number(params.get("edition")) : null;
+const previewEdition=params.get("preview")==="1" && ["255","258","259","261","264","265"].includes(params.get("edition")) ? Number(params.get("edition")) : null;
 const editionPreview=Boolean(previewEdition);
 const newVisitEdition=previewEdition || currentReviewVersion;
 const previewStorage=!!casePreview || editionPreview;
@@ -100,6 +103,9 @@ const officeState=()=>read("office",{expenses:[]});
 // A payment and closing its month share one ledger, including across tabs.
 function withLedger(fn){
   return navigator.locks && !previewStorage ? navigator.locks.request(key+"ledger",fn) : fn();
+}
+function ledgerFiles(){
+  return Object.fromEntries(cases.map(c=>[c.id,read(c.id,emptyFile())]));
 }
 function pendingMonth(){return monthlyEnabled()?dueMonthlyReview(slots,files,officeState()):null;}
 function byWeek(){return pendingMonth()?.lastWeek ?? weekNow(slots,files);}
@@ -208,18 +214,54 @@ function weeklySupervision(section,wk){
   const weeks=[...new Set(slots.filter(s=>s.week<=wk).map(s=>s.week))].reverse();
   for(const week of weeks)section.append(supervisionCard(slots.filter(s=>s.week===week)));
 }
+function receiptEditor(slot,month,refresh){
+  const cost=el("input"),label=el("label","هزینهٔ ملزومات این دیدار (اعتبار بازی) ");
+  cost.value=String(slot.cost);cost.inputMode="numeric";label.append(cost);
+  const form=el("form","","expense-form"),save=el("button","ثبت مبلغ این دیدار","primary"),message=el("span");
+  save.type="submit";message.setAttribute("role","status");
+  form.append(label,save,message);
+  form.onsubmit=event=>{
+    event.preventDefault();
+    const amount=credits(cost.value);
+    if(amount===null){message.textContent="مبلغ را به اعتبار صحیح بنویس. برای دیدار بدون هزینه، صفر وارد کن.";return;}
+    if(save.disabled)return;save.disabled=true;
+    void withLedger(()=>{
+      const file=read(slot.caseId,emptyFile()),visit=file.visits[slot.v];
+      if(officeState().monthlyReviews?.[month]?.completed || !visit?.complete || visit.simulated){render();return;}
+      if((visit.finance?.cost ?? 0)!==slot.cost){
+        files[slot.caseId]=file;refresh("مبلغ این دیدار تغییر کرده است. مبلغ تازه را مرور کن.");return;
+      }
+      visit.finance=sessionReceipt(amount);files[slot.caseId]=file;write(slot.caseId,file);
+      refresh("مبلغ دیدار ثبت شد.");
+    });
+  };
+  return details("ویرایش هزینهٔ این دیدار",form);
+}
 function finance(section,wk){
-  const office=officeState(), all=monthFinance259(slots,files,office);
-  section.append(heading("دفتر مالی این مسیر"),p("مبلغ هر دیدار ۱۰۰ اعتبار بازی است. سهم تو و مرکز هر کدام ۵۰ اعتبار است. هزینهٔ جلسه و خرج‌های دیگر از سهم تو کم می‌شود."),
-    meta("کل سهم تو "+fa(all.share),"کل هزینه‌ها "+fa(all.expenses),"مانده از آغاز همکاری "+fa(all.net)));
+  const office=officeState();
+  const totals=box("stack");
+  function showTotals(){
+    const balance=monthFinance259(slots,files,officeState());
+    totals.replaceChildren(meta("کل سهم تو "+fa(balance.share),"کل هزینه‌ها "+fa(balance.expenses),"مانده از آغاز همکاری "+fa(balance.net)));
+  }
+  section.append(heading("دفتر مالی این مسیر"),p("مبلغ هر دیدار ۱۰۰ اعتبار بازی است. سهم تو و مرکز هر کدام ۵۰ اعتبار است. هزینهٔ جلسه و خرج‌های دیگر از سهم تو کم می‌شود."),totals);
+  if(newVisitEdition>=265)section.append(p("هزینهٔ پیشنهادی ملزومات هر دیدار ۱۰ اعتبار است. تا پیش از ثبت صورت‌جلسهٔ ماه می‌توانی مبلغ هر دیدار را اینجا تغییر دهی. برای دیدار بدون هزینه، صفر بنویس."));
   const picker=el("select"),monthLabel=el("label","نمایش گردش مالی "),lines=box("stack");
   for(let m=Math.ceil(wk/4);m>=1;m--){const option=el("option","ماه "+fa(m));option.value=String(m);picker.append(option);}
   monthLabel.append(picker);section.append(monthLabel,lines);
   function showMonth(){
-    const book=monthFinance259(slots,files,office,Number(picker.value));
+    showTotals();
+    const month=Number(picker.value),latest=officeState();
+    const book=monthFinance259(slots,files,latest,month);
     lines.replaceChildren(meta("دریافتی مرکز از مراجعان "+fa(book.gross),"سهم مرکز "+fa(book.center),"سهم تو "+fa(book.share)),
       meta("هزینهٔ جلسه‌ها "+fa(book.serviceCosts),"سایر هزینه‌ها "+fa(book.manualCosts),"خالص ماه "+fa(book.net)));
-    for(const s of book.receipts.slice().reverse())lines.append(p(caseSummary(s.caseId).title+" · جلسه "+fa(s.v+1)+" · "+weekLabel(s.week)+" · سهم تو "+fa(s.share)+"، هزینهٔ جلسه "+fa(s.cost)+"، خالص "+fa(s.share-s.cost),"event"));
+    for(const s of book.receipts.slice().reverse()){
+      const row=box("event",p(caseSummary(s.caseId).title+" · جلسه "+fa(s.v+1)+" · "+weekLabel(s.week)+" · سهم تو "+fa(s.share)+"، هزینهٔ جلسه "+fa(s.cost)+"، خالص "+fa(s.share-s.cost)));
+      if(newVisitEdition>=265 && !latest.monthlyReviews?.[month]?.completed)row.append(receiptEditor(s,month,status=>{
+        showMonth();const notice=p(status);notice.setAttribute("role","status");lines.prepend(notice);
+      }));
+      lines.append(row);
+    }
     for(const e of book.manual.slice().reverse())lines.append(p(e.label+" · "+weekLabel(e.week)+" · هزینه "+fa(e.amount)+" اعتبار","event"));
     if(!book.receipts.length && !book.manual.length)lines.append(p("هنوز برای این ماه دریافتی یا هزینه‌ای ثبت نشده است.","muted"));
   }
@@ -240,7 +282,7 @@ function finance(section,wk){
     void withLedger(()=>{
       const latest=officeState();
       if(latest.monthlyReviews?.[Math.ceil(wk/4)]?.completed){render();return;}
-      if(n>monthFinance259(slots,files,latest).net){
+      if(n>monthFinance259(slots,ledgerFiles(),latest).net){
         msg.textContent="این هزینه از ماندهٔ اعتبار این مسیر بیشتر است.";submit.disabled=false;return;
       }
       (latest.expenses??=[]).push({label:name,amount:n,week:wk});write("office",latest);render();
@@ -423,8 +465,9 @@ async function monthEnd(month){
       const when=editor("این قرار را کِی مرور می‌کنی؟",saved.when,text=>changeMonth(month,{when:text}),"مثلاً بعد از اولین دیدار مرتبط، در سوپرویژن هفتهٔ بعد");
       const finish=button("ثبت صورت‌جلسهٔ ماه",()=>withLedger(()=>{
         const live=officeState().monthlyReviews?.[month];
+        if(live?.completed){render(true);return;}
         if(!live?.reflection?.trim() || !live.priority || !live.plan?.trim() || !live.when?.trim())return;
-        const {gross,center,share,expenses,net}=monthFinance259(slots,files,officeState(),month);
+        const {gross,center,share,expenses,net}=monthFinance259(slots,ledgerFiles(),officeState(),month);
         changeMonth(month,{completed:true,step:3,result,retrospective:month<office.monthlyStart,graded:report.grades.length,aligned:report.strong.length,
           bill:{gross,center,share,expenses,net},at:new Date().toISOString()});render(true);
       }),"primary");
@@ -456,7 +499,25 @@ function dashboard(){
     p(week?lesson.title:"پایان دوره و پیگیری پرونده‌ها"),
     meta(periodLabel(chapter,true),weekLabel(wk),fa(completed.length)+" دیدار ثبت‌شده")),current.length?casePhoto(caseSummary(current[0].caseId),current[0].v):photo("../visuals/orientation-player-room-v1.png","اتاق کار درمانگر در روان‌پلاس"));
   const tabs=box("tabs");tabs.setAttribute("aria-label","بخش‌های میز درمانگر");
-  if(editionPreview){
+  if(editionPreview && previewEdition>=265){
+    const directory=details("فهرست بازبینی پرونده‌ها");
+    directory.addEventListener("toggle",()=>{
+      if(!directory.open || directory.children.length>1)return;
+      directory.append(p("با انتخاب جلسه، همان نسخهٔ بازبینی با سابقهٔ فرضی باز می‌شود."));
+      for(const c of cases){
+        const links=box("actions");
+        for(let n=1;n<=c.sessionCount;n++){
+          if(c.id==="CP-25" && n>1)continue;
+          const link=el("a","جلسهٔ "+fa(n));
+          const url=new URL("index.html",location.href);
+          url.search=new URLSearchParams({preview:"1",edition:String(previewEdition),track,case:c.id,session:String(n)});
+          link.href=url.href;links.append(link);
+        }
+        directory.append(details(c.title,links));
+      }
+    });
+    tabs.append(directory);
+  }else if(editionPreview){
     const catalog=el("a","فهرست بازبینی پرونده‌ها");catalog.href="./review-255.html#"+track;tabs.append(catalog);
   }
   for(const [t,label] of deskTabs){const b=button(label+(t==="messages"&&unread?" ("+fa(unread)+")":""),()=>go("desk",{tab:t}));
@@ -552,6 +613,7 @@ const priorities={
   child:["شناخت دیدگاه مراجع یا مراقب","روشن کردن افراد حاضر و رضایت","توجه به زبان متناسب با سن","مرور تجربه در خانه یا مدرسه","پیگیری ابهام جلسه قبل"]
 }[track];
 function plansFor(session,visit){
+  if(visit.reviewVersion>=265)return prospectivePlans265(session,visit);
   const authored=authoredPlans(session,visit);
   if(newVisitEdition>=259)return preparationGoals259(session,authored,turn=>playableTurn(turn,visit));
   return sessionPriorities(session,authored,turn=>playableTurn(turn,visit));
@@ -674,6 +736,7 @@ function dossier(){
     visit.reviewVersion=newVisitEdition;
     if(newVisitEdition>=264)Object.assign(visit,farhadOpeningContext264(id,v,previous));
     Object.assign(visit,openingContext027(id,v,previous,visit),adultFinalOpeningContext(id,v,previous,visit),niloufarOpeningContext258(id,v,previous,visit),adultOpeningContext259(id,v,previous,visit));
+    if(newVisitEdition>=265)Object.assign(visit,niloufarOpeningContext265(id,v,previous,visit));
     if(id==="CH-28")Object.assign(visit,sepehrVisitContext(previous));
     if(exists && newVisitEdition>=259)Object.assign(visit,refreshDraftGoals(visit,plansFor(sessionForVisit(s,visit),visit)));
     f.visits[v]=visit;
@@ -783,7 +846,9 @@ function roomFigure(spoken,supervisor=false){
     speech.setAttribute("aria-live","polite");
     speech.tabIndex=0;
     let lastLabel;
-    for(const line of speechLines264(spoken.text,spoken.label)){
+    const edition=active && files[active.id]?.visits?.[page.v]?.reviewVersion;
+    const lines=edition>=265 ? roomLines265(spoken.text,spoken.label,active.title) : speechLines264(spoken.text,spoken.label);
+    for(const line of lines){
       if(line.label!==lastLabel)speech.append(badge(line.label));
       speech.append(p(line.text));lastLabel=line.label;
     }
@@ -809,13 +874,15 @@ function historyOfTurn(turn,picked,visit){
   const parts=[quote(picked.choiceKind==="action"?"اقدام انتخابی شما":"انتخاب شما",picked.text)];
   if(picked.reply){
     const label=picked.replyKind==="observation"?"واکنش یا پیامد مشاهده‌شده":"پاسخ مراجع";
-    for(const line of speechLines264(picked.reply,label))parts.push(quote(line.label,line.text,"response"));
+    const lines=visit?.reviewVersion>=265 ? roomLines265(picked.reply,label,active?.title) : speechLines264(picked.reply,label);
+    for(const line of lines)parts.push(quote(line.label,line.text,"response"));
   }
   else parts.push(p("پاسخ مشخصی برای این انتخاب در متن ثبت نشده است.","hint"));
   if(picked.repairLine && visit?.repairs?.[turn.id]===picked.id){
     parts.push(quote("ادامهٔ صحبت شما",picked.repairLine));
     if(picked.repairReply)parts.push(quote("پاسخ بعدی در اتاق",picked.repairReply,"response"));
   }
+  if(picked.closingLine265)parts.push(quote("پایان صحبت شما",picked.closingLine265));
   return parts;
 }
 function intervalReport(s,visit){
@@ -882,7 +949,7 @@ function inRoom(){
     const source=session.turns[cursor],turn=playableTurn(source,visit);
     const picked=turn.options.find(o=>o.id===visit.picks[turn.id]);
     spoken={label:turn.cueLabel || sceneSpeaker(turn.client),text:turn.client,observed:/مشاهده|تصمیم|یادداشت/u.test(turn.cueLabel || "")};
-    if(turn.direction)dialogue.append(p(turn.direction,"subtle muted"));
+    if(turn.direction && !(visit.reviewVersion>=265))dialogue.append(p(turn.direction,"subtle muted"));
     if(picked){
       if(picked.reply)spoken={label:picked.replyKind==="observation"?"آنچه در اتاق مشاهده می‌کنی":sceneSpeaker(picked.reply),text:picked.reply,observed:picked.replyKind==="observation"};
       else dialogue.append(p("پاسخ این انتخاب در منبع ثبت نشده است.","hint"));
@@ -897,6 +964,7 @@ function inRoom(){
           dialogue.append(quote("ادامهٔ صحبت تو",picked.repairLine));
           if(picked.repairReply)spoken={label:"پاسخ بعدی در اتاق",text:picked.repairReply};
         }
+        if(picked.closingLine265)dialogue.append(quote("پایان صحبت تو",picked.closingLine265));
         const nextLabel=session.safetyHandoff261 && turn.id==="CP-25-S01-T03"?"توقف بحث زوجی و پیگیری ایمنی کودکان":cursor+1===n?"رفتن به جمع‌بندی جلسه":"خواندم، سؤال بعدی";
         dialogue.append(button(nextLabel,()=>{
           editVisit(st=>{if(st.cursor===cursor && st.picks[turn.id]===picked.id && (!picked.repairLine || st.repairs?.[turn.id]===picked.id))st.cursor++;});render(true);
@@ -904,8 +972,11 @@ function inRoom(){
       }
     }else{
       const options=box("choice-list");
+      const preview=visit.reviewVersion>=265 && choicePreview265(turn.options);
+      const reading=box("choice-reading");
+      if(preview)options.classList.add("choice-previews");
       for(const opt of ordered(turn.options,visit.seed,turn.id)){
-        const choice=button(opt.text,()=>{
+        const select=()=>{
           editVisit(st=>{
             if(st.cursor!==cursor || st.picks[turn.id])return;
             if(!st.reviewVersion){
@@ -915,11 +986,26 @@ function inRoom(){
             if(source.preEdit243 || source.closingHomework)(st.copy243??={})[turn.id]=true;
             st.picks[turn.id]=opt.id;
           });render(true);
+        };
+        const choice=button(opt.text,()=>{
+          if(!preview){select();return;}
+          for(const other of options.querySelectorAll("button"))other.setAttribute("aria-pressed",String(other===choice));
+          const send=button(opt.choiceKind==="action"?"انجام این اقدام":"گفتن این پاسخ",select,"primary confirm-choice");
+          reading.replaceChildren(p(opt.text),send);
+          send.focus({preventScroll:true});
         },"choice");
+        if(preview){
+          const words=opt.text.trim().split(/\s+/u);
+          const excerpt=words.slice(0,preview).join(" ");
+          choice.replaceChildren(el("span",excerpt,"choice-excerpt"),el("small","خواندن پاسخ","choice-read"));
+          choice.setAttribute("aria-label",opt.text);
+          choice.setAttribute("aria-pressed","false");
+        }
         choice.dataset.choiceId=opt.id;
         options.append(choice);
       }
       dialogue.append(heading("پاسخ درمانگر",2),options);
+      if(preview)dialogue.append(reading);
     }
   }else{
     dialogue.append(...wrapFields(session,visit));
@@ -985,8 +1071,9 @@ function wrapFields(session,visit){
   }
   const immediate=immediateSupervision(slotFor(id,v),visit);
   const billing=recorded.length>0 && !visit.simulated && newVisitEdition>=259;
+  const roomBill=billing && newVisitEdition<265;
   const cost=el("input"),receiptPreview=el("p","","muted");
-  if(billing){
+  if(roomBill){
     cost.inputMode="numeric";cost.value=String(visit.draftCost ?? suggestedSessionCost);
     const costLabel=el("label","هزینهٔ ملزومات این جلسه (اعتبار بازی) ");costLabel.append(cost);
     result.push(box("book",heading("صورت‌حساب این دیدار",3),p("هزینهٔ پیشنهادی ۱۰ اعتبار است. اگر هزینه‌ای نداشتی صفر بزن یا مبلغ این دیدار را بنویس."),costLabel,receiptPreview));
@@ -999,7 +1086,7 @@ function wrapFields(session,visit){
       st.homework=agreement || {status:status.value,ref:status.value==="none"?"":reference.value,text:status.value==="agreed"?task.value.trim():""};
       st.clinicalEntries=clinicalEntries(session,st);
       if(billing){
-        const charge=credits(cost.value);
+        const charge=roomBill?credits(cost.value):(credits(st.draftCost) ?? suggestedSessionCost);
         if(charge===null)return;
         st.finance=sessionReceipt(charge);delete st.draftCost;
       }
@@ -1015,7 +1102,7 @@ function wrapFields(session,visit){
     evidence.replaceChildren();
     if(chosen && reason!=="none")evidence.append(...historyOfTurn(chosen.turn,chosen.picked,visit));
     finish.disabled=(noteInput.required && !noteInput.value.trim()) || (reason!=="none" && (!chosen || (reason==="agreed" && !task.value.trim())));
-    if(billing){
+    if(roomBill){
       const charge=credits(cost.value);
       if(charge===null)finish.disabled=true;
       receiptPreview.textContent=charge===null?"هزینه را به صورت عدد صحیح و مثبت یا صفر وارد کن.":"دریافتی ۱۰۰ · سهم مرکز ۵۰ · سهم تو ۵۰ · خالص این دیدار "+fa(50-charge)+" اعتبار";
@@ -1023,7 +1110,7 @@ function wrapFields(session,visit){
     if(save)editVisit(st=>{st.homework={status:reason,ref:reason==="none"?"":reference.value,text:reason==="agreed"?task.value:""};});
   }
   noteInput.addEventListener("input",()=>update(false));
-  cost.addEventListener("input",()=>{editVisit(st=>{st.draftCost=cost.value;});update(false);});
+  if(roomBill)cost.addEventListener("input",()=>{editVisit(st=>{st.draftCost=cost.value;});update(false);});
   status.addEventListener("change",()=>update(true));reference.addEventListener("change",()=>update(true));task.addEventListener("input",()=>update(true));
   update(false);form.append(statusLabel,referenceLabel,evidence,taskLabel);
   if(finalVisit && spokenAgreement?.status==="none")form.hidden=true;
@@ -1061,8 +1148,11 @@ function feedbackRow(turn,picked,i,visit){
     const other=turn.options.find(o=>o.id!==picked.id);
     if(other)items.push(details("مقایسه با یک تصمیم دیگر در همین موقعیت",p(other.text),other.reply?p(other.reply,"quote response"):p("واکنشی برای این گزینه ثبت نشده است.")));
   }
-  if(turn.feedback && !picked.reviewAlternative)items.push(details("توضیح آموزشی این موقعیت",p(turn.feedback,"quote")));
-  if(!picked.feedback && !turn.feedback)items.push(p("برای دلیل اختصاصی این انتخاب توضیح جداگانه‌ای ثبت نشده است.","subtle muted"));
+  const editorialKey=/گزینه\s*‌?[ٔ‌ی]?\s*(?:[ABCD]\b|الف)|\|[^\n]*\||\b[a-z]+_[a-z_]+\b/iu;
+  const showGeneral=turn.feedback && !picked.reviewAlternative &&
+    (!(visit.reviewVersion>=265) || (!picked.feedback && !editorialKey.test(turn.feedback)));
+  if(showGeneral)items.push(details("توضیح آموزشی این موقعیت",p(turn.feedback,"quote")));
+  if(!picked.feedback && !showGeneral)items.push(p("دلیل آموزشی جداگانه‌ای برای این انتخاب ثبت نشده است. پاسخ مراجع و راه جایگزین را با هم مرور کن.","subtle muted"));
   if(turn.source)items.push(el("small",(turn.adapted?"اقتباس برای پیگیری مشروط · ":"ارجاع متن · ")+turn.source,"muted"));
   return box("review-evidence",badge("تصمیم "+fa(i+1)),...items);
 }
@@ -1130,7 +1220,10 @@ function learn(){
     const priorMonth=monthlyEnabled() && officeState().monthlyReviews?.[monthOfWeek(week)-1];
     if(priorMonth?.completed)review.append(details("قرار ماه قبل با دکتر شعبانی",p(priorMonth.plan),p(priorMonth.when),
       p("اگر در همین دیدار فرصتی برای این هدف پیش آمد، نمونه‌اش را در یادداشت رشد خودت بنویس.")));
-    if(visit.priorityLinks?.length){
+    if(visit.reviewVersion>=265 && visit.priorities?.length){
+      review.append(details("برای این دیدار چه برنامه‌ای داشتی؟",...visit.priorities.map(label=>p(label)),
+        p("در یادداشت سوپرویژن بنویس کدام موضوع را با مراجع بررسی کردی و کدام برای پیگیری ماند.")));
+    }else if(visit.priorityLinks?.length){
       const checked=visit.priorityLinks.filter(plan=>chronological.some(row=>row.turn.id===plan.turnId));
       if(checked.length)review.append(details("اولویت‌های تو که در جلسه مطرح شدند",...checked.map(plan=>p(planLabel(s,visit,plan.label)))));
     }
