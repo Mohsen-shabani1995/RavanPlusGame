@@ -20,7 +20,7 @@ export function monthFinance259(slots, files, office, month = null) {
   for (const slot of slots) {
     const visit = files[slot.caseId]?.visits?.[slot.v];
     const id = slot.caseId + ":" + slot.v;
-    if (!inMonth(slot.week) || seen.has(id) || !visit?.complete || visit.simulated || !Object.keys(visit.picks || {}).length) continue;
+    if (!inMonth(slot.week) || seen.has(id) || !visit?.complete || visit.simulated || visit.administrativeOnly267 || !Object.keys(visit.picks || {}).length) continue;
     seen.add(id);
     // Previously recorded sessions never acquire a cost retroactively.
     const receipt = visit.finance ?? sessionReceipt(0);

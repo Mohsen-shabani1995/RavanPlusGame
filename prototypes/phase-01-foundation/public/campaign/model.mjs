@@ -32,7 +32,12 @@ import {arashRaha265} from "./arash-raha-265.mjs";
 import {alignDialogue265} from "./dialogue-alignment-265.mjs";
 import {intakeDialogue265} from "./intake-dialogue-265.mjs";
 import {childWording265} from "./child-first-month-words-265.mjs";
-export const currentReviewVersion=265;
+import {adultPilotSession,adultPilotTurn} from "./pilot-adult-267.mjs";
+import {childPilotSession,childPilotTurn} from "./pilot-child-267.mjs";
+import {couplesPilotSession,couplesPilotTurn} from "./couples-pilot.mjs";
+import {coursePilotTurn,coursePilotSession} from "./pilot-course-267.mjs";
+
+export const currentReviewVersion=267;
 export const fa = value => Number(value).toLocaleString("fa-IR");
 export const emptyFile = () => ({visits:{}, journal:""});
 export const trackLengths = {adult:12, couples:14, child:14};
@@ -213,6 +218,13 @@ function historicalSepehr(visit){
   return !!visit && !visit.reviewVersion && (visit.complete || visit.cursor>0 || Object.keys(visit.picks || {}).length>0);
 }
 export function sessionForVisit(session,visit){
+  const base=sessionThrough265(session,visit);
+  if(!(visit?.reviewVersion>=267))return base;
+  if(session.id.startsWith("AD-"))return adultPilotSession(base,visit);
+  if(session.id.startsWith("CH-"))return childPilotSession(base,visit);
+  return coursePilotSession(couplesPilotSession(base,visit),visit);
+}
+function sessionThrough265(session,visit){
   if(session.id==="CP-25-S01")return safetySession261(session,visit);
   if(visit?.reviewVersion>=259 && /^AD-0[34]-/.test(session.id))return adultSession259(session,visit);
   if(visit?.reviewVersion>=258 && session.id.startsWith("AD-01-"))return niloufarSession258(session,visit);
@@ -314,6 +326,13 @@ function playableThrough261(source,visit){
   return {...turn,client:rahaSpeech(turn.client),options:turn.options.map(o=>({...o,reply:rahaSpeech(o.reply),repairReply:rahaSpeech(o.repairReply)}))};
 }
 export function playableTurn(source,visit){
+  const base=playableThrough265(source,visit);
+  if(!(visit?.reviewVersion>=267))return base;
+  if(source.id.startsWith("AD-"))return adultPilotTurn(base,visit);
+  if(source.id.startsWith("CH-"))return childPilotTurn(base,visit);
+  return coursePilotTurn(couplesPilotTurn(base,visit),visit);
+}
+function playableThrough265(source,visit){
   const played=playableThrough261(source,visit);
   if(!(visit.reviewVersion>=264) || [childDisclosure,"CP-25-S01-SAFETY","CP-25-S01-HANDOFF"].includes(source.id))return played;
   const reviewed=reviewedContent264(played,visit);
@@ -365,6 +384,9 @@ export function noteDraft(session,visit){
   return [...new Set(samples.map(({picked})=>"از گفت‌وگوی جلسه: "+picked.reply))];
 }
 export function outcome(data,file) {
+  const last=file.visits[currentVisit(file)-1];
+  if(last?.pilotDisposition267?.visitEnded && ["CP-27","CP-29","CP-30","CP-31"].includes(data.id))
+    return {key:"unknown",title:"دیدار ثبت شد",text:"در این دیدار تصمیم مستقلی برای خاتمهٔ درمان ثبت نشده است. گفته‌های مراجع و تصمیم‌های ثبت‌شده را در پرونده ببین.",rows:[]};
   const niloufar=niloufarOutcome258(data,file);
   if(niloufar)return niloufar;
   const sessions=data.sessions.map((session,i)=>sessionForVisit(session,file.visits[i]));
