@@ -16,6 +16,8 @@ import {niloufarOpeningContext265} from "./niloufar-265.mjs";
 import {roomLines265} from "./dialogue-alignment-265.mjs";
 import {adultPilotContext,adultPilotHold,adultAdministrativeVisit} from "./pilot-adult-267.mjs";
 import {adultClinicalContext268,adultClinicalAgreement268} from "./adult-clinical-268.mjs";
+import {kamranAgreement,kamranRecord,kamranStep,kamranFeedback,transferSummary,requestTurn,
+  recordKamranRequest,advanceKamranRequest,supervisorReply,tellKamran} from "./kamran-continuity.mjs";
 import {childPilotHold,childPilotRecord,childPilotAgreement} from "./pilot-child-267.mjs";
 import {couplesPilotAgreement,couplesPilotRecord,couplesPilotSafetyGuidance,couplesPilotHold} from "./couples-pilot.mjs";
 import {coursePilotHold,coursePilotRecord,coursePilotAgreement} from "./pilot-course-267.mjs";
@@ -699,6 +701,11 @@ const priorities={
   child:["شناخت دیدگاه مراجع یا مراقب","روشن کردن افراد حاضر و رضایت","توجه به زبان متناسب با سن","مرور تجربه در خانه یا مدرسه","پیگیری ابهام جلسه قبل"]
 }[track];
 function plansFor(session,visit){
+  if(visit.reviewVersion>=268 && session.id==="AD-09-S01"){
+    const plans=prospectivePlans265(session,visit);
+    plans[0]={label:"شنیدن دلیل مراجعه از زبان کامران و بررسی یک نمونهٔ تازه"};
+    return plans;
+  }
   if(visit.reviewVersion>=265)return prospectivePlans265(session,visit);
   const authored=authoredPlans(session,visit);
   if(newVisitEdition>=259)return preparationGoals259(session,authored,turn=>playableTurn(turn,visit));
@@ -714,6 +721,7 @@ function planLabel(session,visit,label){
   return preparationGoals259({id:"",turns:[turn]},null,t=>playableTurn(t,visit))[0]?.label || "موضوع انتخاب‌شده در برنامهٔ قبلی";
 }
 function recordedAgreement(session,visit){
+  if(session.id.startsWith("AD-09-") && visit.kamranRevision===1)return kamranAgreement(session,visit);
   if(visit.reviewVersion>=268){
     const agreement=adultClinicalAgreement268(session,visit);
     if(agreement)return agreement;
@@ -827,6 +835,7 @@ function dossier(){
   if(!exists || (canRefreshDraft && (exists.reviewVersion || 0)<newVisitEdition))change(id,f=>{
     const previous=f.visits[v-1];
     const visit=f.visits[v] || makeVisit(previous,randomSeed());
+    if(id==="AD-09" && newVisitEdition>=268)visit.kamranRevision=1;
     if(f.visits[v] && newVisitEdition>=258 && previous?.complete && !previous.simulated && previous.homework?.status==="agreed"){
       visit.priorAgreement=previous.homework.text || "";
     }
@@ -971,6 +980,9 @@ function sceneSpeaker(text){
 }
 function historyOfTurn(turn,picked,visit){
   const parts=[quote(picked.choiceKind==="action"?"اقدام انتخابی شما":"انتخاب شما",picked.text)];
+  if(turn.id===requestTurn && picked.informedLine){
+    parts.push(quote("پاسخ دکتر شعبانی",supervisorReply),quote("اطلاع به کامران",picked.informedLine));
+  }
   if(picked.reply){
     const label=picked.replyKind==="observation"?"واکنش یا پیامد مشاهده‌شده":"پاسخ مراجع";
     const lines=visit?.reviewVersion>=265 ? roomLines265(picked.reply,label,active?.title) : speechLines264(picked.reply,label);
@@ -1005,7 +1017,8 @@ function inRoom(){
     ((id==="CH-28" && v<7) || (id==="AD-06" && reviewedInterval(session.id,visit)) ||
       (visit.reviewVersion>=245 && ((id==="CP-17" && v>=11) || (id==="CP-03" && (v===2 || v===3)))) ||
       (visit.reviewVersion>=248 && ((id==="CP-14" && v===7) || ((id==="CH-16" || id==="AD-20") && v===1))));
-  const integratedOpening=(visit.reviewVersion>=268 && id==="AD-05" && v===1) ||
+  const integratedOpening=(visit.reviewVersion>=268 && id==="AD-09") ||
+    (visit.reviewVersion>=268 && id==="AD-05" && v===1) ||
     (visit.reviewVersion>=255 && ["AD-20","AD-21"].includes(id) && (v===2 || v===3)) ||
     (visit.reviewVersion>=258 && ["AD-01","AD-02"].includes(id)) ||
     (visit.reviewVersion>=259 && ["AD-03","AD-04"].includes(id)) ||
@@ -1055,7 +1068,23 @@ function inRoom(){
       else dialogue.append(p("پاسخ این انتخاب در منبع ثبت نشده است.","hint"));
       dialogue.append(quote(picked.choiceKind==="action"?"اقدام تو":"پاسخ تو",picked.text));
       const heard=visit.repairs?.[turn.id]===picked.id;
-      if(picked.repairLine && !heard){
+      const step=turn.id===requestTurn && kamranStep(visit);
+      if(turn.id===requestTurn && picked.informedLine)dialogue.append(quote("پاسخ دکتر شعبانی",supervisorReply),quote("اطلاع به کامران",tellKamran));
+      if(step){
+        const advance=action=>{
+          editVisit(st=>{
+            if(st.cursor===cursor && kamranStep(st)===step)advanceKamranRequest(st,action);
+          });
+          render(true);
+        };
+        if(step==="receipt"){
+          dialogue.append(button("دیدن پاسخ دکتر شعبانی",()=>advance("receipt"),"primary handoff-step"),
+            button("ادامه در انتظار پاسخ",()=>advance("wait"),"handoff-wait"));
+        }else{
+          spoken={label:"پاسخ دکتر شعبانی",text:supervisorReply,observed:true};
+          dialogue.append(button("اطلاع به کامران و شنیدن نظر او",()=>advance("inform"),"primary handoff-step"));
+        }
+      }else if(picked.repairLine && !heard){
         dialogue.append(button(picked.repairLine,()=>{
           editVisit(st=>{if(st.cursor===cursor && st.picks[turn.id]===picked.id)(st.repairs??={})[turn.id]=picked.id;});render(true);
         },"choice"));
@@ -1085,6 +1114,7 @@ function inRoom(){
             }
             if(source.preEdit243 || source.closingHomework)(st.copy243??={})[turn.id]=true;
             st.picks[turn.id]=opt.id;
+            if(turn.id===requestTurn && st.kamranRevision===1)recordKamranRequest(st);
           });render(true);
         };
         const readChoice=(focus)=>{
@@ -1173,7 +1203,8 @@ function wrapFields(session,visit){
   const spokenAgreement=recordedAgreement(session,visit);
   const finalVisit=visit.reviewVersion>=258 && v===active.sessions.length-1;
   if(finalVisit){
-    const ending=id==="AD-02"?arash258Ending(session,visit):"";
+    const ending=id==="AD-09" && visit.kamranRevision===1 ? transferSummary(visit) :
+      id==="AD-02"?arash258Ending(session,visit):"";
     result.push(heading("پایان دیدارهای ثبت‌شدهٔ "+active.title,3),
       p(ending || "در یادداشت پایانی ثبت کن که مراجع چه تغییری را گزارش کرد، چه چیزی هنوز دشوار بود و دربارهٔ ادامه یا بازگشت چه گفتید."));
   }
@@ -1212,6 +1243,7 @@ function wrapFields(session,visit){
         st.finance=sessionReceipt(charge);delete st.draftCost;
       }
       st.complete=true;
+      if(session.id==="AD-09-S02" && st.kamranRevision===1)st.kamranRecord=kamranRecord(st);
     });
     if(files[id].visits[v].complete){
       if(immediate)go("learn",{id,v});else desk();
@@ -1338,6 +1370,7 @@ function learn(){
     if(s.safetyHandoff261)guidance="گفتهٔ سپیده دربارهٔ سارا و پارسا را جدا مرور کنیم. از هر کودک چه می‌دانیم، کدام اطلاعات هنوز به ما نرسیده و چه کسی پیگیری فوری را تحویل گرفته است؟";
     if(s.safetyHandoff261 && visit.reviewVersion>=267)guidance=couplesPilotSafetyGuidance;
     if(finalVisit)guidance="از شواهد همین پرونده بگو. کدام تغییر را خود مراجع گزارش کرد، چه موضوعی باز ماند و دربارهٔ ادامه یا بازگشت چه قراری ثبت شد؟";
+    if(s.id==="AD-09-S02" && visit.kamranRevision===1)guidance=kamranFeedback(visit);
     review.append(heading((finalVisit?"جمع‌بندی پروندهٔ ":"برنامهٔ پیگیری ")+active.title));
     const priorMonth=monthlyEnabled() && officeState().monthlyReviews?.[monthOfWeek(week)-1];
     if(priorMonth?.completed)review.append(details("قرار ماه قبل با دکتر شعبانی",p(priorMonth.plan),p(priorMonth.when),
@@ -1437,6 +1470,12 @@ async function render(focus=false){
         output=learn();
       }
       else if(page.screen==="room" && visit?.started && !visit.complete && canOpen(c.id,v)){
+        if(c.id==="AD-09" && visit.reviewVersion>=268 && !visit.kamranRevision){
+          editVisit(st=>{
+            st.kamranOriginal={...st.picks};
+            st.kamranRevision=1;
+          });
+        }
         // A player may already have opened one of the three previously empty
         // sessions. Resume its new dialogue if no choices were ever recorded.
         if(data.id==="CP-17" && data.sessions[v].previousScript?.turns.length===0 && !(visit.reviewVersion>=245)){

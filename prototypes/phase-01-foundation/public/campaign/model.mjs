@@ -34,6 +34,9 @@ import {intakeDialogue265} from "./intake-dialogue-265.mjs";
 import {childWording265} from "./child-first-month-words-265.mjs";
 import {adultPilotSession,adultPilotTurn} from "./pilot-adult-267.mjs";
 import {adultClinicalTurn268} from "./adult-clinical-268.mjs";
+import {kamranFirst} from "./kamran-first.mjs";
+import {kamranSecond,historicalKamran,assessmentEntries} from "./kamran-second.mjs";
+import {kamranOutcome} from "./kamran-continuity.mjs";
 import {childPilotSession,childPilotTurn} from "./pilot-child-267.mjs";
 import {couplesPilotSession,couplesPilotTurn} from "./couples-pilot.mjs";
 import {coursePilotTurn,coursePilotSession} from "./pilot-course-267.mjs";
@@ -335,6 +338,12 @@ export function playableTurn(source,visit){
   if(!(visit?.reviewVersion>=267))return base;
   if(source.id.startsWith("AD-")){
     const effective=adultPilotTurn(base,visit);
+    if(source.id.startsWith("AD-09-") && visit.reviewVersion>=268 && !visit.simulated){
+      // Older recorded choices must still quote the dialogue that was played.
+      const historical=visit.kamranOriginal?.[source.id] || (!visit.kamranRevision && visit.picks?.[source.id]);
+      if(!historical)return source.id.startsWith("AD-09-S01-") ? kamranFirst(effective,visit) : kamranSecond(effective,visit);
+      if(source.id.startsWith("AD-09-S02-"))return historicalKamran(effective,historical);
+    }
     return visit.reviewVersion>=268 ? adultClinicalTurn268(effective,visit) : effective;
   }
   if(source.id.startsWith("CH-"))return childPilotTurn(base,visit);
@@ -372,6 +381,9 @@ export function clinicalEntries(session,visit){
     : rows.map(({picked})=>picked.chartEntry).filter(Boolean);
   const heard=rows.flatMap(({turn,picked})=>
     visit.repairs?.[turn.id]===picked.id && picked.repairChart ? [picked.repairChart] : []);
+  if(session.id==="AD-09-S02" && visit.kamranRevision===1 && visit.cursor===session.turns.length){
+    entries.push(...assessmentEntries(visit));
+  }
   return [...new Set([...entries,...heard])];
 }
 export function noteDraft(session,visit){
@@ -393,6 +405,9 @@ export function noteDraft(session,visit){
 }
 export function outcome(data,file) {
   const last=file.visits[currentVisit(file)-1];
+  if(data.id==="AD-09" && file.visits[1]?.complete && file.visits[1].reviewVersion>=268 && !file.visits[1].simulated){
+    return kamranOutcome(file.visits[1]);
+  }
   if(last?.pilotDisposition267?.visitEnded && ["CP-27","CP-29","CP-30","CP-31"].includes(data.id))
     return {key:"unknown",title:"دیدار ثبت شد",text:"در این دیدار تصمیم مستقلی برای خاتمهٔ درمان ثبت نشده است. گفته‌های مراجع و تصمیم‌های ثبت‌شده را در پرونده ببین.",rows:[]};
   const niloufar=niloufarOutcome258(data,file);

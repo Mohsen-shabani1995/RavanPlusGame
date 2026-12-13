@@ -1,0 +1,719 @@
+{
+  "revisions": {
+    "265": "8775970148165399b62a66ffaed429a6078c3da3",
+    "268": "1024daa459e17d21b26907b0bea38beccf71b922"
+  },
+  "manifestArchiveSha256": "616c6ac22c11fc2859b045d8863ca7ae18db52cb0e12b207958328cef67fac78",
+  "manifestCsvSha256": "f4ac89cef04650ec1954738acd5ad0b5e43341d9baf14b717063ce81240cb003",
+  "sourceSha256": {
+    "265": "ffcd89a7a7e17b57d93fbe181637fcbd157ab219aad48ee7ec456b4ec400abbd",
+    "268": "ffcd89a7a7e17b57d93fbe181637fcbd157ab219aad48ee7ec456b4ec400abbd"
+  },
+  "scope": "AD-09 baseline context only. Cue, choice, reply, chart, next ID, post-repair destination and displayed supervision. Source comparison, not browser QA.",
+  "conditional": {
+    "source": "F073:472-481",
+    "session": 2,
+    "turn": 8,
+    "reason": "conditionalScene"
+  },
+  "summary": {
+    "present": 99,
+    "changed": 0,
+    "unresolved": 0
+  },
+  "rows": [
+    {
+      "id": "AD-09-S01-T01/A",
+      "source": "AD-09-S01-T01@5fc8751f596e02d456",
+      "pass": "16",
+      "target": "AD-09-S01-T02",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T01/B",
+      "source": "AD-09-S01-T01@5fc8751f596e02d456",
+      "pass": "16",
+      "target": "AD-09-S01-T02",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T01/C",
+      "source": "AD-09-S01-T01@5fc8751f596e02d456",
+      "pass": "16",
+      "target": "AD-09-S01-T02",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T01/D",
+      "source": "AD-09-S01-T01@5fc8751f596e02d456",
+      "pass": "16",
+      "target": "AD-09-S01-T02",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T02/A",
+      "source": "AD-09-S01-T02@d59529207120f72680",
+      "pass": "16",
+      "target": "AD-09-S01-T03",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T02/B",
+      "source": "AD-09-S01-T02@d59529207120f72680",
+      "pass": "16",
+      "target": "AD-09-S01-T03",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T02/C",
+      "source": "AD-09-S01-T02@d59529207120f72680",
+      "pass": "16",
+      "target": "AD-09-S01-T03",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T02/D",
+      "source": "AD-09-S01-T02@d59529207120f72680",
+      "pass": "16",
+      "target": "AD-09-S01-T03",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T03/A",
+      "source": "AD-09-S01-T03@3df9353e0704cfac30",
+      "pass": "16",
+      "target": "AD-09-S01-T04",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T03/B",
+      "source": "AD-09-S01-T03@3df9353e0704cfac30",
+      "pass": "16",
+      "target": "AD-09-S01-T04",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T03/C",
+      "source": "AD-09-S01-T03@3df9353e0704cfac30",
+      "pass": "16",
+      "target": "AD-09-S01-T04",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T03/D",
+      "source": "AD-09-S01-T03@3df9353e0704cfac30",
+      "pass": "16",
+      "target": "AD-09-S01-T04",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T04/A",
+      "source": "AD-09-S01-T04@f06373b34ff47cdd48",
+      "pass": "16",
+      "target": "AD-09-S01-T05",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T04/B",
+      "source": "AD-09-S01-T04@f06373b34ff47cdd48",
+      "pass": "16",
+      "target": "AD-09-S01-T05",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T04/C",
+      "source": "AD-09-S01-T04@f06373b34ff47cdd48",
+      "pass": "16",
+      "target": "AD-09-S01-T05",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T04/D",
+      "source": "AD-09-S01-T04@f06373b34ff47cdd48",
+      "pass": "16",
+      "target": "AD-09-S01-T05",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T05/A",
+      "source": "AD-09-S01-T05@1df0d5a543b7a32414",
+      "pass": "16",
+      "target": "AD-09-S01-T06",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T05/B",
+      "source": "AD-09-S01-T05@1df0d5a543b7a32414",
+      "pass": "16",
+      "target": "AD-09-S01-T06",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T05/C",
+      "source": "AD-09-S01-T05@1df0d5a543b7a32414",
+      "pass": "16",
+      "target": "AD-09-S01-T06",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T05/D",
+      "source": "AD-09-S01-T05@1df0d5a543b7a32414",
+      "pass": "16",
+      "target": "AD-09-S01-T06",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T06/A",
+      "source": "AD-09-S01-T06@bc5025ed5387ad38ca",
+      "pass": "16",
+      "target": "AD-09-S01-T07",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T06/B",
+      "source": "AD-09-S01-T06@bc5025ed5387ad38ca",
+      "pass": "16",
+      "target": "AD-09-S01-T07",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T06/C",
+      "source": "AD-09-S01-T06@bc5025ed5387ad38ca",
+      "pass": "16",
+      "target": "AD-09-S01-T07",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T06/D",
+      "source": "AD-09-S01-T06@bc5025ed5387ad38ca",
+      "pass": "16",
+      "target": "AD-09-S01-T07",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T07/A",
+      "source": "AD-09-S01-T07@d8af5f6df792976afb",
+      "pass": "17",
+      "target": "AD-09-S01-T08",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T07/B",
+      "source": "AD-09-S01-T07@d8af5f6df792976afb",
+      "pass": "17",
+      "target": "AD-09-S01-T08",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T07/C",
+      "source": "AD-09-S01-T07@d8af5f6df792976afb",
+      "pass": "17",
+      "target": "AD-09-S01-T08",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T07/D",
+      "source": "AD-09-S01-T07@d8af5f6df792976afb",
+      "pass": "17",
+      "target": "AD-09-S01-T08",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T08/A",
+      "source": "AD-09-S01-T08@a2daadfb1f8f699853",
+      "pass": "17",
+      "target": "AD-09-S01-T09",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T08/B",
+      "source": "AD-09-S01-T08@a2daadfb1f8f699853",
+      "pass": "17",
+      "target": "AD-09-S01-T09",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T08/C",
+      "source": "AD-09-S01-T08@a2daadfb1f8f699853",
+      "pass": "17",
+      "target": "AD-09-S01-T09",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T08/D",
+      "source": "AD-09-S01-T08@a2daadfb1f8f699853",
+      "pass": "17",
+      "target": "AD-09-S01-T09",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T09/A",
+      "source": "AD-09-S01-T09@289e085fcbff0ebefc",
+      "pass": "17",
+      "target": "AD-09-S01-T10",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T09/B",
+      "source": "AD-09-S01-T09@289e085fcbff0ebefc",
+      "pass": "17",
+      "target": "AD-09-S01-T10",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T09/C",
+      "source": "AD-09-S01-T09@289e085fcbff0ebefc",
+      "pass": "17",
+      "target": "AD-09-S01-T10",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T09/D",
+      "source": "AD-09-S01-T09@289e085fcbff0ebefc",
+      "pass": "17",
+      "target": "AD-09-S01-T10",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T10/A",
+      "source": "AD-09-S01-T10@b3b8ffa0b15a6241f4",
+      "pass": "17",
+      "target": "AD-09-S01-T11",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T10/B",
+      "source": "AD-09-S01-T10@b3b8ffa0b15a6241f4",
+      "pass": "17",
+      "target": "AD-09-S01-T11",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T10/C",
+      "source": "AD-09-S01-T10@b3b8ffa0b15a6241f4",
+      "pass": "17",
+      "target": "AD-09-S01-T11",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T10/D",
+      "source": "AD-09-S01-T10@b3b8ffa0b15a6241f4",
+      "pass": "17",
+      "target": "AD-09-S01-T11",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T11/A",
+      "source": "AD-09-S01-T11@895e2fcdb251fc6555",
+      "pass": "17",
+      "target": "AD-09-S01-T12",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T11/B",
+      "source": "AD-09-S01-T11@895e2fcdb251fc6555",
+      "pass": "17",
+      "target": "AD-09-S01-T12",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T11/C",
+      "source": "AD-09-S01-T11@895e2fcdb251fc6555",
+      "pass": "17",
+      "target": "AD-09-S01-T12",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T11/D",
+      "source": "AD-09-S01-T11@895e2fcdb251fc6555",
+      "pass": "17",
+      "target": "AD-09-S01-T12",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T12/A",
+      "source": "AD-09-S01-T12@6b5709793a893b3102",
+      "pass": "17",
+      "target": "AD-09-S01-T13",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T12/B",
+      "source": "AD-09-S01-T12@6b5709793a893b3102",
+      "pass": "17",
+      "target": "AD-09-S01-T13",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T12/C",
+      "source": "AD-09-S01-T12@6b5709793a893b3102",
+      "pass": "17",
+      "target": "AD-09-S01-T13",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T12/D",
+      "source": "AD-09-S01-T12@6b5709793a893b3102",
+      "pass": "17",
+      "target": "AD-09-S01-T13",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T13/A",
+      "source": "AD-09-S01-T13@09ee142f20911f1ff0",
+      "pass": "17",
+      "target": "AD-09-S01-T14",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T13/B",
+      "source": "AD-09-S01-T13@09ee142f20911f1ff0",
+      "pass": "17",
+      "target": "AD-09-S01-T14",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T13/C",
+      "source": "AD-09-S01-T13@09ee142f20911f1ff0",
+      "pass": "17",
+      "target": "AD-09-S01-T14",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T13/D",
+      "source": "AD-09-S01-T13@09ee142f20911f1ff0",
+      "pass": "17",
+      "target": "AD-09-S01-T14",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T14/A",
+      "source": "AD-09-S01-T14@e40bd2738d19786ec9",
+      "pass": "17",
+      "target": "AD-09-S01-T15",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T14/B",
+      "source": "AD-09-S01-T14@e40bd2738d19786ec9",
+      "pass": "17",
+      "target": "AD-09-S01-T15",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T14/C",
+      "source": "AD-09-S01-T14@e40bd2738d19786ec9",
+      "pass": "17",
+      "target": "AD-09-S01-T15",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T14/D",
+      "source": "AD-09-S01-T14@e40bd2738d19786ec9",
+      "pass": "17",
+      "target": "AD-09-S01-T15",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T15/A",
+      "source": "AD-09-S01-T15@c468b5652a84758a86",
+      "pass": "17",
+      "target": "AD-09-S01/note",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T15/B",
+      "source": "AD-09-S01-T15@c468b5652a84758a86",
+      "pass": "17",
+      "target": "AD-09-S01/note",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T15/C",
+      "source": "AD-09-S01-T15@c468b5652a84758a86",
+      "pass": "17",
+      "target": "AD-09-S01/note",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S01-T15/D",
+      "source": "AD-09-S01-T15@c468b5652a84758a86",
+      "pass": "17",
+      "target": "AD-09-S01/note",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S02-T01/A",
+      "source": "AD-09-S02-T01@16ea1e143bf59ea44b",
+      "pass": "18",
+      "target": "AD-09-S02-T02",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S02-T01/B",
+      "source": "AD-09-S02-T01@16ea1e143bf59ea44b",
+      "pass": "18",
+      "target": "AD-09-S02-T02",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S02-T01/C",
+      "source": "AD-09-S02-T01@16ea1e143bf59ea44b",
+      "pass": "18",
+      "target": "AD-09-S02-T02",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S02-T01/D",
+      "source": "AD-09-S02-T01@16ea1e143bf59ea44b",
+      "pass": "18",
+      "target": "AD-09-S02-T02",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S02-T02/A",
+      "source": "AD-09-S02-T02@000787871755a138a9",
+      "pass": "18",
+      "target": "AD-09-S02-T03",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S02-T02/B",
+      "source": "AD-09-S02-T02@000787871755a138a9",
+      "pass": "18",
+      "target": "AD-09-S02-T03",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S02-T02/C",
+      "source": "AD-09-S02-T02@000787871755a138a9",
+      "pass": "18",
+      "target": "AD-09-S02-T03",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S02-T02/D",
+      "source": "AD-09-S02-T02@000787871755a138a9",
+      "pass": "18",
+      "target": "AD-09-S02-T03",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S02-T03/review-0",
+      "source": "AD-09-S02-T03@d9e2b5e29ab6fe4efc",
+      "pass": "18",
+      "target": "AD-09-S02-T04",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S02-T03/review-1",
+      "source": "AD-09-S02-T03@d9e2b5e29ab6fe4efc",
+      "pass": "18",
+      "target": "AD-09-S02-T04",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S02-T04/A",
+      "source": "AD-09-S02-T04@18d2f730bfa5228c10",
+      "pass": "18",
+      "target": "AD-09-S02-T05",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S02-T04/B",
+      "source": "AD-09-S02-T04@18d2f730bfa5228c10",
+      "pass": "18",
+      "target": "AD-09-S02-T05",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S02-T04/C",
+      "source": "AD-09-S02-T04@18d2f730bfa5228c10",
+      "pass": "18",
+      "target": "AD-09-S02-T05",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S02-T04/D",
+      "source": "AD-09-S02-T04@18d2f730bfa5228c10",
+      "pass": "18",
+      "target": "AD-09-S02-T05",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S02-T05/A",
+      "source": "AD-09-S02-T05@63e423753db3df8ccc",
+      "pass": "18",
+      "target": "AD-09-S02-T06",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S02-T05/B",
+      "source": "AD-09-S02-T05@63e423753db3df8ccc",
+      "pass": "18",
+      "target": "AD-09-S02-T06",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S02-T05/C",
+      "source": "AD-09-S02-T05@63e423753db3df8ccc",
+      "pass": "18",
+      "target": "AD-09-S02-T06",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S02-T05/D",
+      "source": "AD-09-S02-T05@63e423753db3df8ccc",
+      "pass": "18",
+      "target": "AD-09-S02-T06",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S02-T06/A",
+      "source": "AD-09-S02-T06@286c29448e593e5aef",
+      "pass": "18",
+      "target": "AD-09-S02-T07",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S02-T06/B",
+      "source": "AD-09-S02-T06@286c29448e593e5aef",
+      "pass": "18",
+      "target": "AD-09-S02-T07",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S02-T06/C",
+      "source": "AD-09-S02-T06@286c29448e593e5aef",
+      "pass": "18",
+      "target": "AD-09-S02-T07",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S02-T06/D",
+      "source": "AD-09-S02-T06@286c29448e593e5aef",
+      "pass": "18",
+      "target": "AD-09-S02-T07",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S02-T07/A",
+      "source": "AD-09-S02-T07@afa3f69ffab041b558",
+      "pass": "18",
+      "target": "AD-09-S02-T09",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S02-T07/B",
+      "source": "AD-09-S02-T07@afa3f69ffab041b558",
+      "pass": "18",
+      "target": "AD-09-S02-T09",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S02-T07/C",
+      "source": "AD-09-S02-T07@afa3f69ffab041b558",
+      "pass": "18",
+      "target": "AD-09-S02-T09",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S02-T07/D",
+      "source": "AD-09-S02-T07@afa3f69ffab041b558",
+      "pass": "18",
+      "target": "AD-09-S02-T09",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S02-T09/A",
+      "source": "AD-09-S02-T09@e741f4836695435435",
+      "pass": "18",
+      "target": "AD-09-S02-T10",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S02-T09/B",
+      "source": "AD-09-S02-T09@e741f4836695435435",
+      "pass": "18",
+      "target": "AD-09-S02-T10",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S02-T09/C",
+      "source": "AD-09-S02-T09@e741f4836695435435",
+      "pass": "18",
+      "target": "AD-09-S02-T10",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S02-T09/D",
+      "source": "AD-09-S02-T09@e741f4836695435435",
+      "pass": "18",
+      "target": "AD-09-S02-T10",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S02-T10/review-0",
+      "source": "AD-09-S02-T10@3af2f28c16b467a9a7",
+      "pass": "18",
+      "target": "AD-09-S02-T11",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S02-T10/review-1",
+      "source": "AD-09-S02-T10@3af2f28c16b467a9a7",
+      "pass": "18",
+      "target": "AD-09-S02-T11",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S02-T11/A",
+      "source": "AD-09-S02-T11@952b97eb2b3a37d921",
+      "pass": "18",
+      "target": "AD-09-S02-T12",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S02-T11/B",
+      "source": "AD-09-S02-T11@952b97eb2b3a37d921",
+      "pass": "18",
+      "target": "AD-09-S02-T12",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S02-T11/C",
+      "source": "AD-09-S02-T11@952b97eb2b3a37d921",
+      "pass": "18",
+      "target": "AD-09-S02-T12",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S02-T11/D",
+      "source": "AD-09-S02-T11@952b97eb2b3a37d921",
+      "pass": "18",
+      "target": "AD-09-S02-T12",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S02-T12/review-0",
+      "source": "AD-09-S02-T12@2f354a5261e241e812",
+      "pass": "18",
+      "target": "AD-09-S02/note",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S02-T12/review-1",
+      "source": "AD-09-S02-T12@2f354a5261e241e812",
+      "pass": "18",
+      "target": "AD-09-S02/note",
+      "status": "present"
+    },
+    {
+      "id": "AD-09-S02-T12/review-2",
+      "source": "AD-09-S02-T12@2f354a5261e241e812",
+      "pass": "18",
+      "target": "AD-09-S02/note",
+      "status": "present"
+    }
+  ]
+}

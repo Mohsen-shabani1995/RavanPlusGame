@@ -1,5 +1,13 @@
 # RavanPlusGame
 
+## کپی بازبینی کامران · فقط AD-09
+
+[شروع دیدار اول کامران روی این سیستم](http://127.0.0.1:5196/campaign/index.html?preview=1&edition=268&track=adult&case=AD-09&session=1) · [تحویل، موارد باز برای متخصص و روش بازآزمایی](prototypes/phase-01-foundation/qa/ad09/DELIVERY-FA.md) · [نتیجه به تفکیک ۹۹ انتخاب](prototypes/phase-01-foundation/qa/ad09/OPTIONS-FA.md)
+
+برای اجرای این کپی، شاخهٔ `codex/kamran-ad09-review` را باز کنید و از ریشهٔ آن دستور `node prototypes/phase-01-foundation/qa/pilot-267/serve.mjs 5196` را اجرا کنید. پیوند بالا روی همان دستگاه کار می‌کند. برای آزمون پیوستگی، از جلسهٔ اول تا سوپرویژن و سپس جلسهٔ دوم پیش بروید. ورود مستقیم به جلسهٔ دوم سابقهٔ فرضی می‌سازد. پیش‌نمایش تک‌پرونده‌ای را در همان زبانه نگه دارید.
+
+این کپی بر پایهٔ `1024daa` است. اصلاح‌ها فقط برای دو دیدار کامران در [نسخهٔ وب](prototypes/phase-01-foundation/public/campaign/) فعال‌اند. متن‌های ایمنی و حدود دسترسی به اطلاعات در انتظار بازبینی متخصص‌اند. توضیحات بعدی مربوط به نسخهٔ پایه است.
+
 ## بازبینی بالینی ماه اول فردی · نسخهٔ ۲۶۸
 
 [ورود به میز درمانگر در همین سیستم](http://127.0.0.1:5194/campaign/index.html?track=adult&preview=1&edition=268) · [راهنمای متخصص و محل ثبت نظر](docs/content-revision/round-268/SPECIALIST-FA.md) · [گزارش تحویل، شواهد و بازاجرای آزمون‌ها](docs/content-revision/round-268/HANDOFF-FA.md)
