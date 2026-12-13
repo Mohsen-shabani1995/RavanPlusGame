@@ -6,6 +6,7 @@ import {browser} from '../round-234/cdp.mjs';
 import {ordered} from '../../public/campaign/model.mjs';
 const out=new URL('./',import.meta.url);
 const origin=process.env.REVIEW_ORIGIN||'http://127.0.0.1:5187';
+const edition=Number(process.env.PILOT_EDITION||267);
 process.env.REVIEW_ORIGIN=origin;
 const digest=x=>createHash('sha256').update(JSON.stringify(x)).digest('hex');
 function installControls(prefix,id,n){
@@ -33,19 +34,22 @@ function installControls(prefix,id,n){
 }
 async function runVariant(b,spec,seed,learned){
  const {turn,option}=spec;const [p,num,s]=turn.split('-'),id=p+'-'+num,n=Number(s.slice(1))-1,track={AD:'adult',CH:'child',CP:'couples'}[p];
- const prefix='ravanplus-campaign-review-v1:case-preview:'+id+':'+(n+1)+':267:'+track+':';
- const url=origin+'/campaign/index.html?'+new URLSearchParams({track,preview:'1',case:id,session:String(n+1),edition:'267'});
+ const prefix='ravanplus-campaign-review-v1:case-preview:'+id+':'+(n+1)+':'+edition+':'+track+':';
+ const url=origin+'/campaign/index.html?'+new URLSearchParams({track,preview:'1',case:id,session:String(n+1),edition:String(edition)});
  const ev=(fn,...args)=>b.evaluate('('+fn.toString()+')('+args.map(JSON.stringify).join(',')+')');
  // Obtain a clean, versioned pre-choice save. No original player storage is used.
  await ev(()=>sessionStorage.clear());
  await b.call('Page.navigate',{url});await b.waitFor("document.querySelector('#app')?.getAttribute('aria-busy')==='false'");
- const fixture=await ev(async(prefix,id,n,turn,seed,over,history,context,rest)=>{
+ const fixture=await ev(async(prefix,id,n,turn,seed,over,history,context,rest,edition)=>{
    const model=await import('/campaign/model.mjs'),{prepareCampaignCase}=await import('/campaign/case-loader.mjs');const track={AD:'adult',CP:'couples',CH:'child'}[id.slice(0,2)];
    const get=async path=>(await fetch(path)).json();
    const data=await prepareCampaignCase(await get('/campaign-data/'+track+'/'+id+'.json'),name=>get('/campaign/'+name));
    const file=JSON.parse(sessionStorage.getItem(prefix+id))||{letterRead:true,visits:{}};
-   Object.assign(file.visits,history);Object.assign(file,rest);
-   const v=Object.assign(model.makeVisit(file.visits[n-1],seed),file.visits[n]||{},{reviewVersion:267,seed,started:true,complete:false,priorities:['مرور پرونده','گفت‌وگو'],cursor:0,picks:{},repairs:{},copy243:{},intervalSeen:true},context);
+   for(const [i,record] of Object.entries(history)){
+     file.visits[i]={supervisionReviewed:file.visits[i]?.supervisionReviewed,...record};
+   }
+   Object.assign(file,rest);
+   const v=Object.assign(model.makeVisit(file.visits[n-1],seed),file.visits[n]||{},{reviewVersion:edition,seed,started:true,complete:false,priorities:['مرور پرونده','گفت‌وگو'],cursor:0,picks:{},repairs:{},copy243:{},intervalSeen:true},context);
    for(let i=0;i<100;i++){
      const seq=model.sessionForVisit(data.sessions[n],v),src=seq.turns[i];if(!src)throw Error('Turn not reachable '+turn);
      if(src.id===turn){v.cursor=i;break}
@@ -54,9 +58,23 @@ async function runVariant(b,spec,seed,learned){
    }
    file.visits[n]=v;sessionStorage.setItem(prefix+id,JSON.stringify(file));sessionStorage.setItem(prefix+'view',JSON.stringify({screen:'room',id,v:n}));
    return {...file,visits:{...file.visits,[n]:{...v,seed:0}}};
- },prefix,id,n,turn,seed,spec.previousPicks||{},spec.history||{},spec.context||{},spec.file||{});
+ },prefix,id,n,turn,seed,spec.previousPicks||{},spec.history||{},spec.context||{},spec.file||{},edition);
  await b.call('Page.reload');await b.waitFor("document.querySelector('#app')?.getAttribute('aria-busy')==='false'&&!!document.querySelector('.choice-list')");
  await ev(installControls,prefix,id,n);const row=await ev((o,t)=>pilotQA.event(o,t),option,turn);
+ if(spec.prompt)assert.ok(row.prompt?.includes(spec.prompt),turn+' opening: '+row.prompt);
+ if(spec.repair)assert.ok(row.repair?.includes(spec.repair),turn+' repair: '+row.repair);
+ if(spec.repairReply)assert.ok(row.repairReply?.includes(spec.repairReply),turn+' response to repair: '+row.repairReply);
+ // Only the opening of the following appointment is in the month-one review.
+ if(spec.openingOnly){
+   if(spec.reply)assert.ok(row.reaction?.includes(spec.reply),turn+' reaction '+row.reaction);
+   const saved=await ev(()=>pilotQA.visit());
+   await b.call('Page.navigate',{url:origin+'/campaign/index.html'});
+   await b.waitFor("!!document.querySelector('.campaign-arrival')");
+   await b.call('Page.navigate',{url});await b.waitFor("document.querySelector('#app')?.getAttribute('aria-busy')==='false'");
+   const reopened=await ev((prefix,id,n)=>JSON.parse(sessionStorage.getItem(prefix+id)).visits[n],prefix,id,n);
+   assert.deepEqual(reopened,saved);assert.equal(reopened.complete,false);
+   return {inputHash:digest(fixture),seed,...row,nextId:'opening-only',reloaded:true,required:spec.expected||null};
+ }
  // Finish via ordinary controls, including any mandatory in-room repair.
  const finish=await ev(async(id,n,over)=>{
    const {q,buttons,wait,change,event,visit}=pilotQA;
@@ -87,11 +105,15 @@ async function runVariant(b,spec,seed,learned){
  },row.text);
  if(spec.reply)assert.ok(row.reaction?.includes(spec.reply),turn+' reaction '+row.reaction);
  if(spec.feedback)assert.ok(supervision.speech?.includes(spec.feedback)||supervision.panel?.includes(spec.feedback),turn+' supervision');
+ const alternative=spec.reviewAlternative ? await b.evaluate("document.querySelector('.supervisor-review').innerText") : null;
+ if(spec.reviewAlternative)assert.ok(alternative.includes(spec.reviewAlternative),turn+' alternative missing from visible supervision');
  for(const v of (spec.chart||[]))assert.ok(chart.includes(v),turn+' missing chart evidence: '+v);
+ if(spec.repairChart)assert.ok(chart.includes(spec.repairChart),turn+' repair missing from chart');
  for(const v of (spec.absent||[]))assert.ok(!chart.includes(v),turn+' false chart evidence: '+v);
  if(spec.next)assert.equal(finish.next,spec.next);
  return {inputHash:digest(fixture),seed,...row,nextId:finish.next,chartEntries:afterReload.clinicalEntries||[],chartVisible:true,
-   homework:afterReload.homework,caseRecord:afterReload.pilotDisposition267||null,reloaded:true,supervision:supervision.speech,required:spec.expected||null};
+   homework:afterReload.homework,caseRecord:afterReload.pilotDisposition267||null,reloaded:true,supervision:supervision.speech,
+   ...(spec.reviewAlternative?{reviewAlternative:spec.reviewAlternative}:{}),required:spec.expected||null};
 }
 async function testBrowser(){
  const b=await browser(out,{startPath:'/campaign/index.html',readySelector:'.campaign-arrival',timeoutMs:90000,skipMedia:true});

@@ -5,11 +5,12 @@ import {browser} from "../round-234/cdp.mjs";
 // A new isolated therapist begins with an empty clinical history. Only the
 // earlier employment/onboarding is seeded here; round-241 exercises that UI.
 const origin=process.env.REVIEW_ORIGIN || "http://127.0.0.1:5174";
-const output=new URL("./",import.meta.url);
+const edition=Number(process.env.PILOT_EDITION||265);
+const output=new URL(edition===268?"../round-268/":"./",import.meta.url);
 const nextQuestions=["خواندم، سؤال بعدی","رفتن به جمع‌بندی جلسه"];
 async function play(track,count) {
-  const b=await browser(output);
-  const scope="first-month-265",prefix="ravanplus-campaign-review-v1:"+scope+":"+track+":";
+  const b=await browser(output,{startPath:"/campaign/index.html",readySelector:".campaign-arrival",timeoutMs:90000,skipMedia:true});
+  const scope="first-month-"+edition,prefix="ravanplus-campaign-review-v1:"+scope+":"+track+":";
   const get=k=>b.evaluate("JSON.parse(localStorage.getItem("+JSON.stringify(prefix+k)+"))");
   const buttons=()=>b.evaluate("[...document.querySelectorAll('button')].filter(e=>e.getClientRects().length&&!e.disabled).map(e=>e.textContent.trim())");
   const has=selector=>b.evaluate("Boolean(document.querySelector("+JSON.stringify(selector)+"))");
@@ -19,7 +20,7 @@ async function play(track,count) {
   try{
     await b.evaluate("localStorage.setItem('ravanplus-phase-01-prototype',"+JSON.stringify(JSON.stringify({state:{campaignProfileId:scope,campaignTrack:track,readinessCompleted:true,resumeDraft:{fullName:"آزاده آزمون"}}}))+")");
     await b.call("Page.navigate",{url:origin+"/campaign/index.html?track="+track});
-    assert.equal(await b.evaluate("(async()=> (await import('/campaign/model.mjs')).currentReviewVersion)()"),265);
+    assert.equal(await b.evaluate("(async()=> (await import('/campaign/model.mjs')).currentReviewVersion)()"),edition);
     for(let appointment=0;appointment<count;appointment++){
       stage="desk "+appointment;
       await b.waitFor("!!document.querySelector('.therapist-office')");
@@ -116,7 +117,24 @@ async function play(track,count) {
     await b.evaluate("(()=>{const el=document.querySelector('.therapist-office select');el.value='1';el.dispatchEvent(new Event('change'));})()");
     assert.doesNotMatch(await b.evaluate("document.querySelector('.therapist-office').textContent"),/ویرایش هزینهٔ این دیدار/);
     assert.deepEqual(b.errors,[]);
-    return {track,reviewVersion:265,messages,appointments:results,turns:results.reduce((sum,r)=>sum+r.turns,0),previewed,repairs,ledgerEditSurvivedReload:true,monthlyReviewSealed:true,week5Reached:true};
+    const openings=[];
+    if(edition===268 && track==="adult"){
+      for(const [id,n] of Object.entries({"AD-01":5,"AD-02":4,"AD-03":3,"AD-04":2,"AD-05":2})){
+        const file=await get(id);
+        const prev=file.visits[n-2];
+        assert.ok(prev.complete&&prev.supervisionReviewed);
+        const key="ravanplus-campaign-review-v1:case-preview:"+id+":"+n+":"+edition+":adult:";
+        await b.evaluate("sessionStorage.setItem("+JSON.stringify(key+id)+","+JSON.stringify(JSON.stringify(file))+")");
+        await b.call("Page.navigate",{url:origin+"/campaign/index.html?preview=1&edition=268&track=adult&case="+id+"&session="+n});
+        await b.waitFor("document.querySelectorAll('.checks input').length>=2");
+        await b.evaluate("[...document.querySelectorAll('.checks input')].slice(0,2).forEach(e=>e.click())");
+        await b.click("ورود به اتاق جلسه");await b.waitFor("!!document.querySelector('.choice-list')");
+        const captured=await b.evaluate("({prompt:document.querySelector('.scene-speech').innerText,options:[...document.querySelectorAll('.choice-list button.choice')].map(b=>b.getAttribute('aria-label')||b.textContent),visit:JSON.parse(sessionStorage.getItem("+JSON.stringify(key+id)+")).visits["+(n-1)+"]})");
+        assert.ok(captured.prompt.trim()&&captured.options.length>1);assert.deepEqual(captured.visit.picks,{});
+        openings.push({caseId:id,session:n,priorHomework:prev.homework,priorClinicalEntries:prev.clinicalEntries,...captured});
+      }
+    }
+    return {track,reviewVersion:edition,messages,appointments:results,turns:results.reduce((sum,r)=>sum+r.turns,0),previewed,repairs,ledgerEditSurvivedReload:true,monthlyReviewSealed:true,week5Reached:true,openings};
   }catch(e){throw Error(track+" "+stage+" ("+results.length+" visits): "+e.message,{cause:e});}
   finally{await b.close();}
 }

@@ -1,5 +1,9 @@
 # RavanPlusGame project rules
 
+## Review 268 collaboration — Mohsen, 2026-12-13
+
+- Mohsen explicitly selected the existing public `Mohsen-shabani1995/RavanPlusGame` repository for the publicly visible 268 review branch. Keep this review on its own branch. Mahdiar's confirmed collaborator account is `MahdiarMansouri` and requires write access. This decision covers the repository's current visibility and this review delivery.
+
 ## GitHub synchronization — Mohsen, 2026-11-16
 
 - Keep this project in a private GitHub repository. After each coherent change made in this workspace, review the diff, run relevant checks, commit and push before ending the task. Report any authentication, connectivity or push failure explicitly; never claim synchronization without verification.

@@ -1,0 +1,1432 @@
+[
+  {
+    "turn": "AD-02-S01-T01",
+    "option": "C",
+    "name": "base",
+    "expected": "تطبیق با مصاحبهٔ ۲۶۷",
+    "reply": "دوست داشتم بدونم این حرف‌ها چه‌جوری توی",
+    "feedback": "آرش پرسید چه چیزی ثبت می‌شود. این",
+    "chart": [
+      "آرش دربارهٔ ثبت گفت‌وگو پرسید. پس از"
+    ],
+    "next": "AD-02-S01-T02"
+  },
+  {
+    "turn": "AD-02-S01-T02",
+    "option": "A",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "قبل از زنگ از جام بلند می‌شدم",
+    "feedback": "صبح امروز را با قبل مقایسه کردی.",
+    "chart": [],
+    "next": "AD-02-S01-T03"
+  },
+  {
+    "turn": "AD-02-S01-T02",
+    "option": "archive255-B",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "قرار بود برنامه رو برای همکارم بفرستم.",
+    "feedback": "از کار عقب‌مانده پرسیدی و آرش از",
+    "chart": [],
+    "next": "AD-02-S01-T03"
+  },
+  {
+    "turn": "AD-02-S01-T02",
+    "option": "added259-1",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "فایل برنامه جلوم باز بود و همکارم",
+    "feedback": "آرش توانست لحظه‌ای را که به صفحه",
+    "chart": [
+      "آرش نمونهٔ ناتوانی در شروع فایل برنامه"
+    ],
+    "next": "AD-02-S01-T03"
+  },
+  {
+    "turn": "AD-02-S01-T09",
+    "option": "A",
+    "name": "base",
+    "expected": "text",
+    "reply": "اشتهام کمتره، وزنم رو اندازه نگرفتم. داروی",
+    "feedback": "تغییر اشتها گزارش شده، اما وزن و",
+    "chart": [],
+    "next": "AD-02-S01-T10"
+  },
+  {
+    "turn": "AD-02-S01-T09",
+    "option": "B",
+    "name": "base",
+    "expected": "reviewAlternative",
+    "reply": "نمی‌تونم مطمئن باشم. فقط می‌بینم کمتر غذا",
+    "feedback": "تغییر اشتها گزارش شده، اما وزن و",
+    "chart": [],
+    "next": "AD-02-S01-T10"
+  },
+  {
+    "turn": "AD-02-S01-T09",
+    "option": "added259-1",
+    "name": "base",
+    "expected": "reviewAlternative",
+    "reply": "پس خستگی و غذا نخوردنم رو دیگه",
+    "feedback": "از یک نشانه به تشخیص رسیدی. سیر،",
+    "chart": [],
+    "next": "AD-02-S01-T10"
+  },
+  {
+    "turn": "AD-02-S01-T14",
+    "option": "agree-258",
+    "name": "base",
+    "expected": "text",
+    "reply": "این شدنیه. یک روزش رو می‌نویسم؛ اگر",
+    "feedback": "تمرین اولین دیدار باید شدنی و اختیاری",
+    "chart": [
+      "آرش پذیرفت یک روز زمان بیداری و"
+    ],
+    "next": "AD-02-S01-T15"
+  },
+  {
+    "turn": "AD-02-S01-T14",
+    "option": "decline-258",
+    "name": "base",
+    "expected": "reviewAlternative",
+    "reply": "با این خستگی بعید می‌دونم، دوست ندارم",
+    "feedback": "تمرین اولین دیدار باید شدنی و اختیاری",
+    "chart": [
+      "آرش پیشنهاد مطرح‌شده را برای این فاصله"
+    ],
+    "next": "AD-02-S01-T15"
+  },
+  {
+    "turn": "AD-02-S01-T14",
+    "option": "added259-1",
+    "name": "base",
+    "expected": "reviewAlternative",
+    "reply": "سر کار هم همین رو می‌شنوم. کسی",
+    "feedback": "کم‌اهمیت جلوه‌دادن تجربه، امکانِ شنیدن اثر واقعی",
+    "chart": [],
+    "next": "AD-02-S01-T15"
+  },
+  {
+    "turn": "AD-02-S01-T15",
+    "option": "A",
+    "name": "base",
+    "expected": "feedback, chartEntry",
+    "reply": "اینم مهمه که کنار خانمم گاهی هنوز",
+    "feedback": "از آرش خواستی جمع‌بندی را اصلاح کند.",
+    "chart": [
+      "آرش در کنار دلتنگی برای پدر و"
+    ],
+    "next": "note"
+  },
+  {
+    "turn": "AD-02-S02-T01",
+    "option": "A",
+    "name": "base",
+    "expected": "text, reply, feedback",
+    "reply": "صبح اول رفتم سمت پنجره. صبح بعد",
+    "feedback": "تفاوت را از خودش پرسیدی. از رفتن",
+    "chart": [],
+    "next": "AD-02-S02-T02"
+  },
+  {
+    "turn": "AD-02-S02-T01",
+    "option": "B",
+    "name": "base",
+    "expected": "reviewAlternative",
+    "reply": "ساعتش تقریباً یکی بود. چیزی که برام",
+    "feedback": "با شنیدن تجربهٔ هفته شروع کن. عددِ",
+    "chart": [],
+    "next": "AD-02-S02-T02"
+  },
+  {
+    "turn": "AD-02-S02-T01",
+    "option": "added259-1",
+    "name": "base",
+    "expected": "text, reply, feedback, reviewAlternative",
+    "reply": "اگه فقط اون یکی رو بنویسید، معلوم",
+    "feedback": "یک صبح را نمایندهٔ تمام هفته گرفتی.",
+    "chart": [],
+    "next": "AD-02-S02-T02"
+  },
+  {
+    "turn": "AD-02-S02-T06",
+    "option": "A",
+    "name": "base",
+    "expected": "text",
+    "reply": "یه کم خیالم راحت می‌شه، چون ایمیل",
+    "feedback": "به کارکرد رفتار در همان موقعیت نگاه",
+    "chart": [],
+    "next": "AD-02-S02-T07"
+  },
+  {
+    "turn": "AD-02-S02-T06",
+    "option": "B",
+    "name": "base",
+    "expected": "reviewAlternative",
+    "reply": "نه، اون هم کارمه. مسئله اینه کی",
+    "feedback": "به کارکرد رفتار در همان موقعیت نگاه",
+    "chart": [],
+    "next": "AD-02-S02-T07"
+  },
+  {
+    "turn": "AD-02-S02-T06",
+    "option": "added259-0",
+    "name": "base",
+    "expected": "reviewAlternative",
+    "reply": "نه. وقتی کار جواب کوتاه داره راحت‌تر",
+    "feedback": "برداشت درمانگر در این انتخاب جای شاهد",
+    "chart": [],
+    "next": "AD-02-S02-T07"
+  },
+  {
+    "turn": "AD-02-S02-T07",
+    "option": "A",
+    "name": "base",
+    "expected": "text, reply, feedback",
+    "reply": "یه بار کنار خانمم نشستم. اولش اصلاً",
+    "feedback": "یک تجربه خواستی؛ آرش خودش نشستن کنار",
+    "chart": [],
+    "next": "AD-02-S02-T08"
+  },
+  {
+    "turn": "AD-02-S02-T07",
+    "option": "B",
+    "name": "base",
+    "expected": "reviewAlternative",
+    "reply": "فشار که زیاد می‌شه معمولاً بیشتر عقب",
+    "feedback": "با نمونهٔ واقعی آرش امکان تغییر بعد",
+    "chart": [],
+    "next": "AD-02-S02-T08"
+  },
+  {
+    "turn": "AD-02-S02-T07",
+    "option": "archive255-B",
+    "name": "base",
+    "expected": "reviewAlternative",
+    "reply": "منتظر موندن هم همیشه کمکم نکرده. بعضی",
+    "feedback": "برداشت درمانگر در این انتخاب جای شاهد",
+    "chart": [],
+    "next": "AD-02-S02-T08"
+  },
+  {
+    "turn": "AD-02-S02-T07",
+    "option": "added259-0",
+    "name": "base",
+    "expected": "reviewAlternative",
+    "reply": "این یعنی وقتی توانم کمه باز خودمو",
+    "feedback": "پیشنهاد را پیش از شنیدن آمادگی و",
+    "chart": [],
+    "next": "AD-02-S02-T08"
+  },
+  {
+    "turn": "AD-02-S02-T11",
+    "option": "A",
+    "name": "base",
+    "expected": "chartEntry",
+    "reply": "نه، اون صبح و الان چنین فکری",
+    "feedback": "بازگشت همان عبارت در یک موقعیت متفاوت",
+    "chart": [
+      "در پاسخ به پرسش مستقیم، آرش فکر"
+    ],
+    "next": "AD-02-S02-T12",
+    "absent": [
+      "گفت با تأخیر به شرکت رفته است"
+    ]
+  },
+  {
+    "turn": "AD-02-S02-T12",
+    "option": "A",
+    "name": "base",
+    "expected": "text, feedback, chartEntry",
+    "reply": "همون لحظه‌ای که هنوز شروع نکردم ولی",
+    "feedback": "موضوع دیدار بعد را از خودش پرسیدی.",
+    "chart": [
+      "آرش خواست در دیدار بعد لحظهٔ پیش"
+    ],
+    "next": "note"
+  },
+  {
+    "turn": "AD-02-S02-T12",
+    "option": "B",
+    "name": "base",
+    "expected": "reviewAlternative",
+    "reply": "پس اگه هفتهٔ بدی باشه گفتنش برام",
+    "feedback": "در جمع‌بندی، روز سخت هم دادهٔ مفید",
+    "chart": [],
+    "next": "note"
+  },
+  {
+    "turn": "AD-02-S02-T12",
+    "option": "added259-0",
+    "name": "base",
+    "expected": "reviewAlternative",
+    "reply": "نمی‌تونم این قول رو بدم. الان فقط",
+    "feedback": "تضمینِ نتیجه پشتوانه ندارد. آنچه اکنون می‌دانید",
+    "chart": [],
+    "next": "note"
+  },
+  {
+    "turn": "AD-02-S03-T01",
+    "option": "A",
+    "name": "base",
+    "expected": "text, reply, feedback",
+    "reply": "از روزی که تا شب طول کشید.",
+    "feedback": "انتخاب روز را به آرش دادی. از",
+    "chart": [],
+    "next": "AD-02-S03-T02"
+  },
+  {
+    "turn": "AD-02-S03-T01",
+    "option": "B",
+    "name": "base",
+    "expected": "reviewAlternative",
+    "reply": "می‌ترسم نفهمم روز دیگه چرا از دستم",
+    "feedback": "روزهای متفاوت را کنار هم بشنو تا",
+    "chart": [],
+    "next": "AD-02-S03-T02"
+  },
+  {
+    "turn": "AD-02-S03-T01",
+    "option": "added259-1",
+    "name": "base",
+    "expected": "reviewAlternative",
+    "reply": "آره. اینکه یک روز کارم رسید دلیل",
+    "feedback": "برداشت درمانگر در این انتخاب جای شاهد",
+    "chart": [],
+    "next": "AD-02-S03-T02"
+  },
+  {
+    "turn": "AD-02-S03-T01",
+    "option": "A",
+    "name": "focus-agreed",
+    "expected": "text, feedback",
+    "reply": "همون اولِ کار. خودم رو با همکارم",
+    "feedback": "موضوعی را که خود آرش انتخاب کرده",
+    "chart": [],
+    "next": "AD-02-S03-T02",
+    "context": {
+      "arashStartingMoment268": true
+    },
+    "history": {
+      "1": {
+        "complete": true,
+        "supervisionReviewed": true,
+        "reviewVersion": 267,
+        "picks": {
+          "AD-02-S02-T12": "A"
+        }
+      }
+    }
+  },
+  {
+    "turn": "AD-02-S03-T01",
+    "option": "B",
+    "name": "focus-agreed",
+    "expected": "reviewAlternative",
+    "reply": "می‌ترسم نفهمم روز دیگه چرا از دستم",
+    "feedback": "روزهای متفاوت را کنار هم بشنو تا",
+    "chart": [],
+    "next": "AD-02-S03-T02",
+    "context": {
+      "arashStartingMoment268": true
+    },
+    "history": {
+      "1": {
+        "complete": true,
+        "supervisionReviewed": true,
+        "reviewVersion": 267,
+        "picks": {
+          "AD-02-S02-T12": "A"
+        }
+      }
+    }
+  },
+  {
+    "turn": "AD-02-S03-T01",
+    "option": "added259-1",
+    "name": "focus-agreed",
+    "expected": "reviewAlternative",
+    "reply": "آره. اینکه یک روز کارم رسید دلیل",
+    "feedback": "برداشت درمانگر در این انتخاب جای شاهد",
+    "chart": [],
+    "next": "AD-02-S03-T02",
+    "context": {
+      "arashStartingMoment268": true
+    },
+    "history": {
+      "1": {
+        "complete": true,
+        "supervisionReviewed": true,
+        "reviewVersion": 267,
+        "picks": {
+          "AD-02-S02-T12": "A"
+        }
+      }
+    }
+  },
+  {
+    "turn": "AD-02-S03-T02",
+    "option": "A",
+    "name": "base",
+    "expected": "chartEntry",
+    "reply": "خانمم یه چیزی می‌گه و من مجبور",
+    "feedback": "احساس همراهی و کارکرد شغلی دو تجربهٔ",
+    "chart": [
+      "آرش گفت گاهی سر میز خانه ذهنش"
+    ],
+    "next": "AD-02-S03-T03",
+    "absent": [
+      "نگرانی دربارهٔ پاسخ ندادن به مشتری"
+    ]
+  },
+  {
+    "turn": "AD-02-S03-T02",
+    "option": "A",
+    "name": "tea-done",
+    "expected": "chartEntry",
+    "reply": "حرف زیادی نزدیم. همین که نشست و",
+    "feedback": "احساس همراهی و کارکرد شغلی دو تجربهٔ",
+    "chart": [
+      "آرش گفت یک عصر با همسرش چای"
+    ],
+    "next": "AD-02-S03-T03",
+    "context": {
+      "priorEvidence": {
+        "turn": "AD-02-S02-T10",
+        "pick": "agree-258",
+        "text": "آرش پذیرفت یک عصر بعد از کار در صورت امکان چند دقیقه کنار همسرش چای بخورد و به تجربه‌اش توجه کند."
+      },
+      "interval": "done",
+      "priorAgreement": "آرش پذیرفت یک عصر بعد از کار در صورت امکان چند دقیقه کنار همسرش چای بخورد و به تجربه‌اش توجه کند."
+    },
+    "absent": [
+      "نگرانی دربارهٔ پاسخ ندادن به مشتری"
+    ]
+  },
+  {
+    "turn": "AD-02-S03-T02",
+    "option": "A",
+    "name": "tea-partial",
+    "expected": "chartEntry",
+    "reply": "تازه لیوان‌هامون رو گذاشته بودیم روی میز.",
+    "feedback": "احساس همراهی و کارکرد شغلی دو تجربهٔ",
+    "chart": [
+      "آرش گفت چای ریختند و تماس شرکت"
+    ],
+    "next": "AD-02-S03-T03",
+    "context": {
+      "priorEvidence": {
+        "turn": "AD-02-S02-T10",
+        "pick": "agree-258",
+        "text": "آرش پذیرفت یک عصر بعد از کار در صورت امکان چند دقیقه کنار همسرش چای بخورد و به تجربه‌اش توجه کند."
+      },
+      "interval": "partial",
+      "priorAgreement": "آرش پذیرفت یک عصر بعد از کار در صورت امکان چند دقیقه کنار همسرش چای بخورد و به تجربه‌اش توجه کند."
+    },
+    "absent": [
+      "نگرانی دربارهٔ پاسخ ندادن به مشتری"
+    ]
+  },
+  {
+    "turn": "AD-02-S03-T02",
+    "option": "A",
+    "name": "tea-barrier",
+    "expected": "chartEntry",
+    "reply": "آره. مشکل این دفعه نخواستن نبود؛ واقعاً",
+    "feedback": "احساس همراهی و کارکرد شغلی دو تجربهٔ",
+    "chart": [
+      "آرش گفت زمان شیفت‌ها جور نشد و"
+    ],
+    "next": "AD-02-S03-T03",
+    "context": {
+      "priorEvidence": {
+        "turn": "AD-02-S02-T10",
+        "pick": "agree-258",
+        "text": "آرش پذیرفت یک عصر بعد از کار در صورت امکان چند دقیقه کنار همسرش چای بخورد و به تجربه‌اش توجه کند."
+      },
+      "interval": "barrier",
+      "priorAgreement": "آرش پذیرفت یک عصر بعد از کار در صورت امکان چند دقیقه کنار همسرش چای بخورد و به تجربه‌اش توجه کند."
+    },
+    "absent": [
+      "نگرانی دربارهٔ پاسخ ندادن به مشتری"
+    ]
+  },
+  {
+    "turn": "AD-02-S03-T02",
+    "option": "A",
+    "name": "tea-declined",
+    "expected": "chartEntry",
+    "reply": "یه گزارش بود که نمی‌خواستم به مدیر",
+    "feedback": "احساس همراهی و کارکرد شغلی دو تجربهٔ",
+    "chart": [
+      "آرش گفت این هفته چای دونفره را"
+    ],
+    "next": "AD-02-S03-T03",
+    "context": {
+      "priorEvidence": {
+        "turn": "AD-02-S02-T10",
+        "pick": "agree-258",
+        "text": "آرش پذیرفت یک عصر بعد از کار در صورت امکان چند دقیقه کنار همسرش چای بخورد و به تجربه‌اش توجه کند."
+      },
+      "interval": "declined",
+      "priorAgreement": "آرش پذیرفت یک عصر بعد از کار در صورت امکان چند دقیقه کنار همسرش چای بخورد و به تجربه‌اش توجه کند."
+    },
+    "absent": [
+      "نگرانی دربارهٔ پاسخ ندادن به مشتری"
+    ]
+  },
+  {
+    "turn": "AD-02-S03-T02",
+    "option": "A",
+    "name": "tea-unknown",
+    "expected": "chartEntry",
+    "reply": "ازم پرسید چای می‌خوری و من دفعهٔ",
+    "feedback": "احساس همراهی و کارکرد شغلی دو تجربهٔ",
+    "chart": [
+      "آرش مدت کنار هم بودن را به"
+    ],
+    "next": "AD-02-S03-T03",
+    "context": {
+      "priorEvidence": {
+        "turn": "AD-02-S02-T10",
+        "pick": "agree-258",
+        "text": "آرش پذیرفت یک عصر بعد از کار در صورت امکان چند دقیقه کنار همسرش چای بخورد و به تجربه‌اش توجه کند."
+      },
+      "interval": "unknown",
+      "priorAgreement": "آرش پذیرفت یک عصر بعد از کار در صورت امکان چند دقیقه کنار همسرش چای بخورد و به تجربه‌اش توجه کند."
+    },
+    "absent": [
+      "نگرانی دربارهٔ پاسخ ندادن به مشتری"
+    ]
+  },
+  {
+    "turn": "AD-02-S03-T05",
+    "option": "A",
+    "name": "base",
+    "expected": "text",
+    "reply": "به اون نمی‌گفتم بی‌عرضه. می‌گفتم معلومه کجای",
+    "feedback": "با نمونهٔ آشنا برداشت منعطف بساز. جملهٔ",
+    "chart": [],
+    "next": "AD-02-S03-T06"
+  },
+  {
+    "turn": "AD-02-S03-T05",
+    "option": "B",
+    "name": "base",
+    "expected": "reviewAlternative",
+    "reply": "وقتی باورم نمی‌شه این حرف شبیه شعار",
+    "feedback": "با نمونهٔ آشنا برداشت منعطف بساز. جملهٔ",
+    "chart": [],
+    "next": "AD-02-S03-T06"
+  },
+  {
+    "turn": "AD-02-S03-T05",
+    "option": "added259-0",
+    "name": "base",
+    "expected": "reviewAlternative",
+    "reply": "بعضی کارها تا آخر وقت تموم نمی‌شن.",
+    "feedback": "راه‌حل از بیرون تعیین شد؛ اول موانع،",
+    "chart": [],
+    "next": "AD-02-S03-T06"
+  },
+  {
+    "turn": "AD-02-S03-T06",
+    "option": "C",
+    "name": "base",
+    "expected": "text, reply, feedback",
+    "reply": "انگار اگه بخندم یادم رفته چی رو",
+    "feedback": "پرسشت کنار هم بودن را به نگرانی",
+    "chart": [],
+    "next": "AD-02-S03-T07"
+  },
+  {
+    "turn": "AD-02-S03-T11",
+    "option": "A",
+    "name": "base",
+    "expected": "text",
+    "reply": "صبح‌ها. روزی که خوابم می‌پره دیرتر به",
+    "feedback": "گزارش نظر پزشک را به خود آرش",
+    "chart": [
+      "به روایت آرش، پزشک شرکت فعلاً نگرانی"
+    ],
+    "next": "AD-02-S03-T12"
+  },
+  {
+    "turn": "AD-02-S03-T11",
+    "option": "B",
+    "name": "base",
+    "expected": "reviewAlternative",
+    "reply": "پزشک گفت فعلاً چیزی ندیده؛ نگفت علت",
+    "feedback": "گزارش نظر پزشک را به خود آرش",
+    "chart": [],
+    "next": "AD-02-S03-T12"
+  },
+  {
+    "turn": "AD-02-S03-T12",
+    "option": "A",
+    "name": "base",
+    "expected": "text, feedback, chartEntry",
+    "reply": "آره، همین رو می‌خوام بشناسم. برای امروز",
+    "feedback": "یک نمونه برای مرور پیشنهاد کردی و",
+    "chart": [
+      "آرش مایل بود دفعهٔ بعد نمونه‌ای از"
+    ],
+    "next": "note"
+  },
+  {
+    "turn": "AD-02-S03-T12",
+    "option": "B",
+    "name": "base",
+    "expected": "text, feedback, reviewAlternative, closingLine265",
+    "reply": "نه، تازه دارم می‌فهمم کجا گیر می‌کنم.",
+    "feedback": "از شناختن یک موقعیت نتیجه گرفتی که",
+    "chart": [],
+    "next": "note"
+  },
+  {
+    "turn": "AD-02-S03-T12",
+    "option": "added259-0",
+    "name": "base",
+    "expected": "feedback, reviewAlternative, closingLine265",
+    "reply": "بعضی وقت‌ها برای کار می‌رم. این دفعه",
+    "feedback": "انبار رفتن را در همهٔ موقعیت‌ها یک",
+    "chart": [],
+    "next": "note"
+  },
+  {
+    "turn": "AD-02-S03-T12",
+    "option": "added259-1",
+    "name": "base",
+    "expected": "feedback, closingLine265",
+    "reply": "وقتی برمی‌گردم، بتونم یه جواب واقعی دربارهٔ",
+    "feedback": "از خودش پرسیدی چه چیزی ارزش پیگیری",
+    "chart": [],
+    "next": "note"
+  },
+  {
+    "turn": "AD-03-S01-T01",
+    "option": "B",
+    "name": "base",
+    "expected": "تطبیق با مصاحبهٔ ۲۶۷",
+    "reply": "ساعتش رو می‌تونم بگم، ولی مسئله‌م اینه",
+    "feedback": "از شنیدهٔ منشی مستقیم به ساعت رسیدی.",
+    "chart": [],
+    "next": "AD-03-S01-T02"
+  },
+  {
+    "turn": "AD-03-S01-T01",
+    "option": "D",
+    "name": "base",
+    "expected": "تطبیق با مصاحبهٔ ۲۶۷",
+    "reply": "اگه باید همین اول خودم اسمش رو",
+    "feedback": "گفتی وقت محدود است و خواستی همین",
+    "chart": [],
+    "next": "AD-03-S01-T02"
+  },
+  {
+    "turn": "AD-03-S01-T02",
+    "option": "A",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "یادم بود قفل رو کشیدم، ولی گفتم",
+    "feedback": "از فکرِ پیش از برگشتن پرسیدی. رها",
+    "chart": [],
+    "next": "AD-03-S01-T03"
+  },
+  {
+    "turn": "AD-03-S01-T02",
+    "option": "B",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "اون روز چند بار شد. فقط تعدادش",
+    "feedback": "تعداد برگشتن‌ها را پرسیدی و رها گفت",
+    "chart": [],
+    "next": "AD-03-S01-T03"
+  },
+  {
+    "turn": "AD-03-S01-T02",
+    "option": "C",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "من هنوز نگفتم چرا برگشتم و چه",
+    "feedback": "از یک بار برگشتن به تشخیص رسیدی.",
+    "chart": [],
+    "next": "AD-03-S01-T03"
+  },
+  {
+    "turn": "AD-03-S01-T02",
+    "option": "D",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "خودمم می‌دونم ساده به نظر میاد. گفتنش",
+    "feedback": "سادگی قفل را ملاک گرفتی. رها گفت",
+    "chart": [],
+    "next": "AD-03-S01-T03"
+  },
+  {
+    "turn": "AD-03-S01-T03",
+    "option": "A",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "توی کار می‌فهمم چی رو دارم بررسی",
+    "feedback": "دقت در کار را با لحظهٔ کنار",
+    "chart": [],
+    "next": "AD-03-S01-T04"
+  },
+  {
+    "turn": "AD-03-S01-T03",
+    "option": "B",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "می‌دونم قصدتون کمک کردنه، ولی همین خجالت",
+    "feedback": "با گفتن اینکه خجالت لازم نیست خواستی",
+    "chart": [],
+    "next": "AD-03-S01-T04"
+  },
+  {
+    "turn": "AD-03-S01-T03",
+    "option": "C",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "نمی‌دونم بقیه چند بار برمی‌گردن. اون روز",
+    "feedback": "تجربهٔ رها را با تعداد برگشتن‌های دیگران",
+    "chart": [],
+    "next": "AD-03-S01-T04"
+  },
+  {
+    "turn": "AD-03-S01-T03",
+    "option": "D",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "برای همینه که تا حالا به کسی",
+    "feedback": "از دقت شغلی انتظار داشتی بتواند جلوی",
+    "chart": [],
+    "next": "AD-03-S01-T04"
+  },
+  {
+    "turn": "AD-03-S01-T04",
+    "option": "A",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "کارش رو خودم کرده بودم. هم ناراحت",
+    "feedback": "معنای از دست دادن ارائه را پرسیدی",
+    "chart": [],
+    "next": "AD-03-S01-T05"
+  },
+  {
+    "turn": "AD-03-S01-T04",
+    "option": "B",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "گفت روی من حساب کرده بوده. بیشتر",
+    "feedback": "از حرف مدیر پرسیدی. رها حرف او",
+    "chart": [],
+    "next": "AD-03-S01-T05"
+  },
+  {
+    "turn": "AD-03-S01-T04",
+    "option": "C",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "ارائهٔ بعدی هم اگه دوباره نتونم راه",
+    "feedback": "جبران ارائه را پیش کشیدی و خواستی",
+    "chart": [],
+    "next": "AD-03-S01-T05"
+  },
+  {
+    "turn": "AD-03-S01-T04",
+    "option": "D",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "از فکر اون که خبر ندارم. خودم",
+    "feedback": "دربارهٔ تصمیم مدیر حدس زدی. رها گفت",
+    "chart": [],
+    "next": "AD-03-S01-T05"
+  },
+  {
+    "turn": "AD-03-S01-T05",
+    "option": "A",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "گاهی از قفل یا از اجاق عکس",
+    "feedback": "مرزِ تعریف کردن را به رها سپردی",
+    "chart": [],
+    "next": "AD-03-S01-T06"
+  },
+  {
+    "turn": "AD-03-S01-T05",
+    "option": "B",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "یه چیزی برای اطمینان با خودم نگه",
+    "feedback": "اسم کار را سریع خواستی. رها کارکردش",
+    "chart": [],
+    "next": "AD-03-S01-T06"
+  },
+  {
+    "turn": "AD-03-S01-T05",
+    "option": "C",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "ترجیح می‌دم اول خودم بگم. وقتی حدس",
+    "feedback": "عکس گرفتن را حدس زدی و رها",
+    "chart": [],
+    "next": "AD-03-S01-T06"
+  },
+  {
+    "turn": "AD-03-S01-T05",
+    "option": "D",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "نه. از این می‌ترسیدم که فکر کنین",
+    "feedback": "شرم را به احتمال آسیب به دیگران",
+    "chart": [],
+    "next": "AD-03-S01-T06"
+  },
+  {
+    "turn": "AD-03-S01-T07",
+    "option": "A",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "خبر تازه‌ای نیست. دوباره می‌پرسم نکنه دفعهٔ",
+    "feedback": "پرسیدی پس از کشیدن دستگیره چه چیز",
+    "chart": [],
+    "next": "AD-03-S01-T08"
+  },
+  {
+    "turn": "AD-03-S01-T07",
+    "option": "B",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "فهمیدنش یه چیزه؛ همون لحظه که شک",
+    "feedback": "پس از شنیدن کوتاه بودن آرامش خواستی",
+    "chart": [],
+    "next": "AD-03-S01-T08"
+  },
+  {
+    "turn": "AD-03-S01-T07",
+    "option": "C",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "برای همین کمک می‌خوام. دوست دارم بفهمم",
+    "feedback": "از فهمیدنِ کوتاه بودن آرامش انتظار توقف",
+    "chart": [],
+    "next": "AD-03-S01-T08"
+  },
+  {
+    "turn": "AD-03-S01-T07",
+    "option": "D",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "هر بار هم که محکم‌تر امتحان کردم",
+    "feedback": "محکم‌تر کشیدن دستگیره را پیشنهاد دادی. رها",
+    "chart": [],
+    "next": "AD-03-S01-T08"
+  },
+  {
+    "turn": "AD-03-S01-T08",
+    "option": "A",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "کم‌کم بیشتر شد. چند ماه اخیر دیر",
+    "feedback": "تغییرِ نسبت به قبل را پرسیدی و",
+    "chart": [],
+    "next": "AD-03-S01-T09"
+  },
+  {
+    "turn": "AD-03-S01-T08",
+    "option": "B",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "چند ماهه بدتر شده. ولی اولین بار",
+    "feedback": "بازه را به ماه‌های اخیر محدود کردی.",
+    "chart": [],
+    "next": "AD-03-S01-T09"
+  },
+  {
+    "turn": "AD-03-S01-T08",
+    "option": "C",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "تعدادش هر روز یکی نیست. برام مهمه",
+    "feedback": "تعداد امروز را جای سیر تغییر گذاشتی.",
+    "chart": [],
+    "next": "AD-03-S01-T09"
+  },
+  {
+    "turn": "AD-03-S01-T08",
+    "option": "D",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "روزهای شلوغ سخت‌تره، ولی نمی‌تونم بگم کارم",
+    "feedback": "فشار کار را علت قطعی دانستی. رها",
+    "chart": [],
+    "next": "AD-03-S01-T09"
+  },
+  {
+    "turn": "AD-03-S01-T09",
+    "option": "A",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "گاهی ازش می‌پرسم اون هم یادشه که",
+    "feedback": "از گفت‌وگو با خواهرش پرسیدی. رها گفت",
+    "chart": [],
+    "next": "AD-03-S01-T10"
+  },
+  {
+    "turn": "AD-03-S01-T09",
+    "option": "B",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "عدد ثابتی نداره. چیزی که می‌خوام ازش",
+    "feedback": "فقط تعداد تماس خواستی. رها گفت تعداد",
+    "chart": [],
+    "next": "AD-03-S01-T10"
+  },
+  {
+    "turn": "AD-03-S01-T09",
+    "option": "C",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "اول دلم می‌خواد بفهمم چطور کمکش رو",
+    "feedback": "پیشنهاد کردی خواهرش جواب ندهد و رها",
+    "chart": [],
+    "next": "AD-03-S01-T10"
+  },
+  {
+    "turn": "AD-03-S01-T09",
+    "option": "D",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "این کارو گاهی می‌کنم؛ مسئله اینه که",
+    "feedback": "پیشنهاد دادی خواهرش به جایش مطمئن شود.",
+    "chart": [],
+    "next": "AD-03-S01-T10"
+  },
+  {
+    "turn": "AD-03-S01-T10",
+    "option": "A",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "الان شک دارم که اصلاً لازم بوده",
+    "feedback": "زمان آرامش را با لحظهٔ کنار در",
+    "chart": [],
+    "next": "AD-03-S01-T11"
+  },
+  {
+    "turn": "AD-03-S01-T10",
+    "option": "B",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "الان آره، ولی همون لحظه بدنم انگار",
+    "feedback": "احتمال خطر را پرسیدی و رها فرقِ",
+    "chart": [],
+    "next": "AD-03-S01-T11"
+  },
+  {
+    "turn": "AD-03-S01-T10",
+    "option": "C",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "کاش همین که می‌دونستم کافی بود. دوباره",
+    "feedback": "یادآوریِ بسته بودن در را برای حل",
+    "chart": [],
+    "next": "AD-03-S01-T11"
+  },
+  {
+    "turn": "AD-03-S01-T10",
+    "option": "D",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "وقتی این رو می‌پرسید حس می‌کنم باید",
+    "feedback": "امن بودن خانه را به یقین کامل",
+    "chart": [],
+    "next": "AD-03-S01-T11"
+  },
+  {
+    "turn": "AD-03-S01-T11",
+    "option": "A",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "یه وقت‌ها عصر هم قهوه می‌خورم. بعد",
+    "feedback": "زمان قهوه و فکرهای شبانه را پرسیدی.",
+    "chart": [],
+    "next": "AD-03-S01-T12"
+  },
+  {
+    "turn": "AD-03-S01-T11",
+    "option": "B",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "روزش فرق می‌کنه. روزهایی که عقبم بیشتر",
+    "feedback": "تعداد فنجان‌ها را پرسیدی و شنیدی روزهای",
+    "chart": [],
+    "next": "AD-03-S01-T12"
+  },
+  {
+    "turn": "AD-03-S01-T11",
+    "option": "C",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "کم‌خوابی و قهوه بی‌تأثیر نیست، ولی وقتی",
+    "feedback": "دلشوره را به قهوه نسبت دادی. رها",
+    "chart": [],
+    "next": "AD-03-S01-T12"
+  },
+  {
+    "turn": "AD-03-S01-T11",
+    "option": "D",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "دوست دارم درباره‌ش حرف بزنم؛ نمی‌خوام اون",
+    "feedback": "ادامهٔ گفت‌وگو را به کنار گذاشتن قهوه",
+    "chart": [],
+    "next": "AD-03-S01-T12"
+  },
+  {
+    "turn": "AD-03-S01-T12",
+    "option": "A",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "این شدت برام تازه‌ست. قبلاً از کارم",
+    "feedback": "از تازگی و اثر ناامیدی پرسیدی. رها",
+    "chart": [],
+    "next": "AD-03-S01-T13"
+  },
+  {
+    "turn": "AD-03-S01-T12",
+    "option": "B",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "نه، این اولین باره میام پیش روان‌شناس.",
+    "feedback": "از سابقهٔ کمک‌گرفتن پرسیدی. رها گفت اولین",
+    "chart": [],
+    "next": "AD-03-S01-T13"
+  },
+  {
+    "turn": "AD-03-S01-T12",
+    "option": "C",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "هنوز خودم نمی‌فهمم این‌ها چطور به هم",
+    "feedback": "پیش از فهمیدن پیوند دشواری‌ها تشخیص اصلی",
+    "chart": [],
+    "next": "AD-03-S01-T13"
+  },
+  {
+    "turn": "AD-03-S01-T12",
+    "option": "D",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "شغلم برام مهمه؛ همین که دارم موقعیت‌هاش",
+    "feedback": "با اشاره به شغلش ناامیدی را زیر",
+    "chart": [],
+    "next": "AD-03-S01-T13"
+  },
+  {
+    "turn": "AD-03-S01-T14",
+    "option": "A",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "اون چند دقیقه‌ای که می‌خوام برم ولی",
+    "feedback": "از رها پرسیدی سخت‌ترین قسمت کجاست. او",
+    "chart": [],
+    "next": "AD-03-S01-T15"
+  },
+  {
+    "turn": "AD-03-S01-T14",
+    "option": "B",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "آروم نشستن اینجا با چیزی که دمِ",
+    "feedback": "آرام نشستن در اتاق را به بیرون",
+    "chart": [],
+    "next": "AD-03-S01-T15"
+  },
+  {
+    "turn": "AD-03-S01-T14",
+    "option": "C",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "اون جمله معلوم نمی‌کنه چرا یه روز",
+    "feedback": "پیشنهاد ثبت ظاهر دادی و رها گفت",
+    "chart": [],
+    "next": "AD-03-S01-T15"
+  },
+  {
+    "turn": "AD-03-S01-T14",
+    "option": "D",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "همه‌ش رو نمی‌دونم. می‌تونم دربارهٔ جاهایی بگم",
+    "feedback": "از ظاهر به همهٔ تصمیم‌های رها حکم",
+    "chart": [],
+    "next": "AD-03-S01-T15"
+  },
+  {
+    "turn": "AD-03-S01-T15",
+    "option": "A",
+    "name": "base",
+    "expected": "feedback, closingLine265",
+    "reply": "یه نمونه می‌نویسم. می‌خوام ببینم از کِی",
+    "feedback": "بین بررسی لازم و شکِ پس از",
+    "chart": [],
+    "next": "note"
+  },
+  {
+    "turn": "AD-03-S01-T15",
+    "option": "B",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "باشه، تعدادش رو می‌نویسم. هنوز نمی‌دونم دربارهٔ",
+    "feedback": "فقط تعداد را خواستی و رها پذیرفت",
+    "chart": [],
+    "next": "note"
+  },
+  {
+    "turn": "AD-03-S01-T15",
+    "option": "C",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "من به این کار رضایت ندادم. هنوز",
+    "feedback": "پیشنهاد قطع یک‌باره دادی. رها گفت رضایت",
+    "chart": [],
+    "next": "note"
+  },
+  {
+    "turn": "AD-03-S01-T15",
+    "option": "D",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "دلم می‌خواست بدونم دفعهٔ بعد از کجا",
+    "feedback": "برنامه را برای بعد گذاشتی و رها",
+    "chart": [],
+    "next": "note"
+  },
+  {
+    "turn": "AD-03-S02-T01",
+    "option": "A",
+    "name": "base",
+    "expected": "text, feedback, chartEntry",
+    "reply": "وقتی دیرم شده بود و هنوز دستم",
+    "feedback": "به ترس از قضاوت برگشتی و رها",
+    "chart": [
+      "رها گفت هنگامی که برای کار دیرش"
+    ],
+    "next": "AD-03-S02-T02"
+  },
+  {
+    "turn": "AD-03-S02-T01",
+    "option": "B",
+    "name": "base",
+    "expected": "text, reply, feedback, reviewAlternative",
+    "reply": "دلم می‌خواد راحت بگم. ولی وقتی دستم",
+    "feedback": "پیش از شنیدن ماجرا از رها خواستی",
+    "chart": [],
+    "next": "AD-03-S02-T02"
+  },
+  {
+    "turn": "AD-03-S02-T01",
+    "option": "C",
+    "name": "base",
+    "expected": "reviewAlternative",
+    "reply": "برای من به قیمت دیر رسیدن تموم",
+    "feedback": "به نگرانی از قضاوت پاسخ بده و",
+    "chart": [],
+    "next": "AD-03-S02-T02"
+  },
+  {
+    "turn": "AD-03-S02-T01",
+    "option": "D",
+    "name": "base",
+    "expected": "text, reply, feedback, reviewAlternative",
+    "reply": "واسه همینه که دارم می‌گم. وقتی می‌ترسم",
+    "feedback": "بازگشت به اتاق را دلیل آمادگی برای",
+    "chart": [],
+    "next": "AD-03-S02-T02"
+  },
+  {
+    "turn": "AD-03-S02-T01",
+    "option": "raha-ask-about-note",
+    "name": "note-done",
+    "expected": "text",
+    "reply": "همون یک بار رو نوشتم. نوشته‌م همراهمه؛",
+    "feedback": "برای تجربهٔ واقعی رها جا گذاشتی. در",
+    "chart": [
+      "رها گفت یک نمونه از وارسی در"
+    ],
+    "next": "AD-03-S02-T02",
+    "context": {
+      "prior259Confirmed": true,
+      "priorEvidence": {
+        "turn": "AD-03-S01-T15",
+        "pick": "A",
+        "text": "یک نمونهٔ برگشتن برای وارسی را با حدس و کاری که کرد ثبت کند"
+      },
+      "interval": "done",
+      "priorAgreement": "یک نمونهٔ برگشتن برای وارسی را با حدس و کاری که کرد ثبت کند"
+    },
+    "seed": 14,
+    "seedStep": 5
+  },
+  {
+    "turn": "AD-03-S02-T01",
+    "option": "raha-ask-about-note",
+    "name": "note-partial",
+    "expected": "text",
+    "reply": "سه‌شنبه وقتی برگشتم قفل در رو چک",
+    "feedback": "برای تجربهٔ واقعی رها جا گذاشتی. در",
+    "chart": [
+      "رها گفت سه‌شنبه برگشتن به در را"
+    ],
+    "next": "AD-03-S02-T02",
+    "context": {
+      "prior259Confirmed": true,
+      "priorEvidence": {
+        "turn": "AD-03-S01-T15",
+        "pick": "A",
+        "text": "یک نمونهٔ برگشتن برای وارسی را با حدس و کاری که کرد ثبت کند"
+      },
+      "interval": "partial",
+      "priorAgreement": "یک نمونهٔ برگشتن برای وارسی را با حدس و کاری که کرد ثبت کند"
+    },
+    "seed": 14,
+    "seedStep": 5
+  },
+  {
+    "turn": "AD-03-S02-T01",
+    "option": "raha-ask-about-note",
+    "name": "note-barrier",
+    "expected": "text",
+    "reply": "اون صبح دیرم شده بود. می‌خواستم بنویسم",
+    "feedback": "برای تجربهٔ واقعی رها جا گذاشتی. در",
+    "chart": [
+      "رها گفت به‌دلیل دیررسیدن، یادداشت توافق‌شده را"
+    ],
+    "next": "AD-03-S02-T02",
+    "context": {
+      "prior259Confirmed": true,
+      "priorEvidence": {
+        "turn": "AD-03-S01-T15",
+        "pick": "A",
+        "text": "یک نمونهٔ برگشتن برای وارسی را با حدس و کاری که کرد ثبت کند"
+      },
+      "interval": "barrier",
+      "priorAgreement": "یک نمونهٔ برگشتن برای وارسی را با حدس و کاری که کرد ثبت کند"
+    },
+    "seed": 14,
+    "seedStep": 5
+  },
+  {
+    "turn": "AD-03-S02-T01",
+    "option": "raha-ask-about-note",
+    "name": "note-declined",
+    "expected": "text",
+    "reply": "این بار خودم تصمیم گرفتم ننویسم. موقع",
+    "feedback": "برای تجربهٔ واقعی رها جا گذاشتی. در",
+    "chart": [
+      "رها گفت فعلاً نخواسته نمونه را بنویسد"
+    ],
+    "next": "AD-03-S02-T02",
+    "context": {
+      "prior259Confirmed": true,
+      "priorEvidence": {
+        "turn": "AD-03-S01-T15",
+        "pick": "A",
+        "text": "یک نمونهٔ برگشتن برای وارسی را با حدس و کاری که کرد ثبت کند"
+      },
+      "interval": "declined",
+      "priorAgreement": "یک نمونهٔ برگشتن برای وارسی را با حدس و کاری که کرد ثبت کند"
+    },
+    "seed": 14,
+    "seedStep": 5
+  },
+  {
+    "turn": "AD-03-S02-T01",
+    "option": "raha-ask-about-note",
+    "name": "note-unknown",
+    "expected": "text",
+    "reply": "راستش الان یادم نیست اون اتفاق رو",
+    "feedback": "برای تجربهٔ واقعی رها جا گذاشتی. در",
+    "chart": [
+      "رها دربارهٔ نوشته‌شدن نمونه مطمئن نبود؛ انجام"
+    ],
+    "next": "AD-03-S02-T02",
+    "context": {
+      "prior259Confirmed": true,
+      "priorEvidence": {
+        "turn": "AD-03-S01-T15",
+        "pick": "A",
+        "text": "یک نمونهٔ برگشتن برای وارسی را با حدس و کاری که کرد ثبت کند"
+      },
+      "interval": "unknown",
+      "priorAgreement": "یک نمونهٔ برگشتن برای وارسی را با حدس و کاری که کرد ثبت کند"
+    },
+    "seed": 14,
+    "seedStep": 5
+  },
+  {
+    "turn": "AD-03-S02-T02",
+    "option": "A",
+    "name": "base",
+    "expected": "client, reply",
+    "reply": "نگرانی من اینه که کسی توی آژانس",
+    "feedback": "نقش کارآموز، مخاطب و حدود مرور حرفه‌ای",
+    "chart": [],
+    "next": "AD-03-S02-T03"
+  },
+  {
+    "turn": "AD-03-S02-T02",
+    "option": "B",
+    "name": "base",
+    "expected": "client, text, feedback",
+    "reply": "هنوز نفهمیدم سوپروایزر کدوم حرف‌هامو می‌شنوه.",
+    "feedback": "پاسخ کلی دادی و خواستی موضوع را",
+    "chart": [],
+    "next": "AD-03-S02-T03"
+  },
+  {
+    "turn": "AD-03-S02-T02",
+    "option": "C",
+    "name": "base",
+    "expected": "client",
+    "reply": "سؤال پرسیدم چون برام مهمه، نه برای",
+    "feedback": "نقش کارآموز، مخاطب و حدود مرور حرفه‌ای",
+    "chart": [],
+    "next": "AD-03-S02-T03"
+  },
+  {
+    "turn": "AD-03-S02-T02",
+    "option": "D",
+    "name": "base",
+    "expected": "client",
+    "reply": "تا ندونم چه کسی می‌بینه، برام سخته",
+    "feedback": "نقش کارآموز، مخاطب و حدود مرور حرفه‌ای",
+    "chart": [],
+    "next": "AD-03-S02-T03"
+  },
+  {
+    "turn": "AD-03-S02-T05",
+    "option": "D",
+    "name": "base",
+    "expected": "text, reply, feedback",
+    "reply": "برای شما شاید جوابش توی عکس باشه.",
+    "feedback": "داشتن عکس را برای پایان موضوع کافی",
+    "chart": [],
+    "next": "AD-03-S02-T06"
+  },
+  {
+    "turn": "AD-03-S02-T06",
+    "option": "D",
+    "name": "base",
+    "expected": "text, reply, feedback",
+    "reply": "همون لحظه حواسم هست چی می‌گه. چند",
+    "feedback": "یادآوری پاسخ خواهر را راهِ پایان شک",
+    "chart": [],
+    "next": "AD-03-S02-T07"
+  },
+  {
+    "turn": "AD-03-S02-T07b",
+    "option": "A",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "باید ببینم فایل درست پیوست شده. بعدِ",
+    "feedback": "از پیش و پسِ ارسال پرسیدی. رها",
+    "chart": [],
+    "next": "AD-03-S02-T08"
+  },
+  {
+    "turn": "AD-03-S02-T07b",
+    "option": "B",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "اگر مشتری بگه فایل باز نمی‌شه، باید",
+    "feedback": "هر برگشتن به فایل را بی‌فایده دانستی.",
+    "chart": [],
+    "next": "AD-03-S02-T08"
+  },
+  {
+    "turn": "AD-03-S02-T07b",
+    "option": "C",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "اون کنترل قبلِ ارسال قسمتی از کارمه.",
+    "feedback": "پیشنهاد حذف بررسیِ پیوست را دادی. رها",
+    "chart": [],
+    "next": "AD-03-S02-T08"
+  },
+  {
+    "turn": "AD-03-S02-T09",
+    "option": "D",
+    "name": "base",
+    "expected": "text, reply, feedback",
+    "reply": "می‌خوام درباره‌ش حرف بزنم. قبل از تصمیم",
+    "feedback": "سؤال رها را به نداشتن آمادگی تعبیر",
+    "chart": [],
+    "next": "AD-03-S02-T10"
+  },
+  {
+    "turn": "AD-03-S02-T11",
+    "option": "A",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "شبی که ذهنم درگیره دیرتر خوابم می‌بره.",
+    "feedback": "در مورد شب‌هایی پرسیدی که عکس‌ها یادش",
+    "chart": [],
+    "next": "AD-03-S02-T12"
+  },
+  {
+    "turn": "AD-03-S02-T11",
+    "option": "B",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "عدد دقیق نمی‌دونم. سختیش بیشتر اینه که",
+    "feedback": "فقط ساعت خواستی. رها عدد را نمی‌دانست",
+    "chart": [],
+    "next": "AD-03-S02-T12"
+  },
+  {
+    "turn": "AD-03-S02-T11",
+    "option": "C",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "همیشه هم که عکس رو نگاه نمی‌کنم",
+    "feedback": "بیداری را فقط به عکس ربط دادی.",
+    "chart": [],
+    "next": "AD-03-S02-T12"
+  },
+  {
+    "turn": "AD-03-S02-T11",
+    "option": "D",
+    "name": "base",
+    "expected": "feedback",
+    "reply": "فردای اون شب واقعاً کارم رو سخت‌تر",
+    "feedback": "خواب را کنار گذاشتی و رها دوباره",
+    "chart": [],
+    "next": "AD-03-S02-T12"
+  },
+  {
+    "turn": "AD-03-S02-T12",
+    "option": "A",
+    "name": "base",
+    "expected": "chartEntry",
+    "reply": "بنویسید مشکل من بی‌دقتی نیست؛ وقت زیادی",
+    "feedback": "برداشت مشترک و مرز تمرین را روشن",
+    "chart": [
+      "رها خواست در یادداشت بماند که برای"
+    ],
+    "next": "note"
+  },
+  {
+    "turn": "AD-03-S03-T01",
+    "option": "A",
+    "name": "base",
+    "expected": "text, feedback",
+    "reply": "نمی‌دونستم دفعهٔ بعد هم قرارِ فقط نگاه",
+    "feedback": "دربارهٔ مرزِ کار از رها پرسیدی. او",
+    "chart": [],
+    "next": "AD-03-S03-T02",
+    "openingOnly": true
+  }
+]
