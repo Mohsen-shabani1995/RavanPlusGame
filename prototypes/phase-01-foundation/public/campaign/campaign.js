@@ -8,7 +8,8 @@ import {rayanDisposition264} from "./chart-paths-264.mjs";
 import {childSafetyPending,pendingMessage,resumeSafety261,scheduledAfterSafety} from "./cp25-safety-261.mjs";
 import {credits, sessionReceipt, suggestedSessionCost, monthFinance259} from "./finance-259.mjs";
 import {authoredPlans,preparationGoals259,refreshDraftGoals,excerptGoal} from "./preparation-259.mjs";
-import {prospectivePlans265,choicePreview265} from "./preparation-265.mjs";
+import {prospectivePlans265} from "./preparation-265.mjs";
+import {choicePreview268} from "./choice-preview-268.mjs";
 import {niloufarOpeningContext265} from "./niloufar-265.mjs";
 import {roomLines265} from "./dialogue-alignment-265.mjs";
 import {adultPilotContext,adultPilotHold,adultAdministrativeVisit} from "./pilot-adult-267.mjs";
@@ -1009,7 +1010,7 @@ function inRoom(){
       }
     }else{
       const options=box("choice-list");
-      const preview=visit.reviewVersion>=265 && choicePreview265(turn.options);
+      const preview=choicePreview268(turn.options,visit.reviewVersion,id,v);
       const reading=box("choice-reading");
       if(preview)options.classList.add("choice-previews");
       for(const opt of ordered(turn.options,visit.seed,turn.id)){
