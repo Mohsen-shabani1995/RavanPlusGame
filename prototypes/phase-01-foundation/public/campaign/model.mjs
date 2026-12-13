@@ -33,11 +33,12 @@ import {alignDialogue265} from "./dialogue-alignment-265.mjs";
 import {intakeDialogue265} from "./intake-dialogue-265.mjs";
 import {childWording265} from "./child-first-month-words-265.mjs";
 import {adultPilotSession,adultPilotTurn} from "./pilot-adult-267.mjs";
+import {adultClinicalTurn268} from "./adult-clinical-268.mjs";
 import {childPilotSession,childPilotTurn} from "./pilot-child-267.mjs";
 import {couplesPilotSession,couplesPilotTurn} from "./couples-pilot.mjs";
 import {coursePilotTurn,coursePilotSession} from "./pilot-course-267.mjs";
 
-export const currentReviewVersion=267;
+export const currentReviewVersion=268;
 export const fa = value => Number(value).toLocaleString("fa-IR");
 export const emptyFile = () => ({visits:{}, journal:""});
 export const trackLengths = {adult:12, couples:14, child:14};
@@ -220,7 +221,11 @@ function historicalSepehr(visit){
 export function sessionForVisit(session,visit){
   const base=sessionThrough265(session,visit);
   if(!(visit?.reviewVersion>=267))return base;
-  if(session.id.startsWith("AD-"))return adultPilotSession(base,visit);
+  if(session.id.startsWith("AD-")){
+    const effective=adultPilotSession(base,visit);
+    if(visit.reviewVersion>=268 && session.id==="AD-02-S03")return {...effective,title:"جلسهٔ سوم آرش · ماه اول"};
+    return effective;
+  }
   if(session.id.startsWith("CH-"))return childPilotSession(base,visit);
   return coursePilotSession(couplesPilotSession(base,visit),visit);
 }
@@ -328,7 +333,10 @@ function playableThrough261(source,visit){
 export function playableTurn(source,visit){
   const base=playableThrough265(source,visit);
   if(!(visit?.reviewVersion>=267))return base;
-  if(source.id.startsWith("AD-"))return adultPilotTurn(base,visit);
+  if(source.id.startsWith("AD-")){
+    const effective=adultPilotTurn(base,visit);
+    return visit.reviewVersion>=268 ? adultClinicalTurn268(effective,visit) : effective;
+  }
   if(source.id.startsWith("CH-"))return childPilotTurn(base,visit);
   return coursePilotTurn(couplesPilotTurn(base,visit),visit);
 }

@@ -12,6 +12,7 @@ import {prospectivePlans265,choicePreview265} from "./preparation-265.mjs";
 import {niloufarOpeningContext265} from "./niloufar-265.mjs";
 import {roomLines265} from "./dialogue-alignment-265.mjs";
 import {adultPilotContext,adultPilotHold,adultAdministrativeVisit} from "./pilot-adult-267.mjs";
+import {adultClinicalContext268,adultClinicalAgreement268} from "./adult-clinical-268.mjs";
 import {childPilotHold,childPilotRecord,childPilotAgreement} from "./pilot-child-267.mjs";
 import {couplesPilotAgreement,couplesPilotRecord,couplesPilotSafetyGuidance,couplesPilotHold} from "./couples-pilot.mjs";
 import {coursePilotHold,coursePilotRecord,coursePilotAgreement} from "./pilot-course-267.mjs";
@@ -33,7 +34,7 @@ const track=["adult","couples","child"].includes(requested)?requested:"adult";
 const reviewCase=params.get("preview")==="1" && params.get("case");
 const reviewNumber=Number(params.get("session") || 1);
 const casePreview=reviewCase && /^[A-Z]{2}-\d{2}$/.test(reviewCase) && Number.isSafeInteger(reviewNumber) && reviewNumber>0;
-const previewEdition=params.get("preview")==="1" && ["255","258","259","261","264","265","267"].includes(params.get("edition")) ? Number(params.get("edition")) : null;
+const previewEdition=params.get("preview")==="1" && ["255","258","259","261","264","265","267","268"].includes(params.get("edition")) ? Number(params.get("edition")) : null;
 const editionPreview=Boolean(previewEdition);
 const newVisitEdition=previewEdition || currentReviewVersion;
 const previewStorage=!!casePreview || editionPreview;
@@ -650,6 +651,10 @@ function planLabel(session,visit,label){
   return preparationGoals259({id:"",turns:[turn]},null,t=>playableTurn(t,visit))[0]?.label || "موضوع انتخاب‌شده در برنامهٔ قبلی";
 }
 function recordedAgreement(session,visit){
+  if(visit.reviewVersion>=268){
+    const agreement=adultClinicalAgreement268(session,visit);
+    if(agreement)return agreement;
+  }
   if(visit.reviewVersion>=267){
     if(adultAdministrativeVisit(session,visit))return {status:"none",ref:"",text:""};
     const agreement=childPilotAgreement(session,visit) || couplesPilotAgreement(session,visit) || coursePilotAgreement(session,visit);
@@ -767,6 +772,7 @@ function dossier(){
     Object.assign(visit,openingContext027(id,v,previous,visit),adultFinalOpeningContext(id,v,previous,visit),niloufarOpeningContext258(id,v,previous,visit),adultOpeningContext259(id,v,previous,visit));
     if(newVisitEdition>=265)Object.assign(visit,niloufarOpeningContext265(id,v,previous,visit));
     if(newVisitEdition>=267)Object.assign(visit,adultPilotContext(id,v,f));
+    if(newVisitEdition>=268)Object.assign(visit,adultClinicalContext268(id,v,f,visit));
     if(id==="CH-28")Object.assign(visit,sepehrVisitContext(previous));
     if(exists && newVisitEdition>=259)Object.assign(visit,refreshDraftGoals(visit,plansFor(sessionForVisit(s,visit),visit)));
     f.visits[v]=visit;
@@ -936,7 +942,8 @@ function inRoom(){
     ((id==="CH-28" && v<7) || (id==="AD-06" && reviewedInterval(session.id,visit)) ||
       (visit.reviewVersion>=245 && ((id==="CP-17" && v>=11) || (id==="CP-03" && (v===2 || v===3)))) ||
       (visit.reviewVersion>=248 && ((id==="CP-14" && v===7) || ((id==="CH-16" || id==="AD-20") && v===1))));
-  const integratedOpening=(visit.reviewVersion>=255 && ["AD-20","AD-21"].includes(id) && (v===2 || v===3)) ||
+  const integratedOpening=(visit.reviewVersion>=268 && id==="AD-05" && v===1) ||
+    (visit.reviewVersion>=255 && ["AD-20","AD-21"].includes(id) && (v===2 || v===3)) ||
     (visit.reviewVersion>=258 && ["AD-01","AD-02"].includes(id)) ||
     (visit.reviewVersion>=259 && ["AD-03","AD-04"].includes(id)) ||
     (visit.reviewVersion>=264 && ["AD-05-S05","CH-05-S06","CP-01-S03","AD-07-S02"].includes(session.id));
