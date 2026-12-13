@@ -200,7 +200,8 @@ main:has(.clinic-screen) {
     right: auto; left: auto; top: auto; bottom: auto;
     margin: -19px 10px 0 auto;
     width: min(89%,400px);
-    max-height: 9rem;
+    max-height: none;
+    overflow: visible;
     border-radius: 10px 10px 3px 10px;
   }
   .clinic-caption { font-size: .76rem; }

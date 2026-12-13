@@ -74,7 +74,7 @@ async function capture(task){
     assert.equal(prior.supervisionNote,note);
     assert.deepEqual(prior.homework,replay.second.homework);
     assert.deepEqual(prior.clinicalEntries,replay.second.chartEntries);
-    const nextPrefix=prefix(id,n+1),url=origin+"/campaign/index.html?"+new URLSearchParams({track:"adult",preview:"1",case:id,session:String(n+1),edition:"268"});
+    const nextPrefix=prefix(id,n+1),url=origin+"/campaign/index.html?"+new URLSearchParams({track:"adult",preview:"1",case:id,session:String(n+1),edition:"268",resume:"0"});
     assert.equal(file.visits[n],undefined,"next visit already drafted");
     // Only the real prior file and a navigation target are copied. The game
     // creates the next visit, evidence, flags and opening itself.

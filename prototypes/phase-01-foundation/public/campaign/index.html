@@ -24,6 +24,14 @@
     <a class="return" href="../">بازگشت به کلینیک</a>
   </header>
   <p id="save-alert" role="alert" hidden></p>
+  <details id="review-backup" hidden>
+    <summary>ذخیره و پشتیبان بازی</summary>
+    <p>برای ادامه از همان سؤال، همین پیوند را در همین مرورگر باز کن. برای ادامه در مرورگر یا رایانهٔ دیگر، فایل پشتیبان این مسیر را بگیر.</p>
+    <button type="button" data-download>دریافت فایل پشتیبان</button>
+    <label>انتخاب فایل برای بازیابی <input type="file" accept=".json,application/json"></label>
+    <button type="button" data-restore hidden>بازیابی و ادامه از این فایل</button>
+    <p role="status"></p>
+  </details>
   <main id="app" tabindex="-1" aria-busy="true"><p>در حال باز کردن میز درمانگر…</p></main>
   <noscript>برای باز کردن پنل درمانگر، جاوااسکریپت مرورگر را فعال کنید.</noscript>
   <script type="module" src="./entry.js"></script>

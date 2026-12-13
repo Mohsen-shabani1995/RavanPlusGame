@@ -35,7 +35,7 @@ function installControls(prefix,id,n){
 async function runVariant(b,spec,seed,learned){
  const {turn,option}=spec;const [p,num,s]=turn.split('-'),id=p+'-'+num,n=Number(s.slice(1))-1,track={AD:'adult',CH:'child',CP:'couples'}[p];
  const prefix='ravanplus-campaign-review-v1:case-preview:'+id+':'+(n+1)+':'+edition+':'+track+':';
- const url=origin+'/campaign/index.html?'+new URLSearchParams({track,preview:'1',case:id,session:String(n+1),edition:String(edition)});
+ const url=origin+'/campaign/index.html?'+new URLSearchParams({track,preview:'1',case:id,session:String(n+1),edition:String(edition),resume:'0'});
  const ev=(fn,...args)=>b.evaluate('('+fn.toString()+')('+args.map(JSON.stringify).join(',')+')');
  // Obtain a clean, versioned pre-choice save. No original player storage is used.
  await ev(()=>sessionStorage.clear());

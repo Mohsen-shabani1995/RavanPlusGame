@@ -10,6 +10,8 @@ import {credits, sessionReceipt, suggestedSessionCost, monthFinance259} from "./
 import {authoredPlans,preparationGoals259,refreshDraftGoals,excerptGoal} from "./preparation-259.mjs";
 import {prospectivePlans265} from "./preparation-265.mjs";
 import {choicePreview268} from "./choice-preview-268.mjs";
+import {importTabReview} from "./reviewer-storage.mjs";
+import {exportReviewerBackup,importReviewerBackup} from "./reviewer-backup.mjs";
 import {niloufarOpeningContext265} from "./niloufar-265.mjs";
 import {roomLines265} from "./dialogue-alignment-265.mjs";
 import {adultPilotContext,adultPilotHold,adultAdministrativeVisit} from "./pilot-adult-267.mjs";
@@ -39,6 +41,7 @@ const previewEdition=params.get("preview")==="1" && ["255","258","259","261","26
 const editionPreview=Boolean(previewEdition);
 const newVisitEdition=previewEdition || currentReviewVersion;
 const previewStorage=!!casePreview || editionPreview;
+const reviewer=previewEdition===268 && params.get("resume")!=="0";
 const base=new URL("../campaign-data/",location.href);
 const labels={adult:"فردی بزرگسال",couples:"زوج‌درمانی",child:"کودک و نوجوان"};
 const mainChapters=trackLengths[track];
@@ -50,17 +53,75 @@ try{profile=JSON.parse(localStorage.getItem("ravanplus-phase-01-prototype"))?.st
 const scope=casePreview?"case-preview:"+reviewCase+":"+reviewNumber+(editionPreview?":"+previewEdition:""):editionPreview?"review-desk:"+previewEdition:
   profile?.readinessCompleted && profile.campaignProfileId ? profile.campaignProfileId:"standalone-preview";
 const key=PREFIX+":"+scope+":"+track+":";
+const bookmarkKey=PREFIX+":review-location:"+previewEdition+":"+track;
 const first=profile?.readinessCompleted ? profile.resumeDraft?.fullName?.trim().split(/\s+/)[0]:"";
 const files={}, memory=new Map(), cache=new Map();
 let index,cases,slots,scheduledSlots,art={},curriculum,admissions,page,active,revision=0;
 function warn(){const alert=document.querySelector("#save-alert");alert.hidden=false;alert.textContent="ذخیره در مرورگر ممکن نشد. این تغییرها فقط تا وقتی این صفحه باز است نگه داشته می‌شوند.";}
+let storage;
+try {
+  storage=previewStorage && !reviewer?sessionStorage:localStorage;
+  if(reviewer){
+    try{importTabReview(sessionStorage,storage,key);}
+    catch{storage=sessionStorage;warn();}
+  }
+} catch{warn();}
+// A direct case has its own synthetic history. Remember only its location
+// here so its notes and decisions never enter the calendar's real playthrough.
+function rememberReviewLocation(){
+  if(!reviewer || !page)return;
+  try{
+    if(storage!==localStorage)return;
+    if(casePreview)storage.setItem(bookmarkKey,JSON.stringify({id:reviewCase,session:reviewNumber}));
+    else storage.removeItem(bookmarkKey);
+  }catch{warn();}
+}
 function read(id,fallback){
   if(memory.has(id)) return memory.get(id);
-  try{return JSON.parse((previewStorage?sessionStorage:localStorage).getItem(key+id)) ?? fallback;}catch{warn();return fallback;}
+  try{return JSON.parse(storage.getItem(key+id)) ?? fallback;}catch{warn();return fallback;}
 }
 function write(id,value){
-  try{(previewStorage?sessionStorage:localStorage).setItem(key+id,JSON.stringify(value));memory.delete(id);}
+  try{storage.setItem(key+id,JSON.stringify(value));memory.delete(id);rememberReviewLocation();}
   catch{memory.set(id,value);warn();}
+}
+function reviewBackupPanel(){
+  const panel=document.querySelector("#review-backup");
+  if(!panel)return;
+  const upload=panel.querySelector("input"),
+    download=panel.querySelector("[data-download]"),restore=panel.querySelector("[data-restore]"),status=panel.querySelector("[role=status]");
+  panel.hidden=false;
+  download.onclick=()=>{
+    try{
+      const overrides=new Map([...memory].map(([id,value])=>[key+id,JSON.stringify(value)]));
+      overrides.set(bookmarkKey,casePreview?JSON.stringify({id:reviewCase,session:reviewNumber}):null);
+      const data=exportReviewerBackup(storage,track,overrides);
+      const link=el("a"),objectURL=URL.createObjectURL(new Blob([data],{type:"application/json"}));
+      link.download="ravanplus-268-"+track+"-"+new Date().toISOString().replace(/[:.]/g,"-")+".json";
+      link.href=objectURL;panel.append(link);link.click();link.remove();
+      setTimeout(()=>URL.revokeObjectURL(objectURL),30000);
+      status.textContent="فایل پشتیبان را در دانلودهای مرورگر پیدا می‌کنی.";
+    }catch{status.textContent="پشتیبان ساخته نشد. همین صفحه را باز نگه دار و دوباره تلاش کن.";}
+  };
+  upload.onchange=()=>{
+    restore.hidden=!upload.files.length;
+    status.textContent=upload.files.length?"با بازیابی، پیشرفت این مسیر با ذخیرهٔ فایل جایگزین می‌شود.":"";
+  };
+  restore.onclick=async()=>{
+    const file=upload.files[0];
+    if(!file)return;
+    restore.disabled=true;upload.disabled=true;
+    try{
+      if(!storage || storage!==localStorage){status.textContent="برای بازیابی، ذخیره‌سازی سایت را در مرورگر فعال کن.";return;}
+      if(file.size>32*1024*1024){status.textContent="حجم این فایل برای پشتیبان بازی بیش از حد مجاز است.";return;}
+      const data=await file.text();
+      importReviewerBackup(storage,track,data);
+      const url=new URL(location.href);
+      url.search=new URLSearchParams({track,preview:"1",edition:String(previewEdition)});
+      location.replace(url.href);
+    }catch{
+      status.textContent="بازیابی انجام نشد. یک فایل پشتیبانِ نسخهٔ ۲۶۸ از همین مسیر انتخاب کن و فضای ذخیرهٔ مرورگر را بررسی کن.";
+    }finally{restore.disabled=false;upload.disabled=false;}
+  };
 }
 function change(id,fn){
   const saved=read(id,emptyFile());
@@ -108,7 +169,7 @@ const monthlyEnabled=()=>!casePreview && newVisitEdition>=259;
 const officeState=()=>read("office",{expenses:[]});
 // A payment and closing its month share one ledger, including across tabs.
 function withLedger(fn){
-  return navigator.locks && !previewStorage ? navigator.locks.request(key+"ledger",fn) : fn();
+  return navigator.locks && (!previewStorage || reviewer) ? navigator.locks.request(key+"ledger",fn) : fn();
 }
 function ledgerFiles(){
   return Object.fromEntries(cases.map(c=>[c.id,read(c.id,emptyFile())]));
@@ -527,6 +588,7 @@ function dashboard(){
           const link=el("a","جلسهٔ "+fa(n));
           const url=new URL("index.html",location.href);
           url.search=new URLSearchParams({preview:"1",edition:String(previewEdition),track,case:c.id,session:String(n)});
+          if(reviewer)url.searchParams.set("resume","1");
           link.href=url.href;links.append(link);
         }
         directory.append(details(c.title,links));
@@ -1025,12 +1087,16 @@ function inRoom(){
             st.picks[turn.id]=opt.id;
           });render(true);
         };
-        const choice=button(opt.text,()=>{
-          if(!preview){select();return;}
+        const readChoice=(focus)=>{
           for(const other of options.querySelectorAll("button"))other.setAttribute("aria-pressed",String(other===choice));
           const send=button(opt.choiceKind==="action"?"انجام این اقدام":"گفتن این پاسخ",select,"primary confirm-choice");
           reading.replaceChildren(p(opt.text),send);
-          send.focus({preventScroll:true});
+          if(focus)send.focus({preventScroll:true});
+        };
+        const choice=button(opt.text,()=>{
+          if(!preview){select();return;}
+          if(reviewer){page.reading={turn:turn.id,option:opt.id};write("view",page);}
+          readChoice(true);
         },"choice");
         if(preview){
           const words=opt.text.trim().split(/\s+/u);
@@ -1041,6 +1107,7 @@ function inRoom(){
         }
         choice.dataset.choiceId=opt.id;
         options.append(choice);
+        if(preview && reviewer && page.reading?.turn===turn.id && page.reading.option===opt.id)readChoice(false);
       }
       dialogue.append(heading("پاسخ درمانگر",2),options);
       if(preview)dialogue.append(reading);
@@ -1049,7 +1116,18 @@ function inRoom(){
     dialogue.append(...wrapFields(session,visit));
   }
   if(historyAt===null && cursor>0)dialogue.append(button("سؤال قبلی",()=>showQuestion(cursor-1),"quiet"));
-  if(historyAt===null && cursor<n && (visit.intervalSeen || !hasInterval))dialogue.append(details("یادداشت این جلسه",visitNote(id,v,"note","مشاهده یا پرسش شخصی")));
+  if(historyAt===null && cursor<n && (visit.intervalSeen || !hasInterval)){
+    const note=details("یادداشت این جلسه",visitNote(id,v,"note","مشاهده یا پرسش شخصی"));
+    if(reviewer){
+      note.open=page.noteAt===cursor;
+      note.addEventListener("toggle",()=>{
+        if(!note.isConnected || note.open===(page.noteAt===cursor))return;
+        if(note.open)page.noteAt=cursor;else delete page.noteAt;
+        write("view",page);
+      });
+    }
+    dialogue.append(note);
+  }
   if(visit.reviewVersion>=264){
     const intake=arrival(caseSummary(id));
     dialogue.append(details("مشخصات و دلیل مراجعه",heading(active.title,3),p(intake.profile),p(intake.brief),p(intake.kind,"muted")));
@@ -1373,7 +1451,15 @@ async function render(focus=false){
     }
     if(token!==revision)return;
     app.replaceChildren(output);
-    if(casePreview)app.prepend(p("بازبینی تک‌پرونده‌ای · سوابق پیش از جلسهٔ "+fa(reviewNumber)+" فرضی‌اند. تغییرات این بازبینی فقط در همین زبانه ذخیره می‌شوند.","hint"));
+    if(casePreview){
+      const info=p("بازبینی تک‌پرونده‌ای · سوابق پیش از جلسهٔ "+fa(reviewNumber)+" فرضی‌اند. "+
+        (reviewer?"این بازبینی روی همین مرورگر ذخیره می‌شود. ":"تغییرات این بازبینی فقط در همین زبانه ذخیره می‌شوند."),"hint");
+      if(reviewer){
+        const back=el("a","بازگشت به تقویم اصلی");
+        back.href="?track="+track+"&preview=1&edition="+previewEdition+"&panel=calendar";info.append(back);
+      }
+      app.prepend(info);
+    }
     app.setAttribute("aria-busy","false");
     if(focus){app.focus({preventScroll:true});window.scrollTo(0,0);}
   }catch{
@@ -1391,6 +1477,16 @@ async function init(){
     ]);
     cases=index.cases.filter(c=>c.trackId===track).map(c=>({...c,arrivalWeekInChapter:admissions[c.id].arrivalWeekInChapter}));
     if(!cases.length)throw new Error("index");
+    if(reviewer && !casePreview && !params.has("panel")){
+      let last;
+      try{last=JSON.parse(storage.getItem(bookmarkKey));}catch{}
+      const target=cases.find(c=>c.id===last?.id);
+      if(target && Number.isSafeInteger(last.session) && last.session>0 && last.session<=target.sessionCount){
+        const url=new URL(location.href);
+        url.searchParams.set("case",target.id);url.searchParams.set("session",String(last.session));url.searchParams.set("resume","1");
+        location.replace(url.href);return;
+      }
+    }
     let scheduleEdition=read("scheduleEdition",null);
     if(scheduleEdition===null){
       scheduleEdition=cases.some(c=>read(c.id,null)!==null)?248:newVisitEdition;
@@ -1415,7 +1511,7 @@ async function init(){
       const held=visitHold(target.id,reviewNumber-1,priorFile);
       if(held && !priorFile?.visits?.[reviewNumber-1]?.complete){
         const back=el("a","بازگشت به میز درمانگر","button");
-        back.href="?track="+track+"&preview=1&edition="+newVisitEdition;
+        back.href="?track="+track+"&preview=1&edition="+newVisitEdition+(reviewer?"&panel=calendar":"");
         app.replaceChildren(box("card",heading("این نوبت در دسترس نیست"),p(held),back));
         app.setAttribute("aria-busy","false");return;
       }
@@ -1450,7 +1546,9 @@ async function init(){
       page={screen:"desk",tab:panel};write("view",page);
       entry.searchParams.delete("panel");history.replaceState(null,"",entry);
     }
+    if(reviewer)reviewBackupPanel();
     await render();
+    rememberReviewLocation();
   }catch{app.setAttribute("aria-busy","false");app.replaceChildren(box("card",heading("فهرست پرونده‌ها در دسترس نیست"),button("تلاش دوباره",init)));}
 }
 window.addEventListener("storage",event=>{

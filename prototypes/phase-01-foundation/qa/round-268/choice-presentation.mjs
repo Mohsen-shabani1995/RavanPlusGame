@@ -77,7 +77,7 @@ console.log(JSON.stringify(totals,null,2));
 if(process.argv.includes("--browser")) {
   const id="AD-01", n=0, turnId="AD-01-S01-T05";
   const prefix="ravanplus-campaign-review-v1:case-preview:AD-01:1:268:adult:";
-  const b=await browser(new URL("./",import.meta.url),{startPath:"/campaign/index.html?track=adult&preview=1&case=AD-01&session=1&edition=268",
+  const b=await browser(new URL("./",import.meta.url),{startPath:"/campaign/index.html?track=adult&preview=1&case=AD-01&session=1&edition=268&resume=0",
     readySelector:"#app[aria-busy=false]",timeoutMs:90000,skipMedia:true});
   try {
     const setup=async ({prefix,id,n,turnId})=>{
