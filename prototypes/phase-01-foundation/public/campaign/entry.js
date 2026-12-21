@@ -11,7 +11,7 @@ try {
 } catch { /* Show the introduction when storage is unavailable. */ }
 
 if (ready || previousReview || address.searchParams.get("preview") === "1") {
-  import("./campaign.js");
+  import("./campaign.js?priority=2");
 } else {
   const section = document.createElement("section");
   section.className = "campaign-arrival";

@@ -614,12 +614,12 @@ function dashboard(){
   if(!casePreview && scope!=="standalone-preview"){
     const a=el("a","پروندهٔ حرفه‌ای، رزومه و پشتیبان‌گیری","button");a.href="../index.html?desk=1";side.append(a);
   }
-  const office=box("stack therapist-office",hero,tabs,box("columns",section,side));
+  const officePanel=box("stack therapist-office",hero,tabs,box("columns",section,side));
   if(track==="adult" && !casePreview && view==="calendar" && params.get("preview")==="1" && newVisitEdition===265){
-    try{office.prepend(reviewDesk.priorityDesk(cases,casePhoto));}
-    catch{office.prepend(p("برای دسترسی به میز بازبینی، ذخیره‌سازی مرورگر را بررسی کنید.","hint"));}
+    try{officePanel.prepend(reviewDesk.priorityDesk(cases,casePhoto));}
+    catch{officePanel.prepend(p("برای دسترسی به میز بازبینی، ذخیره‌سازی مرورگر را بررسی کنید.","hint"));}
   }
-  return office;
+  return officePanel;
 }
 const priorities={
   adult:["شنیدن روایت مراجع","روشن کردن هدف مشترک","مرور کارکرد روزمره","پیگیری ابهام جلسه قبل","توجه به احساس امنیت و اختیار"],

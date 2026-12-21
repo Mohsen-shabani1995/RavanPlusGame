@@ -26,7 +26,7 @@
       if (location.hostname.endsWith(".github.io") && localStorage.getItem("rp_gate_ok") !== "1") {
         location.replace("../?review=priority");
       } else {
-        await import("./campaign.js");
+        await import("./campaign.js?priority=2");
       }
     } catch {
       document.querySelector("#app").textContent = "باز کردن میز ممکن نشد. دسترسی مرورگر به فضای ذخیره‌سازی را بررسی کنید.";
