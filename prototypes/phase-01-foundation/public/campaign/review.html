@@ -1,0 +1,36 @@
+<!doctype html>
+<html data-desk="priority" lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#103f36">
+  <title>میز درمانگر | روان‌پلاس</title>
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="stylesheet" href="./campaign.css">
+  <link rel="stylesheet" href="./desk.css">
+  <link rel="stylesheet" href="./entry.css">
+  <link rel="stylesheet" href="./room.css">
+  <link rel="stylesheet" href="./priority.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="./review.html"><img src="../brand/ravanplus-logo-official-v1.png" alt="روان‌پلاس"><span>کلینیک روان‌پلاس</span></a>
+    <nav id="tracks" aria-label="حالت بازبینی"></nav>
+    <a class="return" href="./review.html">میز بازبینی</a>
+  </header>
+  <p id="save-alert" role="alert" hidden></p>
+  <main id="app" tabindex="-1" aria-busy="true"><p>در حال باز کردن میز درمانگر…</p></main>
+  <noscript>برای باز کردن پنل درمانگر، جاوااسکریپت مرورگر را فعال کنید.</noscript>
+  <script type="module">
+    try {
+      if (location.hostname.endsWith(".github.io") && localStorage.getItem("rp_gate_ok") !== "1") {
+        location.replace("../?review=priority");
+      } else {
+        await import("./campaign.js");
+      }
+    } catch {
+      document.querySelector("#app").textContent = "باز کردن میز ممکن نشد. دسترسی مرورگر به فضای ذخیره‌سازی را بررسی کنید.";
+    }
+  </script>
+</body>
+</html>
